@@ -1,0 +1,1409 @@
+{
+  "base": "4037467729fa85b9c874db672a09b169393efe98",
+  "sessions": [
+    {
+      "run_url": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/46503812415",
+      "tested_commit": "67df170acf957eea634c57fb62e91d2e6c61dbbb",
+      "editions": [
+        {
+          "edition": "Normal",
+          "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+          "battery_sha256": "9126e7558396ee3a6c3554ddcf2b9290a7018b43db185aaff8e6bbaf377123a9",
+          "fast_selected_by_controls": true,
+          "runs": [
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.066399999999994,
+              "frames": 124,
+              "seconds_per_100_frames": 1.666451612903221
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5231000000000058,
+              "frames": 124,
+              "seconds_per_100_frames": 0.4218548387096821
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5289000000000087,
+              "frames": 124,
+              "seconds_per_100_frames": 0.4265322580645231
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.065400000000009,
+              "frames": 124,
+              "seconds_per_100_frames": 1.6656451612903296
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.0663000000000027,
+              "frames": 124,
+              "seconds_per_100_frames": 1.6663709677419378
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5365,
+              "frames": 125,
+              "seconds_per_100_frames": 0.42919999999999997
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.517,
+              "frames": 151,
+              "seconds_per_100_frames": 1.666887417218543
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.6395,
+              "frames": 151,
+              "seconds_per_100_frames": 0.4235099337748344
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.6468999999999941,
+              "frames": 152,
+              "seconds_per_100_frames": 0.42559210526315405
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.514800000000003,
+              "frames": 151,
+              "seconds_per_100_frames": 1.6654304635761608
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.516300000000003,
+              "frames": 151,
+              "seconds_per_100_frames": 1.6664238410596044
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.643699999999997,
+              "frames": 153,
+              "seconds_per_100_frames": 0.4207189542483641
+            }
+          ],
+          "median_wall_seconds": {
+            "route130": {
+              "1": 2.0663000000000027,
+              "4": 0.5289000000000087
+            },
+            "route130-131": {
+              "1": 2.516300000000003,
+              "4": 0.643699999999997
+            }
+          }
+        },
+        {
+          "edition": "Hard",
+          "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+          "battery_sha256": "9126e7558396ee3a6c3554ddcf2b9290a7018b43db185aaff8e6bbaf377123a9",
+          "fast_selected_by_controls": true,
+          "runs": [
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.0657000000000116,
+              "frames": 124,
+              "seconds_per_100_frames": 1.665887096774203
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.529,
+              "frames": 124,
+              "seconds_per_100_frames": 0.4266129032258065
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5311000000000058,
+              "frames": 125,
+              "seconds_per_100_frames": 0.42488000000000464
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.0672000000000117,
+              "frames": 124,
+              "seconds_per_100_frames": 1.6670967741935578
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.065100000000006,
+              "frames": 124,
+              "seconds_per_100_frames": 1.6654032258064564
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5382999999999883,
+              "frames": 126,
+              "seconds_per_100_frames": 0.42722222222221296
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.5168000000000172,
+              "frames": 151,
+              "seconds_per_100_frames": 1.6667549668874286
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.6498999999999941,
+              "frames": 152,
+              "seconds_per_100_frames": 0.42756578947368035
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.644,
+              "frames": 153,
+              "seconds_per_100_frames": 0.4209150326797386
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.5172999999999885,
+              "frames": 151,
+              "seconds_per_100_frames": 1.6670860927152242
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.515099999999977,
+              "frames": 151,
+              "seconds_per_100_frames": 1.6656291390728324
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.6432999999999883,
+              "frames": 153,
+              "seconds_per_100_frames": 0.42045751633986167
+            }
+          ],
+          "median_wall_seconds": {
+            "route130": {
+              "1": 2.0657000000000116,
+              "4": 0.5311000000000058
+            },
+            "route130-131": {
+              "1": 2.5168000000000172,
+              "4": 0.644
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run_url": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/46506143988",
+      "tested_commit": "c19abc41624e5f6b9b629c011daa2fb78a0be3bd",
+      "editions": [
+        {
+          "edition": "Normal",
+          "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+          "battery_sha256": "9126e7558396ee3a6c3554ddcf2b9290a7018b43db185aaff8e6bbaf377123a9",
+          "fast_selected_by_controls": true,
+          "rock_camera": {
+            "reference": "docs/design/neighbor-layout-camera-review/native-v7/Route130-Route131-after-entry-phase0.png",
+            "reference_mask_pixels": 205,
+            "stage_order": [
+              "antes",
+              "rota131",
+              "retorno130"
+            ],
+            "pixels_different_from_reference": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "matches_all": true
+          },
+          "interruptions": [
+            {
+              "rate": 1,
+              "crossing": false,
+              "attempt": 1,
+              "error": "Page.evaluate: Error: Movement right towards 0,45,2,22 ended at 0,45,1,22\n    at Object.move (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:78:19)\n    at async Object.route (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:93:9)\n    at async <anonymous>:381:23",
+              "capture": "interrupcao-1.png"
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "attempt": 1,
+              "error": "Page.evaluate: Error: Movement right towards 0,45,2,22 ended at 0,45,1,22\n    at Object.move (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:78:19)\n    at async Object.route (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:93:9)\n    at async <anonymous>:381:23",
+              "capture": "interrupcao-2.png"
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "attempt": 2,
+              "error": "Page.evaluate: Error: Movement right towards 0,45,2,22 ended at 0,45,1,22\n    at Object.move (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:78:19)\n    at async Object.route (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:93:9)\n    at async <anonymous>:381:23",
+              "capture": "interrupcao-3.png"
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "attempt": 1,
+              "error": "Page.evaluate: Error: Movement right towards 0,45,2,22 ended at 0,45,1,22\n    at Object.move (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:78:19)\n    at async Object.route (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:93:9)\n    at async <anonymous>:381:23",
+              "capture": "interrupcao-4.png"
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "attempt": 2,
+              "error": "Page.evaluate: Error: Movement right towards 0,45,2,22 ended at 0,45,1,22\n    at Object.move (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:78:19)\n    at async Object.route (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:93:9)\n    at async <anonymous>:381:23",
+              "capture": "interrupcao-5.png"
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "attempt": 1,
+              "error": "Page.evaluate: Error: Movement right towards 0,45,2,22 ended at 0,45,1,22\n    at Object.move (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:78:19)\n    at async Object.route (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:93:9)\n    at async <anonymous>:381:23",
+              "capture": "interrupcao-6.png"
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "attempt": 1,
+              "error": "Page.evaluate: Error: Movement right towards 0,45,2,22 ended at 0,45,1,22\n    at Object.move (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:78:19)\n    at async Object.route (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:93:9)\n    at async <anonymous>:381:23",
+              "capture": "interrupcao-7.png"
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "attempt": 1,
+              "error": "Page.evaluate: Error: Movement right towards 0,45,2,22 ended at 0,45,1,22\n    at Object.move (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:78:19)\n    at async Object.route (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:93:9)\n    at async <anonymous>:381:23",
+              "capture": "interrupcao-8.png"
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "attempt": 2,
+              "error": "Page.evaluate: Error: Movement right towards 0,45,2,22 ended at 0,45,1,22\n    at Object.move (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:78:19)\n    at async Object.route (/home/runner/work/AiKalicaAiCrlBR/AiKalicaAiCrlBR/Aqui/provas-gen1-4/ia3/piloto/controles.js:93:9)\n    at async <anonymous>:381:23",
+              "capture": "interrupcao-9.png"
+            }
+          ],
+          "runs": [
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.065699999999997,
+              "frames": 124,
+              "seconds_per_100_frames": 1.6658870967741912
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5294000000000088,
+              "frames": 125,
+              "seconds_per_100_frames": 0.42352000000000706
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5258999999999941,
+              "frames": 124,
+              "seconds_per_100_frames": 0.4241129032258017
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.0670000000000144,
+              "frames": 124,
+              "seconds_per_100_frames": 1.6669354838709793
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.067099999999977,
+              "frames": 124,
+              "seconds_per_100_frames": 1.6670161290322394
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.529,
+              "frames": 125,
+              "seconds_per_100_frames": 0.4232
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.517100000000006,
+              "frames": 151,
+              "seconds_per_100_frames": 1.6669536423841098
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.6402999999999883,
+              "frames": 152,
+              "seconds_per_100_frames": 0.42124999999999235
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.6368000000000175,
+              "frames": 151,
+              "seconds_per_100_frames": 0.4217218543046473
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.5152999999999883,
+              "frames": 151,
+              "seconds_per_100_frames": 1.665761589403966
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.515899999999994,
+              "frames": 151,
+              "seconds_per_100_frames": 1.6661589403973471
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.643,
+              "frames": 152,
+              "seconds_per_100_frames": 0.42302631578947364
+            }
+          ],
+          "median_wall_seconds": {
+            "route130": {
+              "1": 2.0670000000000144,
+              "4": 0.529
+            },
+            "route130-131": {
+              "1": 2.515899999999994,
+              "4": 0.6402999999999883
+            }
+          }
+        },
+        {
+          "edition": "Hard",
+          "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+          "battery_sha256": "9126e7558396ee3a6c3554ddcf2b9290a7018b43db185aaff8e6bbaf377123a9",
+          "fast_selected_by_controls": true,
+          "rock_camera": {
+            "reference": "docs/design/neighbor-layout-camera-review/native-v7/Route130-Route131-after-entry-phase0.png",
+            "reference_mask_pixels": 205,
+            "stage_order": [
+              "antes",
+              "rota131",
+              "retorno130"
+            ],
+            "pixels_different_from_reference": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "matches_all": true
+          },
+          "interruptions": [],
+          "runs": [
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.0646999999999824,
+              "frames": 124,
+              "seconds_per_100_frames": 1.665080645161276
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5263000000000174,
+              "frames": 124,
+              "seconds_per_100_frames": 0.4244354838709818
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5278999999999942,
+              "frames": 124,
+              "seconds_per_100_frames": 0.4257258064516082
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.065399999999994,
+              "frames": 124,
+              "seconds_per_100_frames": 1.665645161290318
+            },
+            {
+              "rate": 1,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.064899999999994,
+              "frames": 124,
+              "seconds_per_100_frames": 1.665241935483866
+            },
+            {
+              "rate": 4,
+              "crossing": false,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                45,
+                0,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.5261999999999826,
+              "frames": 124,
+              "seconds_per_100_frames": 0.42435483870966334
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.5144000000000233,
+              "frames": 151,
+              "seconds_per_100_frames": 1.6651655629139228
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.6382000000000116,
+              "frames": 151,
+              "seconds_per_100_frames": 0.42264900662252425
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.6418000000000175,
+              "frames": 152,
+              "seconds_per_100_frames": 0.4222368421052746
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.515700000000012,
+              "frames": 151,
+              "seconds_per_100_frames": 1.666026490066233
+            },
+            {
+              "rate": 1,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 2.5159000000000233,
+              "frames": 151,
+              "seconds_per_100_frames": 1.6661589403973665
+            },
+            {
+              "rate": 4,
+              "crossing": true,
+              "origin": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "turn": [
+                0,
+                46,
+                59,
+                22
+              ],
+              "end": [
+                0,
+                45,
+                2,
+                22
+              ],
+              "seconds": 0.6375,
+              "frames": 151,
+              "seconds_per_100_frames": 0.4221854304635761
+            }
+          ],
+          "median_wall_seconds": {
+            "route130": {
+              "1": 2.064899999999994,
+              "4": 0.5263000000000174
+            },
+            "route130-131": {
+              "1": 2.515700000000012,
+              "4": 0.6382000000000116
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
