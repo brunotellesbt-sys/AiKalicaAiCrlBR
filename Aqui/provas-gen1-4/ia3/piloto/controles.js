@@ -78,10 +78,10 @@ window.pilot = {
             throw Error('Movement ' + key + ' towards ' + target + ' ended at ' + observed);
         } finally { button(keys[key], 0); }
     },
-    async route({crossing, rate}) {
+    async route({crossing, rate, delay = 0}) {
         this.speed(1);
         manager().loadState(this.field);
-        await this.frames(35);
+        await this.frames(35 + delay);
         const origin = [0,45,2,22];
         if (this.position().join() !== origin.join()) throw Error('Starting tile changed');
         this.speed(rate);

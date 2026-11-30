@@ -119,24 +119,35 @@ def check_rock(views):
     historic='docs/design/neighbor-layout-camera-review/native-v7/Route130-Route131-after-entry-phase0.png'
     raw=subprocess.check_output(['git','show','HEAD:'+historic],cwd=ROOT)
     expected=Image.open(BytesIO(raw)).convert('RGB').crop((96,8,128,40))
-    def rock_pixels(img):
-        # The pale grey highlights on the boulder have lower chroma than the
-        # blue animated water. Test the geometry independent of wave phase.
-        pixels=set()
-        for y in range(32):
-            for x in range(32):
-                rgb=img.getpixel((x,y))
-                if min(rgb)>=90 and max(rgb)-min(rgb)<=52:
-                    pixels.add((x,y))
-        return pixels
-    ref=rock_pixels(expected)
-    if len(ref)<40:
-        raise ValueError('Historical boulder reference has too few foreground pixels')
-    shapes=[[rock_pixels(c) for c in phases] for phases in crops]
-    counts=[[len(x) for x in phases] for phases in shapes]
-    same=[[len(x^ref) for x in phases] for phases in shapes]
-    return {'reference':historic,'reference_mask_pixels':len(ref),'foreground_counts':counts,
-            'pixels_different_from_reference':same,'matches_all':all(k==0 for phases in same for k in phases)}
+    # Group the low-chroma colours in the historical rock. Compare the full
+    # pixel coordinates of each shade, allowing the in-game clock to recolour it.
+    from collections import Counter
+    shapes={}
+    for y in range(32):
+        for x in range(32):
+            rgb=expected.getpixel((x,y))
+            if max(rgb)-min(rgb)<=70:
+                shapes.setdefault(rgb,set()).add((x,y))
+    if sorted(map(len,shapes.values()))!=[26,31,33,37,38,40]:
+        raise ValueError('Reference boulder has changed')
+    differing=[]
+    for phases in crops:
+        results=[]
+        for img in phases:
+            total=0
+            colours=set()
+            for points in shapes.values():
+                colour=Counter(img.getpixel(p) for p in points).most_common(1)[0][0]
+                if colour in colours:
+                    total+=len(points)
+                colours.add(colour)
+                observed={(x,y) for y in range(32) for x in range(32) if img.getpixel((x,y))==colour}
+                total+=len(observed^points)
+            results.append(total)
+        differing.append(results)
+    return {'reference':historic,'reference_mask_pixels':sum(map(len,shapes.values())),
+            'stage_order':list(views),'pixels_different_from_reference':differing,
+            'matches_all':all(k==0 for phases in differing for k in phases)}
 
 
 def log_gallery(path):
@@ -175,24 +186,50 @@ def edition(browser, site, url, proof, name, reference):
         page.evaluate("pilot.field=manager().getState(); true")
         views={'antes':scene(page,path,'antes',[0,45,2,22])}
         runs=[]
+        interruptions=[]
         for crossing in (False,True):
             for rate in (1,4,4,1,1,4):
-                result=page.evaluate("args=>pilot.route(args)",{'rate':rate,'crossing':crossing})
+                for attempt in range(5):
+                    try:
+                        result=page.evaluate("args=>pilot.route(args)",{'rate':rate,'crossing':crossing,'delay':attempt*53})
+                        break
+                    except Exception as failure:
+                        if 'Movement ' not in str(failure):
+                            raise
+                        interrupts=len(interruptions)+1
+                        filename=f'interrupcao-{interrupts}.png'
+                        capture(page).save(path/filename)
+                        interruptions.append({'rate':rate,'crossing':crossing,'attempt':attempt+1,
+                                              'error':str(failure),'capture':filename})
+                        if attempt==4:
+                            raise
+
                 runs.append(result)
                 print(name, json.dumps(result), flush=True)
             if crossing:
-                page.evaluate("manager().loadState(pilot.field)")
-                page.evaluate("pilot.frames(35)")
-                page.evaluate("pilot.move('left',[0,46,59,22])")
-                page.evaluate("pilot.frames(45)")
-                views['rota131']=scene(page,path,'rota131',[0,46,59,22])
-                page.evaluate("pilot.move('right',[0,45,2,22])")
-                page.evaluate("pilot.frames(45)")
-                views['retorno130']=scene(page,path,'retorno130',[0,45,2,22])
+                for attempt in range(5):
+                    page.evaluate("manager().loadState(pilot.field)")
+                    page.evaluate("n=>pilot.frames(n)",35+attempt*71)
+                    try:
+                        page.evaluate("pilot.move('left',[0,46,59,22])")
+                        page.evaluate("pilot.frames(45)")
+                        views['rota131']=scene(page,path,'rota131',[0,46,59,22])
+                        page.evaluate("pilot.move('right',[0,45,2,22])")
+                        page.evaluate("pilot.frames(45)")
+                        views['retorno130']=scene(page,path,'retorno130',[0,45,2,22])
+                        break
+                    except Exception as failure:
+                        if 'Movement ' not in str(failure):
+                            raise
+                        filename=f'camera-interrupcao-{attempt+1}.png'
+                        capture(page).save(path/filename)
+                        interruptions.append({'stage':'camera','attempt':attempt+1,'error':str(failure),'capture':filename})
+                        if attempt==4:
+                            raise
         log_gallery(path)
         camera=check_rock(views)
         result={'edition':name,'rom_sha256':expected,'battery_sha256':sha(BATTERY.read_bytes()),
-                'fast_selected_by_controls':True,'rock_camera':camera,'runs':runs,'median_wall_seconds':{}}
+                'fast_selected_by_controls':True,'rock_camera':camera,'interruptions':interruptions,'runs':runs,'median_wall_seconds':{}}
         for crossing,label in [(False,'route130'),(True,'route130-131')]:
             times={rate:statistics.median(x['seconds'] for x in runs if x['rate']==rate and x['crossing']==crossing)
                    for rate in (1,4)}
