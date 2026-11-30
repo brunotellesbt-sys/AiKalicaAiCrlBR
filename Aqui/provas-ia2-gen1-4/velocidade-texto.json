@@ -1,0 +1,139 @@
+{
+  "mGBA": "0.10.5 headless native core",
+  "rate_order": [
+    [
+      1,
+      4,
+      0
+    ],
+    [
+      4,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      4
+    ]
+  ],
+  "rates": "1x and 4x target GBA VBlank cadence, 0 unthrottled",
+  "controls": [
+    [
+      "A",
+      1
+    ],
+    [
+      "-",
+      239
+    ],
+    [
+      "A",
+      1
+    ],
+    [
+      "-",
+      209
+    ],
+    [
+      "A",
+      1
+    ],
+    [
+      "-",
+      59
+    ],
+    [
+      "Left",
+      20
+    ],
+    [
+      "-",
+      10
+    ],
+    [
+      "Up",
+      20
+    ],
+    [
+      "-",
+      40
+    ]
+  ],
+  "crop": [
+    12,
+    122,
+    150,
+    150
+  ],
+  "profiles": [
+    {
+      "edition": "hard",
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "game_fps": 59.72750056960583,
+      "text_frames": {
+        "mid": 189,
+        "fast": 51
+      },
+      "text_crop_sha256": "5e619f1448cb82f6eff0abfb17cf6eccfc489fae85331cd0b483511cdf6da221",
+      "frames": 600,
+      "wall_seconds": {
+        "1": [
+          10.04573,
+          10.04571,
+          10.04572
+        ],
+        "4": [
+          2.51149,
+          2.5115,
+          2.51148
+        ],
+        "0": [
+          0.32416,
+          0.32103,
+          0.32493
+        ]
+      },
+      "median_seconds": {
+        "1": 10.04572,
+        "4": 2.51149,
+        "0": 0.32416
+      },
+      "end_pixels_sha256": "56b4d9f827e4f1e8ca213041866fc396ce45af17f6ee50dd8617c487e6fd9e05"
+    },
+    {
+      "edition": "normal",
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "game_fps": 59.72750056960583,
+      "text_frames": {
+        "mid": 189,
+        "fast": 51
+      },
+      "text_crop_sha256": "5e619f1448cb82f6eff0abfb17cf6eccfc489fae85331cd0b483511cdf6da221",
+      "frames": 600,
+      "wall_seconds": {
+        "1": [
+          10.04572,
+          10.04572,
+          10.04572
+        ],
+        "4": [
+          2.5115,
+          2.51156,
+          2.5115
+        ],
+        "0": [
+          0.31204,
+          0.32568,
+          0.33092
+        ]
+      },
+      "median_seconds": {
+        "1": 10.04572,
+        "4": 2.5115,
+        "0": 0.32568
+      },
+      "end_pixels_sha256": "56b4d9f827e4f1e8ca213041866fc396ce45af17f6ee50dd8617c487e6fd9e05"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "edition": "hard",
+    "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+    "state": "continued",
+    "frames": 600,
+    "inputs": [
+      [
+        "-",
+        110
+      ],
+      [
+        "Right",
+        58
+      ],
+      [
+        "-",
+        22
+      ],
+      [
+        "Up",
+        330
+      ],
+      [
+        "-",
+        80
+      ]
+    ],
+    "wall_seconds": {
+      "1": [
+        10.04579,
+        10.04574
+      ],
+      "4": [
+        2.51151,
+        2.51149
+      ]
+    },
+    "median_seconds": {
+      "1": 10.045765,
+      "4": 2.5115
+    },
+    "end_pixels_sha256": {
+      "1": [
+        "acc26db75d99ae7c5a324743e3edcd3a01dc73ff5e87243d7f3bb22554fd697c",
+        "fc94b21b911aa3e624def7af027b91b5f1839fda7d1e2943dde8e8b950b843ed"
+      ],
+      "4": [
+        "acc26db75d99ae7c5a324743e3edcd3a01dc73ff5e87243d7f3bb22554fd697c",
+        "acc26db75d99ae7c5a324743e3edcd3a01dc73ff5e87243d7f3bb22554fd697c"
+      ]
+    },
+    "end_red_channel_sha256": "9bfd67507a0ad7458de24a407ea7b177024eaf2f3177c91fe36cdf88430473fa"
+  },
+  {
+    "edition": "normal",
+    "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+    "state": "normal-littleroot-continue",
+    "frames": 600,
+    "inputs": [
+      [
+        "Right",
+        58
+      ],
+      [
+        "-",
+        22
+      ],
+      [
+        "Up",
+        320
+      ],
+      [
+        "-",
+        200
+      ]
+    ],
+    "wall_seconds": {
+      "1": [
+        10.04572,
+        10.04573
+      ],
+      "4": [
+        2.51149,
+        2.5115
+      ]
+    },
+    "median_seconds": {
+      "1": 10.045725000000001,
+      "4": 2.511495
+    },
+    "end_pixels_sha256": {
+      "1": [
+        "8b2fae9a59e97ddf57975d8365f9855638e50e741e8a43a1106f2b8ba95efd52",
+        "a0e9d8745c91150c1b28eb83f7ec96fe183650459ffc8612e9b8c97ce5ef25c5"
+      ],
+      "4": [
+        "a0e9d8745c91150c1b28eb83f7ec96fe183650459ffc8612e9b8c97ce5ef25c5",
+        "a0e9d8745c91150c1b28eb83f7ec96fe183650459ffc8612e9b8c97ce5ef25c5"
+      ]
+    },
+    "end_red_channel_sha256": "173222ad058c06255aac95b54612197094285f785b119c96b0b3a9c7b259a39b"
+  }
+]

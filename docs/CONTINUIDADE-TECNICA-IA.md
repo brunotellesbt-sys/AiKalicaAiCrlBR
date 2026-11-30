@@ -1,3 +1,9 @@
+## 30/11/2026 — IA 2 começou a campanha Gen 1–4
+
+O autor atribuiu esta conversa à IA 2 e pediu fast-forward, texto FAST e cheats se necessários, com escopo Gen 1–4 Normal e Hard. O primeiro lote na branch `work/ia2-gen1-4-hoenn`, sobre `4037467`, registrou o resgate de Birch nas duas edições e a vitória sobre May na Rota 103 da Hard com Mudkip nível 5. O primeiro duelo da Hard com May terminou em dois Tackles, com 10/20 PS após três acertos de Bullet Seed do Treecko nível 1. O Continue recuperou a posição, a equipe e o texto FAST. Os testes foram executados por controles em partidas novas. A medição do diálogo deu 10,05 s a 1× e 2,51 s a 4× em 600 quadros, tanto no diálogo quanto no percurso até a Rota 101, e o texto caiu de 189 para 51 quadros. [Diário, hashes, capturas e saves](../Aqui/IA2-DIARIO-GEN1-4.md)
+
+O próximo marco da Hard é a primeira insígnia. A comparação de Eren, Luffy e PWT com equipes de campanha das duas dificuldades continua na frente da IA 2. A integração da candidata fica com a IA 1.
+
 ## 30/11/2026 — Seis frentes para Gen 1–4 Normal e Hard
 
 Pedido do autor: “Da pra fazer todas ao mesmo tempo, né? Com minhas outras I.As? Tem certeza que uma não impactará na outra? Certifique-se disso e atualiza esse documento e os de roteiro na pasta aqui”. O [plano das seis IAs](../Aqui/PLANO-SEIS-IAS-GEN1-4.md) identifica a responsável por cada recurso e os testes conjuntos. A [fila de 1.615 mapas](../Aqui/mapas-seis-ias-gen1-4.tsv) reparte os 944 IDs marítimos e portuários e os 671 dos outros tipos. A partição cobre o inventário do commit `88334274`; a aplicabilidade Gen 1–4 será registrada na triagem.
