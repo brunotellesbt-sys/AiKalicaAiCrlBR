@@ -1,0 +1,33 @@
+name: Piloto marítimo da IA 3
+on:
+  push:
+    branches: [ia3/triagem-maritima-gen1-4]
+    paths:
+      - 'Aqui/provas-gen1-4/ia3/piloto/**'
+permissions:
+  contents: read
+jobs:
+  emulador:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /Aqui/provas-gen1-4/ia3/piloto/
+            /web/emulator/
+            /tools/unova/bps.py
+            /roms/Pokemon-Journey-Gen1-4-*.gba
+            /mods/hoenn/*/Pokemon-Journey-Gen1-4-*.bps
+            /mods/hoenn/pwt-arena-positions/validation.json
+            /docs/design/neighbor-layout-camera-review/native-v7/Route130-Route131-controller-save.sav
+      - run: python -m pip install playwright pillow
+      - run: python Aqui/provas-gen1-4/ia3/piloto/medir.py --chrome /usr/bin/google-chrome --output "$RUNNER_TEMP/piloto"
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ia3-gen1-4
+          path: ${{ runner.temp }}/piloto/provas
+          if-no-files-found: warn
