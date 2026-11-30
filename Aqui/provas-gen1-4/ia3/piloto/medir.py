@@ -93,6 +93,63 @@ def options(page, reference, path):
     raise RuntimeError('Could not verify the red FAST selection')
 
 
+def scene(page, path, stage, location):
+    # Hold still after the map banner clears. Three captures sample the moving water.
+    page.evaluate("pilot.frames(200)")
+    screenshots=[]
+    for phase in range(3):
+        if phase:
+            page.evaluate("pilot.frames(24)")
+        if page.evaluate("pilot.position()") != location:
+            raise ValueError('Unexpected position during camera check')
+        screen=capture(page)
+        filename=f'{stage}-{phase}.png'
+        screen.save(path/filename)
+        screenshots.append(screen)
+    return screenshots
+
+
+def check_rock(views):
+    # Historical native tile witnesses give the screen coordinates of the same
+    # 2x2 boulder on the Route 130 and Route 131 sides when the camera settles.
+    crops=[]
+    for label,images in views.items():
+        x=96 if label=='rota131' else 48
+        crops.append([im.crop((x,8,x+32,40)).convert('RGB') for im in images])
+    historic='docs/design/neighbor-layout-camera-review/native-v7/Route130-Route131-after-entry-phase0.png'
+    raw=subprocess.check_output(['git','show','HEAD:'+historic],cwd=ROOT)
+    expected=Image.open(BytesIO(raw)).convert('RGB').crop((96,8,128,40))
+    def rock_pixels(img):
+        # The pale grey highlights on the boulder have lower chroma than the
+        # blue animated water. Test the geometry independent of wave phase.
+        pixels=set()
+        for y in range(32):
+            for x in range(32):
+                rgb=img.getpixel((x,y))
+                if min(rgb)>=90 and max(rgb)-min(rgb)<=52:
+                    pixels.add((x,y))
+        return pixels
+    ref=rock_pixels(expected)
+    if len(ref)<40:
+        raise ValueError('Historical boulder reference has too few foreground pixels')
+    shapes=[[rock_pixels(c) for c in phases] for phases in crops]
+    counts=[[len(x) for x in phases] for phases in shapes]
+    same=[[len(x^ref) for x in phases] for phases in shapes]
+    return {'reference':historic,'reference_mask_pixels':len(ref),'foreground_counts':counts,
+            'pixels_different_from_reference':same,'matches_all':all(k==0 for phases in same for k in phases)}
+
+
+def log_gallery(path):
+    names=['texto-fast.png','antes-0.png','rota131-0.png','retorno130-0.png']
+    sheet=Image.new('RGB',(480,320))
+    for i,filename in enumerate(names):
+        with Image.open(path/filename) as im:
+            sheet.paste(im,((i%2)*240,(i//2)*160))
+    sheet.save(path/'galeria.png')
+    data=(path/'galeria.png').read_bytes()
+    print('PILOT_GALLERY',path.name,base64.b64encode(data).decode(),flush=True)
+
+
 def edition(browser, site, url, proof, name, reference):
     stem = 'Pokemon-Journey-Gen1-4-' + name
     rom = (ROOT/'roms'/(stem+'.gba')).read_bytes()
@@ -116,7 +173,7 @@ def edition(browser, site, url, proof, name, reference):
         print(name, 'Continue', start, flush=True)
         options(page,reference,path)
         page.evaluate("pilot.field=manager().getState(); true")
-        capture(page).save(path/'antes.png')
+        views={'antes':scene(page,path,'antes',[0,45,2,22])}
         runs=[]
         for crossing in (False,True):
             for rate in (1,4,4,1,1,4):
@@ -128,18 +185,22 @@ def edition(browser, site, url, proof, name, reference):
                 page.evaluate("pilot.frames(35)")
                 page.evaluate("pilot.move('left',[0,46,59,22])")
                 page.evaluate("pilot.frames(45)")
-                capture(page).save(path/'rota131.png')
+                views['rota131']=scene(page,path,'rota131',[0,46,59,22])
                 page.evaluate("pilot.move('right',[0,45,2,22])")
                 page.evaluate("pilot.frames(45)")
-                capture(page).save(path/'retorno130.png')
+                views['retorno130']=scene(page,path,'retorno130',[0,45,2,22])
+        log_gallery(path)
+        camera=check_rock(views)
         result={'edition':name,'rom_sha256':expected,'battery_sha256':sha(BATTERY.read_bytes()),
-                'fast_selected_by_controls':True,'runs':runs,'median_wall_seconds':{}}
+                'fast_selected_by_controls':True,'rock_camera':camera,'runs':runs,'median_wall_seconds':{}}
         for crossing,label in [(False,'route130'),(True,'route130-131')]:
             times={rate:statistics.median(x['seconds'] for x in runs if x['rate']==rate and x['crossing']==crossing)
                    for rate in (1,4)}
             result['median_wall_seconds'][label]=times
         print('PILOT_RESULT',json.dumps(result),flush=True)
         (path/'resultado.json').write_text(json.dumps(result,indent=2)+'\n')
+        if not camera['matches_all']:
+            raise ValueError('Boulder highlights differ between the camera and historical reference')
     except Exception:
         try:
             diagnostic=capture(page)
