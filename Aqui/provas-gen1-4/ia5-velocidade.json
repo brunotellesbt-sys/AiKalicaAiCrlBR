@@ -1,0 +1,142 @@
+{
+  "base": "88334274cf5000518f2810e9e354386d29af96ae",
+  "engine": "libmgba 0.10.5, headless, CPU and video; no frontend audio/display synchronization",
+  "game_fps": 59.72750056960583,
+  "rates_key": "1/4 = target clock multiplier; 0 = unthrottled",
+  "units": "wall seconds",
+  "editions": [
+    {
+      "edition": "Normal",
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "battery_sha256": "ae9b6eb09190e229c48d2be29e61f07158990862f1d5d3b3e18857025dab0edb",
+      "rates": {
+        "1": [
+          10.0458,
+          10.0458,
+          10.0457
+        ],
+        "4": [
+          2.5125,
+          2.5115,
+          2.5115
+        ],
+        "0": [
+          0.2898,
+          0.2905,
+          0.3522
+        ]
+      },
+      "text_frames": {
+        "mid": 229,
+        "fast": 61
+      },
+      "dialogue_crop_sha256": "b06f94fe6e1ce75dcd11ea10133e7671ec0c2367821ecddd76930d26b5ba227a",
+      "end_sha256": "1451c9f3828c47dcb10d3aae763075cc660a515d3fa1704714e04b37058d8f69",
+      "frames": 600
+    },
+    {
+      "edition": "Hard",
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "battery_sha256": "fac6b1f15dc285bec511201d26f5db01bbd5576793cd27b1f32f87939f9a2e8e",
+      "rates": {
+        "1": [
+          10.0458,
+          10.0458,
+          10.0457
+        ],
+        "4": [
+          2.5116,
+          2.5115,
+          2.5115
+        ],
+        "0": [
+          0.2851,
+          0.2902,
+          0.2948
+        ]
+      },
+      "text_frames": {
+        "mid": 229,
+        "fast": 61
+      },
+      "dialogue_crop_sha256": "b06f94fe6e1ce75dcd11ea10133e7671ec0c2367821ecddd76930d26b5ba227a",
+      "end_sha256": "1451c9f3828c47dcb10d3aae763075cc660a515d3fa1704714e04b37058d8f69",
+      "frames": 600
+    }
+  ],
+  "source_batteries": "mods/hoenn/pwt-arena-positions/Pokemon-Journey-Gen1-4-{Normal,Hard}/titan-resaved.sav",
+  "inputs_frames": [
+    [
+      "A",
+      2
+    ],
+    [
+      "release",
+      160
+    ],
+    [
+      "B",
+      2
+    ],
+    [
+      "release",
+      38
+    ],
+    [
+      "down",
+      36
+    ],
+    [
+      "release",
+      30
+    ],
+    [
+      "right",
+      36
+    ],
+    [
+      "release",
+      30
+    ],
+    [
+      "left",
+      36
+    ],
+    [
+      "release",
+      30
+    ],
+    [
+      "up",
+      36
+    ],
+    [
+      "release",
+      164
+    ]
+  ],
+  "trials_order": [
+    [
+      1,
+      4,
+      0
+    ],
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      4,
+      1,
+      0
+    ]
+  ],
+  "text_crop_xyxy": [
+    12,
+    122,
+    206,
+    152
+  ],
+  "text_test": "From a field checkpoint facing Regirock, press A for two frames and release; first frame at which all text pixels match the final page and stay equal through frame 360. MID and FAST selected in the field Options menu."
+}
