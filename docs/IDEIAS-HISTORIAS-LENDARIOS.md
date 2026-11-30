@@ -1,5 +1,7 @@
 # Propostas de histórias com lendários
 
+Para o projeto Gen 1–4 Normal e Hard, o [roteiro de 30/11 em Aqui](../Aqui/roteiros-gen1-4/README.md) acrescenta Ho-Oh e os cães, Heatran, o trio dos lagos e Arceus. Inclui os três rivais condicionais e a entrega dos itens originais após as histórias. O pequeno epílogo de Deoxys em Mossdeep é próprio da Gen 1–4. O roteiro da Aether permanece exclusivo da Gen 1–9. Os capítulos novos estão em revisão pelo autor.
+
 Registro de 19/11/2026. O resgate de Sootopolis com Lugia e as três aves, o capítulo de Eren e a nova ordem da Galactic estão implementados na camada Titan Story. [Patches e reprodução](../mods/hoenn/titan-story/README.md)
 
 As histórias 1, 2 e 3 foram selecionadas pelo autor. A história 4 incorpora a ligação solicitada com as distorções de espaço-tempo do episódio Galactic. A história 5 é uma proposta exclusiva das edições Gen 1–9, com Palkia e Deoxys como protagonistas e participação de Ultra Beasts, Ultra Wormholes, Necrozma, Hoopa e Zygarde. As histórias 6 e 7 aprofundam as orientações posteriores: Regis ligados a Eren, às três muralhas e ao Titã Fundador; extensões Gen 1–9 de Reiner/Marley e Zeke; e Palkia/Celebi diante de distorções temporais e Pokémon Paradoxo. As correspondências solicitadas estão registradas; cenas, falas e soluções abaixo são propostas para detalhamento futuro.
@@ -596,7 +598,7 @@ O pesquisador usa a aproximação de Mew para preparar uma armadilha. No momento
 
 A escolha pelo resgate desenvolve uma relação construída por ações. Giovanni presencia a decisão e entende que reparar seu passado exige reconhecer a autonomia de quem foi tratado como experimento.
 
-O encontro opcional de cada Pokémon continua respeitando sua própria câmara, os requisitos existentes e as capturas anteriores.
+Para Gen 1–4, o novo [roteiro dos eventos originais](../Aqui/roteiros-gen1-4/eventos-originais.md) libera Faraway Island e Cerulean Cave após esse arco. Os encontros nas câmaras e nos locais originais reconhecem a mesma captura de cada espécie.
 
 ## 9. Cosmog, Solgaleo e Lunala — O direito de voltar
 

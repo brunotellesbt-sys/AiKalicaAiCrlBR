@@ -1,3 +1,9 @@
+## 30/11/2026 — Seis frentes para Gen 1–4 Normal e Hard
+
+Pedido do autor: “Da pra fazer todas ao mesmo tempo, né? Com minhas outras I.As? Tem certeza que uma não impactará na outra? Certifique-se disso e atualiza esse documento e os de roteiro na pasta aqui”. O [plano das seis IAs](../Aqui/PLANO-SEIS-IAS-GEN1-4.md) identifica a responsável por cada recurso e os testes conjuntos. A [fila de 1.615 mapas](../Aqui/mapas-seis-ias-gen1-4.tsv) reparte os 944 IDs marítimos e portuários e os 671 dos outros tipos. A partição cobre o inventário do commit `88334274`; a aplicabilidade Gen 1–4 será registrada na triagem.
+
+Os [roteiros em revisão](../Aqui/roteiros-gen1-4/README.md) definem os quatro protagonistas, três rivais distintos, quatro arcos, eventos originais após os capítulos e a origem de Phione por ovo. Esta conversa assume a IA 5. O [ensaio de velocidade](../Aqui/IA5-VELOCIDADE-E-TEXTO.md) usa as ROMs atuais e cópias de saves da Titan Cave. O lote documenta o planejamento, o roteiro e a medição, sem alterar a ROM. Próximo passo de execução: copiar a mesma base em ambientes independentes e iniciar as seis atividades da primeira semana. A publicação do Pages, a validação de duas campanhas e a revisão do autor permanecem pendentes.
+
 26/11/2026 — Oito batalhas antes do navio
 
 O autor confirmou quatro encontros de Eren e quatro de Luffy. Eren usa os marcos de 1, 5, 13 e 20 insígnias totais. Luffy usa 2, 7, 11 e 15. O histórico do PR #124 em ddce22dc descreve a versão anterior de doze encontros. A revisão dos mapas e das histórias completas continua por etapas. Consulte docs/design/revisao-integral-2026-11-26.md para os pré-requisitos, as verificações e a ordem da auditoria.
