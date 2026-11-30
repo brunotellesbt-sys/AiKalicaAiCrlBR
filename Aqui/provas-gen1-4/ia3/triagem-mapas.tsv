@@ -1,0 +1,945 @@
+map_id	categoria	efeito	layout	triagem	conexoes	warps	amostra_HJK_Normal	amostra_HJK_Hard
+MAP_ABANDONED_SHIP_UNDERWATER1	underwater	indireto	LAYOUT_ABANDONED_SHIP_UNDERWATER1	ligacao_ou_warp	0	2		
+MAP_ABANDONED_SHIP_UNDERWATER2	underwater	indireto	LAYOUT_ABANDONED_SHIP_UNDERWATER2	ligacao_ou_warp	0	1		
+MAP_BIRTH_ISLAND_HARBOR	port	indireto	LAYOUT_ISLAND_HARBOR	ligacao_ou_warp	0	1		
+MAP_BIRTH_ISLAND_HARBOR_FRLG	port	direto	LAYOUT_ISLAND_HARBOR_FRLG	ligacao_ou_warp	1	1		
+MAP_FIVE_ISLAND_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_FIVE_PORT	malha_antiga	0	0		
+MAP_FOUR_ISLAND_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_FOUR_PORT	malha_antiga	0	0		
+MAP_JOURNEYALVORADAAPPROACH	marine_route	direto	LAYOUT_JOURNEYALVORADAAPPROACH	malha_antiga	0	0		
+MAP_JOURNEYARTISANAPPROACH	marine_route	direto	LAYOUT_JOURNEYARTISANAPPROACH	malha_antiga	0	0		
+MAP_JOURNEYATLASCAVE00	marine_route	direto	LAYOUT_JOURNEYATLASCAVE00	amostra_aquatica_duas_edicoes	1	1	3,2,1,6	3,2,1,6
+MAP_JOURNEYATLASCAVE01	marine_route	direto	LAYOUT_JOURNEYATLASCAVE01	amostra_aquatica_duas_edicoes	1	1	3,2,7,0	3,2,7,0
+MAP_JOURNEYATLASCAVE02	marine_route	direto	LAYOUT_JOURNEYATLASCAVE02	amostra_aquatica_duas_edicoes	1	1	3,2,7,0	3,2,7,0
+MAP_JOURNEYATLASCAVE03	marine_route	direto	LAYOUT_JOURNEYATLASCAVE03	amostra_aquatica_duas_edicoes	1	1	3,2,7,0	3,2,7,0
+MAP_JOURNEYATLASCAVE04	marine_route	direto	LAYOUT_JOURNEYATLASCAVE04	amostra_aquatica_duas_edicoes	2	1	3,2,1,6	3,2,1,6
+MAP_JOURNEYATLASCAVE05	marine_route	direto	LAYOUT_JOURNEYATLASCAVE05	amostra_aquatica_duas_edicoes	1	1	3,2,1,6	3,2,1,6
+MAP_JOURNEYATLASCAVE06	marine_route	direto	LAYOUT_JOURNEYATLASCAVE06	amostra_aquatica_duas_edicoes	1	1	3,2,7,0	3,2,7,0
+MAP_JOURNEYATLASCAVE07	marine_route	direto	LAYOUT_JOURNEYATLASCAVE07	amostra_aquatica_duas_edicoes	1	1	3,2,7,0	3,2,7,0
+MAP_JOURNEYATLASCAVE08	marine_route	direto	LAYOUT_JOURNEYATLASCAVE08	amostra_aquatica_duas_edicoes	4	1	3,2,1,7	3,2,1,7
+MAP_JOURNEYATLASCAVE09	marine_route	direto	LAYOUT_JOURNEYATLASCAVE09	amostra_aquatica_duas_edicoes	5	1	3,2,3,0	3,2,3,0
+MAP_JOURNEYATLASCAVE10	marine_route	direto	LAYOUT_JOURNEYATLASCAVE10	amostra_aquatica_duas_edicoes	2	1	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCAVE11	marine_route	direto	LAYOUT_JOURNEYATLASCAVE11	amostra_aquatica_duas_edicoes	5	1	3,2,1,9	3,2,1,9
+MAP_JOURNEYATLASCAVE12	marine_route	direto	LAYOUT_JOURNEYATLASCAVE12	amostra_aquatica_duas_edicoes	3	1	3,2,1,2	3,2,1,2
+MAP_JOURNEYATLASCAVE13	marine_route	direto	LAYOUT_JOURNEYATLASCAVE13	amostra_aquatica_duas_edicoes	4	1	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASCAVE14	marine_route	direto	LAYOUT_JOURNEYATLASCAVE14	ligacao_ou_warp	2	1		
+MAP_JOURNEYATLASCAVE15	marine_route	direto	LAYOUT_JOURNEYATLASCAVE15	amostra_aquatica_duas_edicoes	1	1	3,2,1,7	3,2,1,7
+MAP_JOURNEYATLASCAVE16	marine_route	direto	LAYOUT_JOURNEYATLASCAVE16	amostra_aquatica_duas_edicoes	3	1	3,2,5,0	3,2,5,0
+MAP_JOURNEYATLASCAVE17	marine_route	direto	LAYOUT_JOURNEYATLASCAVE17	amostra_aquatica_duas_edicoes	1	1	3,2,1,7	3,2,1,7
+MAP_JOURNEYATLASCOAST00	marine_route	direto	LAYOUT_JOURNEYATLASCOAST00	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST01	marine_route	direto	LAYOUT_JOURNEYATLASCOAST01	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASCOAST02	marine_route	direto	LAYOUT_JOURNEYATLASCOAST02	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASCOAST03	marine_route	direto	LAYOUT_JOURNEYATLASCOAST03	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASCOAST04	marine_route	direto	LAYOUT_JOURNEYATLASCOAST04	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASCOAST05	marine_route	direto	LAYOUT_JOURNEYATLASCOAST05	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST06	marine_route	direto	LAYOUT_JOURNEYATLASCOAST06	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST07	marine_route	direto	LAYOUT_JOURNEYATLASCOAST07	amostra_aquatica_duas_edicoes	2	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASCOAST08	marine_route	direto	LAYOUT_JOURNEYATLASCOAST08	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASCOAST09	marine_route	direto	LAYOUT_JOURNEYATLASCOAST09	amostra_aquatica_duas_edicoes	4	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASCOAST10	marine_route	direto	LAYOUT_JOURNEYATLASCOAST10	ligacao_ou_warp	6	0		
+MAP_JOURNEYATLASCOAST11	marine_route	direto	LAYOUT_JOURNEYATLASCOAST11	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASCOAST12	marine_route	direto	LAYOUT_JOURNEYATLASCOAST12	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST13	marine_route	direto	LAYOUT_JOURNEYATLASCOAST13	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASCOAST14	marine_route	direto	LAYOUT_JOURNEYATLASCOAST14	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST15	marine_route	direto	LAYOUT_JOURNEYATLASCOAST15	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST16	marine_route	direto	LAYOUT_JOURNEYATLASCOAST16	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASCOAST17	marine_route	direto	LAYOUT_JOURNEYATLASCOAST17	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST18	marine_route	direto	LAYOUT_JOURNEYATLASCOAST18	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASCOAST19	marine_route	direto	LAYOUT_JOURNEYATLASCOAST19	amostra_aquatica_duas_edicoes	6	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASCOAST20	marine_route	direto	LAYOUT_JOURNEYATLASCOAST20	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASCOAST21	marine_route	direto	LAYOUT_JOURNEYATLASCOAST21	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASCOAST22	marine_route	direto	LAYOUT_JOURNEYATLASCOAST22	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST23	marine_route	direto	LAYOUT_JOURNEYATLASCOAST23	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASCOAST24	marine_route	direto	LAYOUT_JOURNEYATLASCOAST24	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASCOAST25	marine_route	direto	LAYOUT_JOURNEYATLASCOAST25	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASCOAST26	marine_route	direto	LAYOUT_JOURNEYATLASCOAST26	amostra_aquatica_duas_edicoes	4	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASCOAST27	marine_route	direto	LAYOUT_JOURNEYATLASCOAST27	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST28	marine_route	direto	LAYOUT_JOURNEYATLASCOAST28	amostra_aquatica_duas_edicoes	4	0	3,2,3,0	3,2,3,0
+MAP_JOURNEYATLASCOAST29	marine_route	direto	LAYOUT_JOURNEYATLASCOAST29	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST30	marine_route	direto	LAYOUT_JOURNEYATLASCOAST30	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST31	marine_route	direto	LAYOUT_JOURNEYATLASCOAST31	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST32	marine_route	direto	LAYOUT_JOURNEYATLASCOAST32	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASCOAST33	marine_route	direto	LAYOUT_JOURNEYATLASCOAST33	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASDIVEABISMO	marine_route	direto	LAYOUT_JOURNEYATLASDIVEABISMO	amostra_aquatica_duas_edicoes	3	0	3,2,10,9	3,2,10,9
+MAP_JOURNEYATLASDIVEDIMENSOES	marine_route	direto	LAYOUT_JOURNEYATLASDIVEDIMENSOES	amostra_aquatica_duas_edicoes	1	0	3,2,10,9	3,2,10,9
+MAP_JOURNEYATLASDIVEMARES	marine_route	direto	LAYOUT_JOURNEYATLASDIVEMARES	amostra_aquatica_duas_edicoes	1	0	3,2,10,9	3,2,10,9
+MAP_JOURNEYATLASDIVEORIGENS	marine_route	direto	LAYOUT_JOURNEYATLASDIVEORIGENS	amostra_aquatica_duas_edicoes	4	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASDIVEPROFUNDEZAS	marine_route	direto	LAYOUT_JOURNEYATLASDIVEPROFUNDEZAS	amostra_aquatica_duas_edicoes	1	0	3,2,10,9	3,2,10,9
+MAP_JOURNEYATLASSCENE000	marine_route	direto	LAYOUT_JOURNEYATLASSCENE000	amostra_aquatica_duas_edicoes	2	0	3,2,10,8	3,2,10,8
+MAP_JOURNEYATLASSCENE001	marine_route	direto	LAYOUT_JOURNEYATLASSCENE001	amostra_aquatica_duas_edicoes	2	0	3,2,1,3	3,2,1,3
+MAP_JOURNEYATLASSCENE002	marine_route	direto	LAYOUT_JOURNEYATLASSCENE002	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSCENE003	marine_route	direto	LAYOUT_JOURNEYATLASSCENE003	amostra_aquatica_duas_edicoes	2	0	3,2,9,8	3,2,9,8
+MAP_JOURNEYATLASSCENE004	marine_route	direto	LAYOUT_JOURNEYATLASSCENE004	amostra_aquatica_duas_edicoes	2	0	3,2,1,3	3,2,1,3
+MAP_JOURNEYATLASSCENE005	marine_route	direto	LAYOUT_JOURNEYATLASSCENE005	amostra_aquatica_duas_edicoes	3	0	3,2,24,8	3,2,24,8
+MAP_JOURNEYATLASSCENE006	marine_route	direto	LAYOUT_JOURNEYATLASSCENE006	amostra_aquatica_duas_edicoes	2	0	3,2,4,0	3,2,4,0
+MAP_JOURNEYATLASSCENE007	marine_route	direto	LAYOUT_JOURNEYATLASSCENE007	amostra_aquatica_duas_edicoes	3	0	3,2,24,0	3,2,24,0
+MAP_JOURNEYATLASSCENE008	marine_route	direto	LAYOUT_JOURNEYATLASSCENE008	amostra_aquatica_duas_edicoes	4	0	0,2,26,9	0,2,26,9
+MAP_JOURNEYATLASSCENE009	marine_route	direto	LAYOUT_JOURNEYATLASSCENE009	amostra_aquatica_duas_edicoes	4	0	3,2,4,0	3,2,4,0
+MAP_JOURNEYATLASSCENE010	marine_route	direto	LAYOUT_JOURNEYATLASSCENE010	amostra_aquatica_duas_edicoes	4	0	0,2,20,9	0,2,20,9
+MAP_JOURNEYATLASSCENE011	marine_route	direto	LAYOUT_JOURNEYATLASSCENE011	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSCENE012	marine_route	direto	LAYOUT_JOURNEYATLASSCENE012	amostra_aquatica_duas_edicoes	2	0	0,2,15,17	0,2,15,17
+MAP_JOURNEYATLASSCENE013	marine_route	direto	LAYOUT_JOURNEYATLASSCENE013	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSCENE014	marine_route	direto	LAYOUT_JOURNEYATLASSCENE014	amostra_aquatica_duas_edicoes	2	0	0,2,13,10	0,2,13,10
+MAP_JOURNEYATLASSCENE015	marine_route	direto	LAYOUT_JOURNEYATLASSCENE015	amostra_aquatica_duas_edicoes	4	0	3,2,23,8	3,2,23,8
+MAP_JOURNEYATLASSCENE016	marine_route	direto	LAYOUT_JOURNEYATLASSCENE016	amostra_aquatica_duas_edicoes	6	0	3,2,70,0	3,2,70,0
+MAP_JOURNEYATLASSCENE017	marine_route	direto	LAYOUT_JOURNEYATLASSCENE017	amostra_aquatica_duas_edicoes	5	0	3,2,4,0	3,2,4,0
+MAP_JOURNEYATLASSCENE018	marine_route	direto	LAYOUT_JOURNEYATLASSCENE018	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSCENE019	marine_route	direto	LAYOUT_JOURNEYATLASSCENE019	amostra_aquatica_duas_edicoes	2	0	3,2,25,8	3,2,25,8
+MAP_JOURNEYATLASSCENE020	marine_route	direto	LAYOUT_JOURNEYATLASSCENE020	amostra_aquatica_duas_edicoes	4	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSCENE021	marine_route	direto	LAYOUT_JOURNEYATLASSCENE021	amostra_aquatica_duas_edicoes	5	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSCENE022	marine_route	direto	LAYOUT_JOURNEYATLASSCENE022	amostra_aquatica_duas_edicoes	4	0	3,2,1,3	3,2,1,3
+MAP_JOURNEYATLASSCENE023	marine_route	direto	LAYOUT_JOURNEYATLASSCENE023	amostra_aquatica_duas_edicoes	6	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSCENE024	marine_route	direto	LAYOUT_JOURNEYATLASSCENE024	amostra_aquatica_duas_edicoes	5	0	3,2,4,0	3,2,4,0
+MAP_JOURNEYATLASSCENE025	marine_route	direto	LAYOUT_JOURNEYATLASSCENE025	amostra_aquatica_duas_edicoes	3	0	3,2,9,0	3,2,9,0
+MAP_JOURNEYATLASSCENE026	marine_route	direto	LAYOUT_JOURNEYATLASSCENE026	amostra_aquatica_duas_edicoes	2	0	3,2,15,0	3,2,15,0
+MAP_JOURNEYATLASSCENE027	marine_route	direto	LAYOUT_JOURNEYATLASSCENE027	amostra_aquatica_duas_edicoes	4	0	3,2,23,0	3,2,23,0
+MAP_JOURNEYATLASSCENE028	marine_route	direto	LAYOUT_JOURNEYATLASSCENE028	amostra_aquatica_duas_edicoes	5	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSCENE029	marine_route	direto	LAYOUT_JOURNEYATLASSCENE029	amostra_aquatica_duas_edicoes	2	0	3,2,12,8	3,2,12,8
+MAP_JOURNEYATLASSCENE030	marine_route	direto	LAYOUT_JOURNEYATLASSCENE030	amostra_aquatica_duas_edicoes	2	0	3,2,15,8	3,2,15,8
+MAP_JOURNEYATLASSCENE031	marine_route	direto	LAYOUT_JOURNEYATLASSCENE031	amostra_aquatica_duas_edicoes	2	0	3,2,13,8	3,2,13,8
+MAP_JOURNEYATLASSCENE032	marine_route	direto	LAYOUT_JOURNEYATLASSCENE032	amostra_aquatica_duas_edicoes	3	0	3,2,12,0	3,2,12,0
+MAP_JOURNEYATLASSCENE033	marine_route	direto	LAYOUT_JOURNEYATLASSCENE033	amostra_aquatica_duas_edicoes	3	0	3,2,15,8	3,2,15,8
+MAP_JOURNEYATLASSCENE034	marine_route	direto	LAYOUT_JOURNEYATLASSCENE034	amostra_aquatica_duas_edicoes	2	0	3,2,17,8	3,2,17,8
+MAP_JOURNEYATLASSCENE035	marine_route	direto	LAYOUT_JOURNEYATLASSCENE035	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSCENE036	marine_route	direto	LAYOUT_JOURNEYATLASSCENE036	amostra_aquatica_duas_edicoes	2	0	3,2,4,0	3,2,4,0
+MAP_JOURNEYATLASSCENE037	marine_route	direto	LAYOUT_JOURNEYATLASSCENE037	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSCENE038	marine_route	direto	LAYOUT_JOURNEYATLASSCENE038	amostra_aquatica_duas_edicoes	7	0	0,2,12,22	0,2,12,22
+MAP_JOURNEYATLASSCENE039	marine_route	direto	LAYOUT_JOURNEYATLASSCENE039	amostra_aquatica_duas_edicoes	4	0	0,2,10,10	0,2,10,10
+MAP_JOURNEYATLASSCENE040	marine_route	direto	LAYOUT_JOURNEYATLASSCENE040	amostra_aquatica_duas_edicoes	3	0	0,2,22,11	0,2,22,11
+MAP_JOURNEYATLASSCENE041	marine_route	direto	LAYOUT_JOURNEYATLASSCENE041	amostra_aquatica_duas_edicoes	3	0	3,2,4,0	3,2,4,0
+MAP_JOURNEYATLASSCENE042	marine_route	direto	LAYOUT_JOURNEYATLASSCENE042	amostra_aquatica_duas_edicoes	2	0	3,2,12,0	3,2,12,0
+MAP_JOURNEYATLASSCENE043	marine_route	direto	LAYOUT_JOURNEYATLASSCENE043	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSCENE044	marine_route	direto	LAYOUT_JOURNEYATLASSCENE044	amostra_aquatica_duas_edicoes	3	0	3,2,11,0	3,2,11,0
+MAP_JOURNEYATLASSCENE045	marine_route	direto	LAYOUT_JOURNEYATLASSCENE045	ligacao_ou_warp	7	0		
+MAP_JOURNEYATLASSCENE046	marine_route	direto	LAYOUT_JOURNEYATLASSCENE046	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSCENE047	marine_route	direto	LAYOUT_JOURNEYATLASSCENE047	amostra_aquatica_duas_edicoes	4	0	3,2,0,1	3,2,0,1
+MAP_JOURNEYATLASSCENE048	marine_route	direto	LAYOUT_JOURNEYATLASSCENE048	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSCENE049	marine_route	direto	LAYOUT_JOURNEYATLASSCENE049	amostra_aquatica_duas_edicoes	2	0	3,2,4,0	3,2,4,0
+MAP_JOURNEYATLASSCENE050	marine_route	direto	LAYOUT_JOURNEYATLASSCENE050	amostra_aquatica_duas_edicoes	2	0	3,2,4,0	3,2,4,0
+MAP_JOURNEYATLASSCENE051	marine_route	direto	LAYOUT_JOURNEYATLASSCENE051	ligacao_ou_warp	9	0		
+MAP_JOURNEYATLASSCENE052	marine_route	direto	LAYOUT_JOURNEYATLASSCENE052	amostra_aquatica_duas_edicoes	2	0	3,2,20,8	3,2,20,8
+MAP_JOURNEYATLASSCENE053	marine_route	direto	LAYOUT_JOURNEYATLASSCENE053	amostra_aquatica_duas_edicoes	3	0	3,2,14,0	3,2,14,0
+MAP_JOURNEYATLASSCENE054	marine_route	direto	LAYOUT_JOURNEYATLASSCENE054	amostra_aquatica_duas_edicoes	2	0	3,2,9,8	3,2,9,8
+MAP_JOURNEYATLASSCENE055	marine_route	direto	LAYOUT_JOURNEYATLASSCENE055	amostra_aquatica_duas_edicoes	3	0	3,2,15,0	3,2,15,0
+MAP_JOURNEYATLASSCENE056	marine_route	direto	LAYOUT_JOURNEYATLASSCENE056	ligacao_ou_warp	6	0		
+MAP_JOURNEYATLASSCENE057	marine_route	direto	LAYOUT_JOURNEYATLASSCENE057	amostra_aquatica_duas_edicoes	2	0	3,2,15,8	3,2,15,8
+MAP_JOURNEYATLASSCENE058	marine_route	direto	LAYOUT_JOURNEYATLASSCENE058	amostra_aquatica_duas_edicoes	4	0	3,2,26,0	3,2,26,0
+MAP_JOURNEYATLASSCENE059	marine_route	direto	LAYOUT_JOURNEYATLASSCENE059	amostra_aquatica_duas_edicoes	2	0	3,2,14,8	3,2,14,8
+MAP_JOURNEYATLASSCENE060	marine_route	direto	LAYOUT_JOURNEYATLASSCENE060	amostra_aquatica_duas_edicoes	2	0	3,2,13,8	3,2,13,8
+MAP_JOURNEYATLASSCENE061	marine_route	direto	LAYOUT_JOURNEYATLASSCENE061	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSCENE062	marine_route	direto	LAYOUT_JOURNEYATLASSCENE062	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSCENE063	marine_route	direto	LAYOUT_JOURNEYATLASSCENE063	ligacao_ou_warp	10	0		
+MAP_JOURNEYATLASSCENE064	marine_route	direto	LAYOUT_JOURNEYATLASSCENE064	amostra_aquatica_duas_edicoes	6	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSCENE065	marine_route	direto	LAYOUT_JOURNEYATLASSCENE065	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSCENE066	marine_route	direto	LAYOUT_JOURNEYATLASSCENE066	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSCENE067	marine_route	direto	LAYOUT_JOURNEYATLASSCENE067	amostra_aquatica_duas_edicoes	4	0	3,2,18,0	3,2,18,0
+MAP_JOURNEYATLASSCENE068	marine_route	direto	LAYOUT_JOURNEYATLASSCENE068	amostra_aquatica_duas_edicoes	4	0	3,2,36,0	3,2,36,0
+MAP_JOURNEYATLASSCENE069	marine_route	direto	LAYOUT_JOURNEYATLASSCENE069	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSCENE070	marine_route	direto	LAYOUT_JOURNEYATLASSCENE070	amostra_aquatica_duas_edicoes	2	0	3,2,5,0	3,2,5,0
+MAP_JOURNEYATLASSCENE071	marine_route	direto	LAYOUT_JOURNEYATLASSCENE071	amostra_aquatica_duas_edicoes	6	0	0,2,20,12	0,2,20,12
+MAP_JOURNEYATLASSCENE072	marine_route	direto	LAYOUT_JOURNEYATLASSCENE072	amostra_aquatica_duas_edicoes	4	0	0,2,23,9	0,2,23,9
+MAP_JOURNEYATLASSCENE073	marine_route	direto	LAYOUT_JOURNEYATLASSCENE073	amostra_aquatica_duas_edicoes	3	0	3,2,9,8	3,2,9,8
+MAP_JOURNEYATLASSCENE074	marine_route	direto	LAYOUT_JOURNEYATLASSCENE074	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSCENE075	marine_route	direto	LAYOUT_JOURNEYATLASSCENE075	amostra_aquatica_duas_edicoes	3	0	3,2,4,0	3,2,4,0
+MAP_JOURNEYATLASSCENE076	marine_route	direto	LAYOUT_JOURNEYATLASSCENE076	ligacao_ou_warp	6	0		
+MAP_JOURNEYATLASSCENE077	marine_route	direto	LAYOUT_JOURNEYATLASSCENE077	ligacao_ou_warp	6	0		
+MAP_JOURNEYATLASSCENE078	marine_route	direto	LAYOUT_JOURNEYATLASSCENE078	amostra_aquatica_duas_edicoes	5	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSCENE079	marine_route	direto	LAYOUT_JOURNEYATLASSCENE079	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSCENE080	marine_route	direto	LAYOUT_JOURNEYATLASSCENE080	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSCENE081	marine_route	direto	LAYOUT_JOURNEYATLASSCENE081	amostra_aquatica_duas_edicoes	3	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSCENE082	marine_route	direto	LAYOUT_JOURNEYATLASSCENE082	amostra_aquatica_duas_edicoes	2	0	3,2,9,8	3,2,9,8
+MAP_JOURNEYATLASSEA000	marine_route	direto	LAYOUT_JOURNEYATLASSEA000	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA004	marine_route	direto	LAYOUT_JOURNEYATLASSEA004	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA005	marine_route	direto	LAYOUT_JOURNEYATLASSEA005	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA006	marine_route	direto	LAYOUT_JOURNEYATLASSEA006	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA007	marine_route	direto	LAYOUT_JOURNEYATLASSEA007	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA008	marine_route	direto	LAYOUT_JOURNEYATLASSEA008	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA009	marine_route	direto	LAYOUT_JOURNEYATLASSEA009	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA010	marine_route	direto	LAYOUT_JOURNEYATLASSEA010	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA011	marine_route	direto	LAYOUT_JOURNEYATLASSEA011	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA012	marine_route	direto	LAYOUT_JOURNEYATLASSEA012	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA013	marine_route	direto	LAYOUT_JOURNEYATLASSEA013	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA014	marine_route	direto	LAYOUT_JOURNEYATLASSEA014	amostra_aquatica_duas_edicoes	1	0	3,2,2,1	3,2,2,1
+MAP_JOURNEYATLASSEA015	marine_route	direto	LAYOUT_JOURNEYATLASSEA015	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA016	marine_route	direto	LAYOUT_JOURNEYATLASSEA016	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA017	marine_route	direto	LAYOUT_JOURNEYATLASSEA017	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA018	marine_route	direto	LAYOUT_JOURNEYATLASSEA018	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA019	marine_route	direto	LAYOUT_JOURNEYATLASSEA019	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA021	marine_route	direto	LAYOUT_JOURNEYATLASSEA021	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA022	marine_route	direto	LAYOUT_JOURNEYATLASSEA022	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA025	marine_route	direto	LAYOUT_JOURNEYATLASSEA025	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA026	marine_route	direto	LAYOUT_JOURNEYATLASSEA026	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA027	marine_route	direto	LAYOUT_JOURNEYATLASSEA027	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA028	marine_route	direto	LAYOUT_JOURNEYATLASSEA028	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA029	marine_route	direto	LAYOUT_JOURNEYATLASSEA029	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA030	marine_route	direto	LAYOUT_JOURNEYATLASSEA030	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA031	marine_route	direto	LAYOUT_JOURNEYATLASSEA031	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA032	marine_route	direto	LAYOUT_JOURNEYATLASSEA032	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA033	marine_route	direto	LAYOUT_JOURNEYATLASSEA033	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA034	marine_route	direto	LAYOUT_JOURNEYATLASSEA034	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA035	marine_route	direto	LAYOUT_JOURNEYATLASSEA035	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA036	marine_route	direto	LAYOUT_JOURNEYATLASSEA036	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA037	marine_route	direto	LAYOUT_JOURNEYATLASSEA037	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA038	marine_route	direto	LAYOUT_JOURNEYATLASSEA038	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA040	marine_route	direto	LAYOUT_JOURNEYATLASSEA040	ligacao_ou_warp	6	0		
+MAP_JOURNEYATLASSEA041	marine_route	direto	LAYOUT_JOURNEYATLASSEA041	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA042	marine_route	direto	LAYOUT_JOURNEYATLASSEA042	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA043	marine_route	direto	LAYOUT_JOURNEYATLASSEA043	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA044	marine_route	direto	LAYOUT_JOURNEYATLASSEA044	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA045	marine_route	direto	LAYOUT_JOURNEYATLASSEA045	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA046	marine_route	direto	LAYOUT_JOURNEYATLASSEA046	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA047	marine_route	direto	LAYOUT_JOURNEYATLASSEA047	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA048	marine_route	direto	LAYOUT_JOURNEYATLASSEA048	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA049	marine_route	direto	LAYOUT_JOURNEYATLASSEA049	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA050	marine_route	direto	LAYOUT_JOURNEYATLASSEA050	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA051	marine_route	direto	LAYOUT_JOURNEYATLASSEA051	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA052	marine_route	direto	LAYOUT_JOURNEYATLASSEA052	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA053	marine_route	direto	LAYOUT_JOURNEYATLASSEA053	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA054	marine_route	direto	LAYOUT_JOURNEYATLASSEA054	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA056	marine_route	direto	LAYOUT_JOURNEYATLASSEA056	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA057	marine_route	direto	LAYOUT_JOURNEYATLASSEA057	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA058	marine_route	direto	LAYOUT_JOURNEYATLASSEA058	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA062	marine_route	direto	LAYOUT_JOURNEYATLASSEA062	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA065	marine_route	direto	LAYOUT_JOURNEYATLASSEA065	amostra_aquatica_duas_edicoes	2	0	3,2,2,1	3,2,2,1
+MAP_JOURNEYATLASSEA066	marine_route	direto	LAYOUT_JOURNEYATLASSEA066	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA067	marine_route	direto	LAYOUT_JOURNEYATLASSEA067	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA068	marine_route	direto	LAYOUT_JOURNEYATLASSEA068	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA070	marine_route	direto	LAYOUT_JOURNEYATLASSEA070	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA071	marine_route	direto	LAYOUT_JOURNEYATLASSEA071	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA072	marine_route	direto	LAYOUT_JOURNEYATLASSEA072	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA073	marine_route	direto	LAYOUT_JOURNEYATLASSEA073	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA074	marine_route	direto	LAYOUT_JOURNEYATLASSEA074	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA075	marine_route	direto	LAYOUT_JOURNEYATLASSEA075	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA076	marine_route	direto	LAYOUT_JOURNEYATLASSEA076	amostra_aquatica_duas_edicoes	2	0	3,2,0,2	3,2,0,2
+MAP_JOURNEYATLASSEA077	marine_route	direto	LAYOUT_JOURNEYATLASSEA077	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA078	marine_route	direto	LAYOUT_JOURNEYATLASSEA078	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA079	marine_route	direto	LAYOUT_JOURNEYATLASSEA079	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA080	marine_route	direto	LAYOUT_JOURNEYATLASSEA080	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA081	marine_route	direto	LAYOUT_JOURNEYATLASSEA081	amostra_aquatica_duas_edicoes	4	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA082	marine_route	direto	LAYOUT_JOURNEYATLASSEA082	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA083	marine_route	direto	LAYOUT_JOURNEYATLASSEA083	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA084	marine_route	direto	LAYOUT_JOURNEYATLASSEA084	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA085	marine_route	direto	LAYOUT_JOURNEYATLASSEA085	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA086	marine_route	direto	LAYOUT_JOURNEYATLASSEA086	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA087	marine_route	direto	LAYOUT_JOURNEYATLASSEA087	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA088	marine_route	direto	LAYOUT_JOURNEYATLASSEA088	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA090	marine_route	direto	LAYOUT_JOURNEYATLASSEA090	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA091	marine_route	direto	LAYOUT_JOURNEYATLASSEA091	ligacao_ou_warp	6	0		
+MAP_JOURNEYATLASSEA092	marine_route	direto	LAYOUT_JOURNEYATLASSEA092	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA093	marine_route	direto	LAYOUT_JOURNEYATLASSEA093	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA094	marine_route	direto	LAYOUT_JOURNEYATLASSEA094	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA095	marine_route	direto	LAYOUT_JOURNEYATLASSEA095	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA096	marine_route	direto	LAYOUT_JOURNEYATLASSEA096	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA097	marine_route	direto	LAYOUT_JOURNEYATLASSEA097	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA098	marine_route	direto	LAYOUT_JOURNEYATLASSEA098	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA099	marine_route	direto	LAYOUT_JOURNEYATLASSEA099	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA100	marine_route	direto	LAYOUT_JOURNEYATLASSEA100	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA101	marine_route	direto	LAYOUT_JOURNEYATLASSEA101	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA102	marine_route	direto	LAYOUT_JOURNEYATLASSEA102	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA103	marine_route	direto	LAYOUT_JOURNEYATLASSEA103	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA104	marine_route	direto	LAYOUT_JOURNEYATLASSEA104	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA105	marine_route	direto	LAYOUT_JOURNEYATLASSEA105	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA106	marine_route	direto	LAYOUT_JOURNEYATLASSEA106	amostra_aquatica_duas_edicoes	3	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSEA107	marine_route	direto	LAYOUT_JOURNEYATLASSEA107	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA108	marine_route	direto	LAYOUT_JOURNEYATLASSEA108	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA109	marine_route	direto	LAYOUT_JOURNEYATLASSEA109	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA110	marine_route	direto	LAYOUT_JOURNEYATLASSEA110	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA111	marine_route	direto	LAYOUT_JOURNEYATLASSEA111	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA112	marine_route	direto	LAYOUT_JOURNEYATLASSEA112	amostra_aquatica_duas_edicoes	2	0	3,2,2,1	3,2,2,1
+MAP_JOURNEYATLASSEA113	marine_route	direto	LAYOUT_JOURNEYATLASSEA113	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA115	marine_route	direto	LAYOUT_JOURNEYATLASSEA115	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA116	marine_route	direto	LAYOUT_JOURNEYATLASSEA116	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA117	marine_route	direto	LAYOUT_JOURNEYATLASSEA117	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA118	marine_route	direto	LAYOUT_JOURNEYATLASSEA118	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA119	marine_route	direto	LAYOUT_JOURNEYATLASSEA119	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSEA120	marine_route	direto	LAYOUT_JOURNEYATLASSEA120	amostra_aquatica_duas_edicoes	4	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA121	marine_route	direto	LAYOUT_JOURNEYATLASSEA121	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA122	marine_route	direto	LAYOUT_JOURNEYATLASSEA122	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA123	marine_route	direto	LAYOUT_JOURNEYATLASSEA123	amostra_aquatica_duas_edicoes	4	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA124	marine_route	direto	LAYOUT_JOURNEYATLASSEA124	amostra_aquatica_duas_edicoes	5	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSEA125	marine_route	direto	LAYOUT_JOURNEYATLASSEA125	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSEA126	marine_route	direto	LAYOUT_JOURNEYATLASSEA126	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA127	marine_route	direto	LAYOUT_JOURNEYATLASSEA127	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA128	marine_route	direto	LAYOUT_JOURNEYATLASSEA128	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA129	marine_route	direto	LAYOUT_JOURNEYATLASSEA129	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA130	marine_route	direto	LAYOUT_JOURNEYATLASSEA130	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA131	marine_route	direto	LAYOUT_JOURNEYATLASSEA131	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA132	marine_route	direto	LAYOUT_JOURNEYATLASSEA132	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA133	marine_route	direto	LAYOUT_JOURNEYATLASSEA133	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA134	marine_route	direto	LAYOUT_JOURNEYATLASSEA134	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA135	marine_route	direto	LAYOUT_JOURNEYATLASSEA135	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA137	marine_route	direto	LAYOUT_JOURNEYATLASSEA137	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA138	marine_route	direto	LAYOUT_JOURNEYATLASSEA138	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA139	marine_route	direto	LAYOUT_JOURNEYATLASSEA139	amostra_aquatica_duas_edicoes	3	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSEA140	marine_route	direto	LAYOUT_JOURNEYATLASSEA140	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA142	marine_route	direto	LAYOUT_JOURNEYATLASSEA142	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA143	marine_route	direto	LAYOUT_JOURNEYATLASSEA143	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA144	marine_route	direto	LAYOUT_JOURNEYATLASSEA144	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA145	marine_route	direto	LAYOUT_JOURNEYATLASSEA145	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA146	marine_route	direto	LAYOUT_JOURNEYATLASSEA146	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA147	marine_route	direto	LAYOUT_JOURNEYATLASSEA147	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA148	marine_route	direto	LAYOUT_JOURNEYATLASSEA148	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA149	marine_route	direto	LAYOUT_JOURNEYATLASSEA149	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA150	marine_route	direto	LAYOUT_JOURNEYATLASSEA150	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA151	marine_route	direto	LAYOUT_JOURNEYATLASSEA151	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA152	marine_route	direto	LAYOUT_JOURNEYATLASSEA152	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA153	marine_route	direto	LAYOUT_JOURNEYATLASSEA153	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA154	marine_route	direto	LAYOUT_JOURNEYATLASSEA154	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA155	marine_route	direto	LAYOUT_JOURNEYATLASSEA155	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA156	marine_route	direto	LAYOUT_JOURNEYATLASSEA156	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA157	marine_route	direto	LAYOUT_JOURNEYATLASSEA157	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA158	marine_route	direto	LAYOUT_JOURNEYATLASSEA158	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA159	marine_route	direto	LAYOUT_JOURNEYATLASSEA159	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA160	marine_route	direto	LAYOUT_JOURNEYATLASSEA160	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA161	marine_route	direto	LAYOUT_JOURNEYATLASSEA161	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA162	marine_route	direto	LAYOUT_JOURNEYATLASSEA162	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA163	marine_route	direto	LAYOUT_JOURNEYATLASSEA163	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA164	marine_route	direto	LAYOUT_JOURNEYATLASSEA164	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA165	marine_route	direto	LAYOUT_JOURNEYATLASSEA165	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA166	marine_route	direto	LAYOUT_JOURNEYATLASSEA166	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA167	marine_route	direto	LAYOUT_JOURNEYATLASSEA167	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA168	marine_route	direto	LAYOUT_JOURNEYATLASSEA168	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA169	marine_route	direto	LAYOUT_JOURNEYATLASSEA169	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA170	marine_route	direto	LAYOUT_JOURNEYATLASSEA170	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA171	marine_route	direto	LAYOUT_JOURNEYATLASSEA171	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA172	marine_route	direto	LAYOUT_JOURNEYATLASSEA172	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA173	marine_route	direto	LAYOUT_JOURNEYATLASSEA173	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA174	marine_route	direto	LAYOUT_JOURNEYATLASSEA174	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA176	marine_route	direto	LAYOUT_JOURNEYATLASSEA176	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA178	marine_route	direto	LAYOUT_JOURNEYATLASSEA178	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA179	marine_route	direto	LAYOUT_JOURNEYATLASSEA179	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA180	marine_route	direto	LAYOUT_JOURNEYATLASSEA180	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA183	marine_route	direto	LAYOUT_JOURNEYATLASSEA183	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA184	marine_route	direto	LAYOUT_JOURNEYATLASSEA184	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA185	marine_route	direto	LAYOUT_JOURNEYATLASSEA185	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA186	marine_route	direto	LAYOUT_JOURNEYATLASSEA186	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA187	marine_route	direto	LAYOUT_JOURNEYATLASSEA187	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA188	marine_route	direto	LAYOUT_JOURNEYATLASSEA188	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA189	marine_route	direto	LAYOUT_JOURNEYATLASSEA189	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA190	marine_route	direto	LAYOUT_JOURNEYATLASSEA190	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA191	marine_route	direto	LAYOUT_JOURNEYATLASSEA191	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA192	marine_route	direto	LAYOUT_JOURNEYATLASSEA192	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA193	marine_route	direto	LAYOUT_JOURNEYATLASSEA193	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA194	marine_route	direto	LAYOUT_JOURNEYATLASSEA194	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA195	marine_route	direto	LAYOUT_JOURNEYATLASSEA195	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA196	marine_route	direto	LAYOUT_JOURNEYATLASSEA196	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA197	marine_route	direto	LAYOUT_JOURNEYATLASSEA197	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA198	marine_route	direto	LAYOUT_JOURNEYATLASSEA198	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA199	marine_route	direto	LAYOUT_JOURNEYATLASSEA199	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA200	marine_route	direto	LAYOUT_JOURNEYATLASSEA200	amostra_aquatica_duas_edicoes	2	0	3,2,2,1	3,2,2,1
+MAP_JOURNEYATLASSEA201	marine_route	direto	LAYOUT_JOURNEYATLASSEA201	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA202	marine_route	direto	LAYOUT_JOURNEYATLASSEA202	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA203	marine_route	direto	LAYOUT_JOURNEYATLASSEA203	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA204	marine_route	direto	LAYOUT_JOURNEYATLASSEA204	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA205	marine_route	direto	LAYOUT_JOURNEYATLASSEA205	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA206	marine_route	direto	LAYOUT_JOURNEYATLASSEA206	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA207	marine_route	direto	LAYOUT_JOURNEYATLASSEA207	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA208	marine_route	direto	LAYOUT_JOURNEYATLASSEA208	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA209	marine_route	direto	LAYOUT_JOURNEYATLASSEA209	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA210	marine_route	direto	LAYOUT_JOURNEYATLASSEA210	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA211	marine_route	direto	LAYOUT_JOURNEYATLASSEA211	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA212	marine_route	direto	LAYOUT_JOURNEYATLASSEA212	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA213	marine_route	direto	LAYOUT_JOURNEYATLASSEA213	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA214	marine_route	direto	LAYOUT_JOURNEYATLASSEA214	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA215	marine_route	direto	LAYOUT_JOURNEYATLASSEA215	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA216	marine_route	direto	LAYOUT_JOURNEYATLASSEA216	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA217	marine_route	direto	LAYOUT_JOURNEYATLASSEA217	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA218	marine_route	direto	LAYOUT_JOURNEYATLASSEA218	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA219	marine_route	direto	LAYOUT_JOURNEYATLASSEA219	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA220	marine_route	direto	LAYOUT_JOURNEYATLASSEA220	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA221	marine_route	direto	LAYOUT_JOURNEYATLASSEA221	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA222	marine_route	direto	LAYOUT_JOURNEYATLASSEA222	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA223	marine_route	direto	LAYOUT_JOURNEYATLASSEA223	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA224	marine_route	direto	LAYOUT_JOURNEYATLASSEA224	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA225	marine_route	direto	LAYOUT_JOURNEYATLASSEA225	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA226	marine_route	direto	LAYOUT_JOURNEYATLASSEA226	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA227	marine_route	direto	LAYOUT_JOURNEYATLASSEA227	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA228	marine_route	direto	LAYOUT_JOURNEYATLASSEA228	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA229	marine_route	direto	LAYOUT_JOURNEYATLASSEA229	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA230	marine_route	direto	LAYOUT_JOURNEYATLASSEA230	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA233	marine_route	direto	LAYOUT_JOURNEYATLASSEA233	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA234	marine_route	direto	LAYOUT_JOURNEYATLASSEA234	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA235	marine_route	direto	LAYOUT_JOURNEYATLASSEA235	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA236	marine_route	direto	LAYOUT_JOURNEYATLASSEA236	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA237	marine_route	direto	LAYOUT_JOURNEYATLASSEA237	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA238	marine_route	direto	LAYOUT_JOURNEYATLASSEA238	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA239	marine_route	direto	LAYOUT_JOURNEYATLASSEA239	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA240	marine_route	direto	LAYOUT_JOURNEYATLASSEA240	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA241	marine_route	direto	LAYOUT_JOURNEYATLASSEA241	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA242	marine_route	direto	LAYOUT_JOURNEYATLASSEA242	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA243	marine_route	direto	LAYOUT_JOURNEYATLASSEA243	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA244	marine_route	direto	LAYOUT_JOURNEYATLASSEA244	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA245	marine_route	direto	LAYOUT_JOURNEYATLASSEA245	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA246	marine_route	direto	LAYOUT_JOURNEYATLASSEA246	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA247	marine_route	direto	LAYOUT_JOURNEYATLASSEA247	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA248	marine_route	direto	LAYOUT_JOURNEYATLASSEA248	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA249	marine_route	direto	LAYOUT_JOURNEYATLASSEA249	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA250	marine_route	direto	LAYOUT_JOURNEYATLASSEA250	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA251	marine_route	direto	LAYOUT_JOURNEYATLASSEA251	amostra_aquatica_duas_edicoes	4	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA253	marine_route	direto	LAYOUT_JOURNEYATLASSEA253	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA254	marine_route	direto	LAYOUT_JOURNEYATLASSEA254	amostra_aquatica_duas_edicoes	3	0	1,2,0,1	1,2,0,1
+MAP_JOURNEYATLASSEA255	marine_route	direto	LAYOUT_JOURNEYATLASSEA255	amostra_aquatica_duas_edicoes	4	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA257	marine_route	direto	LAYOUT_JOURNEYATLASSEA257	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA258	marine_route	direto	LAYOUT_JOURNEYATLASSEA258	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA259	marine_route	direto	LAYOUT_JOURNEYATLASSEA259	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA260	marine_route	direto	LAYOUT_JOURNEYATLASSEA260	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA261	marine_route	direto	LAYOUT_JOURNEYATLASSEA261	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA262	marine_route	direto	LAYOUT_JOURNEYATLASSEA262	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA263	marine_route	direto	LAYOUT_JOURNEYATLASSEA263	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA264	marine_route	direto	LAYOUT_JOURNEYATLASSEA264	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA265	marine_route	direto	LAYOUT_JOURNEYATLASSEA265	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA266	marine_route	direto	LAYOUT_JOURNEYATLASSEA266	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA267	marine_route	direto	LAYOUT_JOURNEYATLASSEA267	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA268	marine_route	direto	LAYOUT_JOURNEYATLASSEA268	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA269	marine_route	direto	LAYOUT_JOURNEYATLASSEA269	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA270	marine_route	direto	LAYOUT_JOURNEYATLASSEA270	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA271	marine_route	direto	LAYOUT_JOURNEYATLASSEA271	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA272	marine_route	direto	LAYOUT_JOURNEYATLASSEA272	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA273	marine_route	direto	LAYOUT_JOURNEYATLASSEA273	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA274	marine_route	direto	LAYOUT_JOURNEYATLASSEA274	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA275	marine_route	direto	LAYOUT_JOURNEYATLASSEA275	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA276	marine_route	direto	LAYOUT_JOURNEYATLASSEA276	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA278	marine_route	direto	LAYOUT_JOURNEYATLASSEA278	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA279	marine_route	direto	LAYOUT_JOURNEYATLASSEA279	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSEA280	marine_route	direto	LAYOUT_JOURNEYATLASSEA280	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA282	marine_route	direto	LAYOUT_JOURNEYATLASSEA282	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA283	marine_route	direto	LAYOUT_JOURNEYATLASSEA283	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA284	marine_route	direto	LAYOUT_JOURNEYATLASSEA284	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA285	marine_route	direto	LAYOUT_JOURNEYATLASSEA285	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA286	marine_route	direto	LAYOUT_JOURNEYATLASSEA286	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA287	marine_route	direto	LAYOUT_JOURNEYATLASSEA287	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA288	marine_route	direto	LAYOUT_JOURNEYATLASSEA288	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA289	marine_route	direto	LAYOUT_JOURNEYATLASSEA289	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA291	marine_route	direto	LAYOUT_JOURNEYATLASSEA291	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA292	marine_route	direto	LAYOUT_JOURNEYATLASSEA292	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA293	marine_route	direto	LAYOUT_JOURNEYATLASSEA293	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA294	marine_route	direto	LAYOUT_JOURNEYATLASSEA294	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA295	marine_route	direto	LAYOUT_JOURNEYATLASSEA295	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA296	marine_route	direto	LAYOUT_JOURNEYATLASSEA296	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA297	marine_route	direto	LAYOUT_JOURNEYATLASSEA297	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA298	marine_route	direto	LAYOUT_JOURNEYATLASSEA298	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA299	marine_route	direto	LAYOUT_JOURNEYATLASSEA299	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA300	marine_route	direto	LAYOUT_JOURNEYATLASSEA300	amostra_aquatica_duas_edicoes	5	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA301	marine_route	direto	LAYOUT_JOURNEYATLASSEA301	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA302	marine_route	direto	LAYOUT_JOURNEYATLASSEA302	amostra_aquatica_duas_edicoes	2	0	3,2,10,0	3,2,10,0
+MAP_JOURNEYATLASSEA303	marine_route	direto	LAYOUT_JOURNEYATLASSEA303	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA304	marine_route	direto	LAYOUT_JOURNEYATLASSEA304	amostra_aquatica_duas_edicoes	4	0	3,2,1,0	3,2,1,0
+MAP_JOURNEYATLASSEA305	marine_route	direto	LAYOUT_JOURNEYATLASSEA305	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA306	marine_route	direto	LAYOUT_JOURNEYATLASSEA306	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSEA307	marine_route	direto	LAYOUT_JOURNEYATLASSEA307	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA308	marine_route	direto	LAYOUT_JOURNEYATLASSEA308	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA309	marine_route	direto	LAYOUT_JOURNEYATLASSEA309	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA310	marine_route	direto	LAYOUT_JOURNEYATLASSEA310	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA312	marine_route	direto	LAYOUT_JOURNEYATLASSEA312	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA313	marine_route	direto	LAYOUT_JOURNEYATLASSEA313	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA316	marine_route	direto	LAYOUT_JOURNEYATLASSEA316	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA317	marine_route	direto	LAYOUT_JOURNEYATLASSEA317	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA320	marine_route	direto	LAYOUT_JOURNEYATLASSEA320	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA322	marine_route	direto	LAYOUT_JOURNEYATLASSEA322	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA323	marine_route	direto	LAYOUT_JOURNEYATLASSEA323	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA324	marine_route	direto	LAYOUT_JOURNEYATLASSEA324	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA325	marine_route	direto	LAYOUT_JOURNEYATLASSEA325	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA326	marine_route	direto	LAYOUT_JOURNEYATLASSEA326	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA327	marine_route	direto	LAYOUT_JOURNEYATLASSEA327	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA328	marine_route	direto	LAYOUT_JOURNEYATLASSEA328	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA329	marine_route	direto	LAYOUT_JOURNEYATLASSEA329	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA331	marine_route	direto	LAYOUT_JOURNEYATLASSEA331	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSEA332	marine_route	direto	LAYOUT_JOURNEYATLASSEA332	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA334	marine_route	direto	LAYOUT_JOURNEYATLASSEA334	ligacao_ou_warp	7	0		
+MAP_JOURNEYATLASSEA340	marine_route	direto	LAYOUT_JOURNEYATLASSEA340	amostra_aquatica_duas_edicoes	4	0	3,2,10,0	3,2,10,0
+MAP_JOURNEYATLASSEA341	marine_route	direto	LAYOUT_JOURNEYATLASSEA341	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA342	marine_route	direto	LAYOUT_JOURNEYATLASSEA342	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA343	marine_route	direto	LAYOUT_JOURNEYATLASSEA343	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA344	marine_route	direto	LAYOUT_JOURNEYATLASSEA344	amostra_aquatica_duas_edicoes	5	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA345	marine_route	direto	LAYOUT_JOURNEYATLASSEA345	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA346	marine_route	direto	LAYOUT_JOURNEYATLASSEA346	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA347	marine_route	direto	LAYOUT_JOURNEYATLASSEA347	amostra_aquatica_duas_edicoes	4	0	3,2,9,0	3,2,9,0
+MAP_JOURNEYATLASSEA348	marine_route	direto	LAYOUT_JOURNEYATLASSEA348	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA349	marine_route	direto	LAYOUT_JOURNEYATLASSEA349	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA350	marine_route	direto	LAYOUT_JOURNEYATLASSEA350	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA351	marine_route	direto	LAYOUT_JOURNEYATLASSEA351	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA352	marine_route	direto	LAYOUT_JOURNEYATLASSEA352	amostra_aquatica_duas_edicoes	4	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA353	marine_route	direto	LAYOUT_JOURNEYATLASSEA353	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA354	marine_route	direto	LAYOUT_JOURNEYATLASSEA354	amostra_aquatica_duas_edicoes	2	0	3,2,0,2	3,2,0,2
+MAP_JOURNEYATLASSEA355	marine_route	direto	LAYOUT_JOURNEYATLASSEA355	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA356	marine_route	direto	LAYOUT_JOURNEYATLASSEA356	amostra_aquatica_duas_edicoes	4	0	3,2,26,0	3,2,26,0
+MAP_JOURNEYATLASSEA357	marine_route	direto	LAYOUT_JOURNEYATLASSEA357	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA358	marine_route	direto	LAYOUT_JOURNEYATLASSEA358	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA359	marine_route	direto	LAYOUT_JOURNEYATLASSEA359	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA360	marine_route	direto	LAYOUT_JOURNEYATLASSEA360	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA361	marine_route	direto	LAYOUT_JOURNEYATLASSEA361	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA362	marine_route	direto	LAYOUT_JOURNEYATLASSEA362	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA363	marine_route	direto	LAYOUT_JOURNEYATLASSEA363	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA364	marine_route	direto	LAYOUT_JOURNEYATLASSEA364	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSEA365	marine_route	direto	LAYOUT_JOURNEYATLASSEA365	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA366	marine_route	direto	LAYOUT_JOURNEYATLASSEA366	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA367	marine_route	direto	LAYOUT_JOURNEYATLASSEA367	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA368	marine_route	direto	LAYOUT_JOURNEYATLASSEA368	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA369	marine_route	direto	LAYOUT_JOURNEYATLASSEA369	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA370	marine_route	direto	LAYOUT_JOURNEYATLASSEA370	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA371	marine_route	direto	LAYOUT_JOURNEYATLASSEA371	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA372	marine_route	direto	LAYOUT_JOURNEYATLASSEA372	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA373	marine_route	direto	LAYOUT_JOURNEYATLASSEA373	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA374	marine_route	direto	LAYOUT_JOURNEYATLASSEA374	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA375	marine_route	direto	LAYOUT_JOURNEYATLASSEA375	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA376	marine_route	direto	LAYOUT_JOURNEYATLASSEA376	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA377	marine_route	direto	LAYOUT_JOURNEYATLASSEA377	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA378	marine_route	direto	LAYOUT_JOURNEYATLASSEA378	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA380	marine_route	direto	LAYOUT_JOURNEYATLASSEA380	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA381	marine_route	direto	LAYOUT_JOURNEYATLASSEA381	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA382	marine_route	direto	LAYOUT_JOURNEYATLASSEA382	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA383	marine_route	direto	LAYOUT_JOURNEYATLASSEA383	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA384	marine_route	direto	LAYOUT_JOURNEYATLASSEA384	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSEA385	marine_route	direto	LAYOUT_JOURNEYATLASSEA385	ligacao_ou_warp	5	0		
+MAP_JOURNEYATLASSEA388	marine_route	direto	LAYOUT_JOURNEYATLASSEA388	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA391	marine_route	direto	LAYOUT_JOURNEYATLASSEA391	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA392	marine_route	direto	LAYOUT_JOURNEYATLASSEA392	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA393	marine_route	direto	LAYOUT_JOURNEYATLASSEA393	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA394	marine_route	direto	LAYOUT_JOURNEYATLASSEA394	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA395	marine_route	direto	LAYOUT_JOURNEYATLASSEA395	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA396	marine_route	direto	LAYOUT_JOURNEYATLASSEA396	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA399	marine_route	direto	LAYOUT_JOURNEYATLASSEA399	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA400	marine_route	direto	LAYOUT_JOURNEYATLASSEA400	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA401	marine_route	direto	LAYOUT_JOURNEYATLASSEA401	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA405	marine_route	direto	LAYOUT_JOURNEYATLASSEA405	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA406	marine_route	direto	LAYOUT_JOURNEYATLASSEA406	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA407	marine_route	direto	LAYOUT_JOURNEYATLASSEA407	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA408	marine_route	direto	LAYOUT_JOURNEYATLASSEA408	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA409	marine_route	direto	LAYOUT_JOURNEYATLASSEA409	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA412	marine_route	direto	LAYOUT_JOURNEYATLASSEA412	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA413	marine_route	direto	LAYOUT_JOURNEYATLASSEA413	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA414	marine_route	direto	LAYOUT_JOURNEYATLASSEA414	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA415	marine_route	direto	LAYOUT_JOURNEYATLASSEA415	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA416	marine_route	direto	LAYOUT_JOURNEYATLASSEA416	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA417	marine_route	direto	LAYOUT_JOURNEYATLASSEA417	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA418	marine_route	direto	LAYOUT_JOURNEYATLASSEA418	amostra_aquatica_duas_edicoes	3	0	3,2,18,0	3,2,18,0
+MAP_JOURNEYATLASSEA419	marine_route	direto	LAYOUT_JOURNEYATLASSEA419	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA420	marine_route	direto	LAYOUT_JOURNEYATLASSEA420	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA421	marine_route	direto	LAYOUT_JOURNEYATLASSEA421	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA422	marine_route	direto	LAYOUT_JOURNEYATLASSEA422	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA423	marine_route	direto	LAYOUT_JOURNEYATLASSEA423	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA424	marine_route	direto	LAYOUT_JOURNEYATLASSEA424	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA425	marine_route	direto	LAYOUT_JOURNEYATLASSEA425	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA429	marine_route	direto	LAYOUT_JOURNEYATLASSEA429	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA430	marine_route	direto	LAYOUT_JOURNEYATLASSEA430	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA431	marine_route	direto	LAYOUT_JOURNEYATLASSEA431	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA432	marine_route	direto	LAYOUT_JOURNEYATLASSEA432	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA433	marine_route	direto	LAYOUT_JOURNEYATLASSEA433	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA434	marine_route	direto	LAYOUT_JOURNEYATLASSEA434	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA435	marine_route	direto	LAYOUT_JOURNEYATLASSEA435	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA436	marine_route	direto	LAYOUT_JOURNEYATLASSEA436	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA437	marine_route	direto	LAYOUT_JOURNEYATLASSEA437	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA440	marine_route	direto	LAYOUT_JOURNEYATLASSEA440	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA441	marine_route	direto	LAYOUT_JOURNEYATLASSEA441	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA442	marine_route	direto	LAYOUT_JOURNEYATLASSEA442	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA443	marine_route	direto	LAYOUT_JOURNEYATLASSEA443	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA444	marine_route	direto	LAYOUT_JOURNEYATLASSEA444	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA445	marine_route	direto	LAYOUT_JOURNEYATLASSEA445	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA446	marine_route	direto	LAYOUT_JOURNEYATLASSEA446	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA447	marine_route	direto	LAYOUT_JOURNEYATLASSEA447	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA448	marine_route	direto	LAYOUT_JOURNEYATLASSEA448	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA449	marine_route	direto	LAYOUT_JOURNEYATLASSEA449	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA450	marine_route	direto	LAYOUT_JOURNEYATLASSEA450	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA451	marine_route	direto	LAYOUT_JOURNEYATLASSEA451	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA452	marine_route	direto	LAYOUT_JOURNEYATLASSEA452	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA453	marine_route	direto	LAYOUT_JOURNEYATLASSEA453	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA455	marine_route	direto	LAYOUT_JOURNEYATLASSEA455	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA456	marine_route	direto	LAYOUT_JOURNEYATLASSEA456	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA457	marine_route	direto	LAYOUT_JOURNEYATLASSEA457	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA458	marine_route	direto	LAYOUT_JOURNEYATLASSEA458	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA459	marine_route	direto	LAYOUT_JOURNEYATLASSEA459	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA460	marine_route	direto	LAYOUT_JOURNEYATLASSEA460	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA461	marine_route	direto	LAYOUT_JOURNEYATLASSEA461	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA463	marine_route	direto	LAYOUT_JOURNEYATLASSEA463	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA464	marine_route	direto	LAYOUT_JOURNEYATLASSEA464	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA465	marine_route	direto	LAYOUT_JOURNEYATLASSEA465	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA466	marine_route	direto	LAYOUT_JOURNEYATLASSEA466	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA467	marine_route	direto	LAYOUT_JOURNEYATLASSEA467	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA468	marine_route	direto	LAYOUT_JOURNEYATLASSEA468	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA469	marine_route	direto	LAYOUT_JOURNEYATLASSEA469	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA470	marine_route	direto	LAYOUT_JOURNEYATLASSEA470	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA471	marine_route	direto	LAYOUT_JOURNEYATLASSEA471	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA472	marine_route	direto	LAYOUT_JOURNEYATLASSEA472	amostra_aquatica_duas_edicoes	3	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA473	marine_route	direto	LAYOUT_JOURNEYATLASSEA473	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA474	marine_route	direto	LAYOUT_JOURNEYATLASSEA474	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA475	marine_route	direto	LAYOUT_JOURNEYATLASSEA475	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA477	marine_route	direto	LAYOUT_JOURNEYATLASSEA477	ligacao_ou_warp	4	0		
+MAP_JOURNEYATLASSEA478	marine_route	direto	LAYOUT_JOURNEYATLASSEA478	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA479	marine_route	direto	LAYOUT_JOURNEYATLASSEA479	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA480	marine_route	direto	LAYOUT_JOURNEYATLASSEA480	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA481	marine_route	direto	LAYOUT_JOURNEYATLASSEA481	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA482	marine_route	direto	LAYOUT_JOURNEYATLASSEA482	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA483	marine_route	direto	LAYOUT_JOURNEYATLASSEA483	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA485	marine_route	direto	LAYOUT_JOURNEYATLASSEA485	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA486	marine_route	direto	LAYOUT_JOURNEYATLASSEA486	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA487	marine_route	direto	LAYOUT_JOURNEYATLASSEA487	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA488	marine_route	direto	LAYOUT_JOURNEYATLASSEA488	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA489	marine_route	direto	LAYOUT_JOURNEYATLASSEA489	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA490	marine_route	direto	LAYOUT_JOURNEYATLASSEA490	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA491	marine_route	direto	LAYOUT_JOURNEYATLASSEA491	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA492	marine_route	direto	LAYOUT_JOURNEYATLASSEA492	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA493	marine_route	direto	LAYOUT_JOURNEYATLASSEA493	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA494	marine_route	direto	LAYOUT_JOURNEYATLASSEA494	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA495	marine_route	direto	LAYOUT_JOURNEYATLASSEA495	amostra_aquatica_duas_edicoes	4	0	3,2,26,0	3,2,26,0
+MAP_JOURNEYATLASSEA496	marine_route	direto	LAYOUT_JOURNEYATLASSEA496	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA497	marine_route	direto	LAYOUT_JOURNEYATLASSEA497	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA498	marine_route	direto	LAYOUT_JOURNEYATLASSEA498	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA499	marine_route	direto	LAYOUT_JOURNEYATLASSEA499	amostra_aquatica_duas_edicoes	2	0	3,2,2,0	3,2,2,0
+MAP_JOURNEYATLASSEA500	marine_route	direto	LAYOUT_JOURNEYATLASSEA500	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA502	marine_route	direto	LAYOUT_JOURNEYATLASSEA502	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA503	marine_route	direto	LAYOUT_JOURNEYATLASSEA503	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA504	marine_route	direto	LAYOUT_JOURNEYATLASSEA504	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA505	marine_route	direto	LAYOUT_JOURNEYATLASSEA505	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA506	marine_route	direto	LAYOUT_JOURNEYATLASSEA506	amostra_aquatica_duas_edicoes	2	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA507	marine_route	direto	LAYOUT_JOURNEYATLASSEA507	amostra_aquatica_duas_edicoes	3	0	3,2,1,1	3,2,1,1
+MAP_JOURNEYATLASSEA508	marine_route	direto	LAYOUT_JOURNEYATLASSEA508	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA509	marine_route	direto	LAYOUT_JOURNEYATLASSEA509	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA510	marine_route	direto	LAYOUT_JOURNEYATLASSEA510	ligacao_ou_warp	1	0		
+MAP_JOURNEYATLASSEA512	marine_route	direto	LAYOUT_JOURNEYATLASSEA512	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA514	marine_route	direto	LAYOUT_JOURNEYATLASSEA514	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA515	marine_route	direto	LAYOUT_JOURNEYATLASSEA515	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA516	marine_route	direto	LAYOUT_JOURNEYATLASSEA516	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA517	marine_route	direto	LAYOUT_JOURNEYATLASSEA517	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA518	marine_route	direto	LAYOUT_JOURNEYATLASSEA518	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA519	marine_route	direto	LAYOUT_JOURNEYATLASSEA519	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA520	marine_route	direto	LAYOUT_JOURNEYATLASSEA520	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA521	marine_route	direto	LAYOUT_JOURNEYATLASSEA521	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA522	marine_route	direto	LAYOUT_JOURNEYATLASSEA522	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA523	marine_route	direto	LAYOUT_JOURNEYATLASSEA523	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA524	marine_route	direto	LAYOUT_JOURNEYATLASSEA524	ligacao_ou_warp	3	0		
+MAP_JOURNEYATLASSEA525	marine_route	direto	LAYOUT_JOURNEYATLASSEA525	reserva_2x2	0	0		
+MAP_JOURNEYATLASSEA527	marine_route	direto	LAYOUT_JOURNEYATLASSEA527	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA528	marine_route	direto	LAYOUT_JOURNEYATLASSEA528	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA529	marine_route	direto	LAYOUT_JOURNEYATLASSEA529	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA530	marine_route	direto	LAYOUT_JOURNEYATLASSEA530	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA531	marine_route	direto	LAYOUT_JOURNEYATLASSEA531	ligacao_ou_warp	2	0		
+MAP_JOURNEYATLASSEA532	marine_route	direto	LAYOUT_JOURNEYATLASSEA532	reserva_2x2	0	0		
+MAP_JOURNEYBRISAAPPROACH	marine_route	direto	LAYOUT_JOURNEYBRISAAPPROACH	malha_antiga	0	0		
+MAP_JOURNEYCINNABARSOUTHSEA	marine_route	direto	LAYOUT_JOURNEYCINNABARSOUTHSEA	malha_antiga	0	0		
+MAP_JOURNEYDEPTHABISMO	underwater	direto	LAYOUT_JOURNEYDEPTHABISMO	ligacao_ou_warp	0	1		
+MAP_JOURNEYDEPTHDIMENSOES	underwater	direto	LAYOUT_JOURNEYDEPTHDIMENSOES	ligacao_ou_warp	0	1		
+MAP_JOURNEYDEPTHMARES	underwater	direto	LAYOUT_JOURNEYDEPTHMARES	ligacao_ou_warp	0	1		
+MAP_JOURNEYDEPTHORIGENS	underwater	direto	LAYOUT_JOURNEYDEPTHORIGENS	ligacao_ou_warp	0	1		
+MAP_JOURNEYDEPTHPROFUNDEZAS	underwater	direto	LAYOUT_JOURNEYDEPTHPROFUNDEZAS	ligacao_ou_warp	0	1		
+MAP_JOURNEYDEWFORDCOAST	marine_route	direto	LAYOUT_JOURNEYDEWFORDCOAST	malha_antiga	0	0		
+MAP_JOURNEYDEWFORDGATE	marine_route	direto	LAYOUT_JOURNEYDEWFORDGATE	malha_antiga	0	0		
+MAP_JOURNEYESPUMAAPPROACH	marine_route	direto	LAYOUT_JOURNEYESPUMAAPPROACH	malha_antiga	0	0		
+MAP_JOURNEYEVERGRANDEBACKSEA	marine_route	direto	LAYOUT_JOURNEYEVERGRANDEBACKSEA	malha_antiga	0	0		
+MAP_JOURNEYEVERGRANDEBACKSOUTHSEA	marine_route	direto	LAYOUT_JOURNEYEVERGRANDEBACKSOUTHSEA	malha_antiga	0	0		
+MAP_JOURNEYFAROLAPPROACH	marine_route	direto	LAYOUT_JOURNEYFAROLAPPROACH	malha_antiga	0	0		
+MAP_JOURNEYFIVEISLANDHARBORPORTLODGE	port	direto	LAYOUT_HOUSE3_FRLG	ligacao_ou_warp	0	1		
+MAP_JOURNEYFOURISLANDHARBORPORTLODGE	port	direto	LAYOUT_HOUSE3_FRLG	ligacao_ou_warp	0	1		
+MAP_JOURNEYFUCHSIAINLET	marine_route	direto	LAYOUT_JOURNEYFUCHSIAINLET	malha_antiga	0	0		
+MAP_JOURNEYFUCHSIASEA	marine_route	direto	LAYOUT_JOURNEYFUCHSIASEA	malha_antiga	0	0		
+MAP_JOURNEYHOENNMIDDLEEASTSEA	marine_route	direto	LAYOUT_JOURNEYHOENNMIDDLEEASTSEA	malha_antiga	0	0		
+MAP_JOURNEYHOENNMIDDLESEA	marine_route	direto	LAYOUT_JOURNEYHOENNMIDDLESEA	malha_antiga	0	0		
+MAP_JOURNEYHOENNNORTHSEA	marine_route	direto	LAYOUT_JOURNEYHOENNNORTHSEA	malha_antiga	0	0		
+MAP_JOURNEYHOENNSOUTHEASTSEA	marine_route	direto	LAYOUT_JOURNEYHOENNSOUTHEASTSEA	malha_antiga	0	0		
+MAP_JOURNEYHOENNSOUTHSEA	marine_route	direto	LAYOUT_JOURNEYHOENNSOUTHSEA	malha_antiga	0	0		
+MAP_JOURNEYHORIZONTEAPPROACH	marine_route	direto	LAYOUT_JOURNEYHORIZONTEAPPROACH	malha_antiga	0	0		
+MAP_JOURNEYKANTOCOASTALBAND	marine_route	direto	LAYOUT_JOURNEYKANTOCOASTALBAND	malha_antiga	0	0		
+MAP_JOURNEYKANTOEASTERNCHANNEL	marine_route	direto	LAYOUT_JOURNEYKANTOEASTERNCHANNEL	malha_antiga	0	0		
+MAP_JOURNEYKANTOSEVIIJUNCTION	marine_route	direto	LAYOUT_JOURNEYKANTOSEVIIJUNCTION	malha_antiga	0	0		
+MAP_JOURNEYKANTOSEVIITRANSIT	marine_route	direto	LAYOUT_JOURNEYKANTOSEVIITRANSIT	malha_antiga	0	0		
+MAP_JOURNEYKANTOSOUTHSEA	marine_route	direto	LAYOUT_JOURNEYKANTOSOUTHSEA	malha_antiga	0	0		
+MAP_JOURNEYKANTOSOUTHWESTSEA	marine_route	direto	LAYOUT_JOURNEYKANTOSOUTHWESTSEA	malha_antiga	0	0		
+MAP_JOURNEYLAVENDERAPPROACH	marine_route	direto	LAYOUT_JOURNEYLAVENDERAPPROACH	malha_antiga	0	0		
+MAP_JOURNEYLAVENDERAPPROACHSOUTH	marine_route	direto	LAYOUT_JOURNEYLAVENDERAPPROACHSOUTH	malha_antiga	0	0		
+MAP_JOURNEYLAVENDERONESEA	marine_route	direto	LAYOUT_JOURNEYLAVENDERONESEA	malha_antiga	0	0		
+MAP_JOURNEYMAREAPPROACH	marine_route	direto	LAYOUT_JOURNEYMAREAPPROACH	malha_antiga	0	0		
+MAP_JOURNEYMOSSDEEPOUTEREASTSEA	marine_route	direto	LAYOUT_JOURNEYMOSSDEEPOUTEREASTSEA	malha_antiga	0	0		
+MAP_JOURNEYMOSSDEEPOUTERSEA	marine_route	direto	LAYOUT_JOURNEYMOSSDEEPOUTERSEA	malha_antiga	0	0		
+MAP_JOURNEYNORTHHOENNSTRAIT	marine_route	direto	LAYOUT_JOURNEYNORTHHOENNSTRAIT	malha_antiga	0	0		
+MAP_JOURNEYOCASOAPPROACH	marine_route	direto	LAYOUT_JOURNEYOCASOAPPROACH	malha_antiga	0	0		
+MAP_JOURNEYONEISLANDCHANNEL	marine_route	direto	LAYOUT_JOURNEYONEISLANDCHANNEL	malha_antiga	0	0		
+MAP_JOURNEYONEISLANDHARBORPORTLODGE	port	direto	LAYOUT_HOUSE3_FRLG	ligacao_ou_warp	0	1		
+MAP_JOURNEYONESOUTHPASSAGE	marine_route	direto	LAYOUT_JOURNEYONESOUTHPASSAGE	malha_antiga	0	0		
+MAP_JOURNEYONETWOPASSAGE	marine_route	direto	LAYOUT_JOURNEYONETWOPASSAGE	malha_antiga	0	0		
+MAP_JOURNEYPACIFIDLOGSEA	marine_route	direto	LAYOUT_JOURNEYPACIFIDLOGSEA	malha_antiga	0	0		
+MAP_JOURNEYROUTE12OUTERSEA	marine_route	direto	LAYOUT_JOURNEYROUTE12OUTERSEA	malha_antiga	0	0		
+MAP_JOURNEYROUTE12SHIPYARD	port	direto	LAYOUT_JOURNEYROUTE12SHIPYARD	ligacao_ou_warp	3	1		
+MAP_JOURNEYROUTE13COAST	marine_route	direto	LAYOUT_JOURNEYROUTE13COAST	malha_antiga	0	0		
+MAP_JOURNEYRUSTBOROCOAST	marine_route	direto	LAYOUT_JOURNEYRUSTBOROCOAST	malha_antiga	0	0		
+MAP_JOURNEYRUSTBOROGATE	marine_route	direto	LAYOUT_JOURNEYRUSTBOROGATE	malha_antiga	0	0		
+MAP_JOURNEYSEVENISLANDHARBORPORTLODGE	port	direto	LAYOUT_HOUSE3_FRLG	ligacao_ou_warp	0	1		
+MAP_JOURNEYSIXISLANDHARBORPORTLODGE	port	direto	LAYOUT_HOUSE3_FRLG	ligacao_ou_warp	0	1		
+MAP_JOURNEYSOOTOPOLISSOUTHCHANNEL	marine_route	direto	LAYOUT_JOURNEYSOOTOPOLISSOUTHCHANNEL	malha_antiga	0	0		
+MAP_JOURNEYSOUTHWESTSEVIIPASSAGE	marine_route	direto	LAYOUT_JOURNEYSOUTHWESTSEVIIPASSAGE	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00000	marine_route	direto	LAYOUT_JOURNEYSURFLINK00000	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00001	marine_route	direto	LAYOUT_JOURNEYSURFLINK00001	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00100	marine_route	direto	LAYOUT_JOURNEYSURFLINK00100	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00101	marine_route	direto	LAYOUT_JOURNEYSURFLINK00101	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00102	marine_route	direto	LAYOUT_JOURNEYSURFLINK00102	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00103	marine_route	direto	LAYOUT_JOURNEYSURFLINK00103	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00104	marine_route	direto	LAYOUT_JOURNEYSURFLINK00104	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00200	marine_route	direto	LAYOUT_JOURNEYSURFLINK00200	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00201	marine_route	direto	LAYOUT_JOURNEYSURFLINK00201	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00202	marine_route	direto	LAYOUT_JOURNEYSURFLINK00202	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00203	marine_route	direto	LAYOUT_JOURNEYSURFLINK00203	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00204	marine_route	direto	LAYOUT_JOURNEYSURFLINK00204	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00205	marine_route	direto	LAYOUT_JOURNEYSURFLINK00205	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00206	marine_route	direto	LAYOUT_JOURNEYSURFLINK00206	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00300	marine_route	direto	LAYOUT_JOURNEYSURFLINK00300	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00301	marine_route	direto	LAYOUT_JOURNEYSURFLINK00301	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00302	marine_route	direto	LAYOUT_JOURNEYSURFLINK00302	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00303	marine_route	direto	LAYOUT_JOURNEYSURFLINK00303	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00304	marine_route	direto	LAYOUT_JOURNEYSURFLINK00304	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00305	marine_route	direto	LAYOUT_JOURNEYSURFLINK00305	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00400	marine_route	direto	LAYOUT_JOURNEYSURFLINK00400	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00401	marine_route	direto	LAYOUT_JOURNEYSURFLINK00401	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00402	marine_route	direto	LAYOUT_JOURNEYSURFLINK00402	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00403	marine_route	direto	LAYOUT_JOURNEYSURFLINK00403	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00404	marine_route	direto	LAYOUT_JOURNEYSURFLINK00404	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00500	marine_route	direto	LAYOUT_JOURNEYSURFLINK00500	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00501	marine_route	direto	LAYOUT_JOURNEYSURFLINK00501	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00600	marine_route	direto	LAYOUT_JOURNEYSURFLINK00600	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00601	marine_route	direto	LAYOUT_JOURNEYSURFLINK00601	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00700	marine_route	direto	LAYOUT_JOURNEYSURFLINK00700	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00701	marine_route	direto	LAYOUT_JOURNEYSURFLINK00701	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00702	marine_route	direto	LAYOUT_JOURNEYSURFLINK00702	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00703	marine_route	direto	LAYOUT_JOURNEYSURFLINK00703	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00704	marine_route	direto	LAYOUT_JOURNEYSURFLINK00704	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00800	marine_route	direto	LAYOUT_JOURNEYSURFLINK00800	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00801	marine_route	direto	LAYOUT_JOURNEYSURFLINK00801	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00802	marine_route	direto	LAYOUT_JOURNEYSURFLINK00802	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00803	marine_route	direto	LAYOUT_JOURNEYSURFLINK00803	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00900	marine_route	direto	LAYOUT_JOURNEYSURFLINK00900	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00901	marine_route	direto	LAYOUT_JOURNEYSURFLINK00901	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00902	marine_route	direto	LAYOUT_JOURNEYSURFLINK00902	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK00903	marine_route	direto	LAYOUT_JOURNEYSURFLINK00903	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01000	marine_route	direto	LAYOUT_JOURNEYSURFLINK01000	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01001	marine_route	direto	LAYOUT_JOURNEYSURFLINK01001	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01100	marine_route	direto	LAYOUT_JOURNEYSURFLINK01100	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01101	marine_route	direto	LAYOUT_JOURNEYSURFLINK01101	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01200	marine_route	direto	LAYOUT_JOURNEYSURFLINK01200	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01201	marine_route	direto	LAYOUT_JOURNEYSURFLINK01201	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01202	marine_route	direto	LAYOUT_JOURNEYSURFLINK01202	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01203	marine_route	direto	LAYOUT_JOURNEYSURFLINK01203	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01300	marine_route	direto	LAYOUT_JOURNEYSURFLINK01300	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01301	marine_route	direto	LAYOUT_JOURNEYSURFLINK01301	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01400	marine_route	direto	LAYOUT_JOURNEYSURFLINK01400	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01401	marine_route	direto	LAYOUT_JOURNEYSURFLINK01401	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01500	marine_route	direto	LAYOUT_JOURNEYSURFLINK01500	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01501	marine_route	direto	LAYOUT_JOURNEYSURFLINK01501	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01600	marine_route	direto	LAYOUT_JOURNEYSURFLINK01600	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01601	marine_route	direto	LAYOUT_JOURNEYSURFLINK01601	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01700	marine_route	direto	LAYOUT_JOURNEYSURFLINK01700	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01701	marine_route	direto	LAYOUT_JOURNEYSURFLINK01701	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01800	marine_route	direto	LAYOUT_JOURNEYSURFLINK01800	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01801	marine_route	direto	LAYOUT_JOURNEYSURFLINK01801	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01900	marine_route	direto	LAYOUT_JOURNEYSURFLINK01900	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01901	marine_route	direto	LAYOUT_JOURNEYSURFLINK01901	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01902	marine_route	direto	LAYOUT_JOURNEYSURFLINK01902	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK01903	marine_route	direto	LAYOUT_JOURNEYSURFLINK01903	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02000	marine_route	direto	LAYOUT_JOURNEYSURFLINK02000	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02001	marine_route	direto	LAYOUT_JOURNEYSURFLINK02001	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02100	marine_route	direto	LAYOUT_JOURNEYSURFLINK02100	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02101	marine_route	direto	LAYOUT_JOURNEYSURFLINK02101	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02102	marine_route	direto	LAYOUT_JOURNEYSURFLINK02102	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02103	marine_route	direto	LAYOUT_JOURNEYSURFLINK02103	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02200	marine_route	direto	LAYOUT_JOURNEYSURFLINK02200	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02201	marine_route	direto	LAYOUT_JOURNEYSURFLINK02201	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02300	marine_route	direto	LAYOUT_JOURNEYSURFLINK02300	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02301	marine_route	direto	LAYOUT_JOURNEYSURFLINK02301	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02400	marine_route	direto	LAYOUT_JOURNEYSURFLINK02400	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02401	marine_route	direto	LAYOUT_JOURNEYSURFLINK02401	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02500	marine_route	direto	LAYOUT_JOURNEYSURFLINK02500	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02501	marine_route	direto	LAYOUT_JOURNEYSURFLINK02501	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02600	marine_route	direto	LAYOUT_JOURNEYSURFLINK02600	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02601	marine_route	direto	LAYOUT_JOURNEYSURFLINK02601	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02602	marine_route	direto	LAYOUT_JOURNEYSURFLINK02602	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02603	marine_route	direto	LAYOUT_JOURNEYSURFLINK02603	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02604	marine_route	direto	LAYOUT_JOURNEYSURFLINK02604	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02605	marine_route	direto	LAYOUT_JOURNEYSURFLINK02605	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02700	marine_route	direto	LAYOUT_JOURNEYSURFLINK02700	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02701	marine_route	direto	LAYOUT_JOURNEYSURFLINK02701	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02702	marine_route	direto	LAYOUT_JOURNEYSURFLINK02702	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02703	marine_route	direto	LAYOUT_JOURNEYSURFLINK02703	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02704	marine_route	direto	LAYOUT_JOURNEYSURFLINK02704	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02705	marine_route	direto	LAYOUT_JOURNEYSURFLINK02705	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02800	marine_route	direto	LAYOUT_JOURNEYSURFLINK02800	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02801	marine_route	direto	LAYOUT_JOURNEYSURFLINK02801	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02802	marine_route	direto	LAYOUT_JOURNEYSURFLINK02802	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02803	marine_route	direto	LAYOUT_JOURNEYSURFLINK02803	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02900	marine_route	direto	LAYOUT_JOURNEYSURFLINK02900	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK02901	marine_route	direto	LAYOUT_JOURNEYSURFLINK02901	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03000	marine_route	direto	LAYOUT_JOURNEYSURFLINK03000	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03001	marine_route	direto	LAYOUT_JOURNEYSURFLINK03001	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03002	marine_route	direto	LAYOUT_JOURNEYSURFLINK03002	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03003	marine_route	direto	LAYOUT_JOURNEYSURFLINK03003	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03004	marine_route	direto	LAYOUT_JOURNEYSURFLINK03004	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03005	marine_route	direto	LAYOUT_JOURNEYSURFLINK03005	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03006	marine_route	direto	LAYOUT_JOURNEYSURFLINK03006	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03100	marine_route	direto	LAYOUT_JOURNEYSURFLINK03100	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03101	marine_route	direto	LAYOUT_JOURNEYSURFLINK03101	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03102	marine_route	direto	LAYOUT_JOURNEYSURFLINK03102	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03103	marine_route	direto	LAYOUT_JOURNEYSURFLINK03103	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03104	marine_route	direto	LAYOUT_JOURNEYSURFLINK03104	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03200	marine_route	direto	LAYOUT_JOURNEYSURFLINK03200	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03201	marine_route	direto	LAYOUT_JOURNEYSURFLINK03201	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03202	marine_route	direto	LAYOUT_JOURNEYSURFLINK03202	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03203	marine_route	direto	LAYOUT_JOURNEYSURFLINK03203	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03300	marine_route	direto	LAYOUT_JOURNEYSURFLINK03300	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03301	marine_route	direto	LAYOUT_JOURNEYSURFLINK03301	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03400	marine_route	direto	LAYOUT_JOURNEYSURFLINK03400	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03401	marine_route	direto	LAYOUT_JOURNEYSURFLINK03401	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03500	marine_route	direto	LAYOUT_JOURNEYSURFLINK03500	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03501	marine_route	direto	LAYOUT_JOURNEYSURFLINK03501	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03502	marine_route	direto	LAYOUT_JOURNEYSURFLINK03502	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03503	marine_route	direto	LAYOUT_JOURNEYSURFLINK03503	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03504	marine_route	direto	LAYOUT_JOURNEYSURFLINK03504	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03505	marine_route	direto	LAYOUT_JOURNEYSURFLINK03505	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03600	marine_route	direto	LAYOUT_JOURNEYSURFLINK03600	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03601	marine_route	direto	LAYOUT_JOURNEYSURFLINK03601	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03700	marine_route	direto	LAYOUT_JOURNEYSURFLINK03700	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03701	marine_route	direto	LAYOUT_JOURNEYSURFLINK03701	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03702	marine_route	direto	LAYOUT_JOURNEYSURFLINK03702	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03703	marine_route	direto	LAYOUT_JOURNEYSURFLINK03703	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03800	marine_route	direto	LAYOUT_JOURNEYSURFLINK03800	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03801	marine_route	direto	LAYOUT_JOURNEYSURFLINK03801	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03802	marine_route	direto	LAYOUT_JOURNEYSURFLINK03802	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03803	marine_route	direto	LAYOUT_JOURNEYSURFLINK03803	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03804	marine_route	direto	LAYOUT_JOURNEYSURFLINK03804	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03900	marine_route	direto	LAYOUT_JOURNEYSURFLINK03900	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03901	marine_route	direto	LAYOUT_JOURNEYSURFLINK03901	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03902	marine_route	direto	LAYOUT_JOURNEYSURFLINK03902	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK03903	marine_route	direto	LAYOUT_JOURNEYSURFLINK03903	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04000	marine_route	direto	LAYOUT_JOURNEYSURFLINK04000	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04001	marine_route	direto	LAYOUT_JOURNEYSURFLINK04001	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04002	marine_route	direto	LAYOUT_JOURNEYSURFLINK04002	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04003	marine_route	direto	LAYOUT_JOURNEYSURFLINK04003	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04100	marine_route	direto	LAYOUT_JOURNEYSURFLINK04100	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04101	marine_route	direto	LAYOUT_JOURNEYSURFLINK04101	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04102	marine_route	direto	LAYOUT_JOURNEYSURFLINK04102	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04103	marine_route	direto	LAYOUT_JOURNEYSURFLINK04103	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04104	marine_route	direto	LAYOUT_JOURNEYSURFLINK04104	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04200	marine_route	direto	LAYOUT_JOURNEYSURFLINK04200	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04201	marine_route	direto	LAYOUT_JOURNEYSURFLINK04201	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04202	marine_route	direto	LAYOUT_JOURNEYSURFLINK04202	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04203	marine_route	direto	LAYOUT_JOURNEYSURFLINK04203	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04300	marine_route	direto	LAYOUT_JOURNEYSURFLINK04300	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04301	marine_route	direto	LAYOUT_JOURNEYSURFLINK04301	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04302	marine_route	direto	LAYOUT_JOURNEYSURFLINK04302	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04303	marine_route	direto	LAYOUT_JOURNEYSURFLINK04303	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04400	marine_route	direto	LAYOUT_JOURNEYSURFLINK04400	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04401	marine_route	direto	LAYOUT_JOURNEYSURFLINK04401	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04402	marine_route	direto	LAYOUT_JOURNEYSURFLINK04402	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04403	marine_route	direto	LAYOUT_JOURNEYSURFLINK04403	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04404	marine_route	direto	LAYOUT_JOURNEYSURFLINK04404	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04500	marine_route	direto	LAYOUT_JOURNEYSURFLINK04500	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04501	marine_route	direto	LAYOUT_JOURNEYSURFLINK04501	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04502	marine_route	direto	LAYOUT_JOURNEYSURFLINK04502	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04503	marine_route	direto	LAYOUT_JOURNEYSURFLINK04503	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04504	marine_route	direto	LAYOUT_JOURNEYSURFLINK04504	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04600	marine_route	direto	LAYOUT_JOURNEYSURFLINK04600	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04601	marine_route	direto	LAYOUT_JOURNEYSURFLINK04601	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04602	marine_route	direto	LAYOUT_JOURNEYSURFLINK04602	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04603	marine_route	direto	LAYOUT_JOURNEYSURFLINK04603	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04604	marine_route	direto	LAYOUT_JOURNEYSURFLINK04604	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04700	marine_route	direto	LAYOUT_JOURNEYSURFLINK04700	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04701	marine_route	direto	LAYOUT_JOURNEYSURFLINK04701	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04702	marine_route	direto	LAYOUT_JOURNEYSURFLINK04702	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04703	marine_route	direto	LAYOUT_JOURNEYSURFLINK04703	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04800	marine_route	direto	LAYOUT_JOURNEYSURFLINK04800	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04801	marine_route	direto	LAYOUT_JOURNEYSURFLINK04801	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04802	marine_route	direto	LAYOUT_JOURNEYSURFLINK04802	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04900	marine_route	direto	LAYOUT_JOURNEYSURFLINK04900	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04901	marine_route	direto	LAYOUT_JOURNEYSURFLINK04901	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04902	marine_route	direto	LAYOUT_JOURNEYSURFLINK04902	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK04903	marine_route	direto	LAYOUT_JOURNEYSURFLINK04903	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05000	marine_route	direto	LAYOUT_JOURNEYSURFLINK05000	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05001	marine_route	direto	LAYOUT_JOURNEYSURFLINK05001	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05100	marine_route	direto	LAYOUT_JOURNEYSURFLINK05100	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05101	marine_route	direto	LAYOUT_JOURNEYSURFLINK05101	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05200	marine_route	direto	LAYOUT_JOURNEYSURFLINK05200	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05201	marine_route	direto	LAYOUT_JOURNEYSURFLINK05201	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05300	marine_route	direto	LAYOUT_JOURNEYSURFLINK05300	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05301	marine_route	direto	LAYOUT_JOURNEYSURFLINK05301	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05400	marine_route	direto	LAYOUT_JOURNEYSURFLINK05400	malha_antiga	0	0		
+MAP_JOURNEYSURFLINK05401	marine_route	direto	LAYOUT_JOURNEYSURFLINK05401	malha_antiga	0	0		
+MAP_JOURNEYTANOBYDAWNSEA	marine_route	direto	LAYOUT_JOURNEYTANOBYDAWNSEA	malha_antiga	0	0		
+MAP_JOURNEYTHREEISLANDHARBORPORTLODGE	port	direto	LAYOUT_HOUSE3_FRLG	ligacao_ou_warp	0	1		
+MAP_JOURNEYTWOISLANDHARBORPORTLODGE	port	direto	LAYOUT_HOUSE3_FRLG	ligacao_ou_warp	0	1		
+MAP_JOURNEYTWOTHREEMOUTH	marine_route	direto	LAYOUT_JOURNEYTWOTHREEMOUTH	malha_antiga	0	0		
+MAP_JOURNEYTWOTHREEPASSAGE	marine_route	direto	LAYOUT_JOURNEYTWOTHREEPASSAGE	malha_antiga	0	0		
+MAP_JOURNEYWESTRIVER	marine_route	direto	LAYOUT_JOURNEYWESTRIVER	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL10CAP	marine_route	direto	LAYOUT_JOURNEYWORLDFILL10CAP	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL10RIGHT	marine_route	direto	LAYOUT_JOURNEYWORLDFILL10RIGHT	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL11CAP	marine_route	direto	LAYOUT_JOURNEYWORLDFILL11CAP	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL11RIGHT	marine_route	direto	LAYOUT_JOURNEYWORLDFILL11RIGHT	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL20CAP	marine_route	direto	LAYOUT_JOURNEYWORLDFILL20CAP	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL20RIGHT	marine_route	direto	LAYOUT_JOURNEYWORLDFILL20RIGHT	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL21CAP	marine_route	direto	LAYOUT_JOURNEYWORLDFILL21CAP	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL21RIGHT	marine_route	direto	LAYOUT_JOURNEYWORLDFILL21RIGHT	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL30CAP	marine_route	direto	LAYOUT_JOURNEYWORLDFILL30CAP	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL30RIGHT	marine_route	direto	LAYOUT_JOURNEYWORLDFILL30RIGHT	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL31CAP	marine_route	direto	LAYOUT_JOURNEYWORLDFILL31CAP	malha_antiga	0	0		
+MAP_JOURNEYWORLDFILL31RIGHT	marine_route	direto	LAYOUT_JOURNEYWORLDFILL31RIGHT	malha_antiga	0	0		
+MAP_JOURNEYWORLDLANE10	marine_route	direto	LAYOUT_JOURNEYWORLDLANE10	malha_antiga	0	0		
+MAP_JOURNEYWORLDLANE11	marine_route	direto	LAYOUT_JOURNEYWORLDLANE11	malha_antiga	0	0		
+MAP_JOURNEYWORLDLANE20	marine_route	direto	LAYOUT_JOURNEYWORLDLANE20	malha_antiga	0	0		
+MAP_JOURNEYWORLDLANE21	marine_route	direto	LAYOUT_JOURNEYWORLDLANE21	malha_antiga	0	0		
+MAP_JOURNEYWORLDLANE30	marine_route	direto	LAYOUT_JOURNEYWORLDLANE30	malha_antiga	0	0		
+MAP_JOURNEYWORLDLANE31	marine_route	direto	LAYOUT_JOURNEYWORLDLANE31	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA00	marine_route	direto	LAYOUT_JOURNEYWORLDSEA00	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA01	marine_route	direto	LAYOUT_JOURNEYWORLDSEA01	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA02	marine_route	direto	LAYOUT_JOURNEYWORLDSEA02	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA03	marine_route	direto	LAYOUT_JOURNEYWORLDSEA03	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA04	marine_route	direto	LAYOUT_JOURNEYWORLDSEA04	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA05	marine_route	direto	LAYOUT_JOURNEYWORLDSEA05	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA06	marine_route	direto	LAYOUT_JOURNEYWORLDSEA06	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA07	marine_route	direto	LAYOUT_JOURNEYWORLDSEA07	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA08	marine_route	direto	LAYOUT_JOURNEYWORLDSEA08	malha_antiga	0	0		
+MAP_JOURNEYWORLDSEA09	marine_route	direto	LAYOUT_JOURNEYWORLDSEA09	malha_antiga	0	0		
+MAP_JOURNEY_CERULEAN_HARBOR	port	direto	LAYOUT_JOURNEY_CERULEAN_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_CINNABAR_HARBOR	port	direto	LAYOUT_JOURNEY_CINNABAR_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_DEWFORD_HARBOR	port	direto	LAYOUT_JOURNEY_DEWFORD_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_FUCHSIA_HARBOR	port	direto	LAYOUT_JOURNEY_FUCHSIA_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_HOENN_CROSSING	marine_route	direto	LAYOUT_JOURNEY_HOENN_CROSSING	prototipo_desativado	0	0		
+MAP_JOURNEY_LAVENDER_HARBOR	port	direto	LAYOUT_JOURNEY_LAVENDER_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_MOSSDEEP_HARBOR	port	direto	LAYOUT_JOURNEY_MOSSDEEP_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_PALLET_HARBOR	port	direto	LAYOUT_JOURNEY_PALLET_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_PETALBURG_HARBOR	port	direto	LAYOUT_JOURNEY_PETALBURG_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_SEVII_FIVE_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_FIVE_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_SEVII_FOUR_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_FOUR_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_SEVII_ONE_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_ONE_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_SEVII_SEVEN_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_SEVEN_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_SEVII_SIX_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_SIX_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_SEVII_THREE_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_THREE_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_SEVII_TWO_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_TWO_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_SOOTOPOLIS_HARBOR	port	direto	LAYOUT_JOURNEY_SOOTOPOLIS_HARBOR	ligacao_ou_warp	0	2		
+MAP_JOURNEY_SOOTOPOLIS_RESCUE	marine_route	direto	LAYOUT_JOURNEY_SOOTOPOLIS_RESCUE	acesso_por_evento	0	0		
+MAP_LILYCOVE_CITY_HARBOR	port	direto	LAYOUT_HARBOR	ligacao_ou_warp	0	2		
+MAP_NAVEL_ROCK_HARBOR	port	indireto	LAYOUT_ISLAND_HARBOR	ligacao_ou_warp	0	1		
+MAP_NAVEL_ROCK_HARBOR_FRLG	port	direto	LAYOUT_ISLAND_HARBOR_FRLG	ligacao_ou_warp	1	1		
+MAP_ONE_ISLAND_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_ONE_PORT	malha_antiga	0	0		
+MAP_ROUTE124	marine_route	direto	LAYOUT_ROUTE124	ligacao_ou_warp	6	1		
+MAP_ROUTE125	marine_route	direto	LAYOUT_ROUTE125	ligacao_ou_warp	4	1		
+MAP_ROUTE126	marine_route	direto	LAYOUT_ROUTE126	ligacao_ou_warp	4	0		
+MAP_ROUTE127	marine_route	direto	LAYOUT_ROUTE127	ligacao_ou_warp	5	0		
+MAP_ROUTE128	marine_route	direto	LAYOUT_ROUTE128	ligacao_ou_warp	5	0		
+MAP_ROUTE129	marine_route	direto	LAYOUT_ROUTE129	ligacao_ou_warp	4	0		
+MAP_ROUTE130	marine_route	direto	LAYOUT_ROUTE130	ligacao_ou_warp	3	0		
+MAP_ROUTE131	marine_route	direto	LAYOUT_ROUTE131_SKY_PILLAR	ligacao_ou_warp	2	1		
+MAP_ROUTE132	marine_route	direto	LAYOUT_ROUTE132	ligacao_ou_warp	2	0		
+MAP_ROUTE133	marine_route	direto	LAYOUT_ROUTE133	ligacao_ou_warp	2	0		
+MAP_ROUTE134	marine_route	direto	LAYOUT_ROUTE134	ligacao_ou_warp	2	0		
+MAP_SEVEN_ISLAND_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_SEVEN_PORT	malha_antiga	0	0		
+MAP_SIX_ISLAND_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_SIX_PORT	malha_antiga	0	0		
+MAP_SLATEPORT_CITY_HARBOR	port	direto	LAYOUT_HARBOR	ligacao_ou_warp	0	4		
+MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F	port	indireto	LAYOUT_SLATEPORT_CITY_STERNS_SHIPYARD_1F	ligacao_ou_warp	0	3		
+MAP_SLATEPORT_CITY_STERNS_SHIPYARD_2F	port	indireto	LAYOUT_SLATEPORT_CITY_STERNS_SHIPYARD_2F	ligacao_ou_warp	0	1		
+MAP_THREE_ISLAND_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_THREE_PORT	malha_antiga	0	0		
+MAP_THREE_ISLAND_PORT	port	direto	LAYOUT_THREE_ISLAND_PORT	ligacao_ou_warp	2	3		
+MAP_TWO_ISLAND_HARBOR	port	direto	LAYOUT_JOURNEY_SEVII_TWO_PORT	malha_antiga	0	0		
+MAP_UNDERWATER_MARINE_CAVE	underwater	indireto	LAYOUT_UNDERWATER_MARINE_CAVE	ligacao_ou_warp	0	1		
+MAP_UNDERWATER_ROUTE105	underwater	indireto	LAYOUT_UNDERWATER_ROUTE105	ligacao_ou_warp	1	2		
+MAP_UNDERWATER_ROUTE124	underwater	indireto	LAYOUT_UNDERWATER_ROUTE124	ligacao_ou_warp	2	0		
+MAP_UNDERWATER_ROUTE125	underwater	indireto	LAYOUT_UNDERWATER_ROUTE125	ligacao_ou_warp	1	2		
+MAP_UNDERWATER_ROUTE126	underwater	indireto	LAYOUT_UNDERWATER_ROUTE126	ligacao_ou_warp	3	1		
+MAP_UNDERWATER_ROUTE127	underwater	indireto	LAYOUT_UNDERWATER_ROUTE127	ligacao_ou_warp	3	2		
+MAP_UNDERWATER_ROUTE128	underwater	indireto	LAYOUT_UNDERWATER_ROUTE128	ligacao_ou_warp	2	1		
+MAP_UNDERWATER_ROUTE129	underwater	indireto	LAYOUT_UNDERWATER_ROUTE129	ligacao_ou_warp	1	2		
+MAP_UNDERWATER_ROUTE134	underwater	indireto	LAYOUT_UNDERWATER_ROUTE134	ligacao_ou_warp	0	1		
+MAP_UNDERWATER_SEAFLOOR_CAVERN	underwater	indireto	LAYOUT_UNDERWATER_SEAFLOOR_CAVERN	ligacao_ou_warp	0	1		
+MAP_UNDERWATER_SEALED_CHAMBER	underwater	indireto	LAYOUT_UNDERWATER_SEALED_CHAMBER	ligacao_ou_warp	0	1		
+MAP_UNDERWATER_SOOTOPOLIS_CITY	underwater	indireto	LAYOUT_UNDERWATER_SOOTOPOLIS_CITY	ligacao_ou_warp	0	2		
