@@ -44,7 +44,77 @@
       "canonical_entries": 1025,
       "phione_markers": 0,
       "manaphy_markers": 1,
-      "proof_zip_sha256": "ca2a1edffb4db5dfd6310e3435f947a956a750f5013b63618c371f997ac03ac4"
+      "proof_zip_sha256": "e103910a680328ad452e102504b6a7924308c55a25e27dcc26e32cd475f71076",
+      "habitats": {
+        "celadon": {
+          "mapa": "CeladonCity_Frlg",
+          "terreno": "Surf",
+          "posicao_inicial": [
+            25,
+            21
+          ],
+          "especie": 283,
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+          "encontro_forcado": false
+        },
+        "evolucao-surskit": {
+          "passed": true,
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+          "case": "surskit",
+          "initial_party_items_and_travel_are_fixtures": true,
+          "item_activation_and_confirmation_are_controller_input": true,
+          "animation_completed": true,
+          "used_item_consumed_once": true,
+          "evolved_species": 284,
+          "level": 22,
+          "held_item_after": 0,
+          "flash_reload_preserves_evolved_species_and_item_quantities": true
+        },
+        "ilha-miragem": {
+          "origem": "Route130",
+          "layout": "Route130_MirageIsland_Layout",
+          "valor_diario_preparado": 48428,
+          "especie": 333,
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+          "encontro_forcado": false
+        },
+        "kanto-1": {
+          "mapa": "Route1_Frlg",
+          "especie": 21,
+          "insignias": 0,
+          "save_sha256": "3f8c485afd5b85e4cc9f5e27c05caf94a0d599dab47886e1d6892e2101808caa",
+          "especies_censo": [
+            21,
+            22,
+            427,
+            428
+          ],
+          "posicao_inicial": [
+            9,
+            32
+          ],
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+          "encontro_forcado": false
+        },
+        "seafloor-12": {
+          "origem": "SeafloorCavern_Entrance",
+          "mapa_batalha": "SeafloorCavern_Room1",
+          "especie": 154,
+          "insignias_regionais_preparadas": 12,
+          "tentativas": 2,
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+          "encontro_forcado": false
+        },
+        "seafloor-6": {
+          "origem": "SeafloorCavern_Entrance",
+          "mapa_batalha": "SeafloorCavern_Room1",
+          "especie": 153,
+          "insignias_regionais_preparadas": 6,
+          "tentativas": 1,
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+          "encontro_forcado": false
+        }
+      }
     },
     "Hard": {
       "parent_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
@@ -85,7 +155,94 @@
       "canonical_entries": 1025,
       "phione_markers": 0,
       "manaphy_markers": 1,
-      "proof_zip_sha256": "082def7547ad776828b477430edf3bf4d6946faf8665f93466199c374457aa5f"
+      "proof_zip_sha256": "09351afc9bb0284d49a6c0fef9224bbb49aba906c0d8f897a5bd9fa8a445559b",
+      "habitats": {
+        "celadon": {
+          "mapa": "CeladonCity_Frlg",
+          "terreno": "Surf",
+          "posicao_inicial": [
+            25,
+            21
+          ],
+          "especie": 283,
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+          "encontro_forcado": false
+        },
+        "evolucao-surskit": {
+          "passed": true,
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+          "case": "surskit",
+          "initial_party_items_and_travel_are_fixtures": true,
+          "item_activation_and_confirmation_are_controller_input": true,
+          "animation_completed": true,
+          "used_item_consumed_once": true,
+          "evolved_species": 284,
+          "level": 22,
+          "held_item_after": 0,
+          "flash_reload_preserves_evolved_species_and_item_quantities": true
+        },
+        "hoenn-103": {
+          "mapa": "Route103",
+          "especie": 361,
+          "insignias": 0,
+          "save_sha256": "dea6e174d911a136319d8cb177eb484efcb28c9c5be6979b179c4cf844fa8f6f",
+          "especies_censo": [
+            313,
+            361,
+            362,
+            478
+          ],
+          "posicao_inicial": [
+            10,
+            4
+          ],
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+          "encontro_forcado": false
+        },
+        "hoenn-116": {
+          "mapa": "Route116",
+          "especie": 187,
+          "insignias": 1,
+          "save_sha256": "5222e88cfc740605938a89ed3db7e49b9b503db6eccec0471c4435a5e5742dbb",
+          "especies_censo": [
+            187,
+            188,
+            189
+          ],
+          "posicao_inicial": [
+            12,
+            4
+          ],
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+          "encontro_forcado": false
+        },
+        "ilha-miragem": {
+          "origem": "Route130",
+          "layout": "Route130_MirageIsland_Layout",
+          "valor_diario_preparado": 45216,
+          "especie": 334,
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+          "encontro_forcado": false
+        },
+        "seafloor-12": {
+          "origem": "SeafloorCavern_Entrance",
+          "mapa_batalha": "SeafloorCavern_Room1",
+          "especie": 154,
+          "insignias_regionais_preparadas": 12,
+          "tentativas": 2,
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+          "encontro_forcado": false
+        },
+        "seafloor-6": {
+          "origem": "SeafloorCavern_Entrance",
+          "mapa_batalha": "SeafloorCavern_Room1",
+          "especie": 153,
+          "insignias_regionais_preparadas": 6,
+          "tentativas": 1,
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+          "encontro_forcado": false
+        }
+      }
     }
   }
 }

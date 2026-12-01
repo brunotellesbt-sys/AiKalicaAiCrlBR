@@ -42,6 +42,27 @@ def verify(output=None):
             world = json.loads(z.read('mundo/mundo.json'))
             assert world['rom_sha256'] == row['rom_sha256']
             assert world['marcadores_phione'] == 0 and world['marcadores_manaphy'] == 1
+            nature = json.loads(z.read('ecologia/acesso.json'))
+            assert nature == row['nature'] and nature['rom_sha256'] == row['rom_sha256']
+            assert nature['especie'] in (152, 153, 154) and not nature['encontro_forcado']
+            campaign = {'kanto-1': 0} if edition == 'Normal' else {'hoenn-103': 0, 'hoenn-116': 1}
+            stages = {'seafloor-6': (6, 153), 'seafloor-12': (12, 154)}
+            assert set(row['habitats']) == {'celadon', 'ilha-miragem', 'evolucao-surskit', *campaign, *stages}
+            for case, result in row['habitats'].items():
+                filename = 'item-menu-surskit.json' if case == 'evolucao-surskit' else 'acesso.json'
+                assert result == json.loads(z.read('habitats/' + case + '/' + filename))
+                assert result['rom_sha256'] == row['rom_sha256']
+                if case in campaign:
+                    assert result['insignias'] == campaign[case] and result['especie'] in result['especies_censo']
+                if case in stages:
+                    assert (result['insignias_regionais_preparadas'], result['especie']) == stages[case]
+                if case != 'evolucao-surskit':
+                    assert result['encontro_forcado'] is False
+            assert row['habitats']['celadon']['especie'] == 283
+            assert row['habitats']['ilha-miragem']['especie'] in (333, 334)
+            evolution = row['habitats']['evolucao-surskit']
+            assert evolution['evolved_species'] == 284 and evolution['level'] == 22
+            assert evolution['animation_completed'] and evolution['flash_reload_preserves_evolved_species_and_item_quantities']
             for case in ('forward', 'reverse', 'negative'):
                 prefix = 'creche/' + case + '/'
                 result = json.loads(z.read(prefix + 'resultado.json'))

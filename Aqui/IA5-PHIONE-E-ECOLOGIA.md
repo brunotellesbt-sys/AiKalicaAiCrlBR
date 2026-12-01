@@ -31,11 +31,29 @@ O inventário tem uma linha por espécie e identifica a família ecológica quan
 
 | Espécies com pino comum sem correspondência exata no terreno padrão | O que foi encontrado |
 | --- | --- |
-| Chikorita, Bayleef e Meganium | O pino da família usa a entrada da Seafloor Cavern. As tabelas das salas 1 a 8 contêm a família. Em Normal e Hard, parti de um save na entrada, atravessei para a sala 1 e encontrei Chikorita caminhando, em batalha comum. Bayleef e Meganium constam nas tabelas de estágios posteriores. |
-| Masquerain | O pino indica Celadon. O censo encontrou Surskit na água e na pesca em Celadon. A espécie evolui para Masquerain no nível 22. O acesso do jogador à forma evoluída e a indicação mais precisa da Pokédex continuam em revisão. |
-| Swablu e Altaria | O pino indica a Rota 130. A tabela terrestre usa Swablu. O mapa comum é marítimo e o script carrega outro layout quando Mirage Island aparece. A janela de acesso à ilha e as formas encontradas em cada fase precisam de conferência dentro do jogo. |
+| Chikorita, Bayleef e Meganium | A Pokédex marca a entrada da Seafloor Cavern. Atravessei a porta e encontrei os três na **sala 1** nas duas edições. Para os estágios seguintes, preparei saves com 6 insígnias regionais para Bayleef e 12 para Meganium. O jogo sorteou as batalhas durante a caminhada. |
+| Masquerain | A Pokédex marca Celadon. Nas duas edições, encontrei **Surskit** usando Surf no lago. Num teste separado, comecei com Surskit no nível 21, usei um Rare Candy pela bolsa e acompanhei a evolução para **Masquerain no nível 22**. A forma evoluída persistiu ao recarregar. Para quem procura Masquerain, a indicação precisa explicar a evolução. |
+| Swablu e Altaria | A Pokédex marca a Rota 130. A grama fica em **Mirage Island**, que aparece quando o valor diário coincide com o de um Pokémon da equipe. Preparei essa coincidência, salvei e reabri as duas ROMs. Encontrei Swablu e Altaria em batalhas comuns na grama. A indicação precisa mencionar a ilha e sua condição de aparecimento. |
 
-A travessia até a sala 1 e o encontro de Chikorita têm captura de tela e save em cada arquivo de provas. O levantamento dos demais habitats distingue terreno e acesso pela campanha. As jornadas das IAs 2 e 6 ainda precisam confirmar quando o jogador obtém os meios de chegar a cada grupo de locais.
+Os saves das câmaras e da ilha começam próximos ao habitat. O teste de Celadon começa no lago com Surf já ativo. Essas medições confirmam a espécie e o gatilho local. A primeira oportunidade de chegar à caverna, à ilha ou ao lago a partir de cada região inicial ainda depende dos percursos de campanha. [Validador de encontros](../tools/hoenn/validate_phione_ecology_access.py) · [Validador da evolução](../tools/hoenn/validate_item_menu_actions.py)
+
+### Encontros a partir das campanhas das IAs 2 e 6
+
+Abri cópias dos saves das outras IAs nas candidatas. Mantive a equipe, o local, as insígnias e os pré-requisitos de cada partida. Depois de Continue, caminhei com os controles até a primeira batalha selvagem. As três espécies sorteadas aparecem no censo da respectiva rota e a Pokédex indica o mesmo mapa.
+
+| Partida de origem | Insígnias | Local e espécie que apareceu |
+| --- | ---: | --- |
+| IA 6 · Normal, Kanto | 0 | Rota 1, Spearow |
+| IA 2 · Hard, Hoenn | 0 | Rota 103, Snorunt |
+| IA 2 · Hard, Hoenn | 1 | Rota 116, Hoppip |
+
+O manifesto guarda o SHA-256 de cada save de origem, da ROM e do arquivo de provas. Os ZIPs incluem a tela de partida, a batalha e os resultados. [Save da IA 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/36737fa3ce52b78dd43448dc71cef739f1c797e8/Aqui/ia6-kanto/saves/normal-rota1.sav) · [Saves da IA 2](provas-ia2-gen1-4/) · [Manifesto da IA 5](../mods/hoenn/phione-egg/validation.json)
+
+### Verificações antes da integração
+
+Passaram os 12 testes de Sea Routes, o teste que reconstrói os dois patches, os verificadores da versão publicada e os 52 testes dos três módulos de ecologia costeira executados com as fontes históricas. A suíte Hoenn sem as fontes opcionais presentes na primeira execução completou 1.225 testes com 49 pulados.
+
+Com as fontes históricas reconstruídas, a execução ampliada de Hoenn teve **10 erros em 1.239 testes**. Quatro testes de mapas vizinhos e seis de reparo de pedras pararam na autenticação da base histórica C8. O conteúdo dos 32.250 arquivos-fonte confere com o manifesto histórico. Nove arquivos de metadados das camadas têm SHA-256 diferente. O diagnóstico registra os nomes e os hashes para que a IA 1 possa repetir os dez testes com os metadados originais. A integração na versão pública segue pendente. [Diagnóstico C8](../mods/hoenn/phione-egg/ecologia/regressoes-c8.json)
 
 ## Como testar a candidata
 

@@ -21,7 +21,7 @@ move_evolutions = {
     'dipplin': ('DIPPLIN', 'HYDRAPPLE', 'DRAGON_CHEER', 45),
     'girafarig': ('GIRAFARIG', 'FARIGIRAF', 'TWIN_BEAM', 29),
 }
-parser.add_argument('--case', choices=['stone', 'alola-stone', 'kadabra', 'onix', 'pawmo', 'gimmighoul', *move_evolutions], default='stone')
+parser.add_argument('--case', choices=['stone', 'alola-stone', 'kadabra', 'onix', 'pawmo', 'gimmighoul', 'surskit', *move_evolutions], default='stone')
 options = parser.parse_args()
 case = options.case
 sys.argv = [sys.argv[0], '--source', str(options.source), '--library', str(options.library), '--output', str(options.output)]
@@ -110,6 +110,7 @@ fixtures = {
     'alola-stone': (25, 5, 0, constants['SPECIES_RAICHU_ALOLA']),
     'kadabra': (64, 35, 0, 65),
     'onix': (95, 29, constants['ITEM_METAL_COAT'], 208),
+    'surskit': (283, 21, 0, 284),
     'pawmo': (constants['SPECIES_PAWMO'], 35, 0, constants['SPECIES_PAWMOT']),
     'gimmighoul': (constants['SPECIES_GIMMIGHOUL'], 35, 0, constants['SPECIES_GHOLDENGO']),
 }
