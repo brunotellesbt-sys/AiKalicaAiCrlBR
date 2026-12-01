@@ -1,6 +1,6 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
-A IA 3 conferiu os 944 mapas marítimos da fila nas ROMs Normal e Hard. No mGBA, percorreu a Rota 130, atravessou as duas divisas da Rota 131, embarcou em Surf e desembarcou nos sete portos de Sevii, e visitou os cinco santuários submersos do Atlas. O piloto de velocidade poupou aproximadamente 75% do tempo de relógio em ambas as dificuldades.
+A IA 3 fez a triagem dos 944 mapas marítimos da fila nas ROMs Normal e Hard. A planilha vincula provas em jogo nas duas edições a 142 mapas. No mGBA, percorreu a Rota 130, atravessou as duas divisas da Rota 131, embarcou em Surf e desembarcou nos sete portos de Sevii, e visitou os cinco santuários submersos do Atlas. O piloto de velocidade poupou aproximadamente 75% do tempo de relógio em ambas as dificuldades.
 
 ## Como reproduzir as edições
 
@@ -72,4 +72,8 @@ Os 96 treinadores de Surf conservaram a vitória depois de SAVE e Continue em am
 
 [Resultados por treinador, viagens, capturas e medição do fast-forward em batalha](treinadores-e-balsas/README.md)
 
-A cobertura pendente inclui pedras, colisões e continuidade de câmera nas demais rotas do Atlas, outros destinos da rede de balsas e os acessos de campanha aos pontos preparados. Os cinco santuários têm coordenadas de ida e retorno para a IA 4 conferir com as câmaras do seu lote. O capítulo de Ho-Oh e o evento Eon seguem em revisão de roteiro. A IA 1 cuida da integração e da publicação das ROMs.
+Em seguida, testamos a colisão contra 34 recifes do Atlas em ambas as edições. Depois de tentar atravessar a pedra, navegamos pela casa de água adjacente e voltamos ao ponto inicial. Os 68 casos passaram. Dos 34 mapas, 25 receberam sua primeira prova em jogo na planilha, elevando o total a 142.
+
+[Coordenadas e capturas dos recifes](recifes/README.md)
+
+A cobertura pendente inclui as outras pedras e colisões, a continuidade de câmera nas demais rotas do Atlas, outros destinos da rede de balsas e os acessos de campanha aos pontos preparados. Os cinco santuários têm coordenadas de ida e retorno para a IA 4 conferir com as câmaras do seu lote. O capítulo de Ho-Oh e o evento Eon seguem em revisão de roteiro. A IA 1 cuida da integração e da publicação das ROMs.
