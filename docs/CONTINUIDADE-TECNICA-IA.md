@@ -1,3 +1,7 @@
+## 1/12/2026 — IA 2 abriu o PR e retomou pela Rota 116
+
+O [PR #126](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/126) reúne as provas Gen 1–4 de May, Leaf, Roxanne, Eren e da aceleração. Rota 116 passou em SAVE e Continue em um percurso saído de Rustboro anterior à cura da Rota 25. O guarda do ginásio em Dewford cita a Team Aqua e a sequência documentada exige recuperar os Devon Goods em Rusturf. O próximo marco é completar essa missão e conquistar a segunda insígnia para abordar Luffy na Rota 106. Reproduzi divergência de exibição nas duas ROMs. O menu inicial mostra BADGES 2 nos saves pós-Eren, embora o Trainer Card confirme Hoenn 1/8, Kanto 0/8 e total 1/24. A causa no menu inicial permanece em investigação. [Provas e save da Rota 116](../Aqui/IA2-DIARIO-GEN1-4.md)
+
 ## 1/12/2026 — IA 2 comparou o primeiro Eren no mesmo marco
 
 Após “Continue.”, carreguei a mesma bateria pré-Eren da Hard nas duas ROMs, com uma insígnia total e Mudkip nível 14. Em 12 sorteios por edição, dois pares tinham os mesmos níveis. Com Larvitar 7 e Gible 5, Mudkip terminou com 33/39 PS nas duas. Com Larvitar 9 e Gible 6, só na Hard Gible resistiu ao primeiro Surf e tirou 10 PS com Earthquake. O SAVE da Normal de comparação passou em Continue e o encontro não repetiu. O relatório de arena já existente usa os mesmos hashes em copas distintas. Pendentes Luffy na Rota 106, viajantes posteriores e PWT em condições comparáveis com equipe de campanha. [Dados, capturas e baterias](../Aqui/IA2-DIARIO-GEN1-4.md)
@@ -8,7 +12,7 @@ O pedido mais recente segue “Então continua até chegar lá, lembre-se que ou
 
 ## 1/12/2026 — IA 2 confirmou a primeira insígnia na Hard
 
-A campanha Hard chegou à Stone Badge com Mudkip nível 12 e Paras nível 4, a partir da bateria da Rota 103. A vitória sobre Roxanne usou X Defense, Potions e os golpes da equipe. SAVE e Continue confirmaram 1 insígnia. Na Normal de Hoenn, Treecko nível 6 derrubou Mudkip com Bullet Seed. A amostra de 12 repetições por edição confirmou níveis variáveis no duelo com May. As provas e a bateria estão na [frente da IA 2](../Aqui/IA2-DIARIO-GEN1-4.md). A campanha Normal de Kanto segue na branch `ia6/campanha-normal-kanto`. A comparação dos viajantes e PWT segue pendente.
+A campanha Hard chegou à Stone Badge com Mudkip nível 12 e Paras nível 4, a partir da bateria da Rota 103. A vitória sobre Roxanne usou X Defense, Potions e os golpes da equipe. O Trainer Card após Continue confirmou 1 insígnia. Na Normal de Hoenn, Treecko nível 6 derrubou Mudkip com Bullet Seed. A amostra de 12 repetições por edição confirmou níveis variáveis no duelo com May. As provas e a bateria estão na [frente da IA 2](../Aqui/IA2-DIARIO-GEN1-4.md). A campanha Normal de Kanto segue na branch `ia6/campanha-normal-kanto`. A comparação dos viajantes e PWT segue pendente.
 
 ## 30/11/2026 — IA 2 começou a campanha Gen 1–4
 
