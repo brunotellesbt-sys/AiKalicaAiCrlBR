@@ -1,0 +1,24 @@
+{
+  "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+  "save_state_start": "blaine-gym-leader",
+  "authorized_shortcut": "Added four Rare Candies in one vacant bag slot before battle. All consumptions and evolution use controller input.",
+  "item": 102,
+  "quantity": 4,
+  "bag_slot_saveblock_offset": "0x568",
+  "before_words": [
+    114,
+    42685,
+    28,
+    42682,
+    0,
+    42684
+  ],
+  "after_words": [
+    114,
+    42685,
+    28,
+    42682,
+    102,
+    42680
+  ]
+}
