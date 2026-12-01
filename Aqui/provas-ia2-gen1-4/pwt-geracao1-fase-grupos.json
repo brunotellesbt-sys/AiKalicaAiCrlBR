@@ -1,0 +1,163 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "cup": "Generation 1",
+  "group": 1,
+  "initial_battery": "PWT-Dome-equipe-campanha.sav",
+  "initial_battery_sha256": "a6f771a45285e2857be222099e46f1e5bf310cf89d8547a37028c08a2c92a472",
+  "first_battle": "pwt-copa-geracao1.json",
+  "replay_remaining_battles": {
+    "file": "pwt-geracao1-controles-grupos.json.gz",
+    "uncompressed_sha256": "589d69c360e893c34ed888dbaffb9babc73dba2a5d0df452608652f691899be8",
+    "identical_in_both_editions": true,
+    "start": "Bruno first turn menu after clearing the Hitmontop send-out animation, active Marshtomp",
+    "frames": 34854,
+    "battle_actions": "Select Surf, Scratch, Sludge, Tackle, Poison Sting or Gust for the corresponding active Pok\u00e9mon, then choose the first conscious reserve when the active Pok\u00e9mon faints. All inputs are native controller actions."
+  },
+  "total_matches": 4,
+  "total_wins": 0,
+  "total_losses": 4,
+  "total_points": 0,
+  "eliminated_in_group_stage": true,
+  "total_knockouts_for": 2,
+  "total_knockouts_against": 24,
+  "editions": {
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "matches": [
+        {
+          "match": 1,
+          "opponent": "Erika",
+          "score": "loss",
+          "knockouts_for": 1,
+          "knockouts_against": 6,
+          "points": 0
+        },
+        {
+          "match": 2,
+          "opponent": "Bruno",
+          "score": "loss",
+          "knockouts_for": 0,
+          "knockouts_against": 6,
+          "points": 0,
+          "frame_from_bruno": 11400,
+          "last_enemy_party_hp": [
+            53,
+            125,
+            219,
+            197,
+            145,
+            156
+          ]
+        },
+        {
+          "match": 3,
+          "opponent": "Red",
+          "score": "loss",
+          "knockouts_for": 1,
+          "knockouts_against": 6,
+          "points": 0,
+          "frame_from_bruno": 25188,
+          "last_enemy_party_hp": [
+            0,
+            153,
+            154,
+            110,
+            237,
+            205
+          ]
+        },
+        {
+          "match": 4,
+          "opponent": "Sabrina",
+          "score": "loss",
+          "knockouts_for": 0,
+          "knockouts_against": 6,
+          "points": 0,
+          "frame_from_bruno": 34150,
+          "last_enemy_party_hp": [
+            7,
+            155,
+            170,
+            202,
+            140,
+            192
+          ]
+        }
+      ],
+      "returned_party_checksum": "03792721b24dc4c32ee17b7ac79d74da6a68c8e0e978038a03ba215a880fe50c",
+      "party_restored_byte_exact": true,
+      "cold_continue_party_byte_exact": true,
+      "save_after_elimination": "PWT-recepcao-pos-eliminacao-normal.sav",
+      "save_after_elimination_sha256": "80ff2ffa34ae50134ba1f8bbe88b4b368d9de13b65c961be343e20264f2b71b6"
+    },
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "matches": [
+        {
+          "match": 1,
+          "opponent": "Erika",
+          "score": "loss",
+          "knockouts_for": 1,
+          "knockouts_against": 6,
+          "points": 0
+        },
+        {
+          "match": 2,
+          "opponent": "Bruno",
+          "score": "loss",
+          "knockouts_for": 0,
+          "knockouts_against": 6,
+          "points": 0,
+          "frame_from_bruno": 11400,
+          "last_enemy_party_hp": [
+            53,
+            125,
+            219,
+            197,
+            145,
+            156
+          ]
+        },
+        {
+          "match": 3,
+          "opponent": "Red",
+          "score": "loss",
+          "knockouts_for": 1,
+          "knockouts_against": 6,
+          "points": 0,
+          "frame_from_bruno": 25188,
+          "last_enemy_party_hp": [
+            0,
+            153,
+            154,
+            110,
+            237,
+            205
+          ]
+        },
+        {
+          "match": 4,
+          "opponent": "Sabrina",
+          "score": "loss",
+          "knockouts_for": 0,
+          "knockouts_against": 6,
+          "points": 0,
+          "frame_from_bruno": 34150,
+          "last_enemy_party_hp": [
+            7,
+            155,
+            170,
+            202,
+            140,
+            192
+          ]
+        }
+      ],
+      "returned_party_checksum": "03792721b24dc4c32ee17b7ac79d74da6a68c8e0e978038a03ba215a880fe50c",
+      "party_restored_byte_exact": true,
+      "cold_continue_party_byte_exact": true,
+      "save_after_elimination": "PWT-recepcao-pos-eliminacao-hard.sav",
+      "save_after_elimination_sha256": "b596b366f4a2109cb5ad491cda4e392a734ac51c5cc3535b198e3ce8cf87e72b"
+    }
+  }
+}

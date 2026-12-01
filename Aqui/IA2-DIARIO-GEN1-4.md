@@ -162,3 +162,18 @@ Abri cópias dessa bateria nas duas ROMs, interagi com o guia do Battle Dome e f
 Erika foi a primeira adversária nas duas edições. Os atributos iniciais dos seis Pokémon de Erika e dos seis do jogador coincidiram. Drifloon entrou sobre Giga Drain de Vileplume e ficou com 152/197 PS nas duas. Gulpin derrubou Vileplume com Sludge e Exeggutor terminou o combate. Em uma das rodadas, Psyshock deixou Marshtomp com 11/177 PS nas duas. A primeira partida terminou com **um nocaute do jogador, seis de Erika e zero pontos** em Normal e Hard. O resultado é de uma luta por edição. [Anúncio Hard](provas-ia2-gen1-4/hard-pwt-first-round-announcement.png) · [Anúncio Normal](provas-ia2-gen1-4/normal-pwt-first-round-announcement.png) · [Giga Drain](provas-ia2-gen1-4/pwt-vileplume-first-move.png) · [Tabela Hard](provas-ia2-gen1-4/hard-pwt-erika-result.png) · [Tabela Normal](provas-ia2-gen1-4/normal-pwt-erika-result.png)
 
 O jogo ofereceu Bruno na segunda partida. Em um teste a partir desse ponto, Hitmontop abriu nas duas edições e a equipe do jogador voltou com todos os PS ao nível 50. No percurso salvo, retirei a inscrição no convite para a segunda rodada. A equipe da campanha foi restaurada byte a byte e permaneceu igual após SAVE e Continue na recepção. As baterias finais das duas edições têm o mesmo SHA-256, `58e1dfe870c21b0873601dcbfa8dc8af43236c11d03402ac90a9a442068ee627`. [Bruno Hard](provas-ia2-gen1-4/hard-pwt-bruno-first-mon.png) · [Bruno Normal](provas-ia2-gen1-4/normal-pwt-bruno-first-mon.png) · [Bateria após a retirada](provas-ia2-gen1-4/PWT-recepcao-pos-Erika.sav) · [Continue Hard](provas-ia2-gen1-4/hard-pwt-reopen-after-erika.png) · [Continue Normal](provas-ia2-gen1-4/normal-pwt-reopen-after-erika.png)
+
+#### Fase de grupos completa
+
+Retomei a partida contra Bruno nas duas ROMs a partir do menu do primeiro turno. Nas três lutas restantes, um controle automatizado selecionou Surf, Scratch, Sludge, Tackle, Poison Sting ou Gust conforme o Pokémon em campo. Após um nocaute, escolheu a primeira reserva com PS. O fluxo gerou a mesma sequência de comandos nas duas edições. [Registro de controles a partir de Bruno](provas-ia2-gen1-4/pwt-geracao1-controles-grupos.json.gz)
+
+| Adversário | Resultado em Normal e Hard | Nocautes a favor | Nocautes sofridos |
+| --- | --- | ---: | ---: |
+| Erika | Derrota | 1 | 6 |
+| Bruno | Derrota | 0 | 6 |
+| Red | Derrota | 1 | 6 |
+| Sabrina | Derrota | 0 | 6 |
+
+As duas equipes terminaram com **zero pontos e eliminação no grupo**. Os PS restantes de cada adversário após Bruno, Red e Sabrina coincidiram. A comparação cobre uma inscrição por edição, com a mesma equipe e as mesmas decisões. [Tabela após Bruno Hard](provas-ia2-gen1-4/hard-pwt-full-board-1.png) · [Tabela após Red Normal](provas-ia2-gen1-4/normal-pwt-full-board-2.png) · [Eliminação Hard](provas-ia2-gen1-4/hard-pwt-eliminated.png) · [Eliminação Normal](provas-ia2-gen1-4/normal-pwt-eliminated.png) · [Placar, PS e hashes](provas-ia2-gen1-4/pwt-geracao1-fase-grupos.json)
+
+A equipe voltou com os mesmos 600 bytes dos Pokémon, inclusive níveis, PS e PP anteriores à inscrição. A conferência passou após a eliminação e após SAVE e Continue na recepção. Cada bateria pós-eliminação tem seu próprio SHA-256. [Save Hard](provas-ia2-gen1-4/PWT-recepcao-pos-eliminacao-hard.sav) · [Save Normal](provas-ia2-gen1-4/PWT-recepcao-pos-eliminacao-normal.sav)
