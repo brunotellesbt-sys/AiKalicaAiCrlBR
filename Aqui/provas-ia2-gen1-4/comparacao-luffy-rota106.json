@@ -1,0 +1,168 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "approach": {
+    "from": "Dewford Town (14,0)",
+    "direction": "up",
+    "to": "Route 106 (74,19)",
+    "map_group": 0,
+    "map_num": 21
+  },
+  "batteries": {
+    "1": {
+      "name": "Dewford-antes-Luffy-1.sav",
+      "sha256": "3bf8ee82f37e2a0d3d75204603c56d75546b85eeb95bce3c1b96aef0c43e58d1",
+      "hoenn": 1,
+      "kanto": 0,
+      "extra": 0,
+      "total": 1
+    },
+    "2": {
+      "name": "Dewford-antes-Luffy-2-atalho.sav",
+      "sha256": "644b666ab9d8d6a936e106a4414315dc3954806e670b6c4299bcdb2f140ffd3f",
+      "hoenn": 1,
+      "kanto": 1,
+      "extra": 0,
+      "total": 2
+    }
+  },
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "battle_start": {
+        "marshtomp": {
+          "level": 16,
+          "current_hp": 50,
+          "max_hp": 50,
+          "attack": 34,
+          "defense": 29,
+          "speed": 24,
+          "special_attack": 27,
+          "special_defense": 31
+        },
+        "paras": {
+          "level": 4,
+          "current_hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        },
+        "solrock": {
+          "level": 7,
+          "current_hp": 36,
+          "max_hp": 36,
+          "attack": 26,
+          "defense": 19,
+          "speed": 16,
+          "special_attack": 12,
+          "special_defense": 16
+        },
+        "lotad": {
+          "level": 8,
+          "current_hp": 31,
+          "max_hp": 31,
+          "attack": 10,
+          "defense": 12,
+          "speed": 12,
+          "special_attack": 19,
+          "special_defense": 15
+        }
+      },
+      "one_badge_approach": false,
+      "frames_observed_with_one_badge": 480,
+      "two_badge_approach": true,
+      "energy_ball_damage": 36,
+      "marshtomp_after": {
+        "level": 16,
+        "current_hp": 14,
+        "max_hp": 50,
+        "attack": 34,
+        "defense": 29,
+        "speed": 24,
+        "special_attack": 27,
+        "special_defense": 31
+      },
+      "prize": 3000,
+      "won_with": [
+        "Surf",
+        "Rock Smash",
+        "Rock Smash"
+      ],
+      "post_win_battery": "Route106-Luffy1-Hard-atalho.sav",
+      "post_win_battery_sha256": "c892e5ff9340674937bb5b55f4976f4d4e6ecc5f19c785f9343e7abff82af06d",
+      "cold_continue_reentered_route_no_repeat": true
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "battle_start": {
+        "marshtomp": {
+          "level": 16,
+          "current_hp": 50,
+          "max_hp": 50,
+          "attack": 34,
+          "defense": 29,
+          "speed": 24,
+          "special_attack": 27,
+          "special_defense": 31
+        },
+        "paras": {
+          "level": 4,
+          "current_hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        },
+        "solrock": {
+          "level": 7,
+          "current_hp": 34,
+          "max_hp": 34,
+          "attack": 24,
+          "defense": 16,
+          "speed": 14,
+          "special_attack": 10,
+          "special_defense": 14
+        },
+        "lotad": {
+          "level": 8,
+          "current_hp": 29,
+          "max_hp": 29,
+          "attack": 8,
+          "defense": 9,
+          "speed": 9,
+          "special_attack": 17,
+          "special_defense": 13
+        }
+      },
+      "one_badge_approach": false,
+      "frames_observed_with_one_badge": 480,
+      "two_badge_approach": true,
+      "energy_ball_damage": 28,
+      "marshtomp_after": {
+        "level": 16,
+        "current_hp": 22,
+        "max_hp": 50,
+        "attack": 34,
+        "defense": 29,
+        "speed": 24,
+        "special_attack": 27,
+        "special_defense": 31
+      },
+      "prize": 3000,
+      "won_with": [
+        "Surf",
+        "Rock Smash",
+        "Rock Smash"
+      ],
+      "post_win_battery": "Route106-Luffy1-Normal-atalho.sav",
+      "post_win_battery_sha256": "5d90c394492c2d12d30dd59b218b415a3353d69a8a22827cb13f4e7be3ac0ddc",
+      "cold_continue_reentered_route_no_repeat": true
+    }
+  },
+  "campaign_normal_ia6": false,
+  "comparison_start_origin": "Hard campaign after Blaine, with four Rare Candies added before Blaine. No game memory written during the Luffy trip, matches or victory checks."
+}

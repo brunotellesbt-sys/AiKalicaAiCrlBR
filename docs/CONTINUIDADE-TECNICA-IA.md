@@ -1,5 +1,47 @@
 01/12/2026 — IA 5, duas candidatas Gen 1–4. Creche, ovo, eclosão, SAVE/Continue, compatibilidade zero de Phione com Ditto e Pokédex validados no mGBA. Os registros e os dois hashes estão em Aqui/IA5-PHIONE-E-ECOLOGIA.md e mods/hoenn/phione-egg/validation.json. Acesso de campanha e três famílias com divergências locais continuam em revisão. Integração e publicação pertencem à IA 1.
 
+## 1/12/2026 — IA 2 completou a fase de grupos do PWT nas duas edições
+
+Após “Continue”, joguei as quatro partidas da Copa da Geração 1 nas duas Gen 1–4, com a mesma equipe. Erika, Bruno, Red e Sabrina venceram nas duas. O jogador terminou com dois nocautes, zero pontos e eliminação. Da segunda partida em diante, registrei a mesma sequência de controles produzida por uma rotina de ataque e troca. Ao voltar à recepção, a equipe foi restaurada byte a byte. SAVE e Continue preservaram a restauração nos dois saves. A preparação de acesso por teletransporte e quatro capturas com Master Balls adicionadas está no diário. Pendentes o acesso natural à Frontier, o mata-mata com equipe competitiva e a retomada dos viajantes. [Provas no PR #126](../Aqui/IA2-DIARIO-GEN1-4.md)
+
+## 1/12/2026 — IA 2 comparou a primeira rodada da mesma copa do PWT
+
+Após “Continue”, preparei uma cópia do save pós-Luffy para o Battle Dome. O teletransporte de Continue encurtou as idas às rotas e a viagem à Frontier. Quatro Pokémon foram capturados pelos controles com Master Balls adicionadas à cópia. As duas ROMs fizeram a inscrição pelo balcão na Copa da Geração 1, com a mesma equipe. Os 12 Pokémon começaram no nível 50 com os mesmos atributos por confronto nas duas edições. Erika venceu por seis nocautes a um nas duas, e Bruno foi anunciado em seguida. A retirada no convite seguinte restaurou a equipe original byte a byte, também após SAVE e Continue. A campanha até a Frontier, as demais rodadas e os encontros seguintes de Eren e Luffy ficam pendentes. [Diário e prova](../Aqui/IA2-DIARIO-GEN1-4.md)
+
+## 1/12/2026 — IA 2 venceu o primeiro Luffy nas duas edições
+
+Após “Continue”, o primeiro Luffy apareceu ao cruzar de Dewford para a Rota 106 com a Stone Badge de Hoenn e a Volcano Badge de Kanto. O controle com uma insígnia na mesma divisa ficou sem abordagem em ambas as edições. O teste usa cópias do mesmo save Hard, com Marshtomp nível 16 após o atalho de quatro Rare Candies antes de Blaine. Solrock nível 7 caiu com Surf e Lotad nível 8 com dois Rock Smashes. Energy Ball tirou 36 PS na Hard e 28 PS na Normal. SAVE e Continue confirmaram a vitória e a ausência de nova abordagem ao cruzar de novo. O PR #126 preserva também o percurso paralelo via Wattson. A balsa de Dewford orientou nas duas edições que a primeira viagem à Battle Frontier exige o serviço local do S.S. Tidal, título de campeão de Hoenn e S.S. Ticket. Pendentes os marcos seguintes, a campanha da IA 6 e a comparação de PWT na mesma copa. [Diário, hashes e saves](../Aqui/IA2-DIARIO-GEN1-4.md)
+
+1/12/2026 — IA 2, segunda insígnia e primeiro Luffy
+
+Pedido mais recente do autor: “continue”. O percurso de Hoenn, em paralelo ao de Cinnabar, avançou da bateria pós-Eren por Rusturf e obteve a Dynamo Badge em Mauville. SAVE do ginásio e bateria comum antes do primeiro Luffy em Aqui/provas-ia2-gen1-4/luffy-rota106. Ambas as edições reabriram a bateria da Granite Cave e acionaram Luffy na Rota 106. Solrock 12 e Lotad 11 foram idênticos em nível. Lotad encerrou as duas tentativas. Progresso, atalhos, hashes e provas em Aqui/IA2-DIARIO-GEN1-4.md. Próximo marco: vencer Luffy, salvar, reabrir e prosseguir para os demais encontros e o PWT.
+
+## 1/12/2026 — IA 2 conquistou a segunda insígnia com Blaine
+
+O autor pediu “Continue” e perguntou por que seguir a ordem padrão. Petalburg e Dewford ficaram bloqueados pela Team Aqua com uma insígnia de Hoenn. Em um percurso saído da campanha Hard anterior ao atalho da Rota 25, a balsa levou a Cinnabar e Blaine aceitou o desafio como primeiro ginásio de Kanto. Ponyta derrubou Mudkip nível 12 com Wild Charge. Quatro Rare Candies em uma cópia aceleraram a evolução, e Marshtomp venceu Ponyta nível 10 e Growlithe nível 15 com Surf, usando os controles. SAVE e Continue preservaram Hoenn 1/8 e Kanto 1/8, total 2/24. O próximo marco é a Rota 106. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md)
+
+## 1/12/2026 — IA 2 abriu o PR e retomou pela Rota 116
+
+O [PR #126](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/126) reúne as provas Gen 1–4 de May, Leaf, Roxanne, Eren e da aceleração. Rota 116 passou em SAVE e Continue em um percurso saído de Rustboro anterior à cura da Rota 25. O guarda do ginásio em Dewford cita a Team Aqua e a sequência documentada exige recuperar os Devon Goods em Rusturf. O próximo marco é completar essa missão e conquistar a segunda insígnia para abordar Luffy na Rota 106. Reproduzi divergência de exibição nas duas ROMs. O menu inicial mostra BADGES 2 nos saves pós-Eren, embora o Trainer Card confirme Hoenn 1/8, Kanto 0/8 e total 1/24. A causa no menu inicial permanece em investigação. [Provas e save da Rota 116](../Aqui/IA2-DIARIO-GEN1-4.md)
+
+## 1/12/2026 — IA 2 comparou o primeiro Eren no mesmo marco
+
+Após “Continue.”, carreguei a mesma bateria pré-Eren da Hard nas duas ROMs, com uma insígnia total e Mudkip nível 14. Em 12 sorteios por edição, dois pares tinham os mesmos níveis. Com Larvitar 7 e Gible 5, Mudkip terminou com 33/39 PS nas duas. Com Larvitar 9 e Gible 6, só na Hard Gible resistiu ao primeiro Surf e tirou 10 PS com Earthquake. O SAVE da Normal de comparação passou em Continue e o encontro não repetiu. O relatório de arena já existente usa os mesmos hashes em copas distintas. Pendentes Luffy na Rota 106, viajantes posteriores e PWT em condições comparáveis com equipe de campanha. [Dados, capturas e baterias](../Aqui/IA2-DIARIO-GEN1-4.md)
+
+## 1/12/2026 — IA 2 venceu o primeiro Eren na Hard e comparou Leaf
+
+O pedido mais recente segue “Então continua até chegar lá, lembre-se que outras ia tão fazendo o trabalho ao mesmo tempo”, seguido de “Continue.” Eren apareceu na Rota 4 com a Stone Badge de Hoenn como única insígnia total. Mudkip nível 14 venceu Larvitar e Gible nível 6 e terminou com 21/39 PS. SAVE e Continue preservaram a vitória e a insígnia. A bateria de Eren descende de uma cópia em que um atalho curou Mudkip antes do trecho final da Rota 25. A bateria da Stone Badge é anterior a esse atalho. Em cópias do save pré-Leaf da IA 6, Leaf Storm derrubou Squirtle no primeiro turno em ambas as ROMs. Restam a comparação de Eren na Normal, os marcos de Luffy e de Eren seguintes e a comparação no PWT. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md)
+
+## 1/12/2026 — IA 2 confirmou a primeira insígnia na Hard
+
+A campanha Hard chegou à Stone Badge com Mudkip nível 12 e Paras nível 4, a partir da bateria da Rota 103. A vitória sobre Roxanne usou X Defense, Potions e os golpes da equipe. O Trainer Card após Continue confirmou 1 insígnia. Na Normal de Hoenn, Treecko nível 6 derrubou Mudkip com Bullet Seed. A amostra de 12 repetições por edição confirmou níveis variáveis no duelo com May. As provas e a bateria estão na [frente da IA 2](../Aqui/IA2-DIARIO-GEN1-4.md). A campanha Normal de Kanto segue na branch `ia6/campanha-normal-kanto`. A comparação dos viajantes e PWT segue pendente.
+
+## 30/11/2026 — IA 2 começou a campanha Gen 1–4
+
+O autor atribuiu esta conversa à IA 2 e pediu fast-forward, texto FAST e cheats se necessários, com escopo Gen 1–4 Normal e Hard. O primeiro lote na branch `work/ia2-gen1-4-hoenn`, sobre `4037467`, registrou o resgate de Birch nas duas edições e a vitória sobre May na Rota 103 da Hard com Mudkip nível 5. O primeiro duelo da Hard com May terminou em dois Tackles, com 10/20 PS após três acertos de Bullet Seed do Treecko nível 1. O Continue recuperou a posição, a equipe e o texto FAST. Os testes foram executados por controles em partidas novas. A medição do diálogo deu 10,05 s a 1× e 2,51 s a 4× em 600 quadros, tanto no diálogo quanto no percurso até a Rota 101, e o texto caiu de 189 para 51 quadros. [Diário, hashes, capturas e saves](../Aqui/IA2-DIARIO-GEN1-4.md)
+
+O próximo marco da Hard é a primeira insígnia. A comparação de Eren, Luffy e PWT com equipes de campanha das duas dificuldades continua na frente da IA 2. A integração da candidata fica com a IA 1.
+
 ## 30/11/2026 — Seis frentes para Gen 1–4 Normal e Hard
 
 Pedido do autor: “Da pra fazer todas ao mesmo tempo, né? Com minhas outras I.As? Tem certeza que uma não impactará na outra? Certifique-se disso e atualiza esse documento e os de roteiro na pasta aqui”. O [plano das seis IAs](../Aqui/PLANO-SEIS-IAS-GEN1-4.md) identifica a responsável por cada recurso e os testes conjuntos. A [fila de 1.615 mapas](../Aqui/mapas-seis-ias-gen1-4.tsv) reparte os 944 IDs marítimos e portuários e os 671 dos outros tipos. A partição cobre o inventário do commit `88334274`; a aplicabilidade Gen 1–4 será registrada na triagem.

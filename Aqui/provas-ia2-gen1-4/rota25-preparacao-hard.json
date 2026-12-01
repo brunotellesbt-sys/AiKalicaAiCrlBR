@@ -1,0 +1,31 @@
+{
+  "start": "hard-route25-west5",
+  "route": "Route25 before trainer, immediately after Kelsey",
+  "authorized_shortcut": "Cleared poison and restored Mudkip to its maximum HP in a scratch emulator state",
+  "before": {
+    "level": 14,
+    "hp": 8,
+    "max_hp": 39,
+    "status": 8
+  },
+  "after": {
+    "level": 14,
+    "hp": 39,
+    "max_hp": 39,
+    "status": 0
+  },
+  "writes": [
+    {
+      "bus_address": "0x0203661c",
+      "field": "Mudkip status",
+      "value": 0
+    },
+    {
+      "bus_address": "0x02036622",
+      "field": "Mudkip current HP",
+      "value": 39
+    }
+  ],
+  "campaign_battery_with_Stone_Badge_kept_separate": true,
+  "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda"
+}

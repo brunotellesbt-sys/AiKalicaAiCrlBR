@@ -1,0 +1,733 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "shared_save_sha256": "5fba98c3cc5508e1c85ded8adb6375532f31c8732dfaf9868b4f87bb91933f83",
+  "shared_save_origin": "Hard campaign after Hoenn Stone Badge, including the Route 25 travel-only heal",
+  "campaign_normal_ia6": false,
+  "badges": {
+    "total": 1,
+    "hoenn": 1,
+    "kanto": 0,
+    "extra": 0
+  },
+  "trigger": {
+    "name": "Route4",
+    "map_group": 37,
+    "map_num": 22,
+    "x": 107,
+    "y": 4
+  },
+  "opening_inputs_after_continue": "Left for seven tiles from (6,14), map group 37, number 3. Wait the listed frames after the route entry is sampled.",
+  "script_inputs_after_wait": [
+    "A then wait 179 frames",
+    "A then wait 179 frames",
+    "A then wait 179 frames",
+    "A then wait 179 frames",
+    "A then wait 179 frames",
+    "wait 191 frames",
+    "A then wait 270 frames",
+    "A then wait 440 frames"
+  ],
+  "notes": [
+    "Each A uses one frame followed by a two-frame input release in addition to the listed waits.",
+    "Work copies came from one native cartridge save. There were no writes during encounters.",
+    "Levels were matched afterward using two pairs from the sample. RNG was not matched."
+  ],
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "initial_mudkip": {
+        "level": 14,
+        "hp": 33,
+        "max_hp": 39,
+        "attack": 26,
+        "defense": 21,
+        "speed": 19,
+        "special_attack": 21,
+        "special_defense": 22
+      },
+      "initial_paras": {
+        "level": 4,
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 9,
+        "defense": 11,
+        "speed": 7,
+        "special_attack": 8,
+        "special_defense": 9
+      },
+      "attempts": [
+        {
+          "delay_frames": 0,
+          "larvitar": {
+            "level": 5,
+            "hp": 24,
+            "max_hp": 24,
+            "attack": 17,
+            "defense": 11,
+            "speed": 10,
+            "special_attack": 9,
+            "special_defense": 11
+          },
+          "gible": {
+            "level": 11,
+            "hp": 37,
+            "max_hp": 37,
+            "attack": 30,
+            "defense": 18,
+            "speed": 26,
+            "special_attack": 15,
+            "special_defense": 18
+          }
+        },
+        {
+          "delay_frames": 7,
+          "larvitar": {
+            "level": 4,
+            "hp": 21,
+            "max_hp": 21,
+            "attack": 14,
+            "defense": 10,
+            "speed": 9,
+            "special_attack": 8,
+            "special_defense": 10
+          },
+          "gible": {
+            "level": 9,
+            "hp": 32,
+            "max_hp": 32,
+            "attack": 26,
+            "defense": 15,
+            "speed": 23,
+            "special_attack": 12,
+            "special_defense": 15
+          }
+        },
+        {
+          "delay_frames": 14,
+          "larvitar": {
+            "level": 6,
+            "hp": 27,
+            "max_hp": 27,
+            "attack": 19,
+            "defense": 12,
+            "speed": 11,
+            "special_attack": 10,
+            "special_defense": 12
+          },
+          "gible": {
+            "level": 11,
+            "hp": 37,
+            "max_hp": 37,
+            "attack": 30,
+            "defense": 18,
+            "speed": 26,
+            "special_attack": 15,
+            "special_defense": 18
+          }
+        },
+        {
+          "delay_frames": 22,
+          "larvitar": {
+            "level": 7,
+            "hp": 30,
+            "max_hp": 30,
+            "attack": 22,
+            "defense": 14,
+            "speed": 12,
+            "special_attack": 11,
+            "special_defense": 14
+          },
+          "gible": {
+            "level": 5,
+            "hp": 22,
+            "max_hp": 22,
+            "attack": 16,
+            "defense": 11,
+            "speed": 14,
+            "special_attack": 9,
+            "special_defense": 11
+          }
+        },
+        {
+          "delay_frames": 30,
+          "larvitar": {
+            "level": 8,
+            "hp": 33,
+            "max_hp": 33,
+            "attack": 24,
+            "defense": 15,
+            "speed": 14,
+            "special_attack": 12,
+            "special_defense": 15
+          },
+          "gible": {
+            "level": 8,
+            "hp": 29,
+            "max_hp": 29,
+            "attack": 23,
+            "defense": 14,
+            "speed": 20,
+            "special_attack": 11,
+            "special_defense": 14
+          }
+        },
+        {
+          "delay_frames": 39,
+          "larvitar": {
+            "level": 6,
+            "hp": 27,
+            "max_hp": 27,
+            "attack": 19,
+            "defense": 12,
+            "speed": 11,
+            "special_attack": 10,
+            "special_defense": 12
+          },
+          "gible": {
+            "level": 6,
+            "hp": 24,
+            "max_hp": 24,
+            "attack": 19,
+            "defense": 12,
+            "speed": 16,
+            "special_attack": 9,
+            "special_defense": 12
+          }
+        },
+        {
+          "delay_frames": 48,
+          "larvitar": {
+            "level": 9,
+            "hp": 36,
+            "max_hp": 36,
+            "attack": 26,
+            "defense": 16,
+            "speed": 15,
+            "special_attack": 13,
+            "special_defense": 16
+          },
+          "gible": {
+            "level": 6,
+            "hp": 24,
+            "max_hp": 24,
+            "attack": 19,
+            "defense": 12,
+            "speed": 16,
+            "special_attack": 9,
+            "special_defense": 12
+          }
+        },
+        {
+          "delay_frames": 58,
+          "larvitar": {
+            "level": 9,
+            "hp": 36,
+            "max_hp": 36,
+            "attack": 26,
+            "defense": 16,
+            "speed": 15,
+            "special_attack": 13,
+            "special_defense": 16
+          },
+          "gible": {
+            "level": 8,
+            "hp": 29,
+            "max_hp": 29,
+            "attack": 23,
+            "defense": 14,
+            "speed": 20,
+            "special_attack": 11,
+            "special_defense": 14
+          }
+        },
+        {
+          "delay_frames": 70,
+          "larvitar": {
+            "level": 5,
+            "hp": 24,
+            "max_hp": 24,
+            "attack": 17,
+            "defense": 11,
+            "speed": 10,
+            "special_attack": 9,
+            "special_defense": 11
+          },
+          "gible": {
+            "level": 6,
+            "hp": 24,
+            "max_hp": 24,
+            "attack": 19,
+            "defense": 12,
+            "speed": 16,
+            "special_attack": 9,
+            "special_defense": 12
+          }
+        },
+        {
+          "delay_frames": 83,
+          "larvitar": {
+            "level": 8,
+            "hp": 33,
+            "max_hp": 33,
+            "attack": 24,
+            "defense": 15,
+            "speed": 14,
+            "special_attack": 12,
+            "special_defense": 15
+          },
+          "gible": {
+            "level": 6,
+            "hp": 24,
+            "max_hp": 24,
+            "attack": 19,
+            "defense": 12,
+            "speed": 16,
+            "special_attack": 9,
+            "special_defense": 12
+          }
+        },
+        {
+          "delay_frames": 97,
+          "larvitar": {
+            "level": 6,
+            "hp": 27,
+            "max_hp": 27,
+            "attack": 19,
+            "defense": 12,
+            "speed": 11,
+            "special_attack": 10,
+            "special_defense": 12
+          },
+          "gible": {
+            "level": 8,
+            "hp": 29,
+            "max_hp": 29,
+            "attack": 23,
+            "defense": 14,
+            "speed": 20,
+            "special_attack": 11,
+            "special_defense": 14
+          }
+        },
+        {
+          "delay_frames": 112,
+          "larvitar": {
+            "level": 11,
+            "hp": 42,
+            "max_hp": 42,
+            "attack": 31,
+            "defense": 19,
+            "speed": 17,
+            "special_attack": 16,
+            "special_defense": 19
+          },
+          "gible": {
+            "level": 6,
+            "hp": 24,
+            "max_hp": 24,
+            "attack": 19,
+            "defense": 12,
+            "speed": 16,
+            "special_attack": 9,
+            "special_defense": 12
+          }
+        }
+      ]
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "initial_mudkip": {
+        "level": 14,
+        "hp": 33,
+        "max_hp": 39,
+        "attack": 26,
+        "defense": 21,
+        "speed": 19,
+        "special_attack": 21,
+        "special_defense": 22
+      },
+      "initial_paras": {
+        "level": 4,
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 9,
+        "defense": 11,
+        "speed": 7,
+        "special_attack": 8,
+        "special_defense": 9
+      },
+      "attempts": [
+        {
+          "delay_frames": 0,
+          "larvitar": {
+            "level": 5,
+            "hp": 23,
+            "max_hp": 23,
+            "attack": 15,
+            "defense": 10,
+            "speed": 9,
+            "special_attack": 8,
+            "special_defense": 10
+          },
+          "gible": {
+            "level": 4,
+            "hp": 18,
+            "max_hp": 18,
+            "attack": 13,
+            "defense": 8,
+            "speed": 11,
+            "special_attack": 7,
+            "special_defense": 8
+          }
+        },
+        {
+          "delay_frames": 7,
+          "larvitar": {
+            "level": 10,
+            "hp": 36,
+            "max_hp": 36,
+            "attack": 26,
+            "defense": 15,
+            "speed": 13,
+            "special_attack": 12,
+            "special_defense": 15
+          },
+          "gible": {
+            "level": 9,
+            "hp": 29,
+            "max_hp": 29,
+            "attack": 23,
+            "defense": 13,
+            "speed": 19,
+            "special_attack": 10,
+            "special_defense": 13
+          }
+        },
+        {
+          "delay_frames": 14,
+          "larvitar": {
+            "level": 8,
+            "hp": 31,
+            "max_hp": 31,
+            "attack": 22,
+            "defense": 13,
+            "speed": 11,
+            "special_attack": 10,
+            "special_defense": 13
+          },
+          "gible": {
+            "level": 9,
+            "hp": 29,
+            "max_hp": 29,
+            "attack": 23,
+            "defense": 13,
+            "speed": 19,
+            "special_attack": 10,
+            "special_defense": 13
+          }
+        },
+        {
+          "delay_frames": 22,
+          "larvitar": {
+            "level": 4,
+            "hp": 20,
+            "max_hp": 20,
+            "attack": 13,
+            "defense": 9,
+            "speed": 8,
+            "special_attack": 7,
+            "special_defense": 9
+          },
+          "gible": {
+            "level": 8,
+            "hp": 27,
+            "max_hp": 27,
+            "attack": 21,
+            "defense": 12,
+            "speed": 17,
+            "special_attack": 9,
+            "special_defense": 12
+          }
+        },
+        {
+          "delay_frames": 30,
+          "larvitar": {
+            "level": 11,
+            "hp": 38,
+            "max_hp": 38,
+            "attack": 28,
+            "defense": 16,
+            "speed": 14,
+            "special_attack": 12,
+            "special_defense": 16
+          },
+          "gible": {
+            "level": 8,
+            "hp": 27,
+            "max_hp": 27,
+            "attack": 21,
+            "defense": 12,
+            "speed": 17,
+            "special_attack": 9,
+            "special_defense": 12
+          }
+        },
+        {
+          "delay_frames": 39,
+          "larvitar": {
+            "level": 10,
+            "hp": 36,
+            "max_hp": 36,
+            "attack": 26,
+            "defense": 15,
+            "speed": 13,
+            "special_attack": 12,
+            "special_defense": 15
+          },
+          "gible": {
+            "level": 7,
+            "hp": 25,
+            "max_hp": 25,
+            "attack": 19,
+            "defense": 11,
+            "speed": 16,
+            "special_attack": 9,
+            "special_defense": 11
+          }
+        },
+        {
+          "delay_frames": 48,
+          "larvitar": {
+            "level": 10,
+            "hp": 36,
+            "max_hp": 36,
+            "attack": 26,
+            "defense": 15,
+            "speed": 13,
+            "special_attack": 12,
+            "special_defense": 15
+          },
+          "gible": {
+            "level": 10,
+            "hp": 31,
+            "max_hp": 31,
+            "attack": 25,
+            "defense": 14,
+            "speed": 20,
+            "special_attack": 11,
+            "special_defense": 14
+          }
+        },
+        {
+          "delay_frames": 58,
+          "larvitar": {
+            "level": 9,
+            "hp": 33,
+            "max_hp": 33,
+            "attack": 24,
+            "defense": 14,
+            "speed": 12,
+            "special_attack": 11,
+            "special_defense": 14
+          },
+          "gible": {
+            "level": 7,
+            "hp": 25,
+            "max_hp": 25,
+            "attack": 19,
+            "defense": 11,
+            "speed": 16,
+            "special_attack": 9,
+            "special_defense": 11
+          }
+        },
+        {
+          "delay_frames": 70,
+          "larvitar": {
+            "level": 10,
+            "hp": 36,
+            "max_hp": 36,
+            "attack": 26,
+            "defense": 15,
+            "speed": 13,
+            "special_attack": 12,
+            "special_defense": 15
+          },
+          "gible": {
+            "level": 5,
+            "hp": 20,
+            "max_hp": 20,
+            "attack": 15,
+            "defense": 9,
+            "speed": 13,
+            "special_attack": 8,
+            "special_defense": 9
+          }
+        },
+        {
+          "delay_frames": 83,
+          "larvitar": {
+            "level": 7,
+            "hp": 28,
+            "max_hp": 28,
+            "attack": 19,
+            "defense": 12,
+            "speed": 10,
+            "special_attack": 9,
+            "special_defense": 12
+          },
+          "gible": {
+            "level": 5,
+            "hp": 20,
+            "max_hp": 20,
+            "attack": 15,
+            "defense": 9,
+            "speed": 13,
+            "special_attack": 8,
+            "special_defense": 9
+          }
+        },
+        {
+          "delay_frames": 97,
+          "larvitar": {
+            "level": 9,
+            "hp": 33,
+            "max_hp": 33,
+            "attack": 24,
+            "defense": 14,
+            "speed": 12,
+            "special_attack": 11,
+            "special_defense": 14
+          },
+          "gible": {
+            "level": 6,
+            "hp": 23,
+            "max_hp": 23,
+            "attack": 17,
+            "defense": 10,
+            "speed": 14,
+            "special_attack": 8,
+            "special_defense": 10
+          }
+        },
+        {
+          "delay_frames": 112,
+          "larvitar": {
+            "level": 5,
+            "hp": 23,
+            "max_hp": 23,
+            "attack": 15,
+            "defense": 10,
+            "speed": 9,
+            "special_attack": 8,
+            "special_defense": 10
+          },
+          "gible": {
+            "level": 8,
+            "hp": 27,
+            "max_hp": 27,
+            "attack": 21,
+            "defense": 12,
+            "speed": 17,
+            "special_attack": 9,
+            "special_defense": 12
+          }
+        }
+      ]
+    }
+  },
+  "played": [
+    {
+      "levels": [
+        7,
+        5
+      ],
+      "hard_delay_frames": 22,
+      "normal_delay_frames": 83,
+      "hard": {
+        "result": "win",
+        "surf_uses": [
+          1,
+          1
+        ],
+        "end_mudkip_hp": [
+          33,
+          39
+        ]
+      },
+      "normal": {
+        "result": "win",
+        "surf_uses": [
+          1,
+          1
+        ],
+        "end_mudkip_hp": [
+          33,
+          39
+        ]
+      }
+    },
+    {
+      "levels": [
+        9,
+        6
+      ],
+      "hard_delay_frames": 48,
+      "normal_delay_frames": 97,
+      "hard": {
+        "result": "win",
+        "surf_uses": [
+          1,
+          2
+        ],
+        "gible_earthquake_damage": 10,
+        "end_mudkip_hp": [
+          25,
+          41
+        ]
+      },
+      "normal": {
+        "result": "win",
+        "surf_uses": [
+          1,
+          1
+        ],
+        "end_mudkip_hp": [
+          35,
+          41
+        ]
+      }
+    },
+    {
+      "hard_delay_frames": 0,
+      "normal_delay_frames": 0,
+      "hard": {
+        "levels": [
+          5,
+          11
+        ],
+        "result": "loss",
+        "gible_ko": [
+          "Mudkip",
+          "Paras"
+        ]
+      },
+      "normal": {
+        "levels": [
+          5,
+          4
+        ],
+        "result": "win",
+        "surf_uses": [
+          1,
+          1
+        ],
+        "end_mudkip_hp": [
+          33,
+          39
+        ]
+      }
+    }
+  ],
+  "normal_comparison_save_after_win_sha256": "682980310d39718c89b293b57ecee2dea2cc9d980a365779485843a3c1e66498"
+}

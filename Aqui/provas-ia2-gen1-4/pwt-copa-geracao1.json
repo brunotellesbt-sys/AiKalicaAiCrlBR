@@ -1,0 +1,646 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "cup_selected": "Generation 1",
+  "mode": "Singles. Six unique Pokemon at level 50.",
+  "eligible_player_team_origin": "Copies of Hard campaign after Luffy. Four additions were caught through cartridge controls using four Master Balls added to a scratch copy.",
+  "captures": [
+    {
+      "species": "Gulpin",
+      "map": "Route 104",
+      "level": 10
+    },
+    {
+      "species": "Venonat",
+      "map": "Route 104",
+      "level": 6
+    },
+    {
+      "species": "Ekans",
+      "map": "Petalburg Woods",
+      "level": 8
+    },
+    {
+      "species": "Drifloon",
+      "map": "Route 101",
+      "level": 9
+    }
+  ],
+  "registered_order": [
+    "Marshtomp",
+    "Paras",
+    "Gulpin",
+    "Venonat",
+    "Ekans",
+    "Drifloon"
+  ],
+  "shared_battery_sha256": "a6f771a45285e2857be222099e46f1e5bf310cf89d8547a37028c08a2c92a472",
+  "campaign_capture_battery_sha256": "bfd6ac6e052cd98c668fa5b7aef2db0da1e87d83ae5de4b93fc9d6fc32ebc553",
+  "fixture": {
+    "travel_method": "One-time Continue warp, before the fixture load. Native Continue rebuilds the destination. The original stored position and map view are retained.",
+    "dome": {
+      "map_group": 26,
+      "map_number": 18,
+      "position": [
+        8,
+        15
+      ]
+    },
+    "saveblock1_continue_warp_offset": "0xC",
+    "saveblock2_warp_status_byte_offset": "0x12",
+    "warp_status_mask": 1,
+    "fight_writes": false,
+    "earlier_rare_candy_shortcut_before_blaine": true,
+    "capture_bag_slot": {
+      "saveblock1_offset": "0x1098",
+      "item_id": 4,
+      "quantity": 4
+    },
+    "initial_campaign_sha256": "c892e5ff9340674937bb5b55f4976f4d4e6ecc5f19c785f9343e7abff82af06d"
+  },
+  "field_controls": {
+    "dome_guide": [
+      "Up, A",
+      "Yes"
+    ],
+    "from_reception_entrance": [
+      "Left six tiles",
+      "Up three tiles",
+      "A"
+    ],
+    "cup_and_team": [
+      "Generation 1",
+      "Enter each slot in party order",
+      "Confirm"
+    ],
+    "first_round": [
+      "Erika",
+      "Switch to Drifloon",
+      "Minimize twice",
+      "Gust",
+      "Gulpin with Sludge",
+      "Ekans with Poison Sting",
+      "Paras with Scratch",
+      "Venonat with Tackle",
+      "Marshtomp with Surf"
+    ],
+    "round2_prompt": [
+      "Bruno",
+      "No to retire"
+    ]
+  },
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "battery_after_retirement_sha256": "58e1dfe870c21b0873601dcbfa8dc8af43236c11d03402ac90a9a442068ee627",
+      "original_party_bytes_sha256": "03792721b24dc4c32ee17b7ac79d74da6a68c8e0e978038a03ba215a880fe50c",
+      "party_at_original_levels": [
+        {
+          "level": 17,
+          "hp": 16,
+          "max_hp": 52,
+          "attack": 36,
+          "defense": 31,
+          "speed": 25,
+          "special_attack": 28,
+          "special_defense": 33
+        },
+        {
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        },
+        {
+          "level": 10,
+          "hp": 35,
+          "max_hp": 35,
+          "attack": 17,
+          "defense": 15,
+          "speed": 15,
+          "special_attack": 15,
+          "special_defense": 17
+        },
+        {
+          "level": 6,
+          "hp": 24,
+          "max_hp": 24,
+          "attack": 14,
+          "defense": 9,
+          "speed": 12,
+          "special_attack": 10,
+          "special_defense": 12
+        },
+        {
+          "level": 8,
+          "hp": 25,
+          "max_hp": 25,
+          "attack": 15,
+          "defense": 13,
+          "speed": 14,
+          "special_attack": 12,
+          "special_defense": 16
+        },
+        {
+          "level": 9,
+          "hp": 36,
+          "max_hp": 36,
+          "attack": 16,
+          "defense": 13,
+          "speed": 19,
+          "special_attack": 18,
+          "special_defense": 12
+        }
+      ],
+      "party_normalized": [
+        {
+          "level": 50,
+          "hp": 177,
+          "max_hp": 177,
+          "attack": 106,
+          "defense": 81,
+          "speed": 70,
+          "special_attack": 123,
+          "special_defense": 90
+        },
+        {
+          "level": 50,
+          "hp": 142,
+          "max_hp": 142,
+          "attack": 134,
+          "defense": 76,
+          "speed": 45,
+          "special_attack": 58,
+          "special_defense": 75
+        },
+        {
+          "level": 50,
+          "hp": 177,
+          "max_hp": 177,
+          "attack": 104,
+          "defense": 65,
+          "speed": 60,
+          "special_attack": 64,
+          "special_defense": 73
+        },
+        {
+          "level": 50,
+          "hp": 167,
+          "max_hp": 167,
+          "attack": 117,
+          "defense": 71,
+          "speed": 65,
+          "special_attack": 54,
+          "special_defense": 75
+        },
+        {
+          "level": 50,
+          "hp": 142,
+          "max_hp": 142,
+          "attack": 123,
+          "defense": 65,
+          "speed": 75,
+          "special_attack": 54,
+          "special_defense": 74
+        },
+        {
+          "level": 50,
+          "hp": 197,
+          "max_hp": 197,
+          "attack": 71,
+          "defense": 48,
+          "speed": 90,
+          "special_attack": 123,
+          "special_defense": 64
+        }
+      ],
+      "erika_starting_party": [
+        {
+          "level": 50,
+          "hp": 182,
+          "max_hp": 182,
+          "attack": 76,
+          "defense": 150,
+          "speed": 70,
+          "special_attack": 130,
+          "special_defense": 111
+        },
+        {
+          "level": 50,
+          "hp": 155,
+          "max_hp": 155,
+          "attack": 78,
+          "defense": 104,
+          "speed": 145,
+          "special_attack": 152,
+          "special_defense": 120
+        },
+        {
+          "level": 50,
+          "hp": 193,
+          "max_hp": 193,
+          "attack": 146,
+          "defense": 118,
+          "speed": 63,
+          "special_attack": 90,
+          "special_defense": 127
+        },
+        {
+          "level": 50,
+          "hp": 170,
+          "max_hp": 170,
+          "attack": 90,
+          "defense": 106,
+          "speed": 107,
+          "special_attack": 194,
+          "special_defense": 95
+        },
+        {
+          "level": 50,
+          "hp": 206,
+          "max_hp": 206,
+          "attack": 120,
+          "defense": 194,
+          "speed": 63,
+          "special_attack": 130,
+          "special_defense": 72
+        },
+        {
+          "level": 50,
+          "hp": 165,
+          "max_hp": 165,
+          "attack": 87,
+          "defense": 96,
+          "speed": 123,
+          "special_attack": 144,
+          "special_defense": 105
+        }
+      ],
+      "first_battle_result": {
+        "winner": "Erika",
+        "enemy_knockouts": 1,
+        "player_knockouts": 6,
+        "points": 0
+      },
+      "drifloon_vs_giga_drain": {
+        "before": 197,
+        "after": 152,
+        "damage": 45
+      },
+      "marshtomp_vs_psyshock": {
+        "before": 177,
+        "after": 11,
+        "damage": 166
+      },
+      "second_battle_opening_separate_replay": {
+        "opponent": "Bruno",
+        "lead": "Hitmontop",
+        "enemy_party_stats": [
+          {
+            "level": 50,
+            "hp": 135,
+            "max_hp": 135,
+            "attack": 161,
+            "defense": 115,
+            "speed": 112,
+            "special_attack": 49,
+            "special_defense": 130
+          },
+          {
+            "level": 50,
+            "hp": 125,
+            "max_hp": 125,
+            "attack": 189,
+            "defense": 73,
+            "speed": 139,
+            "special_attack": 49,
+            "special_defense": 131
+          },
+          {
+            "level": 50,
+            "hp": 219,
+            "max_hp": 219,
+            "attack": 189,
+            "defense": 80,
+            "speed": 86,
+            "special_attack": 54,
+            "special_defense": 97
+          },
+          {
+            "level": 50,
+            "hp": 197,
+            "max_hp": 197,
+            "attack": 200,
+            "defense": 101,
+            "speed": 75,
+            "special_attack": 76,
+            "special_defense": 105
+          },
+          {
+            "level": 50,
+            "hp": 145,
+            "max_hp": 145,
+            "attack": 162,
+            "defense": 90,
+            "speed": 156,
+            "special_attack": 121,
+            "special_defense": 91
+          },
+          {
+            "level": 50,
+            "hp": 156,
+            "max_hp": 156,
+            "attack": 139,
+            "defense": 99,
+            "speed": 96,
+            "special_attack": 49,
+            "special_defense": 161
+          }
+        ]
+      },
+      "after_retirement_player_party_byte_exact": true,
+      "cold_continue_player_party_byte_exact": true
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "battery_after_retirement_sha256": "58e1dfe870c21b0873601dcbfa8dc8af43236c11d03402ac90a9a442068ee627",
+      "original_party_bytes_sha256": "03792721b24dc4c32ee17b7ac79d74da6a68c8e0e978038a03ba215a880fe50c",
+      "party_at_original_levels": [
+        {
+          "level": 17,
+          "hp": 16,
+          "max_hp": 52,
+          "attack": 36,
+          "defense": 31,
+          "speed": 25,
+          "special_attack": 28,
+          "special_defense": 33
+        },
+        {
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        },
+        {
+          "level": 10,
+          "hp": 35,
+          "max_hp": 35,
+          "attack": 17,
+          "defense": 15,
+          "speed": 15,
+          "special_attack": 15,
+          "special_defense": 17
+        },
+        {
+          "level": 6,
+          "hp": 24,
+          "max_hp": 24,
+          "attack": 14,
+          "defense": 9,
+          "speed": 12,
+          "special_attack": 10,
+          "special_defense": 12
+        },
+        {
+          "level": 8,
+          "hp": 25,
+          "max_hp": 25,
+          "attack": 15,
+          "defense": 13,
+          "speed": 14,
+          "special_attack": 12,
+          "special_defense": 16
+        },
+        {
+          "level": 9,
+          "hp": 36,
+          "max_hp": 36,
+          "attack": 16,
+          "defense": 13,
+          "speed": 19,
+          "special_attack": 18,
+          "special_defense": 12
+        }
+      ],
+      "party_normalized": [
+        {
+          "level": 50,
+          "hp": 177,
+          "max_hp": 177,
+          "attack": 106,
+          "defense": 81,
+          "speed": 70,
+          "special_attack": 123,
+          "special_defense": 90
+        },
+        {
+          "level": 50,
+          "hp": 142,
+          "max_hp": 142,
+          "attack": 134,
+          "defense": 76,
+          "speed": 45,
+          "special_attack": 58,
+          "special_defense": 75
+        },
+        {
+          "level": 50,
+          "hp": 177,
+          "max_hp": 177,
+          "attack": 104,
+          "defense": 65,
+          "speed": 60,
+          "special_attack": 64,
+          "special_defense": 73
+        },
+        {
+          "level": 50,
+          "hp": 167,
+          "max_hp": 167,
+          "attack": 117,
+          "defense": 71,
+          "speed": 65,
+          "special_attack": 54,
+          "special_defense": 75
+        },
+        {
+          "level": 50,
+          "hp": 142,
+          "max_hp": 142,
+          "attack": 123,
+          "defense": 65,
+          "speed": 75,
+          "special_attack": 54,
+          "special_defense": 74
+        },
+        {
+          "level": 50,
+          "hp": 197,
+          "max_hp": 197,
+          "attack": 71,
+          "defense": 48,
+          "speed": 90,
+          "special_attack": 123,
+          "special_defense": 64
+        }
+      ],
+      "erika_starting_party": [
+        {
+          "level": 50,
+          "hp": 182,
+          "max_hp": 182,
+          "attack": 76,
+          "defense": 150,
+          "speed": 70,
+          "special_attack": 130,
+          "special_defense": 111
+        },
+        {
+          "level": 50,
+          "hp": 155,
+          "max_hp": 155,
+          "attack": 78,
+          "defense": 104,
+          "speed": 145,
+          "special_attack": 152,
+          "special_defense": 120
+        },
+        {
+          "level": 50,
+          "hp": 193,
+          "max_hp": 193,
+          "attack": 146,
+          "defense": 118,
+          "speed": 63,
+          "special_attack": 90,
+          "special_defense": 127
+        },
+        {
+          "level": 50,
+          "hp": 170,
+          "max_hp": 170,
+          "attack": 90,
+          "defense": 106,
+          "speed": 107,
+          "special_attack": 194,
+          "special_defense": 95
+        },
+        {
+          "level": 50,
+          "hp": 206,
+          "max_hp": 206,
+          "attack": 120,
+          "defense": 194,
+          "speed": 63,
+          "special_attack": 130,
+          "special_defense": 72
+        },
+        {
+          "level": 50,
+          "hp": 165,
+          "max_hp": 165,
+          "attack": 87,
+          "defense": 96,
+          "speed": 123,
+          "special_attack": 144,
+          "special_defense": 105
+        }
+      ],
+      "first_battle_result": {
+        "winner": "Erika",
+        "enemy_knockouts": 1,
+        "player_knockouts": 6,
+        "points": 0
+      },
+      "drifloon_vs_giga_drain": {
+        "before": 197,
+        "after": 152,
+        "damage": 45
+      },
+      "marshtomp_vs_psyshock": {
+        "before": 177,
+        "after": 11,
+        "damage": 166
+      },
+      "second_battle_opening_separate_replay": {
+        "opponent": "Bruno",
+        "lead": "Hitmontop",
+        "enemy_party_stats": [
+          {
+            "level": 50,
+            "hp": 135,
+            "max_hp": 135,
+            "attack": 161,
+            "defense": 115,
+            "speed": 112,
+            "special_attack": 49,
+            "special_defense": 130
+          },
+          {
+            "level": 50,
+            "hp": 125,
+            "max_hp": 125,
+            "attack": 189,
+            "defense": 73,
+            "speed": 139,
+            "special_attack": 49,
+            "special_defense": 131
+          },
+          {
+            "level": 50,
+            "hp": 219,
+            "max_hp": 219,
+            "attack": 189,
+            "defense": 80,
+            "speed": 86,
+            "special_attack": 54,
+            "special_defense": 97
+          },
+          {
+            "level": 50,
+            "hp": 197,
+            "max_hp": 197,
+            "attack": 200,
+            "defense": 101,
+            "speed": 75,
+            "special_attack": 76,
+            "special_defense": 105
+          },
+          {
+            "level": 50,
+            "hp": 145,
+            "max_hp": 145,
+            "attack": 162,
+            "defense": 90,
+            "speed": 156,
+            "special_attack": 121,
+            "special_defense": 91
+          },
+          {
+            "level": 50,
+            "hp": 156,
+            "max_hp": 156,
+            "attack": 139,
+            "defense": 99,
+            "speed": 96,
+            "special_attack": 49,
+            "special_defense": 161
+          }
+        ]
+      },
+      "after_retirement_player_party_byte_exact": true,
+      "cold_continue_player_party_byte_exact": true
+    }
+  },
+  "shared_battery_file": "PWT-Dome-equipe-campanha.sav",
+  "campaign_capture_battery_file": "PWT-equipe-campanha.sav",
+  "same_post_retirement_battery_file": "PWT-recepcao-pos-Erika.sav"
+}

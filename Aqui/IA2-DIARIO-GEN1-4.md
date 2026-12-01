@@ -1,0 +1,179 @@
+# IA 2 · Primeiras partidas Gen 1–4
+
+30/11/2026. Branch `work/ia2-gen1-4-hoenn`, base `4037467729fa85b9c874db672a09b169393efe98`. As duas partidas começaram pelo menu NEW GAME, com Red em Littleroot e Mudkip como inicial. Usei mGBA 0.10.5 com entradas por quadro, fast-forward durante os trechos repetitivos e a opção de texto FAST do próprio jogo. Os confrontos foram jogados com controles. O atalho de cura usado na viagem antes de Eren está registrado junto ao teste.
+
+| Edição | SHA-256 da ROM publicada | Ponto alcançado na partida |
+| --- | --- | --- |
+| Gen 1–4 Hard | `cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda` | Vitória sobre May na Rota 103, 0 insígnias. |
+| Gen 1–4 Normal | `a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217` | Resgate de Birch e entrega de Mudkip. Partida local de comparação da abertura. |
+
+## Confrontos observados
+
+| Caso | Equipes | Resultado |
+| --- | --- | --- |
+| Hard, resgate de Birch | Mudkip Nv. 5 × Zigzagoon Nv. 2 | Tackle e Water Gun. Mudkip terminou com 19/20 PS. O primeiro turno rodou a 4×. |
+| Normal, resgate de Birch | Mudkip Nv. 5 × Zigzagoon Nv. 2 | Tackle e Water Gun. Mudkip terminou com 20/20 PS. O adversário usou Growl. |
+| Hard, May na Rota 103 | Mudkip Nv. 5 × Treecko Nv. 1 | Vitória em dois Tackles. Bullet Seed acertou três vezes e tirou 10 PS. Mudkip terminou com 10/20 PS. |
+
+O Treecko de nível 1 é compatível com a escala documentada para treinadores fora de ginásios. A camada `live-gym-levels` usa `JourneyWildLevel()`, que permite níveis 1 a 7 com uma equipe de média 5. Um confronto ilustra o efeito da escala e da cobertura de golpes. Para propor um ajuste, ainda falta observar a variação em outras tentativas e comparar com a Normal. [Regra de nível](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4037467729fa85b9c874db672a09b169393efe98/tools/hoenn/prepare_live_gym_levels.py) · [Fórmula](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4037467729fa85b9c874db672a09b169393efe98/tools/hoenn/wild.c)
+
+Na Hard, atravessei as rotas 101 e 103 com a equipe de campanha. Registrei Drifloon no nível 7 e no nível 5 e Volbeat no nível 1. Usei o Centro Pokémon de Oldale antes do duelo com May. Mudkip recebeu um apelido durante a sequência de entradas no laboratório, como aparece nas capturas. [Abertura do duelo](provas-ia2-gen1-4/may-vs-mudkip.png) · [Bullet Seed](provas-ia2-gen1-4/may-turn1-outcome.png) · [Três acertos](provas-ia2-gen1-4/may-turn2-ready.png) · [Vitória](provas-ia2-gen1-4/may-done-outcome.png)
+
+## Fast-forward e texto FAST
+
+O teste comparou três repetições por velocidade no diálogo e duas no deslocamento, em cada ROM. O núcleo nativo foi cadenciado à taxa real do GBA de 59,73 quadros/s e a 4× dessa taxa. A medida é de tempo de relógio do emulador sem interface gráfica ou sincronização de áudio. O tempo de decisão do jogador depende de quem está jogando.
+
+| Medida nas duas edições | Padrão | Acelerado | Redução |
+| --- | ---: | ---: | ---: |
+| Trecho de 600 quadros do diálogo e entrega na casa da mãe | 10,05 s a 1× | 2,51 s a 4× | 75% |
+| Deslocamento de Littleroot até a Rota 101, 600 quadros | 10,05 s a 1× | 2,51 s a 4× | 75% |
+| Renderização da fala “I have a gift to help you on your journey!” | 189 quadros em MID | 51 quadros em FAST | 73% |
+
+O ensaio de texto acionou a mesma fala com um toque de A e contou quadros até completar a região dos pixels da fala. As imagens finais coincidiram em MID e FAST. A 1×, isso equivale a cerca de 3,16 s e 0,85 s. O ajuste FAST persistiu nas duas partidas após SAVE pelo menu, reinício do núcleo e Continue. [Temporização e hashes](provas-ia2-gen1-4/velocidade-texto.json) · [FAST na Hard após Continue](provas-ia2-gen1-4/hard-fast-retained.png) · [FAST na Normal após Continue](provas-ia2-gen1-4/normal-fast-retained.png)
+
+No deslocamento, as duas velocidades chegaram ao mesmo ponto em cada edição. Algumas repetições tiveram pequenas diferenças de cor nos canais verde e azul. Os hashes RGB variaram nessas repetições, enquanto o canal vermelho coincidiu em todos os quadros finais de cada edição. [Medições e entradas](provas-ia2-gen1-4/velocidade-deslocamento.json) · [Chegada Hard](provas-ia2-gen1-4/rota101-hard-4x.png) · [Chegada Normal](provas-ia2-gen1-4/rota101-normal-4x.png)
+
+## Saves de retomada
+
+As baterias foram gravadas pelo menu do jogo e reabertas num núcleo mGBA recém-iniciado. Para usar uma cópia em outro emulador, dê a ela o mesmo nome da ROM correspondente, com a extensão `.sav`.
+
+- **Hard.** [Save após May](provas-ia2-gen1-4/Route103-Hard.sav) · [Continue na Rota 103](provas-ia2-gen1-4/route103-continue.png) · [Mudkip com 10/20 PS após Continue](provas-ia2-gen1-4/route103-party-after-continue.png) · [Save anterior em Littleroot](provas-ia2-gen1-4/Littleroot-Hard.sav)
+- **Normal.** [Save em Littleroot após Birch](provas-ia2-gen1-4/Littleroot-Normal.sav) · [Continue em Littleroot](provas-ia2-gen1-4/normal-littleroot-continue.png) · [Vitória sobre Zigzagoon](provas-ia2-gen1-4/normal-enemy-fainted.png)
+
+O próximo marco da campanha Hard é retornar ao laboratório e avançar para a primeira insígnia. Os confrontos de Eren, Luffy e PWT com equipes de campanha das duas dificuldades ficam para os marcos correspondentes. A candidata comum e a publicação são da IA 1. [Plano das seis IAs](PLANO-SEIS-IAS-GEN1-4.md)
+
+## 1/12/2026 · A primeira insígnia da Hard
+
+Continuei da bateria da Rota 103. Birch entregou a Pokédex, May deu cinco Poké Balls e a mãe entregou os Running Shoes. Capturei um Paras nível 3 na Rota 101. Depois da demonstração com Wally, Norman confirmou que já podia ser desafiado. Em uma tentativa a partir de um checkpoint no ginásio, o Spinda nível 7 derrubou Mudkip nível 7, com 20/24 PS, com Double-Edge no primeiro turno. Retomei antes do duelo com Norman e segui para Rustboro. [Double-Edge de Spinda](provas-ia2-gen1-4/hard-norman-first-turn-1.png)
+
+Em Petalburg Woods, o recruta Aqua apareceu com zero insígnias. Mudkip derrotou o Poochyena nível 5. Em Rustboro, Tommy usou dois Geodude. Na primeira tentativa contra Roxanne, Geodude nível 10 respondeu ao Water Gun com Earthquake e derrubou Mudkip nível 11 de 33/33 PS. [Earthquake na primeira tentativa](provas-ia2-gen1-4/hard-geodude-reaction1.png)
+
+Na revanche, Roxanne levou **Geodude nível 8 e Nosepass nível 12**. Mudkip entrou no nível 11, com Paras nível 4 na equipe. Dois X Defense e quatro Potions comprados no jogo mantiveram Mudkip em campo. Usei Growl para reduzir o dano de Head Smash e Water Gun para acabar com Nosepass e, depois, Geodude. Nosepass também usou Earthquake, Steel Beam e recuperou PS. Mudkip terminou no nível 12 com **19/35 PS**. [X Defense aplicado](provas-ia2-gen1-4/hard-nosepass-xdef-turna.png) · [Vitória](provas-ia2-gen1-4/hard-roxanne-defeated.png)
+
+Recebi a **Stone Badge**, salvei pelo menu e reabri em outro núcleo mGBA. A bateria volta ao interior do ginásio, com **1 insígnia no Trainer Card**, 2 Pokémon na Pokédex e 0:53 no relógio do jogo. A tela inicial de Continue exibe 2 no campo BADGES, como registrado abaixo. Os arquivos da ROM foram mantidos nos hashes do primeiro lote. [Entrega da insígnia](provas-ia2-gen1-4/hard-badge-award.png) · [Trainer Card](provas-ia2-gen1-4/hard-stone-card.png) · [Save Rustboro Hard](provas-ia2-gen1-4/Rustboro-Stone-Hard.sav)
+
+### May na Normal e variação dos níveis
+
+A partida Normal de comparação chegou ao duelo da Rota 103 com Mudkip nível 5 e 20/20 PS. Treecko nível 6 usou Bullet Seed antes de Mudkip agir. Os dois acertos encerraram a batalha. Na Hard anterior, o Treecko nível 1 tirou 10 PS em três acertos e Mudkip venceu. Os confrontos usam partidas e sorteios distintos. [Confronto Normal](provas-ia2-gen1-4/normal-may-matchup.png) · [Dois acertos](provas-ia2-gen1-4/normal-may-loss.png)
+
+Em um ensaio separado, restaurei a mesma conversa com May 12 vezes em cada edição. O atraso antes do início da batalha variou de 0 a 112 quadros. Treecko apareceu entre os níveis **1–7 na Hard e 1–6 na Normal** nessa amostra. Os níveis variaram mantendo a mesma equipe e o mesmo ponto de partida de cada edição. A bateria da campanha Hard foi preservada. [Sorteios Hard](provas-ia2-gen1-4/may-samples-hard.png) · [Sorteios Normal](provas-ia2-gen1-4/may-samples-normal.png) · [Dados](provas-ia2-gen1-4/may-niveis.json)
+
+A IA 6 tem sua própria campanha Normal em Kanto na branch `ia6/campanha-normal-kanto`. No commit `36737fa`, o save mais avançado estava na Rota 1, com zero insígnias. A comparação da Rota 103 acima pertence à cópia de Hoenn da IA 2. [Diário da IA 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/36737fa/Aqui/ia6-kanto/README.md)
+
+### Primeiro duelo com Leaf em Kanto
+
+Carreguei cópias da mesma bateria de teste da IA 6 (`a61178c771b12dd385b5090187e9ba5040fe3136d7adfbab44c98e9ae486c0a2`) nas duas ROMs e avancei pelos diálogos com os controles. Squirtle entrou no nível 5 com 20/20 PS e Tackle selecionado. [Bateria de partida da IA 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/36737fa/Aqui/ia6-kanto/saves/normal-antes-de-leaf.sav)
+
+| Edição | Adversário | Primeiro turno |
+| --- | --- | --- |
+| Hard | Bulbasaur fêmea, nível 6 | Bulbasaur agiu primeiro. Leaf Storm derrubou Squirtle com um golpe. [Equipes](provas-ia2-gen1-4/ia6-leaf-hard-matchup.png) · [Golpe](provas-ia2-gen1-4/ia6-leaf-hard-leafstorm.png) · [Resultado](provas-ia2-gen1-4/ia6-leaf-hard-turn1c.png) |
+| Normal | Bulbasaur macho, nível 5 | Squirtle usou Tackle primeiro. Bulbasaur respondeu com Leaf Storm e derrubou Squirtle com um golpe. [Equipes](provas-ia2-gen1-4/ia6-leaf-normal-matchup.png) · [Tackle](provas-ia2-gen1-4/ia6-leaf-normal-turn1a.png) · [Golpe](provas-ia2-gen1-4/ia6-leaf-normal-turn1c.png) · [Resultado](provas-ia2-gen1-4/ia6-leaf-normal-zero.png) |
+
+A bateria igual controla a equipe do jogador. Os sorteios trouxeram níveis diferentes para Bulbasaur. A IA 6 também observou outros níveis e golpes na Normal. Leaf Storm encerrou os dois duelos deste ensaio e merece ser incluído nas próximas repetições com iniciais diferentes. [Observações da IA 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/36737fa/Aqui/ia6-kanto/README.md)
+
+### Primeiro Eren na Hard
+
+Depois de conquistar a Stone Badge, fui ao porto de Petalburg Coast e recebi o World Ticket gratuito. Peguei a balsa para o porto de Cerulean, saí pela Rota 25 e usei Surf para chegar à cidade. Ao entrar na Rota 4 pelo leste, o primeiro diálogo de Eren apareceu com **uma insígnia total, de Hoenn, e zero de Kanto**. [Bilhete](provas-ia2-gen1-4/hard-ticket2.png) · [Chegada de Eren](provas-ia2-gen1-4/hard-eren1-announcement.png)
+
+Depois de Picnicker Kelsey na Rota 25, usei o atalho autorizado de limpar o veneno e restaurar Mudkip de 8/39 para 39/39 PS em uma cópia de trabalho. Level, atributos, golpes, posição e insígnias foram preservados. A bateria da Stone Badge é anterior ao atalho. Do ponto da cura até Eren, avancei com os controles, e Mudkip aprendeu Surf pelo menu. [Registro da preparação](provas-ia2-gen1-4/rota25-preparacao-hard.json)
+
+Eren trouxe **Larvitar e Gible, ambos no nível 6**. Mudkip nível 14 entrou com 33/39 PS, derrubou Larvitar com um Surf e Gible com dois. Gible tirou 12 PS entre os golpes. Mudkip terminou com **21/39 PS**, Paras nível 4 ficou na reserva e a vitória rendeu 3.000. [Larvitar](provas-ia2-gen1-4/hard-eren1-larvitar.png) · [Gible](provas-ia2-gen1-4/hard-eren1-gible.png) · [Vitória](provas-ia2-gen1-4/hard-eren1-win.png) · [Prêmio](provas-ia2-gen1-4/hard-eren1-prize.png)
+
+Gravei pelo menu e reabri a bateria em outro núcleo mGBA. Cruzei de novo o ponto da Rota 4 nos dois sentidos e Eren não reapareceu. O menu SAVE em Kanto mostrava zero insígnias. Após Continue, o Trainer Card confirmou Hoenn 1/8, Kanto 0/8 e total 1/24. A bateria descende da cópia preparada na Rota 25 e tem SHA-256 `e3cb841ba0059d5c95f6df752483965cd48e15f10af74cb66b0ac5a0f9a484f4`. [Menu SAVE](provas-ia2-gen1-4/hard-eren1-save-confirm.png) · [Reteste na Rota 4](provas-ia2-gen1-4/hard-eren1-continued-no-repeat.png) · [Insígnias Hoenn](provas-ia2-gen1-4/hard-eren-card-page1.png) · [Insígnias Kanto](provas-ia2-gen1-4/hard-eren-card-page2.png) · [Save após Eren](provas-ia2-gen1-4/Route4-Eren1-Hard-atalho.sav)
+
+### Comparação de Eren com o mesmo save
+
+Gravei antes da abordagem em Cerulean, após Mudkip aprender Surf. Carreguei a mesma bateria em núcleos novos para as duas ROMs e entrei na Rota 4 pelo leste. O save vem da Hard e inclui a cura da Rota 25. Ele tem uma insígnia total, Mudkip nível 14 com 33/39 PS e Paras nível 4 com 18/18 PS. A campanha Normal da IA 6 tem sua própria bateria. [Save anterior a Eren](provas-ia2-gen1-4/Route4-before-Eren-shared.sav)
+
+Variei a pausa após a entrada na Rota 4 em 12 tentativas por edição e li os níveis e atributos dos dois adversários já carregados. Cada edição gerou níveis entre 4 e 11 para pelo menos um dos dois Pokémon. Na pausa de zero quadros, Larvitar veio no nível 5 nas duas. O Gible da Normal, nível 4, caiu com um Surf e Mudkip terminou com 33/39 PS. O Gible da Hard, nível 11, resistiu a Surf e derrubou Mudkip e Paras. [Gible Hard](provas-ia2-gen1-4/hard-eren-shared-gible.png) · [Derrota Hard](provas-ia2-gen1-4/hard-eren-shared-loss-cash.png) · [Vitória Normal](provas-ia2-gen1-4/normal-eren-shared-win.png)
+
+| Níveis de Larvitar e Gible | Hard | Normal |
+| --- | --- | --- |
+| 7 e 5 | Um Surf por adversário, vitória com 33/39 PS. [Gible nível 5](provas-ia2-gen1-4/hard-eren-equal-gible.png) · [Após Surf](provas-ia2-gen1-4/hard-eren-equal-gible-turn1.png) | Um Surf por adversário, vitória com 33/39 PS. [Gible nível 5](provas-ia2-gen1-4/normal-eren-equal-gible.png) · [Após Surf](provas-ia2-gen1-4/normal-eren-equal-gible-turn1.png) |
+| 9 e 6 | Larvitar caiu com um Surf. Gible resistiu ao primeiro Surf, tirou 10 PS com Earthquake e caiu no segundo. Vitória com 25/41 PS após subir ao nível 15. [Earthquake](provas-ia2-gen1-4/hard-eren-equal9-detail298.png) · [Vitória](provas-ia2-gen1-4/hard-eren-equal9-after.png) | Um Surf por adversário. Vitória com 35/41 PS após subir ao nível 15. [Gible nível 6](provas-ia2-gen1-4/normal-eren-equal9-gible.png) · [Vitória](provas-ia2-gen1-4/normal-eren-equal9-after.png) |
+
+No par de níveis 9 e 6, Gible da Hard tinha 24 PS máximos e 9 de Defesa Especial. Na Normal tinha 23 PS e 8 de Defesa Especial. Os pares igualam os níveis e a equipe do jogador. Os sorteios de batalha foram independentes. A bateria Normal gravada após a vitória no par 9 e 6 também passou em Continue e na travessia do ponto nos dois sentidos. [Amostra e atributos](provas-ia2-gen1-4/comparacao-eren-rota4.json) · [Save após Eren na Normal](provas-ia2-gen1-4/Route4-Eren1-Normal-comparacao.sav) · [Reteste](provas-ia2-gen1-4/eren-normal-no-repeat.png)
+
+### Cobertura existente do PWT
+
+O relatório de arena que já está na base tem os mesmos SHA-256 das duas ROMs usadas neste diário. A equipe preparada com atributos normais e o jogador automático fizeram 4 vitórias e 2 derrotas na Copa da Geração 1 da Normal e 3 vitórias e 2 derrotas na Copa da Geração 4 da Hard. Os dois retornaram ao saguão com zero BP e recuperaram a equipe inicial. As copas têm adversários diferentes. Fica pendente repetir a mesma copa e fazer a inscrição e as lutas com equipes das campanhas. [Relatório de arena](../mods/hoenn/pwt-arena-positions/README.md) · [Manifesto de hashes](../mods/hoenn/pwt-arena-positions/validation.json)
+
+### Rota 116 e pré-requisito de Dewford
+
+Em um percurso separado, anterior ao atalho da Rota 25, peguei a balsa de Petalburg Coast para Dewford via West Coast. O porto desembarcou na Rota 107. Atravessei para a cidade usando Surf e o guarda do ginásio informou que o líder estava ocupado com a Team Aqua. De volta ao percurso de Rustboro, o funcionário da Devon indicou o túnel. A sequência da história exige recuperar os Devon Goods em Rusturf após a primeira insígnia. [Porta do ginásio](provas-ia2-gen1-4/hard-dewford-gym.png) · [Fala do funcionário da Devon](provas-ia2-gen1-4/hard-rusturf-quest-end.png) · [Ordem das missões](../docs/historia-e-missoes.md#hoenn)
+
+Venci o primeiro Machop da Rota 116, ensinei Surf a Mudkip e gravei antes das próximas batalhas da rota. O Continue reabriu na Rota 116 e o Trainer Card confirmou uma insígnia. O save saiu de Rustboro antes da viagem a Kanto e tem SHA-256 `5222e88cfc740605938a89ed3db7e49b9b503db6eccec0471c4435a5e5742dbb`. [Save na Rota 116](provas-ia2-gen1-4/Route116-Rusturf-Hard.sav) · [Posição após Continue](provas-ia2-gen1-4/hard-116-continue-field.png) · [Trainer Card](provas-ia2-gen1-4/hard-116-card.png)
+
+### Contagem de insígnias na tela inicial
+
+Ao reiniciar no mGBA, a tela de Continue mostra **BADGES 2** no save de Rustboro e nos dois saves pós-Eren. Em Rustboro, o menu SAVE mostra **BADGES 1**. Na Rota 4, o menu SAVE da Hard mostra **BADGES 0**. Dentro do jogo, os Trainer Cards de Rustboro e da Rota 4 mostram **Hoenn 1/8, total 1/24**. Em Kanto, o cartão confirma **0/8** nas duas edições. O save da Rota 116 reproduz a mesma divergência entre Continue e Trainer Card. As evidências confirmam a divergência de exibição e a conservação da Stone Badge. A causa da contagem no menu inicial ainda precisa ser isolada. [Rustboro Continue](provas-ia2-gen1-4/hard-one-badge-continue-menu.png) · [Rustboro SAVE](provas-ia2-gen1-4/hard-one-badge-save-confirm.png) · [Rota 4 Continue Hard](provas-ia2-gen1-4/hard-eren1-continue-menu.png) · [Rota 4 Continue Normal](provas-ia2-gen1-4/eren-normal-continue-menu.png) · [Normal Trainer Card Hoenn](provas-ia2-gen1-4/eren-normal-card-hoenn.png) · [Normal Trainer Card Kanto](provas-ia2-gen1-4/eren-normal-card-kanto.png) · [Rota 116 Continue](provas-ia2-gen1-4/hard-116-continue-menu.png)
+
+### Segunda insígnia em Kanto
+
+Após a pergunta do autor sobre a ordem dos ginásios, testei Petalburg e uma alternativa em Kanto. Norman estava disponível com zero insígnias, antes de Roxanne. Depois da Stone Badge, o guarda de Petalburg barrou a entrada e citou a Team Aqua, como em Dewford. A partir da mesma campanha Hard, em um percurso anterior à cura da Rota 25, peguei a balsa de Petalburg Coast para Cinnabar. O ginásio abriu com a Stone Badge como única insígnia total. Respondi aos seis quizzes para chegar a Blaine. [Petalburg bloqueado](provas-ia2-gen1-4/norman-gym-entry.png) · [Entrada no ginásio de Cinnabar](provas-ia2-gen1-4/hard-blaine-gym.png)
+
+Na primeira tentativa, Ponyta nível 10 atacou primeiro com Wild Charge e derrubou Mudkip nível 12 de 35/35 PS. Retomei antes do desafio e acrescentei quatro Rare Candies em um espaço vazio da bolsa da cópia de trabalho, para acelerar a evolução. Usei os itens, evoluí Mudkip para Marshtomp no nível 16 e ensinei Mud Shot pelos menus do jogo. [Wild Charge](provas-ia2-gen1-4/blaine-wild-charge.png) · [Nocaute](provas-ia2-gen1-4/blaine-mudkip-first-loss.png) · [Itens e preparação](provas-ia2-gen1-4/cinnabar-preparacao-hard.json) · [Evolução](provas-ia2-gen1-4/blaine-evo-move-prompt.png)
+
+Na revanche, Ponyta nível 10 usou Flare Blitz e tirou 10 PS. Growlithe nível 15 usou Intimidate e tirou 27 PS com Outrage. Marshtomp venceu cada um com um Surf e terminou com **13/50 PS**. Blaine entregou a Volcano Badge e TM38 Fire Blast. O SAVE foi reaberto em outro núcleo mGBA e o Trainer Card confirmou **Hoenn 1/8, Kanto 1/8, total 2/24**. O save inclui o atalho de treinamento e tem SHA-256 `35e226c76352696ec324bc6decf2a863090b83d1b1a07b54c195ca95bc284def`. [Flare Blitz](provas-ia2-gen1-4/blaine-ponyta-flare-blitz.png) · [Outrage](provas-ia2-gen1-4/blaine-growlithe-outrage.png) · [Vitória](provas-ia2-gen1-4/blaine-victory.png) · [Cartão de Hoenn](provas-ia2-gen1-4/blaine-card-hoenn.png) · [Cartão de Kanto](provas-ia2-gen1-4/blaine-card-kanto.png) · [Save de Cinnabar](provas-ia2-gen1-4/Cinnabar-Volcano-Hard-atalho.sav)
+
+### Primeiro Luffy na Rota 106 com insígnias de Hoenn e Kanto
+
+Voltei de Cinnabar pela balsa, curei a equipe no Centro Pokémon antes de sair e desembarquei na Rota 107. De Dewford, saí pelo norte em `(14,0)` e entrei na Rota 106 em `(74,19)`. Verifiquei a mesma divisa em duas baterias, carregadas a frio em cada ROM. Na bateria com a Stone Badge de Hoenn, aguardei 480 quadros e Luffy não apareceu. Com a Stone Badge e a Volcano Badge de Kanto, Luffy abordou na chegada. O ginásio de Dewford ficou fora desse percurso. [Divisa Hard com uma](provas-ia2-gen1-4/hard-luffy-one-no-trigger.png) · [Divisa Normal com uma](provas-ia2-gen1-4/normal-luffy-one-no-trigger.png) · [Abordagem Hard](provas-ia2-gen1-4/hard-luffy-two-badge-trigger.png) · [Abordagem Normal](provas-ia2-gen1-4/normal-luffy-two-badge-trigger.png)
+
+No ensaio com duas insígnias, usei cópias do mesmo save Hard, que descende do atalho de treinamento em Cinnabar. Marshtomp nível 16 entrou com 50/50 PS e Paras nível 4 ficou na reserva. Nas duas edições, Luffy trouxe **Solrock nível 7 e Lotad nível 8**. Surf derrubou Solrock. O primeiro Rock Smash reduziu a Defesa de Lotad, que respondeu com Energy Ball. O segundo Rock Smash encerrou o duelo e rendeu 3.000. Os atributos e o dano são de uma execução por edição. [Equipe inicial Hard](provas-ia2-gen1-4/hard-luffy-first-foe.png) · [Equipe inicial Normal](provas-ia2-gen1-4/normal-luffy-first-foe.png) · [Atributos e sequência](provas-ia2-gen1-4/comparacao-luffy-rota106.json)
+
+| Edição | Energy Ball | PS de Marshtomp após a vitória |
+| --- | ---: | ---: |
+| Hard | 36 de dano | 14/50. [Golpe](provas-ia2-gen1-4/hard-luffy-energy-ball.png) · [Vitória](provas-ia2-gen1-4/hard-luffy-battle-win.png) |
+| Normal | 28 de dano | 22/50. [Golpe](provas-ia2-gen1-4/normal-luffy-energy-ball.png) · [Vitória](provas-ia2-gen1-4/normal-luffy-battle-win.png) |
+
+Gravei as duas vitórias pelo menu. Após Continue em núcleos novos, voltei a Dewford e cruzei a divisa outra vez. Luffy não reapareceu. A bateria Normal é do ensaio com a equipe Hard, e a comparação com a bateria da campanha da IA 6 permanece pendente. [Save Hard](provas-ia2-gen1-4/Route106-Luffy1-Hard-atalho.sav) · [Save Normal](provas-ia2-gen1-4/Route106-Luffy1-Normal-atalho.sav) · [Reteste Hard](provas-ia2-gen1-4/hard-luffy-cold-no-repeat.png) · [Reteste Normal](provas-ia2-gen1-4/normal-luffy-cold-no-repeat.png) · [Controle com uma insígnia](provas-ia2-gen1-4/Dewford-antes-Luffy-1.sav) · [Save antes de Luffy com duas](provas-ia2-gen1-4/Dewford-antes-Luffy-2-atalho.sav)
+
+### Rusturf, segunda insígnia e primeiro Luffy
+
+Este percurso de Hoenn retoma a bateria pós-Eren da Hard. O percurso de Cinnabar com a Volcano Badge tem uma bateria própria. Em Rusturf, o recruta Aqua enfrentou Mudkip nível 14 com Poochyena nível 10. Venci com Surf e o jogo colocou os Devon Parts no bolso de itens-chave. Voltei à Devon e entreguei a carta a Steven na Granite Cave. Usei teletransporte para encurtar as viagens e os percursos internos dos ginásios. Entrei nos ginásios pela porta da cidade e acionei os treinadores por controles. [Devon Parts](provas-ia2-gen1-4/luffy-rota106/red-rusturf-devon.png) · [Steven](provas-ia2-gen1-4/luffy-rota106/red-steven-tm.png)
+
+Brawly venceu a equipe de Mudkip e Paras em Dewford. Em Lavaridge, Flannery também venceu. Os combates com os treinadores do ginásio renderam experiência para a evolução de Mudkip no nível 16. Marshtomp aprendeu Mud Shot. Na revanche, o Torkoal de Flannery sobreviveu e a equipe voltou ao Centro Pokémon. Em Mauville, venci Wally e entrei no ginásio. Wattson levou Magnemite nível 13, Voltorb nível 10 e Electrike nível 15. Marshtomp venceu com Mud Shot e terminou com 12/50 PS. Paras estava no nível 4. A Dynamo Badge foi a segunda. O Trainer Card mostrou Hoenn 2/8 e total 2/24. [Evolução](provas-ia2-gen1-4/luffy-rota106/red-marshtomp.png) · [Vitória](provas-ia2-gen1-4/luffy-rota106/red-wattson-vitoria.png) · [Insígnia](provas-ia2-gen1-4/luffy-rota106/red-wattson-insignia.png) · [Trainer Card](provas-ia2-gen1-4/luffy-rota106/red-cartao-dois.png) · [Bateria Hard](provas-ia2-gen1-4/luffy-rota106/Mauville-Dynamo-Hard.sav)
+
+Depois da cura, salvei a um passo da saída da Granite Cave. Reabri cópias da mesma bateria nas duas ROMs. A saída para a Rota 106 acionou Luffy com duas insígnias e Eren já vencido. Marshtomp começou no nível 16 com 50/50 PS e Paras no nível 4 com 18/18 PS. O confronto usou apenas controles. A Normal é uma reprodução do marco da Hard e mantém o time de Hoenn. [Bateria comum](provas-ia2-gen1-4/luffy-rota106/Granite-Cave-antes-Luffy.sav) · [Condições e hashes](provas-ia2-gen1-4/luffy-rota106/comparacao.json)
+
+| Primeira tentativa | Gen 1–4 Normal | Gen 1–4 Hard |
+| --- | --- | --- |
+| Equipe de Luffy | Solrock nível 12, 51 PS. Lotad nível 11, 36 PS. | Solrock nível 12, 54 PS. Lotad nível 11, 40 PS. |
+| Primeiro turno | Double-Edge deixou Marshtomp com 30/50 PS. | Double-Edge deixou Marshtomp com 28/50 PS. |
+| Surf contra Solrock | Nocaute. Marshtomp subiu ao nível 17 e ficou com 32/52 PS. | Nocaute. Marshtomp ficou com 30/52 PS no nível 17. |
+| Rock Smash contra Lotad | Lotad ficou com 17/36 PS. Marshtomp caiu. | Lotad ficou com 25/40 PS. Marshtomp caiu. |
+| Desfecho | Paras também caiu. Derrota. | Paras também caiu. Derrota. |
+
+O par iguala os níveis dos oponentes e a equipe inicial. O dano de Rock Smash variou em uma amostra de uma luta por edição. A derrota nas duas mostra a limitação dessa equipe contra Lotad. [Hard, antes de Surf](provas-ia2-gen1-4/luffy-rota106/luffyhard-escolha.png) · [Normal, antes de Surf](provas-ia2-gen1-4/luffy-rota106/luffynormal-escolha.png) · [Resultado Hard](provas-ia2-gen1-4/luffy-rota106/luffyhard-fim.png) · [Resultado Normal](provas-ia2-gen1-4/luffy-rota106/luffynormal-paras.png)
+
+Os dois percursos confirmam a abordagem com duas insígnias. O resultado da luta variou com os níveis dos adversários. Com Solrock 7 e Lotad 8, a mesma dupla venceu nas duas edições. Com Solrock 12 e Lotad 11, a dupla perdeu nas duas. As duas baterias partem de percursos distintos e os resultados de dano de cada confronto valem para sua própria execução.
+
+### Primeira viagem à Battle Frontier
+
+Após a vitória sobre Luffy em cada edição, voltei ao porto de Dewford pela Rota 107 e selecionei Hoenn → Battle Frontier. Nas duas ROMs, o atendente orientou a fazer a primeira viagem no S.S. Tidal local e pediu o título de campeão de Hoenn e o S.S. Ticket. O jogador permaneceu no porto, com duas insígnias totais. A recepção do PWT e a inscrição ficam para o ensaio com acesso à Frontier. [Primeira viagem Hard](provas-ia2-gen1-4/hard-frontier-primeira-viagem.png) · [Requisitos Hard](provas-ia2-gen1-4/hard-frontier-campeao-ticket.png) · [Primeira viagem Normal](provas-ia2-gen1-4/normal-frontier-primeira-viagem.png) · [Requisitos Normal](provas-ia2-gen1-4/normal-frontier-campeao-ticket.png)
+
+### Copa da Geração 1 do PWT
+
+Parti de uma cópia do save Hard após Luffy. Mantive Marshtomp e Paras, acrescentei quatro Master Balls à bolsa e capturei Gulpin e Venonat na Rota 104, Ekans em Petalburg Woods e Drifloon na Rota 101, pelos controles. O save inclui o uso anterior de Rare Candies antes de Blaine. Usei teletransporte no Continue para encurtar as idas às rotas e preparei uma única bateria de entrada no Battle Dome. A viagem natural à Frontier segue pendente. [Equipe na Rota 101](provas-ia2-gen1-4/PWT-equipe-campanha.sav) · [Bateria de teste no Dome](provas-ia2-gen1-4/PWT-Dome-equipe-campanha.sav) · [Dados da preparação](provas-ia2-gen1-4/pwt-copa-geracao1.json)
+
+Abri cópias dessa bateria nas duas ROMs, interagi com o guia do Battle Dome e fiz a inscrição no balcão do PWT. Escolhi **Generation 1** e inscrevi Marshtomp, Paras, Gulpin, Venonat, Ekans e Drifloon na mesma ordem. A ROM ajustou os seis para o nível 50. A tabela exibe o texto fixo “PWT / WORLD CUP” mesmo quando a edição selecionada é Generation 1. [Guia do Dome](provas-ia2-gen1-4/pwt-dome-offer.png) · [Seleção de Generation 1](provas-ia2-gen1-4/pwt-gen1-selected.png) · [Inscrição](provas-ia2-gen1-4/pwt-registration-ordered.png) · [Equipe no nível 50](provas-ia2-gen1-4/pwt-erika-team50.png) · [Cabeçalho da tabela](../tools/hoenn/pwt_board.c)
+
+Erika foi a primeira adversária nas duas edições. Os atributos iniciais dos seis Pokémon de Erika e dos seis do jogador coincidiram. Drifloon entrou sobre Giga Drain de Vileplume e ficou com 152/197 PS nas duas. Gulpin derrubou Vileplume com Sludge e Exeggutor terminou o combate. Em uma das rodadas, Psyshock deixou Marshtomp com 11/177 PS nas duas. A primeira partida terminou com **um nocaute do jogador, seis de Erika e zero pontos** em Normal e Hard. O resultado é de uma luta por edição. [Anúncio Hard](provas-ia2-gen1-4/hard-pwt-first-round-announcement.png) · [Anúncio Normal](provas-ia2-gen1-4/normal-pwt-first-round-announcement.png) · [Giga Drain](provas-ia2-gen1-4/pwt-vileplume-first-move.png) · [Tabela Hard](provas-ia2-gen1-4/hard-pwt-erika-result.png) · [Tabela Normal](provas-ia2-gen1-4/normal-pwt-erika-result.png)
+
+O jogo ofereceu Bruno na segunda partida. Em um teste a partir desse ponto, Hitmontop abriu nas duas edições e a equipe do jogador voltou com todos os PS ao nível 50. No percurso salvo, retirei a inscrição no convite para a segunda rodada. A equipe da campanha foi restaurada byte a byte e permaneceu igual após SAVE e Continue na recepção. As baterias finais das duas edições têm o mesmo SHA-256, `58e1dfe870c21b0873601dcbfa8dc8af43236c11d03402ac90a9a442068ee627`. [Bruno Hard](provas-ia2-gen1-4/hard-pwt-bruno-first-mon.png) · [Bruno Normal](provas-ia2-gen1-4/normal-pwt-bruno-first-mon.png) · [Bateria após a retirada](provas-ia2-gen1-4/PWT-recepcao-pos-Erika.sav) · [Continue Hard](provas-ia2-gen1-4/hard-pwt-reopen-after-erika.png) · [Continue Normal](provas-ia2-gen1-4/normal-pwt-reopen-after-erika.png)
+
+#### Fase de grupos completa
+
+Retomei a partida contra Bruno nas duas ROMs a partir do menu do primeiro turno. Nas três lutas restantes, um controle automatizado selecionou Surf, Scratch, Sludge, Tackle, Poison Sting ou Gust conforme o Pokémon em campo. Após um nocaute, escolheu a primeira reserva com PS. O fluxo gerou a mesma sequência de comandos nas duas edições. [Registro de controles a partir de Bruno](provas-ia2-gen1-4/pwt-geracao1-controles-grupos.json.gz)
+
+| Adversário | Resultado em Normal e Hard | Nocautes a favor | Nocautes sofridos |
+| --- | --- | ---: | ---: |
+| Erika | Derrota | 1 | 6 |
+| Bruno | Derrota | 0 | 6 |
+| Red | Derrota | 1 | 6 |
+| Sabrina | Derrota | 0 | 6 |
+
+As duas equipes terminaram com **zero pontos e eliminação no grupo**. Os PS restantes de cada adversário após Bruno, Red e Sabrina coincidiram. A comparação cobre uma inscrição por edição, com a mesma equipe e as mesmas decisões. [Tabela após Bruno Hard](provas-ia2-gen1-4/hard-pwt-full-board-1.png) · [Tabela após Red Normal](provas-ia2-gen1-4/normal-pwt-full-board-2.png) · [Eliminação Hard](provas-ia2-gen1-4/hard-pwt-eliminated.png) · [Eliminação Normal](provas-ia2-gen1-4/normal-pwt-eliminated.png) · [Placar, PS e hashes](provas-ia2-gen1-4/pwt-geracao1-fase-grupos.json)
+
+A equipe voltou com os mesmos 600 bytes dos Pokémon, inclusive níveis, PS e PP anteriores à inscrição. A conferência passou após a eliminação e após SAVE e Continue na recepção. Cada bateria pós-eliminação tem seu próprio SHA-256. [Save Hard](provas-ia2-gen1-4/PWT-recepcao-pos-eliminacao-hard.sav) · [Save Normal](provas-ia2-gen1-4/PWT-recepcao-pos-eliminacao-normal.sav)
