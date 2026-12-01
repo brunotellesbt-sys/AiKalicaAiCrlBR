@@ -1,3 +1,38 @@
+1/12/2026 — IA 2 COMPLETOU A FASE DE GRUPOS DA COPA DA GERAÇÃO 1
+
+Pedido mais recente: “Continue”. As duas inscrições com a mesma equipe Gen 1–4 fizeram quatro partidas e terminaram eliminadas com zero pontos. Nocautes a favor por partida: Erika 1, Bruno 0, Red 1, Sabrina 0. O registro dos controles das últimas três lutas e os PS dos adversários coincidiram. SAVE e Continue após eliminação preservaram os 600 bytes da equipe. SHA-256 dos saves: Hard b596b366f4a2109cb5ad491cda4e392a734ac51c5cc3535b198e3ce8cf87e72b e Normal 80ff2ffa34ae50134ba1f8bbe88b4b368d9de13b65c961be343e20264f2b71b6. Provas em Aqui/provas-ia2-gen1-4 no PR #126. Faltam fase eliminatória com equipe apta, chegada à Frontier pela campanha e marcos posteriores de Eren e Luffy.
+
+1/12/2026 — IA 2 COMPAROU A PRIMEIRA RODADA DA COPA DA GERAÇÃO 1 DO PWT
+
+Pedido mais recente: “Continue”. Cópia da campanha Hard após Luffy com quatro capturas por controles usando Master Balls adicionadas. Um teletransporte único no Continue leva ao Battle Dome. A inscrição foi feita no balcão nas duas ROMs, com a mesma equipe, e normalizou todos para o nível 50. Erika ganhou a primeira partida por seis nocautes a um, sem diferença nos atributos iniciais observados, e Bruno foi anunciado em seguida. Retirada, SAVE e Continue restauraram a equipe original byte a byte. Bateria pós-retirada 58e1dfe870c21b0873601dcbfa8dc8af43236c11d03402ac90a9a442068ee627 em Aqui/provas-ia2-gen1-4. PR #126. Continuam pendentes o acesso à Frontier pela campanha, o restante da copa e os encontros seguintes de Eren e Luffy.
+
+1/12/2026 — IA 2 COMPAROU O PRIMEIRO LUFFY NAS DUAS EDIÇÕES
+
+Pedido mais recente: “Continue”. A entrada pelo norte de Dewford, (14,0) para (74,19) na Rota 106, permaneceu sem abordagem com uma insígnia em Normal e Hard. Com duas insígnias totais de regiões distintas (Stone e Volcano), Luffy surgiu nas duas. A equipe veio de cópias da mesma bateria Hard posterior ao uso dos quatro Rare Candies. Solrock nível 7 e Lotad nível 8 foram derrotados pelos controles com Surf e dois Rock Smashes. Marshtomp terminou com 14/50 PS na Hard e 22/50 PS na Normal. SAVE e Continue preservaram o término nas duas edições. Baterias, dados e SHA256SUMS em Aqui/provas-ia2-gen1-4; PR #126. Ainda faltam os marcos seguintes, o save correspondente da campanha IA 6 e a comparação na mesma copa do PWT.
+Na sequência, o porto de Dewford bloqueou a primeira viagem à Battle Frontier nas duas ROMs e indicou S.S. Tidal local, título de campeão de Hoenn e S.S. Ticket. As capturas estão em Aqui/provas-ia2-gen1-4. O PR preserva também o teste paralelo via Wattson, com derrota para Lotad nível 11 em ambas as edições.
+
+1/12/2026 — IA 2, segunda insígnia e primeiro Luffy
+
+Pedido mais recente do autor: “continue”. O percurso de Hoenn, em paralelo ao de Cinnabar, avançou da bateria pós-Eren por Rusturf e obteve a Dynamo Badge em Mauville. SAVE do ginásio e bateria comum antes do primeiro Luffy em Aqui/provas-ia2-gen1-4/luffy-rota106. Ambas as edições reabriram a bateria da Granite Cave e acionaram Luffy na Rota 106. Solrock 12 e Lotad 11 foram idênticos em nível. Lotad encerrou as duas tentativas. Progresso, atalhos, hashes e provas em Aqui/IA2-DIARIO-GEN1-4.md. Próximo marco: vencer Luffy, salvar, reabrir e prosseguir para os demais encontros e o PWT.
+
+1/12/2026 — IA 2 CONQUISTOU A SEGUNDA INSÍGNIA COM BLAINE
+
+Pedido mais recente: “Continue”. O autor perguntou por que seguir a ordem padrão. Teste na Hard: Norman acessível com zero insígnias e barrado pela Team Aqua após Roxanne, como Dewford. Cinnabar aceitou o desafio como primeiro ginásio de Kanto, com a Stone Badge de Hoenn. Houve derrota de Mudkip nível 12 para Wild Charge e vitória de Marshtomp nível 16 com dois Surfs, após uso de quatro Rare Candies adicionados a uma cópia. SAVE e Continue conferidos com Trainer Card Hoenn 1/8 e Kanto 1/8, total 2/24. Bateria 35e226c76352696ec324bc6decf2a863090b83d1b1a07b54c195ca95bc284def em Aqui/provas-ia2-gen1-4. Próximo passo: voltar pela balsa, entrar na Rota 106 e testar Luffy. Branch work/ia2-gen1-4-hoenn, PR #126.
+
+1/12/2026 — IA 2 COMPAROU O PRIMEIRO EREN E LEAF NAS DUAS ROMS
+
+Pedido do autor: “Então continua até chegar lá, lembre-se que outras ia tão fazendo o trabalho ao mesmo tempo”. Depois: “Continue.”
+Concluído: Stone Badge em Rustboro na Hard e primeiro Eren na Rota 4 com uma insígnia de Hoenn. O save pós-Eren, SHA-256 e3cb841ba0059d5c95f6df752483965cd48e15f10af74cb66b0ac5a0f9a484f4, foi reaberto e o encontro não se repetiu. Uma cura durante a viagem em cópia foi registrada à parte. Na Normal de Hoenn, May venceu o duelo da Rota 103. As duas ROMs derrubaram Squirtle com Leaf Storm no primeiro turno em cópias da bateria de teste da IA 6. Provas em Aqui/IA2-DIARIO-GEN1-4.md.
+Comparação do primeiro Eren: bateria transferida da Hard com uma insígnia total, incluindo a cura em trânsito. Duas duplas de níveis iguais reproduzidas nas duas ROMs. No par 9 e 6 o Gible da Hard aguentou um Surf e deu Earthquake (-10 PS). O da Normal caiu no primeiro Surf. O save Normal de comparação passou em Continue, SHA-256 682980310d39718c89b293b57ecee2dea2cc9d980a365779485843a3c1e66498.
+Relato de exibição: em saves com a Stone Badge, incluindo os dois pós-Eren, o Continue mostra BADGES 2. O Trainer Card confirma Hoenn 1/8 e total 1/24. O campo BADGES do menu SAVE da Hard tem 1 em Rustboro e 0 na Rota 4. A causa do valor no menu inicial segue pendente. Há capturas e baterias para reproduzir nas duas ROMs.
+PR normal aberto em https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/126, na branch work/ia2-gen1-4-hoenn. A Hard também salvou na Rota 116 a caminho de Rusturf. A bateria 5222e88cfc740605938a89ed3db7e49b9b503db6eccec0471c4435a5e5742dbb reabriu pelo Continue. O ginásio de Dewford está bloqueado pela etapa Aqua. Próximo marco: Devon Goods, segunda insígnia e Luffy na Rota 106. Pendentes os demais marcos dos viajantes, a bateria correspondente da IA 6 e a comparação de PWT na mesma copa com equipes de campanha.
+
+30/11/2026 — INÍCIO DA IA 2 — GEN 1–4 NORMAL E HARD
+
+Pedido literal: “Você vai ser agora a IA 2. UTILIZE CHEATS PRA SER MAIS RÁPIDO SE precisar e use a opção do emulador de fast foward além de textos dentro do jogo em configuração no modo faz. O FAST FOWARD É O PRINCIPAL QUE VC PODE FAZER CORRENDO. VÊ SE ISSO MELHORA ALGO. VOCÊ SÓ VAI MEXER NAS 2 ROMS DE GEN 1 A 4. COMECE.”
+Concluído neste lote: partidas novas em Littleroot, resgate de Birch nas duas edições e vitória sobre May na Rota 103 da Hard. SAVE e Continue verificados, com texto FAST preservado nas duas partidas. Medição em mGBA 0.10.5: 600 quadros em 10,05 s a 1× e em 2,51 s a 4×. O mesmo ganho foi medido no percurso de Littleroot à Rota 101. A mesma fala terminou em 189 quadros em MID e 51 em FAST. Branch work/ia2-gen1-4-hoenn sobre 4037467. Saves, hashes, capturas e limites em Aqui/IA2-DIARIO-GEN1-4.md.
+Pendente: campanha Hard a partir da Rota 103 e comparações de Eren, Luffy e PWT nas duas dificuldades com equipes de campanha. Próximo marco: retorno ao laboratório e primeira insígnia. Integração comum com a IA 1.
+
 30/11/2026 — PLANO PARA AS SEIS IAs — GEN 1–4 NORMAL E HARD
 
 Pedido literal: “Da pra fazer todas ao mesmo tempo, né? Com minhas outras I.As? Tem certeza que uma não impactará na outra? Certifique-se disso e atualiza esse documento e os de roteiro na pasta aqui”.
