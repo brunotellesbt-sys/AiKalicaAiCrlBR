@@ -1,3 +1,7 @@
+## 1/12/2026 — IA 2 comparou o primeiro Eren no mesmo marco
+
+Após “Continue.”, carreguei a mesma bateria pré-Eren da Hard nas duas ROMs, com uma insígnia total e Mudkip nível 14. Em 12 sorteios por edição, dois pares tinham os mesmos níveis. Com Larvitar 7 e Gible 5, Mudkip terminou com 33/39 PS nas duas. Com Larvitar 9 e Gible 6, só na Hard Gible resistiu ao primeiro Surf e tirou 10 PS com Earthquake. O SAVE da Normal de comparação passou em Continue e o encontro não repetiu. O relatório de arena já existente usa os mesmos hashes em copas distintas. Pendentes Luffy na Rota 106, viajantes posteriores e PWT em condições comparáveis com equipe de campanha. [Dados, capturas e baterias](../Aqui/IA2-DIARIO-GEN1-4.md)
+
 ## 1/12/2026 — IA 2 venceu o primeiro Eren na Hard e comparou Leaf
 
 O pedido mais recente segue “Então continua até chegar lá, lembre-se que outras ia tão fazendo o trabalho ao mesmo tempo”, seguido de “Continue.” Eren apareceu na Rota 4 com a Stone Badge de Hoenn como única insígnia total. Mudkip nível 14 venceu Larvitar e Gible nível 6 e terminou com 21/39 PS. SAVE e Continue preservaram a vitória e a insígnia. A bateria de Eren descende de uma cópia em que um atalho curou Mudkip antes do trecho final da Rota 25. A bateria da Stone Badge é anterior a esse atalho. Em cópias do save pré-Leaf da IA 6, Leaf Storm derrubou Squirtle no primeiro turno em ambas as ROMs. Restam a comparação de Eren na Normal, os marcos de Luffy e de Eren seguintes e a comparação no PWT. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md)
