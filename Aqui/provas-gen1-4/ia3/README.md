@@ -1,0 +1,71 @@
+# IA 3 · Costa, Surf e mergulho em Gen 1–4
+
+A IA 3 conferiu os 944 mapas marítimos da fila nas ROMs Normal e Hard. No mGBA, percorreu a Rota 130, atravessou as duas divisas da Rota 131, embarcou em Surf e desembarcou nos sete portos de Sevii, e visitou os cinco santuários submersos do Atlas. O piloto de velocidade poupou aproximadamente 75% do tempo de relógio em ambas as dificuldades.
+
+## Como reproduzir as edições
+
+A base foi o commit `4037467729fa85b9c874db672a09b169393efe98`. Sobre cada arquivo Gen 1–4 de `roms/`, aplicamos os seis BPS da mesma edição, começando por Atlas HJK e seguindo por PWT Complete, Sootopolis Rescue, Titan Story, Crossover Badges e PWT Arena Positions. Conferimos o resultado com o manifesto final antes de abrir o emulador. Toda a preparação de jogo ocorreu em cópias das baterias.
+
+| ROM testada | SHA-256 |
+| --- | --- |
+| Gen 1–4 Normal | `a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217` |
+| Gen 1–4 Hard | `cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda` |
+
+[Manifesto das edições](../../../mods/hoenn/pwt-arena-positions/validation.json) · [Plano das seis IAs](../../PLANO-SEIS-IAS-GEN1-4.md)
+
+## Triagem dos 944 mapas
+
+Lemos em cada ROM os cabeçalhos, dimensões, dados de terreno, saídas com destino fixo e conexões dos 2.047 mapas registrados. A tabela de grupos começa no offset `0x1516858`. A ordem dos 99 grupos da base Atlas foi conferida pelo SHA-256 do registro, acrescido do grupo 99 de Sootopolis Rescue. As duas edições coincidiram em todos os registros comparados. Cruzamos esses nomes e dimensões com a fila da IA 3, que reúne 885 rotas marítimas, 40 mapas portuários e 19 subaquáticos.
+
+| Resultado da leitura a partir da Rota 130 | Mapas |
+| --- | ---: |
+| Há caminho de ida e volta no grafo de conexões e saídas fixas | 576 |
+| Mapas retirados da rede ativa, conservados no registro | 273 |
+| Somente caminho de volta, nas sete pousadas dos portos | 7 |
+| Somente caminho de ida, em Underwater Marine Cave | 1 |
+| Sem caminho de ida ou de volta pelas entradas fixas | 87 |
+| **Total** | **944** |
+
+O cálculo ignora scripts, itens, insígnias, obstáculos entre as entradas e o estado da campanha. Um caminho no grafo indica onde testar. Dos 87 mapas da última linha, 74 têm todas as células bloqueadas no layout declarado. Cinco outros são os fundos oceânicos alcançados por Dive nesta rodada. O jogo resolve o mergulho durante a partida. A lista registra uma próxima verificação para cada mapa e preserva os IDs históricos.
+
+[Planilha de triagem](triagem.tsv) · [Contagens e identidade das ROMs](triagem.json) · [Percursos submersos](mergulho.json)
+
+## Fast-forward e texto
+
+Abrimos **START → OPTION → TEXT SPEED → FAST** com os botões do jogo em ambas as edições. Usamos RetroArch 1.20.0 e núcleo mGBA 0.10.5, sem janela. O RetroArch aplicou o seu próprio limitador a 1× e o seu fast-forward a 4×. O ensaio verificou a indicação de fast-forward do emulador a cada quadro. O relógio monotônico do sistema mediu os intervalos entre os quadros.
+
+| Trecho de ida e volta | Normal 1× | Normal 4× | Hard 1× | Hard 4× |
+| --- | ---: | ---: | ---: | ---: |
+| Rota 130, de (2, 22) a (0, 22) | 4,0183 s | 1,0048 s | 4,0184 s | 1,0049 s |
+| Rota 130 (2, 22) ↔ Rota 131 (59, 22) | 4,0191 s | 1,0049 s | 4,0185 s | 1,0051 s |
+| Pacifidlog (19, 14) ↔ Rota 131 (2, 14) | 4,0182 s | 1,0050 s | 4,0182 s | 1,0042 s |
+
+Cada célula é a mediana de três repetições. Cada repetição cobre 240 quadros, incluindo pausas iguais para observar a chegada e o retorno. Para comparar somente o deslocamento, os resultados individuais registram também o tempo desde o botão até a primeira leitura da coordenada-alvo. Na primeira ida da Normal da Rota 130 à 131, por exemplo, a chegada levou 0,419 s a 1× e 0,105 s a 4×. O tempo da campanha inteira depende também de leitura, decisões e batalhas.
+
+Restauramos o mesmo estado inicial por edição e bateria. Em cada um dos seis pares edição/percurso, as seis execuções produziram a mesma sequência de coordenadas e os mesmos pixels nas capturas dos destinos e dos retornos. Um percurso exploratório para leste na Rota 130 acionou um encontro selvagem e ficou fora da amostra. As baterias vieram de testes anteriores com preparação de equipe, progresso e posição.
+
+[36 medições e hashes](tempos.json) · [Texto FAST nas duas edições](texto-fast.png) · [Sequências de controle](controles.json)
+
+## Câmera das divisas
+
+Nos dois extremos da Rota 131, acompanhamos a mesma formação de rocha e água nas duas câmeras. Coletamos 96 quadros em cada posição, depois que o letreiro da rota saiu da tela. Em cada uma das quatro combinações de edição e divisa, encontramos cinco fases distintas em que os 1.024 pixels do recorte de 32 × 32 coincidiam integralmente antes da entrada, depois da travessia e na volta. As molduras das figuras identificam o recorte comparado. Os hashes usam os pixels originais do jogo.
+
+[Normal](cameras-Normal.png) · [Hard](cameras-Hard.png) · [Coordenadas dos recortes, quadros e hashes](cameras.json)
+
+## Sete portos de Sevii
+
+Para cada ilha e dificuldade carregamos por **Continue** a bateria no cais e depois a bateria na água. No primeiro caso fizemos cais → Surf → cais. No segundo fizemos Surf → cais → Surf. Confirmamos com A o diálogo de Surf. As coordenadas e o mapa na chegada e na volta conferiram nos 28 percursos. A viagem de balsa entre cidades tem um teste próprio e permanece fora desta rodada.
+
+[Normal](portos-Normal.png) · [Hard](portos-Hard.png) · [Posições, baterias e hashes](portos.json) · [Origem das baterias](../../../mods/hoenn/versions/evidence/atlas-surf-layout/seven-ports)
+
+## Cinco mergulhos do Atlas
+
+Em Mares, Origens, Profundezas, Dimensões e Abismo, partimos na superfície em (11, 10). Mergulhamos, atravessamos o portal e chegamos ao interior de cada santuário em (14, 17). Retornamos pelo portal e emergimos na mesma casa de partida. Registramos os cinco pontos de cada percurso nas duas dificuldades.
+
+Usamos uma cópia da bateria da Rota 130 para cada local. A preparação posicionou o personagem e seu objeto salvo na água, selecionou o layout de destino, limpou a antiga faixa de câmera e pôs Dive no terceiro espaço de golpes do Mudkip. Recalculamos os checksums do Pokémon e dos setores alterados. Após **Continue**, todo o percurso usou os botões do jogo. Essa prova começa sobre o ponto de Dive e cobre as duas direções do portal. A obtenção de Dive e a viagem de campanha até o ponto inicial ainda precisam de uma partida de progressão.
+
+[Normal](mergulho-Normal.png) · [Hard](mergulho-Hard.png) · [Cinco pontos por percurso com SHA-256](mergulho.json)
+
+## Continuidade da IA 3
+
+A próxima rodada é testar vitórias e persistência dos treinadores de Surf em Normal e Hard, conferir os acessos por balsa nas edições atuais e ampliar a verificação de pedras, colisões e câmera para as outras rotas. Os cinco santuários já têm coordenadas de ida e retorno para a IA 4 conferir com as câmaras do seu lote. O capítulo de Ho-Oh e o evento Eon seguem em revisão de roteiro. As mudanças desta branch são a planilha e as provas de jogo. A integração e a publicação das ROMs cabem à IA 1.
