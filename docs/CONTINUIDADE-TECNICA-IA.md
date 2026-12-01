@@ -1,3 +1,5 @@
+01/12/2026 — IA 5, duas candidatas Gen 1–4. Creche, ovo, eclosão, SAVE/Continue, compatibilidade zero de Phione com Ditto e Pokédex validados no mGBA. Os registros e os dois hashes estão em Aqui/IA5-PHIONE-E-ECOLOGIA.md e mods/hoenn/phione-egg/validation.json. Acesso de campanha e três famílias com divergências locais continuam em revisão. Integração e publicação pertencem à IA 1.
+
 ## 30/11/2026 — Seis frentes para Gen 1–4 Normal e Hard
 
 Pedido do autor: “Da pra fazer todas ao mesmo tempo, né? Com minhas outras I.As? Tem certeza que uma não impactará na outra? Certifique-se disso e atualiza esse documento e os de roteiro na pasta aqui”. O [plano das seis IAs](../Aqui/PLANO-SEIS-IAS-GEN1-4.md) identifica a responsável por cada recurso e os testes conjuntos. A [fila de 1.615 mapas](../Aqui/mapas-seis-ias-gen1-4.tsv) reparte os 944 IDs marítimos e portuários e os 671 dos outros tipos. A partição cobre o inventário do commit `88334274`; a aplicabilidade Gen 1–4 será registrada na triagem.

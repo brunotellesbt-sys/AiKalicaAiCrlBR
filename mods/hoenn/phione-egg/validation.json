@@ -1,0 +1,91 @@
+{
+  "parent_commit": "4037467729fa85b9c874db672a09b169393efe98",
+  "layer": "phione-egg",
+  "emulator": "mGBA 0.10.5",
+  "elf_parent_sha256": "dbd820f95d7abc9ba783cb8e32268fab9ae9d5e4e0ce67a59fb100310c72a5ed",
+  "elf_candidate_sha256": "2cc73c08a44c42f866aab64a14894dd415ff3d9f353ad6a904483fbd42c3ae3f",
+  "editions": {
+    "Normal": {
+      "parent_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+      "patch_sha256": "e7bcb183ef4761300048a2f5a51fb5bc2cd9c82e7683a96907e2972615bbcb63",
+      "daycare": {
+        "forward": {
+          "passos_ate_receber_ovo": 1547,
+          "passos_ate_eclosao": 2681,
+          "personalidade": 1539423156,
+          "edicao": "Normal",
+          "caso": "forward",
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584"
+        },
+        "reverse": {
+          "passos_ate_receber_ovo": 271,
+          "passos_ate_eclosao": 2681,
+          "personalidade": 679469284,
+          "edicao": "Normal",
+          "caso": "reverse",
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584"
+        },
+        "negative": {
+          "passos_sem_ovo": 4101,
+          "compatibilidade_nativa": 0,
+          "edicao": "Normal",
+          "caso": "negative",
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584"
+        }
+      },
+      "nature": {
+        "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+        "origem": "SeafloorCavern_Entrance",
+        "mapa_batalha": "SeafloorCavern_Room1",
+        "especie": 152,
+        "encontro_forcado": false
+      },
+      "canonical_entries": 1025,
+      "phione_markers": 0,
+      "manaphy_markers": 1,
+      "proof_zip_sha256": "ca2a1edffb4db5dfd6310e3435f947a956a750f5013b63618c371f997ac03ac4"
+    },
+    "Hard": {
+      "parent_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+      "patch_sha256": "68401c690b6d3ac6689f14adb6ba86193b03fb33ed918be85652f08a8a9b2baf",
+      "daycare": {
+        "forward": {
+          "passos_ate_receber_ovo": 271,
+          "passos_ate_eclosao": 2681,
+          "personalidade": 679434193,
+          "edicao": "Hard",
+          "caso": "forward",
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881"
+        },
+        "reverse": {
+          "passos_ate_receber_ovo": 1807,
+          "passos_ate_eclosao": 2681,
+          "personalidade": 3120438848,
+          "edicao": "Hard",
+          "caso": "reverse",
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881"
+        },
+        "negative": {
+          "passos_sem_ovo": 4101,
+          "compatibilidade_nativa": 0,
+          "edicao": "Hard",
+          "caso": "negative",
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881"
+        }
+      },
+      "nature": {
+        "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+        "origem": "SeafloorCavern_Entrance",
+        "mapa_batalha": "SeafloorCavern_Room1",
+        "especie": 152,
+        "encontro_forcado": false
+      },
+      "canonical_entries": 1025,
+      "phione_markers": 0,
+      "manaphy_markers": 1,
+      "proof_zip_sha256": "082def7547ad776828b477430edf3bf4d6946faf8665f93466199c374457aa5f"
+    }
+  }
+}
