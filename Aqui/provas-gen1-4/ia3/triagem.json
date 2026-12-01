@@ -1,0 +1,26 @@
+{
+  "base": "4037467729fa85b9c874db672a09b169393efe98",
+  "roms": {
+    "Pokemon-Journey-Gen1-4-Hard": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+    "Pokemon-Journey-Gen1-4-Normal": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217"
+  },
+  "tabela_grupos_offset": "0x1516858",
+  "sha256_registro": "40e4269c38e64f956c8947b812f478cd8985c26397cbe44756f057e29ad206cf",
+  "mapas_no_binario": 2047,
+  "lote": 944,
+  "categorias": {
+    "underwater": 19,
+    "port": 40,
+    "marine_route": 885
+  },
+  "classificacao": {
+    "sem_caminho_estatico": 87,
+    "ida_e_volta_no_grafo": 576,
+    "retirado_do_mundo_ativo": 273,
+    "somente_volta_no_grafo": 7,
+    "somente_ida_no_grafo": 1
+  },
+  "destinos_especiais_fora_do_grafo": {
+    "(127, 127)": 64
+  }
+}
