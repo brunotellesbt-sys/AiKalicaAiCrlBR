@@ -1,0 +1,479 @@
+{
+  "base_commit": "3e7faa86f9cd416920502c32e1fbce48aab75f01",
+  "emulator": "mGBA 0.10.5",
+  "rival": "Luffy",
+  "route": "Rota 13 de Kanto",
+  "position_x_y_group_map": [
+    57,
+    7,
+    37,
+    31
+  ],
+  "required_total_badges": 7,
+  "preserved_previous_win_bit": 9,
+  "new_win_bit": 7,
+  "source_battery": {
+    "relative_path": "../luffy-rota13/Dewford-equipe-curada.sav",
+    "sha256": "05c25e18e208681583facb8edbe72b14a6f03f29dc82a360ed11565406153af7"
+  },
+  "input_batteries": {
+    "R13-Luffy-6.sav": "0a1bd9ad6a1565a23d3466f93e57de68830711e4b1d2e5685ff1bb873f9d05fe",
+    "R13-Luffy-7-sem-R106.sav": "66f8d2862b95e7d3a1f4a28c09141cbf7eb97a79f3217ed40d2af5f0e4e1d87f",
+    "R13-Luffy-7.sav": "8213444f484dba8d37632185ee9ff5c2bdc9bd7437cc1f963528cb1a5c013d22"
+  },
+  "controls_and_cold_continue": {
+    "movement_at_controls_and_after_native_save": [
+      "R2",
+      "L2"
+    ],
+    "idle_frames_after_movement": 480,
+    "text_speed": "FAST",
+    "execution": "unpaced emulator frames"
+  },
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "conditions": {
+        "below_threshold": {
+          "badges_hoenn_kanto_extra": [
+            4,
+            2,
+            0
+          ],
+          "visits_0x40ff": "0x200",
+          "approached": false
+        },
+        "without_previous_win": {
+          "badges_hoenn_kanto_extra": [
+            4,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x0",
+          "approached": false
+        },
+        "trigger": {
+          "badges_hoenn_kanto_extra": [
+            4,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x200",
+          "approached": true
+        },
+        "after_native_save_and_cold_continue": {
+          "badges_hoenn_kanto_extra": [
+            4,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x280",
+          "approached": false
+        }
+      },
+      "opponent_party": [
+        {
+          "species": "Solrock",
+          "level": 4,
+          "hp": 24,
+          "max_hp": 24,
+          "attack": 17,
+          "defense": 13,
+          "speed": 11,
+          "special_attack": 9,
+          "special_defense": 11
+        },
+        {
+          "species": "Lotad",
+          "level": 6,
+          "hp": 26,
+          "max_hp": 26,
+          "attack": 9,
+          "defense": 10,
+          "speed": 10,
+          "special_attack": 16,
+          "special_defense": 12
+        },
+        {
+          "species": "Togetic",
+          "level": 5,
+          "hp": 25,
+          "max_hp": 25,
+          "attack": 9,
+          "defense": 15,
+          "speed": 10,
+          "special_attack": 18,
+          "special_defense": 17
+        }
+      ],
+      "player_party_before": [
+        {
+          "species": "Marshtomp",
+          "level": 17,
+          "hp": 52,
+          "max_hp": 52,
+          "attack": 36,
+          "defense": 31,
+          "speed": 25,
+          "special_attack": 28,
+          "special_defense": 33
+        },
+        {
+          "species": "Paras",
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        },
+        {
+          "species": "Gulpin",
+          "level": 10,
+          "hp": 35,
+          "max_hp": 35,
+          "attack": 17,
+          "defense": 15,
+          "speed": 15,
+          "special_attack": 15,
+          "special_defense": 17
+        },
+        {
+          "species": "Venonat",
+          "level": 6,
+          "hp": 24,
+          "max_hp": 24,
+          "attack": 14,
+          "defense": 9,
+          "speed": 12,
+          "special_attack": 10,
+          "special_defense": 12
+        },
+        {
+          "species": "Ekans",
+          "level": 8,
+          "hp": 25,
+          "max_hp": 25,
+          "attack": 15,
+          "defense": 13,
+          "speed": 14,
+          "special_attack": 12,
+          "special_defense": 16
+        },
+        {
+          "species": "Drifloon",
+          "level": 9,
+          "hp": 36,
+          "max_hp": 36,
+          "attack": 16,
+          "defense": 13,
+          "speed": 19,
+          "special_attack": 18,
+          "special_defense": 12
+        }
+      ],
+      "player_attacks_in_order": [
+        "Solrock: Surf",
+        "Lotad: Sludge",
+        "Togetic: Surf"
+      ],
+      "player_party_after": [
+        {
+          "species": "Marshtomp",
+          "level": 17,
+          "hp": 52,
+          "max_hp": 52,
+          "attack": 36,
+          "defense": 31,
+          "speed": 25,
+          "special_attack": 28,
+          "special_defense": 33
+        },
+        {
+          "species": "Paras",
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        },
+        {
+          "species": "Gulpin",
+          "level": 10,
+          "hp": 35,
+          "max_hp": 35,
+          "attack": 17,
+          "defense": 15,
+          "speed": 15,
+          "special_attack": 15,
+          "special_defense": 17
+        },
+        {
+          "species": "Venonat",
+          "level": 6,
+          "hp": 24,
+          "max_hp": 24,
+          "attack": 14,
+          "defense": 9,
+          "speed": 12,
+          "special_attack": 10,
+          "special_defense": 12
+        },
+        {
+          "species": "Ekans",
+          "level": 8,
+          "hp": 25,
+          "max_hp": 25,
+          "attack": 15,
+          "defense": 13,
+          "speed": 14,
+          "special_attack": 12,
+          "special_defense": 16
+        },
+        {
+          "species": "Drifloon",
+          "level": 9,
+          "hp": 36,
+          "max_hp": 36,
+          "attack": 16,
+          "defense": 13,
+          "speed": 19,
+          "special_attack": 18,
+          "special_defense": 12
+        }
+      ],
+      "native_save": {
+        "file": "R13-apos-Luffy-hard.sav",
+        "sha256": "406ac99653f9ef81aebd2d9cdd05fb453dfd6d919aa9b57bf6a6bb662fba5f54"
+      }
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "conditions": {
+        "below_threshold": {
+          "badges_hoenn_kanto_extra": [
+            4,
+            2,
+            0
+          ],
+          "visits_0x40ff": "0x200",
+          "approached": false
+        },
+        "without_previous_win": {
+          "badges_hoenn_kanto_extra": [
+            4,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x0",
+          "approached": false
+        },
+        "trigger": {
+          "badges_hoenn_kanto_extra": [
+            4,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x200",
+          "approached": true
+        },
+        "after_native_save_and_cold_continue": {
+          "badges_hoenn_kanto_extra": [
+            4,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x280",
+          "approached": false
+        }
+      },
+      "opponent_party": [
+        {
+          "species": "Solrock",
+          "level": 4,
+          "hp": 23,
+          "max_hp": 23,
+          "attack": 16,
+          "defense": 11,
+          "speed": 10,
+          "special_attack": 8,
+          "special_defense": 10
+        },
+        {
+          "species": "Lotad",
+          "level": 6,
+          "hp": 24,
+          "max_hp": 24,
+          "attack": 7,
+          "defense": 8,
+          "speed": 8,
+          "special_attack": 14,
+          "special_defense": 11
+        },
+        {
+          "species": "Togetic",
+          "level": 5,
+          "hp": 23,
+          "max_hp": 23,
+          "attack": 8,
+          "defense": 13,
+          "speed": 9,
+          "special_attack": 17,
+          "special_defense": 15
+        }
+      ],
+      "player_party_before": [
+        {
+          "species": "Marshtomp",
+          "level": 17,
+          "hp": 52,
+          "max_hp": 52,
+          "attack": 36,
+          "defense": 31,
+          "speed": 25,
+          "special_attack": 28,
+          "special_defense": 33
+        },
+        {
+          "species": "Paras",
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        },
+        {
+          "species": "Gulpin",
+          "level": 10,
+          "hp": 35,
+          "max_hp": 35,
+          "attack": 17,
+          "defense": 15,
+          "speed": 15,
+          "special_attack": 15,
+          "special_defense": 17
+        },
+        {
+          "species": "Venonat",
+          "level": 6,
+          "hp": 24,
+          "max_hp": 24,
+          "attack": 14,
+          "defense": 9,
+          "speed": 12,
+          "special_attack": 10,
+          "special_defense": 12
+        },
+        {
+          "species": "Ekans",
+          "level": 8,
+          "hp": 25,
+          "max_hp": 25,
+          "attack": 15,
+          "defense": 13,
+          "speed": 14,
+          "special_attack": 12,
+          "special_defense": 16
+        },
+        {
+          "species": "Drifloon",
+          "level": 9,
+          "hp": 36,
+          "max_hp": 36,
+          "attack": 16,
+          "defense": 13,
+          "speed": 19,
+          "special_attack": 18,
+          "special_defense": 12
+        }
+      ],
+      "player_attacks_in_order": [
+        "Solrock: Surf",
+        "Togetic: Surf",
+        "Lotad: Sludge"
+      ],
+      "player_party_after": [
+        {
+          "species": "Marshtomp",
+          "level": 17,
+          "hp": 52,
+          "max_hp": 52,
+          "attack": 36,
+          "defense": 31,
+          "speed": 25,
+          "special_attack": 28,
+          "special_defense": 33
+        },
+        {
+          "species": "Paras",
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        },
+        {
+          "species": "Gulpin",
+          "level": 10,
+          "hp": 35,
+          "max_hp": 35,
+          "attack": 17,
+          "defense": 15,
+          "speed": 15,
+          "special_attack": 15,
+          "special_defense": 17
+        },
+        {
+          "species": "Venonat",
+          "level": 6,
+          "hp": 24,
+          "max_hp": 24,
+          "attack": 14,
+          "defense": 9,
+          "speed": 12,
+          "special_attack": 10,
+          "special_defense": 12
+        },
+        {
+          "species": "Ekans",
+          "level": 8,
+          "hp": 25,
+          "max_hp": 25,
+          "attack": 15,
+          "defense": 13,
+          "speed": 14,
+          "special_attack": 12,
+          "special_defense": 16
+        },
+        {
+          "species": "Drifloon",
+          "level": 9,
+          "hp": 36,
+          "max_hp": 36,
+          "attack": 16,
+          "defense": 13,
+          "speed": 19,
+          "special_attack": 18,
+          "special_defense": 12
+        }
+      ],
+      "native_save": {
+        "file": "R13-apos-Luffy-normal.sav",
+        "sha256": "5409955f77ab0c61396d9ea5ee111cd693abdb124ff1a64cfa6e90ba7ff17cbe"
+      }
+    }
+  },
+  "rom_layer": "pwt-arena-positions",
+  "published_manifest": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json"
+}

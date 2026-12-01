@@ -1,0 +1,307 @@
+{
+  "base_commit": "3e7faa86f9cd416920502c32e1fbce48aab75f01",
+  "emulator": "mGBA 0.10.5",
+  "rival": "Eren",
+  "route": "Rota 112",
+  "position_x_y_group_map": [
+    34,
+    48,
+    0,
+    27
+  ],
+  "required_total_badges": 5,
+  "preserved_previous_win_bit": 0,
+  "new_win_bit": 3,
+  "source_battery": {
+    "relative_path": "../luffy-rota106/Granite-Cave-antes-Luffy.sav",
+    "sha256": "f19115eff0f1f3ab84c268889f490fd5fa72cbb144996f4e175b674b47a77a91"
+  },
+  "input_batteries": {
+    "R112-Granite-Eren-4.sav": "e5024bee8185c642f36817707bda46809e7c98f666768154cf78915ec951c151",
+    "R112-Granite-Eren-5-sem-R4.sav": "b24d38f616e4495d2efc58dacae9d50ae65ed6a832ba00a1bf1a3b3fb812c371",
+    "R112-Granite-Eren-5.sav": "d527312c6f79cce4b2d7adcdee1f2c09d48c5f3ee90d1593ebb2f9e8f35eff42"
+  },
+  "controls_and_cold_continue": {
+    "movement_at_controls_and_after_native_save": [
+      "D2",
+      "L2",
+      "R2",
+      "U2"
+    ],
+    "idle_frames_after_movement": 480,
+    "text_speed": "FAST",
+    "execution": "unpaced emulator frames"
+  },
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "conditions": {
+        "below_threshold": {
+          "badges_hoenn_kanto_extra": [
+            2,
+            2,
+            0
+          ],
+          "visits_0x40ff": "0x1",
+          "approached": false
+        },
+        "without_previous_win": {
+          "badges_hoenn_kanto_extra": [
+            2,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x0",
+          "approached": false
+        },
+        "trigger": {
+          "badges_hoenn_kanto_extra": [
+            2,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x1",
+          "approached": true
+        },
+        "after_native_save_and_cold_continue": {
+          "badges_hoenn_kanto_extra": [
+            2,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x9",
+          "approached": false
+        }
+      },
+      "opponent_party": [
+        {
+          "species": "Larvitar",
+          "level": 7,
+          "hp": 30,
+          "max_hp": 30,
+          "attack": 22,
+          "defense": 14,
+          "speed": 12,
+          "special_attack": 11,
+          "special_defense": 14
+        },
+        {
+          "species": "Gible",
+          "level": 6,
+          "hp": 24,
+          "max_hp": 24,
+          "attack": 19,
+          "defense": 12,
+          "speed": 16,
+          "special_attack": 9,
+          "special_defense": 12
+        },
+        {
+          "species": "Duskull",
+          "level": 11,
+          "hp": 35,
+          "max_hp": 35,
+          "attack": 26,
+          "defense": 28,
+          "speed": 13,
+          "special_attack": 13,
+          "special_defense": 28
+        }
+      ],
+      "player_party_before": [
+        {
+          "species": "Marshtomp",
+          "level": 16,
+          "hp": 50,
+          "max_hp": 50,
+          "attack": 34,
+          "defense": 29,
+          "speed": 25,
+          "special_attack": 27,
+          "special_defense": 31
+        },
+        {
+          "species": "Paras",
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        }
+      ],
+      "player_attacks_in_order": [
+        "Duskull: Surf",
+        "Duskull: Surf",
+        "Gible: Surf",
+        "Larvitar: Surf"
+      ],
+      "player_party_after": [
+        {
+          "species": "Marshtomp",
+          "level": 17,
+          "hp": 52,
+          "max_hp": 52,
+          "attack": 36,
+          "defense": 31,
+          "speed": 26,
+          "special_attack": 29,
+          "special_defense": 33
+        },
+        {
+          "species": "Paras",
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        }
+      ],
+      "native_save": {
+        "file": "R112-apos-Eren-hard.sav",
+        "sha256": "a0ffa01dd2d297e08893eccb10b4245b4cea0fd31482b0013b7b8d0c1328e07f"
+      }
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "conditions": {
+        "below_threshold": {
+          "badges_hoenn_kanto_extra": [
+            2,
+            2,
+            0
+          ],
+          "visits_0x40ff": "0x1",
+          "approached": false
+        },
+        "without_previous_win": {
+          "badges_hoenn_kanto_extra": [
+            2,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x0",
+          "approached": false
+        },
+        "trigger": {
+          "badges_hoenn_kanto_extra": [
+            2,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x1",
+          "approached": true
+        },
+        "after_native_save_and_cold_continue": {
+          "badges_hoenn_kanto_extra": [
+            2,
+            3,
+            0
+          ],
+          "visits_0x40ff": "0x9",
+          "approached": false
+        }
+      },
+      "opponent_party": [
+        {
+          "species": "Larvitar",
+          "level": 7,
+          "hp": 28,
+          "max_hp": 28,
+          "attack": 19,
+          "defense": 12,
+          "speed": 10,
+          "special_attack": 9,
+          "special_defense": 12
+        },
+        {
+          "species": "Gible",
+          "level": 6,
+          "hp": 23,
+          "max_hp": 23,
+          "attack": 17,
+          "defense": 10,
+          "speed": 14,
+          "special_attack": 8,
+          "special_defense": 10
+        },
+        {
+          "species": "Duskull",
+          "level": 11,
+          "hp": 32,
+          "max_hp": 32,
+          "attack": 22,
+          "defense": 24,
+          "speed": 10,
+          "special_attack": 9,
+          "special_defense": 24
+        }
+      ],
+      "player_party_before": [
+        {
+          "species": "Marshtomp",
+          "level": 16,
+          "hp": 50,
+          "max_hp": 50,
+          "attack": 34,
+          "defense": 29,
+          "speed": 25,
+          "special_attack": 27,
+          "special_defense": 31
+        },
+        {
+          "species": "Paras",
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        }
+      ],
+      "player_attacks_in_order": [
+        "Duskull: Surf",
+        "Duskull: Surf",
+        "Gible: Surf",
+        "Larvitar: Surf"
+      ],
+      "player_party_after": [
+        {
+          "species": "Marshtomp",
+          "level": 17,
+          "hp": 52,
+          "max_hp": 52,
+          "attack": 36,
+          "defense": 31,
+          "speed": 26,
+          "special_attack": 29,
+          "special_defense": 33
+        },
+        {
+          "species": "Paras",
+          "level": 4,
+          "hp": 18,
+          "max_hp": 18,
+          "attack": 9,
+          "defense": 11,
+          "speed": 7,
+          "special_attack": 8,
+          "special_defense": 9
+        }
+      ],
+      "native_save": {
+        "file": "R112-apos-Eren-normal.sav",
+        "sha256": "925a19dd121a9d924754343eddccb7fcd41464188d0ade7bbda6781a26bf42a6"
+      }
+    }
+  },
+  "rom_layer": "pwt-arena-positions",
+  "published_manifest": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json"
+}
