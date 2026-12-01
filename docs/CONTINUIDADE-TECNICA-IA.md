@@ -1,3 +1,7 @@
+## 1/12/2026 — IA 2 venceu o primeiro Luffy nas duas edições
+
+Após “Continue”, o primeiro Luffy apareceu ao cruzar de Dewford para a Rota 106 com a Stone Badge de Hoenn e a Volcano Badge de Kanto. O controle com uma insígnia na mesma divisa ficou sem abordagem em ambas as edições. O teste usa cópias do mesmo save Hard, com Marshtomp nível 16 após o atalho de quatro Rare Candies antes de Blaine. Solrock nível 7 caiu com Surf e Lotad nível 8 com dois Rock Smashes. Energy Ball tirou 36 PS na Hard e 28 PS na Normal. SAVE e Continue confirmaram a vitória e a ausência de nova abordagem ao cruzar de novo. Pendentes os marcos seguintes, a campanha da IA 6 e a comparação de PWT na mesma copa. [Diário, hashes e saves](../Aqui/IA2-DIARIO-GEN1-4.md)
+
 ## 1/12/2026 — IA 2 conquistou a segunda insígnia com Blaine
 
 O autor pediu “Continue” e perguntou por que seguir a ordem padrão. Petalburg e Dewford ficaram bloqueados pela Team Aqua com uma insígnia de Hoenn. Em um percurso saído da campanha Hard anterior ao atalho da Rota 25, a balsa levou a Cinnabar e Blaine aceitou o desafio como primeiro ginásio de Kanto. Ponyta derrubou Mudkip nível 12 com Wild Charge. Quatro Rare Candies em uma cópia aceleraram a evolução, e Marshtomp venceu Ponyta nível 10 e Growlithe nível 15 com Surf, usando os controles. SAVE e Continue preservaram Hoenn 1/8 e Kanto 1/8, total 2/24. O próximo marco é a Rota 106. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md)
