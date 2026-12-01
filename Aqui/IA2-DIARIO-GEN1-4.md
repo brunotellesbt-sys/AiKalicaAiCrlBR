@@ -116,7 +116,7 @@ Na primeira tentativa, Ponyta nível 10 atacou primeiro com Wild Charge e derrub
 
 Na revanche, Ponyta nível 10 usou Flare Blitz e tirou 10 PS. Growlithe nível 15 usou Intimidate e tirou 27 PS com Outrage. Marshtomp venceu cada um com um Surf e terminou com **13/50 PS**. Blaine entregou a Volcano Badge e TM38 Fire Blast. O SAVE foi reaberto em outro núcleo mGBA e o Trainer Card confirmou **Hoenn 1/8, Kanto 1/8, total 2/24**. O save inclui o atalho de treinamento e tem SHA-256 `35e226c76352696ec324bc6decf2a863090b83d1b1a07b54c195ca95bc284def`. [Flare Blitz](provas-ia2-gen1-4/blaine-ponyta-flare-blitz.png) · [Outrage](provas-ia2-gen1-4/blaine-growlithe-outrage.png) · [Vitória](provas-ia2-gen1-4/blaine-victory.png) · [Cartão de Hoenn](provas-ia2-gen1-4/blaine-card-hoenn.png) · [Cartão de Kanto](provas-ia2-gen1-4/blaine-card-kanto.png) · [Save de Cinnabar](provas-ia2-gen1-4/Cinnabar-Volcano-Hard-atalho.sav)
 
-### Primeiro Luffy na Rota 106
+### Primeiro Luffy na Rota 106 com insígnias de Hoenn e Kanto
 
 Voltei de Cinnabar pela balsa, curei a equipe no Centro Pokémon antes de sair e desembarquei na Rota 107. De Dewford, saí pelo norte em `(14,0)` e entrei na Rota 106 em `(74,19)`. Verifiquei a mesma divisa em duas baterias, carregadas a frio em cada ROM. Na bateria com a Stone Badge de Hoenn, aguardei 480 quadros e Luffy não apareceu. Com a Stone Badge e a Volcano Badge de Kanto, Luffy abordou na chegada. O ginásio de Dewford ficou fora desse percurso. [Divisa Hard com uma](provas-ia2-gen1-4/hard-luffy-one-no-trigger.png) · [Divisa Normal com uma](provas-ia2-gen1-4/normal-luffy-one-no-trigger.png) · [Abordagem Hard](provas-ia2-gen1-4/hard-luffy-two-badge-trigger.png) · [Abordagem Normal](provas-ia2-gen1-4/normal-luffy-two-badge-trigger.png)
 
@@ -128,3 +128,23 @@ No ensaio com duas insígnias, usei cópias do mesmo save Hard, que descende do 
 | Normal | 28 de dano | 22/50. [Golpe](provas-ia2-gen1-4/normal-luffy-energy-ball.png) · [Vitória](provas-ia2-gen1-4/normal-luffy-battle-win.png) |
 
 Gravei as duas vitórias pelo menu. Após Continue em núcleos novos, voltei a Dewford e cruzei a divisa outra vez. Luffy não reapareceu. A bateria Normal é do ensaio com a equipe Hard, e a comparação com a bateria da campanha da IA 6 permanece pendente. [Save Hard](provas-ia2-gen1-4/Route106-Luffy1-Hard-atalho.sav) · [Save Normal](provas-ia2-gen1-4/Route106-Luffy1-Normal-atalho.sav) · [Reteste Hard](provas-ia2-gen1-4/hard-luffy-cold-no-repeat.png) · [Reteste Normal](provas-ia2-gen1-4/normal-luffy-cold-no-repeat.png) · [Controle com uma insígnia](provas-ia2-gen1-4/Dewford-antes-Luffy-1.sav) · [Save antes de Luffy com duas](provas-ia2-gen1-4/Dewford-antes-Luffy-2-atalho.sav)
+
+### Rusturf, segunda insígnia e primeiro Luffy
+
+Este percurso de Hoenn retoma a bateria pós-Eren da Hard. O percurso de Cinnabar com a Volcano Badge tem uma bateria própria. Em Rusturf, o recruta Aqua enfrentou Mudkip nível 14 com Poochyena nível 10. Venci com Surf e o jogo colocou os Devon Parts no bolso de itens-chave. Voltei à Devon e entreguei a carta a Steven na Granite Cave. Usei teletransporte para encurtar as viagens e os percursos internos dos ginásios. Entrei nos ginásios pela porta da cidade e acionei os treinadores por controles. [Devon Parts](provas-ia2-gen1-4/luffy-rota106/red-rusturf-devon.png) · [Steven](provas-ia2-gen1-4/luffy-rota106/red-steven-tm.png)
+
+Brawly venceu a equipe de Mudkip e Paras em Dewford. Em Lavaridge, Flannery também venceu. Os combates com os treinadores do ginásio renderam experiência para a evolução de Mudkip no nível 16. Marshtomp aprendeu Mud Shot. Na revanche, o Torkoal de Flannery sobreviveu e a equipe voltou ao Centro Pokémon. Em Mauville, venci Wally e entrei no ginásio. Wattson levou Magnemite nível 13, Voltorb nível 10 e Electrike nível 15. Marshtomp venceu com Mud Shot e terminou com 12/50 PS. Paras estava no nível 4. A Dynamo Badge foi a segunda. O Trainer Card mostrou Hoenn 2/8 e total 2/24. [Evolução](provas-ia2-gen1-4/luffy-rota106/red-marshtomp.png) · [Vitória](provas-ia2-gen1-4/luffy-rota106/red-wattson-vitoria.png) · [Insígnia](provas-ia2-gen1-4/luffy-rota106/red-wattson-insignia.png) · [Trainer Card](provas-ia2-gen1-4/luffy-rota106/red-cartao-dois.png) · [Bateria Hard](provas-ia2-gen1-4/luffy-rota106/Mauville-Dynamo-Hard.sav)
+
+Depois da cura, salvei a um passo da saída da Granite Cave. Reabri cópias da mesma bateria nas duas ROMs. A saída para a Rota 106 acionou Luffy com duas insígnias e Eren já vencido. Marshtomp começou no nível 16 com 50/50 PS e Paras no nível 4 com 18/18 PS. O confronto usou apenas controles. A Normal é uma reprodução do marco da Hard e mantém o time de Hoenn. [Bateria comum](provas-ia2-gen1-4/luffy-rota106/Granite-Cave-antes-Luffy.sav) · [Condições e hashes](provas-ia2-gen1-4/luffy-rota106/comparacao.json)
+
+| Primeira tentativa | Gen 1–4 Normal | Gen 1–4 Hard |
+| --- | --- | --- |
+| Equipe de Luffy | Solrock nível 12, 51 PS. Lotad nível 11, 36 PS. | Solrock nível 12, 54 PS. Lotad nível 11, 40 PS. |
+| Primeiro turno | Double-Edge deixou Marshtomp com 30/50 PS. | Double-Edge deixou Marshtomp com 28/50 PS. |
+| Surf contra Solrock | Nocaute. Marshtomp subiu ao nível 17 e ficou com 32/52 PS. | Nocaute. Marshtomp ficou com 30/52 PS no nível 17. |
+| Rock Smash contra Lotad | Lotad ficou com 17/36 PS. Marshtomp caiu. | Lotad ficou com 25/40 PS. Marshtomp caiu. |
+| Desfecho | Paras também caiu. Derrota. | Paras também caiu. Derrota. |
+
+O par iguala os níveis dos oponentes e a equipe inicial. O dano de Rock Smash variou em uma amostra de uma luta por edição. A derrota nas duas mostra a limitação dessa equipe contra Lotad. [Hard, antes de Surf](provas-ia2-gen1-4/luffy-rota106/luffyhard-escolha.png) · [Normal, antes de Surf](provas-ia2-gen1-4/luffy-rota106/luffynormal-escolha.png) · [Resultado Hard](provas-ia2-gen1-4/luffy-rota106/luffyhard-fim.png) · [Resultado Normal](provas-ia2-gen1-4/luffy-rota106/luffynormal-paras.png)
+
+Os dois percursos confirmam a abordagem com duas insígnias. O resultado da luta variou com os níveis dos adversários. Com Solrock 7 e Lotad 8, a mesma dupla venceu nas duas edições. Com Solrock 12 e Lotad 11, a dupla perdeu nas duas. As duas baterias partem de percursos distintos e os resultados de dano de cada confronto valem para sua própria execução.
