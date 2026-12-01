@@ -1,3 +1,7 @@
+1/12/2026 — IA 2, segunda insígnia e primeiro Luffy
+
+Pedido mais recente do autor: “continue”. O percurso de Hoenn, em paralelo ao de Cinnabar, avançou da bateria pós-Eren por Rusturf e obteve a Dynamo Badge em Mauville. SAVE do ginásio e bateria comum antes do primeiro Luffy em Aqui/provas-ia2-gen1-4/luffy-rota106. Ambas as edições reabriram a bateria da Granite Cave e acionaram Luffy na Rota 106. Solrock 12 e Lotad 11 foram idênticos em nível. Lotad encerrou as duas tentativas. Progresso, atalhos, hashes e provas em Aqui/IA2-DIARIO-GEN1-4.md. Próximo marco: vencer Luffy, salvar, reabrir e prosseguir para os demais encontros e o PWT.
+
 ## 1/12/2026 — IA 2 conquistou a segunda insígnia com Blaine
 
 O autor pediu “Continue” e perguntou por que seguir a ordem padrão. Petalburg e Dewford ficaram bloqueados pela Team Aqua com uma insígnia de Hoenn. Em um percurso saído da campanha Hard anterior ao atalho da Rota 25, a balsa levou a Cinnabar e Blaine aceitou o desafio como primeiro ginásio de Kanto. Ponyta derrubou Mudkip nível 12 com Wild Charge. Quatro Rare Candies em uma cópia aceleraram a evolução, e Marshtomp venceu Ponyta nível 10 e Growlithe nível 15 com Surf, usando os controles. SAVE e Continue preservaram Hoenn 1/8 e Kanto 1/8, total 2/24. O próximo marco é a Rota 106. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md)
