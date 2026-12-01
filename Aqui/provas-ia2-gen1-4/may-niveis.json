@@ -1,0 +1,12 @@
+{
+  "condition": "Same pre-battle state per edition, no changes to party or ROM. Delays are added before the input that starts the battle. Levels transcribed from the mGBA opponent HUD.",
+  "delays_frames": [0, 7, 14, 22, 30, 39, 48, 58, 70, 83, 97, 112],
+  "hard": {
+    "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+    "treecko_levels": [4, 3, 6, 4, 3, 5, 4, 3, 6, 1, 1, 7]
+  },
+  "normal": {
+    "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+    "treecko_levels": [6, 6, 2, 4, 3, 1, 6, 3, 5, 5, 1, 6]
+  }
+}

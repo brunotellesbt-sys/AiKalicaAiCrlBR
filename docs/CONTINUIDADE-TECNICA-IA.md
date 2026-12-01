@@ -1,3 +1,7 @@
+## 1/12/2026 — IA 2 confirmou a primeira insígnia na Hard
+
+A campanha Hard chegou à Stone Badge com Mudkip nível 12 e Paras nível 4, a partir da bateria da Rota 103. A vitória sobre Roxanne usou X Defense, Potions e os golpes da equipe. SAVE e Continue confirmaram 1 insígnia. Na Normal de Hoenn, Treecko nível 6 derrubou Mudkip com Bullet Seed. A amostra de 12 repetições por edição confirmou níveis variáveis no duelo com May. As provas e a bateria estão na [frente da IA 2](../Aqui/IA2-DIARIO-GEN1-4.md). A campanha Normal de Kanto segue na branch `ia6/campanha-normal-kanto`. A comparação dos viajantes e PWT segue pendente.
+
 ## 30/11/2026 — IA 2 começou a campanha Gen 1–4
 
 O autor atribuiu esta conversa à IA 2 e pediu fast-forward, texto FAST e cheats se necessários, com escopo Gen 1–4 Normal e Hard. O primeiro lote na branch `work/ia2-gen1-4-hoenn`, sobre `4037467`, registrou o resgate de Birch nas duas edições e a vitória sobre May na Rota 103 da Hard com Mudkip nível 5. O primeiro duelo da Hard com May terminou em dois Tackles, com 10/20 PS após três acertos de Bullet Seed do Treecko nível 1. O Continue recuperou a posição, a equipe e o texto FAST. Os testes foram executados por controles em partidas novas. A medição do diálogo deu 10,05 s a 1× e 2,51 s a 4× em 600 quadros, tanto no diálogo quanto no percurso até a Rota 101, e o texto caiu de 189 para 51 quadros. [Diário, hashes, capturas e saves](../Aqui/IA2-DIARIO-GEN1-4.md)

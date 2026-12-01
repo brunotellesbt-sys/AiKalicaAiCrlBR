@@ -41,3 +41,21 @@ As baterias foram gravadas pelo menu do jogo e reabertas num núcleo mGBA recém
 - **Normal.** [Save em Littleroot após Birch](provas-ia2-gen1-4/Littleroot-Normal.sav) · [Continue em Littleroot](provas-ia2-gen1-4/normal-littleroot-continue.png) · [Vitória sobre Zigzagoon](provas-ia2-gen1-4/normal-enemy-fainted.png)
 
 O próximo marco da campanha Hard é retornar ao laboratório e avançar para a primeira insígnia. Os confrontos de Eren, Luffy e PWT com equipes de campanha das duas dificuldades ficam para os marcos correspondentes. A candidata comum e a publicação são da IA 1. [Plano das seis IAs](PLANO-SEIS-IAS-GEN1-4.md)
+
+## 1/12/2026 · A primeira insígnia da Hard
+
+Continuei da bateria da Rota 103. Birch entregou a Pokédex, May deu cinco Poké Balls e a mãe entregou os Running Shoes. Capturei um Paras nível 3 na Rota 101. Depois da demonstração com Wally, Norman confirmou que já podia ser desafiado. Em uma tentativa a partir de um checkpoint no ginásio, o Spinda nível 7 derrubou Mudkip nível 7, com 20/24 PS, com Double-Edge no primeiro turno. Retomei antes do duelo com Norman e segui para Rustboro. [Double-Edge de Spinda](provas-ia2-gen1-4/hard-norman-first-turn-1.png)
+
+Em Petalburg Woods, o recruta Aqua apareceu com zero insígnias. Mudkip derrotou o Poochyena nível 5. Em Rustboro, Tommy usou dois Geodude. Na primeira tentativa contra Roxanne, Geodude nível 10 respondeu ao Water Gun com Earthquake e derrubou Mudkip nível 11 de 33/33 PS. [Earthquake na primeira tentativa](provas-ia2-gen1-4/hard-geodude-reaction1.png)
+
+Na revanche, Roxanne levou **Geodude nível 8 e Nosepass nível 12**. Mudkip entrou no nível 11, com Paras nível 4 na equipe. Dois X Defense e quatro Potions comprados no jogo mantiveram Mudkip em campo. Usei Growl para reduzir o dano de Head Smash e Water Gun para acabar com Nosepass e, depois, Geodude. Nosepass também usou Earthquake, Steel Beam e recuperou PS. Mudkip terminou no nível 12 com **19/35 PS**. [X Defense aplicado](provas-ia2-gen1-4/hard-nosepass-xdef-turna.png) · [Vitória](provas-ia2-gen1-4/hard-roxanne-defeated.png)
+
+Recebi a **Stone Badge**, salvei pelo menu e reabri em outro núcleo mGBA. O Continue mostrou **1 insígnia, 2 Pokémon na Pokédex e 0:53 no relógio do jogo**. A bateria volta ao interior do ginásio. Os arquivos da ROM foram mantidos nos hashes do primeiro lote. [Entrega da insígnia](provas-ia2-gen1-4/hard-badge-award.png) · [Tela de Continue](provas-ia2-gen1-4/hard-one-badge-continue-menu.png) · [Save Rustboro Hard](provas-ia2-gen1-4/Rustboro-Stone-Hard.sav)
+
+### May na Normal e variação dos níveis
+
+A partida Normal de comparação chegou ao duelo da Rota 103 com Mudkip nível 5 e 20/20 PS. Treecko nível 6 usou Bullet Seed antes de Mudkip agir. Os dois acertos encerraram a batalha. Na Hard anterior, o Treecko nível 1 tirou 10 PS em três acertos e Mudkip venceu. Os confrontos usam partidas e sorteios distintos. [Confronto Normal](provas-ia2-gen1-4/normal-may-matchup.png) · [Dois acertos](provas-ia2-gen1-4/normal-may-loss.png)
+
+Em um ensaio separado, restaurei a mesma conversa com May 12 vezes em cada edição. O atraso antes do início da batalha variou de 0 a 112 quadros. Treecko apareceu entre os níveis **1–7 na Hard e 1–6 na Normal** nessa amostra. Os níveis variaram mantendo a mesma equipe e o mesmo ponto de partida de cada edição. A bateria da campanha Hard foi preservada. [Sorteios Hard](provas-ia2-gen1-4/may-samples-hard.png) · [Sorteios Normal](provas-ia2-gen1-4/may-samples-normal.png) · [Dados](provas-ia2-gen1-4/may-niveis.json)
+
+A IA 6 tem sua própria campanha Normal em Kanto na branch `ia6/campanha-normal-kanto`. No commit `36737fa`, o save mais avançado estava na Rota 1, com zero insígnias. A comparação da Rota 103 acima pertence à cópia de Hoenn da IA 2. [Diário da IA 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/36737fa/Aqui/ia6-kanto/README.md)
