@@ -1,0 +1,26 @@
+{
+  "quadros_por_segundo_gba": 59.72750056960583,
+  "trecho": "apos Continue com o ovo na equipe, do primeiro movimento ate a mensagem de eclosao",
+  "edicoes": [
+    {
+      "quadros": 47959,
+      "segundos_sem_limite": 27.7738,
+      "passos_no_corredor": 2681,
+      "velocidade_texto": "FAST",
+      "save_sha256": "ff716e735b9090a68020e565abb57097dcf7254f53935a45001c70a1dafb71e1",
+      "edicao": "Normal",
+      "caso": "tempo-eclosao",
+      "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584"
+    },
+    {
+      "quadros": 47959,
+      "segundos_sem_limite": 28.0553,
+      "passos_no_corredor": 2681,
+      "velocidade_texto": "FAST",
+      "save_sha256": "6da10c78fc9f72b1f83365f73d4bbab0bd0ca9bc830667505a7c7e0d2573c184",
+      "edicao": "Hard",
+      "caso": "tempo-eclosao",
+      "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881"
+    }
+  ]
+}

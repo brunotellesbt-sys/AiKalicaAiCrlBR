@@ -3,6 +3,7 @@ import argparse
 import gzip
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from validate_phione_daycare import DaycareRun, ROOT
@@ -87,17 +88,30 @@ def seafloor(run, source, badges=None):
                 especie=species, insignias_regionais_preparadas=badges, tentativas=attempt)
 
 
-def mirage(run, source):
+def mirage(run, source, by_sea=False):
     fields, _ = constants(source, ['VAR_MIRAGE_RND_H', '__builtin_offsetof(struct MapHeader,mapLayout)'])
     daily = run.party()[0][2] & 0xffff
     run.ns['native']('VarSet', fields['VAR_MIRAGE_RND_H'], daily)
     assert run.ns['native']('IsMirageIslandPresent')
-    run.ns['warp']('Route130', 42, 5)
+    if by_sea:
+        run.ns['warp']('Route130', 41, 31)
+        run.ns['native']('SetPlayerAvatarTransitionFlags', 8)
+        run.frames(60)
+    else:
+        run.ns['warp']('Route130', 42, 5)
     run.cold(run.save('ilha.sav'))
     layout = run.read32(run.symbols['gMapHeader'] + fields['__builtin_offsetof(struct MapHeader,mapLayout)'])
     assert layout == run.symbols['Route130_MirageIsland_Layout']
     run.picture('mirage')
-    return dict(origem='Route130', layout='Route130_MirageIsland_Layout', valor_diario_preparado=daily,
+    if by_sea:
+        assert run.read8(run.symbols['gPlayerAvatar']) & 8
+        run.go(41, 29)
+        assert not run.read8(run.symbols['gPlayerAvatar']) & 8
+        run.picture('desembarque')
+        for x, y in ((41, 28), (41, 21), (41, 14), (40, 14), (40, 13), (39, 13), (39, 8), (39, 7)):
+            run.go(x, y)
+        run.picture('relva')
+    return dict(origem='Route130', layout='Route130_MirageIsland_Layout', valor_diario_preparado=daily, desembarcou=by_sea,
                 especie=walk_to_encounter(run, 60, 4, 230, (333, 334)))
 
 
@@ -113,16 +127,69 @@ def celadon(run):
                 especie=walk_to_encounter(run, 60, 4, 230, (283,)))
 
 
+def fish_in_celadon(run, source):
+    run.ns['warp']('CeladonCity_Frlg', 25, 19)
+    items = (source / 'include/constants/items.h').read_text()
+    rod = int(re.search(r'^\s*ITEM_OLD_ROD\s*=\s*(\d+)', items, re.M)[1])
+    offset = '__builtin_offsetof(struct SaveBlock1,registeredItem)'
+    values, _ = constants(source, [offset])
+    assert run.ns['native']('AddBagItem', rod, 1)
+    run.lib.write16(run.ns['save']() + values[offset], rod)
+    run.cold(run.save('margem.sav'))
+    run.go(25, 20)
+    run.frames(4, 128)
+    run.frames(30)
+    assert not run.read8(run.symbols['gPlayerAvatar']) & 8
+    run.picture('margem')
+
+    def fishing_state():
+        # Native Task layout: callback, active byte, and data[0] at offset 8.
+        for index in range(16):
+            address = run.symbols['gTasks'] + 40 * index
+            if run.read8(address + 4) and run.read32(address) & ~1 == run.symbols['Task_Fishing']:
+                return run.lib.read16(address + 8)
+        return None
+
+    for cast in range(1, 201):
+        run.frames(2, 4)  # SELECT uses the registered Old Rod.
+        run.frames(14)
+        seen = False
+        for _ in range(700):
+            state = fishing_state()
+            if run.callback() == 'BattleMainCB2' or (seen and state is None and run.unlocked()):
+                break
+            seen |= state is not None
+            # Press A on the bite prompt and the messages after a cast.
+            if state in (8, 9, 12, 13, 14, 15, 16, 17):
+                run.frames(2, 1)
+                run.frames(2)
+            else:
+                run.frames(4)
+        assert seen
+        if run.callback() == 'BattleMainCB2':
+            break
+    else:
+        raise AssertionError('No fishing encounter in Celadon')
+    run.frames(230)
+    wild = run.mon(run.symbols['gParties'] + 6 * run.mon_size)
+    assert wild and wild[0] == 283
+    run.picture('encontro')
+    return dict(mapa='CeladonCity_Frlg', especie=wild[0], item='OLD_ROD', pescarias=cast,
+                posicao_margem=[25, 20], surf=False)
+
+
 def validate(source, library, rom, battery, output, case='seafloor'):
     run = DaycareRun(source, library, rom, output)
     try:
         run.cold(battery)
         if case in CAMPAIGN:
             result = campaign(run, battery, case)
-        elif case == 'mirage':
-            result = mirage(run, source)
+        elif case in ('mirage', 'mirage-mar'):
+            result = mirage(run, source, by_sea=case == 'mirage-mar')
         elif case == 'celadon':
             result = celadon(run)
+        elif case == 'celadon-pesca':
+            result = fish_in_celadon(run, source)
         else:
             badges = {'seafloor-6': 6, 'seafloor-12': 12}.get(case)
             result = seafloor(run, source, badges)
@@ -136,6 +203,6 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     for name in ('source', 'library', 'rom', 'battery', 'output'):
         cli.add_argument('--' + name, type=Path, required=True)
-    cli.add_argument('--case', choices=('seafloor', 'seafloor-6', 'seafloor-12', 'mirage', 'celadon', *CAMPAIGN), default='seafloor')
+    cli.add_argument('--case', choices=('seafloor', 'seafloor-6', 'seafloor-12', 'mirage', 'mirage-mar', 'celadon', 'celadon-pesca', *CAMPAIGN), default='seafloor')
     args = cli.parse_args()
     validate(args.source.resolve(), args.library.resolve(), args.rom.resolve(), args.battery, args.output.resolve(), args.case)

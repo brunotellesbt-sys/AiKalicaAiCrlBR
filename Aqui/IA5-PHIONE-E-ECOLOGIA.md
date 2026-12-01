@@ -15,6 +15,8 @@ Nas duas edições, Phione com Ditto completou **4.101 passos sem produzir ovo**
 
 O mGBA 0.10.5 rodou acelerado, sem espera entre quadros, com texto em FAST. O save inicial de cada caso foi preparado com os pais na equipe, dois acompanhantes, a Pokédex e a posição na creche. Depois de abrir esse save com Continue, os depósitos, a caminhada, a coleta, a eclosão e o salvamento foram feitos pelos controles. Cada ovo também passou por SAVE e Continue antes de eclodir. A identidade individual foi lida da equipe antes e depois da eclosão e depois do último Continue. [Provas da Normal](../mods/hoenn/phione-egg/provas-Normal.zip) · [Provas da Hard](../mods/hoenn/phione-egg/provas-Hard.zip)
 
+Com o ovo já na equipe, o trecho até a mensagem de eclosão levou **27,77 s na Normal e 28,06 s na Hard** no mGBA sem limite. Os mesmos 47.959 quadros correspondem a 13 min 23 s a 1× ou 3 min 21 s a 4×. [Como o tempo foi medido](IA5-VELOCIDADE-E-TEXTO.md)
+
 ![Tela do mGBA mostrando a eclosão de Phione na edição Normal](provas-gen1-4/phione-eclosao-normal.png)
 
 ## Câmara, save antigo e Pokédex
@@ -32,10 +34,10 @@ O inventário tem uma linha por espécie e identifica a família ecológica quan
 | Espécies com pino comum sem correspondência exata no terreno padrão | O que foi encontrado |
 | --- | --- |
 | Chikorita, Bayleef e Meganium | A Pokédex marca a entrada da Seafloor Cavern. Atravessei a porta e encontrei os três na **sala 1** nas duas edições. Para os estágios seguintes, preparei saves com 6 insígnias regionais para Bayleef e 12 para Meganium. O jogo sorteou as batalhas durante a caminhada. |
-| Masquerain | A Pokédex marca Celadon. Nas duas edições, encontrei **Surskit** usando Surf no lago. Num teste separado, comecei com Surskit no nível 21, usei um Rare Candy pela bolsa e acompanhei a evolução para **Masquerain no nível 22**. A forma evoluída persistiu ao recarregar. Para quem procura Masquerain, a indicação precisa explicar a evolução. |
-| Swablu e Altaria | A Pokédex marca a Rota 130. A grama fica em **Mirage Island**, que aparece quando o valor diário coincide com o de um Pokémon da equipe. Preparei essa coincidência, salvei e reabri as duas ROMs. Encontrei Swablu e Altaria em batalhas comuns na grama. A indicação precisa mencionar a ilha e sua condição de aparecimento. |
+| Masquerain | A Pokédex marca Celadon. Nas duas edições, encontrei **Surskit** com Surf no lago e com a **Old Rod a partir da margem**. Num teste separado, comecei com Surskit no nível 21, usei um Rare Candy pela bolsa e acompanhei a evolução para **Masquerain no nível 22**. A forma evoluída persistiu ao recarregar. Para quem procura Masquerain, a indicação precisa explicar a evolução. |
+| Swablu e Altaria | A Pokédex marca a Rota 130. A grama fica em **Mirage Island**, que aparece quando o valor diário coincide com o de um Pokémon da equipe. Preparei essa coincidência, salvei e reabri as duas ROMs. Também comecei no mar em cada edição, desembarquei, atravessei a ilha pelos controles e entrei na grama. As provas registram Swablu e Altaria em batalhas comuns. A indicação precisa mencionar a ilha e sua condição de aparecimento. |
 
-Os saves das câmaras e da ilha começam próximos ao habitat. O teste de Celadon começa no lago com Surf já ativo. Essas medições confirmam a espécie e o gatilho local. A primeira oportunidade de chegar à caverna, à ilha ou ao lago a partir de cada região inicial ainda depende dos percursos de campanha. [Validador de encontros](../tools/hoenn/validate_phione_ecology_access.py) · [Validador da evolução](../tools/hoenn/validate_item_menu_actions.py)
+Os testes locais começam na entrada da caverna, na Rota 130 ou em Celadon. Para pescar, o save começa em terra com a Old Rod na bolsa e registrada em SELECT. No teste de desembarque, o jogador sai do mar em `(41,31)`, alcança a margem em `(41,29)` e caminha até a grama em `(39,7)`. A primeira oportunidade de chegar à caverna, à rota ou à cidade a partir de cada região inicial ainda depende dos percursos de campanha. [Validador de encontros](../tools/hoenn/validate_phione_ecology_access.py) · [Validador da evolução](../tools/hoenn/validate_item_menu_actions.py)
 
 ### Encontros a partir das campanhas das IAs 2 e 6
 

@@ -44,7 +44,7 @@
       "canonical_entries": 1025,
       "phione_markers": 0,
       "manaphy_markers": 1,
-      "proof_zip_sha256": "e103910a680328ad452e102504b6a7924308c55a25e27dcc26e32cd475f71076",
+      "proof_zip_sha256": "0d1f5c692bb14c18366175c2833e789e22891edd3aad62cd587b092753b05403",
       "habitats": {
         "celadon": {
           "mapa": "CeladonCity_Frlg",
@@ -54,6 +54,19 @@
             21
           ],
           "especie": 283,
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+          "encontro_forcado": false
+        },
+        "celadon-pesca": {
+          "mapa": "CeladonCity_Frlg",
+          "especie": 283,
+          "item": "OLD_ROD",
+          "pescarias": 14,
+          "posicao_margem": [
+            25,
+            20
+          ],
+          "surf": false,
           "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
           "encontro_forcado": false
         },
@@ -93,6 +106,15 @@
             9,
             32
           ],
+          "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+          "encontro_forcado": false
+        },
+        "mirage-mar": {
+          "origem": "Route130",
+          "layout": "Route130_MirageIsland_Layout",
+          "valor_diario_preparado": 48428,
+          "desembarcou": true,
+          "especie": 333,
           "rom_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
           "encontro_forcado": false
         },
@@ -155,7 +177,7 @@
       "canonical_entries": 1025,
       "phione_markers": 0,
       "manaphy_markers": 1,
-      "proof_zip_sha256": "09351afc9bb0284d49a6c0fef9224bbb49aba906c0d8f897a5bd9fa8a445559b",
+      "proof_zip_sha256": "a8b190cd4616832c7520f0a3ab70fb016d6cb5a2b87dfeee0224dd1f7a9561b8",
       "habitats": {
         "celadon": {
           "mapa": "CeladonCity_Frlg",
@@ -165,6 +187,19 @@
             21
           ],
           "especie": 283,
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+          "encontro_forcado": false
+        },
+        "celadon-pesca": {
+          "mapa": "CeladonCity_Frlg",
+          "especie": 283,
+          "item": "OLD_ROD",
+          "pescarias": 14,
+          "posicao_margem": [
+            25,
+            20
+          ],
+          "surf": false,
           "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
           "encontro_forcado": false
         },
@@ -221,6 +256,15 @@
           "layout": "Route130_MirageIsland_Layout",
           "valor_diario_preparado": 45216,
           "especie": 334,
+          "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+          "encontro_forcado": false
+        },
+        "mirage-mar": {
+          "origem": "Route130",
+          "layout": "Route130_MirageIsland_Layout",
+          "valor_diario_preparado": 45216,
+          "desembarcou": true,
+          "especie": 333,
           "rom_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
           "encontro_forcado": false
         },

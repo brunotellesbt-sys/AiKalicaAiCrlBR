@@ -47,7 +47,8 @@ def verify(output=None):
             assert nature['especie'] in (152, 153, 154) and not nature['encontro_forcado']
             campaign = {'kanto-1': 0} if edition == 'Normal' else {'hoenn-103': 0, 'hoenn-116': 1}
             stages = {'seafloor-6': (6, 153), 'seafloor-12': (12, 154)}
-            assert set(row['habitats']) == {'celadon', 'ilha-miragem', 'evolucao-surskit', *campaign, *stages}
+            assert set(row['habitats']) == {'celadon', 'celadon-pesca', 'ilha-miragem', 'mirage-mar',
+                                           'evolucao-surskit', *campaign, *stages}
             for case, result in row['habitats'].items():
                 filename = 'item-menu-surskit.json' if case == 'evolucao-surskit' else 'acesso.json'
                 assert result == json.loads(z.read('habitats/' + case + '/' + filename))
@@ -59,7 +60,11 @@ def verify(output=None):
                 if case != 'evolucao-surskit':
                     assert result['encontro_forcado'] is False
             assert row['habitats']['celadon']['especie'] == 283
+            fishing = row['habitats']['celadon-pesca']
+            assert fishing['especie'] == 283 and fishing['item'] == 'OLD_ROD' and fishing['surf'] is False
             assert row['habitats']['ilha-miragem']['especie'] in (333, 334)
+            shore = row['habitats']['mirage-mar']
+            assert shore['especie'] in (333, 334) and shore['desembarcou']
             evolution = row['habitats']['evolucao-surskit']
             assert evolution['evolved_species'] == 284 and evolution['level'] == 22
             assert evolution['animation_completed'] and evolution['flash_reload_preserves_evolved_species_and_item_quantities']

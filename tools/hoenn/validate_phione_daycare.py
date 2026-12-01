@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import shutil
 import sys
+import time
 
 from validate_atlas_candidate_batteries_native import save_menu
 from validate_atlas_final_source import constants
@@ -189,7 +190,7 @@ class DaycareRun:
         self.picture('04-continue-com-ovo')
         return egg[2]
 
-    def hatch(self, pid):
+    def walk_to_hatch(self):
         self.go(51, 6)
         self.frames(24, 64)
         self.frames(110)
@@ -204,6 +205,9 @@ class DaycareRun:
             self.press()
         assert self.callback() == 'CB2_EggHatch'
         self.frames(530)
+        return start
+
+    def confirm_hatch(self, pid, start):
         self.picture('05-eclosao')
         expected = (489, False, pid)
         for _ in range(180):
@@ -228,6 +232,31 @@ class DaycareRun:
         self.picture('06-phione-apos-continue')
         return self.steps() - start
 
+    def time_hatch(self, battery):
+        self.cold(battery)
+        species, is_egg, pid = self.party()[-1]
+        assert species == 489 and is_egg
+        assert self.read8(self.read32(self.symbols['gSaveBlock2Ptr']) + 0x14) & 7 == 2
+        step = self.frames
+        frames = 0
+
+        def counted_step(count, keys=0):
+            nonlocal frames
+            step(count, keys)
+            frames += count
+
+        self.frames = counted_step
+        try:
+            clock = time.perf_counter()
+            start_steps = self.walk_to_hatch()
+            elapsed = time.perf_counter() - clock
+        finally:
+            self.frames = step
+        steps = self.confirm_hatch(pid, start_steps)
+        return dict(quadros=frames, segundos_sem_limite=round(elapsed, 4),
+                    passos_no_corredor=steps, velocidade_texto='FAST',
+                    save_sha256=hashlib.sha256(battery.read_bytes()).hexdigest())
+
     def run(self, battery, case):
         pair = PAIRS[case]
         self.setup(battery, pair)
@@ -244,18 +273,19 @@ class DaycareRun:
             return dict(passos_sem_ovo=count, compatibilidade_nativa=0)
         pid = self.collect()
         count = self.steps() - start
-        return dict(passos_ate_receber_ovo=count, passos_ate_eclosao=self.hatch(pid), personalidade=pid)
+        start_steps = self.walk_to_hatch()
+        return dict(passos_ate_receber_ovo=count, passos_ate_eclosao=self.confirm_hatch(pid, start_steps), personalidade=pid)
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     for name in ('source', 'rom', 'battery', 'library', 'output'):
         cli.add_argument('--' + name, type=Path, required=True)
-    cli.add_argument('--case', choices=PAIRS, required=True)
+    cli.add_argument('--case', choices=(*PAIRS, 'tempo-eclosao'), required=True)
     args = cli.parse_args()
     run = DaycareRun(args.source.resolve(), args.library.resolve(), args.rom.resolve(), args.output.resolve())
     try:
-        result = run.run(args.battery, args.case)
+        result = run.time_hatch(args.battery) if args.case == 'tempo-eclosao' else run.run(args.battery, args.case)
         assert run.lib.read16(run.symbols['gJourneyBuildRules']) == 493
         result.update(edicao='Hard' if run.read8(run.symbols['gJourneyBuildRules'] + 2) else 'Normal',
                       caso=args.case, rom_sha256=hashlib.sha256(args.rom.read_bytes()).hexdigest())
