@@ -1,3 +1,7 @@
+## 1/12/2026 — IA 2 venceu o primeiro Eren na Hard e comparou Leaf
+
+O pedido mais recente segue “Então continua até chegar lá, lembre-se que outras ia tão fazendo o trabalho ao mesmo tempo”, seguido de “Continue.” Eren apareceu na Rota 4 com a Stone Badge de Hoenn como única insígnia total. Mudkip nível 14 venceu Larvitar e Gible nível 6 e terminou com 21/39 PS. SAVE e Continue preservaram a vitória e a insígnia. A bateria de Eren descende de uma cópia em que um atalho curou Mudkip antes do trecho final da Rota 25. A bateria da Stone Badge é anterior a esse atalho. Em cópias do save pré-Leaf da IA 6, Leaf Storm derrubou Squirtle no primeiro turno em ambas as ROMs. Restam a comparação de Eren na Normal, os marcos de Luffy e de Eren seguintes e a comparação no PWT. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md)
+
 ## 1/12/2026 — IA 2 confirmou a primeira insígnia na Hard
 
 A campanha Hard chegou à Stone Badge com Mudkip nível 12 e Paras nível 4, a partir da bateria da Rota 103. A vitória sobre Roxanne usou X Defense, Potions e os golpes da equipe. SAVE e Continue confirmaram 1 insígnia. Na Normal de Hoenn, Treecko nível 6 derrubou Mudkip com Bullet Seed. A amostra de 12 repetições por edição confirmou níveis variáveis no duelo com May. As provas e a bateria estão na [frente da IA 2](../Aqui/IA2-DIARIO-GEN1-4.md). A campanha Normal de Kanto segue na branch `ia6/campanha-normal-kanto`. A comparação dos viajantes e PWT segue pendente.

@@ -1,6 +1,6 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
-30/11/2026. Branch `work/ia2-gen1-4-hoenn`, base `4037467729fa85b9c874db672a09b169393efe98`. As duas partidas começaram pelo menu NEW GAME, com Red em Littleroot e Mudkip como inicial. Usei mGBA 0.10.5 com entradas por quadro, fast-forward durante os trechos repetitivos e a opção de texto FAST do próprio jogo. Os confrontos registrados foram jogados com controles, sem cheats ou reforço da equipe.
+30/11/2026. Branch `work/ia2-gen1-4-hoenn`, base `4037467729fa85b9c874db672a09b169393efe98`. As duas partidas começaram pelo menu NEW GAME, com Red em Littleroot e Mudkip como inicial. Usei mGBA 0.10.5 com entradas por quadro, fast-forward durante os trechos repetitivos e a opção de texto FAST do próprio jogo. Os confrontos foram jogados com controles. O atalho de cura usado na viagem antes de Eren está registrado junto ao teste.
 
 | Edição | SHA-256 da ROM publicada | Ponto alcançado na partida |
 | --- | --- | --- |
@@ -59,3 +59,24 @@ A partida Normal de comparação chegou ao duelo da Rota 103 com Mudkip nível 5
 Em um ensaio separado, restaurei a mesma conversa com May 12 vezes em cada edição. O atraso antes do início da batalha variou de 0 a 112 quadros. Treecko apareceu entre os níveis **1–7 na Hard e 1–6 na Normal** nessa amostra. Os níveis variaram mantendo a mesma equipe e o mesmo ponto de partida de cada edição. A bateria da campanha Hard foi preservada. [Sorteios Hard](provas-ia2-gen1-4/may-samples-hard.png) · [Sorteios Normal](provas-ia2-gen1-4/may-samples-normal.png) · [Dados](provas-ia2-gen1-4/may-niveis.json)
 
 A IA 6 tem sua própria campanha Normal em Kanto na branch `ia6/campanha-normal-kanto`. No commit `36737fa`, o save mais avançado estava na Rota 1, com zero insígnias. A comparação da Rota 103 acima pertence à cópia de Hoenn da IA 2. [Diário da IA 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/36737fa/Aqui/ia6-kanto/README.md)
+
+### Primeiro duelo com Leaf em Kanto
+
+Carreguei cópias da mesma bateria de teste da IA 6 (`a61178c771b12dd385b5090187e9ba5040fe3136d7adfbab44c98e9ae486c0a2`) nas duas ROMs e avancei pelos diálogos com os controles. Squirtle entrou no nível 5 com 20/20 PS e Tackle selecionado. [Bateria de partida da IA 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/36737fa/Aqui/ia6-kanto/saves/normal-antes-de-leaf.sav)
+
+| Edição | Adversário | Primeiro turno |
+| --- | --- | --- |
+| Hard | Bulbasaur fêmea, nível 6 | Bulbasaur agiu primeiro. Leaf Storm derrubou Squirtle com um golpe. [Equipes](provas-ia2-gen1-4/ia6-leaf-hard-matchup.png) · [Golpe](provas-ia2-gen1-4/ia6-leaf-hard-leafstorm.png) · [Resultado](provas-ia2-gen1-4/ia6-leaf-hard-turn1c.png) |
+| Normal | Bulbasaur macho, nível 5 | Squirtle usou Tackle primeiro. Bulbasaur respondeu com Leaf Storm e derrubou Squirtle com um golpe. [Equipes](provas-ia2-gen1-4/ia6-leaf-normal-matchup.png) · [Tackle](provas-ia2-gen1-4/ia6-leaf-normal-turn1a.png) · [Golpe](provas-ia2-gen1-4/ia6-leaf-normal-turn1c.png) · [Resultado](provas-ia2-gen1-4/ia6-leaf-normal-zero.png) |
+
+A bateria igual controla a equipe do jogador. Os sorteios trouxeram níveis diferentes para Bulbasaur. A IA 6 também observou outros níveis e golpes na Normal. Leaf Storm encerrou os dois duelos deste ensaio e merece ser incluído nas próximas repetições com iniciais diferentes. [Observações da IA 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/36737fa/Aqui/ia6-kanto/README.md)
+
+### Primeiro Eren na Hard
+
+Depois de conquistar a Stone Badge, fui ao porto de Petalburg Coast e recebi o World Ticket gratuito. Peguei a balsa para o porto de Cerulean, saí pela Rota 25 e usei Surf para chegar à cidade. Ao entrar na Rota 4 pelo leste, o primeiro diálogo de Eren apareceu com **uma insígnia total, de Hoenn, e zero de Kanto**. [Bilhete](provas-ia2-gen1-4/hard-ticket2.png) · [Chegada de Eren](provas-ia2-gen1-4/hard-eren1-announcement.png)
+
+Depois de Picnicker Kelsey na Rota 25, usei o atalho autorizado de limpar o veneno e restaurar Mudkip de 8/39 para 39/39 PS em uma cópia de trabalho. Level, atributos, golpes, posição e insígnias foram preservados. A bateria da Stone Badge é anterior ao atalho. Do ponto da cura até Eren, avancei com os controles, e Mudkip aprendeu Surf pelo menu. [Registro da preparação](provas-ia2-gen1-4/rota25-preparacao-hard.json)
+
+Eren trouxe **Larvitar e Gible, ambos no nível 6**. Mudkip nível 14 entrou com 33/39 PS, derrubou Larvitar com um Surf e Gible com dois. Gible tirou 12 PS entre os golpes. Mudkip terminou com **21/39 PS**, Paras nível 4 ficou na reserva e a vitória rendeu 3.000. [Larvitar](provas-ia2-gen1-4/hard-eren1-larvitar.png) · [Gible](provas-ia2-gen1-4/hard-eren1-gible.png) · [Vitória](provas-ia2-gen1-4/hard-eren1-win.png) · [Prêmio](provas-ia2-gen1-4/hard-eren1-prize.png)
+
+Gravei pelo menu e reabri a bateria em outro núcleo mGBA. Cruzei de novo o ponto da Rota 4 nos dois sentidos e Eren não reapareceu. O Continue mostrava zero insígnias em Kanto, e o Trainer Card confirmou Hoenn 1/8, Kanto 0/8 e total 1/24. A bateria descende da cópia preparada na Rota 25 e tem SHA-256 `e3cb841ba0059d5c95f6df752483965cd48e15f10af74cb66b0ac5a0f9a484f4`. [Continue](provas-ia2-gen1-4/hard-eren1-continue-menu.png) · [Reteste na Rota 4](provas-ia2-gen1-4/hard-eren1-continued-no-repeat.png) · [Insígnias Hoenn](provas-ia2-gen1-4/hard-eren-card-page1.png) · [Insígnias Kanto](provas-ia2-gen1-4/hard-eren-card-page2.png) · [Save após Eren](provas-ia2-gen1-4/Route4-Eren1-Hard-atalho.sav)
