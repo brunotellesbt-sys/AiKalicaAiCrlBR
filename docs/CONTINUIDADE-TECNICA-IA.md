@@ -1969,3 +1969,5 @@ Este lote resolve o desencontro documental do pacote, não a release172:
 8FAIL+1ERROR do gatefinal. Logs originais preservados com seu SHA. O usuário
 pretende fazer o merge, sem autorizar a IA a marcar release validada.
 Após reempacotar: verificar integridade, commit/push e conferir SHA remoto.
+
+01/12/2026 · IA 2 · Gen 1–4. A campanha Hard chegou a sete insígnias com vitória sobre Brock. A saída de Fiery Path acionou o segundo Eren com cinco e a divisa 14 → 13 de Kanto acionou o segundo Luffy com sete. A equipe de Hoenn venceu nas duas ROMs. Saves antes e depois em Aqui/provas-ia2-gen1-4/campanha-sete. Diário em Aqui/IA2-DIARIO-GEN1-4.md.
