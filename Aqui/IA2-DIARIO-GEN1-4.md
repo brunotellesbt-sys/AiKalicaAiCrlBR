@@ -220,3 +220,20 @@ Na Rota 108, caminhei de `(28,6)` até `(29,6)` e subi a escada. Ela leva a `(13
 Na Rota 17, Eren abriu com Scyther nível 6 e levou também Larvitar 12, Duskull 9, Gible 8 e Aron 7 nas duas edições. Marshtomp nível 17 venceu com Surf, com Paras na reserva. Terminou com 19/52 PS na Hard e 45/52 na Normal, em uma luta por edição. [Abertura](provas-ia2-gen1-4/terceiros-encontros/hard-eren-inicio-combate.png) · [Vitória Hard](provas-ia2-gen1-4/terceiros-encontros/hard-eren-vitoria.png) · [Vitória Normal](provas-ia2-gen1-4/terceiros-encontros/normal-eren-vitoria.png)
 
 O Continue a frio conservou `0x0680` para Luffy e `0x000D` para Eren em ambas as ROMs. Voltei à Rota 108 e subi a escada de novo. Na Rota 17, afastei-me duas casas e retornei ao ponto da abordagem. Em ambos os casos, esperei 480 quadros e o viajante não reapareceu. Os próximos marcos são Luffy no Caminho Aquático da Ilha 6, com 15 insígnias, e Eren a oeste da Rota 123, com 20. [Saves Luffy Hard](provas-ia2-gen1-4/terceiros-encontros/hard-Deck-apos-Luffy.sav) · [Luffy Normal](provas-ia2-gen1-4/terceiros-encontros/normal-Deck-apos-Luffy.sav) · [Eren Hard](provas-ia2-gen1-4/terceiros-encontros/hard-R17-apos-Eren.sav) · [Eren Normal](provas-ia2-gen1-4/terceiros-encontros/normal-R17-apos-Eren.sav)
+
+### Os oito encontros com 20 insígnias de campanha
+
+Na Hard, as insígnias 8 a 11 vieram de Vermilion, Lavaridge, Viridian e Dewford. Koga e Sabrina entregaram a 12ª e a 13ª. Karen e Clair entregaram a 14ª e a 15ª. Erika, Winona, Juan, Candice e Misty completaram as 20. O estojo ficou com seis insígnias de Hoenn, oito de Kanto e seis extras. Usei teletransporte até os ginásios. Depois de Luffy em Water Path, ensinei Earthquake e Ice Beam a Marshtomp por cheat. Cada insígnia desta sequência foi entregue após uma luta com o líder.
+
+Para cada linha abaixo, curei a equipe, salvei em um mapa vizinho e carreguei cópias da mesma bateria na Normal e na Hard. Cheguei ao convés a pé pelo corredor do navio, atravessei a divisa das rotas 18 e 17 e saí pelas portas da casa de Water Path e da casa do Berry Master. Os duelos usaram os golpes do time e os controles do mGBA em fast-forward.
+
+| Marco | Local e equipe adversária na tentativa vitoriosa | PS finais de Marshtomp na Normal | PS finais na Hard |
+| --- | --- | --- | --- |
+| Luffy 3 · 11 insígnias | Convés do Abandoned Ship. Solrock 6, Lotad 12, Togetic 7, Machop 9 e Snorlax (10 na Normal, 7 na Hard). | 68/96 | 68/96 |
+| Eren 3 · 13 insígnias | Rota 17 de Kanto. Scyther 8, Larvitar 13, Duskull 13, Gible 6 e Aron 10. | 89/96 | 88/96 |
+| Luffy 4 · 15 insígnias | Water Path, Ilha 6. Poliwag 9, Solrock 6, Lotad 6, Togetic 7, Snorlax 7 e Piplup 13. | 74/97 | 72/97 |
+| Eren 4 · 20 insígnias | Rota 123. Onix 10, Larvitar 8, Scyther 14, Duskull 10, Gible 11 e Regigigas 8. | 97/100 | 60/100 |
+
+Na primeira tentativa contra o quarto Luffy, insistir em Surf deixou Poliwag com todos os PS nas duas edições. Na nova partida, usei Take Down contra Poliwag, Lotad e Piplup, Rock Smash contra Snorlax e Surf contra Solrock e Togetic. No quarto Eren, Marshtomp estava no nível 35 e as cinco reservas estavam nos níveis 4 a 10. A diferença de 37 PS no fim dessa luta é de uma execução por edição. Os dois saves finais registram os quatro Eren e os quatro Luffy com a máscara de visitas `0x368d`.
+
+[Antes do terceiro Luffy](provas-ia2-gen1-4/quatro-encontros/Navio-antes-Luffy3.sav) · [Antes do terceiro Eren](provas-ia2-gen1-4/quatro-encontros/Rota18-antes-Eren3.sav) · [Antes do quarto Luffy](provas-ia2-gen1-4/quatro-encontros/WaterPath-antes-Luffy4.sav) · [Antes do quarto Eren](provas-ia2-gen1-4/quatro-encontros/BerryMaster-antes-Eren4.sav) · [Após o quarto Eren na Hard](provas-ia2-gen1-4/quatro-encontros/Rota123-Eren4-hard.sav) · [Após o quarto Eren na Normal](provas-ia2-gen1-4/quatro-encontros/Rota123-Eren4-normal.sav)
