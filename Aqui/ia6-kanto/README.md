@@ -1,6 +1,12 @@
 # IA 6 · Diário da Normal em Kanto
 
-**Retomada em 01/12/2026.** Red tem a Insígnia da Rocha e venceu Eren pela primeira vez na Rota 4. O save abre em frente ao Centro Pokémon próximo de Mt. Moon, com Wartortle no nível 19 e 57/57 HP. [Save atual da Normal](saves/normal-rota4-apos-eren.sav)
+**Retomada em 01/12/2026.** Na Gen 1–4 Normal, Red está no segundo subsolo de Mt. Moon com a Insígnia da Rocha. Wartortle está no nível 21, com 53/62 HP. [Save atual da Normal](saves/normal-mt-moon-rocket.sav)
+
+## Mt. Moon
+
+Depois de vencer Eren, Red passou pelo Centro Pokémon da Rota 4, entrou em Mt. Moon e desceu dois andares. No segundo subsolo, venceu o recruta Rocket 3. Ao iniciar o mGBA com uma cópia da bateria e escolher Continue, Red reapareceu em B2F, na posição (41, 13). A vitória continuava registrada. [Dados da retomada e SHA-256](marco-mt-moon.json)
+
+Para reduzir os encontros aleatórios a partir deste ponto, ativei por cheat 600 passos de Repel depois da vitória sobre o recruta. O próximo trecho da missão exige vencer os recrutas 1, 2 e 4, enfrentar Super Nerd Miguel e escolher um fóssil. Essas etapas ainda estão pendentes neste save. [Requisitos da missão](../../tools/hoenn/prepare_mandatory_native_missions.py)
 
 ## Primeira insígnia e encontro de Eren
 
@@ -18,7 +24,7 @@ Para acelerar o treino, usei um cheat para acrescentar cinco Rare Candies à bol
 | [Antes de Brock](saves/normal-antes-de-brock.sav) | Ginásio de Pewter, zero insígnias, Squirtle nível 10. |
 | [Após Brock](saves/normal-insignia-de-brock.sav) | No ginásio com a primeira insígnia. |
 | [Antes de Eren](saves/normal-antes-de-eren.sav) | No limite norte da Rota 3, a um passo da Rota 4. |
-| [Após Eren](saves/normal-rota4-apos-eren.sav) | Na Rota 4, em frente ao Centro Pokémon. Próximo trecho da jornada em Kanto é Mt. Moon e a disputa do fóssil. |
+| [Após Eren](saves/normal-rota4-apos-eren.sav) | Na Rota 4, em frente ao Centro Pokémon, antes da entrada em Mt. Moon. |
 
 [Resultados das batalhas, hashes e Continue](marco-pewter.json) · [Ordem das missões de Kanto](../../docs/historia-e-missoes.md#kanto)
 
