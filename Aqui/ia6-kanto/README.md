@@ -1,12 +1,36 @@
 # IA 6 · Diário da Normal em Kanto
 
-Em 30/11/2026, Red começou em Pallet com o nome **Ai**. Oak entregou Squirtle, Leaf venceu o primeiro duelo e a jornada prosseguiu. O ponto de retomada é a **Rota 1**, com zero insígnias e Squirtle no nível 6, 15/23 HP. Os três saves abaixo passaram por uma inicialização nova do mGBA e por Continue.
+**Retomada em 01/12/2026.** Red tem a Insígnia da Rocha e venceu Eren pela primeira vez na Rota 4. O save abre em frente ao Centro Pokémon próximo de Mt. Moon, com Wartortle no nível 19 e 57/57 HP. [Save atual da Normal](saves/normal-rota4-apos-eren.sav)
+
+## Primeira insígnia e encontro de Eren
+
+| Marco no mesmo save | Resultado observado |
+| --- | --- |
+| Viridian e Pallet | Red buscou a encomenda no Poké Mart de Viridian, entregou-a a Oak e recebeu a Pokédex. Squirtle aprendeu Surf com o HM recebido da mãe e atravessou a Floresta de Viridian. |
+| Pewter | As duas primeiras tentativas contra Brock terminaram com Squirtle derrotado por Onix. Na vitória, Wartortle entrou no nível 16, enfrentou Geodude nível 17 e Onix nível 21 e saiu no nível 17 com 23/51 HP. O save registrou a primeira insígnia de Kanto. |
+| Caminho à Rota 4 | A abordagem Magma no centro de Pewter levou Red de volta ao Centro Pokémon após uma derrota. Pela passagem ao norte da praça, Red chegou à saída leste. Na Rota 3, os combates levaram Wartortle ao nível 19. |
+| Eren | O jogo iniciou a abordagem ao cruzar da Rota 3 para a Rota 4 com uma insígnia. Wartortle venceu Larvitar nível 15 e Gible nível 17 e terminou com 57/57 HP. O save após a batalha voltou pelo Continue na Rota 4. |
+
+Para acelerar o treino, usei um cheat para acrescentar cinco Rare Candies à bolsa e dei os itens a Squirtle pelo menu. Na tentativa vitoriosa contra Brock, apliquei dois estágios temporários de Defesa e dois de Velocidade a Wartortle. A vitória e a insígnia foram registradas pelo jogo. Contra Eren, Wartortle usou os atributos da partida. Para a comparação de dificuldade com a IA 2, o save anterior a Brock conserva Squirtle antes dessas ajudas.
+
+| Bateria Gen 1–4 Normal | Ponto da campanha |
+| --- | --- |
+| [Antes de Brock](saves/normal-antes-de-brock.sav) | Ginásio de Pewter, zero insígnias, Squirtle nível 10. |
+| [Após Brock](saves/normal-insignia-de-brock.sav) | No ginásio com a primeira insígnia. |
+| [Antes de Eren](saves/normal-antes-de-eren.sav) | No limite norte da Rota 3, a um passo da Rota 4. |
+| [Após Eren](saves/normal-rota4-apos-eren.sav) | Na Rota 4, em frente ao Centro Pokémon. Próximo trecho da jornada em Kanto é Mt. Moon e a disputa do fóssil. |
+
+[Resultados das batalhas, hashes e Continue](marco-pewter.json) · [Ordem das missões de Kanto](../../docs/historia-e-missoes.md#kanto)
+
+## Abertura em Pallet
+
+Em 30/11/2026, Red começou em Pallet com o nome **Ai**. Oak entregou Squirtle, Leaf venceu o primeiro duelo e a jornada prosseguiu. O primeiro trecho terminou na Rota 1. Os três saves da abertura foram reabertos pelo Continue do mGBA.
 
 | Save Gen 1–4 Normal | O que se pode repetir |
 | --- | --- |
 | [Antes de Leaf](saves/normal-antes-de-leaf.sav) | No laboratório, com Squirtle no nível 5. Caminhar em direção à saída aciona Leaf. Esta bateria foi feita numa repetição da abertura para a IA 2 comparar o mesmo marco na Hard. |
 | [Pallet, depois de Leaf](saves/normal-pallet.sav) | Em frente ao laboratório. O menu OPTION manteve TEXT SPEED em FAST após Continue. |
-| [Rota 1, partida em curso](saves/normal-rota1.sav) | O Continue mostra 0:08 de jogo. Squirtle ganhou 71 EXP contra Buneary, subiu ao nível 6 e aprendeu Withdraw. |
+| [Rota 1, antes de Viridian](saves/normal-rota1.sav) | O Continue mostra 0:08 de jogo. Squirtle ganhou 71 EXP contra Buneary, subiu ao nível 6 e aprendeu Withdraw. |
 
 Os saves são baterias GBA de 128 KiB. Para continuar no player, abra a **Gen 1–4 Normal**, importe o arquivo pelo comando de carregar save do emulador e escolha Continue no jogo. Para jogar no mGBA de desktop, use uma cópia do save junto à ROM com o mesmo nome-base. [Continue da Rota 1](provas/rota1-continue.png) · [Equipe após a recarga](provas/rota1-equipe.png)
 
@@ -35,6 +59,6 @@ No núcleo nativo mGBA 0.10.5, comparei a página em que Oak se apresenta. Desde
 - **Oak deixa parte de uma fala na tela.** Em New Game → Kanto, logo depois de Oak se apresentar, aparece “This is what we call a ‘POKéMON.’” e a linha de baixo ainda diz “or the SEVII ISLANDS.”. Reproduzi a mistura nas duas ROMs, inclusive com intervalos de 360 quadros entre toques. A fala de boas-vindas nos arquivos do projeto termina com essa referência às ilhas. Para a IA 1, revisar a passagem de uma página à seguinte na abertura e retestar os dois textos com MID e FAST. [Normal](provas/oak-fala-normal.png) · [Hard](provas/oak-fala-hard.png) · [Texto da abertura](../../tools/hoenn/intro_region_menu.c.inc)
 - **O caminhão pede uma escolha já feita.** O jogo registra Kanto antes de Oak. Depois da escolha de Red, a instrução “Choose your starting region. Then choose your home town!” abre diretamente a lista de cidades de Kanto. Para a abertura atual, “Choose your home town in KANTO.” descreve a ação disponível. A proposta de redesenhar a abertura segue em revisão pelo autor. [Instrução](provas/instrucao-caminhao.png) · [Menu que abre a seguir](provas/menu-cidades.png)
 - **Rivais e Arceus.** Red encontrou Leaf no laboratório. A [tabela de roteiro](../roteiros-gen1-4/README.md) prevê Leaf no arco de Ho-Oh, Brendan no de Heatran e May no do trio dos lagos quando Red é protagonista. O [episódio de Porygon e Arceus](../roteiros-gen1-4/arceus.md) parte da conclusão da Galactic e prevê retomada da missão e reconhecimento de captura anterior. Esses capítulos aguardam aprovação do autor e validação futura.
-- **Próximo marco da Normal.** Retomar na Rota 1, chegar à primeira insígnia e guardar a bateria antes de enfrentar Eren na Rota 4. Registrar separadamente a insígnia que libera o encontro e a insígnia com que a batalha foi jogada. A IA 2 acompanha a campanha Hard em Hoenn. [Ordem dos encontros](../../docs/historia-e-missoes.md#eren-e-luffy)
+- **Primeiro encontro dos viajantes.** Eren foi liberado e enfrentado na Rota 4 com uma insígnia. O próximo viajante previsto é Luffy, a partir de duas insígnias totais. [Ordem dos encontros](../../docs/historia-e-missoes.md#eren-e-luffy)
 
 A base foi `4037467729fa85b9c874db672a09b169393efe98`. As cópias privadas de Gen 1–4 Normal e Hard receberam, em ordem, os seis BPS de atlas-route-pruning, pwt-complete-rosters, sootopolis-rescue, titan-story, crossover-badges e pwt-arena-positions. Os SHA-256 finais coincidiram com o manifesto. As mudanças desta branch se concentram no diário, nas provas e nos saves da IA 6. [Manifesto das ROMs](../../mods/hoenn/pwt-arena-positions/validation.json) · [Divisão de responsabilidades](../PLANO-SEIS-IAS-GEN1-4.md)

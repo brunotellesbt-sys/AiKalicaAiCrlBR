@@ -1,0 +1,131 @@
+{
+  "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+  "saves": {
+    "normal-antes-de-brock.sav": {
+      "sha256": "38eac46ff485821f1a82fc37573a803036071e3b47e59647a7170d45fc953671",
+      "save_index": 3,
+      "xy": [
+        6,
+        6
+      ],
+      "map": [
+        40,
+        2
+      ],
+      "kanto_badge_bits": 0
+    },
+    "normal-antes-de-eren.sav": {
+      "sha256": "8c66b249dd32fe0b5900c56f376855ce87c6c86a8a6a52b1e684792c419bc2eb",
+      "save_index": 5,
+      "xy": [
+        71,
+        0
+      ],
+      "map": [
+        37,
+        21
+      ],
+      "kanto_badge_bits": 1
+    },
+    "normal-insignia-de-brock.sav": {
+      "sha256": "cf6bcc1b30c54b3296d3fdbb03797f7d1484005a596533f67bb085ad620afcb4",
+      "save_index": 4,
+      "xy": [
+        6,
+        12
+      ],
+      "map": [
+        40,
+        2
+      ],
+      "kanto_badge_bits": 1
+    },
+    "normal-rota4-apos-eren.sav": {
+      "sha256": "923097e4c7c6899e48dbed30733d9c70b6d903706ba145b5f3946102a4f67181",
+      "save_index": 6,
+      "xy": [
+        12,
+        6
+      ],
+      "map": [
+        37,
+        22
+      ],
+      "kanto_badge_bits": 1
+    }
+  },
+  "continue": {
+    "map": "Route4_Frlg",
+    "party": [
+      "Wartortle",
+      19,
+      57,
+      57
+    ],
+    "kanto_badges": 1
+  },
+  "brock": {
+    "observados": [
+      [
+        "Geodude",
+        17
+      ],
+      [
+        "Onix",
+        21
+      ]
+    ],
+    "fim": [
+      [
+        "Wartortle",
+        17,
+        23,
+        51
+      ],
+      [
+        "Onix",
+        21,
+        0,
+        45
+      ]
+    ],
+    "mapa": "PewterCity_Gym_Frlg"
+  },
+  "eren": {
+    "observados": [
+      [
+        "Larvitar",
+        15
+      ],
+      [
+        "Gible",
+        17
+      ]
+    ],
+    "fim": [
+      [
+        "Wartortle",
+        19,
+        57,
+        57
+      ],
+      [
+        "Gible",
+        17,
+        0,
+        46
+      ]
+    ],
+    "mapa": "Route4_Frlg"
+  },
+  "ajudas": {
+    "Rare Candy": 5,
+    "Brock": {
+      "defesa_estagios": 2,
+      "velocidade_estagios": 2
+    },
+    "Eren": {
+      "reforco_temporario": false
+    }
+  }
+}
