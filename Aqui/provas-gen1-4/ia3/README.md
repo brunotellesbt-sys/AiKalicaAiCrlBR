@@ -54,7 +54,7 @@ Nos dois extremos da Rota 131, acompanhamos a mesma formação de rocha e água 
 
 ## Sete portos de Sevii
 
-Para cada ilha e dificuldade carregamos por **Continue** a bateria no cais e depois a bateria na água. No primeiro caso fizemos cais → Surf → cais. No segundo fizemos Surf → cais → Surf. Confirmamos com A o diálogo de Surf. As coordenadas e o mapa na chegada e na volta conferiram nos 28 percursos. A viagem de balsa entre cidades tem um teste próprio e permanece fora desta rodada.
+Para cada ilha e dificuldade carregamos por **Continue** a bateria no cais e depois a bateria na água. No primeiro caso fizemos cais → Surf → cais. No segundo fizemos Surf → cais → Surf. Confirmamos com A o diálogo de Surf. As coordenadas e o mapa na chegada e na volta conferiram nos 28 percursos. As viagens de balsa entre as sete ilhas e Pallet foram verificadas na rodada seguinte.
 
 [Normal](portos-Normal.png) · [Hard](portos-Hard.png) · [Posições, baterias e hashes](portos.json) · [Origem das baterias](../../../mods/hoenn/versions/evidence/atlas-surf-layout/seven-ports)
 
@@ -68,4 +68,8 @@ Usamos uma cópia da bateria da Rota 130 para cada local. A preparação posicio
 
 ## Continuidade da IA 3
 
-A próxima rodada é testar vitórias e persistência dos treinadores de Surf em Normal e Hard, conferir os acessos por balsa nas edições atuais e ampliar a verificação de pedras, colisões e câmera para as outras rotas. Os cinco santuários já têm coordenadas de ida e retorno para a IA 4 conferir com as câmaras do seu lote. O capítulo de Ho-Oh e o evento Eon seguem em revisão de roteiro. As mudanças desta branch são a planilha e as provas de jogo. A integração e a publicação das ROMs cabem à IA 1.
+Os 96 treinadores de Surf conservaram a vitória depois de SAVE e Continue em ambas as edições. A balsa completou 14 viagens de ida e volta entre as sete ilhas de Sevii e Pallet. Com as duas rodadas, 117 dos 944 mapas da fila já têm uma prova em jogo vinculada na planilha. Cada prova identifica o trecho ou evento testado.
+
+[Resultados por treinador, viagens, capturas e medição do fast-forward em batalha](treinadores-e-balsas/README.md)
+
+A cobertura pendente inclui pedras, colisões e continuidade de câmera nas demais rotas do Atlas, outros destinos da rede de balsas e os acessos de campanha aos pontos preparados. Os cinco santuários têm coordenadas de ida e retorno para a IA 4 conferir com as câmaras do seu lote. O capítulo de Ho-Oh e o evento Eon seguem em revisão de roteiro. A IA 1 cuida da integração e da publicação das ROMs.
