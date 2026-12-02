@@ -1,0 +1,43 @@
+{
+  "layer": "dex-habitat-hints",
+  "parent_layer": "phione-egg",
+  "emulator": "mGBA 0.10.5",
+  "elf_parent_sha256": "2cc73c08a44c42f866aab64a14894dd415ff3d9f353ad6a904483fbd42c3ae3f",
+  "elf_sha256": "38f0b02eb8ea3c430ff410bd5da961a80dd13ba184acb728e2e6518daa944e2c",
+  "table_sha256": "7337286da3cd60cd929f177e2730ce4cfc74c2cde8a8af0fd2052f12f8662720",
+  "source": {
+    "layer": "dex-habitat-hints",
+    "editions": [
+      "Gen1-4-Normal",
+      "Gen1-4-Hard"
+    ],
+    "national_dex": [
+      152,
+      153,
+      154,
+      284,
+      333,
+      334
+    ],
+    "original_sha256": {
+      "src/journey_world_dex.c": "66a5738e60332b66182194cfdcb19cda2a6f37881a9a55a9e351c41a8bfd6c29"
+    },
+    "prepared_sha256": {
+      "src/journey_world_dex.c": "293eed5c995a64b65d4f38bf093db1fe9be9a7b963a3a4029e7701cfca3b8d34"
+    }
+  },
+  "editions": {
+    "Normal": {
+      "parent_sha256": "de0eb73114e2eb0abbe11f1b6bf471fbc85155b45457e877b22579037e517584",
+      "patch_sha256": "72eb9f4471177f626ba4f397c32bbe9362f205c9d298f5be5f32f77b8081b742",
+      "rom_sha256": "8b39dbf11773efdc112f35d7cc4de9cfdd7c09ce0354576d3b0b85528b8f7b6a",
+      "proof_zip_sha256": "afcf2599150a4a93dc6e8a1c8e9af8b5d963b6deb04bffb00feaadda647294f0"
+    },
+    "Hard": {
+      "parent_sha256": "ebc020b0347d55bc6989a781bbade6aa897f95a0d0c1ff2b2e42df97f6310881",
+      "patch_sha256": "fdb8ed7724716754ea3ea74f17c0a8d4d11119dc69fae3603be8f7e37b465687",
+      "rom_sha256": "838da38045ed45118db30aae9f68835c464a124d78edf8c3a4e5564795f52408",
+      "proof_zip_sha256": "885d06cb252e584052b3025540e0ceb4ee29131d12abbf07c27fd0a87aec6c99"
+    }
+  }
+}

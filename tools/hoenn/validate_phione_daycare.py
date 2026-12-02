@@ -107,6 +107,37 @@ class DaycareRun:
         save_menu(self.ns, path)
         return path
 
+    def select_fast_text(self):
+        self.press(8)
+        self.frames(90)
+        symbols = self.symbols
+        actions = [self.read8(symbols['sCurrentStartMenuActions'] + i)
+                   for i in range(self.read8(symbols['sNumStartMenuActions']))]
+        options = next(i for i, action in enumerate(actions)
+                       if (self.read32(symbols['sStartMenuItems'] + 8 * action + 4) & ~1)
+                       == symbols['StartMenuOptionCallback'])
+        for _ in actions:
+            if self.read8(symbols['sStartMenuCursorPos']) == options:
+                break
+            self.press(128)
+        self.press()
+        self.frames(100)
+        task = next(addr for addr in range(symbols['gTasks'], symbols['gTasks'] + 640, 40)
+                    if self.read8(addr + 4) and
+                    (self.read32(addr) & ~1) == symbols['Task_OptionMenuProcessInput'])
+        # tTextSpeed is data[1] in the live options task.
+        for _ in range(4):
+            if self.lib.read16(task + 10) == 2:
+                break
+            self.press(16)
+        assert self.lib.read16(task + 10) == 2
+        self.picture('opcao-fast')
+        self.press(2)
+        self.frames(120)
+        self.press(2)
+        self.frames(90)
+        assert self.unlocked() and self.ns['native']('GetPlayerTextSpeed') == 2
+
     def setup(self, battery, pair):
         self.cold(battery)
         native = self.ns['native']
@@ -120,12 +151,11 @@ class DaycareRun:
         native('SetDexPokemonPokenavFlags')
         native('EnableNationalPokedex')
         native('FlagSet', self.run_flag)
-        options = self.read32(self.symbols['gSaveBlock2Ptr']) + 0x14
-        self.lib.write8(options, (self.read8(options) & ~7) | 2)
         self.ns['warp']('Route117_PokemonDayCare', 2, 4)
         assert not any(self.parents()) and not self.pending()
+        self.select_fast_text()
         self.cold(self.save('initial.sav'))
-        assert self.read8(self.read32(self.symbols['gSaveBlock2Ptr']) + 0x14) & 7 == 2
+        assert self.ns['native']('GetPlayerTextSpeed') == 2
         self.picture('01-creche')
 
     def deposit(self, pair):
@@ -236,7 +266,7 @@ class DaycareRun:
         self.cold(battery)
         species, is_egg, pid = self.party()[-1]
         assert species == 489 and is_egg
-        assert self.read8(self.read32(self.symbols['gSaveBlock2Ptr']) + 0x14) & 7 == 2
+        assert self.ns['native']('GetPlayerTextSpeed') == 2
         step = self.frames
         frames = 0
 
