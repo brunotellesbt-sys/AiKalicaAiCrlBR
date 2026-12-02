@@ -1,0 +1,367 @@
+{
+  "edicoes": {
+    "normal": {
+      "rom_sha256": "32ec3f5fd1ed54f806bf7f249d0747aed4d9cb802023f5df49203c402a2703ef",
+      "origem_24": "../24-insignias/normal-24-insignias.sav",
+      "controle_23": {
+        "save": "normal-controle-23.sav",
+        "insignias_hoenn_kanto_extras": [
+          7,
+          8,
+          8
+        ],
+        "sem_balance_badge": true,
+        "altar_dialga": "This altar requires 16 badges. Beat all KANTO and HOENN GYMS."
+      },
+      "save_final": "normal-creation-completa.sav",
+      "controles": "normal-controles.json.gz",
+      "capturas": {
+        "dialga": {
+          "species": 483,
+          "flag": "0x1b02",
+          "room": [
+            5,
+            4,
+            97,
+            27
+          ],
+          "master_balls_before": 4,
+          "master_balls_after": 3,
+          "captured_flag": true,
+          "return_position": [
+            4,
+            4,
+            83,
+            11
+          ]
+        },
+        "palkia": {
+          "species": 484,
+          "flag": "0x1b18",
+          "room": [
+            22,
+            19,
+            97,
+            28
+          ],
+          "master_balls_before": 3,
+          "master_balls_after": 2,
+          "captured_flag": true,
+          "return_position": [
+            17,
+            16,
+            83,
+            11
+          ]
+        },
+        "giratina": {
+          "species": 487,
+          "flag": "0x1afa",
+          "room": [
+            18,
+            3,
+            97,
+            29
+          ],
+          "master_balls_before": 2,
+          "master_balls_after": 1,
+          "captured_flag": true,
+          "return_position": [
+            17,
+            4,
+            83,
+            11
+          ]
+        },
+        "arceus": {
+          "species": 493,
+          "flag": "0x1b32",
+          "room": [
+            10,
+            19,
+            97,
+            30
+          ],
+          "master_balls_before": 1,
+          "master_balls_after": 0,
+          "captured_flag": true,
+          "return_position": [
+            10,
+            10,
+            83,
+            11
+          ]
+        }
+      },
+      "continue": {
+        "position": [
+          10,
+          10,
+          83,
+          11
+        ],
+        "badges": [
+          8,
+          8,
+          8
+        ],
+        "chapter_stages": [
+          4,
+          8,
+          7
+        ],
+        "rivals": "0x368d",
+        "galactic_trainers": [
+          1570,
+          1571,
+          1572,
+          1573,
+          1574,
+          1575,
+          1576,
+          1577,
+          1578,
+          1579,
+          1580,
+          1581,
+          1582,
+          1583,
+          1584,
+          1585,
+          1586,
+          1587,
+          1588
+        ],
+        "capture_flags": {
+          "483": "0x1b02",
+          "484": "0x1b18",
+          "487": "0x1afa",
+          "493": "0x1b32"
+        },
+        "boxed_species": {
+          "483": [
+            {
+              "name": "DIALGA",
+              "section": 6,
+              "offset": "0x54"
+            }
+          ],
+          "484": [
+            {
+              "name": "PALKIA",
+              "section": 6,
+              "offset": "0xa4"
+            }
+          ],
+          "487": [
+            {
+              "name": "GIRATINA",
+              "section": 6,
+              "offset": "0xf4"
+            }
+          ],
+          "493": [
+            {
+              "name": "ARCEUS",
+              "section": 6,
+              "offset": "0x144"
+            }
+          ]
+        },
+        "party_size": 6
+      },
+      "saida_para_superficie": [
+        11,
+        10,
+        93,
+        67
+      ],
+      "texto_fast_apos_continue": "normal-texto-fast.png"
+    },
+    "hard": {
+      "rom_sha256": "a4ccf60f3a47faef2b17d1a4b80b72289f4dd3f43e5360d7a01eb8825ef8750b",
+      "origem_24": "../24-insignias/hard-24-insignias.sav",
+      "controle_23": {
+        "save": "hard-controle-23.sav",
+        "insignias_hoenn_kanto_extras": [
+          7,
+          8,
+          8
+        ],
+        "sem_balance_badge": true,
+        "altar_dialga": "This altar requires 16 badges. Beat all KANTO and HOENN GYMS."
+      },
+      "save_final": "hard-creation-completa.sav",
+      "controles": "hard-controles.json.gz",
+      "capturas": {
+        "dialga": {
+          "species": 483,
+          "flag": "0x1b02",
+          "room": [
+            5,
+            4,
+            97,
+            27
+          ],
+          "master_balls_before": 4,
+          "master_balls_after": 3,
+          "captured_flag": true,
+          "return_position": [
+            4,
+            4,
+            83,
+            11
+          ]
+        },
+        "palkia": {
+          "species": 484,
+          "flag": "0x1b18",
+          "room": [
+            22,
+            19,
+            97,
+            28
+          ],
+          "master_balls_before": 3,
+          "master_balls_after": 2,
+          "captured_flag": true,
+          "return_position": [
+            17,
+            16,
+            83,
+            11
+          ]
+        },
+        "giratina": {
+          "species": 487,
+          "flag": "0x1afa",
+          "room": [
+            18,
+            3,
+            97,
+            29
+          ],
+          "master_balls_before": 2,
+          "master_balls_after": 1,
+          "captured_flag": true,
+          "return_position": [
+            17,
+            4,
+            83,
+            11
+          ]
+        },
+        "arceus": {
+          "species": 493,
+          "flag": "0x1b32",
+          "room": [
+            10,
+            19,
+            97,
+            30
+          ],
+          "master_balls_before": 1,
+          "master_balls_after": 0,
+          "captured_flag": true,
+          "return_position": [
+            10,
+            10,
+            83,
+            11
+          ]
+        }
+      },
+      "continue": {
+        "position": [
+          10,
+          10,
+          83,
+          11
+        ],
+        "badges": [
+          8,
+          8,
+          8
+        ],
+        "chapter_stages": [
+          4,
+          8,
+          7
+        ],
+        "rivals": "0x368d",
+        "galactic_trainers": [
+          1570,
+          1571,
+          1572,
+          1573,
+          1574,
+          1575,
+          1576,
+          1577,
+          1578,
+          1579,
+          1580,
+          1581,
+          1582,
+          1583,
+          1584,
+          1585,
+          1586,
+          1587,
+          1588
+        ],
+        "capture_flags": {
+          "483": "0x1b02",
+          "484": "0x1b18",
+          "487": "0x1afa",
+          "493": "0x1b32"
+        },
+        "boxed_species": {
+          "483": [
+            {
+              "name": "DIALGA",
+              "section": 6,
+              "offset": "0x54"
+            }
+          ],
+          "484": [
+            {
+              "name": "PALKIA",
+              "section": 6,
+              "offset": "0xa4"
+            }
+          ],
+          "487": [
+            {
+              "name": "GIRATINA",
+              "section": 6,
+              "offset": "0xf4"
+            }
+          ],
+          "493": [
+            {
+              "name": "ARCEUS",
+              "section": 6,
+              "offset": "0x144"
+            }
+          ]
+        },
+        "party_size": 6
+      },
+      "saida_para_superficie": [
+        11,
+        10,
+        93,
+        67
+      ],
+      "texto_fast_apos_continue": "hard-texto-fast.png"
+    }
+  },
+  "execucao": "mGBA sem limitador de velocidade, com o texto FAST da campanha.",
+  "preparacao_em_copias": [
+    "Teletransporte de Continue até a faixa seca de onde começa o Surf.",
+    "Swampert recebeu Dive no lugar de Rock Smash para o teste.",
+    "Foram adicionadas quatro Master Balls e, no percurso de 24 insígnias, o Repel inicial de 220 passos."
+  ],
+  "verificacao": "Surf, Dive, passagens entre salas, capturas, SAVE e retorno à superfície pelos controles. O Continue a frio confirmou as quatro flags. Os registros do PC no arquivo de bateria têm checksums válidos e os quatro IDs de espécie."
+}
