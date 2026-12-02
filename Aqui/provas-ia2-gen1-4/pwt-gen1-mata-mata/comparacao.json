@@ -1,0 +1,80 @@
+{
+  "rom_layer": "pwt-arena-positions",
+  "base_commit": "163130c625ffe461b8a69ce1214d58f6b99d75cf",
+  "emulator": "mGBA 0.10.5",
+  "cup": "Generation 1",
+  "fixture": "Hard 20-badge campaign save with one-time Continue warp to Battle Dome",
+  "source": {
+    "file": "../quatro-encontros/Rota123-Eren4-hard.sav",
+    "sha256": "8b89d85214b5445c2331daec404e35041c07ed9c57a83530981c4200135c701b"
+  },
+  "registration_in_game": true,
+  "group_wins": 3,
+  "knockout_wins": 3,
+  "final_opponent": "Luffy",
+  "player_battle_stats_boosted_for_flow_test": true,
+  "native_controls": true,
+  "balance_validated": false,
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "snapshots": {
+        "f20-pwt-recepcao": {
+          "bp": 0,
+          "qualifier_won": false,
+          "crossover_visits": "0x368d",
+          "party_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a"
+        },
+        "f20-v2-after": {
+          "bp": 10,
+          "qualifier_won": false,
+          "crossover_visits": "0x368d",
+          "party_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a"
+        },
+        "f20-pwt-cold": {
+          "bp": 10,
+          "qualifier_won": false,
+          "crossover_visits": "0x368d",
+          "party_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a"
+        }
+      },
+      "battery": {
+        "file": "hard-PWT-10BP.sav",
+        "sha256": "a39d2ece0e9477570a0d0484163901ca6017df79369dc051dec9b21a37ee0689"
+      }
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "snapshots": {
+        "f20-pwt-recepcao": {
+          "bp": 0,
+          "qualifier_won": false,
+          "crossover_visits": "0x368d",
+          "party_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a"
+        },
+        "f20-v2-after": {
+          "bp": 10,
+          "qualifier_won": false,
+          "crossover_visits": "0x368d",
+          "party_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a"
+        },
+        "f20-pwt-cold": {
+          "bp": 10,
+          "qualifier_won": false,
+          "crossover_visits": "0x368d",
+          "party_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a"
+        }
+      },
+      "battery": {
+        "file": "normal-PWT-10BP.sav",
+        "sha256": "e41168eed6c6c219601b9af271cb9c6f5ed4d1a9acba1c5eb3078ff5765af578"
+      }
+    }
+  },
+  "fixture_sha256": "bded9e907418e69673e80acd8dafea881daa79b6f31d2c90b8e6e6c72fce76f1",
+  "identical_controller_and_battle_trace": true,
+  "trace": {
+    "file": "controles-e-reforco.json.gz",
+    "sha256": "13dccea0f632c88cad08560273711c39ef93a166dcd21cb90fb25990dcbef3ca"
+  }
+}
