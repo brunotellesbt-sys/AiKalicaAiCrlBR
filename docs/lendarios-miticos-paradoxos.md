@@ -1,6 +1,6 @@
 # Lendários, míticos e Paradoxos
 
-**Regra de projeto para Gen 1–4 Normal e Hard (30/11).** Phione deve nascer exclusivamente do ovo de Manaphy + Ditto. Sua linha na tabela abaixo registra a captura da compilação anterior; a IA 5 corrigirá a ROM e verificará a eclosão nas duas edições. Manaphy conserva sua câmara. [Escopo e testes de Phione](../Aqui/PLANO-SEIS-IAS-GEN1-4.md#onde-uma-frente-afeta-a-outra)
+**Gen 1–4 Normal e Hard.** Nas candidatas da IA 5, Phione nasce do ovo de Manaphy com Ditto. A linha de captura na tabela registra a versão anterior. Manaphy conserva sua câmara. [Provas no mGBA, Pokédex e patches](../Aqui/IA5-PHIONE-E-ECOLOGIA.md)
 
 As capturas novas exigem as 16 insígnias, antes de qualquer Liga. Dialga, Palkia e Giratina exigem também concluir a missão Galactic no navio. A luta de Giratina nessa missão é obrigatória e não permite captura; a captura opcional ocorre posteriormente na caverna. Nas edições até a geração 4, espécies com número nacional acima de 493 ficam indisponíveis.
 

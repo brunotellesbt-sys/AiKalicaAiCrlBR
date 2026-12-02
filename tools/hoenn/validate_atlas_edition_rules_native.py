@@ -51,11 +51,13 @@ def run(source, library, census_path, output):
         assert cap in (493, 1025)
         assert bool(native('JourneyPerfectTrainerIvs')) == hard
         assert native('JourneyPWTMaxGeneration') == (4 if cap == 493 else 9)
+        egg_only = cap == 493 and (source / '.journey-phione-egg').is_file()
         for number, species in catalog['canonical_species'].items():
             allowed = bool(native('JourneySpeciesAllowed', species))
             count = native('JourneyWorldDexLocationCount', species)
             assert allowed == (int(number) <= cap), ('Wrong species cap', number, species)
-            if bool(count) != allowed:
+            expects_location = allowed and not (egg_only and int(number) == 489)
+            if bool(count) != expects_location:
                 dex_gaps.append(dict(national_dex=int(number), species=species, count=count, allowed=allowed))
             counts[number] = count
         (output/'native-Dex-diagnostic.json').write_text(json.dumps(dict(

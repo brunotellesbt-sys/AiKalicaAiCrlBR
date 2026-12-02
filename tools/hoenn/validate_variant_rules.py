@@ -8,9 +8,11 @@ maxdex=lib.read16(s['gJourneyBuildRules']);hard=bool(lib.read8(s['gJourneyBuildR
 catalog=json.loads((ROOT/'tools/hoenn/catalog_metadata.json').read_text())
 species_ids={v['name']:int(k) for k,v in catalog['species'].items()}
 counts={}
+egg_only = maxdex == 493 and (source / '.journey-phione-egg').is_file()
 for number,sid in catalog['canonical_species'].items():
     count=native('JourneyWorldDexLocationCount',sid)
-    assert bool(count)==(int(number)<=maxdex),(number,count,maxdex)
+    expects_location = int(number) <= maxdex and not (egg_only and int(number) == 489)
+    assert bool(count) == expects_location, (number, count, maxdex)
     assert bool(native('JourneySpeciesAllowed',sid))==(int(number)<=maxdex)
     counts[number]=count
 assert native('JourneySpeciesAllowed',species_ids['SPECIES_RAICHU_ALOLA'])

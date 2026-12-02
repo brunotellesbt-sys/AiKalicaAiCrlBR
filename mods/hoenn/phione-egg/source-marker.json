@@ -1,0 +1,32 @@
+{
+  "layer": "phione-egg",
+  "editions": [
+    "Gen1-4-Normal",
+    "Gen1-4-Hard"
+  ],
+  "egg_parents": [
+    "SPECIES_MANAPHY",
+    "SPECIES_DITTO"
+  ],
+  "original_sha256": {
+    "src/daycare.c": "9b550cdc2902a18d6485267349aa701fb2edc332c578d13e0c3f8f97ee78bd40",
+    "src/event_object_movement.c": "d8a16e4e2f6d0356f64f8d245c83a0a2ab1ed5b90cc1a0c2807bd8fe8250f41b",
+    "src/journey_special.c": "7a6e9e188391390cc6c2cff11c78d1b3617c68531c15b4c72e938157e3c21a62",
+    "src/journey_wild.c": "c8fdf66fad4e9de9c81b010dc5f571420105eab84fcdca4216b262b3cde528f7",
+    "src/data/journey_world_dex_locations.h": "c2a08df8cb3dc223eb6231070d7d14ae31e674241c29f505eaba554908bff39f",
+    "src/journey_world_dex.c": "28ad0d5071855b4375cb0d1b212f1f20e031fb0708d046d4f2caa834b8bb61d4",
+    "src/pokedex_area_screen.c": "f9ac210bc20fffb1aa9409ab91fdce2306c7a98f722fe4693ca152811dc44429",
+    "src/journey_world_map.c": "7c9b30adfb3b04a8353dc2d5b256f698d61a53098dde81ed3d89e41b3e195411"
+  },
+  "prepared_sha256": {
+    "include/journey_phione.h": "dc35a0a3dd78a693320b231da65827f00dabd4a107476fc4ca0594e7427d30bb",
+    "src/daycare.c": "c453acb61ac03a3d4441f032be097d6823bbc4774cc54d11b71982e4704ff60b",
+    "src/event_object_movement.c": "b0ef8ba474155d41797dc0a7dd624e7dc4826039fc8bf30530b32cba4c616e7e",
+    "src/journey_special.c": "fe01259b5e4155d3d3d42bdc39c7ece83f6c1aa35f0e7c1ee049d2214acbf198",
+    "src/journey_wild.c": "516ca6f468265d5d3b7cf00131840d440e93175ea28e7595e13adde178ce48d8",
+    "src/data/journey_world_dex_locations.h": "ccf9fc6ea0b01d44aab82f30b45551460425d2cbe434c741ce57044778f9670a",
+    "src/journey_world_dex.c": "66a5738e60332b66182194cfdcb19cda2a6f37881a9a55a9e351c41a8bfd6c29",
+    "src/pokedex_area_screen.c": "1511476713d919bd79ee6fa1feed1f60faf4550f9d0ffc824c7524cf5927a3ea",
+    "src/journey_world_map.c": "4263a4d47fea8aa45ff0e60e0e4fcdf890b7a6b68b5d7135d0798145898dfb8e"
+  }
+}

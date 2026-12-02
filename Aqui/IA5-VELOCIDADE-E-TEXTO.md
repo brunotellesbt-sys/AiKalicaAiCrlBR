@@ -23,8 +23,19 @@ Usamos a base `88334274cf5000518f2810e9e354386d29af96ae`. Reconstituímos soment
 
 ![Fala do selo de Regirock na Titan Cave](provas-gen1-4/titan-cave-dialogo.png)
 
+## Tempo de eclosão de Phione
+
+Cronometrei o trajeto desde o primeiro movimento após Continue, com o ovo já na equipe, até a mensagem de eclosão. As duas candidatas executaram **47.959 quadros** com texto FAST. O jogador voltou à creche, caminhou 2.681 passos no corredor e assistiu à animação. Ao final, salvei e reiniciei o jogo para confirmar o mesmo Phione na equipe. A gravação das imagens e essa última conferência ficam fora do tempo medido. [Medições, saves e hashes das ROMs](provas-gen1-4/ia5-tempo-eclosao.json)
+
+| Edição | Tempo medido no mGBA sem limite | Duração dos mesmos quadros a 1× | Duração dos mesmos quadros a 4× |
+| --- | ---: | ---: | ---: |
+| Gen 1–4 Normal | 27,77 s | 13 min 23 s | 3 min 21 s |
+| Gen 1–4 Hard | 28,06 s | 13 min 23 s | 3 min 21 s |
+
+As durações a 1× e 4× foram calculadas com a taxa do GBA de 59,7275 quadros/s. A medição sem limite é o tempo de relógio observado neste computador, com o núcleo mGBA sem janela. O total de quadros depende da equipe, do caminho e do avanço das mensagens. Para reproduzir, use o caso `tempo-eclosao` com o save `creche/forward/egg.sav` do ZIP da respectiva edição. [Validador da creche](../tools/hoenn/validate_phione_daycare.py) · [Arquivos de provas](../mods/hoenn/phione-egg/)
+
 ## Aplicação ao trabalho
 
 Usar 4× em deslocamentos repetidos, animações já inspecionadas e passos no Day Care. Um save de preparação com os pais disponíveis poupa o tempo de obtê-los novamente. Para a prova de Phione, depositar Manaphy e Ditto, receber o ovo pela mecânica normal, salvar, usar Continue e observar a eclosão. Também testar a ordem inversa dos pais e o controle Phione + Ditto. Códigos que criam um ovo, forçam um encontro ou pulam o contador servem para preparar ou investigar um caso diferente.
 
-A estimativa da IA 5 continua em **116 h**, dentro das **840 h em seis semanas** da equipe. Ainda falta medir quanto da semana é espera do emulador. A cada hora de espera medida a 1× que puder efetivamente rodar a 4×, a economia prevista é de 45 minutos. Uma espera de 10 h passaria a 2 h 30, economizando 7 h 30. Aplicar essa conta apenas às horas que estavam efetivamente limitadas a 1×. Testes automáticos que já rodam sem limite, análise de habitat, captura de evidências e integração não recebem o multiplicador. A medição da eclosão e da campanha inteira continua pendente.
+A estimativa de planejamento da IA 5 é de **116 h**, dentro das **840 h em seis semanas** da equipe. A cada hora de espera a 1× que puder rodar a 4×, a economia prevista é de 45 minutos. A eclosão já foi medida. Ainda falta medir a proporção de deslocamento, leitura, combate e revisão em jornadas inteiras para recalcular a duração da campanha.
