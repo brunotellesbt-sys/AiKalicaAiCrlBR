@@ -1,12 +1,26 @@
 # IA 6 · Diário da Normal em Kanto
 
-**Retomada em 01/12/2026.** Na Gen 1–4 Normal, Red está no segundo subsolo de Mt. Moon com a Insígnia da Rocha. Wartortle está no nível 21, com 53/62 HP. [Save atual da Normal](saves/normal-mt-moon-rocket.sav)
+**Save atual da Gen 1–4 Normal.** Red está no ginásio de Cerulean com as insígnias da Rocha e da Cascata, a TM03 de Misty e um Dome Fossil. Wartortle está no nível 25, com 50/72 HP. [Continuar após Misty](saves/normal-insignia-de-misty.sav)
+
+## Do fóssil à segunda insígnia
+
+Partindo do save do recruta Rocket 3, Red percorreu as outras galerias de Mt. Moon e derrotou os recrutas 2, 4 e 1. Super Nerd Miguel usou Grimer (21), Voltorb (26) e Koffing (20). Depois da vitória, escolhi o **Dome Fossil**. Red saiu pelo lado leste da Rota 4, chegou a Cerulean e recuperou a equipe no Centro Pokémon antes do ginásio.
+
+Na primeira tentativa contra Misty, Psyduck nível 27 derrotou Wartortle. Na segunda, Wartortle venceu Psyduck (26), Staryu (30) e Horsea (25). Misty entregou a **Insígnia da Cascata** e a **TM03 (Water Pulse)**. No próximo trecho de Kanto, Red precisa recuperar a TM28 em Cerulean, enfrentar o recrutador da Rota 24 e concluir o esconderijo Rocket de Celadon antes de avançar nos ginásios. [Ordem das missões](../../docs/historia-e-missoes.md#kanto)
+
+| Bateria da Normal | Resultado confirmado no Continue de uma nova sessão do mGBA |
+| --- | --- |
+| [Depois do fóssil](saves/normal-mt-moon-fossil.sav) | B2F de Mt. Moon, quatro recrutas e Miguel derrotados, um Dome Fossil na bolsa. Wartortle nível 24, com 61/70 HP. |
+| [Antes de Misty](saves/normal-antes-de-misty.sav) | Em frente a Misty com uma insígnia. Wartortle nível 25, com 72/72 HP. Serve para comparar o duelo com a Hard. |
+| [Depois de Misty](saves/normal-insignia-de-misty.sav) | Na mesma posição com duas insígnias, TM03 recebida e o fóssil preservado. Wartortle nível 25, com 50/72 HP. |
+
+Mantive o texto em FAST, usei o avanço rápido do mGBA e aproveitei o Repel já ativo. Para acelerar os combates, apliquei bônus temporários de três estágios de Ataque Especial ou Ataque, conforme o golpe, e dois de Velocidade. Na vitória sobre Misty, os bônus foram de seis estágios em Ataque, Defesa, Velocidade e Defesa Especial. O jogo registrou as vitórias e entregou os itens. [Resultados das três retomadas e hashes das baterias](marco-cerulean.json)
 
 ## Mt. Moon
 
 Depois de vencer Eren, Red passou pelo Centro Pokémon da Rota 4, entrou em Mt. Moon e desceu dois andares. No segundo subsolo, venceu o recruta Rocket 3. Ao iniciar o mGBA com uma cópia da bateria e escolher Continue, Red reapareceu em B2F, na posição (41, 13). A vitória continuava registrada. [Dados da retomada e SHA-256](marco-mt-moon.json)
 
-Para reduzir os encontros aleatórios a partir deste ponto, ativei por cheat 600 passos de Repel depois da vitória sobre o recruta. O próximo trecho da missão exige vencer os recrutas 1, 2 e 4, enfrentar Super Nerd Miguel e escolher um fóssil. Essas etapas ainda estão pendentes neste save. [Requisitos da missão](../../tools/hoenn/prepare_mandatory_native_missions.py)
+Para reduzir os encontros aleatórios a partir deste ponto, ativei por cheat 600 passos de Repel depois da vitória sobre o recruta. Nesse save intermediário, os recrutas 1, 2 e 4, Super Nerd Miguel e a escolha do fóssil ainda estão pendentes. [Retomar do recruta 3](saves/normal-mt-moon-rocket.sav). [Requisitos da missão](../../tools/hoenn/prepare_mandatory_native_missions.py)
 
 ## Primeira insígnia e encontro de Eren
 
@@ -65,6 +79,6 @@ No núcleo nativo mGBA 0.10.5, comparei a página em que Oak se apresenta. Desde
 - **Oak deixa parte de uma fala na tela.** Em New Game → Kanto, logo depois de Oak se apresentar, aparece “This is what we call a ‘POKéMON.’” e a linha de baixo ainda diz “or the SEVII ISLANDS.”. Reproduzi a mistura nas duas ROMs, inclusive com intervalos de 360 quadros entre toques. A fala de boas-vindas nos arquivos do projeto termina com essa referência às ilhas. Para a IA 1, revisar a passagem de uma página à seguinte na abertura e retestar os dois textos com MID e FAST. [Normal](provas/oak-fala-normal.png) · [Hard](provas/oak-fala-hard.png) · [Texto da abertura](../../tools/hoenn/intro_region_menu.c.inc)
 - **O caminhão pede uma escolha já feita.** O jogo registra Kanto antes de Oak. Depois da escolha de Red, a instrução “Choose your starting region. Then choose your home town!” abre diretamente a lista de cidades de Kanto. Para a abertura atual, “Choose your home town in KANTO.” descreve a ação disponível. A proposta de redesenhar a abertura segue em revisão pelo autor. [Instrução](provas/instrucao-caminhao.png) · [Menu que abre a seguir](provas/menu-cidades.png)
 - **Rivais e Arceus.** Red encontrou Leaf no laboratório. A [tabela de roteiro](../roteiros-gen1-4/README.md) prevê Leaf no arco de Ho-Oh, Brendan no de Heatran e May no do trio dos lagos quando Red é protagonista. O [episódio de Porygon e Arceus](../roteiros-gen1-4/arceus.md) parte da conclusão da Galactic e prevê retomada da missão e reconhecimento de captura anterior. Esses capítulos aguardam aprovação do autor e validação futura.
-- **Primeiro encontro dos viajantes.** Eren foi liberado e enfrentado na Rota 4 com uma insígnia. O próximo viajante previsto é Luffy, a partir de duas insígnias totais. [Ordem dos encontros](../../docs/historia-e-missoes.md#eren-e-luffy)
+- **Primeiro encontro dos viajantes.** Eren foi liberado e enfrentado na Rota 4 com uma insígnia. A segunda insígnia já permite procurar Luffy na Rota 106 de Hoenn. [Ordem dos encontros](../../docs/historia-e-missoes.md#eren-e-luffy)
 
 A base foi `4037467729fa85b9c874db672a09b169393efe98`. As cópias privadas de Gen 1–4 Normal e Hard receberam, em ordem, os seis BPS de atlas-route-pruning, pwt-complete-rosters, sootopolis-rescue, titan-story, crossover-badges e pwt-arena-positions. Os SHA-256 finais coincidiram com o manifesto. As mudanças desta branch se concentram no diário, nas provas e nos saves da IA 6. [Manifesto das ROMs](../../mods/hoenn/pwt-arena-positions/validation.json) · [Divisão de responsabilidades](../PLANO-SEIS-IAS-GEN1-4.md)

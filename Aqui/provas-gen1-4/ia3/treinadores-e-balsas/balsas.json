@@ -1,0 +1,1388 @@
+[
+  {
+    "edicao": "Normal",
+    "ilha": "One",
+    "partida_sha256": "042b93df3664f07e018d804a2dacb022e098e639ba6a783f47efdf4e23d59ca1",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "OneIsland_TreasureBeach_Frlg",
+          20,
+          6
+        ],
+        "pixels": "8e442ce352d6f2a801d66aeeb3888f23bae378f8a7ad78d37a025ec0a533592d"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3466,
+        "posicao": [
+          "JourneySeviiOneHarbor",
+          16,
+          13
+        ],
+        "pixels": "4c76bd23308e6fd576fbc626456910d1e71677e7b9fa1e666a6fffceaf606ba7"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3870,
+        "posicao": [
+          "JourneySeviiOneHarbor",
+          16,
+          13
+        ],
+        "pixels": "3b8a60fe5796e529e4ad367796df7bd92a552b2b03b785eab86eb6f6920243b1"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4089,
+        "posicao": [
+          "JourneySeviiOneHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4509,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 4913,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "252f7cdd8d363f0e0568d5cffb282900d5c166fff5d1ee35a649e3f4077748f2"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5132,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5552,
+        "posicao": [
+          "JourneySeviiOneHarbor",
+          16,
+          13
+        ],
+        "pixels": "29eea6a5b86a51c322641825de8416e00f355de1f9209d0054992fec29c2e3c7"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 5956,
+        "posicao": [
+          "OneIsland_TreasureBeach_Frlg",
+          20,
+          6
+        ],
+        "pixels": "daba7cadcd2ded25503bc33a39ca92ef19f2eb6dbd6f4243ffcb599249ca8c1d"
+      }
+    ],
+    "total_quadros": 5956,
+    "passou": true
+  },
+  {
+    "edicao": "Normal",
+    "ilha": "Two",
+    "partida_sha256": "41c6c1d58564ec46635a1eccf84d5f4e1baf6bf14ce12fab5cee76a2b96c8e35",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "TwoIsland_Frlg",
+          10,
+          14
+        ],
+        "pixels": "2afd8a4e4184017683f5d2f7ad0375cff63df6bee3856249059bea2b91eb95fb"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3466,
+        "posicao": [
+          "JourneySeviiTwoHarbor",
+          16,
+          13
+        ],
+        "pixels": "4c76bd23308e6fd576fbc626456910d1e71677e7b9fa1e666a6fffceaf606ba7"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3870,
+        "posicao": [
+          "JourneySeviiTwoHarbor",
+          16,
+          13
+        ],
+        "pixels": "3b8a60fe5796e529e4ad367796df7bd92a552b2b03b785eab86eb6f6920243b1"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4089,
+        "posicao": [
+          "JourneySeviiTwoHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4509,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 4940,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "43870093ddb22f80342790ced294260aa7410e470cc4ae7e461a7d23192dec26"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5159,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5579,
+        "posicao": [
+          "JourneySeviiTwoHarbor",
+          16,
+          13
+        ],
+        "pixels": "5c2aa7b6af1452af0ddef0e1df070376d17c81e29b76e294e5b602da04c47fad"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 5983,
+        "posicao": [
+          "TwoIsland_Frlg",
+          10,
+          14
+        ],
+        "pixels": "7feca8fe9befc24031ef3710af83b21230534403d3c548c14594278f7ca382e7"
+      }
+    ],
+    "total_quadros": 5983,
+    "passou": true
+  },
+  {
+    "edicao": "Normal",
+    "ilha": "Three",
+    "partida_sha256": "700667c715b6056290b4c17213e890ae04fb8edd0d4a8128195dcd67e5db867b",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "ThreeIsland_Port_Frlg",
+          13,
+          17
+        ],
+        "pixels": "74977167b81edbf7e0c75b88b21665db2f7e9fe68eb25698903273648f488154"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3548,
+        "posicao": [
+          "JourneySeviiThreeHarbor",
+          16,
+          13
+        ],
+        "pixels": "9cdfc72db0ffbc34cde48161c719cf2ff39972da6a3da8c5e9e8c7e0c94e4804"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3952,
+        "posicao": [
+          "JourneySeviiThreeHarbor",
+          16,
+          13
+        ],
+        "pixels": "03762e85b2b88c8488799efa7fe0d4031a03fadf0b90801cc41b36ca27e714cf"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4171,
+        "posicao": [
+          "JourneySeviiThreeHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4591,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "c4b1900dac3575d5f57068e834c7304075c47cc12b47b5ae1b6a3a1c2ae7d091"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 5049,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0c2da783fea154a296b019fb9e294c940996013a64c5fd44ada134ffe0f18d22"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5268,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5688,
+        "posicao": [
+          "JourneySeviiThreeHarbor",
+          16,
+          13
+        ],
+        "pixels": "9912ff163e9006526efb828056d01fe5224ded7bf940cdd9431a6db39f9e1d6d"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6166,
+        "posicao": [
+          "ThreeIsland_Port_Frlg",
+          13,
+          17
+        ],
+        "pixels": "51e67b903713d2e27a1a070d99d427a93b7862f7e3cdda40605cb70878e7da66"
+      }
+    ],
+    "total_quadros": 6166,
+    "passou": true
+  },
+  {
+    "edicao": "Normal",
+    "ilha": "Four",
+    "partida_sha256": "fcff12ebba36b8ae875aab9a5b0d6338ccea55bd66c95ee3a71b54e8d3e043d8",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "FourIsland_Frlg",
+          10,
+          34
+        ],
+        "pixels": "7790236988dd629a25c1f05c4af9810f1ba90d0f2b2b7840eef0dc5048de29fb"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3466,
+        "posicao": [
+          "JourneySeviiFourHarbor",
+          16,
+          13
+        ],
+        "pixels": "4c76bd23308e6fd576fbc626456910d1e71677e7b9fa1e666a6fffceaf606ba7"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3870,
+        "posicao": [
+          "JourneySeviiFourHarbor",
+          16,
+          13
+        ],
+        "pixels": "3b8a60fe5796e529e4ad367796df7bd92a552b2b03b785eab86eb6f6920243b1"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4089,
+        "posicao": [
+          "JourneySeviiFourHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4509,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 4994,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "8edfef90827cc347dbe2f6d0b12045dc8cd598ab94bec152e176fa1f6fe1fd57"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5213,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5633,
+        "posicao": [
+          "JourneySeviiFourHarbor",
+          16,
+          13
+        ],
+        "pixels": "36b2ddf71bf1a1a14dbe9b3e8488bfd5d8414179edbef605dce828dedc9c5b77"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6037,
+        "posicao": [
+          "FourIsland_Frlg",
+          10,
+          34
+        ],
+        "pixels": "67b13dae50eb8a2dc1336d26d52fb882352792c8f0888bbb13aba2fc58ea7f3f"
+      }
+    ],
+    "total_quadros": 6037,
+    "passou": true
+  },
+  {
+    "edicao": "Normal",
+    "ilha": "Five",
+    "partida_sha256": "910d2173b2bcc0615f42664a74451b0a87ebb63f9b79a3e81ce4153d326e8e86",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "FiveIsland_Frlg",
+          11,
+          15
+        ],
+        "pixels": "c25ca61b4f87373a9f95ae62d26d51f4b77aa1f7d230a6216e83cc0825669573"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3592,
+        "posicao": [
+          "JourneySeviiFiveHarbor",
+          16,
+          13
+        ],
+        "pixels": "4c76bd23308e6fd576fbc626456910d1e71677e7b9fa1e666a6fffceaf606ba7"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3996,
+        "posicao": [
+          "JourneySeviiFiveHarbor",
+          16,
+          13
+        ],
+        "pixels": "3b8a60fe5796e529e4ad367796df7bd92a552b2b03b785eab86eb6f6920243b1"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4215,
+        "posicao": [
+          "JourneySeviiFiveHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4635,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 5147,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "6ee57581056de036d34e624b8dae35be12c4d8b0de6d7f0abf8b38a24068fd64"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5366,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5786,
+        "posicao": [
+          "JourneySeviiFiveHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6308,
+        "posicao": [
+          "FiveIsland_Frlg",
+          11,
+          15
+        ],
+        "pixels": "a5770ad5423149d2543d9d9fd4c1f51c9071aeeccd1c3cfab4a5d77e94986978"
+      }
+    ],
+    "total_quadros": 6308,
+    "passou": true
+  },
+  {
+    "edicao": "Normal",
+    "ilha": "Six",
+    "partida_sha256": "a6e897d93cbe2b441495fb4d110f00424613455cb1994b2f408667b74f4de8f1",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "SixIsland_Frlg",
+          3,
+          29
+        ],
+        "pixels": "ed83981269addd7d811809695e9237a056c7fcd7eae77d130d664db50ed7ff97"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3422,
+        "posicao": [
+          "JourneySeviiSixHarbor",
+          16,
+          13
+        ],
+        "pixels": "9cdfc72db0ffbc34cde48161c719cf2ff39972da6a3da8c5e9e8c7e0c94e4804"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3826,
+        "posicao": [
+          "JourneySeviiSixHarbor",
+          16,
+          13
+        ],
+        "pixels": "03762e85b2b88c8488799efa7fe0d4031a03fadf0b90801cc41b36ca27e714cf"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4045,
+        "posicao": [
+          "JourneySeviiSixHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4465,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "c4b1900dac3575d5f57068e834c7304075c47cc12b47b5ae1b6a3a1c2ae7d091"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 5004,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "f1ec1d4d7e2b874b2ddf401789aad0bef5b613d791408c868d7675d17be2d612"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5223,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5643,
+        "posicao": [
+          "JourneySeviiSixHarbor",
+          16,
+          13
+        ],
+        "pixels": "bbe1ccdca0126b89adc7d47cd5642c05652a665b027d1e6499986dc587dd9975"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6003,
+        "posicao": [
+          "SixIsland_Frlg",
+          3,
+          29
+        ],
+        "pixels": "1f4e99d369f7b895484000c16d5205241f7bcdba1efc41af551a0879cdfa4780"
+      }
+    ],
+    "total_quadros": 6003,
+    "passou": true
+  },
+  {
+    "edicao": "Normal",
+    "ilha": "Seven",
+    "partida_sha256": "5e20d1d1e031d40a8ef687046f37adb3681febc0528a58cae37ce3f546a91675",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "SevenIsland_SevaultCanyon_Entrance_Frlg",
+          14,
+          1
+        ],
+        "pixels": "230abab920b101ccb09e9762d61cd0bc901ca0d8c0a9866478ad72910508f292"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3612,
+        "posicao": [
+          "JourneySeviiSevenHarbor",
+          16,
+          13
+        ],
+        "pixels": "43b44cc072a758ac39a2e25e5a7ac5fc4d0352ae2cceb299cdb99140bee477d0"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 4016,
+        "posicao": [
+          "JourneySeviiSevenHarbor",
+          16,
+          13
+        ],
+        "pixels": "de23f586817d0f6b02b8265a22ccb35675e4249e1330f47b2ca6dfb6f6dfec33"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4235,
+        "posicao": [
+          "JourneySeviiSevenHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4655,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "29eea6a5b86a51c322641825de8416e00f355de1f9209d0054992fec29c2e3c7"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 5221,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "4b4c446893983eca161fba2781b571f1ba0b1ff3bddb8c13116418cb14e0a1d7"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5440,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5860,
+        "posicao": [
+          "JourneySeviiSevenHarbor",
+          16,
+          13
+        ],
+        "pixels": "c4b1900dac3575d5f57068e834c7304075c47cc12b47b5ae1b6a3a1c2ae7d091"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6418,
+        "posicao": [
+          "SevenIsland_SevaultCanyon_Entrance_Frlg",
+          14,
+          1
+        ],
+        "pixels": "25b76f39936d192387a2cec10a0c4179e99bd8745bf9b8023ecb798187508a61"
+      }
+    ],
+    "total_quadros": 6418,
+    "passou": true
+  },
+  {
+    "edicao": "Hard",
+    "ilha": "One",
+    "partida_sha256": "042b93df3664f07e018d804a2dacb022e098e639ba6a783f47efdf4e23d59ca1",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "OneIsland_TreasureBeach_Frlg",
+          20,
+          6
+        ],
+        "pixels": "83301834b49561c9d02adb092c441539c386c75641b02b8c5530d8f641357168"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3466,
+        "posicao": [
+          "JourneySeviiOneHarbor",
+          16,
+          13
+        ],
+        "pixels": "4c76bd23308e6fd576fbc626456910d1e71677e7b9fa1e666a6fffceaf606ba7"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3870,
+        "posicao": [
+          "JourneySeviiOneHarbor",
+          16,
+          13
+        ],
+        "pixels": "3b8a60fe5796e529e4ad367796df7bd92a552b2b03b785eab86eb6f6920243b1"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4089,
+        "posicao": [
+          "JourneySeviiOneHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4509,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 4913,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "252f7cdd8d363f0e0568d5cffb282900d5c166fff5d1ee35a649e3f4077748f2"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5132,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5552,
+        "posicao": [
+          "JourneySeviiOneHarbor",
+          16,
+          13
+        ],
+        "pixels": "29eea6a5b86a51c322641825de8416e00f355de1f9209d0054992fec29c2e3c7"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 5956,
+        "posicao": [
+          "OneIsland_TreasureBeach_Frlg",
+          20,
+          6
+        ],
+        "pixels": "daba7cadcd2ded25503bc33a39ca92ef19f2eb6dbd6f4243ffcb599249ca8c1d"
+      }
+    ],
+    "total_quadros": 5956,
+    "passou": true
+  },
+  {
+    "edicao": "Hard",
+    "ilha": "Two",
+    "partida_sha256": "41c6c1d58564ec46635a1eccf84d5f4e1baf6bf14ce12fab5cee76a2b96c8e35",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "TwoIsland_Frlg",
+          10,
+          14
+        ],
+        "pixels": "2afd8a4e4184017683f5d2f7ad0375cff63df6bee3856249059bea2b91eb95fb"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3466,
+        "posicao": [
+          "JourneySeviiTwoHarbor",
+          16,
+          13
+        ],
+        "pixels": "4c76bd23308e6fd576fbc626456910d1e71677e7b9fa1e666a6fffceaf606ba7"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3870,
+        "posicao": [
+          "JourneySeviiTwoHarbor",
+          16,
+          13
+        ],
+        "pixels": "3b8a60fe5796e529e4ad367796df7bd92a552b2b03b785eab86eb6f6920243b1"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4089,
+        "posicao": [
+          "JourneySeviiTwoHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4509,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 4940,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "43870093ddb22f80342790ced294260aa7410e470cc4ae7e461a7d23192dec26"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5159,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5579,
+        "posicao": [
+          "JourneySeviiTwoHarbor",
+          16,
+          13
+        ],
+        "pixels": "5c2aa7b6af1452af0ddef0e1df070376d17c81e29b76e294e5b602da04c47fad"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 5983,
+        "posicao": [
+          "TwoIsland_Frlg",
+          10,
+          14
+        ],
+        "pixels": "7feca8fe9befc24031ef3710af83b21230534403d3c548c14594278f7ca382e7"
+      }
+    ],
+    "total_quadros": 5983,
+    "passou": true
+  },
+  {
+    "edicao": "Hard",
+    "ilha": "Three",
+    "partida_sha256": "700667c715b6056290b4c17213e890ae04fb8edd0d4a8128195dcd67e5db867b",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "ThreeIsland_Port_Frlg",
+          13,
+          17
+        ],
+        "pixels": "74977167b81edbf7e0c75b88b21665db2f7e9fe68eb25698903273648f488154"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3548,
+        "posicao": [
+          "JourneySeviiThreeHarbor",
+          16,
+          13
+        ],
+        "pixels": "9cdfc72db0ffbc34cde48161c719cf2ff39972da6a3da8c5e9e8c7e0c94e4804"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3952,
+        "posicao": [
+          "JourneySeviiThreeHarbor",
+          16,
+          13
+        ],
+        "pixels": "03762e85b2b88c8488799efa7fe0d4031a03fadf0b90801cc41b36ca27e714cf"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4171,
+        "posicao": [
+          "JourneySeviiThreeHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4591,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "c4b1900dac3575d5f57068e834c7304075c47cc12b47b5ae1b6a3a1c2ae7d091"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 5049,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0c2da783fea154a296b019fb9e294c940996013a64c5fd44ada134ffe0f18d22"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5268,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5688,
+        "posicao": [
+          "JourneySeviiThreeHarbor",
+          16,
+          13
+        ],
+        "pixels": "9912ff163e9006526efb828056d01fe5224ded7bf940cdd9431a6db39f9e1d6d"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6166,
+        "posicao": [
+          "ThreeIsland_Port_Frlg",
+          13,
+          17
+        ],
+        "pixels": "51e67b903713d2e27a1a070d99d427a93b7862f7e3cdda40605cb70878e7da66"
+      }
+    ],
+    "total_quadros": 6166,
+    "passou": true
+  },
+  {
+    "edicao": "Hard",
+    "ilha": "Four",
+    "partida_sha256": "fcff12ebba36b8ae875aab9a5b0d6338ccea55bd66c95ee3a71b54e8d3e043d8",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "FourIsland_Frlg",
+          10,
+          34
+        ],
+        "pixels": "7790236988dd629a25c1f05c4af9810f1ba90d0f2b2b7840eef0dc5048de29fb"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3466,
+        "posicao": [
+          "JourneySeviiFourHarbor",
+          16,
+          13
+        ],
+        "pixels": "4c76bd23308e6fd576fbc626456910d1e71677e7b9fa1e666a6fffceaf606ba7"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3870,
+        "posicao": [
+          "JourneySeviiFourHarbor",
+          16,
+          13
+        ],
+        "pixels": "3b8a60fe5796e529e4ad367796df7bd92a552b2b03b785eab86eb6f6920243b1"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4089,
+        "posicao": [
+          "JourneySeviiFourHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4509,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 4994,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "8edfef90827cc347dbe2f6d0b12045dc8cd598ab94bec152e176fa1f6fe1fd57"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5213,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5633,
+        "posicao": [
+          "JourneySeviiFourHarbor",
+          16,
+          13
+        ],
+        "pixels": "36b2ddf71bf1a1a14dbe9b3e8488bfd5d8414179edbef605dce828dedc9c5b77"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6037,
+        "posicao": [
+          "FourIsland_Frlg",
+          10,
+          34
+        ],
+        "pixels": "67b13dae50eb8a2dc1336d26d52fb882352792c8f0888bbb13aba2fc58ea7f3f"
+      }
+    ],
+    "total_quadros": 6037,
+    "passou": true
+  },
+  {
+    "edicao": "Hard",
+    "ilha": "Five",
+    "partida_sha256": "910d2173b2bcc0615f42664a74451b0a87ebb63f9b79a3e81ce4153d326e8e86",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "FiveIsland_Frlg",
+          11,
+          15
+        ],
+        "pixels": "c25ca61b4f87373a9f95ae62d26d51f4b77aa1f7d230a6216e83cc0825669573"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3592,
+        "posicao": [
+          "JourneySeviiFiveHarbor",
+          16,
+          13
+        ],
+        "pixels": "4c76bd23308e6fd576fbc626456910d1e71677e7b9fa1e666a6fffceaf606ba7"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3996,
+        "posicao": [
+          "JourneySeviiFiveHarbor",
+          16,
+          13
+        ],
+        "pixels": "3b8a60fe5796e529e4ad367796df7bd92a552b2b03b785eab86eb6f6920243b1"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4215,
+        "posicao": [
+          "JourneySeviiFiveHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4635,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 5147,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "6ee57581056de036d34e624b8dae35be12c4d8b0de6d7f0abf8b38a24068fd64"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5366,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5786,
+        "posicao": [
+          "JourneySeviiFiveHarbor",
+          16,
+          13
+        ],
+        "pixels": "671bb174e95375617068005f916c1f1a8d72d83877dcd5b6ef0df1473f02562d"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6308,
+        "posicao": [
+          "FiveIsland_Frlg",
+          11,
+          15
+        ],
+        "pixels": "a5770ad5423149d2543d9d9fd4c1f51c9071aeeccd1c3cfab4a5d77e94986978"
+      }
+    ],
+    "total_quadros": 6308,
+    "passou": true
+  },
+  {
+    "edicao": "Hard",
+    "ilha": "Six",
+    "partida_sha256": "a6e897d93cbe2b441495fb4d110f00424613455cb1994b2f408667b74f4de8f1",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "SixIsland_Frlg",
+          3,
+          29
+        ],
+        "pixels": "ed83981269addd7d811809695e9237a056c7fcd7eae77d130d664db50ed7ff97"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3422,
+        "posicao": [
+          "JourneySeviiSixHarbor",
+          16,
+          13
+        ],
+        "pixels": "9cdfc72db0ffbc34cde48161c719cf2ff39972da6a3da8c5e9e8c7e0c94e4804"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 3826,
+        "posicao": [
+          "JourneySeviiSixHarbor",
+          16,
+          13
+        ],
+        "pixels": "03762e85b2b88c8488799efa7fe0d4031a03fadf0b90801cc41b36ca27e714cf"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4045,
+        "posicao": [
+          "JourneySeviiSixHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4465,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "c4b1900dac3575d5f57068e834c7304075c47cc12b47b5ae1b6a3a1c2ae7d091"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 5004,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "f1ec1d4d7e2b874b2ddf401789aad0bef5b613d791408c868d7675d17be2d612"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5223,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5643,
+        "posicao": [
+          "JourneySeviiSixHarbor",
+          16,
+          13
+        ],
+        "pixels": "bbe1ccdca0126b89adc7d47cd5642c05652a665b027d1e6499986dc587dd9975"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6003,
+        "posicao": [
+          "SixIsland_Frlg",
+          3,
+          29
+        ],
+        "pixels": "1f4e99d369f7b895484000c16d5205241f7bcdba1efc41af551a0879cdfa4780"
+      }
+    ],
+    "total_quadros": 6003,
+    "passou": true
+  },
+  {
+    "edicao": "Hard",
+    "ilha": "Seven",
+    "partida_sha256": "5e20d1d1e031d40a8ef687046f37adb3681febc0528a58cae37ce3f546a91675",
+    "pontos": [
+      {
+        "etapa": "cais-inicial",
+        "quadro": 3000,
+        "posicao": [
+          "SevenIsland_SevaultCanyon_Entrance_Frlg",
+          14,
+          1
+        ],
+        "pixels": "230abab920b101ccb09e9762d61cd0bc901ca0d8c0a9866478ad72910508f292"
+      },
+      {
+        "etapa": "terminal-inicial",
+        "quadro": 3612,
+        "posicao": [
+          "JourneySeviiSevenHarbor",
+          16,
+          13
+        ],
+        "pixels": "43b44cc072a758ac39a2e25e5a7ac5fc4d0352ae2cceb299cdb99140bee477d0"
+      },
+      {
+        "etapa": "ida-menu",
+        "quadro": 4016,
+        "posicao": [
+          "JourneySeviiSevenHarbor",
+          16,
+          13
+        ],
+        "pixels": "de23f586817d0f6b02b8265a22ccb35675e4249e1330f47b2ca6dfb6f6dfec33"
+      },
+      {
+        "etapa": "ida-navio",
+        "quadro": 4235,
+        "posicao": [
+          "JourneySeviiSevenHarbor",
+          16,
+          13
+        ],
+        "pixels": "a3d96e92b43ba424e410b9624b83e6106d0d8e69cfc4230510fa2482623b1052"
+      },
+      {
+        "etapa": "ida-chegada",
+        "quadro": 4655,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "29eea6a5b86a51c322641825de8416e00f355de1f9209d0054992fec29c2e3c7"
+      },
+      {
+        "etapa": "volta-menu",
+        "quadro": 5221,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "4b4c446893983eca161fba2781b571f1ba0b1ff3bddb8c13116418cb14e0a1d7"
+      },
+      {
+        "etapa": "volta-navio",
+        "quadro": 5440,
+        "posicao": [
+          "JourneyPalletHarbor",
+          16,
+          13
+        ],
+        "pixels": "0df090bb4d0953bd846783652c1e1f7e0e94009df64eff03b7decee724d7de90"
+      },
+      {
+        "etapa": "volta-chegada",
+        "quadro": 5860,
+        "posicao": [
+          "JourneySeviiSevenHarbor",
+          16,
+          13
+        ],
+        "pixels": "c4b1900dac3575d5f57068e834c7304075c47cc12b47b5ae1b6a3a1c2ae7d091"
+      },
+      {
+        "etapa": "cais-final",
+        "quadro": 6418,
+        "posicao": [
+          "SevenIsland_SevaultCanyon_Entrance_Frlg",
+          14,
+          1
+        ],
+        "pixels": "25b76f39936d192387a2cec10a0c4179e99bd8745bf9b8023ecb798187508a61"
+      }
+    ],
+    "total_quadros": 6418,
+    "passou": true
+  }
+]

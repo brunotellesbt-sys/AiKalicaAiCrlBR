@@ -1,0 +1,66 @@
+{
+  "fonte_historica": {
+    "layers": 171,
+    "source_commit": "e05c82865d38a6638173fd30b2c830d1250aa50d",
+    "source_files_checked": 32250,
+    "source_manifest_sha256": "d3a06e90f222f83a3e7778df52895594f6bd02719a8bc925151d7d80bfa1fed7"
+  },
+  "marcadores_com_hash_divergente": {
+    "surf-passages": {
+      "esperado": "27f4c30b225cc2083eefd6f30abb2c9eb35a3fd8fd798010ce6908dee2c0cc43",
+      "reconstruido": "de64df1d92dacb7678fc98e9229ab1ad6c089ab90159a4aa1b8440a28ebf03f5"
+    },
+    "sevii-surf-connections": {
+      "esperado": "87e5ffbacb985f4e8c4d4ad7fd2512d3fa4bc074855cc18bf530e72698d65ffb",
+      "reconstruido": "c46951cd5ec72c1569b43802477f676eb977d8ecfc19c09430cbbca8431b0e0a"
+    },
+    "world-route-chart": {
+      "esperado": "4dd47bb6f922f4cd0b8ea2792c14d139e10accfe4240de8c82c04bcc3fadf0dc",
+      "reconstruido": "061da285ff786115aa4458c0f95a1ad1b07d46695d3bf2b3bd1bb17a0558198c"
+    },
+    "continuous-ocean": {
+      "esperado": "072ebd3d90c45c407b3bb7764ddaf3b7e38ecfb5a63ba1afc58db1d4b95350f0",
+      "reconstruido": "4dbbbfe3ce20a82f6f6f2376b37db5f6cc15778f8321ed06a33d6bfa844f87a4"
+    },
+    "annotated-world-links": {
+      "esperado": "7a59de217fe059f65d577462bfe3f8a4ad19191afb77dac9b8d66ce9803d179a",
+      "reconstruido": "aa036ad383ca3a273005d7d01ce5c53706479afdc4cd63cd01c6f09df624d8e5"
+    },
+    "surf-cave-coasts": {
+      "esperado": "15d2a3ea31cad466986913835c12d7de0033231ba3b3bc714e2e9feae24e5d5c",
+      "reconstruido": "855537dfadccf289fc6a0ae4162bf6ff6b5cc1d8318f2a273221e3d2ee3ad26d"
+    },
+    "surf-review": {
+      "esperado": "d239e5ae1838cc4266de3a26075d6a08b40ec7ebbb15d88b00963c7c2c6ecdaf",
+      "reconstruido": "1cb0011dbc8a57ceafe08a9a7c670aa3d550fa931b6c8c6a1fa9388159773eba"
+    },
+    "dewford-competitive-shop": {
+      "esperado": "ba89cda7658f5765df27e63e9d3c9a5245305aabe4ce9c9b74f464d17929cba4",
+      "reconstruido": "1be20e4ad356a1a3bc6a07e4072fb196fceaa2400d569b0842eace3058fd0e30"
+    },
+    "extra-gyms": {
+      "esperado": "56d6a781698dc150cf0c9b8415e2c11ca9136f8eec7e28e72622505b4d5edfd3",
+      "reconstruido": "ec2d03e4756b6641a374cb21ee94169d2bc410f5b4592737ab09ac011e7deb92"
+    }
+  },
+  "testes_hoenn": 1239,
+  "erros_por_marcadores": 10,
+  "casos_com_erro": [
+    "test_census_keeps_conditional_maps_as_candidates_after_the_fix",
+    "test_new_condition_or_different_script_rejects_canonicalization",
+    "test_only_header_is_aligned_to_the_already_active_layout",
+    "test_version7_only_refreshes_saved_background_for_version6",
+    "test_all103_fragments_removed_without_changing_physical_cells_or462_full_boulders",
+    "test_interactive_event_on_a_fragment_is_preserved_by_rejecting_the_batch",
+    "test_scripted_layout_repairs_preserve_the_complete_route131_boulder",
+    "test_source_drift_is_rejected_before_any_repair",
+    "test_unreviewed_fragment_in_scripted_layout_rejects_the_batch",
+    "test_wrong_donor_graphics_cannot_silently_replace_the_whole_small_boulder"
+  ],
+  "controle_main": {
+    "commit": "c45c991d893ad638d2ac4a889e78d93f239f95a4",
+    "testes": 10,
+    "erros_identicos": 10,
+    "mensagem": "Redesign parent differs from the authenticated C8 source"
+  }
+}
