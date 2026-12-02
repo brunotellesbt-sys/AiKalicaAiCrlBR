@@ -1,0 +1,131 @@
+{
+  "edicao": "Gen 1–4 Normal",
+  "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+  "emulador": "mGBA 0.10.5",
+  "verificacao": "Uma nova sessão do emulador abriu cada bateria pelo Continue. A máscara de insígnias vale 1 para a Rocha e 3 para a Rocha e a Cascata juntas.",
+  "retomadas": [
+    {
+      "arquivo": "saves/normal-mt-moon-fossil.sav",
+      "sha256": "585100efb63f356adaec347d55ba515015705e1e21b8722b7cad87917478da31",
+      "mapa": "MtMoon_B2F_Frlg",
+      "xy": [
+        13,
+        8
+      ],
+      "marcador_de_insignias_de_kanto": 1,
+      "Wartortle": {
+        "nivel": 24,
+        "hp": 61,
+        "hp_max": 70
+      },
+      "treinadores_derrotados": {
+        "Rocket 1": true,
+        "Rocket 2": true,
+        "Rocket 3": true,
+        "Rocket 4": true,
+        "Super Nerd Miguel": true
+      },
+      "fossil_recolhido": true,
+      "passos_de_repel_restantes": 264,
+      "dome_fossil_na_bolsa": 1,
+      "dome_fossil_escolhido": true,
+      "helix_fossil_escolhido": false,
+      "misty_derrotada": false,
+      "tm03_de_misty": false
+    },
+    {
+      "arquivo": "saves/normal-antes-de-misty.sav",
+      "sha256": "2457034181fa2a0a93899e36cdb5dadb403981e2847de9e986c355fdc395c47c",
+      "mapa": "CeruleanCity_Gym_Frlg",
+      "xy": [
+        8,
+        7
+      ],
+      "marcador_de_insignias_de_kanto": 1,
+      "Wartortle": {
+        "nivel": 25,
+        "hp": 72,
+        "hp_max": 72
+      },
+      "treinadores_derrotados": {
+        "Rocket 1": true,
+        "Rocket 2": true,
+        "Rocket 3": true,
+        "Rocket 4": true,
+        "Super Nerd Miguel": true
+      },
+      "fossil_recolhido": true,
+      "passos_de_repel_restantes": 102,
+      "dome_fossil_na_bolsa": 1,
+      "dome_fossil_escolhido": true,
+      "helix_fossil_escolhido": false,
+      "misty_derrotada": false,
+      "tm03_de_misty": false
+    },
+    {
+      "arquivo": "saves/normal-insignia-de-misty.sav",
+      "sha256": "73260c10f5d3e016e27d5423ded942511d339c0e132cc5148881cdca67ee2102",
+      "mapa": "CeruleanCity_Gym_Frlg",
+      "xy": [
+        8,
+        7
+      ],
+      "marcador_de_insignias_de_kanto": 3,
+      "Wartortle": {
+        "nivel": 25,
+        "hp": 50,
+        "hp_max": 72
+      },
+      "treinadores_derrotados": {
+        "Rocket 1": true,
+        "Rocket 2": true,
+        "Rocket 3": true,
+        "Rocket 4": true,
+        "Super Nerd Miguel": true
+      },
+      "fossil_recolhido": true,
+      "passos_de_repel_restantes": 68,
+      "dome_fossil_na_bolsa": 1,
+      "dome_fossil_escolhido": true,
+      "helix_fossil_escolhido": false,
+      "misty_derrotada": true,
+      "tm03_de_misty": true
+    }
+  ],
+  "misty": {
+    "primeira_tentativa": {
+      "resultado": "derrota",
+      "ultimo_oponente": [
+        "Psyduck",
+        27
+      ],
+      "estagios_temporarios": {
+        "ataque": 3,
+        "velocidade": 2
+      }
+    },
+    "segunda_tentativa": {
+      "resultado": "vitória",
+      "oponentes": [
+        [
+          "Psyduck",
+          26
+        ],
+        [
+          "Staryu",
+          30
+        ],
+        [
+          "Horsea",
+          25
+        ]
+      ],
+      "estagios_temporarios": {
+        "ataque": 6,
+        "defesa": 6,
+        "velocidade": 6,
+        "defesa_especial": 6
+      }
+    }
+  }
+}
