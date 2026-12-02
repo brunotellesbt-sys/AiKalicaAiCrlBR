@@ -56,7 +56,7 @@ O teste anterior da creche lia um endereço antigo para confirmar a velocidade d
 
 ## Regressões locais
 
-Os 12 testes de Sea Routes passaram. Na suíte Hoenn com as fontes opcionais, 1.230 dos 1.240 testes terminaram sem erro. Os dez erros ocorreram ao autenticar a fonte histórica C8 em quatro testes de mapas vizinhos e seis de pedras. O controle feito sobre a base do PR #130 já reproduzia os mesmos dez erros. O verificador deste lote reconstrói as duas ROMs e confere os hashes e as provas. [Diagnóstico e hashes de C8](../mods/hoenn/phione-egg/ecologia/regressoes-c8.json)
+Os 12 testes de Sea Routes passaram. Num checkout limpo, a suíte Hoenn executou 1.227 testes e terminou com sucesso, com 50 pulados por dependências opcionais. Com as fontes históricas reconstruídas, 1.230 dos 1.240 testes terminaram sem erro. Os dez erros ocorreram ao autenticar a fonte histórica C8 em quatro testes de mapas vizinhos e seis de pedras. O controle feito sobre a base do PR #130 já reproduzia os mesmos dez erros. O verificador deste lote reconstrói as duas ROMs e confere os hashes e as provas. [Diagnóstico e hashes de C8](../mods/hoenn/phione-egg/ecologia/regressoes-c8.json)
 
 ## Entrega para a IA 1
 

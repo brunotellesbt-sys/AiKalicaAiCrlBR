@@ -89,8 +89,12 @@ def inspect(source, library, rom, output, case):
             run.frames(frames, key)
             run.frames(100)
         assert run.ns['location']() == run.ns['map_id'](destination)
-        while not run.unlocked() and run.callback() != 'BattleMainCB2':
+        for _ in range(200):
+            if run.unlocked() or run.callback() == 'BattleMainCB2':
+                break
             run.press()
+        else:
+            raise AssertionError(('No field control after reaching', destination))
         run.picture('acesso')
         if case == 'celadon-pos-erika':
             result = fish_in_celadon(run, source, from_campaign=True)
