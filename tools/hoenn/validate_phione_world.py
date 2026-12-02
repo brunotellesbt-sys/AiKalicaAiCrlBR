@@ -37,6 +37,39 @@ def make_legacy(source, library, rom, battery, output):
         run.lib.stop()
 
 
+def open_dex_area(run, source, national):
+    from validate_atlas_final_source import constants
+    s, lib = run.symbols, run.lib
+    # Preselect the registered entry in the live list, then operate the normal Dex UI.
+    # The viewer can trim leading unseen species; obtain the real index from its list.
+    run.press(8)
+    run.frames(90)
+    actions = [run.read8(s['sCurrentStartMenuActions'] + i) for i in range(run.read8(s['sNumStartMenuActions']))]
+    index = next(i for i, action in enumerate(actions)
+                 if run.read32(s['sStartMenuItems'] + action * 8 + 4) & ~1 == s['StartMenuPokedexCallback'])
+    for _ in range(12):
+        if run.read8(s['sStartMenuCursorPos']) == index:
+            break
+        run.press(128)
+    run.press()
+    run.frames(400)
+    view = run.read32(s['sPokedexView'])
+    assert view
+    nat_count = constants(source, ['NATIONAL_DEX_COUNT'])[0]['NATIONAL_DEX_COUNT']
+    count_address = view + (nat_count + 1) * 4
+    found = [i for i in range(lib.read16(count_address)) if lib.read16(view + i * 4) == national]
+    assert len(found) == 1, ('Missing registered species in list', national, lib.read16(count_address))
+    lib.write16(count_address + 2, found[0])
+    for _ in range(35):
+        if run.read32(s['sWorldDex']):
+            break
+        run.press()
+    run.frames(120)
+    area = run.read32(s['sWorldDex'])
+    assert area
+    return area
+
+
 def verify_world(source, library, rom, hatched, output):
     from validate_atlas_final_source import constants
     run = DaycareRun(source, library, rom, output)
@@ -76,32 +109,7 @@ def verify_world(source, library, rom, hatched, output):
             assert bool(native('JourneySpeciesAllowed', species)) == (int(number) <= 493)
             assert bool(count) == (int(number) <= 493 and int(number) != 489), (number, count)
             counts[number] = count
-        # Preselect the registered entry in the live list, then operate the normal Dex UI.
-        # The viewer can trim leading unseen species; obtain the real index from its list.
-        run.press(8)
-        run.frames(90)
-        actions = [run.read8(s['sCurrentStartMenuActions'] + i) for i in range(run.read8(s['sNumStartMenuActions']))]
-        index = next(i for i, action in enumerate(actions)
-                     if run.read32(s['sStartMenuItems'] + action * 8 + 4) & ~1 == s['StartMenuPokedexCallback'])
-        for _ in range(12):
-            if run.read8(s['sStartMenuCursorPos']) == index:
-                break
-            run.press(128)
-        run.press()
-        run.frames(400)
-        view = run.read32(s['sPokedexView'])
-        assert view
-        nat_count = constants(source, ['NATIONAL_DEX_COUNT'])[0]['NATIONAL_DEX_COUNT']
-        count_address = view + (nat_count + 1) * 4
-        found = [i for i in range(lib.read16(count_address)) if lib.read16(view + i * 4) == 489]
-        assert len(found) == 1, ('Missing registered Phione in list', lib.read16(count_address))
-        lib.write16(count_address + 2, found[0])
-        for _ in range(35):
-            if run.read32(s['sWorldDex']):
-                break
-            run.press()
-        run.frames(120)
-        area = run.read32(s['sWorldDex'])
+        area = open_dex_area(run, source, 489)
         assert area and lib.read16(area + 4) == 489 and run.read8(area + 38) == 0
         run.picture('pokedex-phione')
         run.press(2)

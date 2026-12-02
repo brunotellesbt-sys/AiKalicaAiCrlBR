@@ -1,6 +1,20 @@
 # IA 6 · Diário da Normal em Kanto
 
-**Save atual da Gen 1–4 Normal.** Red venceu Erika em Celadon e tem três insígnias de Kanto. O Continue abre no ginásio, em frente a Erika, com Blastoise no nível 37, 102/118 HP e a TM19 na bolsa. [Continuar após Erika](saves/normal-insignia-de-erika.sav)
+**Save final da Gen 1–4 Normal.** Red tem 24 insígnias e os títulos de Kanto e Hoenn no mesmo save. O Continue abre no quarto de Red em Pallet, com o Blastoise inicial no nível 76. [Baixar o save final](saves/normal-campeao-kanto-e-hoenn.sav)
+
+## De Erika aos dois títulos
+
+Retomei a partida em Celadon. Em Kanto, venci Lt. Surge, Koga, Sabrina, Blaine e o líder de Viridian. Completei também os oito ginásios extras. Com seis insígnias de Hoenn, oito de Kanto e oito extras, o save da Battle Frontier já registrava as quatro vitórias contra Eren, as quatro contra Luffy e o título da qualificatória. [Save após a qualificatória](saves/normal-frontier-qualificatoria.sav)
+
+Em Sootopolis, aceitei a missão do capitão, encontrei Luffy, Manaphy e os náufragos e trouxe a balsa de volta ao porto. Depois de Wishstar, passei pelos selos de Regirock, Regice e Registeel, por Regigigas e por Groudon. Venci Juan. No navio, derrotei os 19 recrutas, incluindo o guarda da prisão, e salvei antes de enfrentar os comandantes. [Save antes do confronto final](saves/normal-navio-19-recrutas.sav)
+
+Eren lutou ao lado de Red contra Mars e Charon. Luffy entrou contra Saturn e Jupiter. Depois, Blastoise venceu Cyrus e Giratina. A etapa final da Galactic ficou em 7 e a bolsa passou a conter um **Adamant Crystal**, um **Lustrous Globe** e um **Griseous Core**. O save anterior ao confronto conserva os 19 recrutas derrotados e zero unidades dos três itens. [Save após Giratina](saves/normal-galactic-concluida.sav)
+
+Norman entregou a 24ª insígnia. Em Kanto, Red venceu Lorelei, Bruno, Agatha, Lance e Blue. Retomei a bateria de campeão de Kanto e venci Sidney, Phoebe, Glacia, Drake e Wallace em Hoenn. O segundo Hall da Fama gravou os dois títulos na mesma bateria. [Save de campeão de Kanto](saves/normal-kanto-hof.sav) · [Save com os dois títulos](saves/normal-campeao-kanto-e-hoenn.sav)
+
+**Atalhos usados.** Mantive o texto em FAST e o mGBA em avanço rápido. Usei teletransporte e cura entre destinos. Acionei diretamente alguns eventos da ROM, inclusive o desafio de Norman. Acrescentei Dragonite e Lapras pelo comando de presente do jogo. Em batalhas, aumentei atributos e recuperei HP dos aliados e, em parte do percurso, reduzi os adversários a 1 HP. Para liberar o resgate, preparei no save a saída de Kyogre, o avanço do Centro Espacial e os estados de Sootopolis e Sky Pillar após Rayquaza. As insígnias, vitórias da Galactic, recompensas e títulos vieram das batalhas e cenas da ROM. O percurso com esses atalhos deixa em aberto a validação da campanha inteira pelos acessos normais.
+
+**Verificação das baterias.** Abri uma cópia de cada save pelo Continue em uma nova sessão do mGBA 0.10.5. O identificador individual do inicial e o de seu treinador original coincidiram do save de Erika até o pós-jogo. Reabri também o save final na candidata Normal com os reparos da prisão e do S.S. Tidal. Posição, equipe, títulos, missões e itens coincidiram com a ROM da campanha. [Resultados e SHA-256](marco-final.json) · [Candidata de pós-jogo](../../mods/hoenn/gen1-4-postgame-repairs/README.md)
 
 ## O esconderijo de Celadon e a terceira insígnia
 

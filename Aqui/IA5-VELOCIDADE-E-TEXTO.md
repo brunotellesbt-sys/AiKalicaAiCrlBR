@@ -2,6 +2,8 @@
 
 A IA desta conversa é a **IA 5**, responsável por ecologia, Pokédex e reprodução de Phione. Em Gen 1–4 Normal e Hard, o fast-forward a 4× executou o mesmo trecho de 600 quadros da Titan Cave em **2,51 s**, contra **10,05 s** a 1×. Isso poupou cerca de **75% do tempo de relógio nessa execução**. Em outro ensaio, o ajuste FAST dentro do jogo fez a mesma fala aparecer inteira em **61 quadros**, contra **229 quadros** em MID.
 
+A medição da creche com seleção de FAST pelo menu e leitura nativa após Continue está no [relatório atual da IA 5](IA5-ACESSO-E-POKEDEX.md#phione-e-velocidade). A medição do ovo registrada abaixo pertence à compilação anterior.
+
 ## Resultados nas duas edições
 
 | Edição | 1× | 4× | Sem limite de velocidade | Fala em MID | Fala em FAST |
