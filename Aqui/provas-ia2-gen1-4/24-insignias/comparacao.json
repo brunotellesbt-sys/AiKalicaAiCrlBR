@@ -1,0 +1,117 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "text_speed": "FAST",
+  "start_badges": [
+    6,
+    8,
+    8
+  ],
+  "final_badges": [
+    8,
+    8,
+    8
+  ],
+  "prepared_flags": [
+    "0x8b",
+    "0x6f",
+    "0x181b"
+  ],
+  "prepared_vars": {
+    "0x409f": 3
+  },
+  "shortened_travel_with_continue_warps": true,
+  "normal_battle_attributes": true,
+  "native_wins": [
+    "Norman",
+    "2 museum grunts",
+    "9 Mauville Rocket trainers",
+    "Shelly",
+    "Matt",
+    "Tate & Liza"
+  ],
+  "native_gets": [
+    "Balance Badge",
+    "Surf HM",
+    "Mind Badge"
+  ],
+  "editions": {
+    "hard": {
+      "rom_sha256": "a4ccf60f3a47faef2b17d1a4b80b72289f4dd3f43e5360d7a01eb8825ef8750b",
+      "source_save_sha256": "03e3897e0c3c8e0dc402bf5f36c8c85d596b680875ea1f5d5bcaf5893c844e21",
+      "batteries": {
+        "23-norman": {
+          "file": "hard-23-norman.sav",
+          "sha256": "85c499ce7bb5806b004a0838835920f751a8e2881b66f229338ffe6afb7a5de1"
+        },
+        "23-pos-matt": {
+          "file": "hard-23-pos-matt.sav",
+          "sha256": "bff3d471eca4c653e956e12148ec2914723b1e791a18d0211c1a286559091499"
+        },
+        "24-insignias": {
+          "file": "hard-24-insignias.sav",
+          "sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3"
+        }
+      },
+      "trace": "hard-controles.json.gz",
+      "tate_post_battle_position": [
+        23,
+        9,
+        14,
+        0
+      ],
+      "galactic_after_continue": 7,
+      "rocket_trainer_ids": [
+        1497,
+        1498,
+        1499,
+        1500,
+        1501,
+        1502,
+        1503,
+        1504,
+        1505
+      ],
+      "space_center_state_after_tate": 3,
+      "traveler_state": "0x368d"
+    },
+    "normal": {
+      "rom_sha256": "32ec3f5fd1ed54f806bf7f249d0747aed4d9cb802023f5df49203c402a2703ef",
+      "source_save_sha256": "0b51aac6a407afad7f14b4c3ecf4bc65731101ace5cdda0b4774198377516d1d",
+      "batteries": {
+        "23-norman": {
+          "file": "normal-23-norman.sav",
+          "sha256": "1fd3c06f22a0a6af603fc30fdf2125b46192c06412dacab119c6102fd9f7f38b"
+        },
+        "23-pos-matt": {
+          "file": "normal-23-pos-matt.sav",
+          "sha256": "e4bb5db36b12a3fe2030f4bfe094aa7f98c39e15e37a53ce154f5d1e7247e971"
+        },
+        "24-insignias": {
+          "file": "normal-24-insignias.sav",
+          "sha256": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6"
+        }
+      },
+      "trace": "normal-controles.json.gz",
+      "tate_post_battle_position": [
+        23,
+        9,
+        14,
+        0
+      ],
+      "galactic_after_continue": 7,
+      "rocket_trainer_ids": [
+        1497,
+        1498,
+        1499,
+        1500,
+        1501,
+        1502,
+        1503,
+        1504,
+        1505
+      ],
+      "space_center_state_after_tate": 3,
+      "traveler_state": "0x368d"
+    }
+  }
+}

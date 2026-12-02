@@ -1,3 +1,7 @@
+## 2/12/2026 — IA 2 completou as 24 insígnias nas duas Gen 1–4
+
+Após “Continue” e o merge do #135, venci Norman e Tate & Liza em Normal e Hard. Entreguei a carta a Steven e as peças a Stern, venci os dois recrutas do museu, os nove Rocket de Mauville, Shelly e Matt. Para abreviar, preparei numa cópia os antecedentes de Mt. Chimney, Magma Hideout, Centro Espacial e Silph. SAVE e Continue registraram 8/8/8 insígnias, Galactic 7 e oito vitórias dos viajantes. Próxima etapa do mesmo lote: Creation Cave. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md#estojo-completo-de-24-insígnias)
+
 ## 2/12/2026 — IA 2 corrigiu a prisão e o S.S. Tidal nas candidatas Gen 1–4
 
 Após “Continue, não fique parando, continue”, confirmei o merge do #134 e corrigi a paleta da prisão e o carregamento das celas em dois BPS de pós-jogo. Repeti o final em ambas, atravessei as três celas e voltei pela Room 6. O Continue de saves antigos e novos preservou a abertura e as recompensas. Restabeleci os atendentes nativos do S.S. Tidal e testei Lilycove, Slateport, o encontro com Scott, o retorno e a ida à Frontier. O mGBA também repetiu a recusa com 17 e a chegada com 18 na rede mundial. A integração no player continua com a IA 1. [Candidatas e provas](../mods/hoenn/gen1-4-postgame-repairs/README.md)
