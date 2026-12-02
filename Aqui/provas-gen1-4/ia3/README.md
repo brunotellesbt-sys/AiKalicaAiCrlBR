@@ -1,6 +1,6 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
-A IA 3 fez a triagem dos 944 mapas marítimos da fila nas ROMs Normal e Hard. A planilha vincula provas em jogo nas duas edições a 142 mapas. No mGBA, percorreu a Rota 130, atravessou as duas divisas da Rota 131, embarcou em Surf e desembarcou nos sete portos de Sevii, e visitou os cinco santuários submersos do Atlas. O piloto de velocidade poupou aproximadamente 75% do tempo de relógio em ambas as dificuldades.
+A IA 3 fez a triagem dos 944 mapas marítimos da fila nas ROMs Normal e Hard. A planilha reúne provas em jogo de 185 mapas nas duas edições. Cada rodada identifica a versão utilizada. No mGBA, percorreu a Rota 130, atravessou as duas divisas da Rota 131, embarcou em Surf e desembarcou nos sete portos de Sevii, e visitou os cinco santuários submersos do Atlas. O piloto de velocidade poupou aproximadamente 75% do tempo de relógio em ambas as dificuldades.
 
 ## Como reproduzir as edições
 
@@ -75,5 +75,11 @@ Os 96 treinadores de Surf conservaram a vitória depois de SAVE e Continue em am
 Em seguida, testamos a colisão contra 34 recifes do Atlas em ambas as edições. Depois de tentar atravessar a pedra, navegamos pela casa de água adjacente e voltamos ao ponto inicial. Os 68 casos passaram. Dos 34 mapas, 25 receberam sua primeira prova em jogo na planilha, elevando o total a 142.
 
 [Coordenadas e capturas dos recifes](recifes/README.md)
+
+## Divisas das 34 entradas do Atlas
+
+Nas candidatas Gen 1–4 com o patch de Phione, percorremos as 34 entradas costeiras em ida e volta. Em cada rota externa, salvamos pelo menu, reabrimos o emulador e retornamos à origem. Das 68 divisas físicas examinadas em cada edição, cinco apresentaram mudança de desenho no mesmo trecho do cenário. Em outras quatro, as cores mudaram entre a ida e a partida reaberta, com o desenho preservado. A planilha ganhou provas de jogo para 43 mapas do lote, chegando a 185 dos 944 no conjunto das rodadas.
+
+[Coordenadas, diagnóstico e capturas das divisas](divisas-atlas/README.md)
 
 A cobertura pendente inclui as outras pedras e colisões, a continuidade de câmera nas demais rotas do Atlas, outros destinos da rede de balsas e os acessos de campanha aos pontos preparados. Os cinco santuários têm coordenadas de ida e retorno para a IA 4 conferir com as câmaras do seu lote. O capítulo de Ho-Oh e o evento Eon seguem em revisão de roteiro. A IA 1 cuida da integração e da publicação das ROMs.
