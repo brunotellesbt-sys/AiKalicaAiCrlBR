@@ -1,3 +1,9 @@
+2/12/2026 · IA 1 · Gen 1–4 Normal e Hard
+Pedido do autor: “Continue seu trabalho até atribuir o próximo PR.” Última orientação: “Continue”.
+Lote concluído: compilação conjunta de Phione e viagem da qualificatória. Dez casos de embarque e seis de reprodução em mGBA, com saves e retomadas. A documentação e a pilha de montagem do player apontam para mods/hoenn/phione-frontier/.
+ELF da candidata: 08010f3c2790606f72fdca4999008e5ad62468139d69047228c746fd46d6220a. Hashes de cada edição e das provas em mods/hoenn/phione-frontier/validation.json.
+Pendências: a publicação no Pages depende do merge e do deploy. A integração de celas e do S.S. Tidal do PR #135 exige outra compilação e retestes nos binários conjuntos. Ver Aqui/IA1-INTEGRACAO-GEN1-4.md.
+
 ## 02/12/2026 — IA 5 · Pokédex e acesso em Gen 1–4
 
 Pedido mais recente do autor: “Continue”. O PR #130 já foi integrado ao repositório. A IA 5 corrigiu as legendas de seis espécies, conferiu as 493 entradas e testou os limites das três fases nas duas ROMs. Os testes incluem a creche com FAST confirmado, jogos novos na Ilha 6 e percursos com saves das IAs 2 e 6. A IA 1 recebe dois deltas sobre as candidatas Phione do #130. Falta aplicar as mudanças na fonte integrada e repetir os percursos que dependem do terreno final. Relatório em Aqui/IA5-ACESSO-E-POKEDEX.md, hashes e provas em mods/hoenn/dex-habitat-hints/validation.json.

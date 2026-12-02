@@ -26,3 +26,17 @@ A execução do Pages desta revisão registrou o artefato `github-pages`, o depl
 ## Dependência entre Frontier e Phione
 
 Em cada edição, os manifestos dos dois conjuntos de patches apontam para o mesmo GBA de entrada da tabela acima. A saída do primeiro patch tem outra identidade e não atende ao contrato de entrada do segundo. Para montar a candidata conjunta, a IA 1 precisa integrar as duas alterações sobre uma base comum e pedir os retestes da viagem e da creche nos mesmos binários. Os relatórios individuais identificam as candidatas de origem. [Manifesto de Phione](../mods/hoenn/phione-egg/validation.json) · [Manifesto da Frontier no commit examinado](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/8914e8bc4bfb0b79bd95e682ac523881d2a412bd/mods/hoenn/frontier-qualifier-access/builds.json)
+
+## Candidata conjunta de Phione e Frontier
+
+A compilação usou a base `a96f2e85d2f417cecab7928e4314b8041f69e952`, após os merges dos PRs #133 a #136. Antes de aplicar a alteração no porto, a compilação independente reproduziu as duas ROMs de Phione e o ELF do PR #130. A regra de embarque do PR #134 foi integrada no script do porto sobre essa fonte. As duas edições foram recompiladas e testadas em mGBA. O PR #137 acrescentou em paralelo as dicas de habitats da Pokédex sobre a candidata de Phione. Essa alteração tem patches próprios para um próximo lote. O player desta integração monta os arquivos de Play e Download a partir da camada da arena. [Hashes, validação e reprodução](../mods/hoenn/phione-frontier/README.md)
+
+Os testes cobrem as duas ordens dos pais na creche, a eclosão, os saves antigos, a localização na Pokédex e cinco situações do porto por edição. O PR #135 entregou correções adicionais para as celas e o S.S. Tidal em outra candidata. O próximo lote de integração deve portar esses ajustes e repetir a prisão e a primeira travessia local. O teste do serviço regular deste lote começou com Scott já encontrado. [Entrega de pós-jogo](../mods/hoenn/gen1-4-postgame-repairs/README.md)
+
+## Atlas das rotas jogáveis
+
+![Atlas completo após os cortes abaixo de Mossdeep e entre Kanto e Sevii](../mods/hoenn/atlas-route-pruning/mapa-HJK.png)
+
+H era a ligação horizontal abaixo de Mossdeep. J era a vertical à esquerda, até a bifurcação superior. K era o caminho inferior entre Kanto e Sevii. O caminho superior e a saída para o sul continuam navegáveis. [Antes e depois no menu do jogo](../mods/hoenn/atlas-route-pruning/mapa-menu-antes-depois.png) · [Mapa em tamanho original no player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/atlas-atual.png)
+
+A integração compara os 13 blocos de terreno desses cortes e os quatro conjuntos de dados gráficos do Atlas com os bytes aprovados no PR #118. A IA 3 testou 34 entradas do Atlas por edição e registrou cinco divisas com mudanças de desenho durante a travessia. As coordenadas e os recortes de antes e depois estão no relatório de campo. [Resultados da IA 3](provas-gen1-4/ia3/divisas-atlas/README.md)
