@@ -237,3 +237,15 @@ Para cada linha abaixo, curei a equipe, salvei em um mapa vizinho e carreguei c�
 Na primeira tentativa contra o quarto Luffy, insistir em Surf deixou Poliwag com todos os PS nas duas edições. Na nova partida, usei Take Down contra Poliwag, Lotad e Piplup, Rock Smash contra Snorlax e Surf contra Solrock e Togetic. No quarto Eren, Marshtomp estava no nível 35 e as cinco reservas estavam nos níveis 4 a 10. A diferença de 37 PS no fim dessa luta é de uma execução por edição. Os dois saves finais registram os quatro Eren e os quatro Luffy com a máscara de visitas `0x368d`.
 
 [Antes do terceiro Luffy](provas-ia2-gen1-4/quatro-encontros/Navio-antes-Luffy3.sav) · [Antes do terceiro Eren](provas-ia2-gen1-4/quatro-encontros/Rota18-antes-Eren3.sav) · [Antes do quarto Luffy](provas-ia2-gen1-4/quatro-encontros/WaterPath-antes-Luffy4.sav) · [Antes do quarto Eren](provas-ia2-gen1-4/quatro-encontros/BerryMaster-antes-Eren4.sav) · [Após o quarto Eren na Hard](provas-ia2-gen1-4/quatro-encontros/Rota123-Eren4-hard.sav) · [Após o quarto Eren na Normal](provas-ia2-gen1-4/quatro-encontros/Rota123-Eren4-normal.sav)
+
+### Acesso à qualificatória da Battle Frontier com 20 insígnias
+
+Reabri os dois saves pós-Eren do PR #127. Cada um tinha 6 insígnias de Hoenn, 8 de Kanto, 6 extras e as oito vitórias dos viajantes (`0x368D`). Usei um teletransporte de Continue em cada cópia para chegar aos prédios. As opções dos portos e a abordagem do guarda foram acionadas por controles. O teste usou os builds Gen 1–4 do player, na camada `pwt-arena-positions`. [Saves originais](provas-ia2-gen1-4/quatro-encontros/SHA256SUMS) · [Saves de entrada e capturas](provas-ia2-gen1-4/frontier-campanha/SHA256SUMS)
+
+| Acesso testado | Normal e Hard |
+| --- | --- |
+| Ever Grande, guarda da Liga de Hoenn | Mesmo com 20 insígnias, exige vitória na Frontier Qualifier e manda encontrar os rivais fora da recepção. [Normal](provas-ia2-gen1-4/frontier-campanha/normal-liga-requisito.png) · [Hard](provas-ia2-gen1-4/frontier-campanha/hard-liga-procura.png) |
+| Dewford e Slateport, portos mundiais | **Hoenn → Battle Frontier** devolve o jogador ao menu. A fala direciona ao S.S. Tidal local e exige título de campeão de Hoenn e S.S. Ticket. [Dewford](provas-ia2-gen1-4/frontier-campanha/hard-dewford-primeira.png) · [Slateport](provas-ia2-gen1-4/frontier-campanha/normal-slateport-requisitos.png) |
+| Lilycove, serviço local | O marinheiro diz que o serviço da balsa ainda não está disponível. [Normal](provas-ia2-gen1-4/frontier-campanha/normal-lilycove-tidal.png) · [Hard](provas-ia2-gen1-4/frontier-campanha/hard-lilycove-tidal.png) |
+
+Os acessos testados formam um ciclo. A competição que libera a primeira entrada na Liga acontece na Frontier, mas a primeira viagem documentada depende da vitória nessa Liga. A qualificatória da campanha tem regras e premiação próprias. O PWT usa o mesmo estádio, com inscrição separada no Battle Dome. [Registro do bloqueio](../errors/2026-12-02-frontier-qualifier-acesso.txt)
