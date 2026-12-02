@@ -127,8 +127,11 @@ def celadon(run):
                 especie=walk_to_encounter(run, 60, 4, 230, (283,)))
 
 
-def fish_in_celadon(run, source):
-    run.ns['warp']('CeladonCity_Frlg', 25, 19)
+def fish_in_celadon(run, source, *, from_campaign=False):
+    if not from_campaign:
+        run.ns['warp']('CeladonCity_Frlg', 25, 19)
+    else:
+        assert run.ns['location']() == run.ns['map_id']('CeladonCity_Frlg') and run.position() == (25, 24)
     items = (source / 'include/constants/items.h').read_text()
     rod = int(re.search(r'^\s*ITEM_OLD_ROD\s*=\s*(\d+)', items, re.M)[1])
     offset = '__builtin_offsetof(struct SaveBlock1,registeredItem)'
@@ -136,8 +139,9 @@ def fish_in_celadon(run, source):
     assert run.ns['native']('AddBagItem', rod, 1)
     run.lib.write16(run.ns['save']() + values[offset], rod)
     run.cold(run.save('margem.sav'))
-    run.go(25, 20)
-    run.frames(4, 128)
+    if not from_campaign:
+        run.go(25, 20)
+    run.frames(4, 64 if from_campaign else 128)
     run.frames(30)
     assert not run.read8(run.symbols['gPlayerAvatar']) & 8
     run.picture('margem')
@@ -175,7 +179,7 @@ def fish_in_celadon(run, source):
     assert wild and wild[0] == 283
     run.picture('encontro')
     return dict(mapa='CeladonCity_Frlg', especie=wild[0], item='OLD_ROD', pescarias=cast,
-                posicao_margem=[25, 20], surf=False)
+                posicao_margem=[25, 24] if from_campaign else [25, 20], surf=False)
 
 
 def validate(source, library, rom, battery, output, case='seafloor'):

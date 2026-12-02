@@ -2,7 +2,7 @@
 
 As seis IAs podem começar juntas. Cada uma recebe a mesma revisão de partida, um ambiente próprio e uma entrega identificável. A integração das mudanças de jogo e a publicação das duas edições têm uma única responsável, a IA 1. Nesta conversa, a responsável é a **IA 5**, com as frentes de obtenção de Phione, ecologia e Pokédex. Os roteiros estão em [revisão pelo autor](roteiros-gen1-4/README.md).
 
-A IA 5 entregou em sua branch dois patches de Phione, quatro eclosões verificadas e o cruzamento das 493 espécies com os habitats. O relatório registra três encontros reproduzidos nos saves de campanha das IAs 2 e 6, os seis casos que exigiam investigação além do terreno padrão e a pendência dos testes históricos de mapas antes da integração. [Entrega e provas da IA 5](IA5-PHIONE-E-ECOLOGIA.md)
+O PR #130 integrou ao repositório a obtenção de Phione. A entrega seguinte da IA 5 corrige seis entradas AREA e cruza as 493 espécies com as fases de insígnias. As duas edições têm provas de acesso na campanha, incluindo um novo jogo em Sevii e o lago de Celadon depois de Erika. A IA 1 integra as alterações na fonte comum e testa os hashes finais junto das mudanças de mapa. [Relatório, patches e provas](IA5-ACESSO-E-POKEDEX.md)
 
 A base examinada foi `88334274cf5000518f2810e9e354386d29af96ae` (PR #124). Se a equipe iniciar em um commit posterior, a IA 1 registra o novo SHA para todas e confere as diferenças antes de reaproveitar este inventário. Cada IA registra também os hashes das ROMs efetivamente testadas. Gen 1–9 Normal e Hard pertencem a outro projeto. A edição TESTE fica fora desta entrega.
 

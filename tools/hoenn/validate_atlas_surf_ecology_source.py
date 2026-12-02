@@ -305,13 +305,13 @@ u32 ecology_trigger(u32 packed,u32 underwater,u32 behavior) {
             raise ValueError('Event-only encounter exclusion guard missing')
         self.event_dex = {int(x.strip()) for x in event[1].split(',')}
 
-    def members(self, root, cap, water):
-        """All effective phase outputs, including native stage fallback."""
+    def members(self, root, cap, water, initial_stages=(0, 1, 2)):
+        """Effective outputs for the requested stages, including native fallback."""
         family = self.stages.get(root)
         if family is None:
             return []
         out = set()
-        for initial in range(3):
+        for initial in initial_stages:
             phase = initial
             for _ in range(3):
                 eligible = {species for species in family['stages'][phase]

@@ -1,5 +1,7 @@
 # IA 5 · Phione, ecologia e Pokédex nas duas edições Gen 1–4
 
+Este documento registra o PR #130. Para as ROMs seguintes, consulte as [legendas corrigidas, percursos de campanha, prova atual de FAST e patches para a IA 1](IA5-ACESSO-E-POKEDEX.md).
+
 Na candidata Normal e na Hard, **Phione nasce do ovo de Manaphy com Ditto**, em qualquer ordem na creche. A Pokédex mostra “Ovo de Manaphy com Ditto”. Manaphy conserva seu encontro na Sea Crown Cave e sua participação no resgate de Sootopolis. A IA 1 recebe dois patches para integrar. O menu de abertura e a escolha de região continuam sob responsabilidade da IA 1. [Patches, hashes e provas](../mods/hoenn/phione-egg/)
 
 ## O que aconteceu na creche da Rota 117

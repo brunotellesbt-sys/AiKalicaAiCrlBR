@@ -1,3 +1,7 @@
+## 02/12/2026 — IA 5 · Pokédex e acesso em Gen 1–4
+
+Pedido mais recente do autor: “Continue”. O PR #130 já foi integrado ao repositório. A IA 5 corrigiu as legendas de seis espécies, conferiu as 493 entradas e testou os limites das três fases nas duas ROMs. Os testes incluem a creche com FAST confirmado, jogos novos na Ilha 6 e percursos com saves das IAs 2 e 6. A IA 1 recebe dois deltas sobre as candidatas Phione do #130. Falta aplicar as mudanças na fonte integrada e repetir os percursos que dependem do terreno final. Relatório em Aqui/IA5-ACESSO-E-POKEDEX.md, hashes e provas em mods/hoenn/dex-habitat-hints/validation.json.
+
 2/12/2026 — IA 2 CORRIGIU PRISÃO GALACTIC E S.S. TIDAL NAS CANDIDATAS GEN 1–4
 
 Pedido mais recente: “Continue, não fique parando, continue”. O PR #134 foi integrado à main. Dois BPS novos corrigem a paleta 15 fora da faixa de cenário, aplicam o estado das celas após a inicialização da grade e restauram os atendentes do S.S. Tidal. Repeti o final, as três celas, a saída e reentrada, SAVE e Continue, inclusive com as baterias antigas. Em ambas as edições, mostrei o bilhete, joguei a travessia Lilycove–Slateport com Scott, retornei a Lilycove e fiz Slateport–Frontier–Lilycove. Conferi os controles sem campeão ou sem bilhete e a qualificatória em 17 e 18. Patches, saves, hashes e 36 leituras de estado em mods/hoenn/gen1-4-postgame-repairs. Pendência: IA 1 integrar e publicar as duas candidatas.

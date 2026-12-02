@@ -108,12 +108,16 @@ def species_pixels(ns, renderer, actor, map_id):
                 opaque_pixels=opaque,visible_pixels=visible,expected_scanout_pixels=samples)
 
 
-def run(source,library,output,limit=None,offset=0):
+def run(source,library,output,limit=None,offset=0,*,species=None):
     source,library,output=map(lambda p:Path(p).resolve(),(source,library,output))
     output.mkdir(parents=True,exist_ok=True)
     artifacts={n:sha(source/n) for n in ('pokeemerald.gba','pokeemerald.elf','.journey-atlas-surf-layout')}
     metadata=json.loads((source/'.journey-atlas-surf-layout').read_text())
     records=metadata['legendary_individual_chambers']['rooms']
+    if species is not None:
+        records=[r for r in records if r['national_dex'] in species]
+        if {r['national_dex'] for r in records} != set(species):
+            raise ValueError('Unknown chamber species')
     records=records[offset:offset+limit if limit else None]
     names={r[k] for r in records for k in ('parent','room')}
     ns=bootstrap(source,library,output,names)
@@ -289,5 +293,6 @@ if __name__=='__main__':
         parser.add_argument('--'+name,type=Path,required=True)
     parser.add_argument('--limit',type=int)
     parser.add_argument('--offset',type=int,default=0)
+    parser.add_argument('--species',type=int,nargs='+',help='National Pokédex numbers of the chambers to visit')
     a=parser.parse_args()
-    run(a.source,a.library,a.output,a.limit,a.offset)
+    run(a.source,a.library,a.output,a.limit,a.offset,species=a.species)
