@@ -175,7 +175,8 @@
         10,
         93,
         67
-      ]
+      ],
+      "texto_fast_apos_continue": "normal-texto-fast.png"
     },
     "hard": {
       "rom_sha256": "a4ccf60f3a47faef2b17d1a4b80b72289f4dd3f43e5360d7a01eb8825ef8750b",
@@ -352,7 +353,8 @@
         10,
         93,
         67
-      ]
+      ],
+      "texto_fast_apos_continue": "hard-texto-fast.png"
     }
   },
   "execucao": "mGBA sem limitador de velocidade, com o texto FAST da campanha.",
