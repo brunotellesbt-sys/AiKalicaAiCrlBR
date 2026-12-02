@@ -1,12 +1,33 @@
 # IA 6 · Diário da Normal em Kanto
 
-**Save atual da Gen 1–4 Normal.** Red está no ginásio de Cerulean com as insígnias da Rocha e da Cascata, a TM03 de Misty e um Dome Fossil. Wartortle está no nível 25, com 50/72 HP. [Continuar após Misty](saves/normal-insignia-de-misty.sav)
+**Save atual da Gen 1–4 Normal.** Red venceu Erika em Celadon e tem três insígnias de Kanto. O Continue abre no ginásio, em frente a Erika, com Blastoise no nível 37, 102/118 HP e a TM19 na bolsa. [Continuar após Erika](saves/normal-insignia-de-erika.sav)
+
+## O esconderijo de Celadon e a terceira insígnia
+
+De Cerulean, Red seguiu pela Rota 5, atravessou Saffron e chegou a Celadon pela Rota 7. No Game Corner, venceu o guarda e acionou o interruptor atrás do cartaz. No esconderijo, desceu pelas escadas e pelas esteiras até a Lift Key, voltou pelo elevador ao quarto subsolo e venceu os dois guardas da sala de Giovanni. O chefe usou Onix (34), Kangaskhan (33) e Rhyhorn (31). Depois da vitória, a partida registrou a derrota da equipe em Celadon. [Save após Giovanni](saves/normal-celadon-giovanni.sav)
+
+O ginásio de Erika aceitou o desafio com duas insígnias. A primeira tentativa terminou com uma derrota para Victreebel. Na vitória, Wartortle enfrentou Tangela (35), Vileplume (40), Victreebel (39) e Jumpluff (34). Erika entregou a Insígnia do Arco-Íris e a TM19. Após o combate, o inicial evoluiu para Blastoise. [Save com três insígnias](saves/normal-insignia-de-erika.sav) · [Resultados do Continue e hashes](marco-rocket.json)
+
+Além dos bônus temporários de combate descritos abaixo, usei recuperação de HP por cheat em Celadon. Na segunda tentativa contra Erika, fixei o Ataque de Wartortle em 250 durante a luta, antes dos modificadores de estágio. A partida pode seguir para a quarta insígnia de Kanto. O próximo ginásio escolhido para este diário é o de Lt. Surge em Vermilion.
+
+## Da Ponte Nugget à recuperação da TM28
+
+Ao sair de Cerulean pelo norte, Red venceu o rival e recebeu o Fame Checker. Na Rota 24, atravessou a ponte e venceu o recrutador Rocket na segunda tentativa. Na Rota 25, Red conversou com Bill, acionou o separador pelo computador e recebeu o S.S. Ticket. Ao voltar a Cerulean, conseguiu entrar na casa assaltada e sair pela abertura nos fundos. O recruta usou Machop (30) e Drowzee (32). Após a vitória, ele entregou a TM28 e saiu.
+
+| Bateria da Normal | Estado observado no Continue |
+| --- | --- |
+| [Na casa de Bill](saves/normal-rota25-bill.sav) | Recrutador da ponte derrotado, S.S. Ticket e duas Nuggets na bolsa. A TM28 ainda estava com o recruta de Cerulean. |
+| [Atrás da casa assaltada](saves/normal-cerulean-tm28.sav) | Os dois recrutas derrotados, a cena da Rota 24 concluída e uma TM28 na bolsa. As duas insígnias e o Dome Fossil foram preservados. |
+
+**A ponte premiou a derrota e a vitória.** O recrutador entregou uma Nugget antes da primeira luta, na qual Ekans derrotou Wartortle. Ao voltar do Centro Pokémon, Red recebeu outra antes da vitória. A bateria de Misty tinha zero Nuggets. As duas baterias posteriores têm duas unidades. A sequência do diálogo explica a repetição da recompensa numa revanche. [Comparação das baterias](marco-rocket.json)
+
+Usei o avanço rápido e bônus temporários de até seis estágios de Ataque, Defesa, Velocidade e Defesa Especial para acelerar os combates. A bolsa e os marcadores da missão avançaram pelos diálogos e batalhas do jogo.
 
 ## Do fóssil à segunda insígnia
 
 Partindo do save do recruta Rocket 3, Red percorreu as outras galerias de Mt. Moon e derrotou os recrutas 2, 4 e 1. Super Nerd Miguel usou Grimer (21), Voltorb (26) e Koffing (20). Depois da vitória, escolhi o **Dome Fossil**. Red saiu pelo lado leste da Rota 4, chegou a Cerulean e recuperou a equipe no Centro Pokémon antes do ginásio.
 
-Na primeira tentativa contra Misty, Psyduck nível 27 derrotou Wartortle. Na segunda, Wartortle venceu Psyduck (26), Staryu (30) e Horsea (25). Misty entregou a **Insígnia da Cascata** e a **TM03 (Water Pulse)**. No próximo trecho de Kanto, Red precisa recuperar a TM28 em Cerulean, enfrentar o recrutador da Rota 24 e concluir o esconderijo Rocket de Celadon antes de avançar nos ginásios. [Ordem das missões](../../docs/historia-e-missoes.md#kanto)
+Na primeira tentativa contra Misty, Psyduck nível 27 derrotou Wartortle. Na segunda, Wartortle venceu Psyduck (26), Staryu (30) e Horsea (25). Misty entregou a **Insígnia da Cascata** e a **TM03 (Water Pulse)**. A sequência de Kanto após Misty exige a missão de Cerulean e da Rota 24 e a conclusão do esconderijo Rocket de Celadon. [Ordem das missões](../../docs/historia-e-missoes.md#kanto)
 
 | Bateria da Normal | Resultado confirmado no Continue de uma nova sessão do mGBA |
 | --- | --- |

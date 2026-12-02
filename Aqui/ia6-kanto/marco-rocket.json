@@ -1,0 +1,236 @@
+{
+  "edicao": "Gen 1–4 Normal",
+  "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+  "metodo": "Continue da bateria em nova sessão do mGBA 0.10.5.",
+  "retomadas": [
+    {
+      "arquivo": "normal-insignia-de-misty.sav",
+      "sha256": "73260c10f5d3e016e27d5423ded942511d339c0e132cc5148881cdca67ee2102",
+      "mapa": "CeruleanCity_Gym_Frlg",
+      "xy": [
+        8,
+        7
+      ],
+      "insignias_kanto": 2,
+      "inicial": {
+        "nome": "Wartortle",
+        "nivel": 25,
+        "hp": 50,
+        "hp_max": 72
+      },
+      "mochila": {
+        "Dome Fossil": 1,
+        "Nugget": 0,
+        "Fame Checker": 0,
+        "S.S. Ticket": 0,
+        "TM03": 1,
+        "TM19": 0,
+        "TM28": 0,
+        "Lift Key": 0,
+        "Silph Scope": 1
+      },
+      "rocket_cerulean_derrotado": false,
+      "recrutador_rota24_derrotado": false,
+      "tm28_recebida_do_rocket": false,
+      "ss_ticket_recebido": false,
+      "cena_rota24": 0,
+      "cena_rocket_cerulean": 0,
+      "interruptor_game_corner": false,
+      "elevador_liberado": false,
+      "rockets_derrotados_em_celadon": false,
+      "erika_derrotada": false,
+      "tm19_de_erika": false
+    },
+    {
+      "arquivo": "normal-rota25-bill.sav",
+      "sha256": "a7ef77be9f4b6750f0980eb18842f8c4e0837226fb2faa761e48b4c1fac6a12d",
+      "mapa": "Route25_SeaCottage_Frlg",
+      "xy": [
+        7,
+        7
+      ],
+      "insignias_kanto": 2,
+      "inicial": {
+        "nome": "Wartortle",
+        "nivel": 30,
+        "hp": 82,
+        "hp_max": 85
+      },
+      "mochila": {
+        "Dome Fossil": 1,
+        "Nugget": 2,
+        "Fame Checker": 1,
+        "S.S. Ticket": 1,
+        "TM03": 1,
+        "TM19": 0,
+        "TM28": 0,
+        "Lift Key": 0,
+        "Silph Scope": 1
+      },
+      "rocket_cerulean_derrotado": false,
+      "recrutador_rota24_derrotado": true,
+      "tm28_recebida_do_rocket": false,
+      "ss_ticket_recebido": true,
+      "cena_rota24": 1,
+      "cena_rocket_cerulean": 0,
+      "interruptor_game_corner": false,
+      "elevador_liberado": false,
+      "rockets_derrotados_em_celadon": false,
+      "erika_derrotada": false,
+      "tm19_de_erika": false
+    },
+    {
+      "arquivo": "normal-cerulean-tm28.sav",
+      "sha256": "cc19ec6d28d1599b6d6c2764f269e92c900623fa64940d9597c57fc54515b633",
+      "mapa": "CeruleanCity_Frlg",
+      "xy": [
+        33,
+        7
+      ],
+      "insignias_kanto": 2,
+      "inicial": {
+        "nome": "Wartortle",
+        "nivel": 31,
+        "hp": 77,
+        "hp_max": 87
+      },
+      "mochila": {
+        "Dome Fossil": 1,
+        "Nugget": 2,
+        "Fame Checker": 1,
+        "S.S. Ticket": 1,
+        "TM03": 1,
+        "TM19": 0,
+        "TM28": 1,
+        "Lift Key": 0,
+        "Silph Scope": 1
+      },
+      "rocket_cerulean_derrotado": true,
+      "recrutador_rota24_derrotado": true,
+      "tm28_recebida_do_rocket": true,
+      "ss_ticket_recebido": true,
+      "cena_rota24": 1,
+      "cena_rocket_cerulean": 1,
+      "interruptor_game_corner": false,
+      "elevador_liberado": false,
+      "rockets_derrotados_em_celadon": false,
+      "erika_derrotada": false,
+      "tm19_de_erika": false
+    },
+    {
+      "arquivo": "normal-celadon-giovanni.sav",
+      "sha256": "cdc6f32a0b2c294adafcf9d26b25bdb5a6b810b93fa3c5b85cc7bf4fd7371c42",
+      "mapa": "RocketHideout_B4F_Frlg",
+      "xy": [
+        19,
+        5
+      ],
+      "insignias_kanto": 2,
+      "inicial": {
+        "nome": "Wartortle",
+        "nivel": 33,
+        "hp": 68,
+        "hp_max": 93
+      },
+      "mochila": {
+        "Dome Fossil": 1,
+        "Nugget": 2,
+        "Fame Checker": 1,
+        "S.S. Ticket": 1,
+        "TM03": 1,
+        "TM19": 0,
+        "TM28": 1,
+        "Lift Key": 1,
+        "Silph Scope": 1
+      },
+      "rocket_cerulean_derrotado": true,
+      "recrutador_rota24_derrotado": true,
+      "tm28_recebida_do_rocket": true,
+      "ss_ticket_recebido": true,
+      "cena_rota24": 1,
+      "cena_rocket_cerulean": 1,
+      "interruptor_game_corner": true,
+      "elevador_liberado": true,
+      "rockets_derrotados_em_celadon": true,
+      "erika_derrotada": false,
+      "tm19_de_erika": false
+    },
+    {
+      "arquivo": "normal-insignia-de-erika.sav",
+      "sha256": "20f41dca2d1461569b538f6c07a39909e6d17906aaee96082ca38b9e9d2aac7d",
+      "mapa": "CeladonCity_Gym_Frlg",
+      "xy": [
+        6,
+        5
+      ],
+      "insignias_kanto": 3,
+      "inicial": {
+        "nome": "Blastoise",
+        "nivel": 37,
+        "hp": 102,
+        "hp_max": 118
+      },
+      "mochila": {
+        "Dome Fossil": 1,
+        "Nugget": 2,
+        "Fame Checker": 1,
+        "S.S. Ticket": 1,
+        "TM03": 1,
+        "TM19": 1,
+        "TM28": 1,
+        "Lift Key": 1,
+        "Silph Scope": 1
+      },
+      "rocket_cerulean_derrotado": true,
+      "recrutador_rota24_derrotado": true,
+      "tm28_recebida_do_rocket": true,
+      "ss_ticket_recebido": true,
+      "cena_rota24": 1,
+      "cena_rocket_cerulean": 1,
+      "interruptor_game_corner": true,
+      "elevador_liberado": true,
+      "rockets_derrotados_em_celadon": true,
+      "erika_derrotada": true,
+      "tm19_de_erika": true
+    }
+  ],
+  "batalhas": {
+    "Giovanni_B4F": [
+      [
+        "Onix",
+        34
+      ],
+      [
+        "Kangaskhan",
+        33
+      ],
+      [
+        "Rhyhorn",
+        31
+      ]
+    ],
+    "Erika_tentativa_vitoriosa": [
+      [
+        "Tangela",
+        35
+      ],
+      [
+        "Vileplume",
+        40
+      ],
+      [
+        "Victreebel",
+        39
+      ],
+      [
+        "Jumpluff",
+        34
+      ]
+    ]
+  },
+  "ajudas_no_trecho": {
+    "combates": "Bônus temporários de até +6 estágios em Ataque, Defesa, Velocidade e Defesa Especial.",
+    "recuperacao_de_hp": "Cura por cheat durante combates em Celadon, inclusive contra Giovanni e na primeira tentativa contra Erika.",
+    "erika_segunda_tentativa": "Ataque em batalha fixado em 250 antes dos estágios; a mudança valeu apenas para esse combate."
+  }
+}
