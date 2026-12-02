@@ -1,6 +1,17 @@
 # IA 6 · Diário da Normal em Kanto
 
-**Save final da Gen 1–4 Normal.** Red tem 24 insígnias e os títulos de Kanto e Hoenn no mesmo save. O Continue abre no quarto de Red em Pallet, com o Blastoise inicial no nível 76. [Baixar o save final](saves/normal-campeao-kanto-e-hoenn.sav)
+**Save atual da Gen 1–4 Normal.** Red está na Creation Cave com as 24 insígnias e os títulos de Kanto e Hoenn. Blastoise continua no nível 76. Dialga ocupa a sexta vaga da equipe. Palkia, Giratina e Arceus estão na primeira caixa do PC. [Baixar o save com os quatro lendários](saves/normal-creation-arceus.sav)
+
+## Creation Cave após as duas Ligas
+
+Abri o save de Pallet na edição integrada da Normal publicada na branch principal do projeto, camada `phione-frontier`. Mantive o texto em FAST e usei o avanço rápido do mGBA. Usei um teletransporte de Pallet para o salão de entrada da Creation Cave e acrescentei quatro Master Balls à bolsa. Dentro da caverna, percorri as câmaras pelos controles, usei Surf com Blastoise e capturei cada lendário no seu encontro. [Save de partida em Pallet](saves/normal-campeao-kanto-e-hoenn.sav) · [Manifesto da ROM](../../mods/hoenn/phione-frontier/README.md)
+
+| Bateria | O que o Continue retomou |
+| --- | --- |
+| [Antes de Arceus](saves/normal-creation-antes-de-arceus.sav) | Red no salão, depois de capturar Dialga, Palkia e Giratina. Restava uma Master Ball. Retomei desta bateria para entrar na câmara de Arceus. |
+| [Depois de Arceus](saves/normal-creation-arceus.sav) | Red no salão com as quatro capturas e zero Master Balls. O PC guardou Palkia, Giratina e Arceus nas posições 1, 2 e 3 da caixa 1. |
+
+Após reabrir o último save, voltei à posição de Arceus. Red pôde ocupar o espaço do lendário, e apertar A ali deixou o jogador livre para caminhar. Esse save permite testar a condição de captura anterior prevista no roteiro de Porygon. [Resultados das retomadas e hashes](marco-creation-cave.json) · [Roteiro de Porygon e Arceus](../roteiros-gen1-4/arceus.md)
 
 ## De Erika aos dois títulos
 
