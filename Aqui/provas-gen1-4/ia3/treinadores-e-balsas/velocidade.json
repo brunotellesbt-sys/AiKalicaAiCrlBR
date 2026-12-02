@@ -1,0 +1,78 @@
+{
+  "sem_outros_emuladores": [
+    {
+      "edicao": "Normal",
+      "id": 1807,
+      "multiplicador": 1,
+      "quadros": 2224,
+      "segundos": 37.2358,
+      "marcador_de_vitoria": 4192,
+      "bateria_inicial_sha256": "bcd6f768f76ecd91f280621c6fff393c79b25c41bbb362a8ec49c4c51778afb7"
+    },
+    {
+      "edicao": "Normal",
+      "id": 1807,
+      "multiplicador": 4,
+      "quadros": 2224,
+      "segundos": 9.309,
+      "marcador_de_vitoria": 4192,
+      "bateria_inicial_sha256": "bcd6f768f76ecd91f280621c6fff393c79b25c41bbb362a8ec49c4c51778afb7"
+    },
+    {
+      "edicao": "Hard",
+      "id": 1807,
+      "multiplicador": 4,
+      "quadros": 2224,
+      "segundos": 9.3102,
+      "marcador_de_vitoria": 4192,
+      "bateria_inicial_sha256": "799fe508cce6da1b2238c5e04b6466d95b6fe1179ffbf43a2dea47b42df83514"
+    },
+    {
+      "edicao": "Hard",
+      "id": 1807,
+      "multiplicador": 1,
+      "quadros": 2224,
+      "segundos": 37.2365,
+      "marcador_de_vitoria": 4192,
+      "bateria_inicial_sha256": "799fe508cce6da1b2238c5e04b6466d95b6fe1179ffbf43a2dea47b42df83514"
+    }
+  ],
+  "com_dois_emuladores_adicionais": [
+    {
+      "edicao": "Normal",
+      "id": 1807,
+      "multiplicador": 1,
+      "quadros": 2224,
+      "segundos": 37.2603,
+      "marcador_de_vitoria": 4192,
+      "bateria_inicial_sha256": "bcd6f768f76ecd91f280621c6fff393c79b25c41bbb362a8ec49c4c51778afb7"
+    },
+    {
+      "edicao": "Normal",
+      "id": 1807,
+      "multiplicador": 4,
+      "quadros": 2224,
+      "segundos": 13.1498,
+      "marcador_de_vitoria": 4192,
+      "bateria_inicial_sha256": "bcd6f768f76ecd91f280621c6fff393c79b25c41bbb362a8ec49c4c51778afb7"
+    },
+    {
+      "edicao": "Hard",
+      "id": 1807,
+      "multiplicador": 4,
+      "quadros": 2224,
+      "segundos": 13.1112,
+      "marcador_de_vitoria": 4192,
+      "bateria_inicial_sha256": "799fe508cce6da1b2238c5e04b6466d95b6fe1179ffbf43a2dea47b42df83514"
+    },
+    {
+      "edicao": "Hard",
+      "id": 1807,
+      "multiplicador": 1,
+      "quadros": 2224,
+      "segundos": 37.2748,
+      "marcador_de_vitoria": 4192,
+      "bateria_inicial_sha256": "799fe508cce6da1b2238c5e04b6466d95b6fe1179ffbf43a2dea47b42df83514"
+    }
+  ]
+}

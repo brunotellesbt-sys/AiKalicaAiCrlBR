@@ -1,0 +1,76 @@
+[
+  {
+    "edicao": "Normal",
+    "treinador": 1846,
+    "partida_anterior_sha256": "3ef09826abcff54d57e1ace3d04ed7d27f0e62cdc9d724273b1da0eaf37c5b8b",
+    "partida_preparada_sha256": "b5bb9bf701e90837597b990824fa582bd2eff58c238467e6b0859bd96fe55dbd",
+    "bateria_apos_SAVE_sha256": "88e8d5b9881021500bad4eba7e78109295b09351c77a8d9a5ed355e21403c05f",
+    "contador_anterior": 2,
+    "contador_apos_SAVE": 3,
+    "flags_apos_continue": [
+      4192,
+      4231
+    ],
+    "posicao": [
+      "JourneyAtlasSea326",
+      10,
+      5
+    ]
+  },
+  {
+    "edicao": "Normal",
+    "treinador": 1902,
+    "partida_anterior_sha256": "88e8d5b9881021500bad4eba7e78109295b09351c77a8d9a5ed355e21403c05f",
+    "partida_preparada_sha256": "a616711c8614f5db38cb518ad2d263ba16578beffd8668062eea539d3da4645e",
+    "bateria_apos_SAVE_sha256": "d39a90fdb1bded94a4a611cac981729c483fcb41f96a45a72e6321908725e72f",
+    "contador_anterior": 3,
+    "contador_apos_SAVE": 4,
+    "flags_apos_continue": [
+      4192,
+      4231,
+      4287
+    ],
+    "posicao": [
+      "JourneyAtlasSea178",
+      5,
+      3
+    ]
+  },
+  {
+    "edicao": "Hard",
+    "treinador": 1846,
+    "partida_anterior_sha256": "ce7a4a4eea29fe84f3bd25541eacfb046344e4102f49a5cb55397a496eb9c062",
+    "partida_preparada_sha256": "dd60819f00d75cbdda6825c27e6f18ef7419c9f45c8b7c6ca479eaa0826a3c7e",
+    "bateria_apos_SAVE_sha256": "a6320cd71a83843524be7dfc5227da9b1b8c437410dc649b593d75c1de24ef23",
+    "contador_anterior": 2,
+    "contador_apos_SAVE": 3,
+    "flags_apos_continue": [
+      4192,
+      4231
+    ],
+    "posicao": [
+      "JourneyAtlasSea326",
+      10,
+      5
+    ]
+  },
+  {
+    "edicao": "Hard",
+    "treinador": 1902,
+    "partida_anterior_sha256": "a6320cd71a83843524be7dfc5227da9b1b8c437410dc649b593d75c1de24ef23",
+    "partida_preparada_sha256": "6df4018f8be6dd6f820c33d3b9536f927f23b72b45b7c9985d86f602e537cf35",
+    "bateria_apos_SAVE_sha256": "88bc42516ee96bead67a938b25052bcf5ad2926937ae365a13ccf63b92f562b4",
+    "contador_anterior": 3,
+    "contador_apos_SAVE": 4,
+    "flags_apos_continue": [
+      4192,
+      4231,
+      4287
+    ],
+    "posicao": [
+      "JourneyAtlasSea178",
+      5,
+      3
+    ]
+  }
+]

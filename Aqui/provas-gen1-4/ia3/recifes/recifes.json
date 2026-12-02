@@ -1,0 +1,3946 @@
+[
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast00",
+    "mapa": "JourneyAtlasSea507",
+    "origem": [
+      30,
+      1
+    ],
+    "recife": [
+      30,
+      0
+    ],
+    "agua_livre": [
+      29,
+      1
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "f370e7fe55fd22c6e86003ef9a8fb2a2e354ac2c200edf87e50c28d380087584",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          30,
+          1
+        ],
+        "pixels_sha256": "d9b95cb2db73135e3e1670512b065e85eebe52e80e97ee738cae502660e1c6f4"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          30,
+          1
+        ],
+        "pixels_sha256": "6b79590dd221bc72c8993e50fe1d32f62a6ed6c01e84791fdc056feb03f920be"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          29,
+          1
+        ],
+        "pixels_sha256": "41df339bd1b78544267a22950b4a989b90315497d51b796e76d5c9d75407607a"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          30,
+          1
+        ],
+        "pixels_sha256": "9622bba0a043340f96c03f8ba49b5bd53a785d9992cb4ab16c784ad37787b6ba"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast00",
+    "mapa": "JourneyAtlasSea507",
+    "origem": [
+      30,
+      1
+    ],
+    "recife": [
+      30,
+      0
+    ],
+    "agua_livre": [
+      29,
+      1
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "dbdd4526b3372c13675f92a26d72e3b5aba611d236075757a845e7bf8dd21d57",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          30,
+          1
+        ],
+        "pixels_sha256": "d9b95cb2db73135e3e1670512b065e85eebe52e80e97ee738cae502660e1c6f4"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          30,
+          1
+        ],
+        "pixels_sha256": "6b79590dd221bc72c8993e50fe1d32f62a6ed6c01e84791fdc056feb03f920be"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          29,
+          1
+        ],
+        "pixels_sha256": "41df339bd1b78544267a22950b4a989b90315497d51b796e76d5c9d75407607a"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          30,
+          1
+        ],
+        "pixels_sha256": "9622bba0a043340f96c03f8ba49b5bd53a785d9992cb4ab16c784ad37787b6ba"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast01",
+    "mapa": "JourneyAtlasSea512",
+    "origem": [
+      0,
+      4
+    ],
+    "recife": [
+      0,
+      5
+    ],
+    "agua_livre": [
+      1,
+      4
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "24fd54f7e5a37102e3e02a1b497e20888c39b506d286da9ab2d3907ce63deb8d",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          4
+        ],
+        "pixels_sha256": "d9dea13fd2f3188b1352638696fd195818d37f997344018583eb69850130586a"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          4
+        ],
+        "pixels_sha256": "47f52f973f12f453b385128ab26173f63a82e88cffd143013fbafc67b255d919"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          4
+        ],
+        "pixels_sha256": "e6203849d063a487192582d1fe298a3032210a24f7d73c2d0551601c01976d12"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          4
+        ],
+        "pixels_sha256": "ede55a90a92cde139dde8fe2cf38a846059028e5f0e4f52b7552c1f2591df7ed"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast01",
+    "mapa": "JourneyAtlasSea512",
+    "origem": [
+      0,
+      4
+    ],
+    "recife": [
+      0,
+      5
+    ],
+    "agua_livre": [
+      1,
+      4
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "fc913a545376ed644e316c0496e1bb6ce975e946c54e1a46f998216335d43151",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          4
+        ],
+        "pixels_sha256": "d9dea13fd2f3188b1352638696fd195818d37f997344018583eb69850130586a"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          4
+        ],
+        "pixels_sha256": "47f52f973f12f453b385128ab26173f63a82e88cffd143013fbafc67b255d919"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          4
+        ],
+        "pixels_sha256": "e6203849d063a487192582d1fe298a3032210a24f7d73c2d0551601c01976d12"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          4
+        ],
+        "pixels_sha256": "ede55a90a92cde139dde8fe2cf38a846059028e5f0e4f52b7552c1f2591df7ed"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast02",
+    "mapa": "JourneyAtlasSea160",
+    "origem": [
+      0,
+      1
+    ],
+    "recife": [
+      0,
+      0
+    ],
+    "agua_livre": [
+      1,
+      1
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "d91faf043a9ecae4dd9276f9491b4bfae5fd8284a8eacd5ef85a9e16101ad754",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "da7325e2d488227afd54cc91c6ab6c415e1e1121819fcfc41e5337b62c97c224"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "621e73f6b63221a10ef3a532d1df3c030ebda7f8840914cf4f163f9fbaedc3b0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          1
+        ],
+        "pixels_sha256": "4bf8c229981b88d2dcbc66b0d0f63076e42bc2db8367badadfabedc73612533b"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "09246153b137639384c2ce8ce406c8b78c1585bdf82843b83eb329555f5e3b3e"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast02",
+    "mapa": "JourneyAtlasSea160",
+    "origem": [
+      0,
+      1
+    ],
+    "recife": [
+      0,
+      0
+    ],
+    "agua_livre": [
+      1,
+      1
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "2b56641ecd3f0f02f1650e987d6d1f2f0bd7b0dbf3e44526211ba9ddf50392f9",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "da7325e2d488227afd54cc91c6ab6c415e1e1121819fcfc41e5337b62c97c224"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "621e73f6b63221a10ef3a532d1df3c030ebda7f8840914cf4f163f9fbaedc3b0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          1
+        ],
+        "pixels_sha256": "4bf8c229981b88d2dcbc66b0d0f63076e42bc2db8367badadfabedc73612533b"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "09246153b137639384c2ce8ce406c8b78c1585bdf82843b83eb329555f5e3b3e"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast03",
+    "mapa": "JourneyAtlasSea461",
+    "origem": [
+      6,
+      0
+    ],
+    "recife": [
+      7,
+      0
+    ],
+    "agua_livre": [
+      5,
+      0
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "c5e6dfb0ac194fbde189b3d2e55e4196376b9a2aadffd41237caeb1e17e7f9ba",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "1fd8d78efd612eecc3570c78a2d77900bc8046c6a27f9093a1eab66448d807a2"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "edb9b8d48983485d805ad7fd6740664da74356842ea591a276ca30c9b7ffa583"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          0
+        ],
+        "pixels_sha256": "60a541ddba95b07e7f5137c898abc23a898f2d5cb9181615e291cdd331fb32dc"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "888bed24c1987311e1d3600218a3a83f93339f2ffe6a643c5d3edaedb225f191"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast03",
+    "mapa": "JourneyAtlasSea461",
+    "origem": [
+      6,
+      0
+    ],
+    "recife": [
+      7,
+      0
+    ],
+    "agua_livre": [
+      5,
+      0
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "fe7695b4619e7918eb2928274284b8435b483be8b597f1ee387cecf7ab05ad94",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "1fd8d78efd612eecc3570c78a2d77900bc8046c6a27f9093a1eab66448d807a2"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "edb9b8d48983485d805ad7fd6740664da74356842ea591a276ca30c9b7ffa583"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          0
+        ],
+        "pixels_sha256": "60a541ddba95b07e7f5137c898abc23a898f2d5cb9181615e291cdd331fb32dc"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "888bed24c1987311e1d3600218a3a83f93339f2ffe6a643c5d3edaedb225f191"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast04",
+    "mapa": "JourneyAtlasSea405",
+    "origem": [
+      0,
+      1
+    ],
+    "recife": [
+      0,
+      0
+    ],
+    "agua_livre": [
+      1,
+      1
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "9cba00f359e69eec1d8437b5b1a21f276c16149558f905e56e5984b0ba309575",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "aca6b13ad856c49d7cbf9eb8fc67a2b1a38f54b3f2cfac9dcbd3f3994200e020"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "8925a1373fd485d1c65f1c991d0ae4e9432176a1ad5a6e1f909a275413cf8cc1"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          1
+        ],
+        "pixels_sha256": "44450159b784feb75638ebe4edaeddc7689ec56bca53052ce17c0a83a0d3557e"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "cc8b0a22415daad3ae2cc339429f3e81dcce60b3908f21b2a4339ca175a5aa09"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast04",
+    "mapa": "JourneyAtlasSea405",
+    "origem": [
+      0,
+      1
+    ],
+    "recife": [
+      0,
+      0
+    ],
+    "agua_livre": [
+      1,
+      1
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "a8a4dbbe5fac30ee5494456a8575ef8b18b9b3d159b9e53085f663e0ed651e03",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "aca6b13ad856c49d7cbf9eb8fc67a2b1a38f54b3f2cfac9dcbd3f3994200e020"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "8925a1373fd485d1c65f1c991d0ae4e9432176a1ad5a6e1f909a275413cf8cc1"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          1
+        ],
+        "pixels_sha256": "44450159b784feb75638ebe4edaeddc7689ec56bca53052ce17c0a83a0d3557e"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "cc8b0a22415daad3ae2cc339429f3e81dcce60b3908f21b2a4339ca175a5aa09"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast05",
+    "mapa": "JourneyAtlasSea285",
+    "origem": [
+      18,
+      1
+    ],
+    "recife": [
+      18,
+      0
+    ],
+    "agua_livre": [
+      17,
+      1
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "62ee583be4c5f856afcf95ad74993e8d3c6355b6613664771805f2f5200e3d7d",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          18,
+          1
+        ],
+        "pixels_sha256": "b297c155e03643f76e4eecb8584c7041f12c0caaca9184bd5f166548264e33be"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          18,
+          1
+        ],
+        "pixels_sha256": "5efc9d4e2ddc81195f983d98eef772783fd1b28efe640d12896ef27429a31dc4"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          17,
+          1
+        ],
+        "pixels_sha256": "7e5053e00925b3368b63342da99c0ddbf3afd417279ee8fcace9b7dab7993c8e"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          18,
+          1
+        ],
+        "pixels_sha256": "4900f7827bc668860c02376bc229fa705c3f7657960e432d3db9ecf80dcc0a52"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast05",
+    "mapa": "JourneyAtlasSea285",
+    "origem": [
+      18,
+      1
+    ],
+    "recife": [
+      18,
+      0
+    ],
+    "agua_livre": [
+      17,
+      1
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "1b251b21713fe079993978a279a5e07d14cd3f81fbdf9f0b062dfc5ca3d7b118",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          18,
+          1
+        ],
+        "pixels_sha256": "b297c155e03643f76e4eecb8584c7041f12c0caaca9184bd5f166548264e33be"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          18,
+          1
+        ],
+        "pixels_sha256": "5efc9d4e2ddc81195f983d98eef772783fd1b28efe640d12896ef27429a31dc4"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          17,
+          1
+        ],
+        "pixels_sha256": "7e5053e00925b3368b63342da99c0ddbf3afd417279ee8fcace9b7dab7993c8e"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          18,
+          1
+        ],
+        "pixels_sha256": "4900f7827bc668860c02376bc229fa705c3f7657960e432d3db9ecf80dcc0a52"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast06",
+    "mapa": "JourneyAtlasSea214",
+    "origem": [
+      22,
+      6
+    ],
+    "recife": [
+      22,
+      7
+    ],
+    "agua_livre": [
+      21,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "13341f7b61ee519b6e6f31b5f8e73063d441e04b8490741f1fc0e501a0941237",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "53e2c79cb0907e14dac35d23e1fd136ca764b442bb6f3aefaff8de57dad8f7f1"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "8443585004d3ec80bd3641215d4f04263b5a253a4bb21f1515c7493a0a1a96f5"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          21,
+          6
+        ],
+        "pixels_sha256": "538b3729a9dcebacb8d8053e342cd6b69244a923dfa9cb70f66dccc914c97843"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "2951e171f3ff66b1564fafa986efd17d169bcd7e953aecde88bd8d3e17a7a72f"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast06",
+    "mapa": "JourneyAtlasSea214",
+    "origem": [
+      22,
+      6
+    ],
+    "recife": [
+      22,
+      7
+    ],
+    "agua_livre": [
+      21,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "db8082e27ca6e30f7c389d4604db3d6ea86bde28e15be6604abe09ca033e2216",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "53e2c79cb0907e14dac35d23e1fd136ca764b442bb6f3aefaff8de57dad8f7f1"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "8443585004d3ec80bd3641215d4f04263b5a253a4bb21f1515c7493a0a1a96f5"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          21,
+          6
+        ],
+        "pixels_sha256": "538b3729a9dcebacb8d8053e342cd6b69244a923dfa9cb70f66dccc914c97843"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "2951e171f3ff66b1564fafa986efd17d169bcd7e953aecde88bd8d3e17a7a72f"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast07",
+    "mapa": "JourneyAtlasSea000",
+    "origem": [
+      6,
+      5
+    ],
+    "recife": [
+      7,
+      5
+    ],
+    "agua_livre": [
+      5,
+      5
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "463475b0132207822e6dfba67234a7e6d6a2903b83bb8a149913c2f737b8847a",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          5
+        ],
+        "pixels_sha256": "06744ed54714d88c81b0f11bbd3b3b7cee7645485bee0a015a2725ce238ed00c"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          5
+        ],
+        "pixels_sha256": "58d501efc9d8b16776e866249b01b32327d3a8dacd4226dafe06959731073dd6"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          5
+        ],
+        "pixels_sha256": "f5add89e5f9f00400a314b9b1e10c0147c29d702d39626dcc71b7188820a1284"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          5
+        ],
+        "pixels_sha256": "5f5b1fe68351d757fc7c4157602e286b750075a82ab82cff0b1e798d3ac0f7a0"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast07",
+    "mapa": "JourneyAtlasSea000",
+    "origem": [
+      6,
+      5
+    ],
+    "recife": [
+      7,
+      5
+    ],
+    "agua_livre": [
+      5,
+      5
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "343d2d890e4685ec72b920b44b097595904a7bb2665858b5ab9c2e70cccb6b84",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          5
+        ],
+        "pixels_sha256": "06744ed54714d88c81b0f11bbd3b3b7cee7645485bee0a015a2725ce238ed00c"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          5
+        ],
+        "pixels_sha256": "58d501efc9d8b16776e866249b01b32327d3a8dacd4226dafe06959731073dd6"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          5
+        ],
+        "pixels_sha256": "f5add89e5f9f00400a314b9b1e10c0147c29d702d39626dcc71b7188820a1284"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          5
+        ],
+        "pixels_sha256": "5f5b1fe68351d757fc7c4157602e286b750075a82ab82cff0b1e798d3ac0f7a0"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast08",
+    "mapa": "JourneyAtlasScene002",
+    "origem": [
+      8,
+      0
+    ],
+    "recife": [
+      9,
+      0
+    ],
+    "agua_livre": [
+      7,
+      0
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "f61a66aba84548286f471e5f8918163de198977b3624076b8848ee87fffcd47b",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          8,
+          0
+        ],
+        "pixels_sha256": "b018a5078d68fb33829ab4e61f2702304751b2d5b32fb3799c3504511fb1e4c2"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          8,
+          0
+        ],
+        "pixels_sha256": "970782f2af58f04a33af40d72e7f7d98c3a72d6c7d9feb661d4c86f321ae74ac"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          7,
+          0
+        ],
+        "pixels_sha256": "3a960ba9dde5e2a5fb0784cd5dc5eab3b6b03416a10a50e632c5dbad4a608a9b"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          8,
+          0
+        ],
+        "pixels_sha256": "e96ab47983a5cf8c24459cdefa5d62efa8214733de5782d1bb36eea04c2be123"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast08",
+    "mapa": "JourneyAtlasScene002",
+    "origem": [
+      8,
+      0
+    ],
+    "recife": [
+      9,
+      0
+    ],
+    "agua_livre": [
+      7,
+      0
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "99c3e2d07aa76b4e53e3abae6d70d0a8b3c18cc1c1198d9eaaebfc318e891e24",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          8,
+          0
+        ],
+        "pixels_sha256": "b018a5078d68fb33829ab4e61f2702304751b2d5b32fb3799c3504511fb1e4c2"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          8,
+          0
+        ],
+        "pixels_sha256": "970782f2af58f04a33af40d72e7f7d98c3a72d6c7d9feb661d4c86f321ae74ac"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          7,
+          0
+        ],
+        "pixels_sha256": "3a960ba9dde5e2a5fb0784cd5dc5eab3b6b03416a10a50e632c5dbad4a608a9b"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          8,
+          0
+        ],
+        "pixels_sha256": "e96ab47983a5cf8c24459cdefa5d62efa8214733de5782d1bb36eea04c2be123"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast09",
+    "mapa": "JourneyAtlasSea308",
+    "origem": [
+      5,
+      7
+    ],
+    "recife": [
+      6,
+      7
+    ],
+    "agua_livre": [
+      4,
+      7
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "8d81b7eae03f29f121d974f62570878e89e5ba8e14b87248e84ede3e3812a1e1",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          5,
+          7
+        ],
+        "pixels_sha256": "e11e92d966d02f0de1b484843f6b6b2c9950fc5c19eefe9f5276dad89f8a56fb"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          5,
+          7
+        ],
+        "pixels_sha256": "584da5565d70b7a82f7d79b52931f215a9b2202ba15b266b6811416d72c2b0af"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          4,
+          7
+        ],
+        "pixels_sha256": "a947006d093cd28dcb8f8d336c03d6e879b468f5bbf9f9718a91e78228ad4bd5"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          5,
+          7
+        ],
+        "pixels_sha256": "063b61c149f7efc214ed7efe04e37ef32c717043997984c46f0b1c6507c7687d"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast09",
+    "mapa": "JourneyAtlasSea308",
+    "origem": [
+      5,
+      7
+    ],
+    "recife": [
+      6,
+      7
+    ],
+    "agua_livre": [
+      4,
+      7
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "309b68aee71d6ca3c1bec3ac2927e83a1e4aa6239273dbba665346fabfd80d0c",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          5,
+          7
+        ],
+        "pixels_sha256": "e11e92d966d02f0de1b484843f6b6b2c9950fc5c19eefe9f5276dad89f8a56fb"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          5,
+          7
+        ],
+        "pixels_sha256": "584da5565d70b7a82f7d79b52931f215a9b2202ba15b266b6811416d72c2b0af"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          4,
+          7
+        ],
+        "pixels_sha256": "a947006d093cd28dcb8f8d336c03d6e879b468f5bbf9f9718a91e78228ad4bd5"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          5,
+          7
+        ],
+        "pixels_sha256": "063b61c149f7efc214ed7efe04e37ef32c717043997984c46f0b1c6507c7687d"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast10",
+    "mapa": "JourneyAtlasSea320",
+    "origem": [
+      5,
+      3
+    ],
+    "recife": [
+      6,
+      3
+    ],
+    "agua_livre": [
+      4,
+      3
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "7cf9e46c89848dde5f32c9a275013741487888affa307c13f31be10fb8ea5d32",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          5,
+          3
+        ],
+        "pixels_sha256": "e11e92d966d02f0de1b484843f6b6b2c9950fc5c19eefe9f5276dad89f8a56fb"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          5,
+          3
+        ],
+        "pixels_sha256": "584da5565d70b7a82f7d79b52931f215a9b2202ba15b266b6811416d72c2b0af"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          4,
+          3
+        ],
+        "pixels_sha256": "a947006d093cd28dcb8f8d336c03d6e879b468f5bbf9f9718a91e78228ad4bd5"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          5,
+          3
+        ],
+        "pixels_sha256": "063b61c149f7efc214ed7efe04e37ef32c717043997984c46f0b1c6507c7687d"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast10",
+    "mapa": "JourneyAtlasSea320",
+    "origem": [
+      5,
+      3
+    ],
+    "recife": [
+      6,
+      3
+    ],
+    "agua_livre": [
+      4,
+      3
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "bcf431c3c99110f78fc4c10cbddcdf7d48cc2e15f400f313170457d45c5795e9",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          5,
+          3
+        ],
+        "pixels_sha256": "e11e92d966d02f0de1b484843f6b6b2c9950fc5c19eefe9f5276dad89f8a56fb"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          5,
+          3
+        ],
+        "pixels_sha256": "584da5565d70b7a82f7d79b52931f215a9b2202ba15b266b6811416d72c2b0af"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          4,
+          3
+        ],
+        "pixels_sha256": "a947006d093cd28dcb8f8d336c03d6e879b468f5bbf9f9718a91e78228ad4bd5"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          5,
+          3
+        ],
+        "pixels_sha256": "063b61c149f7efc214ed7efe04e37ef32c717043997984c46f0b1c6507c7687d"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast11",
+    "mapa": "JourneyAtlasSea226",
+    "origem": [
+      1,
+      3
+    ],
+    "recife": [
+      0,
+      3
+    ],
+    "agua_livre": [
+      2,
+      3
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "e4689c45b7f492f5b0cbd538089fd0c209eab46dcf32e8b889bbf0f5ce7c968e",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          1,
+          3
+        ],
+        "pixels_sha256": "5b6e2514f8cecd23f440d1a419b6d1a38d259b9e811bd92260dcdd54684269fd"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          1,
+          3
+        ],
+        "pixels_sha256": "07cfa0b61e0d2db96129ef2fad9ccee3d7d0743c0598cccd2a3ad77873234ec4"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          2,
+          3
+        ],
+        "pixels_sha256": "cf25dc44ad6b74f0a818aea32ca90795f11cb52731353ad0279673d0cb690133"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          1,
+          3
+        ],
+        "pixels_sha256": "a6ab97db3f81436cfb276797c889d2d8c4dd93ffc9873fa75ce664f4ce5dbc51"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast11",
+    "mapa": "JourneyAtlasSea226",
+    "origem": [
+      1,
+      3
+    ],
+    "recife": [
+      0,
+      3
+    ],
+    "agua_livre": [
+      2,
+      3
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "92ae8198a4c88d41613938fc069aff7b57a1a02b6f99131b5c77a5e68e8d144c",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          1,
+          3
+        ],
+        "pixels_sha256": "5b6e2514f8cecd23f440d1a419b6d1a38d259b9e811bd92260dcdd54684269fd"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          1,
+          3
+        ],
+        "pixels_sha256": "07cfa0b61e0d2db96129ef2fad9ccee3d7d0743c0598cccd2a3ad77873234ec4"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          2,
+          3
+        ],
+        "pixels_sha256": "cf25dc44ad6b74f0a818aea32ca90795f11cb52731353ad0279673d0cb690133"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          1,
+          3
+        ],
+        "pixels_sha256": "a6ab97db3f81436cfb276797c889d2d8c4dd93ffc9873fa75ce664f4ce5dbc51"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast12",
+    "mapa": "JourneyAtlasSea012",
+    "origem": [
+      22,
+      6
+    ],
+    "recife": [
+      22,
+      7
+    ],
+    "agua_livre": [
+      21,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "0c4edaa71470076eaa63739155875d47beaa675572359838e3359d8158a1e9e4",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "53e2c79cb0907e14dac35d23e1fd136ca764b442bb6f3aefaff8de57dad8f7f1"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "8443585004d3ec80bd3641215d4f04263b5a253a4bb21f1515c7493a0a1a96f5"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          21,
+          6
+        ],
+        "pixels_sha256": "538b3729a9dcebacb8d8053e342cd6b69244a923dfa9cb70f66dccc914c97843"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "2951e171f3ff66b1564fafa986efd17d169bcd7e953aecde88bd8d3e17a7a72f"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast12",
+    "mapa": "JourneyAtlasSea012",
+    "origem": [
+      22,
+      6
+    ],
+    "recife": [
+      22,
+      7
+    ],
+    "agua_livre": [
+      21,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "7d85c189c30fff79bf783092a991f48419946cc40e219be862e9e2b18ab7dc97",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "53e2c79cb0907e14dac35d23e1fd136ca764b442bb6f3aefaff8de57dad8f7f1"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "8443585004d3ec80bd3641215d4f04263b5a253a4bb21f1515c7493a0a1a96f5"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          21,
+          6
+        ],
+        "pixels_sha256": "538b3729a9dcebacb8d8053e342cd6b69244a923dfa9cb70f66dccc914c97843"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          22,
+          6
+        ],
+        "pixels_sha256": "2951e171f3ff66b1564fafa986efd17d169bcd7e953aecde88bd8d3e17a7a72f"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast13",
+    "mapa": "JourneyAtlasSea048",
+    "origem": [
+      6,
+      0
+    ],
+    "recife": [
+      7,
+      0
+    ],
+    "agua_livre": [
+      5,
+      0
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "fe29ecc8b33109a9e0224dd23eb107cae7bc5d76869b25b9065a37ab1d8ef7b2",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "1fd8d78efd612eecc3570c78a2d77900bc8046c6a27f9093a1eab66448d807a2"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "edb9b8d48983485d805ad7fd6740664da74356842ea591a276ca30c9b7ffa583"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          0
+        ],
+        "pixels_sha256": "60a541ddba95b07e7f5137c898abc23a898f2d5cb9181615e291cdd331fb32dc"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "888bed24c1987311e1d3600218a3a83f93339f2ffe6a643c5d3edaedb225f191"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast13",
+    "mapa": "JourneyAtlasSea048",
+    "origem": [
+      6,
+      0
+    ],
+    "recife": [
+      7,
+      0
+    ],
+    "agua_livre": [
+      5,
+      0
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "66d647d7d0b4a92fe4663f5c528c406f8472ed9f2c91ebdbe1ab680a40f56f6a",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "1fd8d78efd612eecc3570c78a2d77900bc8046c6a27f9093a1eab66448d807a2"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "edb9b8d48983485d805ad7fd6740664da74356842ea591a276ca30c9b7ffa583"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          0
+        ],
+        "pixels_sha256": "60a541ddba95b07e7f5137c898abc23a898f2d5cb9181615e291cdd331fb32dc"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "888bed24c1987311e1d3600218a3a83f93339f2ffe6a643c5d3edaedb225f191"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast14",
+    "mapa": "JourneyAtlasSea477",
+    "origem": [
+      22,
+      1
+    ],
+    "recife": [
+      22,
+      0
+    ],
+    "agua_livre": [
+      21,
+      1
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "96d6f1d3f77c6ef536aaea5c177ea9ffd2d20882cab3f8a2443ffd39de46e793",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          22,
+          1
+        ],
+        "pixels_sha256": "7b410158de014a6720d0dbc3fb5468e38d93bb3a47bae48f5ae87c62e212e132"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          22,
+          1
+        ],
+        "pixels_sha256": "b0823b6d75c5b49e56dabb646fe414c35357a33955802101141064f2d07b2c69"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          21,
+          1
+        ],
+        "pixels_sha256": "ac667f28b2963ec2445f83d2080ce32a8794bab2041c5df6827bb32ac5d59519"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          22,
+          1
+        ],
+        "pixels_sha256": "81408c86905942b4b33d7628b65926c61b93113dc20dc7949376b5003a446953"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast14",
+    "mapa": "JourneyAtlasSea477",
+    "origem": [
+      22,
+      1
+    ],
+    "recife": [
+      22,
+      0
+    ],
+    "agua_livre": [
+      21,
+      1
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "e52303617954f205af4c45b850cd52dac244b9c7e5af35513ad109970b4b41b2",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          22,
+          1
+        ],
+        "pixels_sha256": "7b410158de014a6720d0dbc3fb5468e38d93bb3a47bae48f5ae87c62e212e132"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          22,
+          1
+        ],
+        "pixels_sha256": "b0823b6d75c5b49e56dabb646fe414c35357a33955802101141064f2d07b2c69"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          21,
+          1
+        ],
+        "pixels_sha256": "ac667f28b2963ec2445f83d2080ce32a8794bab2041c5df6827bb32ac5d59519"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          22,
+          1
+        ],
+        "pixels_sha256": "81408c86905942b4b33d7628b65926c61b93113dc20dc7949376b5003a446953"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast15",
+    "mapa": "JourneyAtlasSea271",
+    "origem": [
+      0,
+      5
+    ],
+    "recife": [
+      0,
+      6
+    ],
+    "agua_livre": [
+      0,
+      4
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "a656b29eaae38a292d723525c0a9975f17e67a5c929c6fe7714f412b19d35346",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          5
+        ],
+        "pixels_sha256": "3d7d0479aa518d728787233133f7fe0be9aee2130aa14a78c747bfa9270133d4"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          5
+        ],
+        "pixels_sha256": "d33bdf4bda484301be041ae275bd16db186d649e415d578182f739f010e09a8f"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          0,
+          4
+        ],
+        "pixels_sha256": "9ee38739852a70df245326a88e5746ca23dfd6647723bdc9a51dbf5d26f22464"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          5
+        ],
+        "pixels_sha256": "97f16e66667e436e6d318ea7ce6346b3266e611a79f738c50178894f210fe194"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast15",
+    "mapa": "JourneyAtlasSea271",
+    "origem": [
+      0,
+      5
+    ],
+    "recife": [
+      0,
+      6
+    ],
+    "agua_livre": [
+      0,
+      4
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "35013abc5e4edd3b4b8925229488e67792bf94f378a7600e642d6f69fe434044",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          5
+        ],
+        "pixels_sha256": "3d7d0479aa518d728787233133f7fe0be9aee2130aa14a78c747bfa9270133d4"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          5
+        ],
+        "pixels_sha256": "d33bdf4bda484301be041ae275bd16db186d649e415d578182f739f010e09a8f"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          0,
+          4
+        ],
+        "pixels_sha256": "9ee38739852a70df245326a88e5746ca23dfd6647723bdc9a51dbf5d26f22464"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          5
+        ],
+        "pixels_sha256": "97f16e66667e436e6d318ea7ce6346b3266e611a79f738c50178894f210fe194"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast16",
+    "mapa": "JourneyAtlasSea260",
+    "origem": [
+      1,
+      14
+    ],
+    "recife": [
+      0,
+      14
+    ],
+    "agua_livre": [
+      2,
+      14
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "5b0f02556cc0308d8ebf020c0020d2e5d30b8002ca92d07e6bc4d47cfc420f35",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          1,
+          14
+        ],
+        "pixels_sha256": "ce8c8a56f82ddd0072aa9e9fffae91f69c571795b82867cb948042c16616a2f6"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          1,
+          14
+        ],
+        "pixels_sha256": "4fff239faff6baa8d08ab055b6e4698a60ab8b7acb8494df27321bc8d05ebc66"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          2,
+          14
+        ],
+        "pixels_sha256": "2286f86399ca75504d4296e667de04d5190b546c22ffa5fa2662b6d155560852"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          1,
+          14
+        ],
+        "pixels_sha256": "027df587f54229bb8f6ea65cbc0ba3d7d56a9882f8d8236cdf4130ab2fe3f022"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast16",
+    "mapa": "JourneyAtlasSea260",
+    "origem": [
+      1,
+      14
+    ],
+    "recife": [
+      0,
+      14
+    ],
+    "agua_livre": [
+      2,
+      14
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "aad10c0422fde0f2ccca957c6d4837e955219c2adb1a34f010306bd236b6e669",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          1,
+          14
+        ],
+        "pixels_sha256": "ce8c8a56f82ddd0072aa9e9fffae91f69c571795b82867cb948042c16616a2f6"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          1,
+          14
+        ],
+        "pixels_sha256": "4fff239faff6baa8d08ab055b6e4698a60ab8b7acb8494df27321bc8d05ebc66"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          2,
+          14
+        ],
+        "pixels_sha256": "2286f86399ca75504d4296e667de04d5190b546c22ffa5fa2662b6d155560852"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          1,
+          14
+        ],
+        "pixels_sha256": "027df587f54229bb8f6ea65cbc0ba3d7d56a9882f8d8236cdf4130ab2fe3f022"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast17",
+    "mapa": "JourneyAtlasSea278",
+    "origem": [
+      0,
+      1
+    ],
+    "recife": [
+      0,
+      0
+    ],
+    "agua_livre": [
+      1,
+      1
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "66e14e1983a0e41372a944c7896bd5ed44e12fa7d091d0c834638dd9978994ed",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "41d7d6f8eaab9ce336e7371ccf3b6df1121fd2818dac3775b03235dc236f5990"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "cbecc1599bfc1565ceded684463a4c48729fd3521d595ee87b62bd82eda2b140"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          1
+        ],
+        "pixels_sha256": "070056aaf1f22784d1619461ef45003b0b8e2a97dce07fc79b1cf991f576bbd3"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "ecdfb7b5a98b9fa169e5448b1e72bcd68b013f3e807ad7e05875f92a2668ef31"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast17",
+    "mapa": "JourneyAtlasSea278",
+    "origem": [
+      0,
+      1
+    ],
+    "recife": [
+      0,
+      0
+    ],
+    "agua_livre": [
+      1,
+      1
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "965331dec3228c6439a0cdd46f645fba32f33b3f0196f84ba6f76012b5e1d908",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "41d7d6f8eaab9ce336e7371ccf3b6df1121fd2818dac3775b03235dc236f5990"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "cbecc1599bfc1565ceded684463a4c48729fd3521d595ee87b62bd82eda2b140"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          1
+        ],
+        "pixels_sha256": "070056aaf1f22784d1619461ef45003b0b8e2a97dce07fc79b1cf991f576bbd3"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "ecdfb7b5a98b9fa169e5448b1e72bcd68b013f3e807ad7e05875f92a2668ef31"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast18",
+    "mapa": "JourneyAtlasSea399",
+    "origem": [
+      6,
+      0
+    ],
+    "recife": [
+      7,
+      0
+    ],
+    "agua_livre": [
+      5,
+      0
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "241917b22faed331f6b69ea1cfdfaf2ef8348ee300a136335c7cc810d8509ae0",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "cd428f55bc0ac0703aab413a640f3094b05803445e44b7adf5e58b7fd9cf6c98"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "2dedbb532c0651925e7efb40e0aa7db16464c6fb8ae30ccf1ee901c5a120e2fe"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          0
+        ],
+        "pixels_sha256": "b426f7c4f7af8963b96744c5f5c7bea7b30aed63b1e1bb00a06fc91b8c6684fa"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "f598d713ab64ac6a0f35e5f0544b06c9e2ff3b0a970277006b7261c3dfbcf942"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast18",
+    "mapa": "JourneyAtlasSea399",
+    "origem": [
+      6,
+      0
+    ],
+    "recife": [
+      7,
+      0
+    ],
+    "agua_livre": [
+      5,
+      0
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "b556b1159f4903b2d49c674960d446c121e8abe577785437e7bdd55d2c6be053",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "cd428f55bc0ac0703aab413a640f3094b05803445e44b7adf5e58b7fd9cf6c98"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "2dedbb532c0651925e7efb40e0aa7db16464c6fb8ae30ccf1ee901c5a120e2fe"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          0
+        ],
+        "pixels_sha256": "b426f7c4f7af8963b96744c5f5c7bea7b30aed63b1e1bb00a06fc91b8c6684fa"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "f598d713ab64ac6a0f35e5f0544b06c9e2ff3b0a970277006b7261c3dfbcf942"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast19",
+    "mapa": "JourneyAtlasSea380",
+    "origem": [
+      5,
+      4
+    ],
+    "recife": [
+      6,
+      4
+    ],
+    "agua_livre": [
+      4,
+      4
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "34c225fbd7ed3ae50de83c7531fa006173360b0c8918891edbb6c7f02444673e",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          5,
+          4
+        ],
+        "pixels_sha256": "b21f0eccf6e9f1253b1e503b5551b318c82877c1a3c7d2f7e748d01f6c8a43b1"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          5,
+          4
+        ],
+        "pixels_sha256": "a675e0d3cacc39b13a529d336b9e2ee27265a179b133750bd69243daa597b9f6"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          4,
+          4
+        ],
+        "pixels_sha256": "b034ab44ec9a3c93465f5b56b396b9f17ba9d9e560f5cd6557ab1de3c8fb9304"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          5,
+          4
+        ],
+        "pixels_sha256": "46283eaac5d170610b9231faeb3a26e15a23c468555d5307d154753a8b963e94"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast19",
+    "mapa": "JourneyAtlasSea380",
+    "origem": [
+      5,
+      4
+    ],
+    "recife": [
+      6,
+      4
+    ],
+    "agua_livre": [
+      4,
+      4
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "bcbfbec2488d6e322b6101c895d7dc2272926b4f9f1bd18fd974c09ffe60bb41",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          5,
+          4
+        ],
+        "pixels_sha256": "b21f0eccf6e9f1253b1e503b5551b318c82877c1a3c7d2f7e748d01f6c8a43b1"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          5,
+          4
+        ],
+        "pixels_sha256": "a675e0d3cacc39b13a529d336b9e2ee27265a179b133750bd69243daa597b9f6"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          4,
+          4
+        ],
+        "pixels_sha256": "b034ab44ec9a3c93465f5b56b396b9f17ba9d9e560f5cd6557ab1de3c8fb9304"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          5,
+          4
+        ],
+        "pixels_sha256": "46283eaac5d170610b9231faeb3a26e15a23c468555d5307d154753a8b963e94"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast20",
+    "mapa": "JourneyAtlasSea425",
+    "origem": [
+      6,
+      0
+    ],
+    "recife": [
+      7,
+      0
+    ],
+    "agua_livre": [
+      5,
+      0
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "ad2448a415cb0b47be399b77a60b893fba23fbaf0e8eb2d4cbbcae94b10596a5",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "081a9489c10eb0bc05d58d5cd523acdcec7e4d2dde21a5a842c14d58cb302621"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "2dedbb532c0651925e7efb40e0aa7db16464c6fb8ae30ccf1ee901c5a120e2fe"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          0
+        ],
+        "pixels_sha256": "b426f7c4f7af8963b96744c5f5c7bea7b30aed63b1e1bb00a06fc91b8c6684fa"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "789bfe8aee63b67778f636654b453751b2395946f95adaca1d66abb348c5c2fe"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast20",
+    "mapa": "JourneyAtlasSea425",
+    "origem": [
+      6,
+      0
+    ],
+    "recife": [
+      7,
+      0
+    ],
+    "agua_livre": [
+      5,
+      0
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "13aabc4d0fbb87b180215eb2d62ad185b8730e9421bf9601fafcbedfb47988ba",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "081a9489c10eb0bc05d58d5cd523acdcec7e4d2dde21a5a842c14d58cb302621"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "2dedbb532c0651925e7efb40e0aa7db16464c6fb8ae30ccf1ee901c5a120e2fe"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          0
+        ],
+        "pixels_sha256": "b426f7c4f7af8963b96744c5f5c7bea7b30aed63b1e1bb00a06fc91b8c6684fa"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "65dfb2e425b0d2480c1cebd8cd6206f97abe82fcaa2e91a13d3f20bb0e7201ac"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast21",
+    "mapa": "JourneyAtlasSea474",
+    "origem": [
+      7,
+      0
+    ],
+    "recife": [
+      7,
+      1
+    ],
+    "agua_livre": [
+      6,
+      0
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "b21bd372f0b1a56d48be220814a7c174bf7e590f282e7abcf769b9edbea05005",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          7,
+          0
+        ],
+        "pixels_sha256": "3b54599b6331c3d107fc5f6b2846650f1e311dab409dcd584b3d860b4c638750"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          7,
+          0
+        ],
+        "pixels_sha256": "74695111fb2ceddc4eefaa196bb963a49bc7793fa1e9e37d87cee6182f99c31b"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "3e5bef6dd55aee6d0cac2121a5d19b385ade947c56b9f5750cec32d176ea9c66"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          7,
+          0
+        ],
+        "pixels_sha256": "93bb7a8cfbe152c29966321514f7f5ca90b289e470248c63ca38b247c657fc94"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast21",
+    "mapa": "JourneyAtlasSea474",
+    "origem": [
+      7,
+      0
+    ],
+    "recife": [
+      7,
+      1
+    ],
+    "agua_livre": [
+      6,
+      0
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "d41318caf1dc4109202ec3cb343aa764511305fd100ae9a082100dab1c4a2634",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          7,
+          0
+        ],
+        "pixels_sha256": "3b54599b6331c3d107fc5f6b2846650f1e311dab409dcd584b3d860b4c638750"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          7,
+          0
+        ],
+        "pixels_sha256": "74695111fb2ceddc4eefaa196bb963a49bc7793fa1e9e37d87cee6182f99c31b"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          6,
+          0
+        ],
+        "pixels_sha256": "3e5bef6dd55aee6d0cac2121a5d19b385ade947c56b9f5750cec32d176ea9c66"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          7,
+          0
+        ],
+        "pixels_sha256": "93bb7a8cfbe152c29966321514f7f5ca90b289e470248c63ca38b247c657fc94"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast22",
+    "mapa": "JourneyAtlasScene000",
+    "origem": [
+      0,
+      21
+    ],
+    "recife": [
+      0,
+      22
+    ],
+    "agua_livre": [
+      1,
+      21
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "48f618775b37753f54bffa421555598ba695cbeef1773fa2efc1d56504682602",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          21
+        ],
+        "pixels_sha256": "cdaaeaea76aee80db1d9dde66c906213aa99a187429f831faa357e9e84e6b5ac"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          21
+        ],
+        "pixels_sha256": "0a37f71efd95c8a232e4b882d4811f5da6ce6b8ef5e2610f89da1c0b9ca6d9f7"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          21
+        ],
+        "pixels_sha256": "bee8b2fab45cedf43c7baca8ce8b6cc50cd54e29866f6019f67baf7fadd28767"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          21
+        ],
+        "pixels_sha256": "6c48cf997a799d8cdde89082d4c0e4003bd8e9cd1f2ad7f05425c1f35bb2495d"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast22",
+    "mapa": "JourneyAtlasScene000",
+    "origem": [
+      0,
+      21
+    ],
+    "recife": [
+      0,
+      22
+    ],
+    "agua_livre": [
+      1,
+      21
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "f23fc64e49c3a61ed55833a72be0b80763240fcf0e3aa862ad187447021df7b6",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          21
+        ],
+        "pixels_sha256": "cdaaeaea76aee80db1d9dde66c906213aa99a187429f831faa357e9e84e6b5ac"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          21
+        ],
+        "pixels_sha256": "0a37f71efd95c8a232e4b882d4811f5da6ce6b8ef5e2610f89da1c0b9ca6d9f7"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          21
+        ],
+        "pixels_sha256": "bee8b2fab45cedf43c7baca8ce8b6cc50cd54e29866f6019f67baf7fadd28767"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          21
+        ],
+        "pixels_sha256": "6c48cf997a799d8cdde89082d4c0e4003bd8e9cd1f2ad7f05425c1f35bb2495d"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast23",
+    "mapa": "JourneyAtlasSea040",
+    "origem": [
+      10,
+      9
+    ],
+    "recife": [
+      10,
+      8
+    ],
+    "agua_livre": [
+      9,
+      9
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "9648d0937068eb36d96ff28e730f339a763c5bb03709af3e96d0575188f3229e",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          10,
+          9
+        ],
+        "pixels_sha256": "5415c95254f77b572bffff26908c9ce6d275c42562c588b2d0aca4abe7d1a3ed"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          10,
+          9
+        ],
+        "pixels_sha256": "56a31bcfd10121e6a873760030585e443a505f99dbb9df7cbb69b27550b0e40e"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          9,
+          9
+        ],
+        "pixels_sha256": "e3c452cde9492b4d88ae3c8894ef080e48aa03d12332d99e3499fb3cbc5363b4"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          10,
+          9
+        ],
+        "pixels_sha256": "d8baed9b1d18f32313dfeba2dd85e68634311e24e8305afa3b1fc6a7bf57fd91"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast23",
+    "mapa": "JourneyAtlasSea040",
+    "origem": [
+      10,
+      9
+    ],
+    "recife": [
+      10,
+      8
+    ],
+    "agua_livre": [
+      9,
+      9
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "a42d54eb62d4144648526cba3dade30682ac34797816537894ca3a1a248f9c33",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          10,
+          9
+        ],
+        "pixels_sha256": "5415c95254f77b572bffff26908c9ce6d275c42562c588b2d0aca4abe7d1a3ed"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          10,
+          9
+        ],
+        "pixels_sha256": "56a31bcfd10121e6a873760030585e443a505f99dbb9df7cbb69b27550b0e40e"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          9,
+          9
+        ],
+        "pixels_sha256": "e3c452cde9492b4d88ae3c8894ef080e48aa03d12332d99e3499fb3cbc5363b4"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          10,
+          9
+        ],
+        "pixels_sha256": "d8baed9b1d18f32313dfeba2dd85e68634311e24e8305afa3b1fc6a7bf57fd91"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast24",
+    "mapa": "JourneyAtlasScene070",
+    "origem": [
+      9,
+      24
+    ],
+    "recife": [
+      10,
+      24
+    ],
+    "agua_livre": [
+      8,
+      24
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "929a62359efcad706971079472112a39c8fb64ca98c2bd75fc38d8f6fe4bd7f4",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          9,
+          24
+        ],
+        "pixels_sha256": "36bf09faf6d043e82d38fda39812d8f9c7da6a17b252a277c6562d475d9ef06b"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          9,
+          24
+        ],
+        "pixels_sha256": "9a445a92426c282e3aa4216828b286a4a46449838afd9333d99a1bfe9286fbf7"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          8,
+          24
+        ],
+        "pixels_sha256": "5d5c21b87ee80a03501229ea49e4d13146cc88bdd482823514d9d4f99f991fa4"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          9,
+          24
+        ],
+        "pixels_sha256": "1cd7cf0c3c14198b9638bbfdab16a23059cc15ffed31c7ef98eae82347f13df4"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast24",
+    "mapa": "JourneyAtlasScene070",
+    "origem": [
+      9,
+      24
+    ],
+    "recife": [
+      10,
+      24
+    ],
+    "agua_livre": [
+      8,
+      24
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "b61e8aefe07de1fa5c0172054a01524bd8658e0bea8ab6c91c56e415f8e60870",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          9,
+          24
+        ],
+        "pixels_sha256": "36bf09faf6d043e82d38fda39812d8f9c7da6a17b252a277c6562d475d9ef06b"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          9,
+          24
+        ],
+        "pixels_sha256": "9a445a92426c282e3aa4216828b286a4a46449838afd9333d99a1bfe9286fbf7"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          8,
+          24
+        ],
+        "pixels_sha256": "5d5c21b87ee80a03501229ea49e4d13146cc88bdd482823514d9d4f99f991fa4"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          9,
+          24
+        ],
+        "pixels_sha256": "1cd7cf0c3c14198b9638bbfdab16a23059cc15ffed31c7ef98eae82347f13df4"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast25",
+    "mapa": "JourneyAtlasSea081",
+    "origem": [
+      0,
+      1
+    ],
+    "recife": [
+      0,
+      0
+    ],
+    "agua_livre": [
+      1,
+      1
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "7b08913d7621e1b3e584ef2fcc039089717901774174d303937f89d86de97c36",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "da7325e2d488227afd54cc91c6ab6c415e1e1121819fcfc41e5337b62c97c224"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "621e73f6b63221a10ef3a532d1df3c030ebda7f8840914cf4f163f9fbaedc3b0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          1
+        ],
+        "pixels_sha256": "4bf8c229981b88d2dcbc66b0d0f63076e42bc2db8367badadfabedc73612533b"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "09246153b137639384c2ce8ce406c8b78c1585bdf82843b83eb329555f5e3b3e"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast25",
+    "mapa": "JourneyAtlasSea081",
+    "origem": [
+      0,
+      1
+    ],
+    "recife": [
+      0,
+      0
+    ],
+    "agua_livre": [
+      1,
+      1
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "0934ba6f3d3ffa150d0cc19ddd3ae51d26cbff3274ee6136c6221171744a0c86",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "da7325e2d488227afd54cc91c6ab6c415e1e1121819fcfc41e5337b62c97c224"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "621e73f6b63221a10ef3a532d1df3c030ebda7f8840914cf4f163f9fbaedc3b0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          1
+        ],
+        "pixels_sha256": "4bf8c229981b88d2dcbc66b0d0f63076e42bc2db8367badadfabedc73612533b"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          1
+        ],
+        "pixels_sha256": "09246153b137639384c2ce8ce406c8b78c1585bdf82843b83eb329555f5e3b3e"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast26",
+    "mapa": "JourneyAtlasSea080",
+    "origem": [
+      1,
+      7
+    ],
+    "recife": [
+      0,
+      7
+    ],
+    "agua_livre": [
+      1,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "a619ef79752502db39220742a57d54a052bc911549a85995c96c1f78c57f6436",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          1,
+          7
+        ],
+        "pixels_sha256": "240643b12a4e7c5c267fd391ff220ebbeeb7a051cf14079bb59a17e9d8e7cdc7"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          1,
+          7
+        ],
+        "pixels_sha256": "50dc313e0e56dbd80874eb40a920a1bde7b3b9fb09b4bd7f24bd9e091e6a0d0a"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          6
+        ],
+        "pixels_sha256": "969c6d23476b202e05cb5615f8e8b7a88b5056c33848bdfbd4bb96042121e3e1"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          1,
+          7
+        ],
+        "pixels_sha256": "76a9cd596512f09408864574d7ed99b16bbf1b7148d26cb951a8ce4e85d2774c"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast26",
+    "mapa": "JourneyAtlasSea080",
+    "origem": [
+      1,
+      7
+    ],
+    "recife": [
+      0,
+      7
+    ],
+    "agua_livre": [
+      1,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "1dd39ff2f3fd3bdddf5849044838ddb24df53faf88942794af486ef9b672259a",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          1,
+          7
+        ],
+        "pixels_sha256": "240643b12a4e7c5c267fd391ff220ebbeeb7a051cf14079bb59a17e9d8e7cdc7"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          1,
+          7
+        ],
+        "pixels_sha256": "50dc313e0e56dbd80874eb40a920a1bde7b3b9fb09b4bd7f24bd9e091e6a0d0a"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          6
+        ],
+        "pixels_sha256": "969c6d23476b202e05cb5615f8e8b7a88b5056c33848bdfbd4bb96042121e3e1"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          1,
+          7
+        ],
+        "pixels_sha256": "76a9cd596512f09408864574d7ed99b16bbf1b7148d26cb951a8ce4e85d2774c"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast27",
+    "mapa": "JourneyAtlasSea137",
+    "origem": [
+      0,
+      6
+    ],
+    "recife": [
+      0,
+      7
+    ],
+    "agua_livre": [
+      1,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "0a2004711d7cac3fd94f948335f817ab405c09adb7243ebc151d33e1f6bccef8",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "53e2c79cb0907e14dac35d23e1fd136ca764b442bb6f3aefaff8de57dad8f7f1"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "8443585004d3ec80bd3641215d4f04263b5a253a4bb21f1515c7493a0a1a96f5"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          6
+        ],
+        "pixels_sha256": "8a791773f3e03ba9b830744e539622afd5efef489b2729b48ecb84c13f95d9ed"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "ca3a428b3812998ded8fb7bd69b8d318b2723ac002d185a52e296c8a539b7193"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast27",
+    "mapa": "JourneyAtlasSea137",
+    "origem": [
+      0,
+      6
+    ],
+    "recife": [
+      0,
+      7
+    ],
+    "agua_livre": [
+      1,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "c3881a7076ae1f041c2309d3cada60275f9cf8792a5049f41e58909b6b2b75b1",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "53e2c79cb0907e14dac35d23e1fd136ca764b442bb6f3aefaff8de57dad8f7f1"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "8443585004d3ec80bd3641215d4f04263b5a253a4bb21f1515c7493a0a1a96f5"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          6
+        ],
+        "pixels_sha256": "8a791773f3e03ba9b830744e539622afd5efef489b2729b48ecb84c13f95d9ed"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "ca3a428b3812998ded8fb7bd69b8d318b2723ac002d185a52e296c8a539b7193"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast28",
+    "mapa": "JourneyAtlasSea482",
+    "origem": [
+      14,
+      6
+    ],
+    "recife": [
+      14,
+      7
+    ],
+    "agua_livre": [
+      13,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "c48d6a76b6ba209433d042e90462c2ddafd75cf1787cad6fe7d133d2060ca1c2",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          14,
+          6
+        ],
+        "pixels_sha256": "246fa4d4d6adc255a3f62a5b53e1dc8376a138fc20956ac49708ca115ef31f42"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          14,
+          6
+        ],
+        "pixels_sha256": "914437f65e154e7d63bd0023da000c9ee9a6985b2e8fa0adf5de69563af762d0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          13,
+          6
+        ],
+        "pixels_sha256": "84e887f1fa91ec985ada72567f0daf1b4a16dbffd4367fbf2b393fe842943c1f"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          14,
+          6
+        ],
+        "pixels_sha256": "999033c9c1557f318731aefa589a3a4b3e7c58e0da08dd729312f4a8f0bc7a55"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast28",
+    "mapa": "JourneyAtlasSea482",
+    "origem": [
+      14,
+      6
+    ],
+    "recife": [
+      14,
+      7
+    ],
+    "agua_livre": [
+      13,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "df26959d55474e5f7e4a8aa3f019884e1d2abc83b3d35796a416a97da28c3bfd",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          14,
+          6
+        ],
+        "pixels_sha256": "246fa4d4d6adc255a3f62a5b53e1dc8376a138fc20956ac49708ca115ef31f42"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          14,
+          6
+        ],
+        "pixels_sha256": "914437f65e154e7d63bd0023da000c9ee9a6985b2e8fa0adf5de69563af762d0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          13,
+          6
+        ],
+        "pixels_sha256": "84e887f1fa91ec985ada72567f0daf1b4a16dbffd4367fbf2b393fe842943c1f"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          14,
+          6
+        ],
+        "pixels_sha256": "999033c9c1557f318731aefa589a3a4b3e7c58e0da08dd729312f4a8f0bc7a55"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast29",
+    "mapa": "JourneyAtlasScene081",
+    "origem": [
+      26,
+      8
+    ],
+    "recife": [
+      26,
+      9
+    ],
+    "agua_livre": [
+      25,
+      8
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "0ae002f024be73812c04f693cba670cf299fbe1d38353bfe31d569d1a2534e94",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "5e9a620b707221302712c45ac103531a3b4cccf5cc5b966034b67b110c10ec3d"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "db1d6e0182d9c74fd5dd3cf29902c309c39fc62dcce38b58c9bb6f2443fae4e0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          25,
+          8
+        ],
+        "pixels_sha256": "e8db6fac65b475e8f62328dc00d70da862d04db1b023d46b216207361f1c07d3"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "32158cb4bf3eafeebb338690e1413d2f15ac8aec8dc4e3bbb9db821af3b218cb"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast29",
+    "mapa": "JourneyAtlasScene081",
+    "origem": [
+      26,
+      8
+    ],
+    "recife": [
+      26,
+      9
+    ],
+    "agua_livre": [
+      25,
+      8
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "65ba3477c39f7e5e5da758873dadfa2a79199e9aaa516a1501a7e39df0d576c1",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "5e9a620b707221302712c45ac103531a3b4cccf5cc5b966034b67b110c10ec3d"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "db1d6e0182d9c74fd5dd3cf29902c309c39fc62dcce38b58c9bb6f2443fae4e0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          25,
+          8
+        ],
+        "pixels_sha256": "e8db6fac65b475e8f62328dc00d70da862d04db1b023d46b216207361f1c07d3"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "32158cb4bf3eafeebb338690e1413d2f15ac8aec8dc4e3bbb9db821af3b218cb"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast30",
+    "mapa": "JourneyAtlasSea422",
+    "origem": [
+      6,
+      6
+    ],
+    "recife": [
+      6,
+      7
+    ],
+    "agua_livre": [
+      5,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "80c00af794f49d46772a85554508dc21082b191099a11aff271c99579337c745",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          6
+        ],
+        "pixels_sha256": "b3a470593d67310f13b3c42b9142f54f5dc65668bfe9022cff54a4ee5ad63d60"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          6
+        ],
+        "pixels_sha256": "90926d51447e5d194f010ba1f10733d74d473873eef0ca7539d72d887aa5c82a"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          6
+        ],
+        "pixels_sha256": "ddf1dedfe0cd3ca7b7211ce1f4457ad08fffb6e41f72b169a9a14ddf7ff88ffa"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          6
+        ],
+        "pixels_sha256": "22ad07971221d2d6bc7111f69bc7f7000955c5a2d8f2d579c6ef851537e872a1"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast30",
+    "mapa": "JourneyAtlasSea422",
+    "origem": [
+      6,
+      6
+    ],
+    "recife": [
+      6,
+      7
+    ],
+    "agua_livre": [
+      5,
+      6
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "6482ef658a8a91521f4403347d45241b829e18edd35ced4a10cf222b0c43aad2",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          6,
+          6
+        ],
+        "pixels_sha256": "b3a470593d67310f13b3c42b9142f54f5dc65668bfe9022cff54a4ee5ad63d60"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          6,
+          6
+        ],
+        "pixels_sha256": "90926d51447e5d194f010ba1f10733d74d473873eef0ca7539d72d887aa5c82a"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          5,
+          6
+        ],
+        "pixels_sha256": "ddf1dedfe0cd3ca7b7211ce1f4457ad08fffb6e41f72b169a9a14ddf7ff88ffa"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          6,
+          6
+        ],
+        "pixels_sha256": "22ad07971221d2d6bc7111f69bc7f7000955c5a2d8f2d579c6ef851537e872a1"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast31",
+    "mapa": "JourneyAtlasSea440",
+    "origem": [
+      0,
+      6
+    ],
+    "recife": [
+      0,
+      7
+    ],
+    "agua_livre": [
+      1,
+      6
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "8992a629f9befc4fa68280b38f82eca831e711e85f3ae5d8016f284f5b3789d0",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "3c26ddf2750ad526a009d1054568379e58f6f8791bd9f59d3043af2826057159"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "ee98b905d75c6d9d3d68fc3822cf5648eed1fd49faec9ce8758ecfc2a15ba111"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          6
+        ],
+        "pixels_sha256": "837908529eaf470bd9aca1ddec5f83dcf81899b426581a4e4264759038ae71b2"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "224befc33f42ccb11865dfda02f15be7fc6ea826e316b5541cca4346d77bd4ae"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast31",
+    "mapa": "JourneyAtlasSea440",
+    "origem": [
+      0,
+      6
+    ],
+    "recife": [
+      0,
+      7
+    ],
+    "agua_livre": [
+      1,
+      6
+    ],
+    "terreno_origem": "0x1170",
+    "terreno_recife": "0x15f9",
+    "terreno_agua_livre": "0x1170",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "65efbd70739b3ab48f16c5603cb653b313aa8fbe065878e1a34ba624f1c3a7e8",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "3c26ddf2750ad526a009d1054568379e58f6f8791bd9f59d3043af2826057159"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "ee98b905d75c6d9d3d68fc3822cf5648eed1fd49faec9ce8758ecfc2a15ba111"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          1,
+          6
+        ],
+        "pixels_sha256": "837908529eaf470bd9aca1ddec5f83dcf81899b426581a4e4264759038ae71b2"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "224befc33f42ccb11865dfda02f15be7fc6ea826e316b5541cca4346d77bd4ae"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast32",
+    "mapa": "JourneyAtlasSea077",
+    "origem": [
+      0,
+      6
+    ],
+    "recife": [
+      0,
+      7
+    ],
+    "agua_livre": [
+      0,
+      5
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "1309e9796bb59746c6b335ae49371f6bc528b825791aba0685d6175436aca017",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "33929a7eb6addcf9d23a7669bf31b34f28e1058ae23a2868856899c6c183fc14"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "8443585004d3ec80bd3641215d4f04263b5a253a4bb21f1515c7493a0a1a96f5"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          0,
+          5
+        ],
+        "pixels_sha256": "a31e1b2ef7eca942c6387c0bc92520767deb6962a0e1552800f9e3e687f44045"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "0112d9d0acb4408d18a646e84f4a3c681a38da03fe1ada4013b31730f4b7a7c0"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast32",
+    "mapa": "JourneyAtlasSea077",
+    "origem": [
+      0,
+      6
+    ],
+    "recife": [
+      0,
+      7
+    ],
+    "agua_livre": [
+      0,
+      5
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "774cf8806635533b063fca7119ef4034c37874a609d34e57e45ff3aa080e147e",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "33929a7eb6addcf9d23a7669bf31b34f28e1058ae23a2868856899c6c183fc14"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "8443585004d3ec80bd3641215d4f04263b5a253a4bb21f1515c7493a0a1a96f5"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          0,
+          5
+        ],
+        "pixels_sha256": "a31e1b2ef7eca942c6387c0bc92520767deb6962a0e1552800f9e3e687f44045"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          0,
+          6
+        ],
+        "pixels_sha256": "0112d9d0acb4408d18a646e84f4a3c681a38da03fe1ada4013b31730f4b7a7c0"
+      }
+    }
+  },
+  {
+    "edicao": "Normal",
+    "entrada_atlas": "JourneyAtlasCoast33",
+    "mapa": "JourneyAtlasScene004",
+    "origem": [
+      26,
+      8
+    ],
+    "recife": [
+      26,
+      9
+    ],
+    "agua_livre": [
+      25,
+      8
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "9b41cc4148ac26c7770c5e01ddb5a836ce47c8732b52cba8cbca2350c016921c",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "5e9a620b707221302712c45ac103531a3b4cccf5cc5b966034b67b110c10ec3d"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "db1d6e0182d9c74fd5dd3cf29902c309c39fc62dcce38b58c9bb6f2443fae4e0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          25,
+          8
+        ],
+        "pixels_sha256": "e8db6fac65b475e8f62328dc00d70da862d04db1b023d46b216207361f1c07d3"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "32158cb4bf3eafeebb338690e1413d2f15ac8aec8dc4e3bbb9db821af3b218cb"
+      }
+    }
+  },
+  {
+    "edicao": "Hard",
+    "entrada_atlas": "JourneyAtlasCoast33",
+    "mapa": "JourneyAtlasScene004",
+    "origem": [
+      26,
+      8
+    ],
+    "recife": [
+      26,
+      9
+    ],
+    "agua_livre": [
+      25,
+      8
+    ],
+    "terreno_origem": "0x112b",
+    "terreno_recife": "0x1643",
+    "terreno_agua_livre": "0x112b",
+    "quadros_contra_recife": 60,
+    "intervalo_de_leitura": 4,
+    "espera_inicial": 0,
+    "bateria_preparada_sha256": "cdfe63e3af435d5b4ead0ad9dd0afe1e325659911f8708d9decd8d9775d196b0",
+    "capturas": {
+      "inicio": {
+        "quadro": 3000,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "5e9a620b707221302712c45ac103531a3b4cccf5cc5b966034b67b110c10ec3d"
+      },
+      "bloqueio": {
+        "quadro": 3095,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "db1d6e0182d9c74fd5dd3cf29902c309c39fc62dcce38b58c9bb6f2443fae4e0"
+      },
+      "agua": {
+        "quadro": 3150,
+        "posicao": [
+          25,
+          8
+        ],
+        "pixels_sha256": "e8db6fac65b475e8f62328dc00d70da862d04db1b023d46b216207361f1c07d3"
+      },
+      "volta": {
+        "quadro": 3205,
+        "posicao": [
+          26,
+          8
+        ],
+        "pixels_sha256": "32158cb4bf3eafeebb338690e1413d2f15ac8aec8dc4e3bbb9db821af3b218cb"
+      }
+    }
+  }
+]

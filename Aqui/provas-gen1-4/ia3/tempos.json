@@ -1,0 +1,1244 @@
+{
+  "roms": {
+    "Pokemon-Journey-Gen1-4-Hard": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+    "Pokemon-Journey-Gen1-4-Normal": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217"
+  },
+  "retroarch": "1.20.0 (Debian)",
+  "core": "libretro-mGBA 0.10.5",
+  "taxa_gba_hz": 59.72750057,
+  "core_sha256": "1ebfd9fe60ead75a5f949b617775a38febffd0cc13ac4f0eef14ab9cc1b6602f",
+  "retroarch_sha256": "dd5c711d9cbd4b3cbe5495d1d902d3b3bda2d91490a9f195c7be9000a5f6d8f9",
+  "saves_sha256": {
+    "Pacifidlog-Route131-controller-save.sav": "2f941fedfb852cd5d2a115a821805be3de8c2a2a40de2ba860a4991f6f3136b8",
+    "Route130-Route131-controller-save.sav": "9727e9eda11673aa6a0a0eac2ef9a19a98cba6ff22669e2b2ff2646f53787630"
+  },
+  "estados_com_offset_de_leitura_sha256": {
+    "Normal-Pacifidlog-Route131.corestate": "093079eac03b6481833543dacdaa3663bd7f5aeb9c1b67c433a742b57837581b",
+    "Hard-Pacifidlog-Route131.corestate": "89a37928e926907749ad0186f74b741f2a96693e99fb3a9125fbbafa27a53c0e",
+    "Normal-Route130-Route131.corestate": "57b9d46d731ded3f7f4e5d2b39df485a3dbcb9957781b6b873ef5771fe70438c",
+    "Hard-Route130-Route131.corestate": "d8256fd07d62b494f8b428d2e9129834d07162e72c9a473651edeba07259e605"
+  },
+  "unidade_posicao": [
+    "grupo",
+    "numero",
+    "x",
+    "y"
+  ],
+  "pixel_sha256": "RGB565 little-endian, 240 × 160",
+  "medianas_segundos": {
+    "Normal-rota130": {
+      "1": 4.018326,
+      "4": 1.004816
+    },
+    "Normal-rota131": {
+      "1": 4.019087,
+      "4": 1.004853
+    },
+    "Normal-pacifidlog": {
+      "1": 4.018236,
+      "4": 1.004965
+    },
+    "Hard-rota130": {
+      "1": 4.018421,
+      "4": 1.004908
+    },
+    "Hard-rota131": {
+      "1": 4.018494,
+      "4": 1.005116
+    },
+    "Hard-pacifidlog": {
+      "1": 4.018224,
+      "4": 1.004248
+    }
+  },
+  "execucoes": [
+    {
+      "edicao": "Normal",
+      "caso": "rota130",
+      "tentativa": 1,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018645,
+      "segundos_ate_destino": 0.268081,
+      "segundos_ate_retorno": 0.268411,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "5a52018c9b373e21bc84d858da7c37711578af82d277358ce8e1e8eb88aa82d9"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota130",
+      "tentativa": 1,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.004816,
+      "segundos_ate_destino": 0.067444,
+      "segundos_ate_retorno": 0.067383,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "5a52018c9b373e21bc84d858da7c37711578af82d277358ce8e1e8eb88aa82d9"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota130",
+      "tentativa": 2,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018119,
+      "segundos_ate_destino": 0.267161,
+      "segundos_ate_retorno": 0.268321,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "5a52018c9b373e21bc84d858da7c37711578af82d277358ce8e1e8eb88aa82d9"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota130",
+      "tentativa": 2,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.004556,
+      "segundos_ate_destino": 0.067211,
+      "segundos_ate_retorno": 0.067733,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "5a52018c9b373e21bc84d858da7c37711578af82d277358ce8e1e8eb88aa82d9"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota130",
+      "tentativa": 3,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018326,
+      "segundos_ate_destino": 0.267742,
+      "segundos_ate_retorno": 0.268569,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "5a52018c9b373e21bc84d858da7c37711578af82d277358ce8e1e8eb88aa82d9"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota130",
+      "tentativa": 3,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.005258,
+      "segundos_ate_destino": 0.066966,
+      "segundos_ate_retorno": 0.066756,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "5a52018c9b373e21bc84d858da7c37711578af82d277358ce8e1e8eb88aa82d9"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota131",
+      "tentativa": 1,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.019087,
+      "segundos_ate_destino": 0.419029,
+      "segundos_ate_retorno": 0.585922,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota131",
+      "tentativa": 1,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.005119,
+      "segundos_ate_destino": 0.104515,
+      "segundos_ate_retorno": 0.146338,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota131",
+      "tentativa": 2,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.019178,
+      "segundos_ate_destino": 0.418516,
+      "segundos_ate_retorno": 0.586082,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota131",
+      "tentativa": 2,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.004853,
+      "segundos_ate_destino": 0.104807,
+      "segundos_ate_retorno": 0.146618,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota131",
+      "tentativa": 3,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018174,
+      "segundos_ate_destino": 0.418452,
+      "segundos_ate_retorno": 0.586468,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "rota131",
+      "tentativa": 3,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.003771,
+      "segundos_ate_destino": 0.10436,
+      "segundos_ate_retorno": 0.146401,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "pacifidlog",
+      "tentativa": 1,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018399,
+      "segundos_ate_destino": 0.452436,
+      "segundos_ate_retorno": 0.418592,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "pacifidlog",
+      "tentativa": 1,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.00421,
+      "segundos_ate_destino": 0.112871,
+      "segundos_ate_retorno": 0.105343,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "pacifidlog",
+      "tentativa": 2,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018236,
+      "segundos_ate_destino": 0.452261,
+      "segundos_ate_retorno": 0.418483,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "pacifidlog",
+      "tentativa": 2,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.004965,
+      "segundos_ate_destino": 0.112719,
+      "segundos_ate_retorno": 0.104543,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "pacifidlog",
+      "tentativa": 3,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018139,
+      "segundos_ate_destino": 0.452573,
+      "segundos_ate_retorno": 0.418654,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Normal",
+      "caso": "pacifidlog",
+      "tentativa": 3,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.005079,
+      "segundos_ate_destino": 0.113285,
+      "segundos_ate_retorno": 0.104702,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota130",
+      "tentativa": 1,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018421,
+      "segundos_ate_destino": 0.267478,
+      "segundos_ate_retorno": 0.268156,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota130",
+      "tentativa": 1,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.004908,
+      "segundos_ate_destino": 0.066489,
+      "segundos_ate_retorno": 0.067303,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota130",
+      "tentativa": 2,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.017706,
+      "segundos_ate_destino": 0.267252,
+      "segundos_ate_retorno": 0.267526,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota130",
+      "tentativa": 2,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.004987,
+      "segundos_ate_destino": 0.066832,
+      "segundos_ate_retorno": 0.067129,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota130",
+      "tentativa": 3,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.01905,
+      "segundos_ate_destino": 0.267876,
+      "segundos_ate_retorno": 0.268081,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota130",
+      "tentativa": 3,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.004695,
+      "segundos_ate_destino": 0.06671,
+      "segundos_ate_retorno": 0.066405,
+      "quadro_destino": 3316,
+      "quadro_retorno": 3436,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        45,
+        0,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "047913ffe80011d5b7d37dcbf0a0f870658bc81b79b1169c118ea7248e78d26a",
+      "tela_na_ida_sha256": "dd6325079a3b4705761fb6dc829abe7b36e30df7055d215cba8f103b435a327f",
+      "tela_no_retorno_sha256": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota131",
+      "tentativa": 1,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018388,
+      "segundos_ate_destino": 0.41837,
+      "segundos_ate_retorno": 0.585981,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota131",
+      "tentativa": 1,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.005543,
+      "segundos_ate_destino": 0.105412,
+      "segundos_ate_retorno": 0.146564,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota131",
+      "tentativa": 2,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.019006,
+      "segundos_ate_destino": 0.41872,
+      "segundos_ate_retorno": 0.586053,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota131",
+      "tentativa": 2,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.005116,
+      "segundos_ate_destino": 0.104974,
+      "segundos_ate_retorno": 0.146458,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota131",
+      "tentativa": 3,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018494,
+      "segundos_ate_destino": 0.417985,
+      "segundos_ate_retorno": 0.585788,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "rota131",
+      "tentativa": 3,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.003774,
+      "segundos_ate_destino": 0.104403,
+      "segundos_ate_retorno": 0.146734,
+      "quadro_destino": 3325,
+      "quadro_retorno": 3455,
+      "entrada": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "destino": [
+        0,
+        46,
+        59,
+        22
+      ],
+      "retorno": [
+        0,
+        45,
+        2,
+        22
+      ],
+      "trajeto_sha256": "24ea00b89d085dcbf5cb6c431550054591ffcdf6f69b9a72d9ef80f5daf827d7",
+      "tela_na_ida_sha256": "fa038d5ca670b792461df7eb7c48765fe6cc8fdf92818041815fddd1f99f66c3",
+      "tela_no_retorno_sha256": "5aaec7600b6a9798b780f8b73143938122bc9e1034b54eb2d4ec1c08ccd5943c"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "pacifidlog",
+      "tentativa": 1,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018256,
+      "segundos_ate_destino": 0.451383,
+      "segundos_ate_retorno": 0.418745,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "pacifidlog",
+      "tentativa": 1,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.003915,
+      "segundos_ate_destino": 0.113298,
+      "segundos_ate_retorno": 0.104068,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "pacifidlog",
+      "tentativa": 2,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018153,
+      "segundos_ate_destino": 0.451769,
+      "segundos_ate_retorno": 0.418768,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "pacifidlog",
+      "tentativa": 2,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.004781,
+      "segundos_ate_destino": 0.113405,
+      "segundos_ate_retorno": 0.104956,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "pacifidlog",
+      "tentativa": 3,
+      "velocidade": 1,
+      "quadros": 240,
+      "segundos": 4.018224,
+      "segundos_ate_destino": 0.451605,
+      "segundos_ate_retorno": 0.419444,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    },
+    {
+      "edicao": "Hard",
+      "caso": "pacifidlog",
+      "tentativa": 3,
+      "velocidade": 4,
+      "quadros": 240,
+      "segundos": 1.004248,
+      "segundos_ate_destino": 0.112065,
+      "segundos_ate_retorno": 0.104637,
+      "quadro_destino": 3327,
+      "quadro_retorno": 3445,
+      "entrada": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "destino": [
+        0,
+        46,
+        2,
+        14
+      ],
+      "retorno": [
+        0,
+        15,
+        19,
+        14
+      ],
+      "trajeto_sha256": "6d97ea12aad926d9e762894231e54deaa2d33e7edd6a6e76c3fec3a95514a9d3",
+      "tela_na_ida_sha256": "773be668399eafe304c88092600de845a5e3a8ee2fa7387024310ea86b47d185",
+      "tela_no_retorno_sha256": "56f8a1b8c3cf2e6ab5e687adc5a7d68ce3fc766a92c929c1f9c5622fe81abdc8"
+    }
+  ]
+}
