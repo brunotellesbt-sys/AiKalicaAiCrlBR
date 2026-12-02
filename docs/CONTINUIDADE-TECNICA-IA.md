@@ -1,3 +1,7 @@
+## 2/12/2026 — IA 2 testou o acesso à Frontier antes da Liga
+
+Após “Continue até finalizar. Pode avançar bem mais.”, preparei dois BPS para as Gen 1–4 do player. A rede mundial de Dewford recusou com 17 insígnias, embarcou com 18 e 20 e entregou o jogador ao cais. O caminho a pé levou à reunião da qualificatória. O retorno chegou a Vermilion e o Continue a frio preservou a posição no cais. O controle com 20 e qualificatória vencida preservou os requisitos regulares. O #132 já está integrado. Avanço posterior segue em work/ia2-final-gen1-4. [Patches, prova e hashes](../mods/hoenn/frontier-qualifier-access/README.md)
+
 ## 2/12/2026 — IA 2 reproduziu o bloqueio entre Frontier e Liga de Hoenn
 
 Após “Continue, fiz o merge. Avance. Falta o que?”, confirmei que o merge do PR #127 registrou os oito duelos de Eren e Luffy em Normal e Hard. Retomei os saves de 20 insígnias. A Liga de Hoenn exige a vitória na qualificatória da campanha, e a primeira viagem indicada à Frontier depende do título dessa Liga e do S.S. Ticket. Os portos mundiais de Dewford e Slateport recusaram a viagem, e o serviço local de Lilycove ficou indisponível. As cópias usadas receberam apenas um teletransporte de Continue para chegar às portas. [Diagnóstico e provas](../errors/2026-12-02-frontier-qualifier-acesso.txt)
