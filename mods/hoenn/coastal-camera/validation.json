@@ -1,0 +1,17 @@
+{
+  "parent": "dex-habitat-hints",
+  "editions": {
+    "Normal": {
+      "patch": "Pokemon-Journey-Gen1-4-Normal.bps",
+      "parent_sha256": "8b39dbf11773efdc112f35d7cc4de9cfdd7c09ce0354576d3b0b85528b8f7b6a",
+      "rom_sha256": "e553f15057fe7e364c0163b6fa01e70d3a4c66c022e7195bfc7ce43fe2716158",
+      "patch_sha256": "529625fd215615e13ca13a51ab430ee5387b84171cdc07537a26d17254a65bcf"
+    },
+    "Hard": {
+      "patch": "Pokemon-Journey-Gen1-4-Hard.bps",
+      "parent_sha256": "838da38045ed45118db30aae9f68835c464a124d78edf8c3a4e5564795f52408",
+      "rom_sha256": "4195b1ac6678bbe4f48bc2645debc48ab776f11898463c0574237628de31cf7f",
+      "patch_sha256": "af9f2516d571038a2be31386cf2c50c2093b64be09a5850d530ac08610c1ba33"
+    }
+  }
+}

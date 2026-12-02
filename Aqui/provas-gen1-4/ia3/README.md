@@ -83,3 +83,9 @@ Nas candidatas Gen 1–4 com o patch de Phione, percorremos as 34 entradas coste
 [Coordenadas, diagnóstico e capturas das divisas](divisas-atlas/README.md)
 
 A cobertura pendente inclui as outras pedras e colisões, a continuidade de câmera nas demais rotas do Atlas, outros destinos da rede de balsas e os acessos de campanha aos pontos preparados. Os cinco santuários têm coordenadas de ida e retorno para a IA 4 conferir com as câmaras do seu lote. O capítulo de Ho-Oh e o evento Eon seguem em revisão de roteiro. A IA 1 cuida da integração e da publicação das ROMs.
+
+## Correção dos cinco recifes
+
+A candidata da IA 3 construída sobre a camada de habitats da Pokédex corrige as cinco mudanças de desenho vistas no PR #136. Em Normal e Hard, as oito fases de cada recorte passaram a coincidir entre os lados da divisa, na ida e na volta. As duas edições completaram as 34 rotas com SAVE e Continue em um novo processo do emulador. A planilha indica os recifes para reteste pela IA 1 após a integração. A cobertura acumulada continua em 185 dos 944 mapas.
+
+[Comparação antes e depois, coordenadas e provas de colisão](correcao-cameras/README.md) · [Patches Normal e Hard](../../../mods/hoenn/coastal-camera/README.md)
