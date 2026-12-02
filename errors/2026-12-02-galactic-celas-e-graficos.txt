@@ -9,3 +9,6 @@ Os 19 flags de recrutas, a etapa 7, os itens Adamant Crystal, Lustrous Globe e G
 Correção pendente no mapa: comparar o tileset compilado com o render de origem e conferir a área efetivamente atualizada pela rotina de abertura na ROM integrada. O teste de aceite deve entrar pela Room 6, conferir as três celas e repetir após SAVE e Continue. O roteiro e as batalhas chegaram ao final nas duas edições.
 
 Provas: Aqui/provas-ia2-gen1-4/galactic-final/comparacao.json, *-entrada.png, *-antes-do-final.png, *-continue.png, *-galactic-concluida.sav e SHA256SUMS.
+
+CORREÇÃO CANDIDATA APÓS O MERGE DO PR #134
+O cenário usa os slots de paleta 0–12 e as novas peças da prisão apontavam para 15. Mudei essas referências para 12, antes vazio e exclusivo desse tileset. A rotina das celas rodava antes da inicialização da grade. O Continue só reaplicava os blocos da janela local gravada, fora dos centros oeste e leste. Mudei a aplicação persistente para MAP_SCRIPT_ON_LOAD, depois da grade e da janela salvas. A atualização imediata após Giratina continua na cena. Prova nas duas ROMs candidatas: a colisão nos centros saiu de 3,3,3 para 0,0,0. Conferi as três celas caminhando, entrada nativa, saída, reentrada, SAVE e Continue, inclusive com baterias antigas. Candidatas, provas e hashes em mods/hoenn/gen1-4-postgame-repairs. A integração na pilha do player continua pendente.
