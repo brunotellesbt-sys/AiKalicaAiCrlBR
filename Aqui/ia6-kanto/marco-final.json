@@ -1,0 +1,329 @@
+{
+  "edicao": "Gen 1–4 Normal",
+  "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+  "verificacao": "Continue com uma cópia de cada bateria em nova sessão do mGBA 0.10.5.",
+  "retomadas": [
+    {
+      "arquivo": "normal-insignia-de-erika.sav",
+      "inicial_pid": "7169b04c",
+      "inicial_ot": "1045c4e3",
+      "velocidade_texto": "FAST",
+      "sha256": "20f41dca2d1461569b538f6c07a39909e6d17906aaee96082ca38b9e9d2aac7d",
+      "mapa": "CeladonCity_Gym_Frlg",
+      "id_mapa": [
+        44,
+        16
+      ],
+      "posicao": [
+        6,
+        5
+      ],
+      "equipe": [
+        {
+          "pokemon": "Blastoise",
+          "nivel": 37
+        }
+      ],
+      "insignias": {
+        "Hoenn": 0,
+        "Kanto": 3,
+        "extras": 0
+      },
+      "viajantes": "0x1",
+      "qualificatoria": false,
+      "resgate": 0,
+      "titas": 0,
+      "recrutas_galactic": 0,
+      "galactic": 0,
+      "recompensas": {
+        "Adamant Crystal": 0,
+        "Lustrous Globe": 0,
+        "Griseous Core": 0
+      },
+      "campeao_kanto": false,
+      "campeao_hoenn": false
+    },
+    {
+      "arquivo": "normal-frontier-qualificatoria.sav",
+      "inicial_pid": "7169b04c",
+      "inicial_ot": "1045c4e3",
+      "velocidade_texto": "FAST",
+      "sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1",
+      "mapa": "BattleFrontier_OutsideWest",
+      "id_mapa": [
+        26,
+        4
+      ],
+      "posicao": [
+        26,
+        67
+      ],
+      "equipe": [
+        {
+          "pokemon": "Blastoise",
+          "nivel": 70
+        },
+        {
+          "pokemon": "Eevee",
+          "nivel": 34
+        },
+        {
+          "pokemon": "Dragonite",
+          "nivel": 48
+        },
+        {
+          "pokemon": "Lapras",
+          "nivel": 48
+        }
+      ],
+      "insignias": {
+        "Hoenn": 6,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "viajantes": "0x368d",
+      "qualificatoria": true,
+      "resgate": 0,
+      "titas": 0,
+      "recrutas_galactic": 0,
+      "galactic": 0,
+      "recompensas": {
+        "Adamant Crystal": 0,
+        "Lustrous Globe": 0,
+        "Griseous Core": 0
+      },
+      "campeao_kanto": false,
+      "campeao_hoenn": false
+    },
+    {
+      "arquivo": "normal-navio-19-recrutas.sav",
+      "inicial_pid": "7169b04c",
+      "inicial_ot": "1045c4e3",
+      "velocidade_texto": "FAST",
+      "sha256": "e92baaa195eb94865ead3fb043535e958a15f3615727037c1f71f297ba1af19d",
+      "mapa": "JourneyGalacticHall",
+      "id_mapa": [
+        83,
+        21
+      ],
+      "posicao": [
+        15,
+        34
+      ],
+      "equipe": [
+        {
+          "pokemon": "Blastoise",
+          "nivel": 72
+        },
+        {
+          "pokemon": "Eevee",
+          "nivel": 34
+        },
+        {
+          "pokemon": "Dragonite",
+          "nivel": 48
+        },
+        {
+          "pokemon": "Lapras",
+          "nivel": 48
+        },
+        {
+          "pokemon": "Castform",
+          "nivel": 25
+        }
+      ],
+      "insignias": {
+        "Hoenn": 7,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "viajantes": "0x368d",
+      "qualificatoria": true,
+      "resgate": 4,
+      "titas": 8,
+      "recrutas_galactic": 19,
+      "galactic": 0,
+      "recompensas": {
+        "Adamant Crystal": 0,
+        "Lustrous Globe": 0,
+        "Griseous Core": 0
+      },
+      "campeao_kanto": false,
+      "campeao_hoenn": false
+    },
+    {
+      "arquivo": "normal-galactic-concluida.sav",
+      "inicial_pid": "7169b04c",
+      "inicial_ot": "1045c4e3",
+      "velocidade_texto": "FAST",
+      "sha256": "72750e10a3814a588986a1fd408fa4966fe2fef9218051d9766a3c060b50f284",
+      "mapa": "JourneyGalacticHall",
+      "id_mapa": [
+        83,
+        21
+      ],
+      "posicao": [
+        15,
+        11
+      ],
+      "equipe": [
+        {
+          "pokemon": "Blastoise",
+          "nivel": 73
+        },
+        {
+          "pokemon": "Eevee",
+          "nivel": 34
+        },
+        {
+          "pokemon": "Dragonite",
+          "nivel": 48
+        },
+        {
+          "pokemon": "Lapras",
+          "nivel": 48
+        },
+        {
+          "pokemon": "Castform",
+          "nivel": 25
+        }
+      ],
+      "insignias": {
+        "Hoenn": 7,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "viajantes": "0x368d",
+      "qualificatoria": true,
+      "resgate": 4,
+      "titas": 8,
+      "recrutas_galactic": 19,
+      "galactic": 7,
+      "recompensas": {
+        "Adamant Crystal": 1,
+        "Lustrous Globe": 1,
+        "Griseous Core": 1
+      },
+      "campeao_kanto": false,
+      "campeao_hoenn": false
+    },
+    {
+      "arquivo": "normal-kanto-hof.sav",
+      "inicial_pid": "7169b04c",
+      "inicial_ot": "1045c4e3",
+      "velocidade_texto": "FAST",
+      "sha256": "408d53018ccf0ed818ea047f1c9bcf2c2d82b3837a590e11bfa1990bedb7f5f5",
+      "mapa": "PalletTown_PlayersHouse_2F_Frlg",
+      "id_mapa": [
+        38,
+        1
+      ],
+      "posicao": [
+        6,
+        6
+      ],
+      "equipe": [
+        {
+          "pokemon": "Blastoise",
+          "nivel": 74
+        },
+        {
+          "pokemon": "Eevee",
+          "nivel": 34
+        },
+        {
+          "pokemon": "Dragonite",
+          "nivel": 48
+        },
+        {
+          "pokemon": "Lapras",
+          "nivel": 48
+        },
+        {
+          "pokemon": "Castform",
+          "nivel": 25
+        }
+      ],
+      "insignias": {
+        "Hoenn": 8,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "viajantes": "0x368d",
+      "qualificatoria": true,
+      "resgate": 4,
+      "titas": 8,
+      "recrutas_galactic": 19,
+      "galactic": 7,
+      "recompensas": {
+        "Adamant Crystal": 1,
+        "Lustrous Globe": 1,
+        "Griseous Core": 1
+      },
+      "campeao_kanto": true,
+      "campeao_hoenn": false
+    },
+    {
+      "arquivo": "normal-campeao-kanto-e-hoenn.sav",
+      "inicial_pid": "7169b04c",
+      "inicial_ot": "1045c4e3",
+      "velocidade_texto": "FAST",
+      "sha256": "a4378e59f9298606dc8873c3111c53a0477d59315f1ea44c60949508019bcc42",
+      "mapa": "PalletTown_PlayersHouse_2F_Frlg",
+      "id_mapa": [
+        38,
+        1
+      ],
+      "posicao": [
+        6,
+        6
+      ],
+      "equipe": [
+        {
+          "pokemon": "Blastoise",
+          "nivel": 76
+        },
+        {
+          "pokemon": "Eevee",
+          "nivel": 34
+        },
+        {
+          "pokemon": "Dragonite",
+          "nivel": 48
+        },
+        {
+          "pokemon": "Lapras",
+          "nivel": 48
+        },
+        {
+          "pokemon": "Castform",
+          "nivel": 25
+        }
+      ],
+      "insignias": {
+        "Hoenn": 8,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "viajantes": "0x368d",
+      "qualificatoria": true,
+      "resgate": 4,
+      "titas": 8,
+      "recrutas_galactic": 19,
+      "galactic": 7,
+      "recompensas": {
+        "Adamant Crystal": 1,
+        "Lustrous Globe": 1,
+        "Griseous Core": 1
+      },
+      "campeao_kanto": true,
+      "campeao_hoenn": true
+    }
+  ],
+  "compatibilidade_pos_jogo": {
+    "camada": "gen1-4-postgame-repairs",
+    "rom_sha256": "32ec3f5fd1ed54f806bf7f249d0747aed4d9cb802023f5df49203c402a2703ef",
+    "bateria": "normal-campeao-kanto-e-hoenn.sav",
+    "resultado": "Nova sessão do mGBA. Todos os campos da retomada final coincidiram nas duas ROMs Normal."
+  }
+}
