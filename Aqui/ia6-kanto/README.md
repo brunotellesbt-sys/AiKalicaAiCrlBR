@@ -1,0 +1,70 @@
+# IA 6 · Diário da Normal em Kanto
+
+**Retomada em 01/12/2026.** Na Gen 1–4 Normal, Red está no segundo subsolo de Mt. Moon com a Insígnia da Rocha. Wartortle está no nível 21, com 53/62 HP. [Save atual da Normal](saves/normal-mt-moon-rocket.sav)
+
+## Mt. Moon
+
+Depois de vencer Eren, Red passou pelo Centro Pokémon da Rota 4, entrou em Mt. Moon e desceu dois andares. No segundo subsolo, venceu o recruta Rocket 3. Ao iniciar o mGBA com uma cópia da bateria e escolher Continue, Red reapareceu em B2F, na posição (41, 13). A vitória continuava registrada. [Dados da retomada e SHA-256](marco-mt-moon.json)
+
+Para reduzir os encontros aleatórios a partir deste ponto, ativei por cheat 600 passos de Repel depois da vitória sobre o recruta. O próximo trecho da missão exige vencer os recrutas 1, 2 e 4, enfrentar Super Nerd Miguel e escolher um fóssil. Essas etapas ainda estão pendentes neste save. [Requisitos da missão](../../tools/hoenn/prepare_mandatory_native_missions.py)
+
+## Primeira insígnia e encontro de Eren
+
+| Marco no mesmo save | Resultado observado |
+| --- | --- |
+| Viridian e Pallet | Red buscou a encomenda no Poké Mart de Viridian, entregou-a a Oak e recebeu a Pokédex. Squirtle aprendeu Surf com o HM recebido da mãe e atravessou a Floresta de Viridian. |
+| Pewter | As duas primeiras tentativas contra Brock terminaram com Squirtle derrotado por Onix. Na vitória, Wartortle entrou no nível 16, enfrentou Geodude nível 17 e Onix nível 21 e saiu no nível 17 com 23/51 HP. O save registrou a primeira insígnia de Kanto. |
+| Caminho à Rota 4 | A abordagem Magma no centro de Pewter levou Red de volta ao Centro Pokémon após uma derrota. Pela passagem ao norte da praça, Red chegou à saída leste. Na Rota 3, os combates levaram Wartortle ao nível 19. |
+| Eren | O jogo iniciou a abordagem ao cruzar da Rota 3 para a Rota 4 com uma insígnia. Wartortle venceu Larvitar nível 15 e Gible nível 17 e terminou com 57/57 HP. O save após a batalha voltou pelo Continue na Rota 4. |
+
+Para acelerar o treino, usei um cheat para acrescentar cinco Rare Candies à bolsa e dei os itens a Squirtle pelo menu. Na tentativa vitoriosa contra Brock, apliquei dois estágios temporários de Defesa e dois de Velocidade a Wartortle. A vitória e a insígnia foram registradas pelo jogo. Contra Eren, Wartortle usou os atributos da partida. Para a comparação de dificuldade com a IA 2, o save anterior a Brock conserva Squirtle antes dessas ajudas.
+
+| Bateria Gen 1–4 Normal | Ponto da campanha |
+| --- | --- |
+| [Antes de Brock](saves/normal-antes-de-brock.sav) | Ginásio de Pewter, zero insígnias, Squirtle nível 10. |
+| [Após Brock](saves/normal-insignia-de-brock.sav) | No ginásio com a primeira insígnia. |
+| [Antes de Eren](saves/normal-antes-de-eren.sav) | No limite norte da Rota 3, a um passo da Rota 4. |
+| [Após Eren](saves/normal-rota4-apos-eren.sav) | Na Rota 4, em frente ao Centro Pokémon, antes da entrada em Mt. Moon. |
+
+[Resultados das batalhas, hashes e Continue](marco-pewter.json) · [Ordem das missões de Kanto](../../docs/historia-e-missoes.md#kanto)
+
+## Abertura em Pallet
+
+Em 30/11/2026, Red começou em Pallet com o nome **Ai**. Oak entregou Squirtle, Leaf venceu o primeiro duelo e a jornada prosseguiu. O primeiro trecho terminou na Rota 1. Os três saves da abertura foram reabertos pelo Continue do mGBA.
+
+| Save Gen 1–4 Normal | O que se pode repetir |
+| --- | --- |
+| [Antes de Leaf](saves/normal-antes-de-leaf.sav) | No laboratório, com Squirtle no nível 5. Caminhar em direção à saída aciona Leaf. Esta bateria foi feita numa repetição da abertura para a IA 2 comparar o mesmo marco na Hard. |
+| [Pallet, depois de Leaf](saves/normal-pallet.sav) | Em frente ao laboratório. O menu OPTION manteve TEXT SPEED em FAST após Continue. |
+| [Rota 1, antes de Viridian](saves/normal-rota1.sav) | O Continue mostra 0:08 de jogo. Squirtle ganhou 71 EXP contra Buneary, subiu ao nível 6 e aprendeu Withdraw. |
+
+Os saves são baterias GBA de 128 KiB. Para continuar no player, abra a **Gen 1–4 Normal**, importe o arquivo pelo comando de carregar save do emulador e escolha Continue no jogo. Para jogar no mGBA de desktop, use uma cópia do save junto à ROM com o mesmo nome-base. [Continue da Rota 1](provas/rota1-continue.png) · [Equipe após a recarga](provas/rota1-equipe.png)
+
+## Da criação da partida ao primeiro combate
+
+1. No primeiro menu, escolhi OPTION e mudei TEXT SPEED de MID para FAST. Iniciei NEW GAME, selecionei Kanto, dei ao personagem o nome Ai e escolhi o avatar Red. No caminhão, confirmei Pallet. Na casa, a mãe entregou os recursos de travessia. [Opção após Continue](provas/pallet-texto-fast.png)
+2. Ao tentar sair de Pallet pelo norte, Oak conduziu Red ao laboratório. Red recebeu Squirtle e Leaf ficou com Bulbasaur. A aproximação da saída do laboratório disparou o duelo. [Inicial entregue](provas/oak-entrega-squirtle.png)
+3. Na primeira tentativa, Squirtle nível 5 entrou com 20 HP. O Bulbasaur de Leaf, nível 6, usou Sludge Bomb no primeiro turno. Depois de Tackle, Leftovers recuperou parte do HP de Bulbasaur. No segundo turno, Energy Ball derrubou Squirtle. Oak disse que pagaria o prêmio e liberou a saída. Ao repetir a aproximação com a bateria anterior ao duelo, Leaf enviou um Bulbasaur nível 4. São duas observações para a IA 2 investigar a variação antes de ajustar a dificuldade. [Sludge Bomb](provas/leaf-sludge-bomb.png) · [Leftovers](provas/leaf-leftovers.png) · [Energy Ball](provas/leaf-energy-ball.png) · [Batalha após recarga](provas/leaf-retomada.png)
+4. No Chromium, importei o save de Pallet no player do projeto, ativei Fast Forward com o fator 4.0 e segui a pé até a Rota 1. Squirtle enfrentou um Buneary nível 5 e venceu com Water Gun. Salvei pelo menu da ROM e exportei a bateria do player. Reabri uma cópia no núcleo mGBA nativo e conferi a equipe. Todos os deslocamentos, diálogos e batalhas usaram os controles. A partida transcorreu sem cheats. [Encontro](provas/rota1-buneary.png) · [Subida de nível](provas/rota1-nivel6.png)
+
+## Velocidade medida
+
+| Edição | 240 quadros a 1× | 240 quadros com 4× selecionado | Ganho observado | Página de Oak em MID / FAST |
+| --- | ---: | ---: | ---: | ---: |
+| Normal | 3,998 s | 1,053 s | 3,79× | 213 / 54 quadros |
+| Hard | 3,994 s | 1,054 s | 3,79× | 213 / 54 quadros |
+
+As colunas de tempo medem a abertura automática no player local do repositório, em Chromium headless com o núcleo mGBA distribuído em `web/emulator/`. Carreguei a ROM pelo seletor de arquivo local. Por edição, restaurei um estado da abertura, configurei o fator 4.0 e acionei a opção Fast Forward do próprio player. Alternei as velocidades na ordem 1, 4, 4, 1, 1, 4. Medi com relógio monotônico até o contador do núcleo avançar ao menos 240 quadros. A tabela traz a mediana de três tempos por velocidade, normalizados para 240 quadros. Uma leitura terminou no quadro 241. A economia de relógio foi de cerca de 74% neste trecho.
+
+Na Normal, repeti a medição durante uma caminhada a partir do save de Pallet. Com o mesmo estado inicial em frente ao laboratório, mantive a direção esquerda por 240 quadros até a placa junto às flores. O tempo mediano caiu de **3,999 s para 1,109 s**, um ganho de **3,61×**, ou **72% menos tempo de relógio**. Red chegou à mesma posição nas seis repetições. [Partida](provas/pallet-inicio.png) · [Chegada a 1×](provas/pallet-1x.png) · [Chegada a 4×](provas/pallet-4x.png)
+
+No núcleo nativo mGBA 0.10.5, comparei a página em que Oak se apresenta. Desde um toque de A na página anterior, contei os quadros até as duas linhas coincidirem com a imagem final. Usei a área de texto sem a seta piscante e mantive A solto depois do primeiro quadro. A região final dos pixels coincidiu nos quatro casos. A página precisou de 159 quadros a menos em FAST. A 1×, a espera caiu de cerca de 3,57 s para 0,90 s. O relógio de 0:08 do save é tempo do jogo. A duração de uma campanha completa ainda precisa ser medida. [Página cronometrada](provas/oak-fala-cronometrada.png) · [Medições brutas e hashes](medicoes.json)
+
+## Revisão das falas e pré-requisitos
+
+- **Oak deixa parte de uma fala na tela.** Em New Game → Kanto, logo depois de Oak se apresentar, aparece “This is what we call a ‘POKéMON.’” e a linha de baixo ainda diz “or the SEVII ISLANDS.”. Reproduzi a mistura nas duas ROMs, inclusive com intervalos de 360 quadros entre toques. A fala de boas-vindas nos arquivos do projeto termina com essa referência às ilhas. Para a IA 1, revisar a passagem de uma página à seguinte na abertura e retestar os dois textos com MID e FAST. [Normal](provas/oak-fala-normal.png) · [Hard](provas/oak-fala-hard.png) · [Texto da abertura](../../tools/hoenn/intro_region_menu.c.inc)
+- **O caminhão pede uma escolha já feita.** O jogo registra Kanto antes de Oak. Depois da escolha de Red, a instrução “Choose your starting region. Then choose your home town!” abre diretamente a lista de cidades de Kanto. Para a abertura atual, “Choose your home town in KANTO.” descreve a ação disponível. A proposta de redesenhar a abertura segue em revisão pelo autor. [Instrução](provas/instrucao-caminhao.png) · [Menu que abre a seguir](provas/menu-cidades.png)
+- **Rivais e Arceus.** Red encontrou Leaf no laboratório. A [tabela de roteiro](../roteiros-gen1-4/README.md) prevê Leaf no arco de Ho-Oh, Brendan no de Heatran e May no do trio dos lagos quando Red é protagonista. O [episódio de Porygon e Arceus](../roteiros-gen1-4/arceus.md) parte da conclusão da Galactic e prevê retomada da missão e reconhecimento de captura anterior. Esses capítulos aguardam aprovação do autor e validação futura.
+- **Primeiro encontro dos viajantes.** Eren foi liberado e enfrentado na Rota 4 com uma insígnia. O próximo viajante previsto é Luffy, a partir de duas insígnias totais. [Ordem dos encontros](../../docs/historia-e-missoes.md#eren-e-luffy)
+
+A base foi `4037467729fa85b9c874db672a09b169393efe98`. As cópias privadas de Gen 1–4 Normal e Hard receberam, em ordem, os seis BPS de atlas-route-pruning, pwt-complete-rosters, sootopolis-rescue, titan-story, crossover-badges e pwt-arena-positions. Os SHA-256 finais coincidiram com o manifesto. As mudanças desta branch se concentram no diário, nas provas e nos saves da IA 6. [Manifesto das ROMs](../../mods/hoenn/pwt-arena-positions/validation.json) · [Divisão de responsabilidades](../PLANO-SEIS-IAS-GEN1-4.md)

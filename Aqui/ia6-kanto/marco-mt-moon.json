@@ -1,0 +1,28 @@
+{
+  "arquivo": "normal-mt-moon-rocket.sav",
+  "sha256": "843e612490a99cb42a1731f268e77041b37b63a7982610073429dd2d5ddbb3bb",
+  "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+  "emulador": "mGBA 0.10.5",
+  "continue": {
+    "mapa": "MtMoon_B2F_Frlg",
+    "xy": [
+      41,
+      13
+    ],
+    "marcador_de_insignias_de_kanto": 1,
+    "Wartortle": {
+      "nivel": 21,
+      "hp": 53,
+      "hp_max": 62
+    },
+    "treinadores_derrotados": {
+      "Rocket 1": false,
+      "Rocket 2": false,
+      "Rocket 3": true,
+      "Rocket 4": false,
+      "Super Nerd Miguel": false
+    },
+    "fossil_recolhido": false,
+    "passos_de_repel_restantes": 600
+  }
+}
