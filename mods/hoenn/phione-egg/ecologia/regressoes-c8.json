@@ -56,5 +56,11 @@
     "test_source_drift_is_rejected_before_any_repair",
     "test_unreviewed_fragment_in_scripted_layout_rejects_the_batch",
     "test_wrong_donor_graphics_cannot_silently_replace_the_whole_small_boulder"
-  ]
+  ],
+  "controle_main": {
+    "commit": "c45c991d893ad638d2ac4a889e78d93f239f95a4",
+    "testes": 10,
+    "erros_identicos": 10,
+    "mensagem": "Redesign parent differs from the authenticated C8 source"
+  }
 }

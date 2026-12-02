@@ -55,7 +55,7 @@ O manifesto guarda o SHA-256 de cada save de origem, da ROM e do arquivo de prov
 
 Passaram os 12 testes de Sea Routes, o teste que reconstrói os dois patches, os verificadores da versão publicada e os 52 testes dos três módulos de ecologia costeira executados com as fontes históricas. A suíte Hoenn sem as fontes opcionais presentes na primeira execução completou 1.225 testes com 49 pulados.
 
-Com as fontes históricas reconstruídas, a execução ampliada de Hoenn teve **10 erros em 1.239 testes**. Quatro testes de mapas vizinhos e seis de reparo de pedras pararam na autenticação da base histórica C8. O conteúdo dos 32.250 arquivos-fonte confere com o manifesto histórico. Nove arquivos de metadados das camadas têm SHA-256 diferente. O diagnóstico registra os nomes e os hashes para que a IA 1 possa repetir os dez testes com os metadados originais. A integração na versão pública segue pendente. [Diagnóstico C8](../mods/hoenn/phione-egg/ecologia/regressoes-c8.json)
+Com as fontes históricas reconstruídas, a execução ampliada de Hoenn teve **10 erros em 1.239 testes**. Quatro testes de mapas vizinhos e seis de reparo de pedras pararam na autenticação da base histórica C8. O conteúdo dos 32.250 arquivos-fonte confere com o manifesto histórico. Nove arquivos de metadados das camadas têm SHA-256 diferente. O diagnóstico registra os nomes e os hashes para que a IA 1 possa repetir os dez testes com os metadados originais. Repeti os mesmos dez casos com os validadores da `main` no commit `c45c991d` e a mesma fonte reconstruída. Os dez deram o mesmo erro antes de executar as verificações de terreno. A integração na versão pública segue pendente. [Diagnóstico C8](../mods/hoenn/phione-egg/ecologia/regressoes-c8.json)
 
 ## Como testar a candidata
 
