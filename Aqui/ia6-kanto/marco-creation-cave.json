@@ -1,0 +1,178 @@
+{
+  "edicao": "Gen 1–4 Normal",
+  "camada": "phione-frontier",
+  "rom_sha256": "766ba3fb327bdee60172b973dbd7a36ec383470098923e206a088eddd2fa7a76",
+  "emulador": "mGBA 0.10.5",
+  "metodo": "Continue em sessão nova com cópia de cada bateria. Comparei os marcadores de captura com as espécies da equipe e das caixas do PC, o ID do treinador original e a bola.",
+  "retomadas": [
+    {
+      "arquivo": "normal-campeao-kanto-e-hoenn.sav",
+      "sha256": "a4378e59f9298606dc8873c3111c53a0477d59315f1ea44c60949508019bcc42",
+      "mapa": "Pallet Town",
+      "id_mapa": [
+        38,
+        1
+      ],
+      "posicao": [
+        6,
+        6
+      ],
+      "inicial_pid": "0x7169b04c",
+      "inicial_nivel": 76,
+      "texto": "FAST",
+      "insignias": {
+        "Kanto": 8,
+        "Hoenn": 8,
+        "extras": 8
+      },
+      "campeao_kanto": true,
+      "campeao_hoenn": true,
+      "etapa_galactic": 7,
+      "master_balls": 0,
+      "marcadores_de_captura": {
+        "Dialga": false,
+        "Palkia": false,
+        "Giratina": false,
+        "Arceus": false
+      },
+      "lendarios_encontrados": {}
+    },
+    {
+      "arquivo": "normal-creation-antes-de-arceus.sav",
+      "sha256": "e581034d0bfc89c25336e28b0773289134bd2c114f19be3d694ad9da949e6929",
+      "mapa": "Creation Cave",
+      "id_mapa": [
+        83,
+        11
+      ],
+      "posicao": [
+        17,
+        4
+      ],
+      "inicial_pid": "0x7169b04c",
+      "inicial_nivel": 76,
+      "texto": "FAST",
+      "insignias": {
+        "Kanto": 8,
+        "Hoenn": 8,
+        "extras": 8
+      },
+      "campeao_kanto": true,
+      "campeao_hoenn": true,
+      "etapa_galactic": 7,
+      "master_balls": 1,
+      "marcadores_de_captura": {
+        "Dialga": true,
+        "Palkia": true,
+        "Giratina": true,
+        "Arceus": false
+      },
+      "lendarios_encontrados": {
+        "Dialga": {
+          "especie": 483,
+          "local": "equipe",
+          "posicao": 6
+        },
+        "Palkia": {
+          "especie": 484,
+          "local": "PC",
+          "posicao": 1,
+          "caixa": 1
+        },
+        "Giratina": {
+          "especie": 487,
+          "local": "PC",
+          "posicao": 2,
+          "caixa": 1
+        }
+      }
+    },
+    {
+      "arquivo": "normal-creation-arceus.sav",
+      "sha256": "1edc5d9279a5fda35c0d8449eb31432124bc6ccd2d7ec7be71833dba4e758c0e",
+      "mapa": "Creation Cave",
+      "id_mapa": [
+        83,
+        11
+      ],
+      "posicao": [
+        10,
+        10
+      ],
+      "inicial_pid": "0x7169b04c",
+      "inicial_nivel": 76,
+      "texto": "FAST",
+      "insignias": {
+        "Kanto": 8,
+        "Hoenn": 8,
+        "extras": 8
+      },
+      "campeao_kanto": true,
+      "campeao_hoenn": true,
+      "etapa_galactic": 7,
+      "master_balls": 0,
+      "marcadores_de_captura": {
+        "Dialga": true,
+        "Palkia": true,
+        "Giratina": true,
+        "Arceus": true
+      },
+      "lendarios_encontrados": {
+        "Dialga": {
+          "especie": 483,
+          "local": "equipe",
+          "posicao": 6
+        },
+        "Palkia": {
+          "especie": 484,
+          "local": "PC",
+          "posicao": 1,
+          "caixa": 1
+        },
+        "Giratina": {
+          "especie": 487,
+          "local": "PC",
+          "posicao": 2,
+          "caixa": 1
+        },
+        "Arceus": {
+          "especie": 493,
+          "local": "PC",
+          "posicao": 3,
+          "caixa": 1
+        }
+      }
+    }
+  ],
+  "encontros": [
+    {
+      "pokemon": "Dialga",
+      "master_balls_antes": 4,
+      "master_balls_depois": 3
+    },
+    {
+      "pokemon": "Palkia",
+      "master_balls_antes": 3,
+      "master_balls_depois": 2
+    },
+    {
+      "pokemon": "Giratina",
+      "master_balls_antes": 2,
+      "master_balls_depois": 1
+    },
+    {
+      "pokemon": "Arceus",
+      "master_balls_antes": 1,
+      "master_balls_depois": 0
+    }
+  ],
+  "revisita_apos_captura": {
+    "sala": "Arceus",
+    "posicao_original_do_ator": [
+      15,
+      4
+    ],
+    "ator_visivel": false,
+    "novo_encontro": false
+  }
+}
