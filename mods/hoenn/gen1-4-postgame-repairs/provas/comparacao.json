@@ -1,0 +1,668 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "edition_scope": [
+    "Gen 1\u20134 Hard",
+    "Gen 1\u20134 Normal"
+  ],
+  "read_only_checkpoints": true,
+  "travel_prepared_before_initial_cases_only": true,
+  "native_galactic_finale_regular_stats": true,
+  "cell_center_coordinates": [
+    [
+      6,
+      6
+    ],
+    [
+      15,
+      6
+    ],
+    [
+      24,
+      6
+    ]
+  ],
+  "editions": {
+    "hard": {
+      "rom_sha256": "a4ccf60f3a47faef2b17d1a4b80b72289f4dd3f43e5360d7a01eb8825ef8750b",
+      "batteries": {
+        "galactic-concluida": {
+          "file": "hard-galactic-concluida.sav",
+          "sha256": "03e3897e0c3c8e0dc402bf5f36c8c85d596b680875ea1f5d5bcaf5893c844e21"
+        },
+        "tidal-slateport": {
+          "file": "hard-tidal-slateport.sav",
+          "sha256": "242f3873a9146926505b56f3f850a9f1db6b6e4e0a9e794a21fadbe17488c9e4"
+        }
+      },
+      "checkpoints": {
+        "galactic-final-start": {
+          "position": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0,
+          "cell_center_collision": [
+            3,
+            3,
+            3
+          ],
+          "reward_item_ids": [
+            0,
+            0,
+            0
+          ]
+        },
+        "Campanha22-Galactic-cold": {
+          "position": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 7,
+          "cell_center_collision": [
+            0,
+            0,
+            0
+          ],
+          "reward_item_ids": [
+            792,
+            794,
+            793
+          ]
+        },
+        "Galactic-Candidate-cold": {
+          "position": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 7,
+          "cell_center_collision": [
+            0,
+            0,
+            0
+          ],
+          "reward_item_ids": [
+            792,
+            794,
+            793
+          ]
+        },
+        "galactic-room6-exited": {
+          "position": [
+            36,
+            3,
+            24,
+            66
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 7
+        },
+        "galactic-room6-reentered": {
+          "position": [
+            15,
+            34,
+            83,
+            21
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 7,
+          "cell_center_collision": [
+            0,
+            0,
+            0
+          ],
+          "reward_item_ids": [
+            792,
+            794,
+            793
+          ]
+        },
+        "tidal-aboard": {
+          "position": [
+            1,
+            10,
+            25,
+            41
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 5,
+          "galactic_stage": 0
+        },
+        "tidal-cabin-door": {
+          "position": [
+            13,
+            16,
+            25,
+            43
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 6,
+          "galactic_stage": 0
+        },
+        "tidal-arrived-slateport": {
+          "position": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 8,
+          "galactic_stage": 0
+        },
+        "Tidal-Slateport-cold": {
+          "position": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 8,
+          "galactic_stage": 0
+        },
+        "tidal-arrived-lilycove": {
+          "position": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 4,
+          "galactic_stage": 0
+        },
+        "tidal-frontier-arrival": {
+          "position": [
+            19,
+            67,
+            26,
+            4
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 8,
+          "galactic_stage": 0
+        },
+        "tidal-frontier-back-lilycove": {
+          "position": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 8,
+          "galactic_stage": 0
+        },
+        "world-frontier-17-end": {
+          "position": [
+            16,
+            13,
+            76,
+            59
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": false,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "world-frontier-18-end": {
+          "position": [
+            20,
+            71,
+            26,
+            4
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": false,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "tidal-lily-pre-liga": {
+          "position": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": false,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "tidal-lily-sem-ticket": {
+          "position": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "tidal-slate-pre-liga": {
+          "position": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": false,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "tidal-slate-sem-ticket": {
+          "position": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        }
+      },
+      "walked_to_cell_centers_after_cold_continue": [
+        [
+          6,
+          6
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          24,
+          6
+        ]
+      ]
+    },
+    "normal": {
+      "rom_sha256": "32ec3f5fd1ed54f806bf7f249d0747aed4d9cb802023f5df49203c402a2703ef",
+      "batteries": {
+        "galactic-concluida": {
+          "file": "normal-galactic-concluida.sav",
+          "sha256": "0b51aac6a407afad7f14b4c3ecf4bc65731101ace5cdda0b4774198377516d1d"
+        },
+        "tidal-slateport": {
+          "file": "normal-tidal-slateport.sav",
+          "sha256": "fd650b1c3e12c1d9502129e8e5f00493a1897a908aac18158e27290f87593dc1"
+        }
+      },
+      "checkpoints": {
+        "galactic-final-start": {
+          "position": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0,
+          "cell_center_collision": [
+            3,
+            3,
+            3
+          ],
+          "reward_item_ids": [
+            0,
+            0,
+            0
+          ]
+        },
+        "Campanha22-Galactic-cold": {
+          "position": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 7,
+          "cell_center_collision": [
+            0,
+            0,
+            0
+          ],
+          "reward_item_ids": [
+            792,
+            794,
+            793
+          ]
+        },
+        "Galactic-Candidate-cold": {
+          "position": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 7,
+          "cell_center_collision": [
+            0,
+            0,
+            0
+          ],
+          "reward_item_ids": [
+            792,
+            794,
+            793
+          ]
+        },
+        "galactic-room6-exited": {
+          "position": [
+            36,
+            3,
+            24,
+            66
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 7
+        },
+        "galactic-room6-reentered": {
+          "position": [
+            15,
+            34,
+            83,
+            21
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 7,
+          "cell_center_collision": [
+            0,
+            0,
+            0
+          ],
+          "reward_item_ids": [
+            792,
+            794,
+            793
+          ]
+        },
+        "tidal-aboard": {
+          "position": [
+            1,
+            10,
+            25,
+            41
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 5,
+          "galactic_stage": 0
+        },
+        "tidal-cabin-door": {
+          "position": [
+            13,
+            16,
+            25,
+            43
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 6,
+          "galactic_stage": 0
+        },
+        "tidal-arrived-slateport": {
+          "position": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 8,
+          "galactic_stage": 0
+        },
+        "Tidal-Slateport-cold": {
+          "position": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 8,
+          "galactic_stage": 0
+        },
+        "tidal-arrived-lilycove": {
+          "position": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 4,
+          "galactic_stage": 0
+        },
+        "tidal-frontier-arrival": {
+          "position": [
+            19,
+            67,
+            26,
+            4
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 8,
+          "galactic_stage": 0
+        },
+        "tidal-frontier-back-lilycove": {
+          "position": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "ss_ticket_slot": true,
+          "hoenn_champion": true,
+          "met_scott": true,
+          "scott_state": 1,
+          "tidal_state": 8,
+          "galactic_stage": 0
+        },
+        "world-frontier-17-end": {
+          "position": [
+            16,
+            13,
+            76,
+            59
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": false,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "world-frontier-18-end": {
+          "position": [
+            20,
+            71,
+            26,
+            4
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": false,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "tidal-lily-pre-liga": {
+          "position": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": false,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "tidal-lily-sem-ticket": {
+          "position": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "tidal-slate-pre-liga": {
+          "position": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": false,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        },
+        "tidal-slate-sem-ticket": {
+          "position": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "ss_ticket_slot": false,
+          "hoenn_champion": true,
+          "met_scott": false,
+          "scott_state": 0,
+          "tidal_state": 0,
+          "galactic_stage": 0
+        }
+      },
+      "walked_to_cell_centers_after_cold_continue": [
+        [
+          6,
+          6
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          24,
+          6
+        ]
+      ]
+    }
+  }
+}

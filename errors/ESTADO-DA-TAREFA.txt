@@ -1,3 +1,7 @@
+2/12/2026 — IA 2 CORRIGIU PRISÃO GALACTIC E S.S. TIDAL NAS CANDIDATAS GEN 1–4
+
+Pedido mais recente: “Continue, não fique parando, continue”. O PR #134 foi integrado à main. Dois BPS novos corrigem a paleta 15 fora da faixa de cenário, aplicam o estado das celas após a inicialização da grade e restauram os atendentes do S.S. Tidal. Repeti o final, as três celas, a saída e reentrada, SAVE e Continue, inclusive com as baterias antigas. Em ambas as edições, mostrei o bilhete, joguei a travessia Lilycove–Slateport com Scott, retornei a Lilycove e fiz Slateport–Frontier–Lilycove. Conferi os controles sem campeão ou sem bilhete e a qualificatória em 17 e 18. Patches, saves, hashes e 36 leituras de estado em mods/hoenn/gen1-4-postgame-repairs. Pendência: IA 1 integrar e publicar as duas candidatas.
+
 2/12/2026 — IA 2 CONCLUIU O CAPÍTULO GALACTIC NAS DUAS GEN 1–4
 
 Pedido mais recente: “Ok, continue até o final”. Normal e Hard chegaram ao desfecho com os 19 recrutas e as quatro lutas finais vencidas por controles e atributos regulares. O Continue preservou etapa 7, todos os recrutas, as três recompensas e 22 insígnias. O deslocamento entre compartimentos usou teletransporte de Continue. Durante o teste foram reproduzidos gráficos corrompidos e a abertura parcial das celas laterais. Provas e baterias finais em Aqui/provas-ia2-gen1-4/galactic-final. Defeito registrado em errors/2026-12-02-galactic-celas-e-graficos.txt para a frente de mapas. A integração dos dois BPS de acesso à qualificatória continua pendente.

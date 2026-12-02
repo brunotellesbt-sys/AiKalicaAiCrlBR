@@ -1,3 +1,7 @@
+## 2/12/2026 — IA 2 corrigiu a prisão e o S.S. Tidal nas candidatas Gen 1–4
+
+Após “Continue, não fique parando, continue”, confirmei o merge do #134 e corrigi a paleta da prisão e o carregamento das celas em dois BPS de pós-jogo. Repeti o final em ambas, atravessei as três celas e voltei pela Room 6. O Continue de saves antigos e novos preservou a abertura e as recompensas. Restabeleci os atendentes nativos do S.S. Tidal e testei Lilycove, Slateport, o encontro com Scott, o retorno e a ida à Frontier. O mGBA também repetiu a recusa com 17 e a chegada com 18 na rede mundial. A integração no player continua com a IA 1. [Candidatas e provas](../mods/hoenn/gen1-4-postgame-repairs/README.md)
+
 ## 2/12/2026 — IA 2 concluiu a Galactic nas duas Gen 1–4
 
 Após “Ok, continue até o final”, venci os 19 recrutas, entrei na prisão pela Room 6 e joguei as quatro lutas finais até Giratina com atributos regulares em Normal e Hard. O Continue a frio confirmou a etapa 7, os 19 recrutas e os três itens de recompensa. O capítulo terminou com 22 insígnias e oito vitórias dos viajantes. Usei teletransporte para abreviar deslocamentos e preparar o antecedente de Rayquaza conforme o checkpoint do resgate. A prisão já mostra gráficos corrompidos ao entrar, e os centros das duas celas laterais retêm colisão após o fim. [Diário e saves finais](../Aqui/IA2-DIARIO-GEN1-4.md#final-da-galactic-e-retomada-no-pós-jogo) · [Erro do mapa](../errors/2026-12-02-galactic-celas-e-graficos.txt)
