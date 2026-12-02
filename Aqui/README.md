@@ -1,8 +1,10 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**Integração da IA 1** · [Atlas das rotas atualizadas](IA1-INTEGRACAO-GEN1-4.md#atlas-das-rotas-jogáveis) · [ROMs de Phione e Frontier e testes no jogo](IA1-INTEGRACAO-GEN1-4.md).
+
 **Entrega da IA 5** · [Pokédex, fases de insígnias, percursos e patches atuais](IA5-ACESSO-E-POKEDEX.md) · [Phione e inventário original do PR #130](IA5-PHIONE-E-ECOLOGIA.md).
 
-Para trabalhar nas edições Normal e Hard, abra o [plano, a divisão por IA e os pontos de integração](PLANO-SEIS-IAS-GEN1-4.md). A IA 3 e a IA 4 usam a [fila única de mapas](mapas-seis-ias-gen1-4.tsv). Os [roteiros para revisão do autor](roteiros-gen1-4/README.md) reúnem as quatro aventuras, a escolha condicional dos rivais, a abertura e os eventos originais. Phione é obtido exclusivamente do ovo de Manaphy + Ditto. Esta conversa assume a **IA 5**. Consulte a [medição de fast-forward e texto FAST](IA5-VELOCIDADE-E-TEXTO.md) nas duas ROMs. Os registros históricos de outras edições seguem abaixo.
+Para trabalhar nas edições Normal e Hard, abra o [plano, a divisão por IA e os pontos de integração](PLANO-SEIS-IAS-GEN1-4.md). A IA 3 e a IA 4 usam a [fila única de mapas](mapas-seis-ias-gen1-4.tsv). Os [roteiros para revisão do autor](roteiros-gen1-4/README.md) reúnem as quatro aventuras, a escolha condicional dos rivais, a abertura e os eventos originais. Phione é obtido exclusivamente do ovo de Manaphy + Ditto. Consulte a [medição de fast-forward e texto FAST](IA5-VELOCIDADE-E-TEXTO.md) nas duas ROMs. Os registros históricos de outras edições seguem abaixo.
 
 28/11/2026 — Na arena do PWT, conferir no mGBA o adversário e o jogador durante o anúncio da rodada. A captura anterior mostrava a pista vazia mesmo com o teste aprovado. O registro da correção e as capturas das cinco edições estão em mods/hoenn/pwt-arena-positions/README.md.
 

@@ -15,12 +15,20 @@ def sync_roms(output,rows):
  (destination/'SHA256SUMS').write_bytes((output/'SHA256SUMS').read_bytes())
 
 def package(source,output):
- source=Path(source);output=Path(output);output.mkdir(parents=True,exist_ok=True);base=(source/'pokeemerald.gba').read_bytes()
+ source=Path(source);output=Path(output)
+ frontier_marker = source / '.journey-phione-frontier'
+ generations = [(4,493),(9,1025)]
+ if frontier_marker.is_file():
+  public = (ROOT/'roms', ROOT/'roms/rom-de-teste', ROOT/'mods/hoenn/versions')
+  if output.resolve() in (path.resolve() for path in public):
+   raise ValueError('Stage the integrated Gen 1–4 editions through stage_pages.py to preserve the release bases')
+  generations = [(4,493)]
+ output.mkdir(parents=True,exist_ok=True);base=(source/'pokeemerald.gba').read_bytes()
  nm=subprocess.check_output([str(ROOT/'.local/arm-binutils/usr/bin/arm-none-eabi-nm'),'-S',str(source/'pokeemerald.elf')],text=True)
  m=re.search(r'^(\w+) (\w+) R gJourneyBuildRules$',nm,re.M);assert m,'Build rules must be a separate ROM record'
  at,size=int(m[1],16)-0x08000000,int(m[2],16);assert size==4 and base[at:at+4]==struct.pack('<HBB',1025,1,0)
  rows=[]
- for generation,maxdex in [(4,493),(9,1025)]:
+ for generation,maxdex in generations:
   for difficulty,perfect in [('Normal',0),('Hard',1)]:
    raw=bytearray(base);raw[at:at+4]=struct.pack('<HBB',maxdex,perfect,0)
    title=f'JOURNEY G{generation} {difficulty[0]}'.encode().ljust(12,b' ')[:12];raw[0xA0:0xAC]=title;raw[0xBD]=(-sum(raw[0xA0:0xBD])-0x19)&255
@@ -36,7 +44,10 @@ def package(source,output):
  arena_marker=source/'.journey-pwt-arena-positions'
  crossover_marker=source/'.journey-crossover-badges'
  if arena_marker.exists() or crossover_marker.exists() or titan_marker.exists() or rescue_marker.exists() or pwt_marker.exists() or (source/'.journey-pwt-galar-za-megas').exists() or (source/'.journey-pwt-official-parties').exists():
-  if arena_marker.exists():
+  if frontier_marker.is_file():
+   from prepare_phione_frontier import PRIOR,LAYER
+   pwt_marker=frontier_marker
+  elif arena_marker.exists():
    from prepare_pwt_arena_positions import PRIOR,LAYER
    pwt_marker=arena_marker
   elif crossover_marker.exists():

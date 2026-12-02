@@ -1,3 +1,7 @@
+## 2/12/2026 — IA 1 integrou Phione e a viagem da qualificatória
+
+A candidata da Gen 1–4 Normal e Hard reúne a regra de Phione da IA 5 e a viagem da IA 2. O script do porto usa a condição nativa da qualificatória antes de verificar os requisitos da viagem regular. A creche e o porto passaram pelos controles do mGBA nos mesmos dois binários. As correções adicionais da prisão e do serviço local do S.S. Tidal entregues no PR #135 aguardam o lote seguinte. [Registro da integração](../Aqui/IA1-INTEGRACAO-GEN1-4.md) · [Provas e ROMs identificadas](../mods/hoenn/phione-frontier/validation.json)
+
 ## 02/12/2026 — IA 5 · Pokédex e acesso em Gen 1–4
 
 Pedido mais recente do autor: “Continue”. O PR #130 já foi integrado ao repositório. A IA 5 corrigiu as legendas de seis espécies, conferiu as 493 entradas e testou os limites das três fases nas duas ROMs. Os testes incluem a creche com FAST confirmado, jogos novos na Ilha 6 e percursos com saves das IAs 2 e 6. A IA 1 recebe dois deltas sobre as candidatas Phione do #130. Falta aplicar as mudanças na fonte integrada e repetir os percursos que dependem do terreno final. Relatório em Aqui/IA5-ACESSO-E-POKEDEX.md, hashes e provas em mods/hoenn/dex-habitat-hints/validation.json.

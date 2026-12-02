@@ -1,0 +1,50 @@
+{
+  "layer": "phione-frontier",
+  "base_layer": "pwt-arena-positions",
+  "marker_sha256": "28634c8f1c34b1493edf2f87294646c6a5aca6c196eb7fba503353af9c15a837",
+  "elf_sha256": "08010f3c2790606f72fdca4999008e5ad62468139d69047228c746fd46d6220a",
+  "compiled_rom_sha256": "2f25e990dfa2db01e8ae6758ac42a4a6dd8c239e5b9c48e107e2600f3c7c6a56",
+  "compiled_header_hex": "504f4b454d4f4e20454d4552425045453031960000000000000000000072",
+  "rules_offset": 9218392,
+  "editions": {
+    "Normal": {
+      "base_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "patch_sha256": "4b679b11086846400a417b77b3e9c9f9b488a3f25f01171b9fd6d1fbf653b452",
+      "rom_sha256": "766ba3fb327bdee60172b973dbd7a36ec383470098923e206a088eddd2fa7a76",
+      "native_zip_sha256": "985977975dcb52ea2e2483152830078b250648e12a113a2b340f4e5f46c35670",
+      "atlas_png_sha256": {
+        "atlas-Normal-1x.png": "a077085c3d78233208189325dfe2b57a432d18eb5a903ff6db13afb20a500e13",
+        "atlas-Normal-2x.png": "6bf20a322cd0239916654dd2a8e7126eaedb8fec375f75c3facc0b2343839b4d"
+      }
+    },
+    "Hard": {
+      "base_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "patch_sha256": "705adda0d0905774bf8e3acb33d4d08353e8e40a2b0ea303e79753ae3d87cf4d",
+      "rom_sha256": "0dd6f8bdac897b2d2a6db34ce6649ed769a96719afc419b5d62561d804d9ab8e",
+      "native_zip_sha256": "447e02bd7a3b189bf72ff288a98d081dbbab27b1341f6c8c932ca00f9351ef71",
+      "atlas_png_sha256": {
+        "atlas-Hard-1x.png": "a077085c3d78233208189325dfe2b57a432d18eb5a903ff6db13afb20a500e13",
+        "atlas-Hard-2x.png": "6bf20a322cd0239916654dd2a8e7126eaedb8fec375f75c3facc0b2343839b4d"
+      }
+    }
+  },
+  "atlas_offsets": {
+    "JourneyAtlasScene023": 21604936,
+    "JourneyAtlasScene024": 21608932,
+    "JourneyAtlasScene056": 21746008,
+    "JourneyAtlasSea119": 21597172,
+    "JourneyAtlasSea130": 21604852,
+    "JourneyAtlasSea132": 21606168,
+    "JourneyAtlasSea139": 21608556,
+    "JourneyAtlasSea140": 21608704,
+    "JourneyAtlasSea142": 21610320,
+    "JourneyAtlasSea326": 21748740,
+    "JourneyAtlasSea361": 21778496,
+    "JourneyAtlasSea372": 21787296,
+    "JourneyAtlasSea378": 21789552,
+    "sWorldTiles": 10399496,
+    "sWorldTilemap": 10397448,
+    "sWorldPalette": 9537000,
+    "sWorldDetailPixels": 10332632
+  }
+}

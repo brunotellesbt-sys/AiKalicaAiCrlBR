@@ -20,6 +20,8 @@ ARENA_BROWSER_EVIDENCE = ROOT / 'mods/hoenn/versions-validation/browser-pwt-aren
 
 
 def browser_evidence(release):
+    if release.get('validation_scope') == 'phione-frontier':
+        return ROOT / 'mods/hoenn/versions-validation/browser-phione-frontier/browser-versions.json'
     if release.get('validation_scope') == 'pwt-arena-positions':
         return ARENA_BROWSER_EVIDENCE
     if release.get('validation_scope') == 'crossover-badges':
@@ -77,6 +79,10 @@ def stage_current_editions(site, release):
             arena = verify_arena(ARENA, output=games, base_directory=games)
             profiles = arena['editions']
             scope = arena['layer']
+        if scope == 'pwt-arena-positions':
+            from verify_phione_frontier import stage as stage_phione_frontier
+            profiles = stage_phione_frontier(games, profiles)
+            scope = 'phione-frontier'
         variants = [{key: row[key] for key in ('file', 'bytes', 'max_national', 'perfect_trainer_ivs')}
                     for row in release['variants']]
         for row in variants:
