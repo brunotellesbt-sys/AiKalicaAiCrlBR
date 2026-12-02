@@ -1,3 +1,7 @@
+## 2/12/2026 — IA 2 concluiu o resgate e a Caverna dos Titãs
+
+Após “Ok, continue até o final”, retomei as campanhas de 22 insígnias em Normal e Hard. Em cópias com o antecedente de Rayquaza preparado, completei o resgate do capitão e Luffy, entrei em Wishstar e segui pelos Titãs até Groudon. SAVE e Continue a frio confirmaram o resgate na etapa 4, os Titãs na etapa 8 e os oito duelos dos viajantes. As viagens entre capítulos usaram teletransporte de Continue. Próximo passo na branch `work/ia2-final-gen1-4`: finalizar as batalhas da Galactic. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md#resgate-em-sootopolis-wishstar-e-caverna-dos-titãs)
+
 ## 2/12/2026 — IA 2 testou o acesso à Frontier antes da Liga
 
 Após “Continue até finalizar. Pode avançar bem mais.”, preparei dois BPS para as Gen 1–4 do player. A rede mundial de Dewford recusou com 17 insígnias, embarcou com 18 e 20 e entregou o jogador ao cais. O caminho a pé levou à reunião da qualificatória. O retorno chegou a Vermilion e o Continue a frio preservou a posição no cais. O controle com 20 e qualificatória vencida preservou os requisitos regulares. O #132 já está integrado. Avanço posterior segue em work/ia2-final-gen1-4. [Patches, prova e hashes](../mods/hoenn/frontier-qualifier-access/README.md)

@@ -271,3 +271,9 @@ Partindo dos saves de campeão de Hoenn, venci Bugsy e Oak nas duas edições. C
 ### Copa da Geração 1 com equipe competitiva
 
 Repeti a inscrição com Garchomp, Starmie, Dragonite, Infernape, Scizor e Tyranitar. Preparei o elenco com golpes, EVs, IVs e itens distintos numa cópia do save para a Copa. O jogo fez a normalização para o nível 50. Durante a copa, usei somente os controles e o mGBA acelerado. As duas execuções chegaram ao título e receberam 10 BP. O retorno à recepção e o Continue preservaram os 10 BP e restauraram os 600 bytes da equipe inscrita. [Normal](provas-ia2-gen1-4/pwt-gen1-equipe-regular/normal-10BP.png) · [Hard](provas-ia2-gen1-4/pwt-gen1-equipe-regular/hard-10BP.png) · [Bateria de entrada, resultados e controles](provas-ia2-gen1-4/pwt-gen1-equipe-regular/comparacao.json)
+
+### Resgate em Sootopolis, Wishstar e Caverna dos Titãs
+
+Retomei as campanhas de 22 insígnias e preparei numa cópia o estado anterior da história de Rayquaza e a chegada ao porto. Falei com o capitão e embarquei em Sootopolis. Atravessei o trecho de Surf, encontrei Manaphy e os náufragos e sinalizei para Lugia. A cena mostrou Articuno contendo o spray, Zapdos iluminando o canal e Moltres aquecendo os sobreviventes após Luffy trazê-los a terra. O retorno ao porto gravou a etapa 4 do resgate em Normal e Hard. [Cena do resgate](provas-ia2-gen1-4/resgate-e-titas/hard-resgate-cena-10.png)
+
+Entrei em Wishstar pelo portal de Fiery Path e falei com Eren e Jirachi. Na Caverna dos Titãs, entrei pela porta e percorri os encontros de Maria, Rose e Sina, seguidos de Regigigas e Groudon. SAVE e Continue a frio confirmaram o resgate na etapa 4, os Titãs na etapa 8 e as oito vitórias dos viajantes nas duas edições. Usei o teletransporte de Continue para encurtar as viagens entre capítulos. [Saves, capturas e hashes](provas-ia2-gen1-4/resgate-e-titas/comparacao.json)
