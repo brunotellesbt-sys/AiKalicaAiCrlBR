@@ -1,3 +1,7 @@
+## 2/12/2026 — IA 2 concluiu a Galactic nas duas Gen 1–4
+
+Após “Ok, continue até o final”, venci os 19 recrutas, entrei na prisão pela Room 6 e joguei as quatro lutas finais até Giratina com atributos regulares em Normal e Hard. O Continue a frio confirmou a etapa 7, os 19 recrutas e os três itens de recompensa. O capítulo terminou com 22 insígnias e oito vitórias dos viajantes. Usei teletransporte para abreviar deslocamentos e preparar o antecedente de Rayquaza conforme o checkpoint do resgate. A prisão já mostra gráficos corrompidos ao entrar, e os centros das duas celas laterais retêm colisão após o fim. [Diário e saves finais](../Aqui/IA2-DIARIO-GEN1-4.md#final-da-galactic-e-retomada-no-pós-jogo) · [Erro do mapa](../errors/2026-12-02-galactic-celas-e-graficos.txt)
+
 ## 2/12/2026 — IA 2 concluiu o resgate e a Caverna dos Titãs
 
 Após “Ok, continue até o final”, retomei as campanhas de 22 insígnias em Normal e Hard. Em cópias com o antecedente de Rayquaza preparado, completei o resgate do capitão e Luffy, entrei em Wishstar e segui pelos Titãs até Groudon. SAVE e Continue a frio confirmaram o resgate na etapa 4, os Titãs na etapa 8 e os oito duelos dos viajantes. As viagens entre capítulos usaram teletransporte de Continue. Próximo passo na branch `work/ia2-final-gen1-4`: finalizar as batalhas da Galactic. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md#resgate-em-sootopolis-wishstar-e-caverna-dos-titãs)
