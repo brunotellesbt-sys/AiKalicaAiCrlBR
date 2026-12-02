@@ -1,3 +1,11 @@
+## 1/12/2026 — IA 2 venceu o terceiro Luffy e o terceiro Eren em Normal e Hard
+
+Após “Continue”, confirmei Luffy no convés do Navio Abandonado com 11 insígnias e a vitória da Rota 13, e Eren na Rota 17 com 13 e a vitória da Rota 112. A comparação partiu dos saves pós-segundo encontro de cada edição. Usei cópias com insígnias adicionadas e teletransporte de Continue para as rotas, e subi a escada real da Rota 108. Os controles com uma insígnia a menos ou sem a vitória anterior ficaram sem abordagem. As quatro batalhas e o SAVE foram feitos pelos controles. Continue preservou `0x0680` e `0x000D`, e a volta aos pontos ficou sem nova abordagem. A atualização segue no PR #127. Restam Luffy na Ilha 6 com 15 insígnias, Eren na Rota 123 com 20, os percursos completos pela campanha e o mata-mata do PWT. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md#terceiro-luffy-no-navio-abandonado-e-terceiro-eren-na-rota-17)
+
+## 1/12/2026 — IA 2 venceu o segundo Eren e o segundo Luffy em Normal e Hard
+
+Após “Continue o trabalho”, confirmei Eren na Rota 112 com 5 insígnias e vitória na Rota 4, e Luffy na Rota 13 de Kanto com 7 insígnias e vitória na Rota 106. Em cada edição, ambos ficaram ausentes com uma insígnia a menos ou sem o encontro anterior vencido. Usei cópias de duas baterias de campanha, com insígnias acrescidas e chegada por teletransporte no Continue. Os quatro combates, a gravação e o reteste foram feitos pelos controles. O Continue a frio preservou os valores `0x0009` para Eren e `0x0280` para Luffy. Nenhum reapareceu depois de voltar ao ponto de abordagem. O PR #126 já foi integrado. Esta etapa segue na branch `work/ia2-viajantes-gen1-4`. Restam os terceiros e quartos encontros, os percursos sem preparação até as rotas, a chegada pela campanha à Frontier e o mata-mata do PWT. [Diário, saves e provas](../Aqui/IA2-DIARIO-GEN1-4.md#segundo-eren-e-segundo-luffy-nas-duas-edições)
+
 ## 1/12/2026 — IA 2 completou a fase de grupos do PWT nas duas edições
 
 Após “Continue”, joguei as quatro partidas da Copa da Geração 1 nas duas Gen 1–4, com a mesma equipe. Erika, Bruno, Red e Sabrina venceram nas duas. O jogador terminou com dois nocautes, zero pontos e eliminação. Da segunda partida em diante, registrei a mesma sequência de controles produzida por uma rotina de ataque e troca. Ao voltar à recepção, a equipe foi restaurada byte a byte. SAVE e Continue preservaram a restauração nos dois saves. A preparação de acesso por teletransporte e quatro capturas com Master Balls adicionadas está no diário. Pendentes o acesso natural à Frontier, o mata-mata com equipe competitiva e a retomada dos viajantes. [Provas no PR #126](../Aqui/IA2-DIARIO-GEN1-4.md)
@@ -1965,3 +1973,7 @@ Este lote resolve o desencontro documental do pacote, não a release172:
 8FAIL+1ERROR do gatefinal. Logs originais preservados com seu SHA. O usuário
 pretende fazer o merge, sem autorizar a IA a marcar release validada.
 Após reempacotar: verificar integridade, commit/push e conferir SHA remoto.
+
+01/12/2026 · IA 2 · Gen 1–4. A campanha Hard chegou a sete insígnias com vitória sobre Brock. A saída de Fiery Path acionou o segundo Eren com cinco e a divisa 14 → 13 de Kanto acionou o segundo Luffy com sete. A equipe de Hoenn venceu nas duas ROMs. Saves antes e depois em Aqui/provas-ia2-gen1-4/campanha-sete. Diário em Aqui/IA2-DIARIO-GEN1-4.md.
+
+01/12/2026 · IA 2 · Gen 1–4. Campanha Hard com 20 insígnias ganhas nos ginásios (6 Hoenn, 8 Kanto e 6 extras). Terceiro e quarto encontros de Eren e Luffy vencidos nas duas ROMs com cópias da equipe de Hoenn. Ambos os saves finais na Rota 123 registram 0x368d. Entradas, resultados e atalhos no diário Aqui/IA2-DIARIO-GEN1-4.md. Saves em Aqui/provas-ia2-gen1-4/quatro-encontros.

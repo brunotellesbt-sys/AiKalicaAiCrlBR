@@ -1,0 +1,897 @@
+{
+  "base_commit": "70d026ce2afedbb8fc74c0252e392ccdaccb0050",
+  "emulator": "mGBA 0.10.5",
+  "rom_layer": "pwt-arena-positions",
+  "text_speed": "FAST",
+  "idle_frames_after_reentry": 480,
+  "encounters": {
+    "Luffy": {
+      "map": "AbandonedShip_Deck",
+      "position_x_y_group_map": [
+        13,
+        14,
+        24,
+        54
+      ],
+      "required_total_badges": 11,
+      "editions": {
+        "hard": {
+          "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+          "source_save": {
+            "file": "../luffy-rota13/R13-apos-Luffy-hard.sav",
+            "sha256": "406ac99653f9ef81aebd2d9cdd05fb453dfd6d919aa9b57bf6a6bb662fba5f54"
+          },
+          "fixtures": [
+            {
+              "file": "hard-R108-Luffy-10.sav",
+              "sha256": "d09491d11486f21809442101303d7d972951a23a93e938ffb00fed275a2ffa07"
+            },
+            {
+              "file": "hard-R108-Luffy-11-sem-R13.sav",
+              "sha256": "9a4828617bcc2979be2eed38615e02ca2a5850cfb3bbbb821e6fc302e022befe"
+            },
+            {
+              "file": "hard-R108-Luffy-11.sav",
+              "sha256": "1fc5d75018031d4d54782918ed2e89943a4e1522772e18c9cd688c19e425c613"
+            }
+          ],
+          "test_results": {
+            "below_threshold": {
+              "badges_hoenn_kanto_extra": [
+                7,
+                3,
+                0
+              ],
+              "visit_mask": "0x280",
+              "approached": false
+            },
+            "without_previous_win": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                3,
+                0
+              ],
+              "visit_mask": "0x200",
+              "approached": false
+            },
+            "approach": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                3,
+                0
+              ],
+              "visit_mask": "0x280",
+              "approached": true
+            },
+            "after_cold_continue_and_reentry": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                3,
+                0
+              ],
+              "visit_mask": "0x680",
+              "approached": false
+            }
+          },
+          "player_party_before": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 52,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            },
+            {
+              "name": "Gulpin",
+              "level": 10,
+              "hp": 35,
+              "max_hp": 35
+            },
+            {
+              "name": "Venonat",
+              "level": 6,
+              "hp": 24,
+              "max_hp": 24
+            },
+            {
+              "name": "Ekans",
+              "level": 8,
+              "hp": 25,
+              "max_hp": 25
+            },
+            {
+              "name": "Drifloon",
+              "level": 9,
+              "hp": 36,
+              "max_hp": 36
+            }
+          ],
+          "opponent_party": [
+            {
+              "name": "Solrock",
+              "level": 4,
+              "hp": 24,
+              "max_hp": 24
+            },
+            {
+              "name": "Lotad",
+              "level": 9,
+              "hp": 34,
+              "max_hp": 34
+            },
+            {
+              "name": "Togetic",
+              "level": 7,
+              "hp": 31,
+              "max_hp": 31
+            },
+            {
+              "name": "Machop",
+              "level": 4,
+              "hp": 23,
+              "max_hp": 23
+            },
+            {
+              "name": "Snorlax",
+              "level": 7,
+              "hp": 41,
+              "max_hp": 41
+            }
+          ],
+          "player_party_at_victory": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 31,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            },
+            {
+              "name": "Gulpin",
+              "level": 10,
+              "hp": 19,
+              "max_hp": 35
+            },
+            {
+              "name": "Venonat",
+              "level": 6,
+              "hp": 24,
+              "max_hp": 24
+            },
+            {
+              "name": "Ekans",
+              "level": 8,
+              "hp": 25,
+              "max_hp": 25
+            },
+            {
+              "name": "Drifloon",
+              "level": 9,
+              "hp": 36,
+              "max_hp": 36
+            }
+          ],
+          "player_party_after_continue": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 32,
+              "max_hp": 53
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            },
+            {
+              "name": "Gulpin",
+              "level": 10,
+              "hp": 19,
+              "max_hp": 35
+            },
+            {
+              "name": "Venonat",
+              "level": 6,
+              "hp": 24,
+              "max_hp": 24
+            },
+            {
+              "name": "Ekans",
+              "level": 8,
+              "hp": 25,
+              "max_hp": 25
+            },
+            {
+              "name": "Drifloon",
+              "level": 9,
+              "hp": 36,
+              "max_hp": 36
+            }
+          ],
+          "native_save": {
+            "file": "hard-Deck-apos-Luffy.sav",
+            "sha256": "5acba24dfe4bf3103e32e764e3808f7232ac79c46c93b129a815933a666452cb"
+          },
+          "captures": {
+            "sem-abordagem-10": {
+              "file": "hard-luffy-sem-abordagem-10.png",
+              "sha256": "0fb909457b7a4986ee5cff35e8b61984aaedb64850554eb425796b59097d5bb0"
+            },
+            "sem-abordagem-sem-rota13": {
+              "file": "hard-luffy-sem-abordagem-sem-rota13.png",
+              "sha256": "0fb909457b7a4986ee5cff35e8b61984aaedb64850554eb425796b59097d5bb0"
+            },
+            "inicio-rota108": {
+              "file": "hard-luffy-inicio-rota108.png",
+              "sha256": "238f1483cdab181fea2e0e0a7b7a4d3742bd846bb2b85051155d6b66193e1f78"
+            },
+            "chegada-escada": {
+              "file": "hard-luffy-chegada-escada.png",
+              "sha256": "cb6ac77b2cab37c9cee9b25d03505137fc37accf22b71d041776c9e436ec8695"
+            },
+            "dialogo": {
+              "file": "hard-luffy-dialogo.png",
+              "sha256": "1f8b75419f889e34bf8b2e3e791370516d892b72ec53f62ade9649352f7812ad"
+            },
+            "inicio-combate": {
+              "file": "hard-luffy-inicio-combate.png",
+              "sha256": "0dcc61141558da92fd1db838d5e03629a8b8dc2a1720d51593b551a6a6d98d83"
+            },
+            "lotad-depois-de-sludge": {
+              "file": "hard-luffy-lotad-depois-de-sludge.png",
+              "sha256": "0dfc64d6314b1a55242c9bf2dd06936b4e4bad166785620082105e50e62dcc70"
+            },
+            "snorlax": {
+              "file": "hard-luffy-snorlax.png",
+              "sha256": "c4b77c7cbc11f1d7b60245450044345b70d4bc8d50ad630d7f6d664e66ec7e90"
+            },
+            "vitoria": {
+              "file": "hard-luffy-vitoria.png",
+              "sha256": "76fb25f96f46bb10989269fa6efdf5b60fe03a9c5748e93e1dc9118a7866771a"
+            },
+            "premio": {
+              "file": "hard-luffy-premio.png",
+              "sha256": "b69a35cd6f2703162c434e9c474112237ccff48f6731d724b1db35b9f6910cd5"
+            },
+            "saida-rota108": {
+              "file": "hard-luffy-saida-rota108.png",
+              "sha256": "0f450a1a922c45324cfb5640a2e3f1d050a3934ed49dd7e40826bbe2b0b35eb6"
+            },
+            "sem-repetir": {
+              "file": "hard-luffy-sem-repetir.png",
+              "sha256": "32a7f1ae116365e96526e504756f802cc770555a45d2f816a9cb857de5815f5c"
+            }
+          }
+        },
+        "normal": {
+          "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+          "source_save": {
+            "file": "../luffy-rota13/R13-apos-Luffy-normal.sav",
+            "sha256": "5409955f77ab0c61396d9ea5ee111cd693abdb124ff1a64cfa6e90ba7ff17cbe"
+          },
+          "fixtures": [
+            {
+              "file": "normal-R108-Luffy-10.sav",
+              "sha256": "b6552aa292128b2da47ce51d9486a61ee0b4bc1c6fb49ef37bbc1954411e1984"
+            },
+            {
+              "file": "normal-R108-Luffy-11-sem-R13.sav",
+              "sha256": "10adc7c91c503d4f83735af4cf08288f291d0004a01c59273eae17c93e92da95"
+            },
+            {
+              "file": "normal-R108-Luffy-11.sav",
+              "sha256": "13c84ac06673270910d13288410266909840a98d01e24d44dadecf4699d50553"
+            }
+          ],
+          "test_results": {
+            "below_threshold": {
+              "badges_hoenn_kanto_extra": [
+                7,
+                3,
+                0
+              ],
+              "visit_mask": "0x280",
+              "approached": false
+            },
+            "without_previous_win": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                3,
+                0
+              ],
+              "visit_mask": "0x200",
+              "approached": false
+            },
+            "approach": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                3,
+                0
+              ],
+              "visit_mask": "0x280",
+              "approached": true
+            },
+            "after_cold_continue_and_reentry": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                3,
+                0
+              ],
+              "visit_mask": "0x680",
+              "approached": false
+            }
+          },
+          "player_party_before": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 52,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            },
+            {
+              "name": "Gulpin",
+              "level": 10,
+              "hp": 35,
+              "max_hp": 35
+            },
+            {
+              "name": "Venonat",
+              "level": 6,
+              "hp": 24,
+              "max_hp": 24
+            },
+            {
+              "name": "Ekans",
+              "level": 8,
+              "hp": 25,
+              "max_hp": 25
+            },
+            {
+              "name": "Drifloon",
+              "level": 9,
+              "hp": 36,
+              "max_hp": 36
+            }
+          ],
+          "opponent_party": [
+            {
+              "name": "Solrock",
+              "level": 4,
+              "hp": 23,
+              "max_hp": 23
+            },
+            {
+              "name": "Lotad",
+              "level": 9,
+              "hp": 31,
+              "max_hp": 31
+            },
+            {
+              "name": "Togetic",
+              "level": 7,
+              "hp": 29,
+              "max_hp": 29
+            },
+            {
+              "name": "Machop",
+              "level": 4,
+              "hp": 22,
+              "max_hp": 22
+            },
+            {
+              "name": "Snorlax",
+              "level": 10,
+              "hp": 52,
+              "max_hp": 52
+            }
+          ],
+          "player_party_at_victory": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 27,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            },
+            {
+              "name": "Gulpin",
+              "level": 10,
+              "hp": 20,
+              "max_hp": 35
+            },
+            {
+              "name": "Venonat",
+              "level": 6,
+              "hp": 24,
+              "max_hp": 24
+            },
+            {
+              "name": "Ekans",
+              "level": 8,
+              "hp": 25,
+              "max_hp": 25
+            },
+            {
+              "name": "Drifloon",
+              "level": 9,
+              "hp": 36,
+              "max_hp": 36
+            }
+          ],
+          "player_party_after_continue": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 28,
+              "max_hp": 53
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            },
+            {
+              "name": "Gulpin",
+              "level": 10,
+              "hp": 20,
+              "max_hp": 35
+            },
+            {
+              "name": "Venonat",
+              "level": 6,
+              "hp": 24,
+              "max_hp": 24
+            },
+            {
+              "name": "Ekans",
+              "level": 8,
+              "hp": 25,
+              "max_hp": 25
+            },
+            {
+              "name": "Drifloon",
+              "level": 9,
+              "hp": 36,
+              "max_hp": 36
+            }
+          ],
+          "native_save": {
+            "file": "normal-Deck-apos-Luffy.sav",
+            "sha256": "4bba8c75b76bac74810f65de52826838ccfb4ace27f43b5a8b97fd8cddbf76ed"
+          },
+          "captures": {
+            "sem-abordagem-10": {
+              "file": "normal-luffy-sem-abordagem-10.png",
+              "sha256": "0fb909457b7a4986ee5cff35e8b61984aaedb64850554eb425796b59097d5bb0"
+            },
+            "sem-abordagem-sem-rota13": {
+              "file": "normal-luffy-sem-abordagem-sem-rota13.png",
+              "sha256": "0fb909457b7a4986ee5cff35e8b61984aaedb64850554eb425796b59097d5bb0"
+            },
+            "inicio-rota108": {
+              "file": "normal-luffy-inicio-rota108.png",
+              "sha256": "238f1483cdab181fea2e0e0a7b7a4d3742bd846bb2b85051155d6b66193e1f78"
+            },
+            "chegada-escada": {
+              "file": "normal-luffy-chegada-escada.png",
+              "sha256": "cb6ac77b2cab37c9cee9b25d03505137fc37accf22b71d041776c9e436ec8695"
+            },
+            "dialogo": {
+              "file": "normal-luffy-dialogo.png",
+              "sha256": "1f8b75419f889e34bf8b2e3e791370516d892b72ec53f62ade9649352f7812ad"
+            },
+            "inicio-combate": {
+              "file": "normal-luffy-inicio-combate.png",
+              "sha256": "0dcc61141558da92fd1db838d5e03629a8b8dc2a1720d51593b551a6a6d98d83"
+            },
+            "lotad-depois-de-sludge": {
+              "file": "normal-luffy-lotad-depois-de-sludge.png",
+              "sha256": "8c401d26a9b0d5d7f69c9bbf3b99b236084601b178456fc5bc9dcf99e3166775"
+            },
+            "snorlax": {
+              "file": "normal-luffy-snorlax.png",
+              "sha256": "c731922e367a3a812481505021cc6af067917f23b1bbbc2445d716feca416bb0"
+            },
+            "vitoria": {
+              "file": "normal-luffy-vitoria.png",
+              "sha256": "94874e8c48ef859cb097e8097743c37fff070079804b9c8adbb4919bcbb2d597"
+            },
+            "premio": {
+              "file": "normal-luffy-premio.png",
+              "sha256": "4dd8da7c3a654255d31b1cf47aaefb8619f10840be0a522d356f5dcb94291c72"
+            },
+            "saida-rota108": {
+              "file": "normal-luffy-saida-rota108.png",
+              "sha256": "0f450a1a922c45324cfb5640a2e3f1d050a3934ed49dd7e40826bbe2b0b35eb6"
+            },
+            "sem-repetir": {
+              "file": "normal-luffy-sem-repetir.png",
+              "sha256": "32a7f1ae116365e96526e504756f802cc770555a45d2f816a9cb857de5815f5c"
+            }
+          }
+        }
+      },
+      "from_route": [
+        28,
+        6,
+        0,
+        23
+      ],
+      "stairs_arrival": [
+        13,
+        15,
+        24,
+        54
+      ]
+    },
+    "Eren": {
+      "map": "Route17_Frlg",
+      "position_x_y_group_map": [
+        19,
+        75,
+        37,
+        35
+      ],
+      "required_total_badges": 13,
+      "editions": {
+        "hard": {
+          "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+          "source_save": {
+            "file": "../eren-rota112/R112-apos-Eren-hard.sav",
+            "sha256": "a0ffa01dd2d297e08893eccb10b4245b4cea0fd31482b0013b7b8d0c1328e07f"
+          },
+          "fixtures": [
+            {
+              "file": "hard-R17-Eren-12.sav",
+              "sha256": "17863fbbcee4e0f24f5b9efc7afb5fb8802dbf33a0e5dc5b01abc3d1f3a85b26"
+            },
+            {
+              "file": "hard-R17-Eren-13-sem-R112.sav",
+              "sha256": "3712f6aedae2cf76640fa7f57af7b59b2f5f13c4af3f2f279fae3ac631c11644"
+            },
+            {
+              "file": "hard-R17-Eren-13.sav",
+              "sha256": "0e5d9ed8b33e5eb60798baf5ed4212eaad9ab439ec69ae431af27347f79eaffb"
+            }
+          ],
+          "test_results": {
+            "below_threshold": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                4,
+                0
+              ],
+              "visit_mask": "0x9",
+              "approached": false
+            },
+            "without_previous_win": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                5,
+                0
+              ],
+              "visit_mask": "0x1",
+              "approached": false
+            },
+            "approach": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                5,
+                0
+              ],
+              "visit_mask": "0x9",
+              "approached": true
+            },
+            "after_cold_continue_and_reentry": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                5,
+                0
+              ],
+              "visit_mask": "0xd",
+              "approached": false
+            }
+          },
+          "player_party_before": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 52,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            }
+          ],
+          "opponent_party": [
+            {
+              "name": "Scyther",
+              "level": 6,
+              "hp": 26,
+              "max_hp": 26
+            },
+            {
+              "name": "Larvitar",
+              "level": 12,
+              "hp": 45,
+              "max_hp": 45
+            },
+            {
+              "name": "Duskull",
+              "level": 9,
+              "hp": 31,
+              "max_hp": 31
+            },
+            {
+              "name": "Gible",
+              "level": 8,
+              "hp": 29,
+              "max_hp": 29
+            },
+            {
+              "name": "Aron",
+              "level": 7,
+              "hp": 30,
+              "max_hp": 30
+            }
+          ],
+          "player_party_at_victory": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 19,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            }
+          ],
+          "player_party_after_continue": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 19,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            }
+          ],
+          "native_save": {
+            "file": "hard-R17-apos-Eren.sav",
+            "sha256": "ace23d316560b112255a66c13763759ac02fa0672cda14792a0f1e98c8829c69"
+          },
+          "captures": {
+            "sem-abordagem-12": {
+              "file": "hard-eren-sem-abordagem-12.png",
+              "sha256": "cb3af0d7bc4c5105c2fff8b943d26796ca770d6e618fd6f4b1338a7c8c870f37"
+            },
+            "sem-abordagem-sem-rota112": {
+              "file": "hard-eren-sem-abordagem-sem-rota112.png",
+              "sha256": "cb3af0d7bc4c5105c2fff8b943d26796ca770d6e618fd6f4b1338a7c8c870f37"
+            },
+            "dialogo": {
+              "file": "hard-eren-dialogo.png",
+              "sha256": "0c9b70cd1e7ded897d6eb51dd94fa7879153c9784ec205bc5e8d74f8f91bb8aa"
+            },
+            "inicio-combate": {
+              "file": "hard-eren-inicio-combate.png",
+              "sha256": "8e69d8dea7c1cfa6b264d29d606230ebd297fb49ae09c0ad81823d6b3c50db5f"
+            },
+            "vitoria": {
+              "file": "hard-eren-vitoria.png",
+              "sha256": "ef9e86ba8c8bbfbafc21bf7f54bb385ec78152be58c1610d17917bb639bc6273"
+            },
+            "premio": {
+              "file": "hard-eren-premio.png",
+              "sha256": "9a29cacba0b737c5f4c529b3e80448870c7ae5ef1a8e5d0500992f6807b1db53"
+            },
+            "sem-repetir": {
+              "file": "hard-eren-sem-repetir.png",
+              "sha256": "3a457dc9cbd1b9e487ca209aa1b329c361889d2d17f134fe7b9214d81c4659b1"
+            }
+          }
+        },
+        "normal": {
+          "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+          "source_save": {
+            "file": "../eren-rota112/R112-apos-Eren-normal.sav",
+            "sha256": "925a19dd121a9d924754343eddccb7fcd41464188d0ade7bbda6781a26bf42a6"
+          },
+          "fixtures": [
+            {
+              "file": "normal-R17-Eren-12.sav",
+              "sha256": "adf91d496b6444d312585a9d94ed94d9b6963b32a00cc523e1c92be93ce2fec8"
+            },
+            {
+              "file": "normal-R17-Eren-13-sem-R112.sav",
+              "sha256": "32ac76aaa7b92ad327d3776f4ff810b571f72af1f68a810afdcdf85e2a2ebcfb"
+            },
+            {
+              "file": "normal-R17-Eren-13.sav",
+              "sha256": "ecd432f6fea12c6bd57daf3a54b1b6094172eec2aab3a96d66a26abbd443e593"
+            }
+          ],
+          "test_results": {
+            "below_threshold": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                4,
+                0
+              ],
+              "visit_mask": "0x9",
+              "approached": false
+            },
+            "without_previous_win": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                5,
+                0
+              ],
+              "visit_mask": "0x1",
+              "approached": false
+            },
+            "approach": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                5,
+                0
+              ],
+              "visit_mask": "0x9",
+              "approached": true
+            },
+            "after_cold_continue_and_reentry": {
+              "badges_hoenn_kanto_extra": [
+                8,
+                5,
+                0
+              ],
+              "visit_mask": "0xd",
+              "approached": false
+            }
+          },
+          "player_party_before": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 52,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            }
+          ],
+          "opponent_party": [
+            {
+              "name": "Scyther",
+              "level": 6,
+              "hp": 24,
+              "max_hp": 24
+            },
+            {
+              "name": "Larvitar",
+              "level": 12,
+              "hp": 41,
+              "max_hp": 41
+            },
+            {
+              "name": "Duskull",
+              "level": 9,
+              "hp": 28,
+              "max_hp": 28
+            },
+            {
+              "name": "Gible",
+              "level": 8,
+              "hp": 27,
+              "max_hp": 27
+            },
+            {
+              "name": "Aron",
+              "level": 7,
+              "hp": 28,
+              "max_hp": 28
+            }
+          ],
+          "player_party_at_victory": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 45,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            }
+          ],
+          "player_party_after_continue": [
+            {
+              "name": "Marshtomp",
+              "level": 17,
+              "hp": 45,
+              "max_hp": 52
+            },
+            {
+              "name": "Paras",
+              "level": 4,
+              "hp": 18,
+              "max_hp": 18
+            }
+          ],
+          "native_save": {
+            "file": "normal-R17-apos-Eren.sav",
+            "sha256": "9da66ed314ce5ddd0e0968aed9429a94845554bea470e699b90dc0db4f2b01c2"
+          },
+          "captures": {
+            "sem-abordagem-12": {
+              "file": "normal-eren-sem-abordagem-12.png",
+              "sha256": "cb3af0d7bc4c5105c2fff8b943d26796ca770d6e618fd6f4b1338a7c8c870f37"
+            },
+            "sem-abordagem-sem-rota112": {
+              "file": "normal-eren-sem-abordagem-sem-rota112.png",
+              "sha256": "cb3af0d7bc4c5105c2fff8b943d26796ca770d6e618fd6f4b1338a7c8c870f37"
+            },
+            "dialogo": {
+              "file": "normal-eren-dialogo.png",
+              "sha256": "0c9b70cd1e7ded897d6eb51dd94fa7879153c9784ec205bc5e8d74f8f91bb8aa"
+            },
+            "inicio-combate": {
+              "file": "normal-eren-inicio-combate.png",
+              "sha256": "8e69d8dea7c1cfa6b264d29d606230ebd297fb49ae09c0ad81823d6b3c50db5f"
+            },
+            "vitoria": {
+              "file": "normal-eren-vitoria.png",
+              "sha256": "99ccf77a0e471659c6b6f89bfe5d9bcb4aabacc8f2ca61075f70cd5515721350"
+            },
+            "premio": {
+              "file": "normal-eren-premio.png",
+              "sha256": "2a506f86e2b77b17799c0bc863ea5c1e6c7cebb0c67adf89e9e4c125047f5bf3"
+            },
+            "sem-repetir": {
+              "file": "normal-eren-sem-repetir.png",
+              "sha256": "3a457dc9cbd1b9e487ca209aa1b329c361889d2d17f134fe7b9214d81c4659b1"
+            }
+          }
+        }
+      }
+    }
+  }
+}

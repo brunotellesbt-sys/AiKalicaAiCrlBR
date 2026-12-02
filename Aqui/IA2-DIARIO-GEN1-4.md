@@ -177,3 +177,63 @@ Retomei a partida contra Bruno nas duas ROMs a partir do menu do primeiro turno.
 As duas equipes terminaram com **zero pontos e eliminação no grupo**. Os PS restantes de cada adversário após Bruno, Red e Sabrina coincidiram. A comparação cobre uma inscrição por edição, com a mesma equipe e as mesmas decisões. [Tabela após Bruno Hard](provas-ia2-gen1-4/hard-pwt-full-board-1.png) · [Tabela após Red Normal](provas-ia2-gen1-4/normal-pwt-full-board-2.png) · [Eliminação Hard](provas-ia2-gen1-4/hard-pwt-eliminated.png) · [Eliminação Normal](provas-ia2-gen1-4/normal-pwt-eliminated.png) · [Placar, PS e hashes](provas-ia2-gen1-4/pwt-geracao1-fase-grupos.json)
 
 A equipe voltou com os mesmos 600 bytes dos Pokémon, inclusive níveis, PS e PP anteriores à inscrição. A conferência passou após a eliminação e após SAVE e Continue na recepção. Cada bateria pós-eliminação tem seu próprio SHA-256. [Save Hard](provas-ia2-gen1-4/PWT-recepcao-pos-eliminacao-hard.sav) · [Save Normal](provas-ia2-gen1-4/PWT-recepcao-pos-eliminacao-normal.sav)
+
+### Segundo Eren e segundo Luffy nas duas edições
+
+Reabri a mesma bateria de cada cenário na Gen 1–4 Normal e Hard. Usei as edições publicadas no player, com a camada de posições da arena do PWT. Acelerei a execução no mGBA com os quadros sem limite de velocidade e mantive o texto em FAST. Preparei cópias com teletransporte de Continue e adicionei as insígnias para testar os limites. Os marcos anteriores vieram de vitórias gravadas pelo jogo. Em cada controle sem vitória prévia, limpei apenas o bit correspondente, mantendo a quantidade de insígnias do caso que dispara a abordagem. As vitórias deste lote, o SAVE e a reabertura foram feitos pelos controles. [Dados de Eren](provas-ia2-gen1-4/eren-rota112/comparacao.json) · [Dados de Luffy](provas-ia2-gen1-4/luffy-rota13/comparacao.json)
+
+| Encontro | Controle abaixo do limite | Controle sem a vitória anterior | Abordagem nas duas edições |
+| --- | --- | --- | --- |
+| Eren, Rota 112, `(34,48)` | Nenhuma com 4 insígnias e vitória na Rota 4 | Nenhuma com 5 insígnias | 5 no total, 2 de Hoenn e 3 de Kanto, com a vitória na Rota 4. [Hard](provas-ia2-gen1-4/eren-rota112/hard-g5-dialogo.png) · [Normal](provas-ia2-gen1-4/eren-rota112/normal-g5-dialogo.png) |
+| Luffy, Rota 13 de Kanto, `(57,7)` | Nenhuma com 6 insígnias e vitória na Rota 106 | Nenhuma com 7 insígnias | 7 no total, 4 de Hoenn e 3 de Kanto, com a vitória na Rota 106. [Hard](provas-ia2-gen1-4/luffy-rota13/hard-7-dialogo.png) · [Normal](provas-ia2-gen1-4/luffy-rota13/normal-7-dialogo.png) |
+
+No teste de Eren, usei a equipe já curada que venceu Wattson e tinha o primeiro Eren registrado. Marshtomp entrou no nível 16 com 50/50 PS e Paras ficou na reserva. Eren abriu com Larvitar nível 7 e trocou para Duskull nível 11 no primeiro turno. Dois Surfs derrubaram Duskull, e um Surf para cada um derrubou Gible nível 6 e Larvitar. Marshtomp terminou no nível 17 com 52/52 PS. Duskull tinha 35 PS na Hard e 32 na Normal. [Bateria de partida](provas-ia2-gen1-4/luffy-rota106/Granite-Cave-antes-Luffy.sav) · [Troca na Hard](provas-ia2-gen1-4/eren-rota112/hard-larvitar-switch-146.png) · [Vitória Hard](provas-ia2-gen1-4/eren-rota112/hard-resultado.png) · [Vitória Normal](provas-ia2-gen1-4/eren-rota112/normal-resultado.png)
+
+No teste de Luffy, usei a equipe capturada para o PWT, com a primeira vitória de Luffy registrada. Curei a equipe no Centro Pokémon de Dewford antes de preparar as cópias. Nas duas edições, Marshtomp nível 17 usou um Surf para cada um contra Solrock nível 4 e Togetic nível 5. Gulpin nível 10 derrotou Lotad nível 6 com um Sludge. Na Hard, Luffy mandou Lotad depois de Solrock. Na Normal, mandou Togetic depois de Solrock. Os dois Pokémon do jogador terminaram com todos os PS em uma luta por edição. [Bateria curada](provas-ia2-gen1-4/luffy-rota13/Dewford-equipe-curada.sav) · [Anúncio de Lotad na Hard](provas-ia2-gen1-4/luffy-rota13/hard-after-solrock.png) · [Anúncio de Togetic na Normal](provas-ia2-gen1-4/luffy-rota13/normal-after-solrock.png)
+
+Nas quatro vitórias, o prêmio foi 3.000. O Continue a frio preservou a posição, as insígnias e os dois bits do viajante correspondente. Saí do ponto da abordagem e voltei, depois esperei 480 quadros. Nenhum dos dois reapareceu. Os ensaios cobrem o gatilho, o combate e a persistência no ponto de chegada preparado. O percurso com cinco e sete insígnias conquistadas pelos líderes está registrado na seção seguinte. [Saves Eren Hard](provas-ia2-gen1-4/eren-rota112/R112-apos-Eren-hard.sav) · [Eren Normal](provas-ia2-gen1-4/eren-rota112/R112-apos-Eren-normal.sav) · [Luffy Hard](provas-ia2-gen1-4/luffy-rota13/R13-apos-Luffy-hard.sav) · [Luffy Normal](provas-ia2-gen1-4/luffy-rota13/R13-apos-Luffy-normal.sav)
+
+### Eren e Luffy com insígnias conquistadas na campanha Hard
+
+Retomei a equipe de seis da Copa da Geração 1 em Hoenn. O save já tinha as insígnias de Roxanne e Blaine e a primeira vitória sobre Luffy. Venci o primeiro Eren, recuperei as peças da Devon e venci Wally e Wattson. A terceira insígnia foi a Dynamo. Steven, Whitney, Morty e Brock entregaram a quarta, quinta, sexta e sétima. Usei fast-forward, texto FAST e teletransporte para abreviar as viagens e chegar aos líderes. Depois de Wattson, usei 16 Rare Candies para levar Marshtomp do nível 17 ao 33. As cinco insígnias novas foram entregues pelos líderes no jogo.
+
+Para comparar cada encontro, carreguei o mesmo save de campanha nas duas ROMs e atravessei a entrada a pé. Na Rota 112, saí pela porta sul de Fiery Path e Eren abordou em (11, 37). Em Kanto, segui da Rota 14 para a Rota 13 e Luffy abordou em (0, 9). Nas duas partidas, Marshtomp começou com 93 PS. As reservas eram Paras 4, Gulpin 10, Venonat 6, Ekans 8 e Drifloon 9.
+
+| Encontro | Equipe adversária e níveis | PS máximos na Normal, em ordem | PS máximos na Hard, em ordem | Resultado |
+| --- | --- | --- | --- | --- |
+| Eren, 5 insígnias | Larvitar 8, Gible 10, Duskull 7 | 31, 31, 24 | 33, 34, 26 | Vitória nas duas. Marshtomp terminou com 93/93 PS. |
+| Luffy, 7 insígnias | Solrock 10, Lotad 6, Togetic 6 | 44, 24, 26 | 47, 26, 28 | Vitória nas duas. Marshtomp terminou com 93/93 PS. |
+
+A Hard deu mais PS aos seis adversários observados. O inicial estava 23 a 27 níveis acima deles, o que limita a avaliação da dificuldade para uma equipe de níveis próximos. A partida da Normal usou cópia da equipe de Hoenn. [Antes de Eren](provas-ia2-gen1-4/campanha-sete/FieryPath-Eren2-5.sav) · [Após Eren na Hard](provas-ia2-gen1-4/campanha-sete/Fiery-R112-hard.sav) · [Após Eren na Normal](provas-ia2-gen1-4/campanha-sete/Fiery-R112-normal.sav) · [Antes de Luffy](provas-ia2-gen1-4/campanha-sete/Rota14-antes-Luffy2.sav) · [Após Luffy na Hard](provas-ia2-gen1-4/campanha-sete/Rota13-Luffy2-hard.sav) · [Após Luffy na Normal](provas-ia2-gen1-4/campanha-sete/Rota13-Luffy2-normal.sav)
+
+### Terceiro Luffy no Navio Abandonado e terceiro Eren na Rota 17
+
+Retomei os saves da própria edição após os segundos encontros. Acrescentei insígnias nas cópias e usei teletransporte de Continue para chegar à Rota 108 e à Rota 17. Mantive as equipes desses saves, o mGBA acelerado e o texto FAST. Em cada controle sem a vitória anterior, limpei apenas o bit do segundo encontro do viajante. As vitórias, a subida ao convés e os SAVE foram feitos pelos controles. [Condições, equipes, saves e hashes](provas-ia2-gen1-4/terceiros-encontros/comparacao.json)
+
+| Encontro | Abordagem em Normal e Hard | Controles sem abordagem |
+| --- | --- | --- |
+| Luffy, convés do Navio Abandonado | 11 insígnias, 8 de Hoenn e 3 de Kanto, com vitória na Rota 13. [Hard](provas-ia2-gen1-4/terceiros-encontros/hard-luffy-dialogo.png) · [Normal](provas-ia2-gen1-4/terceiros-encontros/normal-luffy-dialogo.png) | 10 insígnias com a vitória anterior. 11 insígnias sem a vitória da Rota 13. |
+| Eren, Rota 17 de Kanto | 13 insígnias, 8 de Hoenn e 5 de Kanto, com vitória na Rota 112. [Hard](provas-ia2-gen1-4/terceiros-encontros/hard-eren-dialogo.png) · [Normal](provas-ia2-gen1-4/terceiros-encontros/normal-eren-dialogo.png) | 12 insígnias com a vitória anterior. 13 insígnias sem a vitória da Rota 112. |
+
+Na Rota 108, caminhei de `(28,6)` até `(29,6)` e subi a escada. Ela leva a `(13,15)` no convés. O passo seguinte ao norte, para `(13,14)`, acionou Luffy com os requisitos atendidos. Gulpin nível 10 derrubou Lotad nível 9 com dois Sludges. Marshtomp nível 17 venceu Solrock, Togetic, Machop e Snorlax com Surf. Snorlax saiu no nível 7 na Hard e 10 na Normal. Na tela de vitória, Marshtomp ficou com 31/52 PS na Hard e 27/52 na Normal. A diferença inclui a variação de nível e de ações entre as lutas. [Chegada ao convés](provas-ia2-gen1-4/terceiros-encontros/hard-luffy-chegada-escada.png) · [Vitória Hard](provas-ia2-gen1-4/terceiros-encontros/hard-luffy-vitoria.png) · [Vitória Normal](provas-ia2-gen1-4/terceiros-encontros/normal-luffy-vitoria.png)
+
+Na Rota 17, Eren abriu com Scyther nível 6 e levou também Larvitar 12, Duskull 9, Gible 8 e Aron 7 nas duas edições. Marshtomp nível 17 venceu com Surf, com Paras na reserva. Terminou com 19/52 PS na Hard e 45/52 na Normal, em uma luta por edição. [Abertura](provas-ia2-gen1-4/terceiros-encontros/hard-eren-inicio-combate.png) · [Vitória Hard](provas-ia2-gen1-4/terceiros-encontros/hard-eren-vitoria.png) · [Vitória Normal](provas-ia2-gen1-4/terceiros-encontros/normal-eren-vitoria.png)
+
+O Continue a frio conservou `0x0680` para Luffy e `0x000D` para Eren em ambas as ROMs. Voltei à Rota 108 e subi a escada de novo. Na Rota 17, afastei-me duas casas e retornei ao ponto da abordagem. Em ambos os casos, esperei 480 quadros e o viajante não reapareceu. Os próximos marcos são Luffy no Caminho Aquático da Ilha 6, com 15 insígnias, e Eren a oeste da Rota 123, com 20. [Saves Luffy Hard](provas-ia2-gen1-4/terceiros-encontros/hard-Deck-apos-Luffy.sav) · [Luffy Normal](provas-ia2-gen1-4/terceiros-encontros/normal-Deck-apos-Luffy.sav) · [Eren Hard](provas-ia2-gen1-4/terceiros-encontros/hard-R17-apos-Eren.sav) · [Eren Normal](provas-ia2-gen1-4/terceiros-encontros/normal-R17-apos-Eren.sav)
+
+### Os oito encontros com 20 insígnias de campanha
+
+Na Hard, as insígnias 8 a 11 vieram de Vermilion, Lavaridge, Viridian e Dewford. Koga e Sabrina entregaram a 12ª e a 13ª. Karen e Clair entregaram a 14ª e a 15ª. Erika, Winona, Juan, Candice e Misty completaram as 20. O estojo ficou com seis insígnias de Hoenn, oito de Kanto e seis extras. Usei teletransporte até os ginásios. Depois de Luffy em Water Path, ensinei Earthquake e Ice Beam a Marshtomp por cheat. Cada insígnia desta sequência foi entregue após uma luta com o líder.
+
+Para cada linha abaixo, curei a equipe, salvei em um mapa vizinho e carreguei cópias da mesma bateria na Normal e na Hard. Cheguei ao convés a pé pelo corredor do navio, atravessei a divisa das rotas 18 e 17 e saí pelas portas da casa de Water Path e da casa do Berry Master. Os duelos usaram os golpes do time e os controles do mGBA em fast-forward.
+
+| Marco | Local e equipe adversária na tentativa vitoriosa | PS finais de Marshtomp na Normal | PS finais na Hard |
+| --- | --- | --- | --- |
+| Luffy 3 · 11 insígnias | Convés do Abandoned Ship. Solrock 6, Lotad 12, Togetic 7, Machop 9 e Snorlax (10 na Normal, 7 na Hard). | 68/96 | 68/96 |
+| Eren 3 · 13 insígnias | Rota 17 de Kanto. Scyther 8, Larvitar 13, Duskull 13, Gible 6 e Aron 10. | 89/96 | 88/96 |
+| Luffy 4 · 15 insígnias | Water Path, Ilha 6. Poliwag 9, Solrock 6, Lotad 6, Togetic 7, Snorlax 7 e Piplup 13. | 74/97 | 72/97 |
+| Eren 4 · 20 insígnias | Rota 123. Onix 10, Larvitar 8, Scyther 14, Duskull 10, Gible 11 e Regigigas 8. | 97/100 | 60/100 |
+
+Na primeira tentativa contra o quarto Luffy, insistir em Surf deixou Poliwag com todos os PS nas duas edições. Na nova partida, usei Take Down contra Poliwag, Lotad e Piplup, Rock Smash contra Snorlax e Surf contra Solrock e Togetic. No quarto Eren, Marshtomp estava no nível 35 e as cinco reservas estavam nos níveis 4 a 10. A diferença de 37 PS no fim dessa luta é de uma execução por edição. Os dois saves finais registram os quatro Eren e os quatro Luffy com a máscara de visitas `0x368d`.
+
+[Antes do terceiro Luffy](provas-ia2-gen1-4/quatro-encontros/Navio-antes-Luffy3.sav) · [Antes do terceiro Eren](provas-ia2-gen1-4/quatro-encontros/Rota18-antes-Eren3.sav) · [Antes do quarto Luffy](provas-ia2-gen1-4/quatro-encontros/WaterPath-antes-Luffy4.sav) · [Antes do quarto Eren](provas-ia2-gen1-4/quatro-encontros/BerryMaster-antes-Eren4.sav) · [Após o quarto Eren na Hard](provas-ia2-gen1-4/quatro-encontros/Rota123-Eren4-hard.sav) · [Após o quarto Eren na Normal](provas-ia2-gen1-4/quatro-encontros/Rota123-Eren4-normal.sav)
