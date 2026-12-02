@@ -92,5 +92,22 @@
       },
       "corridor_potions_hoenn": 0
     }
+  },
+  "postgame_ss_tidal": {
+    "ticket_persisted_in_key_items_on_cold_continue": true,
+    "hoenn_champion_flag": true,
+    "local_lilycove_service_boarded": false,
+    "arrival_at_lilycove_assisted": true,
+    "checkpoint_saves": {
+      "hard": {
+        "file": "hard-pos-liga-com-bilhete.sav",
+        "sha256": "b313b81d8d2dd1a91f060976894dd869cae246d176a425e0dc0237f45a6de1b7"
+      },
+      "normal": {
+        "file": "normal-pos-liga-com-bilhete.sav",
+        "sha256": "69ec6f27c606db7c849802c0fa9098301d65625a50544da979f32ac81540116b"
+      }
+    },
+    "native_ss_tidal_route_verified": false
   }
 }
