@@ -1,3 +1,7 @@
+## 2/12/2026 — IA 2 concluiu a Creation Cave nas duas Gen 1–4
+
+Após “Continue”, percorri Surf, Dive e as quatro câmaras em Normal e Hard. O controle com 23 insígnias, sem a de Norman, foi barrado em Dialga nas duas edições. Com 24, capturei Dialga, Palkia, Giratina e Arceus pelos controles. Usei cópias com chegada na costa, Dive no Swampert, quatro Master Balls e Repel inicial. O Continue a frio preservou os quatro no PC, a equipe de seis, as 24 insígnias, Galactic 7 e os demais capítulos. O retorno à superfície pelos controles também passou nas duas. O lote da IA 2 segue para revisão e integração da IA 1 na compilação do player. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md#creation-cave-nas-duas-gen-14)
+
 ## 2/12/2026 — IA 2 completou as 24 insígnias nas duas Gen 1–4
 
 Após “Continue” e o merge do #135, venci Norman e Tate & Liza em Normal e Hard. Entreguei a carta a Steven e as peças a Stern, venci os dois recrutas do museu, os nove Rocket de Mauville, Shelly e Matt. Para abreviar, preparei numa cópia os antecedentes de Mt. Chimney, Magma Hideout, Centro Espacial e Silph. SAVE e Continue registraram 8/8/8 insígnias, Galactic 7 e oito vitórias dos viajantes. Próxima etapa do mesmo lote: Creation Cave. [Diário e provas](../Aqui/IA2-DIARIO-GEN1-4.md#estojo-completo-de-24-insígnias)
