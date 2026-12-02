@@ -1,4 +1,12 @@
-01/12/2026 — IA 5, duas candidatas Gen 1–4. Creche, ovo, eclosão, SAVE/Continue, compatibilidade zero de Phione com Ditto e Pokédex validados no mGBA. Os registros e os dois hashes estão em Aqui/IA5-PHIONE-E-ECOLOGIA.md e mods/hoenn/phione-egg/validation.json. Acesso de campanha e três famílias com divergências locais continuam em revisão. Integração e publicação pertencem à IA 1.
+02/12/2026 — IA 5, Gen 1–4 Normal e Hard. As quatro eclosões de Phione, a Pokédex, os encontros das três famílias e os testes com saves de campanha estão em Aqui/IA5-PHIONE-E-ECOLOGIA.md. Patches e provas em mods/hoenn/phione-egg/. A integração e a publicação cabem à IA 1.
+
+1/12/2026 — IA 2 VENCEU LUFFY NO CONVÉS E EREN NA ROTA 17
+
+Pedido mais recente: “Continue”. Luffy aparece no convés com 11 insígnias e vitória na Rota 13. Eren aparece com 13 e vitória na Rota 112. Os controles negativos passaram nas duas Gen 1–4. Usei insígnias adicionais e teletransporte nas cópias, subi a escada da Rota 108 e venci as quatro lutas pelos controles, em mGBA acelerado com texto FAST. O Continue frio preservou 0x0680 para Luffy e 0x000D para Eren. A volta ao convés e à abordagem da Rota 17 não repetiu os encontros. Saves, comparacao.json e SHA256SUMS em Aqui/provas-ia2-gen1-4/terceiros-encontros no PR #127. Pendentes os dois encontros finais, os percursos completos da campanha e o mata-mata do PWT com acesso natural à Frontier.
+
+1/12/2026 — IA 2 VENCEU EREN NA ROTA 112 E LUFFY NA ROTA 13
+
+Pedido mais recente: “Continue o trabalho”. Eren aparece com cinco insígnias e vitória na Rota 4. Luffy aparece com sete e vitória na Rota 106. Em ambas as ROMs, os dois controles negativos por encontro ficaram sem abordagem. As cópias receberam as insígnias adicionais e teletransporte de Continue. As quatro vitórias foram jogadas pelos controles no mGBA, com texto FAST. SAVE e Continue conservaram as insígnias, a posição e a variável de vitórias 0x40FF. Eren ficou com 0x0009 e Luffy com 0x0280. A volta ao ponto não repetiu os encontros. Saves, comparacao.json e SHA256SUMS em Aqui/provas-ia2-gen1-4/eren-rota112 e luffy-rota13. Branch work/ia2-viajantes-gen1-4 a partir de 3e7faa8, após o merge do PR #126. Seguem pendentes a chegada às rotas pela campanha, os terceiros e quartos encontros e o mata-mata do PWT com acesso natural à Frontier.
 
 1/12/2026 — IA 2 COMPLETOU A FASE DE GRUPOS DA COPA DA GERAÇÃO 1
 
@@ -1482,3 +1490,7 @@ Este lote resolve o desencontro documental do pacote, não a release172:
 8FAIL+1ERROR do gatefinal. Logs originais preservados com seu SHA. O usuário
 pretende fazer o merge, sem autorizar a IA a marcar release validada.
 Após reempacotar: verificar integridade, commit/push e conferir SHA remoto.
+
+01/12/2026 · IA 2 · Gen 1–4. A campanha Hard chegou a sete insígnias com vitória sobre Brock. A saída de Fiery Path acionou o segundo Eren com cinco e a divisa 14 → 13 de Kanto acionou o segundo Luffy com sete. A equipe de Hoenn venceu nas duas ROMs. Saves antes e depois em Aqui/provas-ia2-gen1-4/campanha-sete. Diário em Aqui/IA2-DIARIO-GEN1-4.md.
+
+01/12/2026 · IA 2 · Gen 1–4. Campanha Hard com 20 insígnias ganhas nos ginásios (6 Hoenn, 8 Kanto e 6 extras). Terceiro e quarto encontros de Eren e Luffy vencidos nas duas ROMs com cópias da equipe de Hoenn. Ambos os saves finais na Rota 123 registram 0x368d. Entradas, resultados e atalhos no diário Aqui/IA2-DIARIO-GEN1-4.md. Saves em Aqui/provas-ia2-gen1-4/quatro-encontros.
