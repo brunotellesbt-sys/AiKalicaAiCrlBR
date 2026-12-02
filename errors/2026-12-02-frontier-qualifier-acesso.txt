@@ -1,0 +1,48 @@
+2/12/2026 — Acesso à qualificatória da Frontier antes da Liga de Hoenn
+
+Edições testadas no mGBA 0.10.5, com texto FAST e execução acelerada
+Gen 1–4 Normal a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217
+Gen 1–4 Hard cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda
+
+Reprodução
+1. Usar a bateria pós-Eren da edição correspondente em
+   Aqui/provas-ia2-gen1-4/quatro-encontros. Ela tem 6 insígnias de Hoenn,
+   8 de Kanto e 6 extras, com as oito vitórias dos viajantes em 0x368D.
+2. Em Ever Grande, falar com o guarda na porta da Liga de Hoenn. Com 20
+   insígnias, ele exige vitória na Frontier Qualifier e manda encontrar os
+   rivais fora da recepção da Frontier.
+3. Nos portos mundiais de Dewford ou Slateport, escolher Hoenn e Battle
+   Frontier. A primeira viagem é direcionada ao S.S. Tidal local. A fala
+   exige o título de campeão de Hoenn e o S.S. Ticket.
+4. Em Lilycove, escolher o serviço local. O marinheiro informa que a balsa
+   ainda não está disponível. A sequência permanece dentro do porto.
+
+As cópias de entrada usam um teletransporte único de Continue para abreviar
+o trajeto até cada prédio. As opções e conversas foram acionadas por
+controles. Capturas, baterias das duas edições e hashes em
+Aqui/provas-ia2-gen1-4/frontier-campanha. A tentativa cobre os acessos por
+esses portos e a porta da Liga de Hoenn.
+
+Causa
+tools/hoenn/badge_story_gates.py condiciona a Liga à vitória na qualificatória
+com pelo menos 18 insígnias. tools/hoenn/prepare_lavender_network.py mantém a
+primeira viagem mundial bloqueada sem o título, o S.S. Ticket e a visita
+local. tools/hoenn/prepare_frontier_travel.py mantém os critérios da viagem
+local. tools/hoenn/prepare_family_postgame.py entrega o S.S. Ticket a partir
+do registro de campeão de Hoenn. A competição descrita em
+tools/hoenn/badge_qualifier.inc começa na ilha.
+
+Correção pendente
+Disponibilizar a chegada para a qualificatória a partir de 18 insígnias,
+antes da primeira vitória na Liga de Hoenn. Retestar em cada edição a
+chegada, a vitória na qualificatória, o SAVE/Continue e a entrada na Liga.
+Conferir também a viagem regular do S.S. Tidal e a entrega do S.S. Ticket
+após a Liga. O PWT tem entrada própria e não concede a permissão das Ligas.
+
+Teste de isolamento
+Em cada edição, uma cópia com chegada preparada à praça iniciou a reunião
+e venceu a qualificatória pelos controles. O SAVE e Continue preservaram
+a vitória e a comemoração. Os guardas liberaram as duas portas e o jogador
+chegou às salas de Sidney e Lorelei. O bloqueio reproduzido fica na viagem
+até a ilha, antes da qualificatória. Os resultados desse ensaio estão em
+Aqui/provas-ia2-gen1-4/qualificatoria-20.

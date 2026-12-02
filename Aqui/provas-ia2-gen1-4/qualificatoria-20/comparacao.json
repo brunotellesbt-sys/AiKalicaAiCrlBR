@@ -1,0 +1,242 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "rom_layer": "pwt-arena-positions",
+  "base_commit": "163130c625ffe461b8a69ce1214d58f6b99d75cf",
+  "context": "20 badges earned in the Hard campaign. Normal continued the matching team.",
+  "travel_preparation": "Single Continue warp for each test destination",
+  "controlled_battles": true,
+  "boosted_battle_stats": false,
+  "league_position_order": "x,y,map group,map number",
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "source_save": {
+        "file": "../quatro-encontros/Rota123-Eren4-hard.sav",
+        "sha256": "8b89d85214b5445c2331daec404e35041c07ed9c57a83530981c4200135c701b"
+      },
+      "flags_and_positions": {
+        "f20-Frontier": {
+          "position": [
+            26,
+            67,
+            26,
+            4
+          ],
+          "qualifier_won": false,
+          "celebration_completed": false,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "q20-native-after": {
+          "position": [
+            26,
+            67,
+            26,
+            4
+          ],
+          "qualifier_won": true,
+          "celebration_completed": true,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "q20-cold": {
+          "position": [
+            26,
+            67,
+            26,
+            4
+          ],
+          "qualifier_won": true,
+          "celebration_completed": true,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "f20-liga-bloqueio": {
+          "position": [
+            9,
+            3,
+            16,
+            10
+          ],
+          "qualifier_won": false,
+          "celebration_completed": false,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "f20-indigo-porta": {
+          "position": [
+            4,
+            3,
+            47,
+            0
+          ],
+          "qualifier_won": false,
+          "celebration_completed": false,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "q20-sidney": {
+          "position": [
+            6,
+            7,
+            16,
+            0
+          ],
+          "qualifier_won": true,
+          "celebration_completed": true,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "q20-indigo-passagem": {
+          "position": [
+            6,
+            7,
+            35,
+            75
+          ],
+          "qualifier_won": true,
+          "celebration_completed": true,
+          "bp": 0,
+          "visits": "0x368d"
+        }
+      },
+      "batteries": {
+        "praca-antes": {
+          "file": "hard-praca-antes.sav",
+          "sha256": "601aedacfcf9b25f34f4af4ddb8908e405ad73ef43250119f9d83c99d5fe7b3a"
+        },
+        "qualificatoria-vencida": {
+          "file": "hard-qualificatoria-vencida.sav",
+          "sha256": "9c110c2306a32809592592ea3d325327a5df33417dd2d111b004687349d17a1d"
+        },
+        "ever-grande-qualificado": {
+          "file": "hard-ever-grande-qualificado.sav",
+          "sha256": "a2bdd5d1c475fb948e3a94f58afdc05a7e75c659c4dff2d36510bb4dee16e159"
+        },
+        "indigo-qualificado": {
+          "file": "hard-indigo-qualificado.sav",
+          "sha256": "cab7964e3367f5bf9b50384c001528ab5153c72026b67d802c3572e9fb6266e1"
+        }
+      },
+      "trace": {
+        "file": "hard-controles.json.gz",
+        "sha256": "cb81a74c1305c78620832eed07871c44b931e1191e2965d5d0f2629896dbfc21"
+      }
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "source_save": {
+        "file": "../quatro-encontros/Rota123-Eren4-normal.sav",
+        "sha256": "0ef5c18a101231225a783f2828e395b1e80d48bb783551a870175a7080c99104"
+      },
+      "flags_and_positions": {
+        "f20-Frontier": {
+          "position": [
+            26,
+            67,
+            26,
+            4
+          ],
+          "qualifier_won": false,
+          "celebration_completed": false,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "q20-native-after": {
+          "position": [
+            26,
+            67,
+            26,
+            4
+          ],
+          "qualifier_won": true,
+          "celebration_completed": true,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "q20-cold": {
+          "position": [
+            26,
+            67,
+            26,
+            4
+          ],
+          "qualifier_won": true,
+          "celebration_completed": true,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "f20-liga-bloqueio": {
+          "position": [
+            9,
+            3,
+            16,
+            10
+          ],
+          "qualifier_won": false,
+          "celebration_completed": false,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "f20-indigo-porta": {
+          "position": [
+            4,
+            3,
+            47,
+            0
+          ],
+          "qualifier_won": false,
+          "celebration_completed": false,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "q20-sidney": {
+          "position": [
+            6,
+            7,
+            16,
+            0
+          ],
+          "qualifier_won": true,
+          "celebration_completed": true,
+          "bp": 0,
+          "visits": "0x368d"
+        },
+        "q20-indigo-passagem": {
+          "position": [
+            6,
+            7,
+            35,
+            75
+          ],
+          "qualifier_won": true,
+          "celebration_completed": true,
+          "bp": 0,
+          "visits": "0x368d"
+        }
+      },
+      "batteries": {
+        "praca-antes": {
+          "file": "normal-praca-antes.sav",
+          "sha256": "e7715ecd5308b5207b71737ead75938d806e70f0ee95ee130510ac58f93266bf"
+        },
+        "qualificatoria-vencida": {
+          "file": "normal-qualificatoria-vencida.sav",
+          "sha256": "7df64648061d6029f7cc1f6516b0eab34d6bf042032e415cf4eb952cb30c1903"
+        },
+        "ever-grande-qualificado": {
+          "file": "normal-ever-grande-qualificado.sav",
+          "sha256": "119d1dffaf9fbb4f99fc07605f4400b2c78a641543df705615ba910e2ebecdb7"
+        },
+        "indigo-qualificado": {
+          "file": "normal-indigo-qualificado.sav",
+          "sha256": "047b4d417c9d5b618900ac2e21f2fd6200b2519e860a4abf1bc9f45871962bf2"
+        }
+      },
+      "trace": {
+        "file": "normal-controles.json.gz",
+        "sha256": "8d7830174fbef2a9cddc305acd906a65de2e0235d24b233575058795b3ecaf5e"
+      }
+    }
+  }
+}
