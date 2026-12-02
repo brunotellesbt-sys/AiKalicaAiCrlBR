@@ -1,0 +1,148 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "rescue_preparation": {
+    "one_time_continue_warp": [
+      76,
+      40,
+      8,
+      12
+    ],
+    "previous_rayquaza_stage_prepared": true,
+    "flags_set": [
+      "0x81"
+    ],
+    "flags_cleared": [
+      "0xb80"
+    ],
+    "vars": {
+      "0x40ca": 2,
+      "0x405e": 6
+    }
+  },
+  "titans_stage_route": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+  ],
+  "travel_assisted_between_chapters": true,
+  "progress_from_rescue_forward_generated_by_game": true,
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "initial_save_sha256": "e9666720f3d1c06f9958a6c6c31f581432ef891caac6d92db0817ff97f38e7d8",
+      "badges": [
+        6,
+        8,
+        8
+      ],
+      "crossover": "0x368d",
+      "checkpoints": {
+        "resgate": {
+          "save": "hard-resgate.sav",
+          "sha256": "39d0a82da78aa4f40e8aa9b1f745256ee17bebcc043ab1803acc40f8253fd3f1",
+          "cold_continue_position": [
+            8,
+            12,
+            76,
+            40
+          ],
+          "rescue_titans_galactic": [
+            4,
+            0,
+            0
+          ]
+        },
+        "wishstar": {
+          "save": "hard-wishstar.sav",
+          "sha256": "913b120da3e08adc7059c816b65f1fe35f722f30527676a41422f373d01cae65",
+          "cold_continue_position": [
+            17,
+            21,
+            98,
+            31
+          ],
+          "rescue_titans_galactic": [
+            4,
+            1,
+            0
+          ]
+        },
+        "titas": {
+          "save": "hard-titas.sav",
+          "sha256": "4a5350285297996bd0da4e605a45f42eca672e89daa254874f8c0d64430bb9fe",
+          "cold_continue_position": [
+            8,
+            10,
+            83,
+            3
+          ],
+          "rescue_titans_galactic": [
+            4,
+            8,
+            0
+          ]
+        }
+      }
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "initial_save_sha256": "f43941b2cc57f3b4fba1f22c01ab5bd391eeabf3361f3896c0732f3b61361930",
+      "badges": [
+        6,
+        8,
+        8
+      ],
+      "crossover": "0x368d",
+      "checkpoints": {
+        "resgate": {
+          "save": "normal-resgate.sav",
+          "sha256": "de3ded96c5d5f9638f0c9a6b39a70af0be97a9a17f92b0f09d701721abd376ed",
+          "cold_continue_position": [
+            8,
+            12,
+            76,
+            40
+          ],
+          "rescue_titans_galactic": [
+            4,
+            0,
+            0
+          ]
+        },
+        "wishstar": {
+          "save": "normal-wishstar.sav",
+          "sha256": "58eed65a86444d6c8796f64c08075c78882385508744329b08d228ae1ed1c2a3",
+          "cold_continue_position": [
+            17,
+            21,
+            98,
+            31
+          ],
+          "rescue_titans_galactic": [
+            4,
+            1,
+            0
+          ]
+        },
+        "titas": {
+          "save": "normal-titas.sav",
+          "sha256": "95e08f90c9f0eaf1ff29ee0991570d6593b9940c0c2eac24521490cee6c19b9e",
+          "cold_continue_position": [
+            8,
+            10,
+            83,
+            3
+          ],
+          "rescue_titans_galactic": [
+            4,
+            8,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

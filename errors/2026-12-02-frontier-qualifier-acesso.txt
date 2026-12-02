@@ -32,7 +32,7 @@ local. tools/hoenn/prepare_family_postgame.py entrega o S.S. Ticket a partir
 do registro de campeão de Hoenn. A competição descrita em
 tools/hoenn/badge_qualifier.inc começa na ilha.
 
-Correção pendente
+Critério da correção
 Disponibilizar a chegada para a qualificatória a partir de 18 insígnias,
 antes da primeira vitória na Liga de Hoenn. Retestar em cada edição a
 chegada, a vitória na qualificatória, o SAVE/Continue e a entrada na Liga.
@@ -46,3 +46,12 @@ a vitória e a comemoração. Os guardas liberaram as duas portas e o jogador
 chegou às salas de Sidney e Lorelei. O bloqueio reproduzido fica na viagem
 até a ilha, antes da qualificatória. Os resultados desse ensaio estão em
 Aqui/provas-ia2-gen1-4/qualificatoria-20.
+
+Candidatas Gen 1–4
+Em mods/hoenn/frontier-qualifier-access estão os BPS de Normal e Hard.
+O porto mundial permite embarcar antes da Liga com 18 insígnias e a
+qualificatória em aberto. O controle com 17 foi recusado. Com 18, a viagem
+levou à Frontier e o jogador chegou à reunião a pé. Testei a volta para
+Vermilion, SAVE/Continue no cais e a exigência pós-qualificatória do
+serviço regular antes da Liga. A integração no player fica com a candidata
+comum.

@@ -1,0 +1,47 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "cup": "Generation 1",
+  "team": [
+    "Garchomp",
+    "Starmie",
+    "Dragonite",
+    "Infernape",
+    "Scizor",
+    "Tyranitar"
+  ],
+  "party_prepared_before_tournament": true,
+  "travel": "Continue warp to the Battle Dome",
+  "in_battle_stat_writes": false,
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "bp": 10,
+      "save": {
+        "file": "hard-PWT-regular-10BP.sav",
+        "sha256": "5132f9de52e4dd49a8ae1f7e55eab1eba426006e32ceba8db301c558acaee1df"
+      },
+      "party_byte_exact_on_continue": true,
+      "controller_trace": {
+        "file": "hard-controles.json.gz",
+        "sha256": "c110f0343dc1001734752c9ef4922df6c945147fa1b2e1926418da387f59e4a5"
+      }
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "bp": 10,
+      "save": {
+        "file": "normal-PWT-regular-10BP.sav",
+        "sha256": "c286cbe6ef5bf284efb9994b3ffd7299e22fce422ab3a519dab49e50914b0ed4"
+      },
+      "party_byte_exact_on_continue": true,
+      "controller_trace": {
+        "file": "normal-controles.json.gz",
+        "sha256": "4d8992ffbabbc8057f028bbed3aafb4c8461c6406261323a955e5bce1a3defde"
+      }
+    }
+  },
+  "input_battery": {
+    "file": "PWT-time-competitivo.sav",
+    "sha256": "c34a6175a2581fe9c332e6229fa939ec5bc9573e469cce104a640ddb131f7d3e"
+  }
+}

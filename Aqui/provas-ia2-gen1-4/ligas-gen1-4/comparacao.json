@@ -1,0 +1,113 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "separate_branches_from_the_same_qualified_save": true,
+  "started_at_first_league_room_with_a_one_time_travel_warp": true,
+  "native_trainer_battles": true,
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "leagues": {
+        "hoenn": {
+          "opponents": [
+            "sidney",
+            "phoebe",
+            "glacia",
+            "drake",
+            "wallace"
+          ],
+          "champion_flag": "0xb5a",
+          "flag_on_cold_continue": true,
+          "battery": {
+            "file": "hard-hoenn-campeao.sav",
+            "sha256": "04368c888257680856cc4d37ed4af46ba88a60be1d2d4b36da04112b8177eeb8"
+          },
+          "controller_trace": {
+            "file": "hard-hoenn-controles.json.gz",
+            "sha256": "ac208a0adb845678c071b0e86083678798aaff2b216725f42c5cd5d508b87d67"
+          }
+        },
+        "kanto": {
+          "opponents": [
+            "lorelei",
+            "bruno",
+            "agatha",
+            "lance",
+            "blue"
+          ],
+          "champion_flag": "0x1ab8",
+          "flag_on_cold_continue": true,
+          "battery": {
+            "file": "hard-kanto-campeao.sav",
+            "sha256": "68b84ff196a9c8ed0b3e520025badbc5025aed6f896dc0f3896d96093248efd1"
+          },
+          "controller_trace": {
+            "file": "hard-kanto-controles.json.gz",
+            "sha256": "cedf96f61c5d09e692b69f516017623212082e86d63df95eebffadbf42f38ab7"
+          }
+        }
+      },
+      "corridor_potions_hoenn": 5
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "leagues": {
+        "hoenn": {
+          "opponents": [
+            "sidney",
+            "phoebe",
+            "glacia",
+            "drake",
+            "wallace"
+          ],
+          "champion_flag": "0xb5a",
+          "flag_on_cold_continue": true,
+          "battery": {
+            "file": "normal-hoenn-campeao.sav",
+            "sha256": "3cef9306ec1641aaebe087122e3cfb5fc351e5b9c6b5bda0e302fd4af277a4c8"
+          },
+          "controller_trace": {
+            "file": "normal-hoenn-controles.json.gz",
+            "sha256": "03e1f1a65f85479d69cabb6ec999653bf0bfb45af8fd8dc6e79d69c216d8cd66"
+          }
+        },
+        "kanto": {
+          "opponents": [
+            "lorelei",
+            "bruno",
+            "agatha",
+            "lance",
+            "blue"
+          ],
+          "champion_flag": "0x1ab8",
+          "flag_on_cold_continue": true,
+          "battery": {
+            "file": "normal-kanto-campeao.sav",
+            "sha256": "a7cf5858dc3547a3284a888efc1df3af5c7139cd7e21800cb397491b9a819b3b"
+          },
+          "controller_trace": {
+            "file": "normal-kanto-controles.json.gz",
+            "sha256": "ba5417ed9c3935b8895cfc675994a217cc3776305c379f53f756e2911a0ad888"
+          }
+        }
+      },
+      "corridor_potions_hoenn": 0
+    }
+  },
+  "postgame_ss_tidal": {
+    "ticket_persisted_in_key_items_on_cold_continue": true,
+    "hoenn_champion_flag": true,
+    "local_lilycove_service_boarded": false,
+    "arrival_at_lilycove_assisted": true,
+    "checkpoint_saves": {
+      "hard": {
+        "file": "hard-pos-liga-com-bilhete.sav",
+        "sha256": "b313b81d8d2dd1a91f060976894dd869cae246d176a425e0dc0237f45a6de1b7"
+      },
+      "normal": {
+        "file": "normal-pos-liga-com-bilhete.sav",
+        "sha256": "69ec6f27c606db7c849802c0fa9098301d65625a50544da979f32ac81540116b"
+      }
+    },
+    "native_ss_tidal_route_verified": false
+  }
+}

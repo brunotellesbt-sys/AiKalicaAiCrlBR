@@ -1,5 +1,7 @@
 # Registro de erros
 
+A prisão Galactic exibe tiles corrompidos na entrada e mantém os centros das duas celas laterais bloqueados depois do desfecho nas duas Gen 1–4. [Reprodução, saves e colisões](2026-12-02-galactic-celas-e-graficos.txt)
+
 Com 20 insígnias, a Liga de Hoenn exige a vitória na qualificatória da Frontier, mas a primeira viagem indicada pelos portos depende do título da mesma Liga. [Reprodução em Gen 1–4 Normal e Hard](2026-12-02-frontier-qualifier-acesso.txt)
 
 O adversário do PWT andava na linha −1 e desaparecia durante o anúncio. As capturas reproduzem o erro nas cinco edições. O registro documenta a conversão de coordenadas, a remoção pela câmera e a sequência de entrada corrigida. [Arena do PWT](../mods/hoenn/pwt-arena-positions/README.md)

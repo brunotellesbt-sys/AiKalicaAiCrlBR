@@ -1,0 +1,11 @@
+2/12/2026 — PRISÃO GALACTIC COM TILES CORROMPIDOS E CELAS LATERAIS BLOQUEADAS
+
+Edições e prova: Gen 1–4 Hard cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda e Normal a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217, mGBA 0.10.5. Map group 83, map 21, JourneyGalacticHall. Nenhuma mudança de mapa foi aplicada neste lote.
+
+Reprodução: depois do resgate 4, Titãs 8, oito duelos, qualificatória e 22 insígnias, vença o guarda do compartimento da Room 6 e aceite entrar. Em (15,34) a entrada e o piso do corredor já exibem padrões verdes e brancos no lugar de partes do cenário. Caminhe até (15,11) e complete Cyrus, Giratina e as recompensas. Grave pelo menu SAVE e reinicie pelo Continue. O padrão ainda aparece com o capítulo na etapa 7.
+
+Os 19 flags de recrutas, a etapa 7, os itens Adamant Crystal, Lustrous Globe e Griseous Core e a posição do jogador voltaram do save. Li os blocos ativos do mapa antes e depois do Continue. Os centros (6,6), (15,6), (24,6) tinham colisão 3 antes do final e 3, 0, 3 depois. A abertura chegou até x=8 na cela oeste e começou em x=22 na leste; os centros laterais continuaram bloqueados. O jogador entrou na cela central a pé. Esse resultado é idêntico nas duas edições. Os tiles corrompidos também aparecem desde a entrada pelo guarda com a ROM original, antes de qualquer deslocamento assistido dentro da sala.
+
+Correção pendente no mapa: comparar o tileset compilado com o render de origem e conferir a área efetivamente atualizada pela rotina de abertura na ROM integrada. O teste de aceite deve entrar pela Room 6, conferir as três celas e repetir após SAVE e Continue. O roteiro e as batalhas chegaram ao final nas duas edições.
+
+Provas: Aqui/provas-ia2-gen1-4/galactic-final/comparacao.json, *-entrada.png, *-antes-do-final.png, *-continue.png, *-galactic-concluida.sav e SHA256SUMS.

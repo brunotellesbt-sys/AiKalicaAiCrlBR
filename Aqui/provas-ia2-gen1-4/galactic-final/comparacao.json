@@ -1,0 +1,136 @@
+{
+  "emulator": "mGBA 0.10.5",
+  "text_speed": "FAST",
+  "badges": [
+    6,
+    8,
+    8
+  ],
+  "crossover": "0x368d",
+  "q20_qualified": true,
+  "rescue_stage": 4,
+  "titans_stage": 8,
+  "pre_rescue_rayquaza_event_prepared": true,
+  "supplied_continue_warps_after_rescue_for_travel_only": true,
+  "guard_entry_used_actual_interaction": true,
+  "grunt_wins_native": [
+    1570,
+    1571,
+    1572,
+    1573,
+    1574,
+    1575,
+    1576,
+    1577,
+    1578,
+    1579,
+    1580,
+    1581,
+    1582,
+    1583,
+    1584,
+    1585,
+    1586,
+    1587,
+    1588
+  ],
+  "finale": [
+    "Mars and Charon with Eren",
+    "Saturn and Jupiter with Luffy",
+    "Cyrus",
+    "Giratina"
+  ],
+  "battles_used_unmodified_combat_stats": true,
+  "editions": {
+    "hard": {
+      "rom_sha256": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda",
+      "initial_save_sha256": "4a5350285297996bd0da4e605a45f42eca672e89daa254874f8c0d64430bb9fe",
+      "before_finale_save": "hard-19-recrutas.sav",
+      "final_save": "hard-galactic-concluida.sav",
+      "cold_continue_position": [
+        15,
+        11,
+        83,
+        21
+      ],
+      "native_galactic_stage": 7,
+      "reward_item_ids_after_cold_continue": [
+        792,
+        794,
+        793
+      ],
+      "cell_coordinates": [
+        [
+          6,
+          6
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          24,
+          6
+        ]
+      ],
+      "cell_collision_before": [
+        3,
+        3,
+        3
+      ],
+      "cell_collision_after_cold_continue": [
+        3,
+        0,
+        3
+      ],
+      "visible_tiles_corrupted_on_entry_and_cold_continue": true,
+      "trace": "hard-controles.json.gz",
+      "trace_sha256": "6187f2462ff17b420cfdcc75df5c8477d2a9608229ab32281f32acb7d66e4d4b"
+    },
+    "normal": {
+      "rom_sha256": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+      "initial_save_sha256": "95e08f90c9f0eaf1ff29ee0991570d6593b9940c0c2eac24521490cee6c19b9e",
+      "before_finale_save": "normal-19-recrutas.sav",
+      "final_save": "normal-galactic-concluida.sav",
+      "cold_continue_position": [
+        15,
+        11,
+        83,
+        21
+      ],
+      "native_galactic_stage": 7,
+      "reward_item_ids_after_cold_continue": [
+        792,
+        794,
+        793
+      ],
+      "cell_coordinates": [
+        [
+          6,
+          6
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          24,
+          6
+        ]
+      ],
+      "cell_collision_before": [
+        3,
+        3,
+        3
+      ],
+      "cell_collision_after_cold_continue": [
+        3,
+        0,
+        3
+      ],
+      "visible_tiles_corrupted_on_entry_and_cold_continue": true,
+      "trace": "normal-controles.json.gz",
+      "trace_sha256": "c426678ffbd4766a44639480bbcf9f28913f30fb1be9f32f118a8cee281cf458"
+    }
+  }
+}
