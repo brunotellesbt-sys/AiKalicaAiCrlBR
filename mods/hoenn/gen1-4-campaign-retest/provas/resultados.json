@@ -1,0 +1,1131 @@
+{
+  "base_do_player": "phione-frontier",
+  "emulador": "mGBA 0.10.5",
+  "rng": {
+    "rtc_fixo_ms_unix": 1796212800000,
+    "esperas_em_quadros_antes_da_divisa": [
+      0,
+      37,
+      89,
+      155,
+      223,
+      301
+    ]
+  },
+  "edicoes": {
+    "Hard": {
+      "source_sha256": "0dd6f8bdac897b2d2a6db34ce6649ed769a96719afc419b5d62561d804d9ab8e",
+      "rom_sha256": "5fb5648ec83ace101f9d75c163ed0408cc8d0a4a65789f3bc93a958e9d1c4435",
+      "patch_sha256": "61274a0b559211fc40dcacdf5dea7052fe3da52b3bc44c5df946be7f94047933"
+    },
+    "Normal": {
+      "source_sha256": "766ba3fb327bdee60172b973dbd7a36ec383470098923e206a088eddd2fa7a76",
+      "rom_sha256": "3c7809ba90519be42b59e173eac277b263fec065977c4a0bac3cdffc0fbfeaab",
+      "patch_sha256": "0a4f6bfa0b25356e0137ada4b5d16621cdabbc63c4910ebdfff26906187190c0"
+    }
+  },
+  "origem_wartortle": {
+    "arquivo": "Aqui/ia6-kanto/saves/normal-insignia-de-misty.sav",
+    "sha256": "73260c10f5d3e016e27d5423ded942511d339c0e132cc5148881cdca67ee2102",
+    "insignias": 2,
+    "visitas": "0x0001",
+    "posicao": [
+      8,
+      7,
+      41,
+      5
+    ]
+  },
+  "luffy_rota106": {
+    "kanto": {
+      "save_de_entrada": {
+        "arquivo": "mods/hoenn/gen1-4-campaign-retest/provas/kanto-apos-misty-em-dewford.sav",
+        "sha256": "94c50650b89ef6d710ee01bfd6100adf3093fa74c3a8fcd569366ae1446f915e",
+        "insignias": 2,
+        "visitas": "0x0001",
+        "posicao": [
+          14,
+          1,
+          0,
+          11
+        ]
+      },
+      "pares": [
+        {
+          "espera": 0,
+          "Normal": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "Hard": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              21
+            ],
+            [
+              "Lotad",
+              27
+            ]
+          ]
+        },
+        {
+          "espera": 37,
+          "Normal": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "Hard": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              20
+            ],
+            [
+              "Lotad",
+              23
+            ]
+          ]
+        },
+        {
+          "espera": 89,
+          "Normal": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "Hard": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              27
+            ],
+            [
+              "Lotad",
+              20
+            ]
+          ]
+        },
+        {
+          "espera": 155,
+          "Normal": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "Hard": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              24
+            ],
+            [
+              "Lotad",
+              27
+            ]
+          ]
+        },
+        {
+          "espera": 223,
+          "Normal": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              15
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "Hard": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              22
+            ],
+            [
+              "Lotad",
+              27
+            ]
+          ]
+        },
+        {
+          "espera": 301,
+          "Normal": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              75
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "Hard": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              22
+            ],
+            [
+              "Lotad",
+              26
+            ]
+          ]
+        }
+      ],
+      "vitorias": {
+        "Normal": 2,
+        "Hard": 0
+      }
+    },
+    "hoenn": {
+      "save_de_entrada": {
+        "arquivo": "Aqui/provas-ia2-gen1-4/luffy-rota106/Granite-Cave-antes-Luffy.sav",
+        "sha256": "f19115eff0f1f3ab84c268889f490fd5fa72cbb144996f4e175b674b47a77a91",
+        "insignias": 2,
+        "visitas": "0x0001",
+        "posicao": [
+          37,
+          11,
+          24,
+          7
+        ]
+      },
+      "pares": [
+        {
+          "espera": 0,
+          "Normal": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              4,
+              18
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "Hard": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0,
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              8
+            ],
+            [
+              "Lotad",
+              11
+            ]
+          ]
+        },
+        {
+          "espera": 37,
+          "Normal": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              12,
+              18
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "Hard": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              4,
+              18
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              10
+            ],
+            [
+              "Lotad",
+              10
+            ]
+          ]
+        },
+        {
+          "espera": 89,
+          "Normal": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              12,
+              18
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "Hard": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              12,
+              18
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              9
+            ],
+            [
+              "Lotad",
+              10
+            ]
+          ]
+        },
+        {
+          "espera": 155,
+          "Normal": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              28,
+              18
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "Hard": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              28,
+              18
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              8
+            ],
+            [
+              "Lotad",
+              7
+            ]
+          ]
+        },
+        {
+          "espera": 223,
+          "Normal": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0,
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "Hard": {
+            "venceu": false,
+            "ps_imediatamente_apos_ultimo_turno": [
+              0,
+              0
+            ],
+            "visitas_depois": "0x0001"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              6
+            ],
+            [
+              "Lotad",
+              11
+            ]
+          ]
+        },
+        {
+          "espera": 301,
+          "Normal": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              16,
+              18
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "Hard": {
+            "venceu": true,
+            "ps_imediatamente_apos_ultimo_turno": [
+              12,
+              18
+            ],
+            "visitas_depois": "0x0201"
+          },
+          "adversarios": [
+            [
+              "Solrock",
+              8
+            ],
+            [
+              "Lotad",
+              10
+            ]
+          ]
+        }
+      ],
+      "vitorias": {
+        "Normal": 5,
+        "Hard": 4
+      }
+    }
+  },
+  "eren_rota4": {
+    "Normal": {
+      "save_de_entrada": {
+        "arquivo": "Aqui/ia6-kanto/saves/normal-antes-de-eren.sav",
+        "sha256": "8c66b249dd32fe0b5900c56f376855ce87c6c86a8a6a52b1e684792c419bc2eb"
+      },
+      "equipe": [
+        [
+          "Wartortle",
+          19,
+          57,
+          57
+        ]
+      ],
+      "adversarios": [
+        [
+          "Larvitar",
+          21,
+          65,
+          65
+        ],
+        [
+          "Gible",
+          19,
+          51,
+          51
+        ]
+      ],
+      "venceu": false
+    },
+    "Hard": {
+      "save_de_entrada": {
+        "arquivo": "Aqui/ia6-kanto/saves/normal-antes-de-eren.sav",
+        "sha256": "8c66b249dd32fe0b5900c56f376855ce87c6c86a8a6a52b1e684792c419bc2eb"
+      },
+      "equipe": [
+        [
+          "Wartortle",
+          19,
+          57,
+          57
+        ]
+      ],
+      "adversarios": [
+        [
+          "Larvitar",
+          21,
+          71,
+          71
+        ],
+        [
+          "Gible",
+          19,
+          57,
+          57
+        ]
+      ],
+      "venceu": false
+    }
+  },
+  "copa_gen1": {
+    "Normal": {
+      "partidas": [
+        {
+          "adversario": "Erika",
+          "a_favor": 2,
+          "contra": 6
+        },
+        {
+          "adversario": "Lorelei",
+          "a_favor": 3,
+          "contra": 6
+        },
+        {
+          "adversario": "Red",
+          "a_favor": 2,
+          "contra": 6
+        }
+      ],
+      "pontos": 0,
+      "equipe_restaurada_sha256": "641348cfa0c44280cdbfcd67f976e890a88406ccdd2afdf745f5392b09b3ac8c"
+    },
+    "Hard": {
+      "partidas": [
+        {
+          "adversario": "Erika",
+          "a_favor": 2,
+          "contra": 6
+        },
+        {
+          "adversario": "Lorelei",
+          "a_favor": 3,
+          "contra": 6
+        },
+        {
+          "adversario": "Red",
+          "a_favor": 2,
+          "contra": 6
+        }
+      ],
+      "pontos": 0,
+      "equipe_restaurada_sha256": "641348cfa0c44280cdbfcd67f976e890a88406ccdd2afdf745f5392b09b3ac8c"
+    }
+  },
+  "pos_jogo": {
+    "Normal": {
+      "prisao_fechada": {
+        "save_origem": {
+          "arquivo": "Aqui/ia6-kanto/saves/normal-navio-19-recrutas.sav",
+          "sha256": "e92baaa195eb94865ead3fb043535e958a15f3615727037c1f71f297ba1af19d"
+        },
+        "edicao": "Normal",
+        "inicio": [
+          15,
+          34,
+          83,
+          21
+        ],
+        "colisao": [
+          3,
+          3,
+          3
+        ],
+        "visitadas": []
+      },
+      "prisao_aberta": {
+        "save_origem": {
+          "arquivo": "Aqui/provas-ia2-gen1-4/galactic-final/normal-galactic-concluida.sav",
+          "sha256": "7d6593ece6d70bcac38910791b1497dfa7c79701b8bfd770a3855562b88b1afa"
+        },
+        "edicao": "Normal",
+        "inicio": [
+          15,
+          11,
+          83,
+          21
+        ],
+        "colisao": [
+          0,
+          0,
+          0
+        ],
+        "visitadas": [
+          [
+            6,
+            6,
+            83,
+            21
+          ],
+          [
+            15,
+            6,
+            83,
+            21
+          ],
+          [
+            24,
+            6,
+            83,
+            21
+          ]
+        ]
+      },
+      "save_cela_e_passo_no_continue": [
+        {
+          "arquivo": "mods/hoenn/gen1-4-campaign-retest/provas/cela-normal.sav",
+          "sha256": "0ea8b0e6a08b74e0373214f4c2b96c27b0becf12eeee2adfa8fcce43e6ab0bdd",
+          "insignias": 22,
+          "visitas": "0x368d",
+          "posicao": [
+            24,
+            6,
+            83,
+            21
+          ]
+        },
+        [
+          23,
+          6,
+          83,
+          21
+        ]
+      ],
+      "ss_tidal": {
+        "save_balcao": {
+          "arquivo": "mods/hoenn/gen1-4-campaign-retest/provas/balcao-lilycove-normal.sav",
+          "sha256": "54de205a098da6242afd7e06a7e6055e8bcd9e439c037f9aefd59a082b07f35e",
+          "insignias": 20,
+          "visitas": "0x368d",
+          "posicao": [
+            8,
+            11,
+            13,
+            10
+          ]
+        },
+        "scott_ao_partir": false,
+        "scott_no_continue_do_pwt": true,
+        "posicoes_lilycove_navio_slateport_frontier_pwt": [
+          [
+            8,
+            11,
+            13,
+            10
+          ],
+          [
+            1,
+            10,
+            25,
+            41
+          ],
+          [
+            8,
+            11,
+            9,
+            9
+          ],
+          [
+            19,
+            67,
+            26,
+            4
+          ],
+          [
+            11,
+            14,
+            84,
+            0
+          ]
+        ],
+        "continue_em_slateport_antes_do_segundo_embarque": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "save_pwt": {
+          "arquivo": "mods/hoenn/gen1-4-campaign-retest/provas/pwt-apos-navio-normal.sav",
+          "sha256": "51ebce8d0abac68ec2e2798d9919d4f6b49b738ac914cdbbb5c055cdd54f6108",
+          "insignias": 20,
+          "visitas": "0x368d",
+          "posicao": [
+            11,
+            14,
+            84,
+            0
+          ]
+        },
+        "passo_apos_reabrir_pwt": [
+          10,
+          14,
+          84,
+          0
+        ]
+      },
+      "qualificatoria": {
+        "5_insignias_x": [
+          24,
+          27,
+          25
+        ],
+        "20_antes_da_vitoria": "apresentação dos seis participantes"
+      },
+      "save_luffy_e_reentrada_sem_repeticao": {
+        "arquivo": "mods/hoenn/gen1-4-campaign-retest/provas/luffy-vencido-normal.sav",
+        "sha256": "cfa4911b9cd5c04e4f3db0f138a374b2b3a7acb9f6325bdb912ace7a02bdfb26",
+        "insignias": 2,
+        "visitas": "0x0201",
+        "posicao": [
+          74,
+          19,
+          0,
+          21
+        ]
+      }
+    },
+    "Hard": {
+      "prisao_fechada": {
+        "save_origem": {
+          "arquivo": "Aqui/ia6-kanto/saves/normal-navio-19-recrutas.sav",
+          "sha256": "e92baaa195eb94865ead3fb043535e958a15f3615727037c1f71f297ba1af19d"
+        },
+        "edicao": "Hard",
+        "inicio": [
+          15,
+          34,
+          83,
+          21
+        ],
+        "colisao": [
+          3,
+          3,
+          3
+        ],
+        "visitadas": []
+      },
+      "prisao_aberta": {
+        "save_origem": {
+          "arquivo": "Aqui/provas-ia2-gen1-4/galactic-final/hard-galactic-concluida.sav",
+          "sha256": "7ef5227b01c587fea122a32cd8edf1e78654201bdef9fda4b627d6b8be91b305"
+        },
+        "edicao": "Hard",
+        "inicio": [
+          15,
+          11,
+          83,
+          21
+        ],
+        "colisao": [
+          0,
+          0,
+          0
+        ],
+        "visitadas": [
+          [
+            6,
+            6,
+            83,
+            21
+          ],
+          [
+            15,
+            6,
+            83,
+            21
+          ],
+          [
+            24,
+            6,
+            83,
+            21
+          ]
+        ]
+      },
+      "save_cela_e_passo_no_continue": [
+        {
+          "arquivo": "mods/hoenn/gen1-4-campaign-retest/provas/cela-hard.sav",
+          "sha256": "66ae649b8407e38624028370a12600650bc8db99034d352ac4bce5687a72b9e4",
+          "insignias": 22,
+          "visitas": "0x368d",
+          "posicao": [
+            24,
+            6,
+            83,
+            21
+          ]
+        },
+        [
+          23,
+          6,
+          83,
+          21
+        ]
+      ],
+      "ss_tidal": {
+        "save_balcao": {
+          "arquivo": "mods/hoenn/gen1-4-campaign-retest/provas/balcao-lilycove-hard.sav",
+          "sha256": "646493e46a877ee8773224a410651aa30b2abf59aac16ef06e7e956523b50fde",
+          "insignias": 20,
+          "visitas": "0x368d",
+          "posicao": [
+            8,
+            11,
+            13,
+            10
+          ]
+        },
+        "scott_ao_partir": false,
+        "scott_no_continue_do_pwt": true,
+        "posicoes_lilycove_navio_slateport_frontier_pwt": [
+          [
+            8,
+            11,
+            13,
+            10
+          ],
+          [
+            1,
+            10,
+            25,
+            41
+          ],
+          [
+            8,
+            11,
+            9,
+            9
+          ],
+          [
+            19,
+            67,
+            26,
+            4
+          ],
+          [
+            11,
+            14,
+            84,
+            0
+          ]
+        ],
+        "continue_em_slateport_antes_do_segundo_embarque": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "save_pwt": {
+          "arquivo": "mods/hoenn/gen1-4-campaign-retest/provas/pwt-apos-navio-hard.sav",
+          "sha256": "c019e965896718c54eaa439ccfa7dd80e6f8c7317a10bb1cf85698a80f7c6402",
+          "insignias": 20,
+          "visitas": "0x368d",
+          "posicao": [
+            11,
+            14,
+            84,
+            0
+          ]
+        },
+        "passo_apos_reabrir_pwt": [
+          10,
+          14,
+          84,
+          0
+        ]
+      },
+      "qualificatoria": {
+        "5_insignias_x": [
+          24,
+          27,
+          25
+        ],
+        "20_antes_da_vitoria": "apresentação dos seis participantes"
+      },
+      "save_luffy_e_reentrada_sem_repeticao": {
+        "arquivo": "mods/hoenn/gen1-4-campaign-retest/provas/luffy-vencido-hard.sav",
+        "sha256": "192830c9a512efbf9bbba592563f9f8fe6a496725704014c0ea775b4fa5a8f19",
+        "insignias": 2,
+        "visitas": "0x0201",
+        "posicao": [
+          48,
+          17,
+          0,
+          21
+        ]
+      }
+    }
+  },
+  "saves_publicados_kanto": [
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-antes-de-brock.sav",
+      "sha256": "38eac46ff485821f1a82fc37573a803036071e3b47e59647a7170d45fc953671",
+      "insignias": 0,
+      "visitas": "0x0000",
+      "posicao": [
+        6,
+        6,
+        40,
+        2
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-antes-de-eren.sav",
+      "sha256": "8c66b249dd32fe0b5900c56f376855ce87c6c86a8a6a52b1e684792c419bc2eb",
+      "insignias": 1,
+      "visitas": "0x0000",
+      "posicao": [
+        71,
+        0,
+        37,
+        21
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-antes-de-leaf.sav",
+      "sha256": "a61178c771b12dd385b5090187e9ba5040fe3136d7adfbab44c98e9ae486c0a2",
+      "insignias": 0,
+      "visitas": "0x0000",
+      "posicao": [
+        9,
+        5,
+        38,
+        3
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-antes-de-misty.sav",
+      "sha256": "2457034181fa2a0a93899e36cdb5dadb403981e2847de9e986c355fdc395c47c",
+      "insignias": 1,
+      "visitas": "0x0001",
+      "posicao": [
+        8,
+        7,
+        41,
+        5
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-campeao-kanto-e-hoenn.sav",
+      "sha256": "a4378e59f9298606dc8873c3111c53a0477d59315f1ea44c60949508019bcc42",
+      "insignias": 24,
+      "visitas": "0x368d",
+      "posicao": [
+        7,
+        5,
+        16,
+        11
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-celadon-giovanni.sav",
+      "sha256": "cdc6f32a0b2c294adafcf9d26b25bdb5a6b810b93fa3c5b85cc7bf4fd7371c42",
+      "insignias": 2,
+      "visitas": "0x0001",
+      "posicao": [
+        19,
+        5,
+        35,
+        45
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-cerulean-tm28.sav",
+      "sha256": "cc19ec6d28d1599b6d6c2764f269e92c900623fa64940d9597c57fc54515b633",
+      "insignias": 2,
+      "visitas": "0x0001",
+      "posicao": [
+        33,
+        7,
+        37,
+        3
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-creation-antes-de-arceus.sav",
+      "sha256": "e581034d0bfc89c25336e28b0773289134bd2c114f19be3d694ad9da949e6929",
+      "insignias": 24,
+      "visitas": "0x368d",
+      "posicao": [
+        17,
+        4,
+        83,
+        11
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-creation-arceus.sav",
+      "sha256": "1edc5d9279a5fda35c0d8449eb31432124bc6ccd2d7ec7be71833dba4e758c0e",
+      "insignias": 24,
+      "visitas": "0x368d",
+      "posicao": [
+        10,
+        10,
+        83,
+        11
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-frontier-qualificatoria.sav",
+      "sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1",
+      "insignias": 22,
+      "visitas": "0x368d",
+      "posicao": [
+        26,
+        67,
+        26,
+        4
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-galactic-concluida.sav",
+      "sha256": "72750e10a3814a588986a1fd408fa4966fe2fef9218051d9766a3c060b50f284",
+      "insignias": 23,
+      "visitas": "0x368d",
+      "posicao": [
+        15,
+        11,
+        83,
+        21
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-insignia-de-brock.sav",
+      "sha256": "cf6bcc1b30c54b3296d3fdbb03797f7d1484005a596533f67bb085ad620afcb4",
+      "insignias": 1,
+      "visitas": "0x0000",
+      "posicao": [
+        6,
+        12,
+        40,
+        2
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-insignia-de-erika.sav",
+      "sha256": "20f41dca2d1461569b538f6c07a39909e6d17906aaee96082ca38b9e9d2aac7d",
+      "insignias": 3,
+      "visitas": "0x0001",
+      "posicao": [
+        6,
+        5,
+        44,
+        16
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-insignia-de-misty.sav",
+      "sha256": "73260c10f5d3e016e27d5423ded942511d339c0e132cc5148881cdca67ee2102",
+      "insignias": 2,
+      "visitas": "0x0001",
+      "posicao": [
+        8,
+        7,
+        41,
+        5
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-kanto-hof.sav",
+      "sha256": "408d53018ccf0ed818ea047f1c9bcf2c2d82b3837a590e11bfa1990bedb7f5f5",
+      "insignias": 24,
+      "visitas": "0x368d",
+      "posicao": [
+        5,
+        4,
+        35,
+        80
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-mt-moon-fossil.sav",
+      "sha256": "585100efb63f356adaec347d55ba515015705e1e21b8722b7cad87917478da31",
+      "insignias": 1,
+      "visitas": "0x0001",
+      "posicao": [
+        13,
+        8,
+        35,
+        3
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-mt-moon-rocket.sav",
+      "sha256": "843e612490a99cb42a1731f268e77041b37b63a7982610073429dd2d5ddbb3bb",
+      "insignias": 1,
+      "visitas": "0x0001",
+      "posicao": [
+        41,
+        13,
+        35,
+        3
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-navio-19-recrutas.sav",
+      "sha256": "e92baaa195eb94865ead3fb043535e958a15f3615727037c1f71f297ba1af19d",
+      "insignias": 23,
+      "visitas": "0x368d",
+      "posicao": [
+        15,
+        34,
+        83,
+        21
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-pallet.sav",
+      "sha256": "8772e90f1a49aef77a012c925b51e70703d7cc01d19879aa55f436c4f7419cf9",
+      "insignias": 0,
+      "visitas": "0x0000",
+      "posicao": [
+        16,
+        14,
+        37,
+        0
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-rota1.sav",
+      "sha256": "3f8c485afd5b85e4cc9f5e27c05caf94a0d599dab47886e1d6892e2101808caa",
+      "insignias": 0,
+      "visitas": "0x0000",
+      "posicao": [
+        9,
+        32,
+        37,
+        19
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-rota25-bill.sav",
+      "sha256": "a7ef77be9f4b6750f0980eb18842f8c4e0837226fb2faa761e48b4c1fac6a12d",
+      "insignias": 2,
+      "visitas": "0x0001",
+      "posicao": [
+        7,
+        7,
+        62,
+        0
+      ]
+    },
+    {
+      "arquivo": "Aqui/ia6-kanto/saves/normal-rota4-apos-eren.sav",
+      "sha256": "923097e4c7c6899e48dbed30733d9c70b6d903706ba145b5f3946102a4f67181",
+      "insignias": 1,
+      "visitas": "0x0001",
+      "posicao": [
+        12,
+        6,
+        37,
+        22
+      ]
+    }
+  ]
+}
