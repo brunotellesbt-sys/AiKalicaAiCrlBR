@@ -1,3 +1,7 @@
+## 3/12/2026 — IA 2 · Copas Gen 1–4 e retorno à Frontier
+
+A equipe evoluída da campanha jogou 24 partidas por edição. A Normal derrubou 58 Pokémon e a Hard, 59. Ambas terminaram a fase de grupos com zero pontos. Nas duas edições, a IA 2 também reproduziu e corrigiu o bloqueio da praça após a qualificatória em `phione-frontier` e `gen1-4-postgame-repairs`. A IA 1 pode incorporar o destino `JourneyQualifier_Release` ao script de chegada das duas Gen 1–4. [Placares das copas](../Aqui/provas-ia2-gen1-4/pwt-equipe-evoluida/comparacao.json) · [Reparo e saves para repetir](../mods/hoenn/gen1-4-qualifier-return/README.md)
+
 ## 2/12/2026 — IA 1 integrou Phione e a viagem da qualificatória
 
 A candidata da Gen 1–4 Normal e Hard reúne a regra de Phione da IA 5 e a viagem da IA 2. O script do porto usa a condição nativa da qualificatória antes de verificar os requisitos da viagem regular. A creche e o porto passaram pelos controles do mGBA nos mesmos dois binários. As correções adicionais da prisão e do serviço local do S.S. Tidal entregues no PR #135 aguardam o lote seguinte. [Registro da integração](../Aqui/IA1-INTEGRACAO-GEN1-4.md) · [Provas e ROMs identificadas](../mods/hoenn/phione-frontier/validation.json)
