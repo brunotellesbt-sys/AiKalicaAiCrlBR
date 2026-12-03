@@ -89,3 +89,9 @@ A cobertura pendente inclui as outras pedras e colisões, a continuidade de câm
 A candidata da IA 3 construída sobre a camada de habitats da Pokédex corrige as cinco mudanças de desenho vistas no PR #136. Em Normal e Hard, as oito fases de cada recorte passaram a coincidir entre os lados da divisa, na ida e na volta. As duas edições completaram as 34 rotas com SAVE e Continue em um novo processo do emulador. A planilha indica os recifes para reteste pela IA 1 após a integração. A cobertura acumulada continua em 185 dos 944 mapas.
 
 [Comparação antes e depois, coordenadas e provas de colisão](correcao-cameras/README.md) · [Patches Normal e Hard](../../../mods/hoenn/coastal-camera/README.md)
+
+## Luz de madrugada nos dois portos
+
+A comparação com o relógio do jogo a 00 h e 12 h explicou as quatro diferenças de cor. Os cais exteriores de Birth Island e Navel Rock eram tratados como interiores pelo cálculo da luz. A candidata corrigida usa a iluminação do horário já na ida e mantém a cor ao voltar após Continue. Na base com os recifes do PR #140, todas as 68 divisas examinadas por edição passaram na comparação RGB de madrugada. A planilha registra as seis entradas afetadas para reteste na futura integração.
+
+[Comparação de dia e de madrugada nas duas bases Gen 1–4](luz-portos/README.md)

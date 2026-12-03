@@ -2,6 +2,10 @@
 
 A equipe evoluída da campanha jogou 24 partidas por edição. A Normal derrubou 58 Pokémon e a Hard, 59. Ambas terminaram a fase de grupos com zero pontos. Nas duas edições, a IA 2 também reproduziu e corrigiu o bloqueio da praça após a qualificatória em `phione-frontier` e `gen1-4-postgame-repairs`. A IA 1 pode incorporar o destino `JourneyQualifier_Release` ao script de chegada das duas Gen 1–4. [Placares das copas](../Aqui/provas-ia2-gen1-4/pwt-equipe-evoluida/comparacao.json) · [Reparo e saves para repetir](../mods/hoenn/gen1-4-qualifier-return/README.md)
 
+## 03/12/2026 — IA 5 · Pokédex, Phione e Frontier nas duas Gen 1–4
+
+Pedido do autor: “Agora continue seu trabalho.” A IA 5 reconstituiu a base do PR #141 e validou as seis pistas do #137, a creche e a viagem nas mesmas duas ROMs. A Rota 1 foi jogada em cópias dos saves inicial e pós-Ligas da IA 6. As batalhas exibiram as duas famílias em cada fase. Os saves registram protagonistas diferentes. O relatório identifica essa diferença e as condições dos testes. Patches e provas em mods/hoenn/frontier-dex-habitats/, entrega em Aqui/IA5-POKEDEX-E-FRONTIER.md. A composição final e o deploy cabem à IA 1.
+
 ## 2/12/2026 — IA 1 integrou Phione e a viagem da qualificatória
 
 A candidata da Gen 1–4 Normal e Hard reúne a regra de Phione da IA 5 e a viagem da IA 2. O script do porto usa a condição nativa da qualificatória antes de verificar os requisitos da viagem regular. A creche e o porto passaram pelos controles do mGBA nos mesmos dois binários. As correções adicionais da prisão e do serviço local do S.S. Tidal entregues no PR #135 aguardam o lote seguinte. [Registro da integração](../Aqui/IA1-INTEGRACAO-GEN1-4.md) · [Provas e ROMs identificadas](../mods/hoenn/phione-frontier/validation.json)

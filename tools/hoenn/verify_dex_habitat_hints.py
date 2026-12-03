@@ -31,7 +31,7 @@ def check_caption(image):
         assert not text.crop((0, 22, 224, 24)).getbbox(), 'The last line touches the screen edge'
 
 
-def check_proofs(archive, row, species):
+def check_proofs(archive, row, species, *, daycare_dir='creche/', world_dir='mundo'):
     def record(name):
         data = json.loads(archive.read(name))
         assert data['rom_sha256'] == row['rom_sha256'], name
@@ -47,10 +47,10 @@ def check_proofs(archive, row, species):
         check_caption(archive.read(f'area/area-{n}.png'))
         if text['zoom']:
             check_caption(archive.read(f'area/zoom-{n}.png'))
-    world = record('mundo/mundo.json')
+    world = record(f'{world_dir}/mundo.json')
     assert world['especies_auditadas'] == 1025 and world['marcadores_phione'] == 0 and world['marcadores_manaphy'] == 1
     for case in ('forward', 'reverse', 'negative'):
-        prefix = f'creche/{case}/'
+        prefix = f'{daycare_dir}{case}/'
         result = record(prefix + 'resultado.json')
         assert result['caso'] == case
         if case == 'negative':
@@ -60,7 +60,7 @@ def check_proofs(archive, row, species):
             for name in ('egg.sav', 'hatched.sav'):
                 assert len(archive.read(prefix + name)) == 131072
     timing = record('tempo/resultado.json')
-    assert timing['save_sha256'] == digest(archive.read('creche/forward/egg.sav'))
+    assert timing['save_sha256'] == digest(archive.read(f'{daycare_dir}forward/egg.sav'))
     assert timing['quadros'] > 0 and timing['segundos_sem_limite'] > 0 and timing['velocidade_texto'] == 'FAST'
     for case, expected in {'entrada-mt-moon': (231, 343), 'fossil-mt-moon': (231, 343),
                            'fiery-path': (246,), 'sevii-novo': (206, 403)}.items():
