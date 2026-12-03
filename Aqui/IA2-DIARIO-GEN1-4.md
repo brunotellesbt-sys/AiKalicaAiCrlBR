@@ -306,3 +306,25 @@ Usei o mGBA sem limitador de velocidade e o texto FAST. Preparei uma cópia de c
 Com 24 insígnias, capturei Dialga, Palkia, Giratina e Arceus nas respectivas salas, usando uma Master Ball por encontro. Retornei ao salão entre capturas e gravei pelo menu do jogo. Um novo processo do mGBA abriu o SAVE e confirmou 8 insígnias de cada região, Galactic na etapa 7, os 19 recrutas derrotados e as oito vitórias dos viajantes. Os quatro lendários foram encontrados nos registros do PC, com a equipe de seis preservada. Voltei à superfície pelos controles a partir do Continue nas duas edições. [Saves, controles e hashes](provas-ia2-gen1-4/creation-cave/comparacao.json)
 
 O PR reúne os resultados da campanha e do pós-jogo nas duas candidatas com os reparos já integrados nos PRs #134 e #135. A IA 1 coordena a repetição dos trechos afetados na candidata consolidada e a publicação no player.
+
+## 3 de dezembro de 2026 · Equipe evoluída nas copas do PWT
+
+Usei o mesmo save de 20 insígnias da campanha Hard nas duas dificuldades. Pelo menu do jogo, distribuí 95 Rare Candies obtidos com cheat. A equipe chegou à recepção com Swampert 36, Parasect 24, Swalot 26, Venomoth 31, Arbok 22 e Drifblim 28. Swampert tinha Earthquake e Ice Beam da preparação anterior. Um atalho levou a equipe ao Dome para a série de copas. A inscrição normalizou os seis para o nível 50. Joguei com texto FAST e fast-forward sem limitador no mGBA. Nas batalhas, escolhi golpes por tipo, poder e PP, e a primeira reserva consciente após um desmaio. [Save na recepção do PWT](provas-ia2-gen1-4/pwt-equipe-evoluida/recepcao.sav)
+
+| Copa | Partidas por edição | KOs a favor × contra na Normal | KOs a favor × contra na Hard |
+| --- | ---: | ---: | ---: |
+| Gen 1 | 4 | 14 × 24 | 14 × 24 |
+| Gen 2 | 5 | 11 × 30 | 12 × 30 |
+| Gen 3 | 4 | 10 × 24 | 10 × 24 |
+| Gen 4 | 4 | 7 × 24 | 7 × 24 |
+| Mundial | 3 | 9 × 18 | 9 × 18 |
+| Gen 4 repetida com o relógio do emulador fixo | 4 | 7 × 24 | 7 × 24 |
+| **Total** | **24** | **58 × 144** | **59 × 144** |
+
+Foram 48 batalhas na camada `pwt-arena-positions`. A equipe encerrou todas as copas com zero pontos na fase de grupos. Contra os mesmos cinco adversários da Gen 2, derrubou três Pokémon de Luffy na Hard e dois na Normal. O primeiro sorteio da Gen 4 trouxe adversários diferentes. Na repetição com relógio fixo, ambas enfrentaram Crasher Wake, Maylene, Eren e Lucian e conseguiram, respectivamente, 2, 1, 2 e 2 KOs. Os 600 bytes da equipe de campanha retornaram ao valor inicial após cada uma das 12 inscrições. Os placares são os da tabela do torneio. O resultado descreve essa equipe e essas escolhas de golpes. [Placares por adversário, ROMs e hashes](provas-ia2-gen1-4/pwt-equipe-evoluida/comparacao.json) · [Equipes, ações e tabelas por rodada](provas-ia2-gen1-4/pwt-equipe-evoluida/rodadas.json.gz)
+
+No quarto encontro da campanha com Eren, na Rota 123, a mesma equipe evoluída enfrentou Onix 23, Larvitar 25, Scyther 26, Duskull 23, Gabite 25 e Regigigas 29. A Normal derrubou quatro e a Hard derrubou dois. Eren venceu nas duas. Este combate de campanha usa os níveis próprios dos times. [Save anterior ao encontro](provas-ia2-gen1-4/pwt-equipe-evoluida/antes-eren4.sav)
+
+### Do S.S. Tidal à recepção do PWT
+
+Na candidata de pós-jogo das duas edições, parti do balcão de Lilycove, conheci Scott a bordo e cheguei à Frontier pelo serviço do S.S. Tidal. Na caminhada seguinte, após vencer a qualificatória, a praça bloqueava o personagem em (25, 67). Reproduzi o problema também na compilação com Phione integrada. Com o reparo, atravessei a praça e o Battle Dome pelos controles em ambas as edições de cada compilação. O jogo salvou e reabriu na recepção do PWT. Com cinco insígnias a praça ficou livre e com 20 antes da vitória a apresentação da qualificatória começou. [Reparo, percurso e saves](../mods/hoenn/gen1-4-qualifier-return/README.md)

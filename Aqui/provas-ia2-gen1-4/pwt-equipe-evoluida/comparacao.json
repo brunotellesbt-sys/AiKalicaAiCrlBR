@@ -1,0 +1,444 @@
+{
+  "emulador": "mGBA 0.10.5",
+  "camada": "pwt-arena-positions",
+  "equipe_na_recepcao": [
+    [
+      "Swampert",
+      36
+    ],
+    [
+      "Parasect",
+      24
+    ],
+    [
+      "Swalot",
+      26
+    ],
+    [
+      "Venomoth",
+      31
+    ],
+    [
+      "Arbok",
+      22
+    ],
+    [
+      "Drifblim",
+      28
+    ]
+  ],
+  "rom_sha256": {
+    "Normal": "a43b89a54f5905cf774c3b14210a524405dcce03f75e7e0b9e41f34b030ba217",
+    "Hard": "cdbe7d577e0239722542bd0ccbe2cc164f0dcf5fac12e3834d965d0c95901bda"
+  },
+  "save_comum_sha256": "bce6093cb33889179dd4f20ec2ecaa54ff98beb738bdd2153da8453f1b7e61c7",
+  "equipe_600_bytes_antes_e_depois_sha256": "641348cfa0c44280cdbfcd67f976e890a88406ccdd2afdf745f5392b09b3ac8c",
+  "placar": "Pokémon adversários e próprios derrotados, segundo a tabela do PWT.",
+  "rtc_fixo_somente_na_repeticao_gen4_ms_unix": 1796212800000,
+  "copas": {
+    "Gen 1": {
+      "Normal": {
+        "partidas": [
+          {
+            "id": 4,
+            "adversario": "Koga",
+            "a_favor": 5,
+            "contra": 6
+          },
+          {
+            "id": 8,
+            "adversario": "Lorelei",
+            "a_favor": 3,
+            "contra": 6
+          },
+          {
+            "id": 0,
+            "adversario": "Brock",
+            "a_favor": 3,
+            "contra": 6
+          },
+          {
+            "id": 2,
+            "adversario": "Lt. Surge",
+            "a_favor": 3,
+            "contra": 6
+          }
+        ],
+        "a_favor": 14,
+        "contra": 24,
+        "pontos": 0
+      },
+      "Hard": {
+        "partidas": [
+          {
+            "id": 4,
+            "adversario": "Koga",
+            "a_favor": 5,
+            "contra": 6
+          },
+          {
+            "id": 8,
+            "adversario": "Lorelei",
+            "a_favor": 3,
+            "contra": 6
+          },
+          {
+            "id": 0,
+            "adversario": "Brock",
+            "a_favor": 3,
+            "contra": 6
+          },
+          {
+            "id": 2,
+            "adversario": "Lt. Surge",
+            "a_favor": 3,
+            "contra": 6
+          }
+        ],
+        "a_favor": 14,
+        "contra": 24,
+        "pontos": 0
+      },
+      "mesma_sequencia_de_adversarios": true
+    },
+    "Gen 2": {
+      "Normal": {
+        "partidas": [
+          {
+            "id": 21,
+            "adversario": "Clair",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 24,
+            "adversario": "Karen",
+            "a_favor": 1,
+            "contra": 6
+          },
+          {
+            "id": 18,
+            "adversario": "Chuck",
+            "a_favor": 4,
+            "contra": 6
+          },
+          {
+            "id": 12,
+            "adversario": "Blue",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 160,
+            "adversario": "Luffy",
+            "a_favor": 2,
+            "contra": 6
+          }
+        ],
+        "a_favor": 11,
+        "contra": 30,
+        "pontos": 0
+      },
+      "Hard": {
+        "partidas": [
+          {
+            "id": 21,
+            "adversario": "Clair",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 24,
+            "adversario": "Karen",
+            "a_favor": 1,
+            "contra": 6
+          },
+          {
+            "id": 18,
+            "adversario": "Chuck",
+            "a_favor": 4,
+            "contra": 6
+          },
+          {
+            "id": 12,
+            "adversario": "Blue",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 160,
+            "adversario": "Luffy",
+            "a_favor": 3,
+            "contra": 6
+          }
+        ],
+        "a_favor": 12,
+        "contra": 30,
+        "pontos": 0
+      },
+      "mesma_sequencia_de_adversarios": true
+    },
+    "Gen 3": {
+      "Normal": {
+        "partidas": [
+          {
+            "id": 34,
+            "adversario": "Juan",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 40,
+            "adversario": "Wallace",
+            "a_favor": 3,
+            "contra": 6
+          },
+          {
+            "id": 43,
+            "adversario": "Wally",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 41,
+            "adversario": "Brendan",
+            "a_favor": 3,
+            "contra": 6
+          }
+        ],
+        "a_favor": 10,
+        "contra": 24,
+        "pontos": 0
+      },
+      "Hard": {
+        "partidas": [
+          {
+            "id": 34,
+            "adversario": "Juan",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 40,
+            "adversario": "Wallace",
+            "a_favor": 3,
+            "contra": 6
+          },
+          {
+            "id": 43,
+            "adversario": "Wally",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 41,
+            "adversario": "Brendan",
+            "a_favor": 3,
+            "contra": 6
+          }
+        ],
+        "a_favor": 10,
+        "contra": 24,
+        "pontos": 0
+      },
+      "mesma_sequencia_de_adversarios": true
+    },
+    "Gen 4": {
+      "Normal": {
+        "partidas": [
+          {
+            "id": 44,
+            "adversario": "Roark",
+            "a_favor": 4,
+            "contra": 6
+          },
+          {
+            "id": 47,
+            "adversario": "Crasher Wake",
+            "a_favor": 1,
+            "contra": 6
+          },
+          {
+            "id": 49,
+            "adversario": "Byron",
+            "a_favor": 1,
+            "contra": 6
+          },
+          {
+            "id": 54,
+            "adversario": "Flint",
+            "a_favor": 1,
+            "contra": 6
+          }
+        ],
+        "a_favor": 7,
+        "contra": 24,
+        "pontos": 0
+      },
+      "Hard": {
+        "partidas": [
+          {
+            "id": 55,
+            "adversario": "Lucian",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 160,
+            "adversario": "Luffy",
+            "a_favor": 1,
+            "contra": 6
+          },
+          {
+            "id": 51,
+            "adversario": "Volkner",
+            "a_favor": 3,
+            "contra": 6
+          },
+          {
+            "id": 159,
+            "adversario": "Eren",
+            "a_favor": 1,
+            "contra": 6
+          }
+        ],
+        "a_favor": 7,
+        "contra": 24,
+        "pontos": 0
+      },
+      "mesma_sequencia_de_adversarios": false
+    },
+    "Mundial": {
+      "Normal": {
+        "partidas": [
+          {
+            "id": 6,
+            "adversario": "Blaine",
+            "a_favor": 3,
+            "contra": 6
+          },
+          {
+            "id": 0,
+            "adversario": "Brock",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 41,
+            "adversario": "Brendan",
+            "a_favor": 4,
+            "contra": 6
+          }
+        ],
+        "a_favor": 9,
+        "contra": 18,
+        "pontos": 0
+      },
+      "Hard": {
+        "partidas": [
+          {
+            "id": 6,
+            "adversario": "Blaine",
+            "a_favor": 3,
+            "contra": 6
+          },
+          {
+            "id": 0,
+            "adversario": "Brock",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 41,
+            "adversario": "Brendan",
+            "a_favor": 4,
+            "contra": 6
+          }
+        ],
+        "a_favor": 9,
+        "contra": 18,
+        "pontos": 0
+      },
+      "mesma_sequencia_de_adversarios": true
+    },
+    "Gen 4, relógio fixo": {
+      "Normal": {
+        "partidas": [
+          {
+            "id": 47,
+            "adversario": "Crasher Wake",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 46,
+            "adversario": "Maylene",
+            "a_favor": 1,
+            "contra": 6
+          },
+          {
+            "id": 159,
+            "adversario": "Eren",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 55,
+            "adversario": "Lucian",
+            "a_favor": 2,
+            "contra": 6
+          }
+        ],
+        "a_favor": 7,
+        "contra": 24,
+        "pontos": 0
+      },
+      "Hard": {
+        "partidas": [
+          {
+            "id": 47,
+            "adversario": "Crasher Wake",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 46,
+            "adversario": "Maylene",
+            "a_favor": 1,
+            "contra": 6
+          },
+          {
+            "id": 159,
+            "adversario": "Eren",
+            "a_favor": 2,
+            "contra": 6
+          },
+          {
+            "id": 55,
+            "adversario": "Lucian",
+            "a_favor": 2,
+            "contra": 6
+          }
+        ],
+        "a_favor": 7,
+        "contra": 24,
+        "pontos": 0
+      },
+      "mesma_sequencia_de_adversarios": true
+    }
+  },
+  "totais": {
+    "Normal": {
+      "partidas": 24,
+      "a_favor": 58,
+      "contra": 144,
+      "pontos": 0
+    },
+    "Hard": {
+      "partidas": 24,
+      "a_favor": 59,
+      "contra": 144,
+      "pontos": 0
+    }
+  }
+}
