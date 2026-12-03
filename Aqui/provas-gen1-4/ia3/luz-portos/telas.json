@@ -1,0 +1,642 @@
+[
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast01-antes-noite-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "9bc8e8ef7ad97170eba96948f40668ad4a0a341d22175c453a28af1fca691426",
+    "hora": [
+      0,
+      44,
+      46
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast01-antes-noite-retorno_origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      45,
+      2
+    ],
+    "quadro": 4452
+  },
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast01-depois-noite-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      43,
+      49
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast01-depois-noite-retorno_origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      43,
+      52
+    ],
+    "quadro": 4452
+  },
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast01-depois-dia-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "9bc8e8ef7ad97170eba96948f40668ad4a0a341d22175c453a28af1fca691426",
+    "hora": [
+      12,
+      46,
+      22
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast01-antes-noite-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "9bc8e8ef7ad97170eba96948f40668ad4a0a341d22175c453a28af1fca691426",
+    "hora": [
+      0,
+      44,
+      2
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast01-antes-noite-retorno_origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      44,
+      8
+    ],
+    "quadro": 4340
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast01-depois-noite-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      44,
+      46
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast01-depois-noite-retorno_origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      45,
+      0
+    ],
+    "quadro": 4340
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast01-depois-dia-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "9bc8e8ef7ad97170eba96948f40668ad4a0a341d22175c453a28af1fca691426",
+    "hora": [
+      12,
+      44,
+      28
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast11-antes-noite-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "caebab5ef6bce38f174ffcb21a1533bca0c2384ac55ebcf9238baf7767513b45",
+    "hora": [
+      0,
+      45,
+      9
+    ],
+    "quadro": 3308
+  },
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast11-antes-noite-retorno_origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      45,
+      24
+    ],
+    "quadro": 4451
+  },
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast11-depois-noite-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      43,
+      54
+    ],
+    "quadro": 3308
+  },
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast11-depois-noite-retorno_origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      44,
+      3
+    ],
+    "quadro": 4451
+  },
+  {
+    "arquivo": "coastal-camera/Normal/JourneyAtlasCoast11-depois-dia-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "caebab5ef6bce38f174ffcb21a1533bca0c2384ac55ebcf9238baf7767513b45",
+    "hora": [
+      12,
+      46,
+      44
+    ],
+    "quadro": 3308
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast11-antes-noite-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "caebab5ef6bce38f174ffcb21a1533bca0c2384ac55ebcf9238baf7767513b45",
+    "hora": [
+      0,
+      44,
+      9
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast11-antes-noite-retorno_origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      44,
+      13
+    ],
+    "quadro": 4451
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast11-depois-noite-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      45,
+      9
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast11-depois-noite-retorno_origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      45,
+      26
+    ],
+    "quadro": 4451
+  },
+  {
+    "arquivo": "phione-frontier/Normal/JourneyAtlasCoast11-depois-dia-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "caebab5ef6bce38f174ffcb21a1533bca0c2384ac55ebcf9238baf7767513b45",
+    "hora": [
+      12,
+      44,
+      33
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast01-antes-noite-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "9bc8e8ef7ad97170eba96948f40668ad4a0a341d22175c453a28af1fca691426",
+    "hora": [
+      0,
+      43,
+      29
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast01-antes-noite-retorno_origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      43,
+      46
+    ],
+    "quadro": 4452
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast01-depois-noite-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      42,
+      35
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast01-depois-noite-retorno_origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      42,
+      39
+    ],
+    "quadro": 4452
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast01-depois-dia-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "9bc8e8ef7ad97170eba96948f40668ad4a0a341d22175c453a28af1fca691426",
+    "hora": [
+      12,
+      45,
+      7
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast01-antes-noite-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "9bc8e8ef7ad97170eba96948f40668ad4a0a341d22175c453a28af1fca691426",
+    "hora": [
+      0,
+      42,
+      49
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast01-antes-noite-retorno_origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      42,
+      54
+    ],
+    "quadro": 4340
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast01-depois-noite-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      43,
+      31
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast01-depois-noite-retorno_origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "15f80f6664db584f502fa7e38471afcf9dffd99f90ff27033401daa4a8b250c2",
+    "hora": [
+      0,
+      43,
+      49
+    ],
+    "quadro": 4340
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast01-depois-dia-origem.png",
+    "recorte": [
+      208,
+      72,
+      240,
+      104
+    ],
+    "rgb_sha256": "9bc8e8ef7ad97170eba96948f40668ad4a0a341d22175c453a28af1fca691426",
+    "hora": [
+      12,
+      43,
+      14
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast11-antes-noite-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "caebab5ef6bce38f174ffcb21a1533bca0c2384ac55ebcf9238baf7767513b45",
+    "hora": [
+      0,
+      43,
+      56
+    ],
+    "quadro": 3308
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast11-antes-noite-retorno_origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      44,
+      12
+    ],
+    "quadro": 4451
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast11-depois-noite-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      42,
+      40
+    ],
+    "quadro": 3308
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast11-depois-noite-retorno_origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      42,
+      50
+    ],
+    "quadro": 4451
+  },
+  {
+    "arquivo": "coastal-camera/Hard/JourneyAtlasCoast11-depois-dia-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "caebab5ef6bce38f174ffcb21a1533bca0c2384ac55ebcf9238baf7767513b45",
+    "hora": [
+      12,
+      45,
+      33
+    ],
+    "quadro": 3308
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast11-antes-noite-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "caebab5ef6bce38f174ffcb21a1533bca0c2384ac55ebcf9238baf7767513b45",
+    "hora": [
+      0,
+      42,
+      56
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast11-antes-noite-retorno_origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      43,
+      0
+    ],
+    "quadro": 4451
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast11-depois-noite-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      43,
+      56
+    ],
+    "quadro": 3301
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast11-depois-noite-retorno_origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "a37dc54c6b19098ea1aacb18919844c5287a4a8a54b9292065bf4df644ce1154",
+    "hora": [
+      0,
+      44,
+      10
+    ],
+    "quadro": 4451
+  },
+  {
+    "arquivo": "phione-frontier/Hard/JourneyAtlasCoast11-depois-dia-origem.png",
+    "recorte": [
+      144,
+      40,
+      176,
+      72
+    ],
+    "rgb_sha256": "caebab5ef6bce38f174ffcb21a1533bca0c2384ac55ebcf9238baf7767513b45",
+    "hora": [
+      12,
+      43,
+      20
+    ],
+    "quadro": 3301
+  }
+]
