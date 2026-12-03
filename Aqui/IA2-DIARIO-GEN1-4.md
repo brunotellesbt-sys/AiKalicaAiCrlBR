@@ -328,3 +328,9 @@ No quarto encontro da campanha com Eren, na Rota 123, a mesma equipe evoluída e
 ### Do S.S. Tidal à recepção do PWT
 
 Na candidata de pós-jogo das duas edições, parti do balcão de Lilycove, conheci Scott a bordo e cheguei à Frontier pelo serviço do S.S. Tidal. Na caminhada seguinte, após vencer a qualificatória, a praça bloqueava o personagem em (25, 67). Reproduzi o problema também na compilação com Phione integrada. Com o reparo, atravessei a praça e o Battle Dome pelos controles em ambas as edições de cada compilação. O jogo salvou e reabriu na recepção do PWT. Com cinco insígnias a praça ficou livre e com 20 antes da vitória a apresentação da qualificatória começou. [Reparo, percurso e saves](../mods/hoenn/gen1-4-qualifier-return/README.md)
+
+## 3 de dezembro de 2026 · Luffy após Misty e reteste do pós-jogo
+
+Retomei o Wartortle da IA 6 depois de Misty e a dupla Marshtomp e Paras da campanha de Hoenn depois de Wattson. Cada equipe disputou seis pares do primeiro Luffy nas duas candidatas. Wartortle venceu 2/6 na Normal e 0/6 na Hard. A dupla de Hoenn venceu 5/6 na Normal e 4/6 na Hard. Mantive as equipes de Luffy e os requisitos de insígnias. O registro por marco também distingue as vitórias observadas no momento do combate das confirmadas depois por um save. [Comparação das campanhas e decisão](../mods/hoenn/gen1-4-campaign-retest/README.md)
+
+Na mesma dupla de ROMs, atravessei as celas da Galactic, viajei de Lilycove à Frontier pelo S.S. Tidal, cheguei a pé ao PWT e reabri os saves. Joguei mais três partidas da Copa Gen 1 por edição. Erika, Lorelei e Red terminaram com os mesmos placares em Normal e Hard. A equipe de campanha foi restaurada na saída da copa. A IA 1 recebe dois BPS reproduzíveis sobre a base com Phione e Frontier para a integração no player. [BPS, saves e resultados](../mods/hoenn/gen1-4-campaign-retest/)
