@@ -111,14 +111,16 @@ def stage_terrain(layer, source, metadata, removed):
         raise ValueError('The removed route does not match unique active source cells')
     # K formerly exposed an event-free decorative sandbank. Keep its entire
     # footprint, including the water around it, outside the new limit reef.
-    island_fringe = {(x, y) for y in range(9, 15) for x in range(8, 18)
-                     if (x, y) in old_water[K_ISLAND]}
-    island_dry = {(x, y) for y in range(9, 14) for x in range(9, 17)
-                  if not source.word(K_ISLAND, x, y) & 0xc00 and (x, y) not in island_fringe}
-    if (len(island_fringe) != 31 or not island_dry
-            or any(source.maps[K_ISLAND].get(field) for field in
-                   ('object_events', 'warp_events', 'coord_events', 'bg_events'))):
-        raise ValueError('Expected an intact event-free sandbank beside K')
+    island_fringe, island_dry = set(), set()
+    if K_ISLAND in affected:
+        island_fringe = {(x, y) for y in range(9, 15) for x in range(8, 18)
+                         if (x, y) in old_water[K_ISLAND]}
+        island_dry = {(x, y) for y in range(9, 14) for x in range(9, 17)
+                      if not source.word(K_ISLAND, x, y) & 0xc00 and (x, y) not in island_fringe}
+        if (len(island_fringe) != 31 or not island_dry
+                or any(source.maps[K_ISLAND].get(field) for field in
+                       ('object_events', 'warp_events', 'coord_events', 'bg_events'))):
+            raise ValueError('Expected an intact event-free sandbank beside K')
     all_scenery = {n: cells(row) for n, row in by_name.items()}
     all_scenery[K_ISLAND].update(island_fringe | island_dry)
 
@@ -172,7 +174,8 @@ def stage_terrain(layer, source, metadata, removed):
         for field in ('warp_events', 'coord_events', 'bg_events', 'object_events'):
             for event in source.maps[name].get(field) or []:
                 x, y = event['x'], event['y']
-                if (x, y) in points | cleared[name] and event.get('script') != 'JourneyAtlasSwimmer39':
+                relocated = (name, x, y, event.get('script')) == (TRAINER_MAP, *TRAINER_START, 'JourneyAtlasSwimmer39')
+                if (x, y) in points | cleared[name] and not relocated:
                     raise ValueError(('Cut overlaps event', name, field, event))
         row['decorative_water_runs'] = _runs(scenery | abandoned)
         row['water_runs'] = _runs(old_water[name] - points - abandoned)
@@ -182,16 +185,17 @@ def stage_terrain(layer, source, metadata, removed):
         layer.stage(layout['blockdata_filepath'], struct.pack('<' + 'H' * len(after), *after))
 
     # The swimmer keeps her real script, flag, elevation and native local ID.
-    new_map = deepcopy(source.maps[TRAINER_MAP])
-    trainer, = new_map['object_events']
-    if trainer['script'] != 'JourneyAtlasSwimmer39' or (trainer['x'], trainer['y']) != TRAINER_START:
-        raise ValueError('Unexpected swimmer on J')
-    x, y = TRAINER_DESTINATION
-    safe_line = {(x, y + step) for step in range(4)}
-    if not safe_line <= old_water[TRAINER_MAP] - affected[TRAINER_MAP]:
-        raise ValueError('Swimmer relocation lacks a clear sight line')
-    trainer.update(x=x, y=y, movement_type='MOVEMENT_TYPE_FACE_DOWN')
-    layer.stage(f'data/maps/{TRAINER_MAP}/map.json', json.dumps(new_map, indent=2) + '\n')
+    if TRAINER_START in affected.get(TRAINER_MAP, ()):
+        new_map = deepcopy(source.maps[TRAINER_MAP])
+        trainer, = new_map['object_events']
+        if trainer['script'] != 'JourneyAtlasSwimmer39' or (trainer['x'], trainer['y']) != TRAINER_START:
+            raise ValueError('Unexpected swimmer on J')
+        x, y = TRAINER_DESTINATION
+        safe_line = {(x, y + step) for step in range(4)}
+        if not safe_line <= old_water[TRAINER_MAP] - affected[TRAINER_MAP]:
+            raise ValueError('Swimmer relocation lacks a clear sight line')
+        trainer.update(x=x, y=y, movement_type='MOVEMENT_TYPE_FACE_DOWN')
+        layer.stage(f'data/maps/{TRAINER_MAP}/map.json', json.dumps(new_map, indent=2) + '\n')
     metadata['route_pruning'] = dict(removed_pixels=sorted(removed),
                                      removed_active_cells=len(cut), changed_words_by_map=changes,
                                      new_scenery_cells=len(background) + len(island_fringe))
@@ -259,7 +263,7 @@ def stage_save_migration(layer, source, view, cut, adjacent, island_dry):
     return [[*point, *dest] for point, dest in sorted(targets.items())]
 
 
-def stage_dex(layer, view, graph, metadata, output):
+def stage_dex(layer, view, graph, metadata, output, *, expect_relocations=True):
     path = 'src/data/journey_world_dex_locations.h'
     header = read(layer, path).decode()
     reachable = defaultdict(set)
@@ -325,9 +329,10 @@ def stage_dex(layer, view, graph, metadata, output):
     # The initializer is one row per line and each row has a trailing comma.
     new_header = DEX_ROW.sub(replace, header)
     new_header = re.sub(r'^\s*,\s*\n', '', new_header, flags=re.MULTILINE)
-    if not moves or not new_header.count('sWorldDexLocations') == 1:
+    if (expect_relocations and not moves) or new_header.count('sWorldDexLocations') != 1:
         raise ValueError('Expected the one active AREA table and its obsolete route references')
-    layer.stage(path, new_header)
+    if new_header != header:
+        layer.stage(path, new_header)
     if output is not None:
         output.mkdir(parents=True, exist_ok=True)
         for name, report in [('graph-bounded', current), ('family-comparison', comparison)]:

@@ -1,0 +1,130 @@
+"""Apply the approved lane removal to either published campaign source."""
+import argparse
+from collections import deque
+import json
+from pathlib import Path
+import re
+
+from atlas_surf_background import HEADER, render
+from atlas_surf_geometry import chunk_water
+from atlas_surf_overlay import OverlaySource
+from atlas_surf_source import Source
+from atlas_surf_truth import decode_atlas
+from badge_story_layer import read
+from candidate_layer import Layer
+from prepare_atlas_route_pruning import ART, PROJECTION_MARKER_SHA, edit_atlas, stage_dex, stage_terrain
+from prepare_atlas_surf_redesign import source_audit
+from prepare_pwt_arena_positions import LAYER as ARENA, PRIOR as BEFORE_ARENA
+from prepare_phione_frontier import LAYER as FRONTIER, PRIOR as BEFORE_FRONTIER
+
+LAYER = 'atlas-approved-routes'
+# The turquoise junction on the original E/F selection leads south to the island.
+E = {(161, 64), (162, 64), (163, 64)}
+
+
+def migrate(layer, source, view, cut, adjacent, plan):
+    """Find the nearest still-active exits along the old route, including across maps."""
+    chunks = {r['name']: chunk_water(r) for r in plan['chunks']}
+    queue = deque()
+    targets = {}
+    for point in sorted(cut):
+        for other in adjacent(point):
+            if other is None or other in cut:
+                continue
+            name, x, y = other
+            if ((x, y) in chunks.get(name, ()) and view.water(*other)
+                    and view.word(*other) >> 12 == 1
+                    and not any((e['x'], e['y']) == (x, y) for e in source.maps[name]['object_events'])):
+                targets[point] = other
+                queue.append(point)
+                break
+    while queue:
+        point = queue.popleft()
+        for other in adjacent(point):
+            if other in cut and other not in targets:
+                targets[other] = targets[point]
+                queue.append(other)
+    if targets.keys() != cut:
+        raise ValueError('Cut contains an old save position with no reachable Surf exit')
+    # Share the native move routine with version 9. Saves already at 9 only
+    # consult the appended rows and keep the state of the former swimmer on J.
+    path = 'src/load_save.c'
+    text = read(layer, path).decode()
+    start = text.index('sJourneyPrunedRouteMoves[] = {')
+    end = text.index('\n};', start)
+    originals = re.findall(r'^    \{(\d+), (\d+), (\d+), \d+, \d+, \d+, \d+\},$', text[start:end], re.M)
+    old_points = {tuple(map(int, row)) for row in originals}
+    old_destinations = {tuple(map(int, row)) for row in re.findall(
+        r'^    \{\d+, \d+, \d+, (\d+), (\d+), (\d+), \d+\},$', text[start:end], re.M)}
+    if old_destinations & {(source.identities[name], x, y) for name, x, y in cut}:
+        raise ValueError('A historical rescue would strand the player inside the newly closed lane')
+    rows = []
+    for (name, x, y), (dest, tx, ty) in sorted(targets.items()):
+        key = (source.identities[name], x, y)
+        if key in old_points:
+            raise ValueError(('Save move overlaps the previous migration', key))
+        rows.append(f'    {{{key[0]}, {x}, {y}, {source.identities[dest]}, {tx}, {ty}, 1}},')
+    if len(old_points) != len(originals) or len(originals) != text[start:end].count('},'):
+        raise ValueError('Unrecognized version 9 migration table')
+    text = text[:end] + '\n' + '\n'.join(rows) + text[end:]
+    start = text.index('static bool32 JourneyPrunedRouteMove(')
+    end = text.index('void CopyPartyAndObjectsFromSave(', start)
+    section = text[start:end]
+    replacements = [
+        ('u8 group, u8 num, s16 x, s16 y,', 'u32 first, u8 group, u8 num, s16 x, s16 y,'),
+        ('for (i = 0; i < ARRAY_COUNT(sJourneyPrunedRouteMoves)', 'for (i = first; i < ARRAY_COUNT(sJourneyPrunedRouteMoves)'),
+        ('    if (VarGet(VAR_JOURNEY_SEVII_GEOMETRY_VERSION) >= 9)',
+         f'    u16 version = VarGet(VAR_JOURNEY_SEVII_GEOMETRY_VERSION);\n    u32 first = version < 9 ? 0 : {len(originals)};\n\n    if (version >= 10)'),
+        ('JourneyPrunedRouteMove(warp->', 'JourneyPrunedRouteMove(first, warp->'),
+        ('JourneyPrunedRouteMove(location->', 'JourneyPrunedRouteMove(first, location->'),
+        ('else if ((((u16)', 'else if (version < 9 && (((u16)'),
+        ('VarSet(VAR_JOURNEY_SEVII_GEOMETRY_VERSION, 9);', 'VarSet(VAR_JOURNEY_SEVII_GEOMETRY_VERSION, 10);')]
+    for before, after in replacements:
+        if section.count(before) != 1:
+            raise ValueError(('Unexpected save migration', before))
+        section = section.replace(before, after)
+    layer.stage(path, text[:start] + section + text[end:])
+    return [[*point, *dest] for point, dest in sorted(targets.items())]
+
+
+def prepare(source_dir, inventory_source):
+    source = Source(source_dir)
+    parent = FRONTIER if (source_dir / ('.journey-' + FRONTIER)).is_file() else ARENA
+    layers = BEFORE_FRONTIER if parent == FRONTIER else BEFORE_ARENA
+    layer = Layer(source_dir, LAYER, [*layers, parent])
+    layer.expected[".journey-coastal-world-map"] = PROJECTION_MARKER_SHA
+    if existing := layer.existing():
+        return existing
+    current = json.loads(source.read('.journey-atlas-route-pruning'))
+    metadata = json.loads(source.read('.journey-atlas-surf-layout'))
+    metadata.update(geometry_plan=current['geometry_plan'], migration=current['migration'])
+    art = read(layer, ART).decode()
+    if decode_atlas(art).array_sha256 != current['art_sha256']:
+        raise ValueError('Unexpected parent atlas')
+    removed = E
+    chart, hashes = edit_atlas(art, removed)
+    cut, adjacent, dry = stage_terrain(layer, source, metadata, removed)
+    if dry:
+        raise ValueError('Unexpected dry terrain inside the cut')
+    plan = metadata['geometry_plan']
+    layer.stage(ART, chart)
+    layer.stage(HEADER, render(plan, source.identities)[0])
+    moves = migrate(layer, source, OverlaySource(layer), cut, adjacent, plan)
+    view, _, graph, _ = source_audit(layer, metadata, inventory_source=inventory_source)
+    for *_, dest, tx, ty in moves:
+        if graph.component([dest, tx, ty], 1) != graph.ocean_component:
+            raise ValueError(('Unreachable save rescue', dest, tx, ty))
+    stage_dex(layer, view, graph, metadata, None, expect_relocations=False)
+    if metadata['route_pruning']['dex_relocations']:
+        raise ValueError('The cut would relocate an existing Pokédex marker')
+    source.assert_unchanged()
+    return layer.finish(parent=parent, geometry_plan=plan, art_sha256=hashes,
+                        route_pruning=metadata['route_pruning'], save_moves=moves, geometry_version=10)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('source', type=Path)
+    parser.add_argument('--inventory-source', type=Path, required=True)
+    args = parser.parse_args()
+    print(prepare(args.source, args.inventory_source)['route_pruning'])
