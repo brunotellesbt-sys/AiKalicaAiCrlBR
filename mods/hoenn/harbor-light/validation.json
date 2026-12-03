@@ -1,0 +1,38 @@
+[
+  {
+    "base": "coastal-camera",
+    "edicao": "Normal",
+    "parent_sha256": "e553f15057fe7e364c0163b6fa01e70d3a4c66c022e7195bfc7ce43fe2716158",
+    "patch": "coastal-camera/Gen1-4-Normal.bps",
+    "patch_sha256": "4b749d18f79589ea52c94757708af13a49fb1493bb8d092f0d7b31aaeff190e7",
+    "rom_sha256": "340dbe54769adf2c67af2519058abebc4ada8426495003b821dd064dba390b95",
+    "predicate_offset": "0x1a7954"
+  },
+  {
+    "base": "coastal-camera",
+    "edicao": "Hard",
+    "parent_sha256": "4195b1ac6678bbe4f48bc2645debc48ab776f11898463c0574237628de31cf7f",
+    "patch": "coastal-camera/Gen1-4-Hard.bps",
+    "patch_sha256": "eec08e4d3760dafcbf59d37befff01b7d71491a777e99e1e7562e7ec5582eb08",
+    "rom_sha256": "3d88ebca84fa2faafbed936ce15a332b0026b7a7d55933bb86d568de49367abf",
+    "predicate_offset": "0x1a7954"
+  },
+  {
+    "base": "phione-frontier",
+    "edicao": "Normal",
+    "parent_sha256": "766ba3fb327bdee60172b973dbd7a36ec383470098923e206a088eddd2fa7a76",
+    "patch": "phione-frontier/Gen1-4-Normal.bps",
+    "patch_sha256": "2b5e1f74b4b1c3ed88b33c9cfa4db63a34766d60a969a1bc8035f3bd773f01ea",
+    "rom_sha256": "b741e6747996db1fbbaa6f3d5737cdf3ca920e810fcf93df95941f3f46d1329f",
+    "predicate_offset": "0x1a78dc"
+  },
+  {
+    "base": "phione-frontier",
+    "edicao": "Hard",
+    "parent_sha256": "0dd6f8bdac897b2d2a6db34ce6649ed769a96719afc419b5d62561d804d9ab8e",
+    "patch": "phione-frontier/Gen1-4-Hard.bps",
+    "patch_sha256": "01477df32767b18004ae56dce544e51dee3c915fb79a479d2432601f130b8d8b",
+    "rom_sha256": "ed924a85a39bc00a24c41b553745d2be5444225cd71446d97cf3a5ffbd01175e",
+    "predicate_offset": "0x1a78dc"
+  }
+]
