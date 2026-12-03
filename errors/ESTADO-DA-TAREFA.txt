@@ -1,3 +1,7 @@
+## 03/12/2026 — IA 5 · Pokédex, Phione e Frontier nas duas Gen 1–4
+
+Pedido do autor: “Agora continue seu trabalho.” A IA 5 reconstituiu a base do PR #141 e validou as seis pistas do #137, a creche e a viagem nas mesmas duas ROMs. A Rota 1 foi jogada em cópias dos saves inicial e pós-Ligas da IA 6. As batalhas exibiram as duas famílias em cada fase. Os saves registram protagonistas diferentes. O relatório identifica essa diferença e as condições dos testes. Patches e provas em mods/hoenn/frontier-dex-habitats/, entrega em Aqui/IA5-POKEDEX-E-FRONTIER.md. A composição final e o deploy cabem à IA 1.
+
 2/12/2026 · IA 1 · Gen 1–4 Normal e Hard
 Pedido do autor: “Continue seu trabalho até atribuir o próximo PR.” Última orientação: “Continue”.
 Lote concluído: compilação conjunta de Phione e viagem da qualificatória. Dez casos de embarque e seis de reprodução em mGBA, com saves e retomadas. A documentação e a pilha de montagem do player apontam para mods/hoenn/phione-frontier/.
