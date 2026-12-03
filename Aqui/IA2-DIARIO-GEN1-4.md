@@ -306,3 +306,7 @@ Usei o mGBA sem limitador de velocidade e o texto FAST. Preparei uma cópia de c
 Com 24 insígnias, capturei Dialga, Palkia, Giratina e Arceus nas respectivas salas, usando uma Master Ball por encontro. Retornei ao salão entre capturas e gravei pelo menu do jogo. Um novo processo do mGBA abriu o SAVE e confirmou 8 insígnias de cada região, Galactic na etapa 7, os 19 recrutas derrotados e as oito vitórias dos viajantes. Os quatro lendários foram encontrados nos registros do PC, com a equipe de seis preservada. Voltei à superfície pelos controles a partir do Continue nas duas edições. [Saves, controles e hashes](provas-ia2-gen1-4/creation-cave/comparacao.json)
 
 O PR reúne os resultados da campanha e do pós-jogo nas duas candidatas com os reparos já integrados nos PRs #134 e #135. A IA 1 coordena a repetição dos trechos afetados na candidata consolidada e a publicação no player.
+
+### Reteste sobre a integração de Phione e Frontier
+
+Após o merge do PR #138, abri os saves das duas edições no mGBA com as ROMs do #141 e repeti as quatro capturas desde a costa. O Continue conservou as 24 insígnias e os quatro lendários no PC. Portei os reparos de pós-jogo para essa base e conferi as três celas e a primeira viagem de Lilycove até Slateport com Scott. Gravei e voltei a Lilycove, e também viajei de Slateport à Frontier. A qualificatória distinguiu 17 de 18 insígnias. [Saves e relatório](../mods/hoenn/gen1-4-postgame-repairs/phione-frontier/README.md)

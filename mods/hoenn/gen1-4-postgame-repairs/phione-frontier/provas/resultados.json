@@ -1,0 +1,964 @@
+{
+  "hard": {
+    "entrada": "0dd6f8bdac897b2d2a6db34ce6649ed769a96719afc419b5d62561d804d9ab8e",
+    "saida": "3ed77c829997bd4e1577c1634964cd89240da04702b8bad00d01af5423cdc26e",
+    "base": {
+      "save_do_PR_138": "782f2659c52e32405ce5497c8f6e9e6be467017c302caad8192c0ab68f6de9ca",
+      "continue_legado": {
+        "position": [
+          10,
+          10,
+          83,
+          11
+        ],
+        "badges": [
+          8,
+          8,
+          8
+        ],
+        "chapter_stages": [
+          4,
+          8,
+          7
+        ],
+        "rivals": "0x368d",
+        "galactic_trainers": [
+          1570,
+          1571,
+          1572,
+          1573,
+          1574,
+          1575,
+          1576,
+          1577,
+          1578,
+          1579,
+          1580,
+          1581,
+          1582,
+          1583,
+          1584,
+          1585,
+          1586,
+          1587,
+          1588
+        ],
+        "capture_flags": {
+          "483": "0x1b02",
+          "484": "0x1b18",
+          "487": "0x1afa",
+          "493": "0x1b32"
+        },
+        "boxed_species": {
+          "483": [
+            {
+              "name": "DIALGA",
+              "section": 6,
+              "offset": "0x54"
+            }
+          ],
+          "484": [
+            {
+              "name": "PALKIA",
+              "section": 6,
+              "offset": "0xa4"
+            }
+          ],
+          "487": [
+            {
+              "name": "GIRATINA",
+              "section": 6,
+              "offset": "0xf4"
+            }
+          ],
+          "493": [
+            {
+              "name": "ARCEUS",
+              "section": 6,
+              "offset": "0x144"
+            }
+          ]
+        },
+        "party_size": 6
+      },
+      "continue_novo": {
+        "position": [
+          10,
+          10,
+          83,
+          11
+        ],
+        "badges": [
+          8,
+          8,
+          8
+        ],
+        "chapter_stages": [
+          4,
+          8,
+          7
+        ],
+        "rivals": "0x368d",
+        "galactic_trainers": [
+          1570,
+          1571,
+          1572,
+          1573,
+          1574,
+          1575,
+          1576,
+          1577,
+          1578,
+          1579,
+          1580,
+          1581,
+          1582,
+          1583,
+          1584,
+          1585,
+          1586,
+          1587,
+          1588
+        ],
+        "capture_flags": {
+          "483": "0x1b02",
+          "484": "0x1b18",
+          "487": "0x1afa",
+          "493": "0x1b32"
+        },
+        "boxed_species": {
+          "483": [
+            {
+              "name": "DIALGA",
+              "section": 6,
+              "offset": "0x54"
+            }
+          ],
+          "484": [
+            {
+              "name": "PALKIA",
+              "section": 6,
+              "offset": "0xa4"
+            }
+          ],
+          "487": [
+            {
+              "name": "GIRATINA",
+              "section": 6,
+              "offset": "0xf4"
+            }
+          ],
+          "493": [
+            {
+              "name": "ARCEUS",
+              "section": 6,
+              "offset": "0x144"
+            }
+          ]
+        },
+        "party_size": 6
+      },
+      "prisao_e_porto": {
+        "prisao": {
+          "pos": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            3,
+            0,
+            3
+          ]
+        },
+        "antes": {
+          "pos": [
+            22,
+            23,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            3,
+            3,
+            3
+          ]
+        },
+        "atendente": {
+          "pos": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0
+        },
+        "sem-embarque": {
+          "pos": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0
+        }
+      },
+      "arquivo_controles": "hard-controles.json.gz"
+    },
+    "candidata": {
+      "prisao_e_primeira_viagem": {
+        "prisao": {
+          "pos": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "oeste": {
+          "pos": [
+            6,
+            6,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "centro": {
+          "pos": [
+            15,
+            6,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leste": {
+          "pos": [
+            24,
+            6,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "antes": {
+          "pos": [
+            22,
+            23,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            3,
+            3,
+            3
+          ]
+        },
+        "atendente": {
+          "pos": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0
+        },
+        "a-bordo": {
+          "pos": [
+            1,
+            10,
+            25,
+            41
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 5
+        },
+        "scott": {
+          "pos": [
+            1,
+            10,
+            25,
+            41
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 6
+        },
+        "cabine": {
+          "pos": [
+            14,
+            12,
+            25,
+            43
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 8
+        },
+        "slateport": {
+          "pos": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 8
+        }
+      },
+      "volta_e_frontier": {
+        "continue-slateport": {
+          "pos": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 8
+        },
+        "cabine": {
+          "pos": [
+            14,
+            12,
+            25,
+            43
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 4
+        },
+        "lilycove": {
+          "pos": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 4
+        },
+        "frontier": {
+          "pos": [
+            19,
+            67,
+            26,
+            4
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 8
+        }
+      },
+      "qualificatoria": {
+        "17": [
+          16,
+          13,
+          76,
+          59
+        ],
+        "18": [
+          20,
+          71,
+          26,
+          4
+        ]
+      },
+      "recusas": {
+        "tidal-lily-sem-ticket": {
+          "campeao": true,
+          "local": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "dialogo_confere": true
+        },
+        "tidal-lily-pre-liga": {
+          "campeao": false,
+          "local": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "dialogo_confere": true
+        },
+        "tidal-slate-sem-ticket": {
+          "campeao": true,
+          "local": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "dialogo_confere": true
+        },
+        "tidal-slate-pre-liga": {
+          "campeao": false,
+          "local": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "dialogo_confere": true
+        }
+      },
+      "mapas_iguais_ao_PR_135": {
+        "before": "2d8153fd746627ee0497a2855c23f34d1bb9b7b906d3e69935de26b8e3b6ac54",
+        "after": "9210d62bebb520cedf9a92f0d017baa34f3a611b5e8a334d7f548552d9318e55"
+      }
+    },
+    "comparacao_com_outras_frentes": {
+      "143": {
+        "patch": "mods/hoenn/frontier-dex-habitats/Hard.bps",
+        "patch_sha256": "4b7a2fa0007880264929fbc8b5c99d23982a223c5bebb1ed20b6f8031d84f97c",
+        "bytes_ia2": 321,
+        "bytes_do_outro_patch": 24906185,
+        "bytes_em_comum": 129,
+        "bytes_em_conflito": 127
+      },
+      "144": {
+        "patch": "mods/hoenn/harbor-light/phione-frontier/Gen1-4-Hard.bps",
+        "patch_sha256": "01477df32767b18004ae56dce544e51dee3c915fb79a479d2432601f130b8d8b",
+        "bytes_ia2": 321,
+        "bytes_do_outro_patch": 119,
+        "bytes_em_comum": 0,
+        "bytes_em_conflito": 0
+      }
+    }
+  },
+  "normal": {
+    "entrada": "766ba3fb327bdee60172b973dbd7a36ec383470098923e206a088eddd2fa7a76",
+    "saida": "fd7f6fac785e61de982aa951db2435f5c1c19ff5490176223356d7c10a7257ca",
+    "base": {
+      "save_do_PR_138": "f60db725d97a737425b1d1e9f6712ec7bc8cd539129801956736808fced7815e",
+      "continue_legado": {
+        "position": [
+          10,
+          10,
+          83,
+          11
+        ],
+        "badges": [
+          8,
+          8,
+          8
+        ],
+        "chapter_stages": [
+          4,
+          8,
+          7
+        ],
+        "rivals": "0x368d",
+        "galactic_trainers": [
+          1570,
+          1571,
+          1572,
+          1573,
+          1574,
+          1575,
+          1576,
+          1577,
+          1578,
+          1579,
+          1580,
+          1581,
+          1582,
+          1583,
+          1584,
+          1585,
+          1586,
+          1587,
+          1588
+        ],
+        "capture_flags": {
+          "483": "0x1b02",
+          "484": "0x1b18",
+          "487": "0x1afa",
+          "493": "0x1b32"
+        },
+        "boxed_species": {
+          "483": [
+            {
+              "name": "DIALGA",
+              "section": 6,
+              "offset": "0x54"
+            }
+          ],
+          "484": [
+            {
+              "name": "PALKIA",
+              "section": 6,
+              "offset": "0xa4"
+            }
+          ],
+          "487": [
+            {
+              "name": "GIRATINA",
+              "section": 6,
+              "offset": "0xf4"
+            }
+          ],
+          "493": [
+            {
+              "name": "ARCEUS",
+              "section": 6,
+              "offset": "0x144"
+            }
+          ]
+        },
+        "party_size": 6
+      },
+      "continue_novo": {
+        "position": [
+          10,
+          10,
+          83,
+          11
+        ],
+        "badges": [
+          8,
+          8,
+          8
+        ],
+        "chapter_stages": [
+          4,
+          8,
+          7
+        ],
+        "rivals": "0x368d",
+        "galactic_trainers": [
+          1570,
+          1571,
+          1572,
+          1573,
+          1574,
+          1575,
+          1576,
+          1577,
+          1578,
+          1579,
+          1580,
+          1581,
+          1582,
+          1583,
+          1584,
+          1585,
+          1586,
+          1587,
+          1588
+        ],
+        "capture_flags": {
+          "483": "0x1b02",
+          "484": "0x1b18",
+          "487": "0x1afa",
+          "493": "0x1b32"
+        },
+        "boxed_species": {
+          "483": [
+            {
+              "name": "DIALGA",
+              "section": 6,
+              "offset": "0x54"
+            }
+          ],
+          "484": [
+            {
+              "name": "PALKIA",
+              "section": 6,
+              "offset": "0xa4"
+            }
+          ],
+          "487": [
+            {
+              "name": "GIRATINA",
+              "section": 6,
+              "offset": "0xf4"
+            }
+          ],
+          "493": [
+            {
+              "name": "ARCEUS",
+              "section": 6,
+              "offset": "0x144"
+            }
+          ]
+        },
+        "party_size": 6
+      },
+      "prisao_e_porto": {
+        "prisao": {
+          "pos": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            3,
+            0,
+            3
+          ]
+        },
+        "antes": {
+          "pos": [
+            22,
+            23,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            3,
+            3,
+            3
+          ]
+        },
+        "atendente": {
+          "pos": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0
+        },
+        "sem-embarque": {
+          "pos": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0
+        }
+      },
+      "arquivo_controles": "normal-controles.json.gz"
+    },
+    "candidata": {
+      "prisao_e_primeira_viagem": {
+        "prisao": {
+          "pos": [
+            15,
+            11,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "oeste": {
+          "pos": [
+            6,
+            6,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "centro": {
+          "pos": [
+            15,
+            6,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leste": {
+          "pos": [
+            24,
+            6,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "antes": {
+          "pos": [
+            22,
+            23,
+            83,
+            21
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0,
+          "cells": [
+            3,
+            3,
+            3
+          ]
+        },
+        "atendente": {
+          "pos": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 0
+        },
+        "a-bordo": {
+          "pos": [
+            1,
+            10,
+            25,
+            41
+          ],
+          "scott": false,
+          "scott_state": 0,
+          "tidal": 5
+        },
+        "scott": {
+          "pos": [
+            1,
+            10,
+            25,
+            41
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 6
+        },
+        "cabine": {
+          "pos": [
+            14,
+            12,
+            25,
+            43
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 8
+        },
+        "slateport": {
+          "pos": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 8
+        }
+      },
+      "volta_e_frontier": {
+        "continue-slateport": {
+          "pos": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 8
+        },
+        "cabine": {
+          "pos": [
+            14,
+            12,
+            25,
+            43
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 4
+        },
+        "lilycove": {
+          "pos": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 4
+        },
+        "frontier": {
+          "pos": [
+            19,
+            67,
+            26,
+            4
+          ],
+          "scott": true,
+          "scott_state": 1,
+          "tidal": 8
+        }
+      },
+      "qualificatoria": {
+        "17": [
+          16,
+          13,
+          76,
+          59
+        ],
+        "18": [
+          20,
+          71,
+          26,
+          4
+        ]
+      },
+      "recusas": {
+        "tidal-lily-sem-ticket": {
+          "campeao": true,
+          "local": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "dialogo_confere": true
+        },
+        "tidal-lily-pre-liga": {
+          "campeao": false,
+          "local": [
+            8,
+            11,
+            13,
+            10
+          ],
+          "dialogo_confere": true
+        },
+        "tidal-slate-sem-ticket": {
+          "campeao": true,
+          "local": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "dialogo_confere": true
+        },
+        "tidal-slate-pre-liga": {
+          "campeao": false,
+          "local": [
+            8,
+            11,
+            9,
+            9
+          ],
+          "dialogo_confere": true
+        }
+      },
+      "mapas_iguais_ao_PR_135": {
+        "before": "2d8153fd746627ee0497a2855c23f34d1bb9b7b906d3e69935de26b8e3b6ac54",
+        "after": "9210d62bebb520cedf9a92f0d017baa34f3a611b5e8a334d7f548552d9318e55"
+      }
+    },
+    "comparacao_com_outras_frentes": {
+      "143": {
+        "patch": "mods/hoenn/frontier-dex-habitats/Normal.bps",
+        "patch_sha256": "3372aac52eb58f76f40d40795ecdb0e911934436813a5a9075c1f438a1c23245",
+        "bytes_ia2": 321,
+        "bytes_do_outro_patch": 24906184,
+        "bytes_em_comum": 129,
+        "bytes_em_conflito": 127
+      },
+      "144": {
+        "patch": "mods/hoenn/harbor-light/phione-frontier/Gen1-4-Normal.bps",
+        "patch_sha256": "2b5e1f74b4b1c3ed88b33c9cfa4db63a34766d60a969a1bc8035f3bd773f01ea",
+        "bytes_ia2": 321,
+        "bytes_do_outro_patch": 119,
+        "bytes_em_comum": 0,
+        "bytes_em_conflito": 0
+      }
+    }
+  }
+}

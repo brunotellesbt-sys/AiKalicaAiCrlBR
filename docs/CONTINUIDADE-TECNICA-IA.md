@@ -1,3 +1,7 @@
+## 3/12/2026 — IA 2 portou os reparos de pós-jogo para a base do PR #141
+
+Após “Continue”, confirmei os merges #138 e #142 e repeti as quatro capturas nas duas ROMs integradas. O Continue preservou 24 insígnias e os quatro registros de PC. Dois novos BPS sobre Phione–Frontier corrigem a prisão e o S.S. Tidal. A travessia com Scott, o Continue, o retorno e as duas condições da qualificatória passaram em ambas as candidatas. A IA 1 coordena a integração no player e o deploy. [Relatório, hashes e saves](../mods/hoenn/gen1-4-postgame-repairs/phione-frontier/README.md)
+
 ## 2/12/2026 — IA 1 integrou Phione e a viagem da qualificatória
 
 A candidata da Gen 1–4 Normal e Hard reúne a regra de Phione da IA 5 e a viagem da IA 2. O script do porto usa a condição nativa da qualificatória antes de verificar os requisitos da viagem regular. A creche e o porto passaram pelos controles do mGBA nos mesmos dois binários. As correções adicionais da prisão e do serviço local do S.S. Tidal entregues no PR #135 aguardam o lote seguinte. [Registro da integração](../Aqui/IA1-INTEGRACAO-GEN1-4.md) · [Provas e ROMs identificadas](../mods/hoenn/phione-frontier/validation.json)
