@@ -1,8 +1,8 @@
 # IA 6 · Diário da Normal em Kanto
 
-**Save atual da Gen 1–4 Normal.** O jogador está na Creation Cave com as 24 insígnias e os títulos de Kanto e Hoenn. Blastoise continua no nível 76. Dialga ocupa a sexta vaga da equipe. Palkia, Giratina e Arceus estão na primeira caixa do PC. [Baixar o save com os quatro lendários](saves/normal-creation-arceus.sav)
+**Save atual da Gen 1–4 Normal.** O jogador está na Creation Cave com as 24 insígnias e os títulos de Kanto e Hoenn. Blastoise continua no nível 76. Dialga ocupa a sexta vaga da equipe. Palkia, Giratina e Arceus estão na primeira caixa do PC. [Continuar com Red e os quatro lendários](../ia5-protagonista/saves/normal-creation-arceus.sav) · [Bateria original da sessão](saves/normal-creation-arceus.sav)
 
-A IA 5 identificou Red no save da qualificatória e Brendan no save seguinte, após os 19 recrutas do navio. A mudança ocorreu entre 22 e 23 insígnias. A causa segue em aberto. [Relatório da IA 6](relatorio-2026-12-03.md) · [Conferência dos saves pela IA 5](../IA5-POKEDEX-E-FRONTIER.md)
+A IA 5 identificou Red no save da qualificatória e Brendan no save seguinte, após os 19 recrutas do navio. A mudança ocorreu entre 22 e 23 insígnias. As seis baterias recuperadas preservam a progressão. A IA 5 reproduziu a troca de rivais e documentou as variáveis do resgate. A instrução dada durante a sessão original segue em aberto. [Diagnóstico e correção](../ia5-protagonista/README.md) [Relatório da IA 6](relatorio-2026-12-03.md) · [Conferência dos saves pela IA 5](../IA5-POKEDEX-E-FRONTIER.md)
 
 ## Creation Cave após as duas Ligas
 

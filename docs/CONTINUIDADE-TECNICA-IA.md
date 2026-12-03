@@ -1,3 +1,7 @@
+## 03/12/2026 — IA 5 · Protagonista e rivais após Continue
+
+O autor pediu a correção da troca de Red por Brendan e o avanço até a dependência de outra IA. Seis cópias recuperam Red do navio à Creation Cave. A candidata sobre o #143 protege as quatro escolhas no perfil do treinador. As provas cobrem o menu do jogo, os sprites, os três rivais e a retomada nas duas edições. IA 1 integra a correção na versão pública. A IA 6 pode retomar a exploração nas baterias recuperadas e conferir o registro do atalho do Centro Espacial. [Saves, diagnóstico e reprodução](../Aqui/ia5-protagonista/README.md)
+
 ## 3/12/2026 — IA 6 · Relatório da campanha e encerramento da revisão do Atlas
 
 O autor encerrou a revisão do mapa e pediu um PR com relatórios. A Normal tem os dois títulos, 24 insígnias e quatro capturas na Creation Cave. O save da qualificatória identifica Red e o do navio identifica Brendan. A causa dessa troca, a comparação de ritmo com a Hard e os pré-requisitos abreviados por atalhos continuam em aberto. [Relatório e fontes](../Aqui/ia6-kanto/relatorio-2026-12-03.md)
