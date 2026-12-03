@@ -1,5 +1,7 @@
 # IA 5 · Onde encontrar cada espécie nas edições Gen 1–4
 
+As provas repetidas sobre a compilação da IA 1 estão no [relatório da Pokédex com a Frontier](IA5-POKEDEX-E-FRONTIER.md).
+
 A Pokédex da Normal e da Hard agora explica onde procurar as três famílias cuja localização exigia uma pista adicional. A tela AREA mantém o pino, permite aproximar o mapa com A e mostra a orientação inteira. A legenda mais longa ocupa 219 dos 224 pixels disponíveis. [Capturas e patches das duas edições](../mods/hoenn/dex-habitat-hints/)
 
 | Espécies | Orientação exibida no jogo |

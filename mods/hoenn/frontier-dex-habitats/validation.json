@@ -1,0 +1,46 @@
+{
+  "layer": "frontier-dex-habitats",
+  "parent_layer": "phione-frontier",
+  "parent_elf_sha256": "08010f3c2790606f72fdca4999008e5ad62468139d69047228c746fd46d6220a",
+  "elf_sha256": "87c22ab0037c1540fd7bac8ae8a2612ccde9c9f3fa630f469b0cce39804df2c5",
+  "compiled_rom_sha256": "fb3c76819f64e8a69f7ef4d04d046b91b3dd3e2deea6c2b605fd87ac094bdd9d",
+  "rules_offset": 9218648,
+  "atlas_offsets": {
+    "JourneyAtlasScene023": 21605192,
+    "JourneyAtlasScene024": 21609188,
+    "JourneyAtlasScene056": 21746264,
+    "JourneyAtlasSea119": 21597428,
+    "JourneyAtlasSea130": 21605108,
+    "JourneyAtlasSea132": 21606424,
+    "JourneyAtlasSea139": 21608812,
+    "JourneyAtlasSea140": 21608960,
+    "JourneyAtlasSea142": 21610576,
+    "JourneyAtlasSea326": 21748996,
+    "JourneyAtlasSea361": 21778752,
+    "JourneyAtlasSea372": 21787552,
+    "JourneyAtlasSea378": 21789808,
+    "sWorldTiles": 10399752,
+    "sWorldTilemap": 10397704,
+    "sWorldPalette": 9537256,
+    "sWorldDetailPixels": 10332888
+  },
+  "table_sha256": "7337286da3cd60cd929f177e2730ce4cfc74c2cde8a8af0fd2052f12f8662720",
+  "source_markers": {
+    "phione-frontier": "28634c8f1c34b1493edf2f87294646c6a5aca6c196eb7fba503353af9c15a837",
+    "dex-habitat-hints": "a76e4c637ea4e0ad9fb53341ab18a64127d6e9a5ea0d1a2421e4e1e6a597a248"
+  },
+  "editions": {
+    "Normal": {
+      "parent_sha256": "766ba3fb327bdee60172b973dbd7a36ec383470098923e206a088eddd2fa7a76",
+      "rom_sha256": "11c5dc1fca8dffc62ead8d038b46d90b7ce592bb66750d4d1941f77f4733304a",
+      "patch_sha256": "3372aac52eb58f76f40d40795ecdb0e911934436813a5a9075c1f438a1c23245",
+      "proof_zip_sha256": "4cd4ef12016deec6b9ef06d246ae9be6048302cf700e424643bd146a0e37dcf4"
+    },
+    "Hard": {
+      "parent_sha256": "0dd6f8bdac897b2d2a6db34ce6649ed769a96719afc419b5d62561d804d9ab8e",
+      "rom_sha256": "e49004dd4cb8af57025f23b6a9d21e14a1402ac5d98c61ba673f002237fc31c4",
+      "patch_sha256": "4b7a2fa0007880264929fbc8b5c99d23982a223c5bebb1ed20b6f8031d84f97c",
+      "proof_zip_sha256": "155aa6937d8adee1fb686a1cf97962cd10d3be5370131d2b7150a6a63686ff64"
+    }
+  }
+}

@@ -18,6 +18,17 @@ def sha(raw):
     return hashlib.sha256(raw).hexdigest()
 
 
+def arena_rom(edition):
+    stem = 'Pokemon-Journey-Gen1-4-' + edition
+    rom = (ROOT / 'roms' / (stem + '.gba')).read_bytes()
+    for layer in PARENTS:
+        patches = sorted((PACK.parent / layer).glob(stem + '*.bps'))
+        if len(patches) != 1:
+            raise ValueError(f'Expected one {edition} patch in {layer}')
+        rom = apply(patches[0].read_bytes(), rom)
+    return rom
+
+
 def verify(output=None):
     info = json.loads((PACK / 'validation.json').read_bytes())
     parent = json.loads((PACK.parent / PARENTS[-1] / 'validation.json').read_bytes())
@@ -25,12 +36,7 @@ def verify(output=None):
     assert set(info['editions']) == {'Normal', 'Hard'}
     for edition, row in info['editions'].items():
         stem = 'Pokemon-Journey-Gen1-4-' + edition
-        rom = (ROOT / 'roms' / (stem + '.gba')).read_bytes()
-        for layer in PARENTS:
-            patches = sorted((PACK.parent / layer).glob(stem + '*.bps'))
-            if len(patches) != 1:
-                raise ValueError(f'Expected one {edition} patch in {layer}')
-            rom = apply(patches[0].read_bytes(), rom)
+        rom = arena_rom(edition)
         assert sha(rom) == row['parent_sha256'] == parent['editions'][stem + '.gba']['rom_sha256']
         patch = (PACK / ('Gen1-4-' + edition + '.bps')).read_bytes()
         assert sha(patch) == row['patch_sha256']
