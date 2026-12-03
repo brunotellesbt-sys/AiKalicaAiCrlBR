@@ -50,7 +50,9 @@ def unpack_tiles(rom, offset):
     return bytearray(struct.pack(f"<{len(tiles)}H", *tiles))
 
 
-def rebuild(parent):
+def rebuild(parent, data_delta=0):
+    # Re-linked base ROMs can move the original map and tileset data together.
+    # The graphics allocated by this patch still start at START.
     result = bytearray(parent)
     cursor = START
 
@@ -94,18 +96,20 @@ def rebuild(parent):
         struct.pack_into("<I", result, host + 20, bank)
         return bank
 
+    coast03, coast21 = COAST03 + data_delta, COAST21 + data_delta
+    sea461, sea474 = SEA461 + data_delta, SEA474 + data_delta
     last_four = (1020, 1021, 1022, 1023)
-    graft(COAST03, SEA461, "frlg", 512, last_four, 6, (1, 5, 6, 8, 9))
-    shared = graft(SEA461, COAST03, "hoenn", 640, last_four, 10, (4, 5, 6, 8, 9, 13))
-    graft(COAST21, SEA474, "frlg", 512, (988, 989, 995, 996), 6, (1, 2, 5, 6, 13))
-    struct.pack_into("<I", result, SEA474 + 20, shared)
+    graft(coast03, sea461, "frlg", 512, last_four, 6, (1, 5, 6, 8, 9))
+    shared = graft(sea461, coast03, "hoenn", 640, last_four, 10, (4, 5, 6, 8, 9, 13))
+    graft(coast21, sea474, "frlg", 512, (988, 989, 995, 996), 6, (1, 2, 5, 6, 13))
+    struct.pack_into("<I", result, sea474 + 20, shared)
 
     entry = append(b"")
     with tempfile.TemporaryDirectory() as scratch:
         elf = Path(scratch) / "render.elf"
         binary = elf.with_suffix(".bin")
         subprocess.run([
-            "arm-none-eabi-gcc", "-mthumb", "-mcpu=arm7tdmi", "-Os", "-ffreestanding",
+            "arm-none-eabi-gcc", "-mthumb", "-mcpu=arm7tdmi", f"-DCOASTAL_DATA_DELTA={data_delta}", "-Os", "-ffreestanding",
             "-fno-builtin", "-fno-unwind-tables", "-ffunction-sections", "-fdata-sections",
             "-nostdlib", "-Wl,--build-id=none", f"-Wl,-Ttext={entry:#x}", "-Wl,-e,render",
             SOURCE / "render.c", SOURCE / "native.S", "-o", elf,

@@ -1,0 +1,212 @@
+[
+  {
+    "versao": "base",
+    "edicao": "Normal",
+    "caso": "18",
+    "arquivo": "trip-18/frontier.sav",
+    "mudancas_equipe": [],
+    "equipe_inicial_sha256": "68026442165df1596571c92b98c8ebc186ff1d75346b845284995fa8b2037cad",
+    "origem_sha256": "2bd3e48cb1c9f2b0cead205688ab920f677243335b8fae105ef411422bb5e122",
+    "save_sha256": "cac7e056aad9fc86c03f29d1558c05d84c3ffdd62963011cba80656643f55800",
+    "rom_sha256": "11c5dc1fca8dffc62ead8d038b46d90b7ce592bb66750d4d1941f77f4733304a",
+    "posicao": [
+      "BattleFrontier_OutsideWest",
+      20,
+      71
+    ],
+    "contadores": [
+      33,
+      34
+    ],
+    "equipe_sha256": "68026442165df1596571c92b98c8ebc186ff1d75346b845284995fa8b2037cad",
+    "tela_chegada": "aa9403ef176e8671388ae89ac1dda8e63d5403cac187777b5f88312f3fe788ce",
+    "tela_continue": "aa9403ef176e8671388ae89ac1dda8e63d5403cac187777b5f88312f3fe788ce"
+  },
+  {
+    "versao": "base",
+    "edicao": "Normal",
+    "caso": "regular",
+    "arquivo": "trip-regular/frontier.sav",
+    "mudancas_equipe": [],
+    "equipe_inicial_sha256": "beeceebb0950b8f6c0c55b49307e79f7bc457738181d08d973a057754bdd5132",
+    "origem_sha256": "5b5374f0a39bf72a390e06933a3f24093a372d3520e22550cffa788f3637e84a",
+    "save_sha256": "0119d921b2260c5bb2d37f5fd7369889ba760f8aa93707f637d377bd3823e3a6",
+    "rom_sha256": "11c5dc1fca8dffc62ead8d038b46d90b7ce592bb66750d4d1941f77f4733304a",
+    "posicao": [
+      "BattleFrontier_OutsideWest",
+      20,
+      71
+    ],
+    "contadores": [
+      37,
+      38
+    ],
+    "equipe_sha256": "beeceebb0950b8f6c0c55b49307e79f7bc457738181d08d973a057754bdd5132",
+    "tela_chegada": "44f7269133ca5e0b8f30446abda094f94bf509e04d75d8e826be506145342736",
+    "tela_continue": "44f7269133ca5e0b8f30446abda094f94bf509e04d75d8e826be506145342736"
+  },
+  {
+    "versao": "base",
+    "edicao": "Hard",
+    "caso": "18",
+    "arquivo": "trip-18/frontier.sav",
+    "mudancas_equipe": [],
+    "equipe_inicial_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a",
+    "origem_sha256": "975d66df23c2d8fcc52e8a9c3b4aa427f35de8a839053f510fa4e20dadc1f6ba",
+    "save_sha256": "9deb434eac35c4cb71c16330d29256d85a46b83394aa45df98c0e218d309faf5",
+    "rom_sha256": "e49004dd4cb8af57025f23b6a9d21e14a1402ac5d98c61ba673f002237fc31c4",
+    "posicao": [
+      "BattleFrontier_OutsideWest",
+      20,
+      71
+    ],
+    "contadores": [
+      33,
+      34
+    ],
+    "equipe_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a",
+    "tela_chegada": "aa9403ef176e8671388ae89ac1dda8e63d5403cac187777b5f88312f3fe788ce",
+    "tela_continue": "aa9403ef176e8671388ae89ac1dda8e63d5403cac187777b5f88312f3fe788ce"
+  },
+  {
+    "versao": "base",
+    "edicao": "Hard",
+    "caso": "regular",
+    "arquivo": "trip-regular/frontier.sav",
+    "mudancas_equipe": [
+      [
+        5,
+        28,
+        191,
+        190
+      ],
+      [
+        5,
+        68,
+        132,
+        133
+      ]
+    ],
+    "equipe_inicial_sha256": "be0c35731ef91c09aaca2903038c24e1b4f4aacfd823cdf995550b7cad2db807",
+    "origem_sha256": "a3c10eb1bd0f06eebb5264ec92d4b9fd57fd17cd8384a5b69a6f95a668501324",
+    "save_sha256": "c41b2badedef46ae4538aed59fd6fb728a9a7717a86fb8da8f06996b180ec35c",
+    "rom_sha256": "e49004dd4cb8af57025f23b6a9d21e14a1402ac5d98c61ba673f002237fc31c4",
+    "posicao": [
+      "BattleFrontier_OutsideWest",
+      20,
+      71
+    ],
+    "contadores": [
+      37,
+      38
+    ],
+    "equipe_sha256": "23aea471aafda80669331bfcd7347e030fff34499eae1a84fc0d1c28357c1ba0",
+    "tela_chegada": "777fc432f68bbc45759a0caa53a7c7e87594dc6ab327ca0259e4908d20bf3648",
+    "tela_continue": "777fc432f68bbc45759a0caa53a7c7e87594dc6ab327ca0259e4908d20bf3648"
+  },
+  {
+    "versao": "final",
+    "edicao": "Normal",
+    "caso": "18",
+    "arquivo": "trip-18/frontier.sav",
+    "mudancas_equipe": [],
+    "equipe_inicial_sha256": "68026442165df1596571c92b98c8ebc186ff1d75346b845284995fa8b2037cad",
+    "origem_sha256": "2bd3e48cb1c9f2b0cead205688ab920f677243335b8fae105ef411422bb5e122",
+    "save_sha256": "4a57cd269a7ddc4a3709c03fa6ae288d569066626b3b667a895fc500f2a0b08e",
+    "rom_sha256": "049122615e2edb5a506521abcb41174f548d5952265c6525f2b07686f2bbb550",
+    "posicao": [
+      "BattleFrontier_OutsideWest",
+      20,
+      71
+    ],
+    "contadores": [
+      33,
+      34
+    ],
+    "equipe_sha256": "68026442165df1596571c92b98c8ebc186ff1d75346b845284995fa8b2037cad",
+    "tela_chegada": "095adaf8855cd8910c11990444fcbe8c679481ac84cc3bc4568791f6e956af7b",
+    "tela_continue": "095adaf8855cd8910c11990444fcbe8c679481ac84cc3bc4568791f6e956af7b"
+  },
+  {
+    "versao": "final",
+    "edicao": "Normal",
+    "caso": "regular",
+    "arquivo": "trip-regular/frontier.sav",
+    "mudancas_equipe": [],
+    "equipe_inicial_sha256": "beeceebb0950b8f6c0c55b49307e79f7bc457738181d08d973a057754bdd5132",
+    "origem_sha256": "5b5374f0a39bf72a390e06933a3f24093a372d3520e22550cffa788f3637e84a",
+    "save_sha256": "b889798d3f4672cfd713370a85ea567458018eb001b3bbc9150607817bff43cb",
+    "rom_sha256": "049122615e2edb5a506521abcb41174f548d5952265c6525f2b07686f2bbb550",
+    "posicao": [
+      "BattleFrontier_OutsideWest",
+      20,
+      71
+    ],
+    "contadores": [
+      37,
+      38
+    ],
+    "equipe_sha256": "beeceebb0950b8f6c0c55b49307e79f7bc457738181d08d973a057754bdd5132",
+    "tela_chegada": "777fc432f68bbc45759a0caa53a7c7e87594dc6ab327ca0259e4908d20bf3648",
+    "tela_continue": "777fc432f68bbc45759a0caa53a7c7e87594dc6ab327ca0259e4908d20bf3648"
+  },
+  {
+    "versao": "final",
+    "edicao": "Hard",
+    "caso": "18",
+    "arquivo": "trip-18/frontier.sav",
+    "mudancas_equipe": [],
+    "equipe_inicial_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a",
+    "origem_sha256": "975d66df23c2d8fcc52e8a9c3b4aa427f35de8a839053f510fa4e20dadc1f6ba",
+    "save_sha256": "988d1b902acc7b3f2ddad401bd90849beebd33d2e26e2f0cd2ea7460f8ca8e78",
+    "rom_sha256": "51638913bf492024b18b83a0c3e6195b857333f5915267da2de67eb27eb2d4cd",
+    "posicao": [
+      "BattleFrontier_OutsideWest",
+      20,
+      71
+    ],
+    "contadores": [
+      33,
+      34
+    ],
+    "equipe_sha256": "c60a4c4448f610fbab15b1cec7d1638376becde513fe47b4af73cfcb21d9ff0a",
+    "tela_chegada": "095adaf8855cd8910c11990444fcbe8c679481ac84cc3bc4568791f6e956af7b",
+    "tela_continue": "095adaf8855cd8910c11990444fcbe8c679481ac84cc3bc4568791f6e956af7b"
+  },
+  {
+    "versao": "final",
+    "edicao": "Hard",
+    "caso": "regular",
+    "arquivo": "trip-regular/frontier.sav",
+    "mudancas_equipe": [
+      [
+        5,
+        28,
+        191,
+        190
+      ],
+      [
+        5,
+        68,
+        132,
+        133
+      ]
+    ],
+    "equipe_inicial_sha256": "be0c35731ef91c09aaca2903038c24e1b4f4aacfd823cdf995550b7cad2db807",
+    "origem_sha256": "a3c10eb1bd0f06eebb5264ec92d4b9fd57fd17cd8384a5b69a6f95a668501324",
+    "save_sha256": "5101fb333055a29b21a3065052822af366f13e68e94d4f4071674caaf780319d",
+    "rom_sha256": "51638913bf492024b18b83a0c3e6195b857333f5915267da2de67eb27eb2d4cd",
+    "posicao": [
+      "BattleFrontier_OutsideWest",
+      20,
+      71
+    ],
+    "contadores": [
+      37,
+      38
+    ],
+    "equipe_sha256": "23aea471aafda80669331bfcd7347e030fff34499eae1a84fc0d1c28357c1ba0",
+    "tela_chegada": "777fc432f68bbc45759a0caa53a7c7e87594dc6ab327ca0259e4908d20bf3648",
+    "tela_continue": "4fbcd3fa4bd3b34d2e3a2243044c052a28ec222ae0a0db6ea190d7c8b06c7f01"
+  }
+]
