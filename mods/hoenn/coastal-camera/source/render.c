@@ -13,6 +13,11 @@ typedef struct {
     u16 reef;
 } Face;
 
+#ifndef COASTAL_DATA_DELTA
+#define COASTAL_DATA_DELTA 0
+#endif
+#define NATIVE_DATA(address) ((address) + COASTAL_DATA_DELTA)
+
 static const Face active[] = {
 #include "rules.inc"
 };
