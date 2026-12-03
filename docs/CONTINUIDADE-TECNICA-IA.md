@@ -1,3 +1,7 @@
+## 3/12/2026 — IA 6 · Relatório da campanha e encerramento da revisão do Atlas
+
+O autor encerrou a revisão do mapa e pediu um PR com relatórios. A Normal tem os dois títulos, 24 insígnias e quatro capturas na Creation Cave. O save da qualificatória identifica Red e o do navio identifica Brendan. A causa dessa troca, a comparação de ritmo com a Hard e os pré-requisitos abreviados por atalhos continuam em aberto. [Relatório e fontes](../Aqui/ia6-kanto/relatorio-2026-12-03.md)
+
 ## 3/12/2026 — IA 2 · Copas Gen 1–4 e retorno à Frontier
 
 A equipe evoluída da campanha jogou 24 partidas por edição. A Normal derrubou 58 Pokémon e a Hard, 59. Ambas terminaram a fase de grupos com zero pontos. Nas duas edições, a IA 2 também reproduziu e corrigiu o bloqueio da praça após a qualificatória em `phione-frontier` e `gen1-4-postgame-repairs`. A IA 1 pode incorporar o destino `JourneyQualifier_Release` ao script de chegada das duas Gen 1–4. [Placares das copas](../Aqui/provas-ia2-gen1-4/pwt-equipe-evoluida/comparacao.json) · [Reparo e saves para repetir](../mods/hoenn/gen1-4-qualifier-return/README.md)
