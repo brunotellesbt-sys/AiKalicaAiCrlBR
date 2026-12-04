@@ -1,4 +1,4 @@
-"""Play the two ends of E and its remaining route, then reopen an old Surf save."""
+"""Play the surviving passages and reopen saves from all three closed branches."""
 import argparse
 import json
 from pathlib import Path
@@ -90,19 +90,23 @@ def run(source, library, battery, output):
         capture_atlas(ns)
     finally:
         close(ns)
-    moved, = [r[3:] for r in marker['save_moves'] if tuple(r[:3]) == ORIGIN]
-    saved = output / 'v10.sav'
-    boots = []
-    for folder, original, target in [('first', battery, saved), ('second', saved, None)]:
-        boot = cold_boot(source, library, output / folder, original, target, expected_geometry_version=10)
-        last = boot['runs'][-1]
-        packed = view.identities[moved[0]]
-        assert last['field_map'] == [packed >> 8, packed & 255] and last['player_tile'] == moved[1:]
-        assert last['player_surfing'] and last['player_elevation'] == 1
-        boots.append({k: last[k] for k in ('field_map','player_tile','geometry_version','player_surfing','player_elevation')})
+    saves = {}
+    for lane, origin in [('A', ('JourneyAtlasSea107', 4, 4)), ('B', ('JourneyAtlasSea300', 4, 12)), ('E', ORIGIN)]:
+        moved, = [r[3:] for r in marker['save_moves'] if tuple(r[:3]) == origin]
+        old = battery if lane == 'E' else battery.with_name(f'v9-{lane}.sav')
+        saved = output / f'v10-{lane}.sav'
+        boots = []
+        for step, original, target in [('first', old, saved), ('second', saved, None)]:
+            boot = cold_boot(source, library, output / f'{lane}-{step}', original, target, expected_geometry_version=10)
+            last = boot['runs'][-1]
+            packed = view.identities[moved[0]]
+            assert last['field_map'] == [packed >> 8, packed & 255] and last['player_tile'] == moved[1:]
+            assert last['player_surfing'] and last['player_elevation'] == 1
+            boots.append({k: last[k] for k in ('field_map','player_tile','geometry_version','player_surfing','player_elevation')})
+        saves[lane] = dict(old_position=origin, new_position=moved, old_battery_sha256=sha(old),
+                           battery_sha256=sha(saved), continues=boots)
     report = dict(rom_sha256=sha(source/'pokeemerald.gba'), elf_sha256=sha(source/'pokeemerald.elf'),
-                  marker_sha256=sha(source/'.journey-atlas-approved-routes'), old_battery_sha256=sha(battery),
-                  battery_sha256=sha(saved), old_position=ORIGIN, new_position=moved, continues=boots,
+                  marker_sha256=sha(source/'.journey-atlas-approved-routes'), saves=saves,
                   reef=bumps, trips=visits, captures={p.name: sha(p) for p in sorted(output.glob('*.png'))})
     (output/'navigation.json').write_text(json.dumps(report, indent=2) + '\n')
     return report

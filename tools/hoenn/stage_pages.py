@@ -20,6 +20,8 @@ ARENA_BROWSER_EVIDENCE = ROOT / 'mods/hoenn/versions-validation/browser-pwt-aren
 
 
 def browser_evidence(release):
+    if release.get('validation_scope') == 'atlas-approved-routes':
+        return ROOT / 'mods/hoenn/versions-validation/browser-atlas-approved/browser-versions.json'
     if release.get('validation_scope') == 'phione-frontier':
         return ROOT / 'mods/hoenn/versions-validation/browser-phione-frontier/browser-versions.json'
     if release.get('validation_scope') == 'pwt-arena-positions':
@@ -83,18 +85,26 @@ def stage_current_editions(site, release):
             from verify_phione_frontier import stage as stage_phione_frontier
             profiles = stage_phione_frontier(games, profiles)
             scope = 'phione-frontier'
+        chart = PRUNING / 'mapa-HJK.png'
+        chart_hash = current['map_png_sha256']
+        if scope == 'phione-frontier':
+            from verify_atlas_approved_routes import DIRECTORY, MAP, stage as stage_approved, sha
+            profiles = stage_approved(games, profiles)
+            scope = 'atlas-approved-routes'
+            chart = DIRECTORY / MAP
+            chart_hash = sha(chart.read_bytes())
         variants = [{key: row[key] for key in ('file', 'bytes', 'max_national', 'perfect_trainer_ivs')}
                     for row in release['variants']]
         for row in variants:
             row['sha256'] = profiles[row['file']]['rom_sha256']
-        atlas = dict(file='atlas-atual.png', sha256=current['map_png_sha256'])
+        atlas = dict(file='atlas-atual.png', sha256=chart_hash)
         release = dict(validated=True, validation_scope=scope,
                        variants=variants, atlas=atlas)
         normal = next(row for row in variants if row['file'] == review['base_normal_file'])
         review = {key: review[key] for key in ('file', 'bytes', 'base_normal_file',
                   'automatic_trainer_approaches', 'random_wild_encounters', 'separate_save_identity')}
         review.update(sha256=profiles[review['file']]['rom_sha256'], base_normal_sha256=normal['sha256'])
-        shutil.copyfile(PRUNING / 'mapa-HJK.png', site / atlas['file'])
+        shutil.copyfile(chart, site / atlas['file'])
         (site / 'world-map.html').write_text(
             '<!doctype html><html lang="pt-BR"><meta charset="utf-8">'
             '<title>Mapa atual de Pokémon Journey</title>'
