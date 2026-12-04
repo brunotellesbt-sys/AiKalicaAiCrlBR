@@ -1,0 +1,139 @@
+{
+  "fonte_pr_150": "4806b2bf7cb90771537ed093b174fe30c8ba99bb",
+  "fonte_pr_151": "26bb4d08e075b038c2841265ecd0d0bb96f25c0b",
+  "roms_por_edicao_e_pr": {
+    "Normal": {
+      "141": "766ba3fb327bdee60172b973dbd7a36ec383470098923e206a088eddd2fa7a76",
+      "143": "11c5dc1fca8dffc62ead8d038b46d90b7ce592bb66750d4d1941f77f4733304a",
+      "147": "049122615e2edb5a506521abcb41174f548d5952265c6525f2b07686f2bbb550",
+      "150": "014cbf0d67fdbe36c6addc06d9299e33e4e582c2f5ef792428104e70b8d9e3cf",
+      "151": "afbcf95152c5cc38432bef4f3091844f997f56f58b9d938dc9eb0e92331abac1"
+    },
+    "Hard": {
+      "141": "0dd6f8bdac897b2d2a6db34ce6649ed769a96719afc419b5d62561d804d9ab8e",
+      "143": "e49004dd4cb8af57025f23b6a9d21e14a1402ac5d98c61ba673f002237fc31c4",
+      "147": "51638913bf492024b18b83a0c3e6195b857333f5915267da2de67eb27eb2d4cd",
+      "150": "965704ff92f3f0d98bda28866f667b9a72700a85caae63ed8911d9e9ebfdd2b2",
+      "151": "0eb7b9b4d3e04bbb16d1fa7ec47c21699e262e9c71e0a5ef4bd7d50cf9dce1d3"
+    }
+  },
+  "retomadas": {
+    "emulador": "mGBA 0.10.5",
+    "roms": "#151",
+    "saves": "#150",
+    "edicoes": [
+      "Normal",
+      "Hard"
+    ],
+    "resultado_identico_nas_duas_edicoes": [
+      {
+        "arquivo": "normal-campeao-kanto-e-hoenn.sav",
+        "bateria_sha256": "332cb37d44f3cc8542bf0fc68993468765c3f7e36fc21268922575b0e47e602e",
+        "mapa": [
+          38,
+          1
+        ],
+        "posicao": [
+          6,
+          6
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-creation-antes-de-arceus.sav",
+        "bateria_sha256": "3e8bea5cc5a00364cd72fdabe825e8867667535758ad2b59742833085577b3da",
+        "mapa": [
+          83,
+          11
+        ],
+        "posicao": [
+          17,
+          4
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-creation-arceus.sav",
+        "bateria_sha256": "1b77bc18054670f99ebaefca2db3c714808530ae90bd45c9ec242e16306fcd1c",
+        "mapa": [
+          83,
+          11
+        ],
+        "posicao": [
+          10,
+          10
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-galactic-concluida.sav",
+        "bateria_sha256": "25b55a966801b12600b72fc6215b06c0c394d4b8a4f10f538d6ac7cce17a39ab",
+        "mapa": [
+          83,
+          21
+        ],
+        "posicao": [
+          15,
+          11
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 7,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-kanto-hof.sav",
+        "bateria_sha256": "d8f33d6c26387640a5f60c744cb5152b289179aa427dd5b6cfc55123db428298",
+        "mapa": [
+          38,
+          1
+        ],
+        "posicao": [
+          6,
+          6
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-navio-19-recrutas.sav",
+        "bateria_sha256": "93f64b5474749bace2d0df3882aad328bad094131f8e37b22ce2698134753641",
+        "mapa": [
+          83,
+          21
+        ],
+        "posicao": [
+          15,
+          34
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 7,
+          "extras": 8
+        }
+      }
+    ]
+  }
+}
