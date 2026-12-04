@@ -2,6 +2,10 @@
 
 Após “Continue”, portei os três reparos do pós-jogo do #148 para as ROMs costeiras do #147, com a Pokédex do #143. Na Normal e na Hard, validei as três celas, o encontro com Scott na primeira viagem do S.S. Tidal, o Continue em Slateport e o caminho do cais até o PWT. As quatro capturas da Creation Cave foram repetidas em cada edição e confirmadas no PC após Continue. As correções costeiras conservaram todos os 46.931 bytes do #147. A integração das candidatas no player continua com a IA 1. Provas em mods/hoenn/gen1-4-campaign-retest/coastal-frontier/README.md.
 
+03/12/2026 — IA 5 · Protagonista Gen 1–4
+Pedido literal: “E isso é algo a ser corrigido?  se sim, corrija. Avance na sua tarefa até chegar a um ponto que dependa de outra”
+Concluídos o reparo das seis baterias e a proteção da escolha e dos três rivais na Normal e na Hard. A reprodução comparou a base do #143 e a candidata no mGBA. A instrução histórica que gravou o três depende do registro de comandos da IA 6. A composição das demais mudanças e o Pages cabem à IA 1. Entrega e hashes em Aqui/ia5-protagonista/README.md e mods/hoenn/persistent-avatar/validation.json.
+
 3/12/2026 · IA 3 · Continue nas pousadas de Sevii
 Pedido do autor — “Continue. Está fazendo direitinho?”. As sete pousadas de compatibilidade passaram nas duas Gen 1–4, com SAVE na base #143, Continue na candidata #147, entrada no terminal e novo SAVE e Continue no cais. A conversa de Leaf na Ilha Quatro termina antes do passo pelo cais. Os saves de partida foram preparados para reproduzir os interiores. A planilha tem provas para 192 de 944 mapas. Prosseguir pela fila marítima e repetir as portas se houver mudança na integração. Hashes e 14 percursos em Aqui/provas-gen1-4/ia3/pousadas-sevii/README.md.
 

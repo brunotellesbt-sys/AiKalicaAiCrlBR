@@ -7,6 +7,7 @@ p.add_argument('--source',type=Path,required=True);p.add_argument('--library',ty
 p.add_argument('--output',type=Path,required=True);p.add_argument('--island',type=int,choices=range(7),default=0)
 p.add_argument('--start-region',choices=['hoenn','kanto','sevii'],default='sevii')
 p.add_argument('--city',type=int)
+p.add_argument('--save-output', type=Path, help='Save this new character with the in-game menu')
 p.add_argument('--avatar',type=int,choices=range(4),default=0)
 options=p.parse_args();island=options.island
 destination_region=options.start_region;choice=options.city if options.city is not None else island
@@ -64,6 +65,10 @@ if (source/'.journey-player-choice').exists():
     assert lib.read8(lib.read32(s['gSaveBlock2Ptr'])+gender_offset)==options.avatar%2
     player=s['gObjectEvents']+lib.read8(s['gPlayerAvatar']+5)*36
     assert lib.read16(player+gfx_offset)==graphics[options.avatar],('Wrong overworld protagonist',options.avatar,lib.read16(player+gfx_offset),graphics)
-home=map_name();lib.stop()
+home=map_name()
+if options.save_output:
+    from validate_atlas_candidate_batteries_native import save_menu
+    save_menu(dict(lib=lib, s=s, step=step, press=action), options.save_output)
+lib.stop()
 (args.output/'sevii-opening.json').write_text(json.dumps(dict(passed=True,rom_sha256=hashlib.sha256((source/'pokeemerald.gba').read_bytes()).hexdigest(),starting_region=destination_region,protagonist=['Red','Leaf','Brendan','May'][options.avatar],protagonist_choice_and_overworld_match=avatar_chosen,city_index=choice,island=island+1 if destination_region=='sevii' else None,home=home,explicit_region_and_island_choice=True,controller_only=True,ram_writes=False,script_injection=False,checkpoints=checkpoints,input_log=inputs,full_campaign_playthrough=False),indent=2)+'\n')
 print('Controller-only starting home passed:',destination_region,choice,expected,flush=True)

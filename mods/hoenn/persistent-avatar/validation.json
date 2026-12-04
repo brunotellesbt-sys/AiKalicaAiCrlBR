@@ -1,0 +1,38 @@
+{
+  "source": {
+    "layer": "persistent-avatar",
+    "editions": [
+      "Gen1-4-Normal",
+      "Gen1-4-Hard"
+    ],
+    "original_sha256": {
+      "include/global.h": "7efef4510fad4bea894698a4210d14da99b8141de834efdb4190bfe2bc02b283",
+      "include/journey_birth.h": "875f82e4bacc53b841b6d08637471d74c2acec19dbe4e34528cb60a516836466",
+      "src/journey_birth.c": "118ba56fc461783d3c32d82a7e9a66844f7421cd1d3554725af356a224af8e98",
+      "src/journey_story_rivals.c": "5ff3cd3c80400ae4c8833dabc8b92a634d1cf75b80d873cdf4983d90086098f1",
+      "src/overworld.c": "ae5199151e15382786071991a2040e1c662e744c175411bc91f0b7041d90abd2"
+    },
+    "prepared_sha256": {
+      "include/global.h": "77fddacaa113fa9fdecc9c44d4ca61bbaf8bd7158d6a6594398dfb8ec21e16f5",
+      "include/journey_birth.h": "9fb6e663737262c63318e0dde3639ab95cca9fae4775822aa54ddfae507baa51",
+      "src/journey_birth.c": "05fad932035a0f64f2f8357711eeb44013bb83c61072c4987056c614ee2583de",
+      "src/journey_story_rivals.c": "d2881ae3b83fcca523398a85915eb83772781fd7985f73af3f43966db4fe9a35",
+      "src/overworld.c": "d4a9ff1055d12d5f7828404caba54a05542ef6ffcc25e985f75d57b68fa99799"
+    }
+  },
+  "elf_sha256": "f58e032d8355df6266e7022a84e306d179e21ebb2145731ab77c5a0e5a6115dc",
+  "editions": {
+    "Normal": {
+      "parent_sha256": "11c5dc1fca8dffc62ead8d038b46d90b7ce592bb66750d4d1941f77f4733304a",
+      "rom_sha256": "014cbf0d67fdbe36c6addc06d9299e33e4e582c2f5ef792428104e70b8d9e3cf",
+      "patch_sha256": "ebd1b387464bcc6ea97812b26f8766cf2c8bc02374d5272473753a02738b73d1",
+      "proof_sha256": "1e9ed4dbe700fc0292fcd01b51c1e0759ce15a497efb05449830d0e4ddb8a32b"
+    },
+    "Hard": {
+      "parent_sha256": "e49004dd4cb8af57025f23b6a9d21e14a1402ac5d98c61ba673f002237fc31c4",
+      "rom_sha256": "965704ff92f3f0d98bda28866f667b9a72700a85caae63ed8911d9e9ebfdd2b2",
+      "patch_sha256": "928cc19a267ee29534c833b01386858032ec3775fdca1ee3c4f0e899ea5a0632",
+      "proof_sha256": "c84e372bbb9e3a2ecaac96268bcce8a235ccee048efc93c769e42984c2c08582"
+    }
+  }
+}
