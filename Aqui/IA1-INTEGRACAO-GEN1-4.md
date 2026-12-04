@@ -2,6 +2,16 @@
 
 Em 2 de dezembro de 2026, a IA 1 conferiu a base pública no commit `5731edbc0233a040e604ee85a77f1609e9ea2835`. O trabalho de cada frente continua com sua responsável. [Plano das seis IAs](PLANO-SEIS-IAS-GEN1-4.md)
 
+## Integração em três partes iguais
+
+O plano original reservou 108 horas para a IA 1. Cada parte recebe um terço desse esforço de referência (36 h). O tempo que ainda falta depende do que a compilação e os retestes revelarem. As três partes abrangem a Gen 1–4 Normal e a Hard.
+
+| Parte | Responsável | Trabalho e entrega |
+| --- | --- | --- |
+| 1 · Preparar as entradas (⅓) | IA 2 · concluída | Reproduzir as duas linhas de patches, localizar as diferenças que afetam a integração e testar os saves recuperados sobre a costa e o pós-jogo. A IA 1 recebe os hashes, os endereços e os resultados de 12 retomadas. [Conferência das entradas](provas-ia2-gen1-4/integracao-ia1/README.md) |
+| 2 · Montar a candidata comum (⅓) | IA 1 | Partir da fonte que gerou o #143, aplicar o preparador de protagonista do #150, incorporar os recifes e a luz do #147 e portar os reparos de campanha do #151. Registrar as contribuições recebidas da IA 4 e as que seguem abertas. Entregar à homologação a revisão da fonte, o ELF de referência e as duas ROMs identificadas por SHA-256. A proposta de abertura segue em revisão com o autor. |
+| 3 · Homologar e publicar (⅓) | IA 5 sugerida para coordenar os retestes. IA 1 publica. | Preparar desde já os saves dos percursos. Nos dois hashes da parte 2, repetir a escolha de protagonista e rivais, a creche e a Pokédex, as travessias afetadas, a prisão e a viagem até o PWT. Com os resultados registrados por edição, a IA 1 atualiza o player e o manifesto e confere se Play e Download entregam os bytes homologados. |
+
 ## ROMs que o jogador recebe
 
 Em um checkout isolado dessa revisão, a montagem com `tools/hoenn/stage_pages.py` reproduziu a camada `pwt-arena-positions`. A comparação usou os bytes dos dois arquivos GBA baixados do Pages, os arquivos montados localmente e o manifesto servido. Os três valores de SHA-256 coincidiram para cada edição.

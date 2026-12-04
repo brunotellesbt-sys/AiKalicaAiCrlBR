@@ -14,6 +14,10 @@ Luffy após Misty e Wattson foi comparado em 24 lutas. A equipe de Kanto teve 2/
 
 A equipe evoluída da campanha jogou 24 partidas por edição. A Normal derrubou 58 Pokémon e a Hard, 59. Ambas terminaram a fase de grupos com zero pontos. Nas duas edições, a IA 2 também reproduziu e corrigiu o bloqueio da praça após a qualificatória em `phione-frontier` e `gen1-4-postgame-repairs`. A IA 1 pode incorporar o destino `JourneyQualifier_Release` ao script de chegada das duas Gen 1–4. [Placares das copas](../Aqui/provas-ia2-gen1-4/pwt-equipe-evoluida/comparacao.json) · [Reparo e saves para repetir](../mods/hoenn/gen1-4-qualifier-return/README.md)
 
+## 3/12/2026 — IA 2 · Apoio à integração da IA 1
+
+Pedido do autor — “ajude a i.a 1 e divida etapas dela, ja que você acabou sua parte. em 3 partes iguais”. A IA 2 verificou as bases dos PRs #150 e #151 e os seis saves recuperados em ambas as edições do #151. A próxima entrega é a candidata conjunta da IA 1, seguida pela homologação e pela publicação. [Divisão e responsáveis](../Aqui/IA1-INTEGRACAO-GEN1-4.md#integração-em-três-partes-iguais) · [Hashes e resultados](../Aqui/provas-ia2-gen1-4/integracao-ia1/conferencia.json)
+
 ## 03/12/2026 — IA 5 · Pokédex, Phione e Frontier nas duas Gen 1–4
 
 Pedido do autor: “Agora continue seu trabalho.” A IA 5 reconstituiu a base do PR #141 e validou as seis pistas do #137, a creche e a viagem nas mesmas duas ROMs. A Rota 1 foi jogada em cópias dos saves inicial e pós-Ligas da IA 6. As batalhas exibiram as duas famílias em cada fase. Os saves registram protagonistas diferentes. O relatório identifica essa diferença e as condições dos testes. Patches e provas em mods/hoenn/frontier-dex-habitats/, entrega em Aqui/IA5-POKEDEX-E-FRONTIER.md. A composição final e o deploy cabem à IA 1.
