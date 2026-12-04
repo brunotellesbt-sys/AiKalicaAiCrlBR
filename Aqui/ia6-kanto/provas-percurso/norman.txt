@@ -1,0 +1,20 @@
+field ('PetalburgCity', (15, 9), '0x81a78b1') Norman 0 space 0 sky 0 rescue 0 events 0x0 obs {(16, 18): 1, (20, 10): 4, (19, 2): 6}
+field ('PetalburgCity_Gym', (4, 111), '0x81a78b1') Norman 0 space 0 sky 0 rescue 0 events 0x0 obs {(4, 107): 1}
+field ('PetalburgCity_Gym', (4, 111), '0x81a78b1') Norman 0 space 0 sky 0 rescue 0 events 0x0 obs {(4, 107): 1}
+field ('PetalburgCity_Gym', (4, 109), '0x81a78b1') Norman 0 space 0 sky 0 rescue 0 events 0x0 obs {(4, 107): 1}
+field ('PetalburgCity_Gym', (4, 108), '0x81a78b1') Norman 0 space 0 sky 0 rescue 0 events 0x0 obs {(4, 107): 1}
+field ('PetalburgCity', (15, 9), '0x81a78b1') Norman 1 space 0 sky 0 rescue 0 events 0x0 obs {(15, 10): 2, (20, 10): 4, (19, 2): 6, (12, 15): 8}
+
+luta [('Zigzagoon', 7, 22, 22), ('Ralts', 5, 18, 18)]
+turno [('Zigzagoon', 7, 22, 22), ('Ralts', 5, 18, 18)]
+turno [('Zigzagoon', 7, 22, 22), ('Ralts', 5, 11, 18)]
+turno [('Zigzagoon', 7, 22, 22), ('Ralts', 5, 5, 18)]
+fim luta 0x81a78b1 [('Zigzagoon', 7, 22, 22), ('Ralts', 5, 5, 18)] Route102 (5, 5)
+field ('PetalburgCity_Gym', (4, 108), '0x81a78b1') Norman 6 space 0 sky 0 rescue 0 events 0x0 obs {(4, 107): 1}
+luta [('Wartortle', 25, 72, 72), ('Spinda', 25, 80, 80)]
+turno [('Wartortle', 25, 72, 72), ('Spinda', 25, 80, 80)]
+turno [('Wartortle', 25, 21, 72), ('Spinda', 25, 33, 80)]
+turno [('Wartortle', 26, 24, 75), ('Vigoroth', 30, 88, 88)]
+fim luta 0x81a78b1 [('Wartortle', 26, 0, 75), ('Vigoroth', 30, 88, 88)] CeruleanCity_PokemonCenter_1F_Frlg (7, 4)
+field ('CeruleanCity_PokemonCenter_1F_Frlg', (7, 4), '0x81a78b1') Norman 6 space 0 sky 0 rescue 0 events 0x0 obs {(7, 2): 1, (12, 5): 2, (5, 4): 3, (4, 8): 4, (3, 3): 5, (4, 5): 8}
+field ('CeruleanCity_PokemonCenter_1F_Frlg', (7, 4), '0x81a78b1') Norman 6 space 0 sky 0 rescue 0 events 0x0 obs {(7, 2): 1, (12, 5): 2, (6, 4): 3, (5, 8): 4, (3, 3): 5, (4, 5): 8}

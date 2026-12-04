@@ -1,0 +1,112 @@
+{
+  "Normal": {
+    "blocked": {
+      "source": "Aqui/ia6-kanto/saves/normal-frontier-qualificatoria.sav",
+      "galactic": 0,
+      "quest": 0,
+      "rom_sha256": "f2c1bcdd33c748feaa81e76fd5b2bd22b2083d57c5ab96b12b9fd26efb45212f",
+      "source_save_sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1"
+    },
+    "wild": {
+      "source": "Aqui/ia6-kanto/saves/normal-creation-antes-de-arceus.sav",
+      "galactic": 7,
+      "previous_arceus_capture": false,
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rejected_first_note": true,
+      "saved_after_second_memory": "6ad0ee188e9375392d265813b7cbb471cdca2e1eeafeb6f9c02d225c7cd7fcf9",
+      "saved_after_first_note": "d2192d4d7971fc38ebd52b13b660c5ea59af3fd9b1bfc76b03636e99e2a94178",
+      "ending_save": "7801826d295894c13012e22d25f1606f9cafd6d13cafd8cb239b0a0919dcd37d",
+      "original_encounter_visible": true,
+      "rom_sha256": "f2c1bcdd33c748feaa81e76fd5b2bd22b2083d57c5ab96b12b9fd26efb45212f",
+      "source_save_sha256": "e581034d0bfc89c25336e28b0773289134bd2c114f19be3d694ad9da949e6929"
+    },
+    "caught": {
+      "source": "Aqui/ia6-kanto/saves/normal-creation-arceus.sav",
+      "galactic": 7,
+      "previous_arceus_capture": true,
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rejected_first_note": true,
+      "saved_after_second_memory": "0235bc7ea63f7a9624dab15a78c75cf7b4c357b9fdca5bb28730330662f99285",
+      "saved_after_first_note": "2743586bbffda4b29e227c05bf32cfd2c07ac10c52f94431dbb76c66d119f030",
+      "ending_save": "7df09ca4d194eba25f41f14d692774923fdca0b3840256d8917474db92d71266",
+      "original_encounter_visible": false,
+      "rom_sha256": "f2c1bcdd33c748feaa81e76fd5b2bd22b2083d57c5ab96b12b9fd26efb45212f",
+      "source_save_sha256": "1edc5d9279a5fda35c0d8449eb31432124bc6ccd2d7ec7be71833dba4e758c0e"
+    }
+  },
+  "Hard": {
+    "blocked": {
+      "source": "Aqui/ia6-kanto/saves/normal-frontier-qualificatoria.sav",
+      "galactic": 0,
+      "quest": 0,
+      "rom_sha256": "e0d3cc83e7799d92598f55008e04b6fb807e9ff6fb14c4d8cf29a03fea8a797d",
+      "source_save_sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1"
+    },
+    "wild": {
+      "source": "Aqui/ia6-kanto/saves/normal-creation-antes-de-arceus.sav",
+      "galactic": 7,
+      "previous_arceus_capture": false,
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rejected_first_note": true,
+      "saved_after_second_memory": "c747967bdb9375650590e20dd902189196008353140ba8ba1dc0de5cacb018e0",
+      "saved_after_first_note": "9c8fa0cee3e45a40ae37a552a1e9d228b203a6c5bbc2f050560c05daa2594585",
+      "ending_save": "c2b18fed5447bc5ae1d39c2368b63df79b4b7da0683becb1c45722a03f4bd14e",
+      "original_encounter_visible": true,
+      "rom_sha256": "e0d3cc83e7799d92598f55008e04b6fb807e9ff6fb14c4d8cf29a03fea8a797d",
+      "source_save_sha256": "e581034d0bfc89c25336e28b0773289134bd2c114f19be3d694ad9da949e6929"
+    },
+    "caught": {
+      "source": "Aqui/provas-ia2-gen1-4/creation-cave/hard-creation-completa.sav",
+      "galactic": 7,
+      "previous_arceus_capture": true,
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rejected_first_note": true,
+      "saved_after_second_memory": "456493211cbaf9fccdc9e1f4bfed768763657bcccca004158c03b242e1ac4336",
+      "saved_after_first_note": "9cc8decf7dfd28729fe88fa65fb92b0193ffcb74733ea1d63458ebcf65107a33",
+      "ending_save": "cdbf6455b1c6b6c7369d6d9913e4c8b735fa92de8354f3a71e0d40c228ef8a98",
+      "original_encounter_visible": false,
+      "rom_sha256": "e0d3cc83e7799d92598f55008e04b6fb807e9ff6fb14c4d8cf29a03fea8a797d",
+      "source_save_sha256": "782f2659c52e32405ce5497c8f6e9e6be467017c302caad8192c0ab68f6de9ca"
+    }
+  }
+}
