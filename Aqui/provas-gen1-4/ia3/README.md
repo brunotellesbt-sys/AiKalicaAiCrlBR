@@ -1,6 +1,6 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
-A IA 3 fez a triagem dos 944 mapas marítimos da fila nas ROMs Normal e Hard. A planilha reúne provas em jogo de 185 mapas nas duas edições. Cada rodada identifica a versão utilizada. No mGBA, percorreu a Rota 130, atravessou as duas divisas da Rota 131, embarcou em Surf e desembarcou nos sete portos de Sevii, e visitou os cinco santuários submersos do Atlas. O piloto de velocidade poupou aproximadamente 75% do tempo de relógio em ambas as dificuldades.
+A IA 3 fez a triagem dos 944 mapas marítimos da fila nas ROMs Normal e Hard. A planilha reúne provas em jogo de 192 mapas nas duas edições. Cada rodada identifica a versão utilizada. No mGBA, percorreu a Rota 130, atravessou as duas divisas da Rota 131, embarcou em Surf e desembarcou nos sete portos de Sevii, e visitou os cinco santuários submersos do Atlas. O piloto de velocidade poupou aproximadamente 75% do tempo de relógio em ambas as dificuldades.
 
 ## Como reproduzir as edições
 
@@ -95,3 +95,13 @@ A candidata da IA 3 construída sobre a camada de habitats da Pokédex corrige a
 A comparação com o relógio do jogo a 00 h e 12 h explicou as quatro diferenças de cor. Os cais exteriores de Birth Island e Navel Rock eram tratados como interiores pelo cálculo da luz. A candidata corrigida usa a iluminação do horário já na ida e mantém a cor ao voltar após Continue. Na base com os recifes do PR #140, todas as 68 divisas examinadas por edição passaram na comparação RGB de madrugada. A planilha registra as seis entradas afetadas para reteste na futura integração.
 
 [Comparação de dia e de madrugada nas duas bases Gen 1–4](luz-portos/README.md)
+
+## Recifes e luz sobre a base da IA 1 com Pokédex
+
+Reunimos os ajustes dos PRs #140 e #144 sobre as ROMs Gen 1–4 do PR #143. Nas duas dificuldades, a candidata completou as 34 rotas de madrugada com oito fases idênticas em cada uma das 68 divisas examinadas. A mesma candidata passou nos 68 ensaios de colisão e reabriu os saves de chegada à Frontier do PR #143. São retestes dos mapas da fila já cobertos.
+
+[Comparação com a base, saves da Frontier e capturas das duas edições](recifes-frontier/README.md) · [Patches para a IA 1](../../../mods/hoenn/coastal-frontier/README.md)
+
+## Continue nas sete pousadas antigas de Sevii
+
+Nas edições Gen 1–4 Normal e Hard, a candidata do PR #147 reabriu os saves gravados dentro das sete pousadas no PR #143. Em todos os 14 casos, o jogador saiu para o cais, entrou no terminal atual e retomou o controle após um novo SAVE e Continue no exterior. Na Ilha Quatro, o teste incluiu a conversa de Leaf. Com essas sete pousadas, a planilha reúne provas para 192 dos 944 mapas. [Percursos, capturas e reprodução](pousadas-sevii/README.md)

@@ -2,9 +2,17 @@
 
 O autor pediu a correção da troca de Red por Brendan e o avanço até a dependência de outra IA. Seis cópias recuperam Red do navio à Creation Cave. A candidata sobre o #143 protege as quatro escolhas no perfil do treinador. As provas cobrem o menu do jogo, os sprites, os três rivais e a retomada nas duas edições. IA 1 integra a correção na versão pública. A IA 6 pode retomar a exploração nas baterias recuperadas e conferir o registro do atalho do Centro Espacial. [Saves, diagnóstico e reprodução](../Aqui/ia5-protagonista/README.md)
 
+## 3/12/2026 — IA 3 · Saída das sete pousadas antigas de Sevii
+
+O autor pediu “Continue. Está fazendo direitinho?”. As Gen 1–4 Normal e Hard do PR #147 reabriram os saves preparados e gravados nas sete pousadas no #143. As 14 partidas chegaram ao terminal atual e voltaram a caminhar depois de gravar e reabrir no cais. Na Ilha Quatro, o percurso incluiu a conversa de Leaf. A fila marítima tem 192 de 944 mapas com prova nas duas edições. Os demais mapas continuam na fila. O relatório identifica as quatro ROMs por SHA-256 e inclui os passos para a IA 1 repetir as saídas caso as portas mudem na integração. [Relatório, hashes e provas](../Aqui/provas-gen1-4/ia3/pousadas-sevii/README.md)
+
 ## 3/12/2026 — IA 6 · Relatório da campanha e encerramento da revisão do Atlas
 
 O autor encerrou a revisão do mapa e pediu um PR com relatórios. A Normal tem os dois títulos, 24 insígnias e quatro capturas na Creation Cave. O save da qualificatória identifica Red e o do navio identifica Brendan. A causa dessa troca, a comparação de ritmo com a Hard e os pré-requisitos abreviados por atalhos continuam em aberto. [Relatório e fontes](../Aqui/ia6-kanto/relatorio-2026-12-03.md)
+
+## 3/12/2026 — IA 2 · Fechamento da comparação entre Kanto e Hoenn
+
+Luffy após Misty e Wattson foi comparado em 24 lutas. A equipe de Kanto teve 2/6 vitórias na Normal e 0/6 na Hard, e a de Hoenn, 5/6 e 4/6. A IA 2 manteve as regras de batalha. As candidatas sobre a base Phione + Frontier reúnem os reparos da prisão, do S.S. Tidal e da praça. O percurso completo do balcão ao PWT passou nas duas, assim como SAVE, Continue e o retorno da Copa Gen 1. A IA 1 recebe os dois deltas e os saves para a publicação comum. [Entrega da IA 2](../mods/hoenn/gen1-4-campaign-retest/README.md)
 
 ## 3/12/2026 — IA 2 · Copas Gen 1–4 e retorno à Frontier
 
