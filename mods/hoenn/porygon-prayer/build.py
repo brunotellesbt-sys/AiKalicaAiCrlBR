@@ -35,9 +35,9 @@ def pointer(rom, offset):
     return struct.unpack_from('<I', rom, offset)[0] - ROM_BASE
 
 
-def map_header(rom, location):
+def map_header(rom, location, groups=GROUPS):
     group, index = location
-    return pointer(rom, pointer(rom, GROUPS + group * 4) + index * 4)
+    return pointer(rom, pointer(rom, groups + group * 4) + index * 4)
 
 
 def encode_text(text):
@@ -54,13 +54,13 @@ def encode_text(text):
     return data + b'\xff'
 
 
-def assemble(rom):
+def assemble(rom, groups=GROUPS):
     aliases = {}
     for name, location in [('OriginalCenterEntry', CENTER), ('OriginalCaveEntry', HALL)]:
-        scripts = pointer(rom, map_header(rom, location) + 8)
+        scripts = pointer(rom, map_header(rom, location, groups) + 8)
         assert rom[scripts] == 3
         aliases[name] = ROM_BASE + pointer(rom, scripts + 1)
-    events = pointer(rom, map_header(rom, CENTER) + 4)
+    events = pointer(rom, map_header(rom, CENTER, groups) + 4)
     aliases['OriginalPatient'] = ROM_BASE + pointer(rom, pointer(rom, events + 4) + 24 + 16)
     source = '\n'.join(f'.set {name},{value}' for name, value in aliases.items())
     source += '\n' + (HERE / 'chapter.s').read_text()
@@ -82,8 +82,12 @@ def build(base):
     digest = hashlib.sha256(base).hexdigest()
     if digest not in {r['rom_sha256'] for r in json.loads(PARENT.read_bytes())['editions'].values()}:
         raise ValueError('Use an integrated Gen 1–4 Normal or Hard ROM from phione-frontier')
+    return build_on_layout(base, GROUPS)
+
+
+def build_on_layout(base, groups):
     rom = bytearray(base)
-    data, labels = assemble(rom)
+    data, labels = assemble(rom, groups)
 
     def allocate(raw):
         data.extend(bytes((-len(data)) % 4))
@@ -92,7 +96,7 @@ def build(base):
         return address
 
     for location in (CENTER, HALL):
-        header = map_header(rom, location)
+        header = map_header(rom, location, groups)
         ev = pointer(rom, header + 4)
         events = bytearray(rom[ev:ev + 20])
         count = events[0]

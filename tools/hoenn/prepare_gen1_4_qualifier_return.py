@@ -20,6 +20,15 @@ class ParentBuild:
 
 
 PARENTS = {
+    "coastal-avatar": ParentBuild(
+        {
+            "Normal": "ea0e591174b9f654697a0773bf47e02dfb72d8c5e262cf6465f9ab788b4787d5",
+            "Hard": "b3156c41640662fe36c550869bc5c1b2f30d22a7135249ab063fbf27388f2555",
+        },
+        0x3EF1DF,
+        bytes.fromhex("23 45 13 17 08 21 0d 80 00 00 06 01 2c f5 3e 08 05 14 f2 3e 08"),
+        0x3EF52B,
+    ),
     "coastal-frontier": ParentBuild(
         {
             "Hard": "51638913bf492024b18b83a0c3e6195b857333f5915267da2de67eb27eb2d4cd",

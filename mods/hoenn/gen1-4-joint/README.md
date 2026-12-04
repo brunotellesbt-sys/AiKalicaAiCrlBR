@@ -1,0 +1,33 @@
+# Candidata conjunta Gen 1–4
+
+A montagem da parte 2 produz Normal e Hard para a homologação da IA 5. Cada edição reúne a creche, a Pokédex e a Frontier do #143, o protagonista persistente do #150, os recifes e a iluminação do #147, a prisão Galactic, o S.S. Tidal e a praça do #151 e o capítulo de Porygon e Arceus do #153. A base do repositório é `2290510a`. [Manifesto com os hashes completos](validation.json) · [Plano de integração](../../../Aqui/IA1-INTEGRACAO-GEN1-4.md)
+
+## Gerar as ROMs e os símbolos
+
+Na raiz de um checkout desta revisão, execute com Python 3. A pasta de saída deve ser nova.
+
+```sh
+python3 mods/hoenn/gen1-4-joint/build.py /tmp/journey-gen1-4
+```
+
+A pasta recebe `Pokemon-Journey-Gen1-4-Normal.gba`, `Pokemon-Journey-Gen1-4-Hard.gba` e um arquivo `.elf` com o mesmo nome de cada edição. A ferramenta reconstrói as entradas do #150 a partir dos arquivos versionados, confere cada BPS e verifica os 17 intervalos aprovados do Atlas. Quem já tiver as duas ROMs do #150 pode indicar a pasta com `--parents`.
+
+| Edição | SHA-256 do GBA |
+| --- | --- |
+| Normal | `75ff49f8356ac9ba9d9e7dfc8f22509f72554d9ed30e096db9bba2df88765495` |
+| Hard | `a6a3c7d5ec686e5544cc672a933dd38c198129a606457f091e2fc528c33ac919` |
+
+## Recompilar as contribuições
+
+O ELF nativo original corresponde ao preparador do #150 na revisão `4806b2bf`. Os dez layouts dos recifes avançaram `0x168` em relação à primeira câmera costeira. Os eventos do pós-jogo tiveram seus endereços conferidos pelos símbolos do ELF. A rotina das celas deslocou-se `0x118` em relação ao #143, enquanto a tabela de mapas deslocou-se `0x110`. O capítulo de Porygon resolve os eventos originais a partir da tabela desta compilação, em `0x09516c90`. [Preparador do protagonista](../../../tools/hoenn/prepare_persistent_avatar.py) · [Reparos do pós-jogo](../../../tools/hoenn/prepare_gen1_4_postgame_repairs.py)
+
+```sh
+python3 mods/hoenn/gen1-4-joint/build.py /tmp/journey-recompilada --rebuild
+```
+
+Essa segunda forma requer ARM GCC 14.2.1, GNU binutils ARM 2.44 e as ferramentas GNU de montagem do host. Os dois caminhos produziram GBAs e ELFs idênticos. O modelo comprimido contém os símbolos e metadados do ELF original. A montagem preenche os segmentos com os bytes de cada edição e acrescenta uma seção para a extensão do cartucho. Os símbolos herdados identificam as rotinas e os mapas originais. Os acréscimos após a linkedição ficam em `.journey.final`. A extração independente com GNU objcopy reproduziu cada GBA integralmente.
+
+```sh
+arm-none-eabi-objcopy -O binary /tmp/journey-gen1-4/Pokemon-Journey-Gen1-4-Hard.elf /tmp/journey-elf-hard.gba
+cmp /tmp/journey-elf-hard.gba /tmp/journey-gen1-4/Pokemon-Journey-Gen1-4-Hard.gba
+```
