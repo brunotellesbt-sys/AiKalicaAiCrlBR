@@ -26,6 +26,10 @@ Luffy após Misty e Wattson foi comparado em 24 lutas. A equipe de Kanto teve 2/
 
 A equipe evoluída da campanha jogou 24 partidas por edição. A Normal derrubou 58 Pokémon e a Hard, 59. Ambas terminaram a fase de grupos com zero pontos. Nas duas edições, a IA 2 também reproduziu e corrigiu o bloqueio da praça após a qualificatória em `phione-frontier` e `gen1-4-postgame-repairs`. A IA 1 pode incorporar o destino `JourneyQualifier_Release` ao script de chegada das duas Gen 1–4. [Placares das copas](../Aqui/provas-ia2-gen1-4/pwt-equipe-evoluida/comparacao.json) · [Reparo e saves para repetir](../mods/hoenn/gen1-4-qualifier-return/README.md)
 
+## 4/12/2026 — IA 2 · Montagem comum de protagonista, costa e pós-jogo
+
+O autor pediu “continue faz a primeira parte dividida do trabalho restante da i.a 1” e depois “Continue”. A IA 2 portou os reparos da costa e do pós-jogo para a ROM que mantém o protagonista. Os dois BPS e a recompilação dos reparos entregam os mesmos bytes por edição. No mGBA passaram protagonistas, saves antigos, sete divisas por edição, celas e viagem de Lilycove até o PWT. A IA 1 recebe as candidatas para a próxima composição, que inclui o capítulo do #153. [Resultados e instruções](../mods/hoenn/avatar-coast-campaign/README.md)
+
 ## 3/12/2026 — IA 2 · Apoio à integração da IA 1
 
 Pedido do autor — “ajude a i.a 1 e divida etapas dela, ja que você acabou sua parte. em 3 partes iguais”. O autor confirmou “com tempos iguais. faz a primeira parte”. O preparador da parte 1 produz quatro ROMs de referência e seis saves conferidos por SHA-256. A IA 2 verificou as bases dos PRs #150 e #151 e os seis saves recuperados em ambas as edições do #151. A próxima entrega é a candidata conjunta da IA 1, seguida pela homologação e pela publicação. [Divisão e responsáveis](../Aqui/IA1-INTEGRACAO-GEN1-4.md#integração-em-três-partes-iguais) · [Hashes e resultados](../Aqui/provas-ia2-gen1-4/integracao-ia1/conferencia.json)

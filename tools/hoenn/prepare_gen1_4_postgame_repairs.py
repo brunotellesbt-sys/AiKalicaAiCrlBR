@@ -50,6 +50,12 @@ LAYOUTS = {
         lilycove=0x2D7C57, lilycove_locked=0x2D81A5,
         local_choice=0x3E4D2E, local_script=0x2D828F,
     ),
+    'avatar-coast': Layout(
+        map_groups=0x1516C90, transition=0x3EDCDD, cell_routine=0x1753AD,
+        worker=0x3E532D, slateport=0x2C67B3, slateport_allowed=0x2C67C8,
+        lilycove=0x2D7DDF, lilycove_locked=0x2D832D,
+        local_choice=0x3E4EB6, local_script=0x2D8417,
+    ),
 }
 
 
