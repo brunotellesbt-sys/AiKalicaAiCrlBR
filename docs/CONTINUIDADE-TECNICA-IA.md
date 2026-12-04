@@ -1,3 +1,7 @@
+## 3/12/2026 — IA 3 · Saída das sete pousadas antigas de Sevii
+
+O autor pediu “Continue. Está fazendo direitinho?”. As Gen 1–4 Normal e Hard do PR #147 reabriram os saves preparados e gravados nas sete pousadas no #143. As 14 partidas chegaram ao terminal atual e voltaram a caminhar depois de gravar e reabrir no cais. Na Ilha Quatro, o percurso incluiu a conversa de Leaf. A fila marítima tem 192 de 944 mapas com prova nas duas edições. Os demais mapas continuam na fila. O relatório identifica as quatro ROMs por SHA-256 e inclui os passos para a IA 1 repetir as saídas caso as portas mudem na integração. [Relatório, hashes e provas](../Aqui/provas-gen1-4/ia3/pousadas-sevii/README.md)
+
 ## 3/12/2026 — IA 6 · Relatório da campanha e encerramento da revisão do Atlas
 
 O autor encerrou a revisão do mapa e pediu um PR com relatórios. A Normal tem os dois títulos, 24 insígnias e quatro capturas na Creation Cave. O save da qualificatória identifica Red e o do navio identifica Brendan. A causa dessa troca, a comparação de ritmo com a Hard e os pré-requisitos abreviados por atalhos continuam em aberto. [Relatório e fontes](../Aqui/ia6-kanto/relatorio-2026-12-03.md)
