@@ -11,6 +11,20 @@ WEST = ('JourneyAtlasSea187', 6, 4)
 EAST = ('JourneyAtlasScene028', 15, 18)
 TRIP = [('JourneyAtlasSea187', 4, 20), ('JourneyAtlasSea170', 4, 2),
         ('JourneyAtlasScene028', 18, 2), EAST]
+A_TRIP = [('JourneyAtlasSea101', 12, 12), ('JourneyAtlasSea101', 12, 28),
+          ('JourneyAtlasScene015', 30, 37), ('JourneyAtlasScene015', 20, 31),
+          ('JourneyAtlasScene015', 20, 30)]
+B_TRIP = [('JourneyAtlasSea300', 4, 4), ('JourneyAtlasSea300', 20, 4), ('JourneyAtlasSea300', 20, 20)]
+BARRIERS = [
+    ('A-west', ('JourneyAtlasSea101',14,12), 1,0,16),
+    ('A-south', ('JourneyAtlasScene015',27,34), 0,-1,64),
+    ('A-north-shore', ('JourneyAtlasScene015',21,17), 0,1,128),
+    ('A-east-shore', ('JourneyAtlasScene015',33,25), -1,0,32),
+    ('A-island', ('JourneyAtlasScene015',26,29), 1,0,16),
+    ('B-north', ('JourneyAtlasSea300',4,6), 0,1,128),
+    ('B-east', ('JourneyAtlasSea300',17,20), -1,0,32),
+    ('E-west', WEST, 1,0,16), ('E-east', EAST, -1,0,32),
+]
 ORIGIN = ('JourneyAtlasScene028', 2, 18)
 
 
@@ -44,7 +58,7 @@ def run(source, library, battery, output):
     view = Source(source)
     marker = json.loads((source / '.journey-atlas-approved-routes').read_bytes())
     previous = json.loads((source / '.journey-atlas-surf-layout').read_bytes())
-    names = {g[0] for g in TRIP}
+    names = {g[0] for g in A_TRIP + B_TRIP + TRIP} | {'JourneyAtlasSea107'}
     ns = bootstrap(source, library, output, names)
     bumps = []
     visits = []
@@ -52,9 +66,9 @@ def run(source, library, battery, output):
         for trainer in previous['surf_trainer_redesign']['trainers']:
             if trainer['map'] in names:
                 ns['rawflag'](trainer['flag'], True)
-        for start, dx, key in ((WEST, 1, 16), (EAST, -1, 32)):
+        for label, start, dx, dy, key in BARRIERS:
             place(ns, start, 10, surfing=True)
-            x, y = start[1] + dx, start[2]
+            x, y = start[1] + dx, start[2] + dy
             word = view.word(start[0], x, y)
             assert word & 0xc00
             assert ns['native']('MapGridGetMetatileIdAt', x + 7, y + 7) == word & 1023
@@ -62,13 +76,17 @@ def run(source, library, battery, output):
             ns['step'](90, key)
             ns['step'](30)
             assert state(ns) == start and ns['player_state']()['surfing']
-            ns['picture']('west' if dx == 1 else 'east')
-            bumps.append(dict(start=start, target=(start[0], x, y), word=word, frames=90))
-        place(ns, TRIP[0], 10, surfing=True)
-        for goal in TRIP[1:] + TRIP[-2::-1]:
-            ns['walk'](goal)
-            assert state(ns) == goal and ns['player_state']()['surfing']
-            visits.append(state(ns))
+            ns['picture'](label)
+            bumps.append(dict(lane=label, start=start, target=(start[0], x, y), word=word, frames=90))
+        for departure, *rest in (A_TRIP, B_TRIP, TRIP):
+            place(ns, departure, 10, surfing=True)
+            for goal in rest + [departure, *rest][-2::-1]:
+                ns['walk'](goal)
+                assert state(ns) == goal
+                assert ns['player_state']()['surfing'] == (goal != A_TRIP[-1])
+                if goal == A_TRIP[-1]:
+                    ns['picture']('ilha-A')
+                visits.append(state(ns))
         capture_atlas(ns)
     finally:
         close(ns)

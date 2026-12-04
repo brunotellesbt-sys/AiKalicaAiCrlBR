@@ -6,17 +6,17 @@ from zipfile import ZipFile
 
 from PIL import Image
 
-from verify_atlas_approved_routes import DIRECTORY, E, MAP, PREVIOUS, check_native, sha
+from verify_atlas_approved_routes import DIRECTORY, REMOVED, MAP, PREVIOUS, check_native, sha
 
 
 class ApprovedChart(unittest.TestCase):
-    def test_compared_to_hjk_only_the_original_e_crossbar_is_removed(self):
+    def test_only_the_three_selected_branches_change_against_hjk(self):
         with Image.open(PREVIOUS / 'mapa-HJK.png') as old, Image.open(DIRECTORY / MAP) as current:
             self.assertEqual(old.size, current.size)
             changed = {(x, y) for y in range(112) for x in range(224)
                        if old.getpixel((5*x, 5*y)) != current.getpixel((5*x, 5*y))}
-            self.assertEqual(changed, E)
-            for point in ((160, 63), (160, 64), (160, 65), (164, 63), (162, 62)):
+            self.assertEqual(changed, REMOVED)
+            for point in ((160, 63), (160, 64), (160, 65), (164, 63), (162, 62), (112,59), (187,81), (125,84), (101,60)):
                 self.assertEqual(current.getpixel(tuple(5*v for v in point)), (49, 106, 180))
 
     def test_rehashed_zoom_with_the_old_lane_is_rejected(self):

@@ -263,7 +263,7 @@ def stage_save_migration(layer, source, view, cut, adjacent, island_dry):
     return [[*point, *dest] for point, dest in sorted(targets.items())]
 
 
-def stage_dex(layer, view, graph, metadata, output, *, expect_relocations=True):
+def stage_dex(layer, view, graph, metadata, output):
     path = 'src/data/journey_world_dex_locations.h'
     header = read(layer, path).decode()
     reachable = defaultdict(set)
@@ -329,10 +329,9 @@ def stage_dex(layer, view, graph, metadata, output, *, expect_relocations=True):
     # The initializer is one row per line and each row has a trailing comma.
     new_header = DEX_ROW.sub(replace, header)
     new_header = re.sub(r'^\s*,\s*\n', '', new_header, flags=re.MULTILINE)
-    if (expect_relocations and not moves) or new_header.count('sWorldDexLocations') != 1:
+    if not moves or not new_header.count('sWorldDexLocations') == 1:
         raise ValueError('Expected the one active AREA table and its obsolete route references')
-    if new_header != header:
-        layer.stage(path, new_header)
+    layer.stage(path, new_header)
     if output is not None:
         output.mkdir(parents=True, exist_ok=True)
         for name, report in [('graph-bounded', current), ('family-comparison', comparison)]:
