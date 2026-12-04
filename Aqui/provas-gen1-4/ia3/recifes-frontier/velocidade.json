@@ -1,0 +1,90 @@
+[
+  {
+    "edicao": "Normal",
+    "velocidade": 1,
+    "quadros": 556,
+    "segundos": 9.3102,
+    "inicio": [
+      "JourneyAtlasCoast03",
+      4,
+      7
+    ],
+    "vizinho": [
+      "JourneyAtlasSea461",
+      4,
+      0
+    ],
+    "fim": [
+      "JourneyAtlasCoast03",
+      4,
+      7
+    ],
+    "save_inicial_sha256": "5fd454bd923f6d70a67e0aafc8208c776829bfcc93a2fea15350ac7a741eba54"
+  },
+  {
+    "edicao": "Normal",
+    "velocidade": 4,
+    "quadros": 556,
+    "segundos": 2.3273,
+    "inicio": [
+      "JourneyAtlasCoast03",
+      4,
+      7
+    ],
+    "vizinho": [
+      "JourneyAtlasSea461",
+      4,
+      0
+    ],
+    "fim": [
+      "JourneyAtlasCoast03",
+      4,
+      7
+    ],
+    "save_inicial_sha256": "5fd454bd923f6d70a67e0aafc8208c776829bfcc93a2fea15350ac7a741eba54"
+  },
+  {
+    "edicao": "Hard",
+    "velocidade": 4,
+    "quadros": 556,
+    "segundos": 2.353,
+    "inicio": [
+      "JourneyAtlasCoast03",
+      4,
+      7
+    ],
+    "vizinho": [
+      "JourneyAtlasSea461",
+      4,
+      0
+    ],
+    "fim": [
+      "JourneyAtlasCoast03",
+      4,
+      7
+    ],
+    "save_inicial_sha256": "35a21d422c504b0ef59432a77210b054aa190f71fb459f13db879322d184c200"
+  },
+  {
+    "edicao": "Hard",
+    "velocidade": 1,
+    "quadros": 556,
+    "segundos": 9.309,
+    "inicio": [
+      "JourneyAtlasCoast03",
+      4,
+      7
+    ],
+    "vizinho": [
+      "JourneyAtlasSea461",
+      4,
+      0
+    ],
+    "fim": [
+      "JourneyAtlasCoast03",
+      4,
+      7
+    ],
+    "save_inicial_sha256": "35a21d422c504b0ef59432a77210b054aa190f71fb459f13db879322d184c200"
+  }
+]

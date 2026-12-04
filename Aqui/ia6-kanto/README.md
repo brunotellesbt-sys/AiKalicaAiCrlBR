@@ -1,6 +1,8 @@
 # IA 6 · Diário da Normal em Kanto
 
-**Save atual da Gen 1–4 Normal.** Red está na Creation Cave com as 24 insígnias e os títulos de Kanto e Hoenn. Blastoise continua no nível 76. Dialga ocupa a sexta vaga da equipe. Palkia, Giratina e Arceus estão na primeira caixa do PC. [Baixar o save com os quatro lendários](saves/normal-creation-arceus.sav)
+**Save atual da Gen 1–4 Normal.** O jogador está na Creation Cave com as 24 insígnias e os títulos de Kanto e Hoenn. Blastoise continua no nível 76. Dialga ocupa a sexta vaga da equipe. Palkia, Giratina e Arceus estão na primeira caixa do PC. [Baixar o save com os quatro lendários](saves/normal-creation-arceus.sav)
+
+A IA 5 identificou Red no save da qualificatória e Brendan no save seguinte, após os 19 recrutas do navio. A mudança ocorreu entre 22 e 23 insígnias. A causa segue em aberto. [Relatório da IA 6](relatorio-2026-12-03.md) · [Conferência dos saves pela IA 5](../IA5-POKEDEX-E-FRONTIER.md)
 
 ## Creation Cave após as duas Ligas
 
@@ -11,7 +13,7 @@ Abri o save de Pallet na edição integrada da Normal publicada na branch princi
 | [Antes de Arceus](saves/normal-creation-antes-de-arceus.sav) | Red no salão, depois de capturar Dialga, Palkia e Giratina. Restava uma Master Ball. Retomei desta bateria para entrar na câmara de Arceus. |
 | [Depois de Arceus](saves/normal-creation-arceus.sav) | Red no salão com as quatro capturas e zero Master Balls. O PC guardou Palkia, Giratina e Arceus nas posições 1, 2 e 3 da caixa 1. |
 
-Após reabrir o último save, voltei à posição de Arceus. Red pôde ocupar o espaço do lendário, e apertar A ali deixou o jogador livre para caminhar. Esse save permite testar a condição de captura anterior prevista no roteiro de Porygon. [Resultados das retomadas e hashes](marco-creation-cave.json) · [Roteiro de Porygon e Arceus](../roteiros-gen1-4/arceus.md)
+Após reabrir o último save, voltei à posição de Arceus. O jogador pôde ocupar o espaço do lendário, e apertar A ali deixou o jogador livre para caminhar. Esse save permite testar a condição de captura anterior prevista no roteiro de Porygon. [Resultados das retomadas e hashes](marco-creation-cave.json) · [Roteiro de Porygon e Arceus](../roteiros-gen1-4/arceus.md)
 
 ## De Erika aos dois títulos
 
@@ -21,7 +23,7 @@ Em Sootopolis, aceitei a missão do capitão, encontrei Luffy, Manaphy e os náu
 
 Eren lutou ao lado de Red contra Mars e Charon. Luffy entrou contra Saturn e Jupiter. Depois, Blastoise venceu Cyrus e Giratina. A etapa final da Galactic ficou em 7 e a bolsa passou a conter um **Adamant Crystal**, um **Lustrous Globe** e um **Griseous Core**. O save anterior ao confronto conserva os 19 recrutas derrotados e zero unidades dos três itens. [Save após Giratina](saves/normal-galactic-concluida.sav)
 
-Norman entregou a 24ª insígnia. Em Kanto, Red venceu Lorelei, Bruno, Agatha, Lance e Blue. Retomei a bateria de campeão de Kanto e venci Sidney, Phoebe, Glacia, Drake e Wallace em Hoenn. O segundo Hall da Fama gravou os dois títulos na mesma bateria. [Save de campeão de Kanto](saves/normal-kanto-hof.sav) · [Save com os dois títulos](saves/normal-campeao-kanto-e-hoenn.sav)
+Norman entregou a 24ª insígnia. Em Kanto, a equipe venceu Lorelei, Bruno, Agatha, Lance e Blue. Retomei a bateria de campeão de Kanto e venci Sidney, Phoebe, Glacia, Drake e Wallace em Hoenn. O segundo Hall da Fama gravou os dois títulos na mesma bateria. [Save de campeão de Kanto](saves/normal-kanto-hof.sav) · [Save com os dois títulos](saves/normal-campeao-kanto-e-hoenn.sav)
 
 **Atalhos usados.** Mantive o texto em FAST e o mGBA em avanço rápido. Usei teletransporte e cura entre destinos. Acionei diretamente alguns eventos da ROM, inclusive o desafio de Norman. Acrescentei Dragonite e Lapras pelo comando de presente do jogo. Em batalhas, aumentei atributos e recuperei HP dos aliados e, em parte do percurso, reduzi os adversários a 1 HP. Para liberar o resgate, preparei no save a saída de Kyogre, o avanço do Centro Espacial e os estados de Sootopolis e Sky Pillar após Rayquaza. As insígnias, vitórias da Galactic, recompensas e títulos vieram das batalhas e cenas da ROM. O percurso com esses atalhos deixa em aberto a validação da campanha inteira pelos acessos normais.
 

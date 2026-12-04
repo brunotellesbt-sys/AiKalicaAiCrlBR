@@ -95,3 +95,9 @@ A candidata da IA 3 construída sobre a camada de habitats da Pokédex corrige a
 A comparação com o relógio do jogo a 00 h e 12 h explicou as quatro diferenças de cor. Os cais exteriores de Birth Island e Navel Rock eram tratados como interiores pelo cálculo da luz. A candidata corrigida usa a iluminação do horário já na ida e mantém a cor ao voltar após Continue. Na base com os recifes do PR #140, todas as 68 divisas examinadas por edição passaram na comparação RGB de madrugada. A planilha registra as seis entradas afetadas para reteste na futura integração.
 
 [Comparação de dia e de madrugada nas duas bases Gen 1–4](luz-portos/README.md)
+
+## Recifes e luz sobre a base da IA 1 com Pokédex
+
+Reunimos os ajustes dos PRs #140 e #144 sobre as ROMs Gen 1–4 do PR #143. Nas duas dificuldades, a candidata completou as 34 rotas de madrugada com oito fases idênticas em cada uma das 68 divisas examinadas. A mesma candidata passou nos 68 ensaios de colisão e reabriu os saves de chegada à Frontier do PR #143. São retestes dos mapas da fila já cobertos.
+
+[Comparação com a base, saves da Frontier e capturas das duas edições](recifes-frontier/README.md) · [Patches para a IA 1](../../../mods/hoenn/coastal-frontier/README.md)
