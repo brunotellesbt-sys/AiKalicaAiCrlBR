@@ -1,3 +1,7 @@
+## 4/12/2026 — IA 2 validou o pós-jogo sobre os recifes e a Pokédex
+
+Após “Continue”, portei os três reparos do pós-jogo do #148 para as ROMs costeiras do #147, com a Pokédex do #143. Na Normal e na Hard, validei as três celas, o encontro com Scott na primeira viagem do S.S. Tidal, o Continue em Slateport e o caminho do cais até o PWT. As quatro capturas da Creation Cave foram repetidas em cada edição e confirmadas no PC após Continue. As correções costeiras conservaram todos os 46.931 bytes do #147. A integração das candidatas no player continua com a IA 1. [Relatório](../mods/hoenn/gen1-4-campaign-retest/coastal-frontier/README.md)
+
 ## 3/12/2026 — IA 3 · Saída das sete pousadas antigas de Sevii
 
 O autor pediu “Continue. Está fazendo direitinho?”. As Gen 1–4 Normal e Hard do PR #147 reabriram os saves preparados e gravados nas sete pousadas no #143. As 14 partidas chegaram ao terminal atual e voltaram a caminhar depois de gravar e reabrir no cais. Na Ilha Quatro, o percurso incluiu a conversa de Leaf. A fila marítima tem 192 de 944 mapas com prova nas duas edições. Os demais mapas continuam na fila. O relatório identifica as quatro ROMs por SHA-256 e inclui os passos para a IA 1 repetir as saídas caso as portas mudem na integração. [Relatório, hashes e provas](../Aqui/provas-gen1-4/ia3/pousadas-sevii/README.md)
