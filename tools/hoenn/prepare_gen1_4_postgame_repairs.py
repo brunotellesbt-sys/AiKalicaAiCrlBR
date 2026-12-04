@@ -32,6 +32,12 @@ class Layout:
 
 
 LAYOUTS = {
+    'coastal-frontier': Layout(
+        map_groups=0x1516B80, transition=0x3EDBCD, cell_routine=0x175295,
+        worker=0x3E521D, slateport=0x2C66A3, slateport_allowed=0x2C66B8,
+        lilycove=0x2D7CCF, lilycove_locked=0x2D821D,
+        local_choice=0x3E4DA6, local_script=0x2D8307,
+    ),
     'frontier-qualifier-access': Layout(
         map_groups=0x1516858, transition=0x3ED94B, cell_routine=0x1751B5,
         worker=0x3E4F9B, slateport=0x2C6473, slateport_allowed=0x2C6488,
@@ -49,7 +55,7 @@ LAYOUTS = {
 
 def build(source, edition, parent='frontier-qualifier-access'):
     layout = LAYOUTS[parent]
-    if parent == 'phione-frontier':
+    if parent in PARENTS:
         # This routine authenticates the original ROM before updating the plaza event.
         source = fix_qualifier_return(source, edition, PARENTS[parent])
     elif sha256(source) != EXPECTED_SHA256[edition]:
