@@ -1,3 +1,15 @@
+## 4/12/2026 — IA 2 validou o pós-jogo sobre os recifes e a Pokédex
+
+Após “Continue”, portei os três reparos do pós-jogo do #148 para as ROMs costeiras do #147, com a Pokédex do #143. Na Normal e na Hard, validei as três celas, o encontro com Scott na primeira viagem do S.S. Tidal, o Continue em Slateport e o caminho do cais até o PWT. As quatro capturas da Creation Cave foram repetidas em cada edição e confirmadas no PC após Continue. As correções costeiras conservaram todos os 46.931 bytes do #147. A integração das candidatas no player continua com a IA 1. [Relatório](../mods/hoenn/gen1-4-campaign-retest/coastal-frontier/README.md)
+
+## 03/12/2026 — IA 5 · Protagonista e rivais após Continue
+
+O autor pediu a correção da troca de Red por Brendan e o avanço até a dependência de outra IA. Seis cópias recuperam Red do navio à Creation Cave. A candidata sobre o #143 protege as quatro escolhas no perfil do treinador. As provas cobrem o menu do jogo, os sprites, os três rivais e a retomada nas duas edições. IA 1 integra a correção na versão pública. A IA 6 pode retomar a exploração nas baterias recuperadas e conferir o registro do atalho do Centro Espacial. [Saves, diagnóstico e reprodução](../Aqui/ia5-protagonista/README.md)
+
+## 3/12/2026 — IA 3 · Saída das sete pousadas antigas de Sevii
+
+O autor pediu “Continue. Está fazendo direitinho?”. As Gen 1–4 Normal e Hard do PR #147 reabriram os saves preparados e gravados nas sete pousadas no #143. As 14 partidas chegaram ao terminal atual e voltaram a caminhar depois de gravar e reabrir no cais. Na Ilha Quatro, o percurso incluiu a conversa de Leaf. A fila marítima tem 192 de 944 mapas com prova nas duas edições. Os demais mapas continuam na fila. O relatório identifica as quatro ROMs por SHA-256 e inclui os passos para a IA 1 repetir as saídas caso as portas mudem na integração. [Relatório, hashes e provas](../Aqui/provas-gen1-4/ia3/pousadas-sevii/README.md)
+
 ## 3/12/2026 — IA 6 · Relatório da campanha e encerramento da revisão do Atlas
 
 O autor encerrou a revisão do mapa e pediu um PR com relatórios. A Normal tem os dois títulos, 24 insígnias e quatro capturas na Creation Cave. O save da qualificatória identifica Red e o do navio identifica Brendan. A causa dessa troca, a comparação de ritmo com a Hard e os pré-requisitos abreviados por atalhos continuam em aberto. [Relatório e fontes](../Aqui/ia6-kanto/relatorio-2026-12-03.md)
@@ -9,6 +21,10 @@ Luffy após Misty e Wattson foi comparado em 24 lutas. A equipe de Kanto teve 2/
 ## 3/12/2026 — IA 2 · Copas Gen 1–4 e retorno à Frontier
 
 A equipe evoluída da campanha jogou 24 partidas por edição. A Normal derrubou 58 Pokémon e a Hard, 59. Ambas terminaram a fase de grupos com zero pontos. Nas duas edições, a IA 2 também reproduziu e corrigiu o bloqueio da praça após a qualificatória em `phione-frontier` e `gen1-4-postgame-repairs`. A IA 1 pode incorporar o destino `JourneyQualifier_Release` ao script de chegada das duas Gen 1–4. [Placares das copas](../Aqui/provas-ia2-gen1-4/pwt-equipe-evoluida/comparacao.json) · [Reparo e saves para repetir](../mods/hoenn/gen1-4-qualifier-return/README.md)
+
+## 3/12/2026 — IA 2 · Apoio à integração da IA 1
+
+Pedido do autor — “ajude a i.a 1 e divida etapas dela, ja que você acabou sua parte. em 3 partes iguais”. O autor confirmou “com tempos iguais. faz a primeira parte”. O preparador da parte 1 produz quatro ROMs de referência e seis saves conferidos por SHA-256. A IA 2 verificou as bases dos PRs #150 e #151 e os seis saves recuperados em ambas as edições do #151. A próxima entrega é a candidata conjunta da IA 1, seguida pela homologação e pela publicação. [Divisão e responsáveis](../Aqui/IA1-INTEGRACAO-GEN1-4.md#integração-em-três-partes-iguais) · [Hashes e resultados](../Aqui/provas-ia2-gen1-4/integracao-ia1/conferencia.json)
 
 ## 03/12/2026 — IA 5 · Pokédex, Phione e Frontier nas duas Gen 1–4
 

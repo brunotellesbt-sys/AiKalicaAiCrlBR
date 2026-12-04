@@ -1,5 +1,7 @@
 # Registro de erros
 
+A troca de Red por Brendan alterava os rivais a partir do save do navio. O diagnóstico compara os dois slots da bateria, os endereços da preparação do resgate e o comportamento após Continue nas duas Gen 1–4. [Correção e baterias recuperadas](../Aqui/ia5-protagonista/README.md)
+
 A correção candidata da prisão Galactic restaura a paleta e preserva a abertura das três celas após Continue. O mesmo lote restaura o S.S. Tidal nos dois portos Gen 1–4. [Reprodução, saves e colisões](2026-12-02-galactic-celas-e-graficos.txt)
 
 Com 20 insígnias, a Liga de Hoenn exige a vitória na qualificatória da Frontier, mas a primeira viagem indicada pelos portos depende do título da mesma Liga. [Reprodução em Gen 1–4 Normal e Hard](2026-12-02-frontier-qualifier-acesso.txt)

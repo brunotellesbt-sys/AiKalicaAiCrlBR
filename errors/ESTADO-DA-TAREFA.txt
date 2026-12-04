@@ -1,7 +1,21 @@
+4/12/2026 — IA 2 VALIDOU O PÓS-JOGO NA BASE COSTEIRA
+
+Após “Continue”, portei os três reparos do pós-jogo do #148 para as ROMs costeiras do #147, com a Pokédex do #143. Na Normal e na Hard, validei as três celas, o encontro com Scott na primeira viagem do S.S. Tidal, o Continue em Slateport e o caminho do cais até o PWT. As quatro capturas da Creation Cave foram repetidas em cada edição e confirmadas no PC após Continue. As correções costeiras conservaram todos os 46.931 bytes do #147. A integração das candidatas no player continua com a IA 1. Provas em mods/hoenn/gen1-4-campaign-retest/coastal-frontier/README.md.
+
+03/12/2026 — IA 5 · Protagonista Gen 1–4
+Pedido literal: “E isso é algo a ser corrigido?  se sim, corrija. Avance na sua tarefa até chegar a um ponto que dependa de outra”
+Concluídos o reparo das seis baterias e a proteção da escolha e dos três rivais na Normal e na Hard. A reprodução comparou a base do #143 e a candidata no mGBA. A instrução histórica que gravou o três depende do registro de comandos da IA 6. A composição das demais mudanças e o Pages cabem à IA 1. Entrega e hashes em Aqui/ia5-protagonista/README.md e mods/hoenn/persistent-avatar/validation.json.
+
+3/12/2026 · IA 3 · Continue nas pousadas de Sevii
+Pedido do autor — “Continue. Está fazendo direitinho?”. As sete pousadas de compatibilidade passaram nas duas Gen 1–4, com SAVE na base #143, Continue na candidata #147, entrada no terminal e novo SAVE e Continue no cais. A conversa de Leaf na Ilha Quatro termina antes do passo pelo cais. Os saves de partida foram preparados para reproduzir os interiores. A planilha tem provas para 192 de 944 mapas. Prosseguir pela fila marítima e repetir as portas se houver mudança na integração. Hashes e 14 percursos em Aqui/provas-gen1-4/ia3/pousadas-sevii/README.md.
+
 3/12/2026 · IA 6 · Relatório da campanha Gen 1–4
 Pedido do autor: “Esquece, não mexa mais nisso, abra um pr com relatórios. Falta algo da sua parte de I.A?”
 Revisão adicional do Atlas encerrada. A Normal registra 24 insígnias, os dois títulos e quatro capturas na Creation Cave. O diário incorpora a divergência de protagonista documentada pela IA 5 entre os saves de 22 e 23 insígnias. Causa, comparação do ritmo com a Hard e acesso natural a alguns marcos seguem em aberto.
 Relatório, fontes e limites da investigação em Aqui/ia6-kanto/relatorio-2026-12-03.md.
+
+3/12/2026 · IA 2 · Integração da IA 1 em três partes.
+Pedido do autor — “ajude a i.a 1 e divida etapas dela, ja que você acabou sua parte. em 3 partes iguais”. Continuação pedida — “com tempos iguais. faz a primeira parte”. Cada parte tem 36 h reservadas. O preparador da IA 2 gera as quatro ROMs de referência e os seis saves a partir das bases do #141. Primeira parte entregue. Os seis saves de Red do #150 passaram no Continue da Normal e da Hard do #151. Os BPS têm bases distintas. A montagem na fonte comum, os retestes finais e a publicação seguem nas partes 2 e 3. Plano em Aqui/IA1-INTEGRACAO-GEN1-4.md. Endereços e hashes em Aqui/provas-ia2-gen1-4/integracao-ia1/.
 
 3/12/2026 · IA 2 · Comparação de Luffy com os saves de Misty e Wattson concluída em Gen 1–4 Normal e Hard. O gerador prepara as duas candidatas sobre phione-frontier com os três reparos dos PRs #135 e #145. Prisão antes/depois, navio, acesso ao PWT e torneio passaram pelos controles. Os hashes para a integração da IA 1 estão em mods/hoenn/gen1-4-campaign-retest/builds.json. As sete vitórias posteriores ao primeiro Eren na campanha original de Kanto estão confirmadas no save de 22 insígnias. Os saves publicados não registram a insígnia exata dessas vitórias.
 

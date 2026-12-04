@@ -2,6 +2,16 @@
 
 Em 2 de dezembro de 2026, a IA 1 conferiu a base pública no commit `5731edbc0233a040e604ee85a77f1609e9ea2835`. O trabalho de cada frente continua com sua responsável. [Plano das seis IAs](PLANO-SEIS-IAS-GEN1-4.md)
 
+## Integração em três partes iguais
+
+Das 108 horas previstas para as Gen 1–4 Normal e Hard, o plano reserva 36 horas para cada parte.
+
+| Parte | Tempo reservado | Responsável | Trabalho e entrega |
+| --- | ---: | --- | --- |
+| 1 · Preparar as entradas | 36 h | IA 2 · concluída | Reproduzir as duas linhas de patches, localizar as diferenças que afetam a integração e testar os saves recuperados sobre a costa e o pós-jogo. A IA 1 pode reproduzir as quatro ROMs de referência e os seis saves em um único comando. O relatório inclui os hashes, os endereços e os resultados das 12 retomadas. [Preparação das entradas](provas-ia2-gen1-4/integracao-ia1/README.md) |
+| 2 · Montar a candidata comum | 36 h | IA 1 | Partir da fonte que gerou o #143, aplicar o preparador de protagonista do #150, incorporar os recifes e a luz do #147 e portar os reparos de campanha do #151. Registrar as contribuições recebidas da IA 4 e as que seguem abertas. Entregar à homologação a revisão da fonte, o ELF de referência e as duas ROMs identificadas por SHA-256. A proposta de abertura segue em revisão com o autor. |
+| 3 · Homologar e publicar | 36 h | IA 5 sugerida para coordenar os retestes. IA 1 publica. | Preparar desde já os saves dos percursos. Nos dois hashes da parte 2, repetir a escolha de protagonista e rivais, a creche e a Pokédex, as travessias afetadas, a prisão e a viagem até o PWT. Com os resultados registrados por edição, a IA 1 atualiza o player e o manifesto e confere se Play e Download entregam os bytes homologados. |
+
 ## ROMs que o jogador recebe
 
 Em um checkout isolado dessa revisão, a montagem com `tools/hoenn/stage_pages.py` reproduziu a camada `pwt-arena-positions`. A comparação usou os bytes dos dois arquivos GBA baixados do Pages, os arquivos montados localmente e o manifesto servido. Os três valores de SHA-256 coincidiram para cada edição.

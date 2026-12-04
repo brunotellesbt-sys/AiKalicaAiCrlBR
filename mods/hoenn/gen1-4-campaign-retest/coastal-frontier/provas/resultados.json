@@ -1,0 +1,962 @@
+{
+  "hard": {
+    "roms": {
+      "source_sha256": "51638913bf492024b18b83a0c3e6195b857333f5915267da2de67eb27eb2d4cd",
+      "rom_sha256": "0eb7b9b4d3e04bbb16d1fa7ec47c21699e262e9c71e0a5ef4bd7d50cf9dce1d3",
+      "patch_sha256": "c6ec69fba3cf3f96be268ed432f036c6d24bb914967df20eecfb06f943fd5173"
+    },
+    "costa": {
+      "bytes_da_correcao_costeira_conservados": 46931,
+      "bytes_do_pos_jogo": 322,
+      "enderecos_em_comum": 0
+    },
+    "base": {
+      "prisao": {
+        "pos": [
+          15,
+          11,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          3,
+          0,
+          3
+        ]
+      },
+      "antes": {
+        "pos": [
+          22,
+          23,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          3,
+          3,
+          3
+        ]
+      },
+      "atendente": {
+        "pos": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0
+      },
+      "sem-embarque": {
+        "pos": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0
+      }
+    },
+    "candidata": {
+      "prisao": {
+        "pos": [
+          15,
+          11,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          0,
+          0,
+          0
+        ]
+      },
+      "oeste": {
+        "pos": [
+          6,
+          6,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          0,
+          0,
+          0
+        ]
+      },
+      "centro": {
+        "pos": [
+          15,
+          6,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leste": {
+        "pos": [
+          24,
+          6,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          0,
+          0,
+          0
+        ]
+      },
+      "antes": {
+        "pos": [
+          22,
+          23,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          3,
+          3,
+          3
+        ]
+      },
+      "atendente": {
+        "pos": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0
+      },
+      "a-bordo": {
+        "pos": [
+          1,
+          10,
+          25,
+          41
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 5
+      },
+      "scott": {
+        "pos": [
+          1,
+          10,
+          25,
+          41
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 6
+      },
+      "cabine": {
+        "pos": [
+          14,
+          12,
+          25,
+          43
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 8
+      },
+      "slateport": {
+        "pos": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 8
+      }
+    },
+    "retorno": {
+      "continue-slateport": {
+        "pos": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 8
+      },
+      "cabine": {
+        "pos": [
+          14,
+          12,
+          25,
+          43
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 4
+      },
+      "lilycove": {
+        "pos": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 4
+      },
+      "frontier": {
+        "pos": [
+          19,
+          67,
+          26,
+          4
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 8
+      }
+    },
+    "pwt": {
+      "continue": [
+        11,
+        14,
+        84,
+        0
+      ],
+      "scott": true,
+      "passo": [
+        10,
+        14,
+        84,
+        0
+      ]
+    },
+    "qualificatoria": {
+      "17": [
+        16,
+        13,
+        76,
+        59
+      ],
+      "18": [
+        20,
+        71,
+        26,
+        4
+      ]
+    },
+    "controles_sem_acesso": {
+      "tidal-lily-sem-ticket": {
+        "campeao": true,
+        "local": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "dialogo_confere": true
+      },
+      "tidal-lily-pre-liga": {
+        "campeao": false,
+        "local": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "dialogo_confere": true
+      },
+      "tidal-slate-sem-ticket": {
+        "campeao": true,
+        "local": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "dialogo_confere": true
+      },
+      "tidal-slate-pre-liga": {
+        "campeao": false,
+        "local": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "dialogo_confere": true
+      }
+    },
+    "mapas_prisao": {
+      "before": "2d8153fd746627ee0497a2855c23f34d1bb9b7b906d3e69935de26b8e3b6ac54",
+      "after": "9210d62bebb520cedf9a92f0d017baa34f3a611b5e8a334d7f548552d9318e55"
+    },
+    "legado_Creation": {
+      "position": [
+        10,
+        10,
+        83,
+        11
+      ],
+      "badges": [
+        8,
+        8,
+        8
+      ],
+      "chapter_stages": [
+        4,
+        8,
+        7
+      ],
+      "rivals": "0x368d",
+      "galactic_trainers": [
+        1570,
+        1571,
+        1572,
+        1573,
+        1574,
+        1575,
+        1576,
+        1577,
+        1578,
+        1579,
+        1580,
+        1581,
+        1582,
+        1583,
+        1584,
+        1585,
+        1586,
+        1587,
+        1588
+      ],
+      "capture_flags": {
+        "483": "0x1b02",
+        "484": "0x1b18",
+        "487": "0x1afa",
+        "493": "0x1b32"
+      },
+      "boxed_species": {
+        "483": [
+          {
+            "name": "DIALGA",
+            "section": 6,
+            "offset": "0x54"
+          }
+        ],
+        "484": [
+          {
+            "name": "PALKIA",
+            "section": 6,
+            "offset": "0xa4"
+          }
+        ],
+        "487": [
+          {
+            "name": "GIRATINA",
+            "section": 6,
+            "offset": "0xf4"
+          }
+        ],
+        "493": [
+          {
+            "name": "ARCEUS",
+            "section": 6,
+            "offset": "0x144"
+          }
+        ]
+      },
+      "party_size": 6
+    },
+    "novo_Creation": {
+      "position": [
+        10,
+        10,
+        83,
+        11
+      ],
+      "badges": [
+        8,
+        8,
+        8
+      ],
+      "chapter_stages": [
+        4,
+        8,
+        7
+      ],
+      "rivals": "0x368d",
+      "galactic_trainers": [
+        1570,
+        1571,
+        1572,
+        1573,
+        1574,
+        1575,
+        1576,
+        1577,
+        1578,
+        1579,
+        1580,
+        1581,
+        1582,
+        1583,
+        1584,
+        1585,
+        1586,
+        1587,
+        1588
+      ],
+      "capture_flags": {
+        "483": "0x1b02",
+        "484": "0x1b18",
+        "487": "0x1afa",
+        "493": "0x1b32"
+      },
+      "boxed_species": {
+        "483": [
+          {
+            "name": "DIALGA",
+            "section": 6,
+            "offset": "0x54"
+          }
+        ],
+        "484": [
+          {
+            "name": "PALKIA",
+            "section": 6,
+            "offset": "0xa4"
+          }
+        ],
+        "487": [
+          {
+            "name": "GIRATINA",
+            "section": 6,
+            "offset": "0xf4"
+          }
+        ],
+        "493": [
+          {
+            "name": "ARCEUS",
+            "section": 6,
+            "offset": "0x144"
+          }
+        ]
+      },
+      "party_size": 6
+    }
+  },
+  "normal": {
+    "roms": {
+      "source_sha256": "049122615e2edb5a506521abcb41174f548d5952265c6525f2b07686f2bbb550",
+      "rom_sha256": "afbcf95152c5cc38432bef4f3091844f997f56f58b9d938dc9eb0e92331abac1",
+      "patch_sha256": "f741c6eb2952bb14c515d1e394382a3668e466695798a0ddc3ff0031f6de856c"
+    },
+    "costa": {
+      "bytes_da_correcao_costeira_conservados": 46931,
+      "bytes_do_pos_jogo": 322,
+      "enderecos_em_comum": 0
+    },
+    "base": {
+      "prisao": {
+        "pos": [
+          15,
+          11,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          3,
+          0,
+          3
+        ]
+      },
+      "antes": {
+        "pos": [
+          22,
+          23,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          3,
+          3,
+          3
+        ]
+      },
+      "atendente": {
+        "pos": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0
+      },
+      "sem-embarque": {
+        "pos": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0
+      }
+    },
+    "candidata": {
+      "prisao": {
+        "pos": [
+          15,
+          11,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          0,
+          0,
+          0
+        ]
+      },
+      "oeste": {
+        "pos": [
+          6,
+          6,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          0,
+          0,
+          0
+        ]
+      },
+      "centro": {
+        "pos": [
+          15,
+          6,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leste": {
+        "pos": [
+          24,
+          6,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          0,
+          0,
+          0
+        ]
+      },
+      "antes": {
+        "pos": [
+          22,
+          23,
+          83,
+          21
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0,
+        "cells": [
+          3,
+          3,
+          3
+        ]
+      },
+      "atendente": {
+        "pos": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 0
+      },
+      "a-bordo": {
+        "pos": [
+          1,
+          10,
+          25,
+          41
+        ],
+        "scott": false,
+        "scott_state": 0,
+        "tidal": 5
+      },
+      "scott": {
+        "pos": [
+          1,
+          10,
+          25,
+          41
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 6
+      },
+      "cabine": {
+        "pos": [
+          14,
+          12,
+          25,
+          43
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 8
+      },
+      "slateport": {
+        "pos": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 8
+      }
+    },
+    "retorno": {
+      "continue-slateport": {
+        "pos": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 8
+      },
+      "cabine": {
+        "pos": [
+          14,
+          12,
+          25,
+          43
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 4
+      },
+      "lilycove": {
+        "pos": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 4
+      },
+      "frontier": {
+        "pos": [
+          19,
+          67,
+          26,
+          4
+        ],
+        "scott": true,
+        "scott_state": 1,
+        "tidal": 8
+      }
+    },
+    "pwt": {
+      "continue": [
+        11,
+        14,
+        84,
+        0
+      ],
+      "scott": true,
+      "passo": [
+        10,
+        14,
+        84,
+        0
+      ]
+    },
+    "qualificatoria": {
+      "17": [
+        16,
+        13,
+        76,
+        59
+      ],
+      "18": [
+        20,
+        71,
+        26,
+        4
+      ]
+    },
+    "controles_sem_acesso": {
+      "tidal-lily-sem-ticket": {
+        "campeao": true,
+        "local": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "dialogo_confere": true
+      },
+      "tidal-lily-pre-liga": {
+        "campeao": false,
+        "local": [
+          8,
+          11,
+          13,
+          10
+        ],
+        "dialogo_confere": true
+      },
+      "tidal-slate-sem-ticket": {
+        "campeao": true,
+        "local": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "dialogo_confere": true
+      },
+      "tidal-slate-pre-liga": {
+        "campeao": false,
+        "local": [
+          8,
+          11,
+          9,
+          9
+        ],
+        "dialogo_confere": true
+      }
+    },
+    "mapas_prisao": {
+      "before": "2d8153fd746627ee0497a2855c23f34d1bb9b7b906d3e69935de26b8e3b6ac54",
+      "after": "9210d62bebb520cedf9a92f0d017baa34f3a611b5e8a334d7f548552d9318e55"
+    },
+    "legado_Creation": {
+      "position": [
+        10,
+        10,
+        83,
+        11
+      ],
+      "badges": [
+        8,
+        8,
+        8
+      ],
+      "chapter_stages": [
+        4,
+        8,
+        7
+      ],
+      "rivals": "0x368d",
+      "galactic_trainers": [
+        1570,
+        1571,
+        1572,
+        1573,
+        1574,
+        1575,
+        1576,
+        1577,
+        1578,
+        1579,
+        1580,
+        1581,
+        1582,
+        1583,
+        1584,
+        1585,
+        1586,
+        1587,
+        1588
+      ],
+      "capture_flags": {
+        "483": "0x1b02",
+        "484": "0x1b18",
+        "487": "0x1afa",
+        "493": "0x1b32"
+      },
+      "boxed_species": {
+        "483": [
+          {
+            "name": "DIALGA",
+            "section": 6,
+            "offset": "0x54"
+          }
+        ],
+        "484": [
+          {
+            "name": "PALKIA",
+            "section": 6,
+            "offset": "0xa4"
+          }
+        ],
+        "487": [
+          {
+            "name": "GIRATINA",
+            "section": 6,
+            "offset": "0xf4"
+          }
+        ],
+        "493": [
+          {
+            "name": "ARCEUS",
+            "section": 6,
+            "offset": "0x144"
+          }
+        ]
+      },
+      "party_size": 6
+    },
+    "novo_Creation": {
+      "position": [
+        10,
+        10,
+        83,
+        11
+      ],
+      "badges": [
+        8,
+        8,
+        8
+      ],
+      "chapter_stages": [
+        4,
+        8,
+        7
+      ],
+      "rivals": "0x368d",
+      "galactic_trainers": [
+        1570,
+        1571,
+        1572,
+        1573,
+        1574,
+        1575,
+        1576,
+        1577,
+        1578,
+        1579,
+        1580,
+        1581,
+        1582,
+        1583,
+        1584,
+        1585,
+        1586,
+        1587,
+        1588
+      ],
+      "capture_flags": {
+        "483": "0x1b02",
+        "484": "0x1b18",
+        "487": "0x1afa",
+        "493": "0x1b32"
+      },
+      "boxed_species": {
+        "483": [
+          {
+            "name": "DIALGA",
+            "section": 6,
+            "offset": "0x54"
+          }
+        ],
+        "484": [
+          {
+            "name": "PALKIA",
+            "section": 6,
+            "offset": "0xa4"
+          }
+        ],
+        "487": [
+          {
+            "name": "GIRATINA",
+            "section": 6,
+            "offset": "0xf4"
+          }
+        ],
+        "493": [
+          {
+            "name": "ARCEUS",
+            "section": 6,
+            "offset": "0x144"
+          }
+        ]
+      },
+      "party_size": 6
+    }
+  }
+}

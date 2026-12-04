@@ -20,6 +20,15 @@ class ParentBuild:
 
 
 PARENTS = {
+    "coastal-frontier": ParentBuild(
+        {
+            "Hard": "51638913bf492024b18b83a0c3e6195b857333f5915267da2de67eb27eb2d4cd",
+            "Normal": "049122615e2edb5a506521abcb41174f548d5952265c6525f2b07686f2bbb550",
+        },
+        0x3EF0CF,
+        bytes.fromhex("23 45 13 17 08 21 0d 80 00 00 06 01 1c f4 3e 08 05 04 f1 3e 08"),
+        0x3EF41B,
+    ),
     "gen1-4-postgame-repairs": ParentBuild(
         {
             "Hard": "a4ccf60f3a47faef2b17d1a4b80b72289f4dd3f43e5360d7a01eb8825ef8750b",
