@@ -1,6 +1,6 @@
 # Roteiros em revisão para Gen 1–4 Normal e Hard
 
-Estes roteiros registram as cenas apresentadas ao autor e as condições de entrada e retorno. São propostas para leitura. O plano de seis semanas inclui revisão do texto; a estimativa da implementação está no [plano das seis IAs](../PLANO-SEIS-IAS-GEN1-4.md). Para a campanha já jogável, consultar [história e missões](../../docs/historia-e-missoes.md). Os [roteiros anteriores](../../docs/IDEIAS-HISTORIAS-LENDARIOS.md) conservam seus desfechos específicos por geração.
+Estes roteiros registram as cenas apresentadas ao autor e as condições de entrada e retorno. O capítulo de Porygon foi aprovado e implementado nas duas Gen 1–4. Os demais textos desta lista seguem como propostas para leitura. O plano de seis semanas inclui revisão do texto; a estimativa da implementação está no [plano das seis IAs](../PLANO-SEIS-IAS-GEN1-4.md). Para a campanha já jogável, consultar [história e missões](../../docs/historia-e-missoes.md). Os [roteiros anteriores](../../docs/IDEIAS-HISTORIAS-LENDARIOS.md) conservam seus desfechos específicos por geração.
 
 ## Protagonista e três rivais
 
@@ -18,7 +18,7 @@ As cenas abaixo usam May como exemplo. Para as outras escolhas, aplicar a coluna
 1. [Ho-Oh, Raikou, Entei e Suicune — O sino que tocou quatro vezes](ho-oh-e-os-caes.md)
 2. [Heatran — A corrida pelo teto](heatran.md)
 3. [Uxie, Mesprit e Azelf — A menina que pediu para esquecer](trio-dos-lagos.md)
-4. [Arceus — A primeira oração de Porygon](arceus.md)
+4. [Arceus — A primeira oração de Porygon](arceus.md) · [Jogar o capítulo](../../mods/hoenn/porygon-prayer/README.md)
 5. [Latias, Latios, Deoxys, Mew e Mewtwo — Eventos originais e itens](eventos-originais.md)
 
 ## Abertura proposta

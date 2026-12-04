@@ -16,4 +16,4 @@ O computador antigo funciona por pouco tempo. O jogador recupera de ouvido os tr
 
 Arceus parte antes de amanhecer. Se o jogador voltar ao centro, encontrará os dois tentando dobrar papel. Na Creation Cave, junto à marca onde Arceus pousou, fica a primeira folha que Porygon conseguiu dobrar direito.
 
-**Para a implementação após aprovação.** IA 6 cuida do capítulo, IA 4 confere o acesso à Creation Cave e IA 1 confere o estado do navio e do save. A cena deve reconhecer Arceus já capturado e permitir retomar a missão. O reencontro opcional de captura e as condições do trio da criação respeitam seus registros existentes. [Missão Galactic](../../docs/historia-e-missoes.md)
+**Implementação aprovada pelo autor.** A missão começa no Centro Pokémon de Sootopolis após o capítulo Galactic. A Normal e a Hard têm provas de retomada com Arceus anteriormente capturado e ainda disponível. A IA 4 acompanha o acesso à Creation Cave e a IA 1 recebe a candidata para o player comum. [Como jogar e baixar os patches](../../mods/hoenn/porygon-prayer/README.md) · [Missão Galactic](../../docs/historia-e-missoes.md)

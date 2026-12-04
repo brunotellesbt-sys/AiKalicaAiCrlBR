@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+[Capítulo de Porygon e Arceus nas duas edições](../../mods/hoenn/porygon-prayer/README.md) · [Ritmo dos oito encontros e percurso dos pré-requisitos](ritmo-e-pre-requisitos.md)
+
 **Save atual da Gen 1–4 Normal.** O jogador está na Creation Cave com as 24 insígnias e os títulos de Kanto e Hoenn. Blastoise continua no nível 76. Dialga ocupa a sexta vaga da equipe. Palkia, Giratina e Arceus estão na primeira caixa do PC. [Baixar o save com os quatro lendários](saves/normal-creation-arceus.sav)
 
 A IA 5 identificou Red no save da qualificatória e Brendan no save seguinte, após os 19 recrutas do navio. A mudança ocorreu entre 22 e 23 insígnias. A causa segue em aberto. [Relatório da IA 6](relatorio-2026-12-03.md) · [Conferência dos saves pela IA 5](../IA5-POKEDEX-E-FRONTIER.md)

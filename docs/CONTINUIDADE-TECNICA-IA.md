@@ -1,3 +1,7 @@
+## 4/12/2026 · IA 6 · Capítulo de Porygon e campanha Gen 1–4
+
+O autor confirmou “Sim, implementar o capítulo” e pediu comparar os viajantes e validar os pré-requisitos abreviados. O capítulo passou em seis casos nas candidatas Normal e Hard, com três SAVE e Continue em cada percurso completo. As duas ROMs foram reconstruídas a partir das edições do repositório. Os oito marcos foram comparados com a Hard da IA 2. A Normal passou pela porta de Norman, pela recuperação das peças Devon e pelo Centro Espacial, com a vitória de Steven e a etapa 3 preservada. A sequência da crise de Kyogre até o capitão continua em validação. A integração ao player cabe à IA 1. Patches, hashes e seis provas em mods/hoenn/porygon-prayer/. Relatório e baterias em Aqui/ia6-kanto/ritmo-e-pre-requisitos.md.
+
 ## 3/12/2026 — IA 3 · Saída das sete pousadas antigas de Sevii
 
 O autor pediu “Continue. Está fazendo direitinho?”. As Gen 1–4 Normal e Hard do PR #147 reabriram os saves preparados e gravados nas sete pousadas no #143. As 14 partidas chegaram ao terminal atual e voltaram a caminhar depois de gravar e reabrir no cais. Na Ilha Quatro, o percurso incluiu a conversa de Leaf. A fila marítima tem 192 de 944 mapas com prova nas duas edições. Os demais mapas continuam na fila. O relatório identifica as quatro ROMs por SHA-256 e inclui os passos para a IA 1 repetir as saídas caso as portas mudem na integração. [Relatório, hashes e provas](../Aqui/provas-gen1-4/ia3/pousadas-sevii/README.md)

@@ -1,0 +1,11 @@
+start ('CeruleanCity_Gym_Frlg', (8, 7), '0x81a78b1') ['Wartortle'] 1
+Dewford ('DewfordTown', (14, 1), '0x81a78b1')
+battle ('Route106', (74, 19), '0x80853fd') [('Wartortle', 25, 72, 72), ('Solrock', 23, 88, 88)]
+end ('CeruleanCity_PokemonCenter_1F_Frlg', (7, 4), '0x81a78b1') [('Wartortle', 26, 0, 75), ('Lotad', 20, 43, 58)] [('Solrock', 23), ('Lotad', 20)] 0x1
+
+start ('CeruleanCity_Gym_Frlg', (8, 7), '0x81a78b1') ['Wartortle'] 1
+Dewford ('DewfordTown', (14, 1), '0x81a78b1')
+battle ('Route106', (74, 19), '0x80853fd') [('Wartortle', 25, 72, 72), ('Solrock', 22, 85, 85)]
+foe ('Solrock', 22) moves [57, 229, 352, 44]
+foe ('Lotad', 24) moves [57, 229, 352, 44]
+end ('CeruleanCity_PokemonCenter_1F_Frlg', (7, 4), '0x81a78b1') [('Wartortle', 26, 0, 75), ('Lotad', 24, 57, 68)] [('Solrock', 22), ('Lotad', 24)] 0x1

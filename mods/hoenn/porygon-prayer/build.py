@@ -11,7 +11,7 @@ import textwrap
 HERE = Path(__file__).resolve().parent
 PARENT = HERE.parent / 'phione-frontier' / 'validation.json'
 ROM_BASE = 0x08000000
-START = 0x1fe8000
+START = 0x1ff0000
 GROUPS = 0x1516a80
 PORYGON = 0x4000 + 137
 ARCEUS = 0x4000 + 493

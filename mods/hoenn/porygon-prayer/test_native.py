@@ -109,20 +109,23 @@ class Run:
         return ids
 
     def save_continue(self, path):
-        # The Gen 1–4 postgame START menu has SAVE at row five. Read the
-        # cursor pixels so the test also works after a different last choice.
+        # The PokéNav adds a row on some batteries. Identify the rendered SAVE
+        # label independently of the cursor and the trainer's name.
         from PIL import Image
-        def cursor():
+        def menu():
             data = ctypes.string_at(self.c.image(), 240*160*4)
-            image = Image.frombytes('RGBA', (240,160), data).convert('RGB')
-            colours = [image.getpixel((177,24+16*i)) for i in range(7)]
-            return colours.index((99,99,99)) if colours.count((99,99,99)) == 1 else None
+            return Image.frombytes('RGBA', (240,160), data).convert('RGB')
+        def cursor(image):
+            return next(i for i in range(8) if image.getpixel((177,24+16*i)) == (99,99,99))
         self.press(8, wait=90)
-        row = cursor()
-        assert row is not None
-        for _ in range(abs(5-row)):
-            self.press(128 if row < 5 else 64, 1, 12)
-        assert cursor() == 5
+        image = menu()
+        label = '801629261450c735795c34ebcd119153888ee8c58c75048a0d92b146e93e1774'
+        target = next(i for i in range(8) if hashlib.sha256(
+            image.crop((184,17+16*i,223,30+16*i)).tobytes()).hexdigest() == label)
+        row = cursor(image)
+        for _ in range(abs(target-row)):
+            self.press(128 if row < target else 64, 1, 12)
+        assert cursor(menu()) == target
         for wait in (120,150,700):
             self.press(1, wait=wait)
         assert self.c.export_save(os.fsencode(path))
