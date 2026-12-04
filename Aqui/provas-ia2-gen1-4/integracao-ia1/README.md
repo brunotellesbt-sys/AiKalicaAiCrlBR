@@ -9,6 +9,17 @@ A IA 2 reproduziu as duas linhas a partir das ROMs Phione + Frontier do #141. Em
 
 O patch do protagonista exige a saída do #143. O patch de pós-jogo exige a saída do #147. O leitor BPS recusou a aplicação do #150 sobre a saída do #151 e do #151 sobre a saída do #150 nas duas edições, por divergência do CRC da entrada. A IA 1 pode usar o preparador do protagonista na fonte do #143, recompilar e usar o ELF resultante para portar a costa e o pós-jogo. O #149 acrescenta as provas das pousadas sobre o #147. [Preparador do protagonista](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4806b2bf7cb90771537ed093b174fe30c8ba99bb/tools/hoenn/prepare_persistent_avatar.py) · [Reprodução da costa](../../../mods/hoenn/coastal-frontier/README.md) · [Reprodução do pós-jogo](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/26bb4d08e075b038c2841265ecd0d0bb96f25c0b/mods/hoenn/gen1-4-campaign-retest/coastal-frontier/README.md) · [Pousadas](../../provas-gen1-4/ia3/pousadas-sevii/README.md)
 
+## Preparar a entrega da parte 1
+
+Na raiz do repositório, use a pasta que contém `Pokemon-Journey-Gen1-4-Normal.gba` e `Pokemon-Journey-Gen1-4-Hard.gba` do #141. O preparador confere o SHA-256 de cada base antes de usá-la. [Identificação das bases Phione + Frontier](../../../mods/hoenn/phione-frontier/README.md)
+
+```sh
+git fetch origin refs/pull/150/head refs/pull/151/head
+python3 Aqui/provas-ia2-gen1-4/integracao-ia1/preparar_entradas.py --base /caminho/roms-do-141 --saida entrega-parte-1
+```
+
+As pastas `protagonista/` e `costa-pos-jogo/` recebem uma Normal e uma Hard cada. A pasta `saves/` recebe os seis marcos recuperados. O preparador usa as revisões exatas indicadas em `conferencia.json` e só entrega a pasta depois de validar os dez arquivos. A IA 1 pode conferir uma cópia após a transferência com `sha256sum -c SHA256SUMS` dentro de `entrega-parte-1/`.
+
 ## Endereços para a montagem
 
 Os valores são offsets em bytes a partir do início do arquivo GBA. Conferi as sequências de instruções de desenho e iluminação, segui os ponteiros de mapa até os layouts e li os destinos dos scripts de prisão e da praça. Normal e Hard deram os mesmos endereços.

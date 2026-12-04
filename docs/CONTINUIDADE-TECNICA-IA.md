@@ -16,7 +16,7 @@ A equipe evoluída da campanha jogou 24 partidas por edição. A Normal derrubou
 
 ## 3/12/2026 — IA 2 · Apoio à integração da IA 1
 
-Pedido do autor — “ajude a i.a 1 e divida etapas dela, ja que você acabou sua parte. em 3 partes iguais”. A IA 2 verificou as bases dos PRs #150 e #151 e os seis saves recuperados em ambas as edições do #151. A próxima entrega é a candidata conjunta da IA 1, seguida pela homologação e pela publicação. [Divisão e responsáveis](../Aqui/IA1-INTEGRACAO-GEN1-4.md#integração-em-três-partes-iguais) · [Hashes e resultados](../Aqui/provas-ia2-gen1-4/integracao-ia1/conferencia.json)
+Pedido do autor — “ajude a i.a 1 e divida etapas dela, ja que você acabou sua parte. em 3 partes iguais”. O autor confirmou “com tempos iguais. faz a primeira parte”. O preparador da parte 1 produz quatro ROMs de referência e seis saves conferidos por SHA-256. A IA 2 verificou as bases dos PRs #150 e #151 e os seis saves recuperados em ambas as edições do #151. A próxima entrega é a candidata conjunta da IA 1, seguida pela homologação e pela publicação. [Divisão e responsáveis](../Aqui/IA1-INTEGRACAO-GEN1-4.md#integração-em-três-partes-iguais) · [Hashes e resultados](../Aqui/provas-ia2-gen1-4/integracao-ia1/conferencia.json)
 
 ## 03/12/2026 — IA 5 · Pokédex, Phione e Frontier nas duas Gen 1–4
 
