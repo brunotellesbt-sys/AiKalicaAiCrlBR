@@ -2,6 +2,8 @@
 
 As seis IAs podem começar juntas. Cada uma recebe a mesma revisão de partida, um ambiente próprio e uma entrega identificável. A integração das mudanças de jogo e a publicação das duas edições têm uma única responsável, a IA 1. A IA 5 responde pela obtenção de Phione, ecologia e Pokédex. A IA 1 mantém o [registro de integração das duas edições](IA1-INTEGRACAO-GEN1-4.md). Os roteiros estão em [revisão pelo autor](roteiros-gen1-4/README.md).
 
+A preparação das entradas, a montagem comum e a homologação das duas edições têm [responsáveis e entregas em três partes iguais](IA1-INTEGRACAO-GEN1-4.md#integração-em-três-partes-iguais).
+
 A IA 5 entregou Phione no PR #130 e as seis pistas da Pokédex no #137. A entrega seguinte aplica essas pistas à base Phione + Frontier do #141 e repete as provas nas duas ROMs, incluindo a Rota 1 no início e no pós-jogo. A IA 1 recebe os patches próprios dessa base para a composição e publicação finais. [Relatório, hashes e provas nas duas edições](IA5-POKEDEX-E-FRONTIER.md)
 
 A base examinada foi `88334274cf5000518f2810e9e354386d29af96ae` (PR #124). Se a equipe iniciar em um commit posterior, a IA 1 registra o novo SHA para todas e confere as diferenças antes de reaproveitar este inventário. Cada IA registra também os hashes das ROMs efetivamente testadas. Gen 1–9 Normal e Hard pertencem a outro projeto. A edição TESTE fica fora desta entrega.
