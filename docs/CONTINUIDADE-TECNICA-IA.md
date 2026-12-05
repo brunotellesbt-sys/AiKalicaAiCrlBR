@@ -6,6 +6,10 @@ As duas Gen 1–4 partem dos GBAs do #154 e incluem o capítulo de Porygon e Arc
 
 O autor confirmou “Sim, implementar o capítulo” e pediu comparar os viajantes e validar os pré-requisitos abreviados. O capítulo passou em seis casos nas candidatas Normal e Hard, com três SAVE e Continue em cada percurso completo. As duas ROMs foram reconstruídas a partir das edições do repositório. Os oito marcos foram comparados com a Hard da IA 2. A Normal passou pela porta de Norman, pela recuperação das peças Devon e pelo Centro Espacial, com a vitória de Steven e a etapa 3 preservada. A sequência da crise de Kyogre até o capitão continua em validação. A integração ao player cabe à IA 1. Patches, hashes e seis provas em mods/hoenn/porygon-prayer/. Relatório e baterias em Aqui/ia6-kanto/ritmo-e-pre-requisitos.md.
 
+## 5/12/2026 · IA 2 verifica a ordem de Porygon e das quatro capturas
+
+Após “Continue”, a IA 2 jogou a Creation Cave antes e depois de Porygon nas candidatas Normal e Hard do #156. O Continue confirmou o epílogo e o quarteto no PC nas quatro partidas. A base pública consultada ainda entrega Phione e Frontier. A publicação das candidatas continua com a IA 1. [Saves, hashes, controles e medição de fast-forward](../Aqui/provas-ia2-gen1-4/creation-porygon/README.md)
+
 ## IA 2 · Capítulo de Porygon e Arceus na composição do #154
 
 Depois de “continue”, a IA 2 concluiu o segundo lote das Gen 1–4. O instalador reproduz as duas candidatas a partir das ROMs do repositório. O mGBA confirmou o bloqueio antes da Galactic, os dois estados da captura de Arceus, a retomada do teclado antigo, a prisão e o PWT. As candidatas abriram no Chromium. A comparação com a homologação da IA 5 no #155 confirmou os mesmos hashes de ROM e BPS. A publicação e a conferência pública cabem à IA 1. [Montagem, hashes e saves](../mods/hoenn/porygon-campaign/README.md)
