@@ -1,6 +1,8 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
-A IA 3 fez a triagem dos 944 mapas marítimos da fila nas ROMs Normal e Hard. A planilha reúne provas em jogo de 192 mapas nas duas edições. Cada rodada identifica a versão utilizada. No mGBA, percorreu a Rota 130, atravessou as duas divisas da Rota 131, embarcou em Surf e desembarcou nos sete portos de Sevii, e visitou os cinco santuários submersos do Atlas. O piloto de velocidade poupou aproximadamente 75% do tempo de relógio em ambas as dificuldades.
+Dos **944 mapas** da fila marítima Gen 1–4, **596 têm percurso ou evento observado nas duas edições**. Os 348 restantes compreendem 273 registros retirados do Atlas, 74 mapas cuja grade inteira está bloqueada inclusive no emulador e um protótipo sem ligação com o mundo. A rodada de fechamento acrescentou provas para 404 mapas e corrigiu recifes, cascos avistados do mar e a viagem regular à Frontier. [Relatório e capturas](fechamento/README.md) · [Resultado dos 944 registros](fechamento/fila.tsv) · [Patches por base e edição](../../../mods/hoenn/atlas-reef-seams/README.md)
+
+As seções a seguir preservam as bases, os métodos e as medições das rodadas anteriores.
 
 ## Como reproduzir as edições
 

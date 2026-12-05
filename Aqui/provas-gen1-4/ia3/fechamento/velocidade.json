@@ -1,0 +1,284 @@
+[
+  {
+    "edicao": "Normal",
+    "rom": "8d6c7d94df6dcb3853127772ec17a6c85e3fec669758a714f9a35d07570741ab",
+    "mediana_1x": 4.7124,
+    "mediana_4x": 1.4782,
+    "economia_percentual": 68.63,
+    "medicoes": [
+      {
+        "velocidade": 1,
+        "segundos": 4.6705,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": false,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 4,
+        "segundos": 1.5791,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": true,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 4,
+        "segundos": 1.4006,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": true,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 1,
+        "segundos": 4.7124,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": false,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 1,
+        "segundos": 4.7829,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": false,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 4,
+        "segundos": 1.4782,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": true,
+        "texto": "FAST"
+      }
+    ]
+  },
+  {
+    "edicao": "Hard",
+    "rom": "3fae1139f5a891d4ddaeba875a09eda6e3a1d90e3406339da65512661b4a2b76",
+    "mediana_1x": 4.7953,
+    "mediana_4x": 1.3974,
+    "economia_percentual": 70.86,
+    "medicoes": [
+      {
+        "velocidade": 4,
+        "segundos": 1.4092,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": true,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 1,
+        "segundos": 4.8202,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": false,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 1,
+        "segundos": 4.6504,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": false,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 4,
+        "segundos": 1.3974,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": true,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 4,
+        "segundos": 1.3965,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": true,
+        "texto": "FAST"
+      },
+      {
+        "velocidade": 1,
+        "segundos": 4.7953,
+        "quadros": 240,
+        "inicio": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "vizinho": [
+          "JourneyAtlasSea346",
+          0,
+          1
+        ],
+        "retorno": [
+          "JourneyAtlasSea340",
+          31,
+          9
+        ],
+        "fast_forward": false,
+        "texto": "FAST"
+      }
+    ]
+  }
+]
