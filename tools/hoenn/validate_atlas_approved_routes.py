@@ -53,6 +53,64 @@ def capture_atlas(ns):
     ns['picture']('atlas-2x')
 
 
+def record_connections(ns):
+    """Read the same physical tiles from the neighbor apron and its own camera."""
+    choose = ns['next_key']
+    firmware = ns['lib']
+    grid = ns['s']['gBackupMapLayout']
+    pending = None
+    crossings = []
+
+    def window(x, y, offsets):
+        width, height, pointer = (firmware.read32(grid + k) for k in (0, 4, 8))
+        assert pointer and width > 0 and height > 0
+        words = []
+        for dx, dy in offsets:
+            col, row = x + dx + 7, y + dy + 7
+            assert 0 <= col < width and 0 <= row < height
+            words.append(firmware.read16(pointer + 2 * (row * width + col)))
+        return words
+
+    def next_key(goal):
+        nonlocal pending
+        key = choose(goal)
+        if key not in (16, 32, 64, 128):
+            return key
+        name, x, y = state(ns)
+        width, height, _ = ns['blocks'][name]
+        dx, dy = {16: (1, 0), 32: (-1, 0), 64: (0, -1), 128: (0, 1)}[key]
+        if 0 <= x + dx < width and 0 <= y + dy < height:
+            return key
+        entry = ns['connection_step'](name, x, y, key)
+        if entry is None:
+            return key
+        target, tx, ty = entry
+        tw, th, _ = ns['blocks'][target]
+        offsets = [(i,j) for j in range(-2,3) for i in range(-2,3)
+                   if 0 <= tx+i < tw and 0 <= ty+j < th]
+        stem = f'divisa-{len(crossings) + 1}'
+        pending = dict(source=[name,x,y], entry=list(entry), offsets=offsets,
+                       before=window(x+dx, y+dy, offsets), frame=stem)
+        ns['picture'](stem+'-antes')
+        return key
+
+    def observe(before, after):
+        nonlocal pending
+        if before[0] == after[0]:
+            return
+        assert pending is not None and list(before) == pending['source']
+        target, x, y = pending['entry']
+        assert after[0] == target
+        pending['after'] = window(x, y, pending['offsets'])
+        assert pending['before'] == pending['after'], pending
+        ns['picture'](pending['frame']+'-depois')
+        crossings.append(pending)
+        pending = None
+
+    ns['next_key'], ns['walk_observer'] = next_key, observe
+    return crossings
+
+
 def run(source, library, battery, output):
     output.mkdir(exist_ok=True, parents=True)
     view = Source(source)
@@ -78,6 +136,7 @@ def run(source, library, battery, output):
             assert state(ns) == start and ns['player_state']()['surfing']
             ns['picture'](label)
             bumps.append(dict(lane=label, start=start, target=(start[0], x, y), word=word, frames=90))
+        crossings = record_connections(ns)
         for departure, *rest in (A_TRIP, B_TRIP, TRIP):
             place(ns, departure, 10, surfing=True)
             for goal in rest + [departure, *rest][-2::-1]:
@@ -107,7 +166,7 @@ def run(source, library, battery, output):
                            battery_sha256=sha(saved), continues=boots)
     report = dict(rom_sha256=sha(source/'pokeemerald.gba'), elf_sha256=sha(source/'pokeemerald.elf'),
                   marker_sha256=sha(source/'.journey-atlas-approved-routes'), saves=saves,
-                  reef=bumps, trips=visits, captures={p.name: sha(p) for p in sorted(output.glob('*.png'))})
+                  reef=bumps, trips=visits, crossings=crossings, captures={p.name: sha(p) for p in sorted(output.glob('*.png'))})
     (output/'navigation.json').write_text(json.dumps(report, indent=2) + '\n')
     return report
 

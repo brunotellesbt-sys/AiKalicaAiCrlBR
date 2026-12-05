@@ -48,7 +48,7 @@ def check_boot(report, rom_hash, battery_hash, location, version):
     assert last['geometry_version'] == version and last['player_surfing'] and last['player_elevation'] == 1
 
 
-def check_native(bundle, row, build, battery_hashes):
+def check_native(bundle, row, build, battery_hashes, blocks=None):
     with ZipFile(BytesIO(bundle)) as z:
         report = json.loads(z.read('navigation.json'))
         assert report['rom_sha256'] == row['rom_sha256'] and report['elf_sha256'] == build['elf_sha256']
@@ -60,6 +60,33 @@ def check_native(bundle, row, build, battery_hashes):
             assert record == dict(lane=label, start=list(point), target=[point[0], point[1]+dx, point[2]+dy],
                                   word=0x1643, frames=90)
         captures = {b[0]+'.png' for b in BARRIERS} | {'ilha-A.png', 'atlas-1x.png', 'atlas-2x.png'}
+        # The island detour crosses the six-tile-wide Sea107 between the two waypoints.
+        a_seams = [(('JourneyAtlasSea101',31,28), ('JourneyAtlasSea107',0,20)),
+                   (('JourneyAtlasSea107',5,20), ('JourneyAtlasScene015',0,37))]
+        e_seams = [(('JourneyAtlasSea187',4,0), ('JourneyAtlasSea170',4,13)),
+                   (('JourneyAtlasSea170',17,2), ('JourneyAtlasScene028',0,2))]
+        expected_edges = []
+        for outward in (a_seams, e_seams):
+            expected_edges.extend(outward)
+            expected_edges.extend((dest, src) for src, dest in reversed(outward))
+        edges = []
+        widths = {v[0]: v[3] for v in LAYOUTS.values()}
+        widths['JourneyAtlasSea170'] = 18
+        sizes = {name: build['blocks'][name]['size'] for name in widths}
+        for i, crossing in enumerate(report['crossings'], 1):
+            target, x, y = crossing['entry']
+            width = widths[target]
+            offsets = [[dx,dy] for dy in range(-2,3) for dx in range(-2,3)
+                       if 0 <= x+dx < width and 0 <= y+dy < sizes[target]//(2*width)]
+            assert crossing['frame'] == f'divisa-{i}' and crossing['offsets'] == offsets
+            assert len(offsets) >= 9 and crossing['before'] == crossing['after']
+            if blocks is not None:
+                expected = [struct.unpack_from('<H', blocks[target], 2*((y+dy)*width+x+dx))[0]
+                            for dx,dy in offsets]
+                assert crossing['before'] == expected
+            edges.append((tuple(crossing['source']), tuple(crossing['entry'])))
+            captures.update((f'divisa-{i}-antes.png', f'divisa-{i}-depois.png'))
+        assert edges == expected_edges
         assert set(report['captures']) == captures
         for name, digest in report['captures'].items():
             frame = Image.open(BytesIO(checked(z.read(name), digest))).convert('RGB')
@@ -189,7 +216,7 @@ def stage(games, profiles):
         canonical[t] = 0
         checked(canonical, build['compiled_rom_sha256'])
         expected = set(previous) | {v[0] for v in LAYOUTS.values()} | {
-            'sWorldDexLocations','sAtlasBackground','sJourneyPrunedRouteMoves'}
+            'sWorldDexLocations','sAtlasBackground','sJourneyPrunedRouteMoves','JourneyAtlasSea170'}
         assert set(build['blocks']) == expected
         blocks = {}
         for key, ref in build['blocks'].items():
@@ -201,7 +228,11 @@ def stage(games, profiles):
         check_chart(blocks, base, previous)
         check_terrain(blocks, base)
         bundle = checked((DIRECTORY / (stem+'.zip')).read_bytes(),row['native_zip_sha256'])
-        check_native(bundle, row, build, info['old_battery_sha256'])
+        check_native(bundle, row, build, info['old_battery_sha256'], blocks)
+        if name == 'Pokemon-Journey-Gen1-4-Normal.gba':
+            with ZipFile(BytesIO(bundle)) as z:
+                for image in ('atlas-1x.png','atlas-2x.png','ilha-A.png'):
+                    assert (DIRECTORY / image).read_bytes() == z.read(image)
     for name in profiles:
         (games / name).write_bytes((DOWNLOADS / name).read_bytes())
     return {name: {**profile, 'rom_sha256': info['editions'][name]['rom_sha256']}
