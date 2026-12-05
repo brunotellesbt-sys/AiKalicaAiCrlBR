@@ -63,3 +63,7 @@ O #162 também menciona Gen 1–9 e TESTE. A entrega destas seis IAs cobre **Gen
 As propostas de auditoria das câmaras, do trecho ao norte de Lavender Port e da entrega inicial da Good Rod estão no [esboço de capturas e itens](ESBOCO-CAPTURAS-GEN1-4.md).
 
 O complemento também registra prioridades de implementação. A IA 4 fecha o design dos ginásios e das cavernas. A IA 5 implementa os itens e a loja de treino de EVs e IVs, com validação nas duas edições.
+
+### Estimativa com o escopo ampliado
+
+O balanço do #163 registrou 19 resultados comprovados de 24. Ao acrescentar as cinco entregas do esboço, o acompanhamento passa a **19 de 29 entregas comprovadas (65,5%)**, com **10 pendentes (34,5%)**. Para comunicação geral, a estimativa é **cerca de 66% concluído e 34% pendente**. Os cinco resultados em aberto do balanço original já incluem o fechamento visual dos ginásios extras e a revisão das lacunas existentes. A contagem dá o mesmo peso a cada entrega e serve para acompanhar o escopo, sem estimar horas. [Balanço original](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/163) · [Cinco entregas e critérios](ESBOCO-CAPTURAS-GEN1-4.md#cinco-entregas-adicionais)
