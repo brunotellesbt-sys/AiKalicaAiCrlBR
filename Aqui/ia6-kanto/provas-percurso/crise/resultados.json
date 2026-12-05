@@ -1,0 +1,484 @@
+{
+  "emulador": "mGBA 0.10.5",
+  "edicao": "Gen 1–4 Normal",
+  "rom_sha256": "766ba3fb327bdee60172b973dbd7a36ec383470098923e206a088eddd2fa7a76",
+  "referencia": "phione-frontier",
+  "saves_de_partida": {
+    "normal-frontier-qualificatoria.sav": {
+      "sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1",
+      "mapa": "BattleFrontier_OutsideWest",
+      "posicao": [
+        26,
+        67
+      ],
+      "insignias": {
+        "Hoenn": 6,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "giovanni_silph": false,
+      "shelly_instituto": false,
+      "groudon": false,
+      "roubo_no_porto": false,
+      "matt": false,
+      "matt_oculto": true,
+      "submarino": false,
+      "centro_espacial": 0,
+      "kyogre": false,
+      "crise_climatica": false,
+      "sootopolis": 0,
+      "sky_pillar": 0,
+      "resgate": 0,
+      "norman": false
+    },
+    "normal-navio-19-recrutas.sav": {
+      "sha256": "e92baaa195eb94865ead3fb043535e958a15f3615727037c1f71f297ba1af19d",
+      "mapa": "JourneyGalacticHall",
+      "posicao": [
+        15,
+        34
+      ],
+      "insignias": {
+        "Hoenn": 7,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "giovanni_silph": false,
+      "shelly_instituto": true,
+      "groudon": true,
+      "roubo_no_porto": false,
+      "matt": true,
+      "matt_oculto": true,
+      "submarino": true,
+      "centro_espacial": 0,
+      "kyogre": true,
+      "crise_climatica": false,
+      "sootopolis": 6,
+      "sky_pillar": 2,
+      "resgate": 4,
+      "norman": false
+    }
+  },
+  "retomadas": {
+    "esconderijo-sem-matt.sav": {
+      "sha256": "f90eda4e739296f94e8a970ea9ee7ab3412a2e3986bbefcee0e3bd6abfb4e4a6",
+      "mapa": "AquaHideout_B2F",
+      "posicao": [
+        24,
+        19
+      ],
+      "insignias": {
+        "Hoenn": 6,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "giovanni_silph": false,
+      "shelly_instituto": true,
+      "groudon": true,
+      "roubo_no_porto": true,
+      "matt": false,
+      "matt_oculto": true,
+      "submarino": false,
+      "centro_espacial": 0,
+      "kyogre": false,
+      "crise_climatica": false,
+      "sootopolis": 0,
+      "sky_pillar": 0,
+      "resgate": 0,
+      "norman": false
+    },
+    "depois-de-steven.sav": {
+      "sha256": "3a17c89f056a8a3d8c93151b7c9dc3ccb1304a3649affb7dae66d4d5abd9fefe",
+      "mapa": "MossdeepCity_SpaceCenter_2F",
+      "posicao": [
+        2,
+        8
+      ],
+      "insignias": {
+        "Hoenn": 7,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "giovanni_silph": true,
+      "shelly_instituto": true,
+      "groudon": true,
+      "roubo_no_porto": false,
+      "matt": true,
+      "matt_oculto": true,
+      "submarino": true,
+      "centro_espacial": 3,
+      "kyogre": true,
+      "crise_climatica": false,
+      "sootopolis": 6,
+      "sky_pillar": 2,
+      "resgate": 4,
+      "norman": false
+    },
+    "antes-de-archie.sav": {
+      "sha256": "de12755d543615b09f68bcbc82165477d58ad1956933569d66b02739823d20ff",
+      "mapa": "MossdeepCity_SpaceCenter_2F",
+      "posicao": [
+        2,
+        8
+      ],
+      "insignias": {
+        "Hoenn": 7,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "giovanni_silph": true,
+      "shelly_instituto": true,
+      "groudon": true,
+      "roubo_no_porto": false,
+      "matt": true,
+      "matt_oculto": true,
+      "submarino": true,
+      "centro_espacial": 3,
+      "kyogre": false,
+      "crise_climatica": false,
+      "sootopolis": 0,
+      "sky_pillar": 0,
+      "resgate": 0,
+      "norman": false
+    },
+    "rota128-apos-archie.sav": {
+      "sha256": "6d48c7015c196d017c4976786b3c1017990a317194b08c286e2fcb40f0d8de47",
+      "mapa": "Route128",
+      "posicao": [
+        38,
+        22
+      ],
+      "insignias": {
+        "Hoenn": 7,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "giovanni_silph": true,
+      "shelly_instituto": true,
+      "groudon": true,
+      "roubo_no_porto": false,
+      "matt": true,
+      "matt_oculto": true,
+      "submarino": true,
+      "centro_espacial": 3,
+      "kyogre": true,
+      "crise_climatica": true,
+      "sootopolis": 1,
+      "sky_pillar": 0,
+      "resgate": 0,
+      "norman": false
+    },
+    "topo-rayquaza.sav": {
+      "sha256": "492cca842df00bba9454c6d62af7c27d096388b722db0055f8537e5622f5eed8",
+      "mapa": "SkyPillar_Top",
+      "posicao": [
+        14,
+        9
+      ],
+      "insignias": {
+        "Hoenn": 7,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "giovanni_silph": true,
+      "shelly_instituto": true,
+      "groudon": true,
+      "roubo_no_porto": false,
+      "matt": true,
+      "matt_oculto": true,
+      "submarino": true,
+      "centro_espacial": 3,
+      "kyogre": true,
+      "crise_climatica": true,
+      "sootopolis": 5,
+      "sky_pillar": 1,
+      "resgate": 0,
+      "norman": false
+    },
+    "porto-resgate-concluido.sav": {
+      "sha256": "5f6986e8f8a24ff2a0374665ecd5c60e8b8e27f16c1a448d29285da71072c886",
+      "mapa": "JourneySootopolisHarbor",
+      "posicao": [
+        8,
+        12
+      ],
+      "insignias": {
+        "Hoenn": 7,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "giovanni_silph": true,
+      "shelly_instituto": true,
+      "groudon": true,
+      "roubo_no_porto": false,
+      "matt": true,
+      "matt_oculto": true,
+      "submarino": true,
+      "centro_espacial": 3,
+      "kyogre": true,
+      "crise_climatica": false,
+      "sootopolis": 5,
+      "sky_pillar": 3,
+      "resgate": 4,
+      "norman": false
+    },
+    "norman-24.sav": {
+      "sha256": "b4b49bb9d3015512967ad97e92b7b8982c40defe53f791a45473f39847204b0e",
+      "mapa": "PetalburgCity_WallysHouse",
+      "posicao": [
+        2,
+        4
+      ],
+      "insignias": {
+        "Hoenn": 8,
+        "Kanto": 8,
+        "extras": 8
+      },
+      "giovanni_silph": true,
+      "shelly_instituto": true,
+      "groudon": true,
+      "roubo_no_porto": false,
+      "matt": true,
+      "matt_oculto": true,
+      "submarino": true,
+      "centro_espacial": 3,
+      "kyogre": true,
+      "crise_climatica": false,
+      "sootopolis": 5,
+      "sky_pillar": 3,
+      "resgate": 4,
+      "norman": true
+    }
+  },
+  "preparacao_da_repeticao": {
+    "restaurados_para_zero": [
+      "flag 0x0081 (Kyogre)",
+      "var 0x405e (Sootopolis)",
+      "var 0x40ca (Sky Pillar)",
+      "var 0x40e5 (resgate)"
+    ],
+    "referencia": "normal-frontier-qualificatoria.sav",
+    "aplicada_entre": [
+      "depois-de-steven.sav",
+      "antes-de-archie.sav"
+    ]
+  },
+  "controles": [
+    {
+      "acao": "passagem CaveOfOrigin_1F",
+      "mapa": "CaveOfOrigin_1F",
+      "posicao": [
+        11,
+        17
+      ]
+    },
+    {
+      "acao": "passagem CaveOfOrigin_B1F",
+      "mapa": "CaveOfOrigin_B1F",
+      "posicao": [
+        9,
+        3
+      ]
+    },
+    {
+      "acao": "Wallace confirma Sky Pillar",
+      "mapa": "CaveOfOrigin_B1F",
+      "posicao": [
+        9,
+        14
+      ]
+    },
+    {
+      "acao": "escada SkyPillar_Outside -> SkyPillar_1F",
+      "mapa": "SkyPillar_1F",
+      "posicao": [
+        6,
+        13
+      ]
+    },
+    {
+      "acao": "escada SkyPillar_1F -> SkyPillar_2F",
+      "mapa": "SkyPillar_2F",
+      "posicao": [
+        10,
+        2
+      ]
+    },
+    {
+      "acao": "escada SkyPillar_2F -> SkyPillar_3F",
+      "mapa": "SkyPillar_3F",
+      "posicao": [
+        3,
+        2
+      ]
+    },
+    {
+      "acao": "escada SkyPillar_3F -> SkyPillar_4F",
+      "mapa": "SkyPillar_4F",
+      "posicao": [
+        11,
+        2
+      ]
+    },
+    {
+      "acao": "escada SkyPillar_4F -> SkyPillar_3F",
+      "mapa": "SkyPillar_3F",
+      "posicao": [
+        6,
+        4
+      ]
+    },
+    {
+      "acao": "escada SkyPillar_3F -> SkyPillar_4F",
+      "mapa": "SkyPillar_4F",
+      "posicao": [
+        7,
+        2
+      ]
+    },
+    {
+      "acao": "escada SkyPillar_4F -> SkyPillar_5F",
+      "mapa": "SkyPillar_5F",
+      "posicao": [
+        3,
+        2
+      ]
+    },
+    {
+      "acao": "escada SkyPillar_5F -> SkyPillar_Top",
+      "mapa": "SkyPillar_Top",
+      "posicao": [
+        16,
+        15
+      ]
+    },
+    {
+      "acao": "despertar no topo",
+      "mapa": "SkyPillar_Top",
+      "posicao": [
+        14,
+        9
+      ]
+    },
+    {
+      "acao": "Luffy",
+      "mapa": "JourneySootopolisRescue",
+      "posicao": [
+        8,
+        19
+      ]
+    },
+    {
+      "acao": "Surf pelo comando de campo",
+      "mapa": "JourneySootopolisRescue",
+      "posicao": [
+        9,
+        16
+      ]
+    },
+    {
+      "acao": "Manaphy",
+      "mapa": "JourneySootopolisRescue",
+      "posicao": [
+        12,
+        14
+      ]
+    },
+    {
+      "acao": "naufragos",
+      "mapa": "JourneySootopolisRescue",
+      "posicao": [
+        17,
+        8
+      ]
+    },
+    {
+      "acao": "Surf pelo comando de campo",
+      "mapa": "JourneySootopolisRescue",
+      "posicao": [
+        17,
+        10
+      ]
+    },
+    {
+      "acao": "balsa de volta a Sootopolis",
+      "mapa": "JourneySootopolisHarbor",
+      "posicao": [
+        8,
+        12
+      ]
+    },
+    {
+      "acao": "porta para sala 85",
+      "mapa": "PetalburgCity_Gym",
+      "posicao": [
+        7,
+        85
+      ]
+    },
+    {
+      "acao": "treinador da sala 81",
+      "mapa": "PetalburgCity_Gym",
+      "posicao": [
+        4,
+        82
+      ]
+    },
+    {
+      "acao": "porta para sala 46",
+      "mapa": "PetalburgCity_Gym",
+      "posicao": [
+        7,
+        46
+      ]
+    },
+    {
+      "acao": "treinador da sala 42",
+      "mapa": "PetalburgCity_Gym",
+      "posicao": [
+        4,
+        43
+      ]
+    },
+    {
+      "acao": "porta para sala 20",
+      "mapa": "PetalburgCity_Gym",
+      "posicao": [
+        1,
+        20
+      ]
+    },
+    {
+      "acao": "treinador da sala 16",
+      "mapa": "PetalburgCity_Gym",
+      "posicao": [
+        4,
+        17
+      ]
+    },
+    {
+      "acao": "porta para sala 7",
+      "mapa": "PetalburgCity_Gym",
+      "posicao": [
+        1,
+        7
+      ]
+    },
+    {
+      "acao": "treinador da sala 2",
+      "mapa": "PetalburgCity_WallysHouse",
+      "posicao": [
+        2,
+        4
+      ]
+    },
+    {
+      "acao": "Balance Badge",
+      "mapa": "PetalburgCity_WallysHouse",
+      "posicao": [
+        2,
+        4
+      ]
+    }
+  ]
+}
