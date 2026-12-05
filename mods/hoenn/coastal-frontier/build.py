@@ -35,21 +35,22 @@ def layer(name):
     return module
 
 
-def check_layouts(rom):
+def check_layouts(rom, group_table=GROUP_TABLE, data_delta=DATA_DELTA):
     def pointer(offset):
         return struct.unpack_from("<I", rom, offset)[0] - 0x08000000
 
     for group, number, original in MAPS:
-        group_maps = pointer(GROUP_TABLE + group * 4)
+        group_maps = pointer(group_table + group * 4)
         header = pointer(group_maps + number * 4)
-        if pointer(header) != original + DATA_DELTA:
+        if pointer(header) != original + data_delta:
             raise ValueError(f"Layout incorreto no mapa {group}.{number}")
 
 
-def verify_atlas(rom):
+def verify_atlas(rom, offset_delta=0):
     parent = json.loads((HERE.parent / "frontier-dex-habitats/validation.json").read_bytes())
     reference = json.loads((HERE.parent / "atlas-route-pruning/validation.json").read_bytes())
     for name, offset in parent["atlas_offsets"].items():
+        offset += offset_delta
         span = reference["compiled_ranges"][name]
         if digest(rom[offset:offset + span["size"]]) != span["sha256"]:
             raise ValueError(f"Intervalo do Atlas divergente: {name}")

@@ -45,6 +45,15 @@ PARENTS = {
         bytes.fromhex("23 45 13 17 08 21 0d 80 00 00 06 01 a4 f3 3e 08 05 8c f0 3e 08"),
         0x3EF3A3,
     ),
+    "avatar-coast": ParentBuild(
+        {
+            "Hard": "6a3b38f0969812485d5225683598d4a15ffcd5d4ff9b3161ab63afb203d4848b",
+            "Normal": "c6a1fdb045eea770afb9ef755fe89bd75216ffe0dcd207c8503da748eedf2e68",
+        },
+        0x3EF1DF,
+        bytes.fromhex("23 45 13 17 08 21 0d 80 00 00 06 01 2c f5 3e 08 05 14 f2 3e 08"),
+        0x3EF52B,
+    ),
 }
 
 

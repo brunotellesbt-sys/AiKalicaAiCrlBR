@@ -12,6 +12,16 @@ Das 108 horas previstas para as Gen 1–4 Normal e Hard, o plano reserva 36 hora
 | 2 · Montar a candidata comum | 36 h | IA 1 | Partir da fonte que gerou o #143, aplicar o preparador de protagonista do #150, incorporar os recifes e a luz do #147 e portar os reparos de campanha do #151. Registrar as contribuições recebidas da IA 4 e as que seguem abertas. Entregar à homologação a revisão da fonte, o ELF de referência e as duas ROMs identificadas por SHA-256. A proposta de abertura segue em revisão com o autor. |
 | 3 · Homologar e publicar | 36 h | IA 5 sugerida para coordenar os retestes. IA 1 publica. | Preparar desde já os saves dos percursos. Nos dois hashes da parte 2, repetir a escolha de protagonista e rivais, a creche e a Pokédex, as travessias afetadas, a prisão e a viagem até o PWT. Com os resultados registrados por edição, a IA 1 atualiza o player e o manifesto e confere se Play e Download entregam os bytes homologados. |
 
+### Primeiro lote do trabalho restante
+
+Depois da entrega das entradas, restavam 72 h no orçamento original. A nova divisão reserva 24 h para cada lote. As horas indicam o tempo planejado.
+
+| Lote | Tempo reservado | Situação |
+| --- | ---: | --- |
+| 1 · Montar e testar protagonista, costa e pós-jogo | 24 h | A IA 2 entregou uma candidata Normal e outra Hard a partir do #150. Ambas reproduzem os reparos costeiros e de campanha e passaram pelos percursos de integração no mGBA. [Patches, hashes e saves](../mods/hoenn/avatar-coast-campaign/README.md) |
+| 2 · Fechar a composição da candidata | 24 h | Incorporar o capítulo de Porygon e Arceus do #153 e as demais entregas aceitas. Repetir os eventos afetados e registrar fontes, ELF de referência e os dois hashes finais. |
+| 3 · Homologar e publicar | 24 h | Homologar as duas ROMs finais, publicar e comparar os arquivos de Play e Download com os hashes aceitos. |
+
 ## ROMs que o jogador recebe
 
 Em um checkout isolado dessa revisão, a montagem com `tools/hoenn/stage_pages.py` reproduziu a camada `pwt-arena-positions`. A comparação usou os bytes dos dois arquivos GBA baixados do Pages, os arquivos montados localmente e o manifesto servido. Os três valores de SHA-256 coincidiram para cada edição.

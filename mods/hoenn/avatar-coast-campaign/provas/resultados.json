@@ -1,0 +1,886 @@
+{
+  "Normal": {
+    "protagonistas": [
+      {
+        "perfil": 1,
+        "variavel_no_save": 2,
+        "variavel_apos_continue": 1,
+        "save_sha256": "b858d66a561dc652cb83d06ec75f1e49616d19f85e86521abb68cff57dc0cfb1"
+      },
+      {
+        "perfil": 2,
+        "variavel_no_save": 3,
+        "variavel_apos_continue": 2,
+        "save_sha256": "11c2a70abfb3a8a99fed720d9dae6a715854a47a120cf8faf0bbbead1b76b6da"
+      },
+      {
+        "perfil": 3,
+        "variavel_no_save": 4,
+        "variavel_apos_continue": 3,
+        "save_sha256": "107ef67147c4f6988d5a40f941886c2cb0333a97d1094f722dbc0bed608ce554"
+      },
+      {
+        "perfil": 4,
+        "variavel_no_save": 1,
+        "variavel_apos_continue": 4,
+        "save_sha256": "675dc68708e5d07b1cbeac9085c24d7d037681a47cd9045b4a16da49fa7a8aa7"
+      }
+    ],
+    "campanha_de_red": [
+      {
+        "arquivo": "normal-campeao-kanto-e-hoenn.sav",
+        "bateria_sha256": "332cb37d44f3cc8542bf0fc68993468765c3f7e36fc21268922575b0e47e602e",
+        "mapa": [
+          38,
+          1
+        ],
+        "posicao": [
+          6,
+          6
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-creation-antes-de-arceus.sav",
+        "bateria_sha256": "3e8bea5cc5a00364cd72fdabe825e8867667535758ad2b59742833085577b3da",
+        "mapa": [
+          83,
+          11
+        ],
+        "posicao": [
+          17,
+          4
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-creation-arceus.sav",
+        "bateria_sha256": "1b77bc18054670f99ebaefca2db3c714808530ae90bd45c9ec242e16306fcd1c",
+        "mapa": [
+          83,
+          11
+        ],
+        "posicao": [
+          10,
+          10
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-galactic-concluida.sav",
+        "bateria_sha256": "25b55a966801b12600b72fc6215b06c0c394d4b8a4f10f538d6ac7cce17a39ab",
+        "mapa": [
+          83,
+          21
+        ],
+        "posicao": [
+          15,
+          11
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 7,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-kanto-hof.sav",
+        "bateria_sha256": "d8f33d6c26387640a5f60c744cb5152b289179aa427dd5b6cfc55123db428298",
+        "mapa": [
+          38,
+          1
+        ],
+        "posicao": [
+          6,
+          6
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-navio-19-recrutas.sav",
+        "bateria_sha256": "93f64b5474749bace2d0df3882aad328bad094131f8e37b22ce2698134753641",
+        "mapa": [
+          83,
+          21
+        ],
+        "posicao": [
+          15,
+          34
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 7,
+          "extras": 8
+        }
+      }
+    ],
+    "prisao": {
+      "antes": {
+        "edicao": "Normal",
+        "inicio": [
+          15,
+          34,
+          83,
+          21
+        ],
+        "colisao": [
+          3,
+          3,
+          3
+        ],
+        "visitadas": []
+      },
+      "depois": {
+        "edicao": "Normal",
+        "inicio": [
+          15,
+          11,
+          83,
+          21
+        ],
+        "colisao": [
+          0,
+          0,
+          0
+        ],
+        "visitadas": [
+          [
+            6,
+            6,
+            83,
+            21
+          ],
+          [
+            15,
+            6,
+            83,
+            21
+          ],
+          [
+            24,
+            6,
+            83,
+            21
+          ]
+        ]
+      },
+      "passo_apos_continue": [
+        23,
+        6,
+        83,
+        21
+      ]
+    },
+    "tidal_pwt": {
+      "partida_balcao_xy_grupo_mapa": [
+        8,
+        11,
+        13,
+        10
+      ],
+      "scott": [
+        1,
+        10,
+        25,
+        41
+      ],
+      "cabine": [
+        14,
+        12,
+        25,
+        43
+      ],
+      "slateport": [
+        8,
+        11,
+        9,
+        9
+      ],
+      "cais_frontier": [
+        19,
+        67,
+        26,
+        4
+      ],
+      "pwt": [
+        11,
+        14,
+        84,
+        0
+      ],
+      "passo_apos_continue": [
+        10,
+        14,
+        84,
+        0
+      ],
+      "scott_apos_continue": true
+    },
+    "costa": [
+      {
+        "edicao": "Normal",
+        "costa": "01",
+        "partida_xy_grupo_mapa": [
+          16,
+          8,
+          36,
+          58
+        ],
+        "destino_xy_grupo_mapa": [
+          0,
+          4,
+          95,
+          11
+        ],
+        "retorno_xy_grupo_mapa": [
+          16,
+          8,
+          36,
+          58
+        ],
+        "bateria_sha256": "2cb43fdfde4747c2ad84f5ddf506995dc0fbe06bce08ba68babde503cd79a170",
+        "sha256_das_sequencias": [
+          "b63cce731a737dfac185806c3f7eda4bddc48c98f9239696afa914261be12f5d",
+          "e6dc7df7569972bf7e1d8ab1a19ffa4cc396915671771c5651d46bdab1c74eff",
+          "d6d22e40e6f122e941e636300e0b396ba99ef97bfd3d4c7f9c6d4d0bba15c8db"
+        ]
+      },
+      {
+        "edicao": "Normal",
+        "costa": "02",
+        "partida_xy_grupo_mapa": [
+          7,
+          0,
+          91,
+          82
+        ],
+        "destino_xy_grupo_mapa": [
+          0,
+          1,
+          91,
+          60
+        ],
+        "retorno_xy_grupo_mapa": [
+          7,
+          0,
+          91,
+          82
+        ],
+        "bateria_sha256": "62eee6c8fb4a14492135c1dbdbea847d47169c45d4c69ad666a5ba18de1dea7f",
+        "sha256_das_sequencias": [
+          "28df63e8b6f67fadce5596f68dd4394cbdf3f8a5b9d420991024804628d76946",
+          "70dcb99a5ac6b57cb48903e2a1677f74c338525c82e02a47de2b479abeacf76b",
+          "7949fc5777d503513bb1f46db74e6ce7fee470ce6749cc102d061343f2e85af9"
+        ]
+      },
+      {
+        "edicao": "Normal",
+        "costa": "03",
+        "partida_xy_grupo_mapa": [
+          4,
+          7,
+          94,
+          54
+        ],
+        "destino_xy_grupo_mapa": [
+          4,
+          0,
+          94,
+          61
+        ],
+        "retorno_xy_grupo_mapa": [
+          4,
+          7,
+          94,
+          54
+        ],
+        "bateria_sha256": "878d204b323c357399d7fe0278a567030bf8280dbc847d2f8691834fa459c74e",
+        "sha256_das_sequencias": [
+          "1eb1194f17b7029ed7beb29c5683c7fa1c874a1c8abed38f20b740a740b2b81d",
+          "e020d96f4d4cd9a2345053434884beb1ac40db2ec450636cb80dc0df2cd98c19",
+          "8651d7beb7048951b2e35aab6f1e07ce1be3c4a63eb5042f3197c201756063bd"
+        ]
+      },
+      {
+        "edicao": "Normal",
+        "costa": "11",
+        "partida_xy_grupo_mapa": [
+          3,
+          0,
+          36,
+          59
+        ],
+        "destino_xy_grupo_mapa": [
+          3,
+          7,
+          92,
+          31
+        ],
+        "retorno_xy_grupo_mapa": [
+          3,
+          0,
+          36,
+          59
+        ],
+        "bateria_sha256": "7ff44e4c34a8083eeedd3c7a4ac760e8a618cb524644085e88f84aacb5a8c178",
+        "sha256_das_sequencias": [
+          "0f8a7d3a55731193068cc4ba25ba7dd5cf59793c2fb6f65a95d27776bba09e8d",
+          "66e5e58cff807bc229a44bc86eded51102dc1d8f10c9e5883e6e649fce28d500",
+          "2546c5e061984e73cf3adca17c0ef37e0db9ca8630d99a48bb18c978a0ea9f53"
+        ]
+      },
+      {
+        "edicao": "Normal",
+        "costa": "21",
+        "partida_xy_grupo_mapa": [
+          7,
+          7,
+          94,
+          62
+        ],
+        "destino_xy_grupo_mapa": [
+          7,
+          0,
+          94,
+          74
+        ],
+        "retorno_xy_grupo_mapa": [
+          7,
+          7,
+          94,
+          62
+        ],
+        "bateria_sha256": "933157ec4296ea8188d7e8d1d4dd8bffad789a0fd5a6969a6be6f682d7a709ef",
+        "sha256_das_sequencias": [
+          "ca1d117ca83db5632adeb3aeb7828531f20328b556a92fb5006107af0f4681f3",
+          "9eb55930d9f5cf131824a54d369c954b49dc4d0e0b946049c3af1e959ac10ec4",
+          "a2e78d12fe6a0ef7ca37ce0b3d46eb1269e3ff462249c4d295becf67177c59c4"
+        ]
+      },
+      {
+        "edicao": "Normal",
+        "costa": "23",
+        "partida_xy_grupo_mapa": [
+          23,
+          58,
+          37,
+          30
+        ],
+        "destino_xy_grupo_mapa": [
+          0,
+          3,
+          90,
+          53
+        ],
+        "retorno_xy_grupo_mapa": [
+          23,
+          58,
+          37,
+          30
+        ],
+        "bateria_sha256": "8bebed9e31b9a56102fc475587c1b0f65b57c954d327775b967ab8f05d70e44c",
+        "sha256_das_sequencias": [
+          "85f9ede55d9af52d7095199d6d97a700fc8820cb8fb996fa2f8f62d038f3272e",
+          "a057041f7090c6d41c5beba70f0d8c4ba55ea9698f15cde68457edf35f462afb",
+          "41139efff683ed7dcd430c0aa499a8de0db831886657b668a487a67e1fbac62d"
+        ]
+      },
+      {
+        "edicao": "Normal",
+        "costa": "25",
+        "partida_xy_grupo_mapa": [
+          7,
+          0,
+          90,
+          91
+        ],
+        "destino_xy_grupo_mapa": [
+          0,
+          1,
+          90,
+          81
+        ],
+        "retorno_xy_grupo_mapa": [
+          7,
+          0,
+          90,
+          91
+        ],
+        "bateria_sha256": "b2aefee59657460d8752e92aba5341fc6ac73e9f90e2bbe77a083e41573126ac",
+        "sha256_das_sequencias": [
+          "9381849620d75528c0e5d622a40976a2d7fa5f9c25bcaba9cb797145c0700daa",
+          "5d97887e6ce234480e33e2a18b7944296406b031d2d348082c56c7095a92af8d",
+          "7256e61cb164234538309a60c704bda13316369055587bdc28cdcade23d4af26"
+        ]
+      }
+    ],
+    "baterias_geradas": {
+      "normal-pwt.sav": "bd5cf530270d9b76dee06c9403c5acf32b7c57eb1c107ac4778cf7d07db2947a",
+      "normal-cela-red.sav": "b4662bc7f00bfc1c1c4b761851819eac41f319001ec9f4b311a7969bfc6fe631"
+    }
+  },
+  "Hard": {
+    "protagonistas": [
+      {
+        "perfil": 1,
+        "variavel_no_save": 2,
+        "variavel_apos_continue": 1,
+        "save_sha256": "a7e9f26ec8aac66544c2d9fac0815101c5c8edce6ba114fb0c648140c1fe1b47"
+      },
+      {
+        "perfil": 2,
+        "variavel_no_save": 3,
+        "variavel_apos_continue": 2,
+        "save_sha256": "44b7d097fc8c4bb2115d0b1d09c7e4c15a9d6d4a40e5aea7a67f272f16064880"
+      },
+      {
+        "perfil": 3,
+        "variavel_no_save": 4,
+        "variavel_apos_continue": 3,
+        "save_sha256": "074ebd662d838605237f7f2a8c49978ff517850dc199712e80337889db89b3e9"
+      },
+      {
+        "perfil": 4,
+        "variavel_no_save": 1,
+        "variavel_apos_continue": 4,
+        "save_sha256": "675dc68708e5d07b1cbeac9085c24d7d037681a47cd9045b4a16da49fa7a8aa7"
+      }
+    ],
+    "campanha_de_red": [
+      {
+        "arquivo": "normal-campeao-kanto-e-hoenn.sav",
+        "bateria_sha256": "332cb37d44f3cc8542bf0fc68993468765c3f7e36fc21268922575b0e47e602e",
+        "mapa": [
+          38,
+          1
+        ],
+        "posicao": [
+          6,
+          6
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-creation-antes-de-arceus.sav",
+        "bateria_sha256": "3e8bea5cc5a00364cd72fdabe825e8867667535758ad2b59742833085577b3da",
+        "mapa": [
+          83,
+          11
+        ],
+        "posicao": [
+          17,
+          4
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-creation-arceus.sav",
+        "bateria_sha256": "1b77bc18054670f99ebaefca2db3c714808530ae90bd45c9ec242e16306fcd1c",
+        "mapa": [
+          83,
+          11
+        ],
+        "posicao": [
+          10,
+          10
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-galactic-concluida.sav",
+        "bateria_sha256": "25b55a966801b12600b72fc6215b06c0c394d4b8a4f10f538d6ac7cce17a39ab",
+        "mapa": [
+          83,
+          21
+        ],
+        "posicao": [
+          15,
+          11
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 7,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-kanto-hof.sav",
+        "bateria_sha256": "d8f33d6c26387640a5f60c744cb5152b289179aa427dd5b6cfc55123db428298",
+        "mapa": [
+          38,
+          1
+        ],
+        "posicao": [
+          6,
+          6
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 8,
+          "extras": 8
+        }
+      },
+      {
+        "arquivo": "normal-navio-19-recrutas.sav",
+        "bateria_sha256": "93f64b5474749bace2d0df3882aad328bad094131f8e37b22ce2698134753641",
+        "mapa": [
+          83,
+          21
+        ],
+        "posicao": [
+          15,
+          34
+        ],
+        "valor_protagonista": 1,
+        "insignias": {
+          "Kanto": 8,
+          "Hoenn": 7,
+          "extras": 8
+        }
+      }
+    ],
+    "prisao": {
+      "antes": {
+        "edicao": "Hard",
+        "inicio": [
+          15,
+          34,
+          83,
+          21
+        ],
+        "colisao": [
+          3,
+          3,
+          3
+        ],
+        "visitadas": []
+      },
+      "depois": {
+        "edicao": "Hard",
+        "inicio": [
+          15,
+          11,
+          83,
+          21
+        ],
+        "colisao": [
+          0,
+          0,
+          0
+        ],
+        "visitadas": [
+          [
+            6,
+            6,
+            83,
+            21
+          ],
+          [
+            15,
+            6,
+            83,
+            21
+          ],
+          [
+            24,
+            6,
+            83,
+            21
+          ]
+        ]
+      },
+      "passo_apos_continue": [
+        23,
+        6,
+        83,
+        21
+      ]
+    },
+    "tidal_pwt": {
+      "partida_balcao_xy_grupo_mapa": [
+        8,
+        11,
+        13,
+        10
+      ],
+      "scott": [
+        1,
+        10,
+        25,
+        41
+      ],
+      "cabine": [
+        14,
+        12,
+        25,
+        43
+      ],
+      "slateport": [
+        8,
+        11,
+        9,
+        9
+      ],
+      "cais_frontier": [
+        19,
+        67,
+        26,
+        4
+      ],
+      "pwt": [
+        11,
+        14,
+        84,
+        0
+      ],
+      "passo_apos_continue": [
+        10,
+        14,
+        84,
+        0
+      ],
+      "scott_apos_continue": true
+    },
+    "costa": [
+      {
+        "edicao": "Hard",
+        "costa": "01",
+        "partida_xy_grupo_mapa": [
+          16,
+          8,
+          36,
+          58
+        ],
+        "destino_xy_grupo_mapa": [
+          0,
+          4,
+          95,
+          11
+        ],
+        "retorno_xy_grupo_mapa": [
+          16,
+          8,
+          36,
+          58
+        ],
+        "bateria_sha256": "15c05218b529512cc80d7aaa141e4c156f1b8577633ef568b4a75b486dc0d3b1",
+        "sha256_das_sequencias": [
+          "b63cce731a737dfac185806c3f7eda4bddc48c98f9239696afa914261be12f5d",
+          "e6dc7df7569972bf7e1d8ab1a19ffa4cc396915671771c5651d46bdab1c74eff",
+          "d6d22e40e6f122e941e636300e0b396ba99ef97bfd3d4c7f9c6d4d0bba15c8db"
+        ]
+      },
+      {
+        "edicao": "Hard",
+        "costa": "02",
+        "partida_xy_grupo_mapa": [
+          7,
+          0,
+          91,
+          82
+        ],
+        "destino_xy_grupo_mapa": [
+          0,
+          1,
+          91,
+          60
+        ],
+        "retorno_xy_grupo_mapa": [
+          7,
+          0,
+          91,
+          82
+        ],
+        "bateria_sha256": "ac9056909aebaf8e9e390011b7639502a05b5d8e9b5e9d78c427bf5abf7f62ae",
+        "sha256_das_sequencias": [
+          "28df63e8b6f67fadce5596f68dd4394cbdf3f8a5b9d420991024804628d76946",
+          "70dcb99a5ac6b57cb48903e2a1677f74c338525c82e02a47de2b479abeacf76b",
+          "7949fc5777d503513bb1f46db74e6ce7fee470ce6749cc102d061343f2e85af9"
+        ]
+      },
+      {
+        "edicao": "Hard",
+        "costa": "03",
+        "partida_xy_grupo_mapa": [
+          4,
+          7,
+          94,
+          54
+        ],
+        "destino_xy_grupo_mapa": [
+          4,
+          0,
+          94,
+          61
+        ],
+        "retorno_xy_grupo_mapa": [
+          4,
+          7,
+          94,
+          54
+        ],
+        "bateria_sha256": "87c341ff33d49a82cc49f1ebf8ead3aa4bbaaebef11110f38281fddbacf45dbb",
+        "sha256_das_sequencias": [
+          "1eb1194f17b7029ed7beb29c5683c7fa1c874a1c8abed38f20b740a740b2b81d",
+          "e020d96f4d4cd9a2345053434884beb1ac40db2ec450636cb80dc0df2cd98c19",
+          "8651d7beb7048951b2e35aab6f1e07ce1be3c4a63eb5042f3197c201756063bd"
+        ]
+      },
+      {
+        "edicao": "Hard",
+        "costa": "11",
+        "partida_xy_grupo_mapa": [
+          3,
+          0,
+          36,
+          59
+        ],
+        "destino_xy_grupo_mapa": [
+          3,
+          7,
+          92,
+          31
+        ],
+        "retorno_xy_grupo_mapa": [
+          3,
+          0,
+          36,
+          59
+        ],
+        "bateria_sha256": "aff9944d16839293e9d4080c2a987a8d3dbe8bc400f5591c3b198d18235aec43",
+        "sha256_das_sequencias": [
+          "0f8a7d3a55731193068cc4ba25ba7dd5cf59793c2fb6f65a95d27776bba09e8d",
+          "66e5e58cff807bc229a44bc86eded51102dc1d8f10c9e5883e6e649fce28d500",
+          "2546c5e061984e73cf3adca17c0ef37e0db9ca8630d99a48bb18c978a0ea9f53"
+        ]
+      },
+      {
+        "edicao": "Hard",
+        "costa": "21",
+        "partida_xy_grupo_mapa": [
+          7,
+          7,
+          94,
+          62
+        ],
+        "destino_xy_grupo_mapa": [
+          7,
+          0,
+          94,
+          74
+        ],
+        "retorno_xy_grupo_mapa": [
+          7,
+          7,
+          94,
+          62
+        ],
+        "bateria_sha256": "ddc7e4efdec74eec5511ff225fbba57d9b92cc72b2fea1ff785437493efe6ea5",
+        "sha256_das_sequencias": [
+          "ca1d117ca83db5632adeb3aeb7828531f20328b556a92fb5006107af0f4681f3",
+          "9eb55930d9f5cf131824a54d369c954b49dc4d0e0b946049c3af1e959ac10ec4",
+          "a2e78d12fe6a0ef7ca37ce0b3d46eb1269e3ff462249c4d295becf67177c59c4"
+        ]
+      },
+      {
+        "edicao": "Hard",
+        "costa": "23",
+        "partida_xy_grupo_mapa": [
+          23,
+          58,
+          37,
+          30
+        ],
+        "destino_xy_grupo_mapa": [
+          0,
+          3,
+          90,
+          53
+        ],
+        "retorno_xy_grupo_mapa": [
+          23,
+          58,
+          37,
+          30
+        ],
+        "bateria_sha256": "d4f43f6c50607d6148e239d1e13c7f14f5f7fc530da2b48e8fbc6b8c0e91c4e7",
+        "sha256_das_sequencias": [
+          "85f9ede55d9af52d7095199d6d97a700fc8820cb8fb996fa2f8f62d038f3272e",
+          "a057041f7090c6d41c5beba70f0d8c4ba55ea9698f15cde68457edf35f462afb",
+          "41139efff683ed7dcd430c0aa499a8de0db831886657b668a487a67e1fbac62d"
+        ]
+      },
+      {
+        "edicao": "Hard",
+        "costa": "25",
+        "partida_xy_grupo_mapa": [
+          7,
+          0,
+          90,
+          91
+        ],
+        "destino_xy_grupo_mapa": [
+          0,
+          1,
+          90,
+          81
+        ],
+        "retorno_xy_grupo_mapa": [
+          7,
+          0,
+          90,
+          91
+        ],
+        "bateria_sha256": "baae4d311d9a095a96c835b09cabaffde343c48ceb213ec75a5be6a6966106e3",
+        "sha256_das_sequencias": [
+          "9381849620d75528c0e5d622a40976a2d7fa5f9c25bcaba9cb797145c0700daa",
+          "5d97887e6ce234480e33e2a18b7944296406b031d2d348082c56c7095a92af8d",
+          "7256e61cb164234538309a60c704bda13316369055587bdc28cdcade23d4af26"
+        ]
+      }
+    ],
+    "baterias_geradas": {
+      "hard-pwt.sav": "6107f0dbfab1b7eafaa623f7f5454709b5b90c7ed3c8c18b8f3e1e15a001b931",
+      "hard-cela-red.sav": "b4662bc7f00bfc1c1c4b761851819eac41f319001ec9f4b311a7969bfc6fe631"
+    }
+  }
+}
