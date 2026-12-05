@@ -57,3 +57,7 @@ Na marca de **30 h por IA**, comparar horas gastas, IDs com desfecho e lacunas c
 A IA 6 reúne a decisão do autor sobre a **abertura em uma única seleção de personagem e cidade**, os capítulos de **Ho-Oh e os três cães**, **Heatran** e **Uxie, Mesprit e Azelf**, e os eventos originais de **Latias/Latios, Deoxys, Mew e Mewtwo**. Registrar para cada proposta se deve implementar, ajustar, adiar ou arquivar. Para as aprovadas, estimar cenas, variantes de rival, captura anterior, bolsa cheia, entrega única de Eon Ticket, AuroraTicket ou Old Sea Map quando aplicável e SAVE/Continue. Porygon e Arceus já têm aprovação, implementação e distribuição. [Roteiros e matriz dos rivais](roteiros-gen1-4/README.md) · [Eventos e condições de captura](roteiros-gen1-4/eventos-originais.md)
 
 O #162 também menciona Gen 1–9 e TESTE. A entrega destas seis IAs cobre **Gen 1–4 Normal e Hard**. A coordenação geral recebe as pendências das outras três edições para o projeto correspondente. [Escopo do recorte](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/162)
+
+### Esboço de capturas e exploração
+
+As propostas de auditoria das câmaras, do trecho ao norte de Lavender Port e da entrega inicial da Good Rod estão no [esboço de capturas e itens](ESBOCO-CAPTURAS-GEN1-4.md).
