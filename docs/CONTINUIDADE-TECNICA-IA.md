@@ -1,6 +1,6 @@
 ## 5/12/2026 · Campanha Gen 1–4 no Atlas de seis cortes
 
-O autor autorizou a IA 2 a publicar e pediu “continue levando em conta mudanças aplicadas neste meio tempo”. A montagem para o Pages reúne a campanha dos #155–#157 com os seis cortes de rotas do #158. A Normal ficou em `ad3729f5` e a Hard em `c696cdd3`. As duas passaram pelos saves de geometria 9 e 10, pelos três desvios e pelas oito divisas no mGBA. Play e Download entregaram os mesmos bytes na montagem local. O workflow de publicação repete os testes no endereço público após o merge. [Patches, resultados e reprodução](../mods/hoenn/gen1-4-atlas-campaign/README.md) A publicação pública aguarda o merge e o teste no Pages. A correção marítima adicional do PR #160 tem patches próprios para as bases #156 e #158.
+A IA 2 corrigiu o bloqueio de Matt do #159 no save de 22 insígnias. Na Normal (`bb152f64`) e na Hard (`b2b30bdf`), o Continue recuperou Matt, a vitória disparou a fuga do submarino e a volta ao B2F confirmou a conclusão. As duas ordens do ginásio e os percursos do Atlas e de Porygon passaram nos hashes corrigidos. A integração adicional dos reparos marítimos do #160 continua pendente. A montagem local do player passou em Jogar e Baixar. O workflow do Pages confere os downloads públicos após o merge. [Montagem e saves](../mods/hoenn/gen1-4-atlas-campaign/README.md)
 
 ## 5/12/2026 · IA 6 · Da Caverna Abissal à 24ª insígnia
 

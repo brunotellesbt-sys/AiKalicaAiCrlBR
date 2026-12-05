@@ -4,8 +4,8 @@ A Normal e a Hard reúnem o protagonista persistente, a Pokédex e Phione, os re
 
 | Edição | SHA-256 da ROM que Play e Download devem entregar |
 | --- | --- |
-| Normal | `ad3729f5383d0980598b719c719aaba6e6566636a86da1b85a195713b0712d3a` |
-| Hard | `c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2` |
+| Normal | `bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da` |
+| Hard | `b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5` |
 
 ## Reprodução
 
@@ -26,4 +26,15 @@ O teste usa a ponte de mGBA usada pelo teste do capítulo, com as funções `sta
 
 O capítulo passou pelo bloqueio anterior à Galactic e pelas duas situações da captura de Arceus. As quatro baterias do #157 preservaram o quarteto no PC e o epílogo. Os saves da cela, do PWT e do teclado antigo também reabriram. O teste de navegador iniciou cada edição e comparou os bytes lidos por Play e pelo clique em Download das duas Gen 1–4. [Normal](Normal-native.json) · [Hard](Hard-native.json) · [Navegador](../versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)
 
-A IA 6 reproduziu uma pendência de campanha na Normal quando Tate e Liza são vencidos antes de Matt. O diagnóstico e o save de reprodução estão no [PR #159](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/159).
+## Matt no esconderijo Aqua
+
+Vencer Tate e Liza antes de Matt fazia o ginásio retirar a Equipe Aqua enquanto o submarino ainda estava no B2F. Agora a retirada exige a vitória no ginásio e a fuga do submarino. Quem salvou dentro do B2F com esse bloqueio pode usar Continue e falar com Matt no mesmo lugar. A sala recupera os personagens próximos quando a partida já registra o roubo em Slateport e ainda aguarda a fuga. [Save original com 22 insígnias e diagnóstico da IA 6](../../../Aqui/ia6-kanto/provas-percurso/crise/README.md)
+
+Na Normal e na Hard, o mesmo save do #159 abriu com Matt e o submarino visíveis. A luta pelos controles acionou a fuga. Salvei, reiniciei o mGBA e voltei à sala. Matt e o submarino continuaram ausentes e as 22 insígnias foram preservadas. Para verificar a ordem inversa, o teste prepara uma cópia sem a vitória do ginásio, joga o combate e executa a instrução de retirada usada pelo ginásio. Também verifica a sala antes do roubo. [Save após Matt na Normal](provas-matt/normal-depois-de-matt.sav) · [Save na Hard](provas-matt/hard-depois-de-matt.sav)
+
+Para repetir na Normal, execute o comando abaixo. O teste grava uma cópia da bateria após a fuga no diretório indicado. A opção `--before` reproduz o bloqueio nas candidatas anteriores deste PR, identificadas na seção `matt.antes` dos relatórios por edição.
+
+```sh
+python3 mods/hoenn/gen1-4-atlas-campaign/validate_matt.py \
+  /tmp/mgba-bridge.so /tmp/Pokemon-Journey-Gen1-4-Normal.gba /tmp/matt-normal
+```

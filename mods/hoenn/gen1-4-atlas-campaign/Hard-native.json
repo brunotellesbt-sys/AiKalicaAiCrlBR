@@ -1,5 +1,5 @@
 {
-  "rom_sha256": "c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2",
+  "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
   "saves": {
     "A": {
       "first": [
@@ -261,7 +261,7 @@
     "blocked": {
       "galactic": 0,
       "quest": 0,
-      "rom_sha256": "c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2",
+      "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
       "source_save_sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1"
     },
     "wild": {
@@ -280,11 +280,11 @@
         8
       ],
       "rejected_first_note": true,
-      "saved_after_second_memory": "1febccc770a2ebb440fd5ab8917d29f5243fa901561560e68813f62c1b255da2",
-      "saved_after_first_note": "e4a060d2f050694c6bd8987c4940770e586765e37a118e6fd34180b28ee7494f",
-      "ending_save": "0aa7e130bb7471c619b68508a7ed4f9098272341968820e1656a87f2be9c6e25",
+      "saved_after_second_memory": "92d916c6a678af2ea28190ccc83ff88630acdf9d64997f44e13b4f2e23fc158b",
+      "saved_after_first_note": "79f77774836db859ec4a5258e6c74f80cf9291735740ca13bf3cc01081ce6e7e",
+      "ending_save": "c52d71bac09293e77722d0e17471ffebe6f4d722a7549028004890c76492a7a9",
       "original_encounter_visible": true,
-      "rom_sha256": "c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2",
+      "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
       "source_save_sha256": "3e8bea5cc5a00364cd72fdabe825e8867667535758ad2b59742833085577b3da"
     },
     "caught": {
@@ -303,11 +303,11 @@
         8
       ],
       "rejected_first_note": true,
-      "saved_after_second_memory": "ab6555ec4e4b533b606c6c926884f0a5f0e6dc2bdf18067e085faa2f9ff34495",
-      "saved_after_first_note": "d60db6ae599ed1a50cdcc47083055de116bad240cf1aba47d0242c4bda87af1b",
-      "ending_save": "783636299d607a8a197685c2f6b69e2355bb71ca5d4a1d4299bc04a3b81aaed5",
+      "saved_after_second_memory": "1d1b03c65fae5770d046831adb06ad27d67d11d5577194202dd9d356b7e83f1b",
+      "saved_after_first_note": "5cd632a0bbac47c3241b774265e09d8f5b65fb64fdfdd34e4972afe36833c47b",
+      "ending_save": "af4ac7d3eb5c3936c0f856d915bc943df5a1758a1ef31fce96c5ffbba7276be3",
       "original_encounter_visible": false,
-      "rom_sha256": "c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2",
+      "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
       "source_save_sha256": "782f2659c52e32405ce5497c8f6e9e6be467017c302caad8192c0ab68f6de9ca"
     }
   },
@@ -436,5 +436,31 @@
   "quartet": {
     "porygon-primeiro": "38e0ace56837df925c683c681f4b049fde0737c40419dfda98104c018dc7f2fa",
     "capturas-primeiro": "16a5c3c3cd486405ee236b2097c80eca01e1046c3b1bb95307c81c2402a243c4"
+  },
+  "matt": {
+    "antes": {
+      "rom_sha256": "c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2",
+      "save_sha256": "f90eda4e739296f94e8a970ea9ee7ab3412a2e3986bbefcee0e3bd6abfb4e4a6",
+      "actors_on_continue": [
+        4,
+        255
+      ]
+    },
+    "corrigida": {
+      "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+      "save_sha256": "f90eda4e739296f94e8a970ea9ee7ab3412a2e3986bbefcee0e3bd6abfb4e4a6",
+      "actors_on_continue": [
+        1,
+        4,
+        255
+      ],
+      "after_battle_save_sha256": "cb938ea2f9e7714ce45bff643f83784b3812504d952cddd6f01cce00d88f75f6",
+      "actors_on_revisit": [
+        255
+      ],
+      "gym_before_escape_keeps_grunts": true,
+      "gym_after_escape_hides_grunts": true,
+      "before_theft_preserves_hidden_flag": true
+    }
   }
 }

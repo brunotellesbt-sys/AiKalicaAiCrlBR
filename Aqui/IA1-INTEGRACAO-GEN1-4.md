@@ -2,7 +2,7 @@
 
 ## Publicação após o Atlas do #158
 
-O autor autorizou a IA 2 a publicar e pediu “continue levando em conta mudanças aplicadas neste meio tempo”. A montagem para o Pages reúne a campanha dos #155–#157 com os seis cortes de rotas do #158. A Normal ficou em `ad3729f5` e a Hard em `c696cdd3`. As duas passaram pelos saves de geometria 9 e 10, pelos três desvios e pelas oito divisas no mGBA. Play e Download entregaram os mesmos bytes na montagem local. O workflow de publicação repete os testes no endereço público após o merge. [Patches, resultados e reprodução](../mods/hoenn/gen1-4-atlas-campaign/README.md)
+O autor autorizou a IA 2 a publicar e pediu “continue levando em conta mudanças aplicadas neste meio tempo”. A montagem para o Pages reúne a campanha dos #155–#157 com os seis cortes de rotas do #158. A Normal ficou em `bb152f64` e a Hard em `b2b30bdf`. As duas passaram pelos saves de geometria 9 e 10, pelos três desvios e pelas oito divisas no mGBA. O save de 22 insígnias do #159 recuperou Matt e registrou a fuga do submarino nas duas edições. Play e Download entregaram os mesmos bytes na montagem local. O workflow de publicação repete os testes no endereço público após o merge. [Patches, resultados e reprodução](../mods/hoenn/gen1-4-atlas-campaign/README.md)
 
 
 Em 2 de dezembro de 2026, a IA 1 conferiu a base pública no commit `5731edbc0233a040e604ee85a77f1609e9ea2835`. O trabalho de cada frente continua com sua responsável. [Plano das seis IAs](PLANO-SEIS-IAS-GEN1-4.md)

@@ -22,6 +22,15 @@ def checked(raw, expected, label):
     return raw
 
 
+def assemble(name, prefix):
+    with tempfile.TemporaryDirectory() as directory:
+        obj = Path(directory) / (name + '.o')
+        raw = Path(directory) / (name + '.bin')
+        subprocess.run([prefix + 'as', '-o', obj, HERE / (name + '.s')], check=True)
+        subprocess.run([prefix + 'objcopy', '-O', 'binary', '-j', '.text', obj, raw], check=True)
+        return raw.read_bytes()
+
+
 def build(campaign, atlas, elf, edition, prefix='arm-none-eabi-'):
     filename = f'Pokemon-Journey-Gen1-4-{edition}.gba'
     joint = json.loads((PACKS / 'gen1-4-joint/validation.json').read_bytes())['editions'][edition]
@@ -74,11 +83,7 @@ def build(campaign, atlas, elf, edition, prefix='arm-none-eabi-'):
     replace(lookup + 188, struct.pack('<III', 5390, 0x5c55, BASE + addresses['sAtlasBackground'][0]),
             atlas[literals:literals+8] + struct.pack('<I', BASE + BACKGROUND))
 
-    with tempfile.TemporaryDirectory() as directory:
-        obj, raw = (Path(directory) / name for name in ('migration.o', 'migration.bin'))
-        subprocess.run([prefix+'as', '-o', obj, HERE/'migration.s'], check=True)
-        subprocess.run([prefix+'objcopy', '-O', 'binary', '-j', '.text', obj, raw], check=True)
-        allocate(HOOK, raw.read_bytes())
+    allocate(HOOK, assemble('migration', prefix))
     # Preserve the version-8 and version-9 migration paths and the native
     # move application. Version 9 consults only the appended 708 rows.
     replace(0x187f78, bytes.fromhex('f0b500250002174c174f0143'),
@@ -89,6 +94,28 @@ def build(campaign, atlas, elf, edition, prefix='arm-none-eabi-'):
     replace(0x189030, b'\x09\x21', b'\x0a\x21')
     replace(0x189478, bytes.fromhex('0126774be918774a'),
             bytes.fromhex('004b1847') + struct.pack('<I', BASE + HOOK + 0x81))
+    return repair_matt(bytes(result), prefix)
+
+
+def repair_matt(cartridge, prefix='arm-none-eabi-'):
+    """Repair Mossdeep/Aqua Hideout ordering in the Gen 1–4 Atlas campaign."""
+    result = bytearray(cartridge)
+    code = 0x1ff1400
+    script = assemble('matt', prefix)
+
+    def call(offset):
+        return b'\x04' + struct.pack('<I', BASE + code + offset) + b'\0'
+
+    edits = [
+        (code, b'\xff' * len(script), script),
+        (0x150897c, struct.pack('<I', 0x082ee6e5), struct.pack('<I', BASE + code)),
+        (0x2da707, bytes.fromhex('299c032a6503'), call(0x20)),
+        (0x2ee7a5, bytes.fromhex('297000295403'), call(0x40)),
+    ]
+    for offset, expected, data in edits:
+        if result[offset:offset + len(expected)] != expected:
+            raise ValueError(f'Unexpected Matt event data at {offset:#x}')
+        result[offset:offset + len(expected)] = data
     return bytes(result)
 
 

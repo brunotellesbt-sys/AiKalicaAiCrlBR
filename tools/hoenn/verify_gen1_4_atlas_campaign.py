@@ -32,6 +32,9 @@ def stage(games, profiles):
         native = json.loads(evidence)
         if (native['rom_sha256'] != row['rom_sha256'] or len(native['crossings']) != 8
                 or len(native['barriers']) != 9 or set(native['saves']) != {'A', 'B', 'E'}
+                or native['matt']['corrigida']['rom_sha256'] != row['rom_sha256']
+                or not native['matt']['corrigida']['gym_before_escape_keeps_grunts']
+                or not native['matt']['corrigida']['gym_after_escape_hides_grunts']
                 or any(case['rom_sha256'] != row['rom_sha256'] for case in native['porygon'].values())):
             raise ValueError(f'Incomplete native validation for {edition}')
         outputs[name] = result
