@@ -1,4 +1,4 @@
-"""Build the Porygon chapter on an authenticated Gen 1–4 parent ROM."""
+"""Build the Porygon chapter on either authenticated Gen 1–4 Phione/Frontier ROM."""
 import argparse
 import hashlib
 import json
@@ -80,12 +80,12 @@ def assemble(rom, groups=GROUPS):
 
 def build(base):
     digest = hashlib.sha256(base).hexdigest()
-    parents = ((PARENT, GROUPS), (HERE.parent / 'avatar-coast-campaign/validation.json', 0x1516C90))
-    for manifest, groups in parents:
-        if digest in {row['rom_sha256'] for row in json.loads(manifest.read_bytes())['editions'].values()}:
-            break
-    else:
-        raise ValueError('Expected a Gen 1–4 phione-frontier or avatar-coast-campaign ROM')
+    if digest not in {r['rom_sha256'] for r in json.loads(PARENT.read_bytes())['editions'].values()}:
+        raise ValueError('Use an integrated Gen 1–4 Normal or Hard ROM from phione-frontier')
+    return build_on_layout(base, GROUPS)
+
+
+def build_on_layout(base, groups):
     rom = bytearray(base)
     data, labels = assemble(rom, groups)
 

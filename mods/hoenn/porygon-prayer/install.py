@@ -49,7 +49,7 @@ def install(source, integrated=False):
             break
 
     if integrated:
-        for name in ('frontier-dex-habitats', 'persistent-avatar', 'avatar-coast-campaign', 'porygon-campaign'):
+        for name in ('frontier-dex-habitats', 'persistent-avatar', 'avatar-coast-campaign', 'gen1-4-joint'):
             directory = HERE.parent / name
             candidates = json.loads((directory / 'validation.json').read_bytes())['editions']
             for edition, record in candidates.items():
