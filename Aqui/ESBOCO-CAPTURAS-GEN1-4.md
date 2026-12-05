@@ -10,9 +10,9 @@ Na matriz histórica das câmaras individuais, há 35 entradas até o número 49
 | --- | --- | --- |
 | Deoxys | O evento de captura é em Birth Island. A matriz também registra uma sala individual com entrada em Rusturf Tunnel. O histórico consultado comprova a ligação da sala, mas não explica a escolha do túnel nem confirma duas capturas nas ROMs públicas. | Manter a captura pelo evento de Birth Island. Rusturf Tunnel tem espaço insuficiente para esse acesso. Conferir se a entrada antiga segue ativa e, se estiver, planejar sua desativação com saída segura para eventuais saves na sala. |
 | Mewtwo e Mew | A Genesis Cave dá acesso a duas salas distintas de espécies relacionadas. Cerulean Cave é o local original de Mewtwo, e Faraway Island é o de Mew. | Conferir quais acessos estão ativos e se a captura em um local encerra o encontro alternativo. Preservar o papel de Cerulean Cave para Mewtwo. |
-| Shaymin | A sala de Shaymin aparece ligada ao primeiro andar de Cerulean Cave. Esse é o exemplo mais claro de uma entrada compartilhada com o complexo original de uma espécie sem vínculo direto. | Transferir Shaymin para a Moon-Dream Cave, usando o espaço liberado por Darkrai e Cresselia. Conferir o acesso antigo em Cerulean Cave e atualizar a indicação AREA quando a mudança for implementada. |
+| Shaymin | A sala de Shaymin aparece ligada ao primeiro andar de Cerulean Cave. Esse é o exemplo mais claro de uma entrada compartilhada com o complexo original de uma espécie sem vínculo direto. | Transferir Shaymin para o endereço da atual Moon-Dream Cave, levando o nome Gratitude Grotto e o interior temático de Shaymin. Conferir o acesso antigo em Cerulean Cave e atualizar a indicação AREA quando a mudança for implementada. |
 | Jirachi e Heatran | Jirachi tem sala própria ligada a Fiery Path. Heatran tem sala própria ligada a Victory Road de Hoenn. | Trocar os locais de captura. Heatran vai para Fiery Path e Jirachi para a Victory Road de Hoenn. Conferir a liberação de cada encontro na nova entrada. |
-| Grupos ligados | Pássaros, feras, Regis, Eon, trio dos lagos, Cresselia e Darkrai, além do grupo de Creation Cave têm relação temática. | Manter os grupos ligados. Darkrai e Cresselia passam juntos para a futura gruta ao norte de Lavender Port, com salas de captura separadas. Conferir a ordem, o bloqueio e a saída de cada encontro. |
+| Grupos ligados | Pássaros, feras, Regis, Eon, trio dos lagos, Cresselia e Darkrai, além do grupo de Creation Cave têm relação temática. | Manter os grupos ligados. Darkrai e Cresselia passam juntos para a futura gruta ao norte de Lavender Port, levando o nome Moon-Dream Cave e os interiores temáticos do par, com salas de captura separadas. Conferir a ordem, o bloqueio e a saída de cada encontro. |
 
 [Guia de grupos](../docs/cavernas-lendarias.md) · [Registro dos locais originais](roteiros-gen1-4/eventos-originais.md)
 
@@ -22,6 +22,21 @@ Na matriz histórica das câmaras individuais, há 35 entradas até o número 49
 - Testar cada caso duvidoso na Normal e na Hard antes e depois do requisito. Quando houver dois locais ativos, testar a captura nas duas ordens em saves separados e conferir o segundo local depois de SAVE e Continue. Registrar também o que acontece ao fugir ou nocautear.
 - Cruzar itens com o caminho real. Começar por AuroraTicket, Old Sea Map, bilhetes e varas. Conferir se o fornecedor é alcançável antes do uso, se a entrega funciona com bolsa cheia e se o jogador pode voltar para receber o item.
 - Usar a divisão do #163. A IA 5 cruza espécies, câmaras e AREA. A IA 4 confere portas, interiores e saídas. A IA 3 avalia os acessos marítimos. A IA 1 reúne a validação nas duas edições.
+
+## Itens com pendências de obtenção
+
+| Item | Destino ou uso | O que falta |
+| --- | --- | --- |
+| AuroraTicket | Birth Island, para o encontro de Deoxys | A entrega no observatório de Mossdeep está no roteiro. Confirmar fornecedor alcançável e embarque nas duas ROMs públicas. |
+| Old Sea Map | Faraway Island, para o encontro de Mew | A entrega pela marinheira está no roteiro. Confirmar o ponto de entrega e a viagem disponível na fase certa. |
+| Eon Ticket | Southern Island | A entrega pelo cartógrafo em Lilycove está no roteiro. Conferir a entrega e o embarque separadamente do S.S. Ticket. |
+| Good Rod | Pesca inicial da margem | A entrega pelo pai é a mudança proposta. Conferir todas as aberturas e a recuperação no save antigo. |
+
+A Gracidea já tem fornecedor documentado na oficina e serve para a forma de Shaymin. Upgrade e Dubious Disc têm fornecedores documentados em Mossdeep e Pewter. Adamant Crystal, Lustrous Globe e Griseous Core têm origem na Galactic. Esses casos pedem conferência de acesso e fase nas duas edições, sem uma proposta de criar itens. A gruta de Lavender ainda não tem recompensa opcional escolhida. Definir primeiro a condição das salas de Darkrai e Cresselia e usar um item existente se a praia precisar de recompensa.
+
+Para achar casos sem origem de verdade, cruzar os itens exigidos por portas, viagens, evoluções e formas com as entregas, lojas, itens de chão e receitas da edição. Registrar separadamente item exigido sem obtenção, item obtido sem uso e receita sem ingrediente acessível. A leitura dos guias não confirma nenhum item ainda por criar e não cobre todo o inventário das ROMs.
+
+[Roteiros dos bilhetes](roteiros-gen1-4/eventos-originais.md) · [Estoque e evolução](../docs/itens-e-evolucoes.md) · [Oficina e formas](../docs/encontros-especiais-e-formas.md)
 
 ## Ideias para uma etapa futura
 
