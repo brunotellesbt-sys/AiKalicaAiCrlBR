@@ -1,3 +1,7 @@
+## 4/12/2026 · IA 6 · Capítulo de Porygon e campanha Gen 1–4
+
+O autor confirmou “Sim, implementar o capítulo” e pediu comparar os viajantes e validar os pré-requisitos abreviados. O capítulo passou em seis casos nas candidatas Normal e Hard, com três SAVE e Continue em cada percurso completo. As duas ROMs foram reconstruídas a partir das edições do repositório. Os oito marcos foram comparados com a Hard da IA 2. A Normal passou pela porta de Norman, pela recuperação das peças Devon e pelo Centro Espacial, com a vitória de Steven e a etapa 3 preservada. A sequência da crise de Kyogre até o capitão continua em validação. A integração ao player cabe à IA 1. Patches, hashes e seis provas em mods/hoenn/porygon-prayer/. Relatório e baterias em Aqui/ia6-kanto/ritmo-e-pre-requisitos.md.
+
 ## 4/12/2026 — IA 2 validou o pós-jogo sobre os recifes e a Pokédex
 
 Após “Continue”, portei os três reparos do pós-jogo do #148 para as ROMs costeiras do #147, com a Pokédex do #143. Na Normal e na Hard, validei as três celas, o encontro com Scott na primeira viagem do S.S. Tidal, o Continue em Slateport e o caminho do cais até o PWT. As quatro capturas da Creation Cave foram repetidas em cada edição e confirmadas no PC após Continue. As correções costeiras conservaram todos os 46.931 bytes do #147. A integração das candidatas no player continua com a IA 1. [Relatório](../mods/hoenn/gen1-4-campaign-retest/coastal-frontier/README.md)
@@ -21,6 +25,10 @@ Luffy após Misty e Wattson foi comparado em 24 lutas. A equipe de Kanto teve 2/
 ## 3/12/2026 — IA 2 · Copas Gen 1–4 e retorno à Frontier
 
 A equipe evoluída da campanha jogou 24 partidas por edição. A Normal derrubou 58 Pokémon e a Hard, 59. Ambas terminaram a fase de grupos com zero pontos. Nas duas edições, a IA 2 também reproduziu e corrigiu o bloqueio da praça após a qualificatória em `phione-frontier` e `gen1-4-postgame-repairs`. A IA 1 pode incorporar o destino `JourneyQualifier_Release` ao script de chegada das duas Gen 1–4. [Placares das copas](../Aqui/provas-ia2-gen1-4/pwt-equipe-evoluida/comparacao.json) · [Reparo e saves para repetir](../mods/hoenn/gen1-4-qualifier-return/README.md)
+
+## 4/12/2026 — IA 2 · Montagem comum de protagonista, costa e pós-jogo
+
+O autor pediu “continue faz a primeira parte dividida do trabalho restante da i.a 1” e depois “Continue”. A IA 2 portou os reparos da costa e do pós-jogo para a ROM que mantém o protagonista. Os dois BPS e a recompilação dos reparos entregam os mesmos bytes por edição. No mGBA passaram protagonistas, saves antigos, sete divisas por edição, celas e viagem de Lilycove até o PWT. A IA 1 recebe as candidatas para a próxima composição, que inclui o capítulo do #153. [Resultados e instruções](../mods/hoenn/avatar-coast-campaign/README.md)
 
 ## 3/12/2026 — IA 2 · Apoio à integração da IA 1
 

@@ -1,0 +1,913 @@
+{
+  "resgate": {
+    "initial_save": "Aqui/ia6-kanto/saves/normal-frontier-qualificatoria.sav",
+    "initial_save_sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1",
+    "events": [
+      {
+        "action": "place=MagmaHideout_3F_3R,16,20",
+        "map": "MagmaHideout_3F_3R",
+        "position": [
+          16,
+          20
+        ],
+        "variables": {
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "step=d1",
+        "map": "MagmaHideout_4F",
+        "position": [
+          20,
+          21
+        ],
+        "variables": {
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=SeafloorCavern_Room8,5,3",
+        "map": "SeafloorCavern_Room8",
+        "position": [
+          5,
+          3
+        ],
+        "variables": {
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "step=u2",
+        "map": "SeafloorCavern_Room9",
+        "position": [
+          5,
+          4
+        ],
+        "variables": {
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=RusturfTunnel,14,6",
+        "map": "RusturfTunnel",
+        "position": [
+          14,
+          6
+        ],
+        "variables": {
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": false,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=GraniteCave_StevensRoom,7,9",
+        "map": "GraniteCave_StevensRoom",
+        "position": [
+          7,
+          9
+        ],
+        "variables": {
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": false,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=RustboroCity,22,22",
+        "map": "RustboroCity",
+        "position": [
+          22,
+          22
+        ],
+        "variables": {
+          "rustboro": 0,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": false,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=RusturfTunnel,14,6",
+        "map": "RusturfTunnel",
+        "position": [
+          14,
+          6
+        ],
+        "variables": {
+          "rustboro": 0,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": false,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "objects",
+        "map": "RusturfTunnel",
+        "position": [
+          14,
+          6
+        ],
+        "variables": {
+          "rustboro": 3,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": false,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "talk",
+        "map": "RusturfTunnel",
+        "position": [
+          13,
+          5
+        ],
+        "variables": {
+          "rustboro": 4,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=RustboroCity,29,11",
+        "map": "RustboroCity",
+        "position": [
+          29,
+          11
+        ],
+        "variables": {
+          "rustboro": 4,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "pump",
+        "map": "RustboroCity_DevonCorp_3F",
+        "position": [
+          2,
+          2
+        ],
+        "variables": {
+          "rustboro": 5,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "pump",
+        "map": "RustboroCity_DevonCorp_3F",
+        "position": [
+          14,
+          5
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=GraniteCave_StevensRoom,7,9",
+        "map": "GraniteCave_StevensRoom",
+        "position": [
+          7,
+          9
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": false,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "talk",
+        "map": "GraniteCave_StevensRoom",
+        "position": [
+          7,
+          9
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=PetalburgCity,15,9",
+        "map": "PetalburgCity",
+        "position": [
+          15,
+          9
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=MeteorFalls_1F_1R,15,18",
+        "map": "MeteorFalls_1F_1R",
+        "position": [
+          15,
+          18
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=MtChimney,13,7",
+        "map": "MtChimney",
+        "position": [
+          13,
+          7
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": false,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "combat-inputs",
+        "map": "MtChimney",
+        "position": [
+          13,
+          7
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=PetalburgCity,15,9",
+        "map": "PetalburgCity",
+        "position": [
+          15,
+          9
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=Route119_WeatherInstitute_1F,17,2",
+        "map": "Route119_WeatherInstitute_1F",
+        "position": [
+          17,
+          2
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "wait=145",
+        "map": "Route119_WeatherInstitute_2F",
+        "position": [
+          17,
+          2
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=MtPyre_Summit,23,8",
+        "map": "MtPyre_Summit",
+        "position": [
+          23,
+          8
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=JaggedPass,21,19",
+        "map": "JaggedPass",
+        "position": [
+          21,
+          19
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "place=MagmaHideout_3F_3R,16,20",
+        "map": "MagmaHideout_3F_3R",
+        "position": [
+          16,
+          20
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "step=d1",
+        "map": "MagmaHideout_4F",
+        "position": [
+          20,
+          21
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": false,
+          "groudon": false,
+          "space": false,
+          "kyogre": false
+        }
+      },
+      {
+        "action": "combat-inputs",
+        "map": "MagmaHideout_4F",
+        "position": [
+          17,
+          21
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 6,
+          "space": 0,
+          "mossdeep": 1,
+          "sootopolis": 0,
+          "sky": 0,
+          "rescue": 0,
+          "galactic": 0
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": false,
+          "groudon": true,
+          "space": false,
+          "kyogre": false
+        }
+      }
+    ]
+  },
+  "invasao": {
+    "initial_save": "Aqui/provas-ia2-gen1-4/24-insignias/normal-23-pos-matt.sav",
+    "initial_save_sha256": "e4bb5db36b12a3fe2030f4bfe094aa7f98c39e15e37a53ce154f5d1e7247e971",
+    "events": [
+      {
+        "action": "place=MossdeepCity,64,16",
+        "map": "MossdeepCity",
+        "position": [
+          64,
+          16
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 7,
+          "space": 1,
+          "mossdeep": 1,
+          "sootopolis": 6,
+          "sky": 2,
+          "rescue": 4,
+          "galactic": 7
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": true,
+          "groudon": true,
+          "space": true,
+          "kyogre": true
+        }
+      },
+      {
+        "action": "wait=140",
+        "map": "MossdeepCity_SpaceCenter_1F",
+        "position": [
+          7,
+          9
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 7,
+          "space": 1,
+          "mossdeep": 1,
+          "sootopolis": 6,
+          "sky": 2,
+          "rescue": 4,
+          "galactic": 7
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": true,
+          "groudon": true,
+          "space": true,
+          "kyogre": true
+        }
+      },
+      {
+        "action": "wait=145",
+        "map": "MossdeepCity_SpaceCenter_2F",
+        "position": [
+          13,
+          2
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 7,
+          "space": 1,
+          "mossdeep": 1,
+          "sootopolis": 6,
+          "sky": 2,
+          "rescue": 4,
+          "galactic": 7
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": true,
+          "groudon": true,
+          "space": true,
+          "kyogre": true
+        }
+      },
+      {
+        "action": "pump",
+        "map": "MossdeepCity_SpaceCenter_2F",
+        "position": [
+          13,
+          2
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 7,
+          "space": 2,
+          "mossdeep": 1,
+          "sootopolis": 6,
+          "sky": 2,
+          "rescue": 4,
+          "galactic": 7
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": true,
+          "groudon": true,
+          "space": true,
+          "kyogre": true
+        }
+      },
+      {
+        "action": "combat-inputs",
+        "map": "MossdeepCity_SpaceCenter_2F",
+        "position": [
+          2,
+          8
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 7,
+          "space": 3,
+          "mossdeep": 1,
+          "sootopolis": 6,
+          "sky": 2,
+          "rescue": 4,
+          "galactic": 7
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": true,
+          "groudon": true,
+          "space": true,
+          "kyogre": true
+        }
+      },
+      {
+        "action": "SAVE + cold Continue",
+        "map": "MossdeepCity_SpaceCenter_2F",
+        "position": [
+          2,
+          8
+        ],
+        "variables": {
+          "rustboro": 6,
+          "gym": 7,
+          "space": 3,
+          "mossdeep": 1,
+          "sootopolis": 6,
+          "sky": 2,
+          "rescue": 4,
+          "galactic": 7
+        },
+        "flags": {
+          "devon": true,
+          "letter": true,
+          "goods": true,
+          "chimney": true,
+          "submarine": true,
+          "groudon": true,
+          "space": true,
+          "kyogre": true
+        }
+      }
+    ],
+    "ending_save_sha256": "5b920e55307b3d0408a675f126164f2335241ba34a6c1917abeba443f96190cf"
+  }
+}
