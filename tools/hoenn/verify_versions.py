@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parents[2]
 VARIANTS={f'Pokemon-Journey-Gen1-{generation}-{difficulty}.gba':(cap,hard)
           for generation,cap in [(4,493),(9,1025)]
           for difficulty,hard in [('Normal',False),('Hard',True)]}
-TEST_EDITION_SCOPES=('atlas-surf-layout','atlas-route-pruning','pwt-complete-rosters','sootopolis-rescue','titan-story','crossover-badges','pwt-arena-positions','phione-frontier','atlas-approved-routes','extra-gyms','dewford-coast-safety',
+TEST_EDITION_SCOPES=('atlas-surf-layout','atlas-route-pruning','pwt-complete-rosters','sootopolis-rescue','titan-story','crossover-badges','pwt-arena-positions','phione-frontier','atlas-approved-routes','gen1-4-atlas-campaign','extra-gyms','dewford-coast-safety',
                      'generated-area-review','coast-scenery-review','sevii-route-boundaries','game-continuity-review',
                      'arrival-coast-review','coastal-ecology','generated-world-audit','badge-story',
                      'coastal-closures','sevii-integrated-piers')
@@ -30,6 +30,8 @@ def verify_browser(release, *, review=None, report_path=None):
     checks=report['checks'];assert len(checks)==len(expected) and {c['file'] for c in checks}==set(expected)
     for row in checks:
         assert row['rom_sha256']==expected[row['file']] and row['actual_game_name']==row['file'], ('Stale browser evidence; rerun validate_versions_browser.cjs', row['file'])
+        if release.get('validation_scope') == 'gen1-4-atlas-campaign' and row['file'].startswith('Pokemon-Journey-Gen1-4-'):
+            assert row['download_sha256'] == expected[row['file']], ('Stale Download evidence', row['file'])
         assert row['native_frames']>360 and row['exported_native_state_bytes']>1000
     sources=report['player_sources_sha256'];assert set(sources)=={'index.html','player.js','style.css'}
     for name,sha in sources.items():assert digest((ROOT/'web'/name).read_bytes())==sha,('Untested player source',name)

@@ -1,0 +1,18 @@
+{
+  "editions": {
+    "Normal": {
+      "joint_sha256": "7c04ba73375454fff65d07d11ee07404458ced2b7a79e5167e4989b0f58acbb3",
+      "atlas_sha256": "d79eb11593835d9a873aa7aff450bcd1eb211362a6ef518b7124b40e5cfaa4df",
+      "patch_sha256": "5ccdea88dff642995cbbd4a7f92d5d56d1c403bf591d1158ec4ceefe0228e109",
+      "rom_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+      "native_sha256": "c8dab7c27cb6341200371c694730591c6e48628a94ce52cbf49934c34d3244f4"
+    },
+    "Hard": {
+      "joint_sha256": "2fa4a9a68e445d24101f0c467317203f9935d76f616cbd9080bd2721b6aef6d8",
+      "atlas_sha256": "b5a47e42e563f292a725b163b3e9f0b3c04f667e99a9ef9a4caf7207c2897d51",
+      "patch_sha256": "508bce420e5d9f9cc7c9e0f94d16da93f340d4037561a2d88b9166cb92b51e4c",
+      "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+      "native_sha256": "b2456232485990d4973431c47c05ac3c1dbb089289a3486d347c3da60bc35e3a"
+    }
+  }
+}
