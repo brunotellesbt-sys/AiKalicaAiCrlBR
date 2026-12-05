@@ -69,3 +69,9 @@ O complemento também registra prioridades de implementação. A IA 4 fecha o de
 O balanço do #163 registrou 19 resultados comprovados de 24. Ao acrescentar as seis entregas do esboço, o acompanhamento passa a **19 de 30 entregas comprovadas (63,3%)**, com **11 pendentes (36,7%)**. Para comunicação geral, a estimativa é **cerca de 63% concluído e 37% pendente**. Os cinco resultados em aberto do balanço original já incluem o fechamento visual dos ginásios extras e a revisão das lacunas existentes. A contagem dá o mesmo peso a cada entrega e serve para acompanhar o escopo, sem estimar horas. [Balanço original](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/163) · [Seis entregas e critérios](ESBOCO-CAPTURAS-GEN1-4.md#seis-entregas-adicionais)
 
 As instruções de design e detecção dos treinadores detalham a revisão já prevista dos ginásios. O design das câmaras detalha as entregas de Lavender e da redistribuição de capturas. A revisão dos corredores de Surf duplicados e largos é a sexta entrega. [Prompts de execução](ESBOCO-CAPTURAS-GEN1-4.md#prompts-de-execução)
+
+### Ritmo da campanha e encontros dos rivais
+
+A IA 6 detalha os três encontros dos rivais normais após as 19ª, 20ª e 21ª insígnias e confere os intervalos 8–10 e 16–17 com apoio da IA 2. [Locais fixos, equipes e testes](roteiros-gen1-4/README.md#rivais-após-a-19ª-20ª-e-21ª-insígnias)
+
+A IA 6 também planeja o [capítulo do terceiro rival entre regiões](roteiros-gen1-4/README.md#capítulo-do-terceiro-rival-entre-regiões), com quatro duelos obrigatórios em pontos fixos e travas de ginásio testadas nas duas ordens de abertura.

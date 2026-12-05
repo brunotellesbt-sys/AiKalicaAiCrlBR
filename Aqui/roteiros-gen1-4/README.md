@@ -28,3 +28,39 @@ Na criação de uma nova partida, primeiro escolher Red, Leaf, Brendan ou May. E
 ## Phione e Manaphy
 
 Phione nasce exclusivamente do ovo de Manaphy + Ditto, em qualquer ordem no Day Care. A correção inclui remover a captura direta antes indicada na Sea Crown Cave, revisar outros meios diretos de obtenção e ensinar a origem por ovo na Pokédex. Phione não tem missão. Manaphy continua participando do resgate em Sootopolis e mantém o próprio encontro. A IA 5 cuida da regra e a IA 4 confere com ela a câmara e o retorno. [Catálogo anterior à correção](../../docs/lendarios-miticos-paradoxos.md)
+
+## Rivais após a 19ª, 20ª e 21ª insígnias
+
+Na Gen 1–4 Normal e Hard, acrescentar um encontro dos rivais normais após cada um dos três totais. A visita da 18ª insígnia continua voltada à competição, com a ilha ainda bloqueada. O encontro de Eren no oeste da Rota 123, documentado para 20 insígnias totais, tem seu próprio gatilho e convive com o novo encontro dos rivais. [Marcos de campanha](../../docs/historia-e-missoes.md#eren-e-luffy) · [Seletor de rivais](../../docs/badge-story.md#rivais-de-acordo-com-o-personagem-e-o-início)
+
+| Total de insígnias | Encontro |
+| ---: | --- |
+| 19 | Primeiro dos três novos pontos fixos |
+| 20 | Segundo ponto fixo, com evento distinto do encontro de Eren |
+| 21 | Terceiro ponto fixo |
+
+Escolher três pontos alcançáveis em rotas já abertas e registrá-los antes da implementação. Cada gatilho usa o total de insígnias, com o mesmo local em qualquer ordem de ginásios. A identidade do rival segue o seletor da campanha. A equipe segue o número de encontros desse rival já concluídos na partida. O ginásio que concedeu a insígnia só altera o caminho que o jogador percorreu até ali. Prever encontros pendentes ao ultrapassar o total ou ao abrir um save antigo e garantir um registro de vitória por encontro.
+
+A IA 6 define os pontos, gatilhos e equipes com apoio da IA 2 para a Hard. A IA 1 acompanha a integração. Testar duas ordens de ginásios por edição, mais um save acima de 21 com encontros pendentes. Conferir os mesmos três locais, o avanço das equipes pelo histórico, a partida no Continue e a compatibilidade com Eren e o navio Galactic.
+
+## Verificação dos intervalos de campanha
+
+O guia lista os marcos totais dos viajantes em 1, 2, 5, 7, 11, 13, 15 e 20 insígnias. Os capítulos de Kanto e Hoenn também seguem contagens regionais, por isso uma lacuna na lista de marcos totais ainda pode conter uma missão. Conferir primeiro **16–17 totais**, entre o encontro de Luffy da 15ª e a competição da 18ª, e depois **8–10 totais**, entre os encontros de Luffy da 7ª e da 11ª. Em duas ordens de ginásios, registrar por insígnia o próximo objetivo, a pista que o indica e a missão regional eventualmente ativa. Propor uma intervenção apenas quando o percurso mostrar um intervalo vazio.
+
+## Capítulo do terceiro rival entre regiões
+
+Manter as batalhas existentes de Kanto e Hoenn para qualquer região inicial. O seletor identifica o terceiro rival, aquele que ficaria sem uma sequência própria de duelos fora da competição. Esse personagem ganha quatro encontros obrigatórios nos mesmos pontos físicos em qualquer abertura. A ordem de visita pode variar. Cada local registra uma única vitória, e falas e equipes avançam pelo número de vitórias já concluídas com esse rival.
+
+| Ponto fixo proposto | Papel no capítulo |
+| --- | --- |
+| Saída do terminal de Vermilion | O rival desafia o jogador a comparar o que aprendeu nos dois circuitos. |
+| Saída do terminal de Slateport | O duelo leva a conversa para a adaptação entre os estilos de Kanto e Hoenn. |
+| Saída do porto de One Island | O rival transforma a travessia por Sevii em parte do próprio treino. |
+| Entrada terrestre de Lavender Port | Quarto ponto de duelo. As falas de encerramento acompanham a quarta vitória, onde quer que ela aconteça. O acesso fica em terra, independente da futura Moon-Dream Cave. |
+
+### Travas de ginásio e integração
+
+- Ligar as quatro vitórias a travas de ginásio, aproveitando o sistema de missões da campanha. Como ponto de partida para a IA 6, avaliar **uma vitória antes da 7ª insígnia total, duas antes da 11ª, três antes da 15ª e quatro antes da 18ª**. Confirmar os marcos nas duas regiões iniciais, inclusive quando o jogador adia uma travessia. Antecipar as pistas e ajustar os totais antes de implementar se algum cais depender de uma insígnia que a própria trava impediria.
+- Quando a trava estiver ativa, o guia do ginásio indica um **local ainda pendente e alcançável**, e o terminal informa o caminho. A vitória que completa a exigência libera o desafio assim que as demais missões do ginásio estiverem resolvidas. Manter disponíveis as rotas e os embarques necessários ao capítulo.
+- Distinguir estes quatro duelos dos reencontros após 19, 20 e 21 insígnias e do evento de Eren. Reutilizar o histórico individual do rival para evoluir a equipe, sem contar o mesmo duelo duas vezes. Preservar insígnias já ganhas em saves antigos e oferecer as etapas pendentes ao retomar o jogo.
+- A IA 6 define o roteiro, os mapas e as travas com apoio da IA 2 na Hard. A IA 1 integra depois de verificar, na Normal e na Hard, partidas começando em Kanto e em Hoenn, duas ordens de ginásios e de portos, a recusa antes da vitória, a liberação depois, uma derrota com nova tentativa e SAVE/Continue em save novo e antigo. Conferir que os duelos regionais originais continuam disponíveis.
