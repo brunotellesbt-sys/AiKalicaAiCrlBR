@@ -46,11 +46,11 @@ def check_layouts(rom, group_table=GROUP_TABLE, data_delta=DATA_DELTA):
             raise ValueError(f"Layout incorreto no mapa {group}.{number}")
 
 
-def verify_atlas(rom, data_delta=0):
+def verify_atlas(rom, offset_delta=0):
     parent = json.loads((HERE.parent / "frontier-dex-habitats/validation.json").read_bytes())
     reference = json.loads((HERE.parent / "atlas-route-pruning/validation.json").read_bytes())
     for name, offset in parent["atlas_offsets"].items():
-        offset += data_delta
+        offset += offset_delta
         span = reference["compiled_ranges"][name]
         if digest(rom[offset:offset + span["size"]]) != span["sha256"]:
             raise ValueError(f"Intervalo do Atlas divergente: {name}")

@@ -1,6 +1,6 @@
-## 4/12/2026 · IA 5 entrega a montagem conjunta da IA 1
+## 5/12/2026 · IA 5 incorpora Porygon ao lote da IA 2 e homologa a integração
 
-As duas Gen 1–4 unem protagonista, recifes, portos, prisão, qualificatória, Pokédex, creche e Porygon/Arceus. O manifesto em mods/hoenn/gen1-4-joint/validation.json identifica Normal (75ff49f8), Hard (a6a3c7d5) e o ELF de cada uma. O comando de reconstrução está no README da camada. As provas de campo e os saves para repetir os percursos ficam em Aqui/ia5-homologacao/. A publicação e a conferência dos bytes do Pages seguem com a IA 1.
+As duas Gen 1–4 partem dos GBAs do #154 e incluem o capítulo de Porygon e Arceus do #153. O manifesto em mods/hoenn/gen1-4-joint/validation.json identifica Normal (7c04ba73), Hard (2fa4a9a6) e o ELF de cada edição. O mGBA cobriu as quatro aberturas, os rivais, a creche, a Pokédex, as sete travessias costeiras, as sete pousadas, a prisão, o primeiro S.S. Tidal até o PWT e os três estados de campanha do capítulo. As baterias e a cobertura por edição estão em Aqui/ia5-homologacao/. A publicação e a conferência dos bytes de Play e Download no Pages seguem com a IA 1.
 
 ## 4/12/2026 · IA 6 · Capítulo de Porygon e campanha Gen 1–4
 
@@ -29,6 +29,10 @@ Luffy após Misty e Wattson foi comparado em 24 lutas. A equipe de Kanto teve 2/
 ## 3/12/2026 — IA 2 · Copas Gen 1–4 e retorno à Frontier
 
 A equipe evoluída da campanha jogou 24 partidas por edição. A Normal derrubou 58 Pokémon e a Hard, 59. Ambas terminaram a fase de grupos com zero pontos. Nas duas edições, a IA 2 também reproduziu e corrigiu o bloqueio da praça após a qualificatória em `phione-frontier` e `gen1-4-postgame-repairs`. A IA 1 pode incorporar o destino `JourneyQualifier_Release` ao script de chegada das duas Gen 1–4. [Placares das copas](../Aqui/provas-ia2-gen1-4/pwt-equipe-evoluida/comparacao.json) · [Reparo e saves para repetir](../mods/hoenn/gen1-4-qualifier-return/README.md)
+
+## 4/12/2026 — IA 2 · Montagem comum de protagonista, costa e pós-jogo
+
+O autor pediu “continue faz a primeira parte dividida do trabalho restante da i.a 1” e depois “Continue”. A IA 2 portou os reparos da costa e do pós-jogo para a ROM que mantém o protagonista. Os dois BPS e a recompilação dos reparos entregam os mesmos bytes por edição. No mGBA passaram protagonistas, saves antigos, sete divisas por edição, celas e viagem de Lilycove até o PWT. A IA 1 recebe as candidatas para a próxima composição, que inclui o capítulo do #153. [Resultados e instruções](../mods/hoenn/avatar-coast-campaign/README.md)
 
 ## 3/12/2026 — IA 2 · Apoio à integração da IA 1
 

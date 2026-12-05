@@ -1,0 +1,17 @@
+{
+  "parent": "persistent-avatar",
+  "editions": {
+    "Normal": {
+      "parent_sha256": "014cbf0d67fdbe36c6addc06d9299e33e4e582c2f5ef792428104e70b8d9e3cf",
+      "coastal_sha256": "c6a1fdb045eea770afb9ef755fe89bd75216ffe0dcd207c8503da748eedf2e68",
+      "rom_sha256": "7165c982f373a9d2ee3227cd322e391ecb3192d60e2a0c93a907fd8bb1e07ca8",
+      "patch_sha256": "83f743069c25172d494419b4ab1af3820938df62f7e3021dcdff1792210aab54"
+    },
+    "Hard": {
+      "parent_sha256": "965704ff92f3f0d98bda28866f667b9a72700a85caae63ed8911d9e9ebfdd2b2",
+      "coastal_sha256": "6a3b38f0969812485d5225683598d4a15ffcd5d4ff9b3161ab63afb203d4848b",
+      "rom_sha256": "f7337e4b346f1e3fdf0ee79eda4167720ce95da634e78da1b0e9cf9263c3fd59",
+      "patch_sha256": "9461880362951e055d7696c825735de8ba4bbbd2ce938c213c85e7cdbbc2ce85"
+    }
+  }
+}

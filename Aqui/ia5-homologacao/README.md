@@ -1,6 +1,6 @@
 # Homologação da candidata conjunta Gen 1–4
 
-A IA 5 assumiu a montagem que dependia da IA 1 e usou as duas saídas para os retestes no mGBA 0.10.5, com avanço de quadros sem limite de velocidade. As baterias de percurso usam texto FAST. A reprodução com Python cria os dois GBAs e seus ELFs, com os hashes usados nas provas. [Montagem da candidata](../../mods/hoenn/gen1-4-joint/README.md) · [Plano da IA 1](../IA1-INTEGRACAO-GEN1-4.md)
+A IA 5 incorporou Porygon e Arceus às duas ROMs da IA 2 do #154 e usou as duas saídas para os retestes no mGBA 0.10.5, com avanço de quadros sem limite de velocidade. As baterias de percurso usam texto FAST. A reprodução com Python cria os dois GBAs e seus ELFs, com os hashes usados nas provas. [Montagem da candidata](../../mods/hoenn/gen1-4-joint/README.md) · [Plano da IA 1](../IA1-INTEGRACAO-GEN1-4.md)
 
 | Percurso | O que foi conferido por edição |
 | --- | --- |
@@ -8,9 +8,9 @@ A IA 5 assumiu a montagem que dependia da IA 1 e usou as duas saídas para os re
 | Phione e Pokédex | Manaphy e Ditto geraram Phione nas duas ordens de depósito. A espécie e a personalidade persistiram depois da eclosão e do Continue. O cruzamento de Phione com Ditto ficou sem ovo. Oito fichas exibiram as dicas corretas, incluindo a origem de Phione sem marcador de captura selvagem. |
 | Sete costas e sete pousadas | O mesmo save do #151 abriu em cada ponto da candidata. Nas costas 01, 02, 03, 11, 21, 23 e 25, o personagem atravessou de Surf, salvou no mar, reabriu e voltou fisicamente à origem. Das sete pousadas de Sevii, saiu pela porta até a posição correspondente no cais. |
 | Prisão Galactic | Nos centros das três celas, a colisão foi 3 antes do desfecho e 0 nas duas baterias de campanha concluída. O personagem alcançou a pé os três centros e reabriu o jogo junto à cela leste. |
-| S.S. Tidal, Frontier e PWT | Com o campeão e seu bilhete, o teste começou diante do atendente de Lilycove. O personagem embarcou, encontrou Scott, descansou na cabine e reabriu a partida em Slateport. O serviço mundial de Dewford também foi testado com 17, 18 e 20 insígnias, após a vitória sem título e com o serviço regular ativo. A praça liberou os controles depois da vitória e com cinco insígnias. |
+| S.S. Tidal, Frontier e PWT | Com o campeão e seu bilhete, o teste começou diante do atendente de Lilycove. O personagem embarcou, encontrou Scott, descansou na cabine e reabriu a partida em Slateport. Na mesma partida, embarcou em Slateport para a Frontier, atravessou a praça e a recepção, entrou no Battle Dome e aceitou a viagem ao PWT. Salvou no saguão, reabriu e caminhou. O serviço mundial de Dewford também foi testado com 17, 18 e 20 insígnias, após a vitória sem título e com o serviço regular ativo. A praça liberou os controles depois da vitória e com cinco insígnias. |
 | Porygon e Arceus | O capítulo ficou bloqueado antes da conclusão da Galactic. Nas duas variantes de pós-jogo, o jogador passou pelas nove etapas, errou uma nota, resolveu o teclado e retomou três saves. A disponibilidade do encontro original de Arceus acompanhou a captura anterior. |
-| Chromium | O player abriu o GBA local de cada edição, identificou seu SHA-256, exibiu o jogo em canvas e exportou estado após 362 quadros. |
+| Chromium | O player abriu o GBA local de cada edição, identificou seu SHA-256, exibiu o jogo em canvas e exportou estado após mais de 360 quadros. |
 
 ## Provas e repetição
 
@@ -22,7 +22,7 @@ O comando abaixo repete os percursos da Normal. Extraia o ZIP de provas, gere a 
 python3 Aqui/ia5-homologacao/percursos.py \
   --edicao Normal --source /tmp/fonte-normal --library /tmp/mgba-bridge.so \
   --rom /tmp/journey-gen1-4/Pokemon-Journey-Gen1-4-Normal.gba \
-  --sha256 75ff49f8356ac9ba9d9e7dfc8f22509f72554d9ed30e096db9bba2df88765495 \
+  --sha256 7c04ba73375454fff65d07d11ee07404458ced2b7a79e5167e4989b0f58acbb3 \
   --saves /tmp/provas-normal/origens --saida /tmp/reteste-costas
 
 python3 Aqui/ia5-homologacao/pos_jogo.py \

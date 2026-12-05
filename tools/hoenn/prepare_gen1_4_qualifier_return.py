@@ -20,15 +20,6 @@ class ParentBuild:
 
 
 PARENTS = {
-    "coastal-avatar": ParentBuild(
-        {
-            "Normal": "ea0e591174b9f654697a0773bf47e02dfb72d8c5e262cf6465f9ab788b4787d5",
-            "Hard": "b3156c41640662fe36c550869bc5c1b2f30d22a7135249ab063fbf27388f2555",
-        },
-        0x3EF1DF,
-        bytes.fromhex("23 45 13 17 08 21 0d 80 00 00 06 01 2c f5 3e 08 05 14 f2 3e 08"),
-        0x3EF52B,
-    ),
     "coastal-frontier": ParentBuild(
         {
             "Hard": "51638913bf492024b18b83a0c3e6195b857333f5915267da2de67eb27eb2d4cd",
@@ -53,6 +44,15 @@ PARENTS = {
         0x3EF057,
         bytes.fromhex("23 45 13 17 08 21 0d 80 00 00 06 01 a4 f3 3e 08 05 8c f0 3e 08"),
         0x3EF3A3,
+    ),
+    "avatar-coast": ParentBuild(
+        {
+            "Hard": "6a3b38f0969812485d5225683598d4a15ffcd5d4ff9b3161ab63afb203d4848b",
+            "Normal": "c6a1fdb045eea770afb9ef755fe89bd75216ffe0dcd207c8503da748eedf2e68",
+        },
+        0x3EF1DF,
+        bytes.fromhex("23 45 13 17 08 21 0d 80 00 00 06 01 2c f5 3e 08 05 14 f2 3e 08"),
+        0x3EF52B,
     ),
 }
 
