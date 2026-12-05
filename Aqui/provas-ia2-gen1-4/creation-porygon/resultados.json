@@ -1,0 +1,352 @@
+{
+  "Normal": {
+    "rom_sha256": "7c04ba73375454fff65d07d11ee07404458ced2b7a79e5167e4989b0f58acbb3",
+    "origem": "mods/hoenn/gen1-4-campaign-retest/coastal-frontier/provas/normal-creation-costa.sav",
+    "origem_sha256": "96f32f7caeaeb4c7121c2f298710992c9ad77322c92c0a5e2059cf7324e9480f",
+    "percursos": {
+      "porygon-primeiro": {
+        "save": "normal-porygon-primeiro.sav",
+        "save_sha256": "fbc6613fc07f792b50444553024fda520c42bfdd4ae999c62854c8c788b7802d",
+        "mapa_e_posicao": [
+          83,
+          11,
+          10,
+          10
+        ],
+        "insignias": [
+          8,
+          8,
+          8
+        ],
+        "equipe": 6,
+        "porygon_etapas": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "arceus_ja_capturado_ao_iniciar_porygon": false,
+        "save_ao_resolver_teclado": "de4f2993ca6267273aa550ba0b9764376a4d2e7477c0b29b445c156dd0399827",
+        "capturas": [
+          {
+            "especie": 483,
+            "sala": [
+              97,
+              27
+            ],
+            "flag": "0x1b02",
+            "master_balls": [
+              4,
+              3
+            ]
+          },
+          {
+            "especie": 484,
+            "sala": [
+              97,
+              28
+            ],
+            "flag": "0x1b18",
+            "master_balls": [
+              3,
+              2
+            ]
+          },
+          {
+            "especie": 487,
+            "sala": [
+              97,
+              29
+            ],
+            "flag": "0x1afa",
+            "master_balls": [
+              2,
+              1
+            ]
+          },
+          {
+            "especie": 493,
+            "sala": [
+              97,
+              30
+            ],
+            "flag": "0x1b32",
+            "master_balls": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "capturas-primeiro": {
+        "save": "normal-capturas-primeiro.sav",
+        "save_sha256": "a4d2dc18259ae1c82af9adb4970694fade85b0d42d4d9fabef00af6104e23cc5",
+        "mapa_e_posicao": [
+          15,
+          2,
+          6,
+          4
+        ],
+        "insignias": [
+          8,
+          8,
+          8
+        ],
+        "equipe": 6,
+        "porygon_etapas": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "arceus_ja_capturado_ao_iniciar_porygon": true,
+        "save_ao_resolver_teclado": "a4d2dc18259ae1c82af9adb4970694fade85b0d42d4d9fabef00af6104e23cc5",
+        "capturas": [
+          {
+            "especie": 483,
+            "sala": [
+              97,
+              27
+            ],
+            "flag": "0x1b02",
+            "master_balls": [
+              4,
+              3
+            ]
+          },
+          {
+            "especie": 484,
+            "sala": [
+              97,
+              28
+            ],
+            "flag": "0x1b18",
+            "master_balls": [
+              3,
+              2
+            ]
+          },
+          {
+            "especie": 487,
+            "sala": [
+              97,
+              29
+            ],
+            "flag": "0x1afa",
+            "master_balls": [
+              2,
+              1
+            ]
+          },
+          {
+            "especie": 493,
+            "sala": [
+              97,
+              30
+            ],
+            "flag": "0x1b32",
+            "master_balls": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "tempo_600_quadros": {
+      "normal": {
+        "segundos": 10.046,
+        "quadro_final_sha256": "cdac0eaa63c569050e0b30c2e19a1e7c8665936379277e29e4c8d9c8aefcd0f4"
+      },
+      "sem_limitador": {
+        "segundos": 0.466,
+        "quadro_final_sha256": "cdac0eaa63c569050e0b30c2e19a1e7c8665936379277e29e4c8d9c8aefcd0f4"
+      }
+    }
+  },
+  "Hard": {
+    "rom_sha256": "2fa4a9a68e445d24101f0c467317203f9935d76f616cbd9080bd2721b6aef6d8",
+    "origem": "mods/hoenn/gen1-4-campaign-retest/coastal-frontier/provas/hard-creation-costa.sav",
+    "origem_sha256": "1982579cb324269e86b6bd3cbce04a07e965a652d4ea62dc6e7031f1eda905f5",
+    "percursos": {
+      "porygon-primeiro": {
+        "save": "hard-porygon-primeiro.sav",
+        "save_sha256": "38e0ace56837df925c683c681f4b049fde0737c40419dfda98104c018dc7f2fa",
+        "mapa_e_posicao": [
+          83,
+          11,
+          10,
+          10
+        ],
+        "insignias": [
+          8,
+          8,
+          8
+        ],
+        "equipe": 6,
+        "porygon_etapas": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "arceus_ja_capturado_ao_iniciar_porygon": false,
+        "save_ao_resolver_teclado": "672ab5a387ff2d04b220712b413b02a39ee98ded1a403ae40cccb0debb6c1bed",
+        "capturas": [
+          {
+            "especie": 483,
+            "sala": [
+              97,
+              27
+            ],
+            "flag": "0x1b02",
+            "master_balls": [
+              4,
+              3
+            ]
+          },
+          {
+            "especie": 484,
+            "sala": [
+              97,
+              28
+            ],
+            "flag": "0x1b18",
+            "master_balls": [
+              3,
+              2
+            ]
+          },
+          {
+            "especie": 487,
+            "sala": [
+              97,
+              29
+            ],
+            "flag": "0x1afa",
+            "master_balls": [
+              2,
+              1
+            ]
+          },
+          {
+            "especie": 493,
+            "sala": [
+              97,
+              30
+            ],
+            "flag": "0x1b32",
+            "master_balls": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "capturas-primeiro": {
+        "save": "hard-capturas-primeiro.sav",
+        "save_sha256": "16a5c3c3cd486405ee236b2097c80eca01e1046c3b1bb95307c81c2402a243c4",
+        "mapa_e_posicao": [
+          15,
+          2,
+          6,
+          4
+        ],
+        "insignias": [
+          8,
+          8,
+          8
+        ],
+        "equipe": 6,
+        "porygon_etapas": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "arceus_ja_capturado_ao_iniciar_porygon": true,
+        "save_ao_resolver_teclado": "16a5c3c3cd486405ee236b2097c80eca01e1046c3b1bb95307c81c2402a243c4",
+        "capturas": [
+          {
+            "especie": 483,
+            "sala": [
+              97,
+              27
+            ],
+            "flag": "0x1b02",
+            "master_balls": [
+              4,
+              3
+            ]
+          },
+          {
+            "especie": 484,
+            "sala": [
+              97,
+              28
+            ],
+            "flag": "0x1b18",
+            "master_balls": [
+              3,
+              2
+            ]
+          },
+          {
+            "especie": 487,
+            "sala": [
+              97,
+              29
+            ],
+            "flag": "0x1afa",
+            "master_balls": [
+              2,
+              1
+            ]
+          },
+          {
+            "especie": 493,
+            "sala": [
+              97,
+              30
+            ],
+            "flag": "0x1b32",
+            "master_balls": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "tempo_600_quadros": {
+      "normal": {
+        "segundos": 10.046,
+        "quadro_final_sha256": "83ee1d9a1321056d94ad6c2751e13dd69be7076fc4fe48e9a91f134075a72033"
+      },
+      "sem_limitador": {
+        "segundos": 0.432,
+        "quadro_final_sha256": "83ee1d9a1321056d94ad6c2751e13dd69be7076fc4fe48e9a91f134075a72033"
+      }
+    }
+  }
+}
