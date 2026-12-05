@@ -1,0 +1,1291 @@
+{
+  "banks": [
+    {
+      "id": 0,
+      "primary": 17533008,
+      "secondary": 17531568,
+      "cut": 640,
+      "art": "hoenn",
+      "donor_palette": 7815744,
+      "slots": [
+        1020,
+        1021,
+        1022,
+        1023
+      ],
+      "palette": 9,
+      "colors": [
+        2,
+        1,
+        8,
+        4,
+        11,
+        13
+      ]
+    },
+    {
+      "id": 1,
+      "primary": 17534784,
+      "secondary": 33407488,
+      "cut": 512,
+      "art": "frlg",
+      "donor_palette": 18268592,
+      "existing_definition": 33407512
+    },
+    {
+      "id": 2,
+      "primary": 17534784,
+      "secondary": 33437264,
+      "cut": 512,
+      "art": "frlg",
+      "donor_palette": 18268592,
+      "existing_definition": 33437288
+    },
+    {
+      "id": 3,
+      "primary": 17534784,
+      "secondary": 17534544,
+      "cut": 512,
+      "art": "frlg",
+      "donor_palette": 18268592,
+      "slots": [
+        988,
+        989,
+        995,
+        996
+      ],
+      "palette": 6,
+      "colors": [
+        1,
+        15,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 4,
+      "primary": 17531088,
+      "secondary": 17531568,
+      "cut": 640,
+      "art": "hoenn",
+      "donor_palette": 7815744,
+      "slots": [
+        1020,
+        1021,
+        1022,
+        1023
+      ],
+      "palette": 9,
+      "colors": [
+        2,
+        1,
+        8,
+        4,
+        11,
+        13
+      ]
+    },
+    {
+      "id": 5,
+      "primary": 17534784,
+      "secondary": 17534496,
+      "cut": 512,
+      "art": "frlg",
+      "donor_palette": 18268592,
+      "slots": [
+        974,
+        975,
+        1006,
+        1007
+      ],
+      "palette": 7,
+      "colors": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": 6,
+      "primary": 17533008,
+      "secondary": 17532888,
+      "cut": 640,
+      "art": "hoenn",
+      "donor_palette": 7815744,
+      "slots": [
+        1020,
+        1021,
+        1022,
+        1023
+      ],
+      "palette": 7,
+      "colors": [
+        1,
+        6,
+        8,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": 7,
+      "primary": 17534784,
+      "secondary": 17534616,
+      "cut": 512,
+      "art": "frlg",
+      "donor_palette": 18268592,
+      "slots": [
+        1020,
+        1021,
+        1022,
+        1023
+      ],
+      "palette": 6,
+      "colors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 8,
+      "primary": 17533008,
+      "secondary": 17532792,
+      "cut": 640,
+      "art": "hoenn",
+      "donor_palette": 7815744,
+      "slots": [
+        1020,
+        1021,
+        1022,
+        1023
+      ],
+      "palette": 10,
+      "colors": [
+        5,
+        7,
+        9,
+        10,
+        11,
+        15
+      ]
+    },
+    {
+      "id": 9,
+      "primary": 17534784,
+      "secondary": 17534712,
+      "cut": 512,
+      "art": "frlg",
+      "donor_palette": 18268592,
+      "slots": [
+        1009,
+        1010,
+        1011,
+        1012
+      ],
+      "palette": 6,
+      "colors": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 10,
+      "primary": 17531088,
+      "secondary": 17532816,
+      "cut": 640,
+      "art": "hoenn",
+      "donor_palette": 7815744,
+      "slots": [
+        1020,
+        1021,
+        1022,
+        1023
+      ],
+      "palette": 7,
+      "colors": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        13
+      ]
+    },
+    {
+      "id": 11,
+      "primary": 17531088,
+      "secondary": 17532888,
+      "cut": 640,
+      "art": "hoenn",
+      "donor_palette": 7815744,
+      "slots": [
+        1020,
+        1021,
+        1022,
+        1023
+      ],
+      "palette": 7,
+      "colors": [
+        1,
+        6,
+        8,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": 12,
+      "primary": 17533008,
+      "secondary": 33420328,
+      "cut": 640,
+      "art": "hoenn",
+      "donor_palette": 7815744,
+      "existing_definition": 33420352
+    }
+  ],
+  "faces": [
+    {
+      "host": "JourneyAtlasCave08",
+      "neighbor": "JourneyAtlasSea124",
+      "host_layout": 21571560,
+      "neighbor_layout": 21599024,
+      "origin": [
+        -4,
+        36
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasCave09",
+      "neighbor": "JourneyAtlasScene018",
+      "host_layout": 21554152,
+      "neighbor_layout": 21588560,
+      "origin": [
+        -31,
+        36
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasCoast03",
+      "neighbor": "JourneyAtlasSea461",
+      "host_layout": 21849136,
+      "neighbor_layout": 21853048,
+      "origin": [
+        0,
+        8
+      ],
+      "reef": 579,
+      "bank": 1
+    },
+    {
+      "host": "JourneyAtlasCoast21",
+      "neighbor": "JourneyAtlasSea474",
+      "host_layout": 21853212,
+      "neighbor_layout": 21862408,
+      "origin": [
+        0,
+        8
+      ],
+      "reef": 579,
+      "bank": 2
+    },
+    {
+      "host": "JourneyAtlasCoast21",
+      "neighbor": "JourneyAtlasSea467",
+      "host_layout": 21853212,
+      "neighbor_layout": 21858708,
+      "origin": [
+        8,
+        2
+      ],
+      "reef": 579,
+      "bank": 2
+    },
+    {
+      "host": "JourneyAtlasDiveMares",
+      "neighbor": "JourneyAtlasSea222",
+      "host_layout": 21658748,
+      "neighbor_layout": 21669336,
+      "origin": [
+        23,
+        12
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene018",
+      "neighbor": "JourneyAtlasSea123",
+      "host_layout": 21588560,
+      "neighbor_layout": 21598668,
+      "origin": [
+        -24,
+        13
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene018",
+      "neighbor": "JourneyAtlasSea146",
+      "host_layout": 21588560,
+      "neighbor_layout": 21612380,
+      "origin": [
+        -24,
+        21
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene018",
+      "neighbor": "JourneyAtlasCave09",
+      "host_layout": 21588560,
+      "neighbor_layout": 21554152,
+      "origin": [
+        31,
+        -36
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene018",
+      "neighbor": "JourneyAtlasSea102",
+      "host_layout": 21588560,
+      "neighbor_layout": 21580116,
+      "origin": [
+        24,
+        -11
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene042",
+      "neighbor": "JourneyAtlasSea238",
+      "host_layout": 21699944,
+      "neighbor_layout": 21682536,
+      "origin": [
+        10,
+        -24
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene047",
+      "neighbor": "JourneyAtlasScene049",
+      "host_layout": 21720476,
+      "neighbor_layout": 21733028,
+      "origin": [
+        0,
+        24
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasScene047",
+      "neighbor": "JourneyAtlasSea289",
+      "host_layout": 21720476,
+      "neighbor_layout": 21719288,
+      "origin": [
+        -6,
+        0
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasScene047",
+      "neighbor": "JourneyAtlasSea296",
+      "host_layout": 21720476,
+      "neighbor_layout": 21721532,
+      "origin": [
+        -6,
+        6
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasScene049",
+      "neighbor": "JourneyAtlasScene047",
+      "host_layout": 21733028,
+      "neighbor_layout": 21720476,
+      "origin": [
+        0,
+        -24
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene062",
+      "neighbor": "JourneyAtlasScene064",
+      "host_layout": 21766532,
+      "neighbor_layout": 21784480,
+      "origin": [
+        -39,
+        16
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasScene064",
+      "neighbor": "JourneyAtlasSea391",
+      "host_layout": 21784480,
+      "neighbor_layout": 21803124,
+      "origin": [
+        10,
+        41
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene064",
+      "neighbor": "JourneyAtlasScene062",
+      "host_layout": 21784480,
+      "neighbor_layout": 21766532,
+      "origin": [
+        39,
+        -16
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene064",
+      "neighbor": "JourneyAtlasSea346",
+      "host_layout": 21784480,
+      "neighbor_layout": 21772324,
+      "origin": [
+        34,
+        -6
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene072",
+      "neighbor": "JourneyAtlasScene073",
+      "host_layout": 21824668,
+      "neighbor_layout": 21826268,
+      "origin": [
+        -20,
+        7
+      ],
+      "reef": 505,
+      "bank": 4
+    },
+    {
+      "host": "JourneyAtlasScene072",
+      "neighbor": "JourneyAtlasSea395",
+      "host_layout": 21824668,
+      "neighbor_layout": 21805956,
+      "origin": [
+        15,
+        -23
+      ],
+      "reef": 505,
+      "bank": 4
+    },
+    {
+      "host": "JourneyAtlasScene073",
+      "neighbor": "JourneyAtlasScene072",
+      "host_layout": 21826268,
+      "neighbor_layout": 21824668,
+      "origin": [
+        20,
+        -7
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene074",
+      "neighbor": "JourneyAtlasSea451",
+      "host_layout": 21835528,
+      "neighbor_layout": 21848920,
+      "origin": [
+        -3,
+        10
+      ],
+      "reef": 579,
+      "bank": 5
+    },
+    {
+      "host": "JourneyAtlasScene074",
+      "neighbor": "JourneyAtlasSea452",
+      "host_layout": 21835528,
+      "neighbor_layout": 21848972,
+      "origin": [
+        28,
+        10
+      ],
+      "reef": 579,
+      "bank": 5
+    },
+    {
+      "host": "JourneyAtlasScene077",
+      "neighbor": "JourneyAtlasSea486",
+      "host_layout": 21857892,
+      "neighbor_layout": 21870120,
+      "origin": [
+        16,
+        27
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene077",
+      "neighbor": "JourneyAtlasSea467",
+      "host_layout": 21857892,
+      "neighbor_layout": 21858708,
+      "origin": [
+        -8,
+        2
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene077",
+      "neighbor": "JourneyAtlasSea474",
+      "host_layout": 21857892,
+      "neighbor_layout": 21862408,
+      "origin": [
+        -16,
+        8
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene077",
+      "neighbor": "JourneyAtlasSea468",
+      "host_layout": 21857892,
+      "neighbor_layout": 21858864,
+      "origin": [
+        86,
+        2
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene078",
+      "neighbor": "JourneyAtlasSea499",
+      "host_layout": 21865944,
+      "neighbor_layout": 21881368,
+      "origin": [
+        2,
+        33
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasScene078",
+      "neighbor": "JourneyAtlasSea468",
+      "host_layout": 21865944,
+      "neighbor_layout": 21858864,
+      "origin": [
+        0,
+        -6
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea102",
+      "neighbor": "JourneyAtlasScene018",
+      "host_layout": 21580116,
+      "neighbor_layout": 21588560,
+      "origin": [
+        -24,
+        11
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea120",
+      "neighbor": "JourneyAtlasSea124",
+      "host_layout": 21598024,
+      "neighbor_layout": 21599024,
+      "origin": [
+        3,
+        3
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea121",
+      "neighbor": "JourneyAtlasSea124",
+      "host_layout": 21598084,
+      "neighbor_layout": 21599024,
+      "origin": [
+        0,
+        3
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea123",
+      "neighbor": "JourneyAtlasScene018",
+      "host_layout": 21598668,
+      "neighbor_layout": 21588560,
+      "origin": [
+        24,
+        -13
+      ],
+      "reef": 505,
+      "bank": 6
+    },
+    {
+      "host": "JourneyAtlasSea124",
+      "neighbor": "JourneyAtlasSea120",
+      "host_layout": 21599024,
+      "neighbor_layout": 21598024,
+      "origin": [
+        -3,
+        -3
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea124",
+      "neighbor": "JourneyAtlasSea125",
+      "host_layout": 21599024,
+      "neighbor_layout": 21599380,
+      "origin": [
+        32,
+        0
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea124",
+      "neighbor": "JourneyAtlasCave08",
+      "host_layout": 21599024,
+      "neighbor_layout": 21571560,
+      "origin": [
+        4,
+        -36
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea124",
+      "neighbor": "JourneyAtlasSea121",
+      "host_layout": 21599024,
+      "neighbor_layout": 21598084,
+      "origin": [
+        0,
+        -3
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea125",
+      "neighbor": "JourneyAtlasSea124",
+      "host_layout": 21599380,
+      "neighbor_layout": 21599024,
+      "origin": [
+        -32,
+        0
+      ],
+      "reef": 505,
+      "bank": 6
+    },
+    {
+      "host": "JourneyAtlasSea143",
+      "neighbor": "JourneyAtlasSea144",
+      "host_layout": 21610864,
+      "neighbor_layout": 21611412,
+      "origin": [
+        3,
+        0
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea144",
+      "neighbor": "JourneyAtlasSea143",
+      "host_layout": 21611412,
+      "neighbor_layout": 21610864,
+      "origin": [
+        -3,
+        0
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea144",
+      "neighbor": "JourneyAtlasSea150",
+      "host_layout": 21611412,
+      "neighbor_layout": 21613184,
+      "origin": [
+        -32,
+        2
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea144",
+      "neighbor": "JourneyAtlasSea145",
+      "host_layout": 21611412,
+      "neighbor_layout": 21611960,
+      "origin": [
+        32,
+        0
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea145",
+      "neighbor": "JourneyAtlasSea144",
+      "host_layout": 21611960,
+      "neighbor_layout": 21611412,
+      "origin": [
+        -32,
+        0
+      ],
+      "reef": 505,
+      "bank": 6
+    },
+    {
+      "host": "JourneyAtlasSea146",
+      "neighbor": "JourneyAtlasScene018",
+      "host_layout": 21612380,
+      "neighbor_layout": 21588560,
+      "origin": [
+        24,
+        -21
+      ],
+      "reef": 505,
+      "bank": 6
+    },
+    {
+      "host": "JourneyAtlasSea150",
+      "neighbor": "JourneyAtlasSea144",
+      "host_layout": 21613184,
+      "neighbor_layout": 21611412,
+      "origin": [
+        32,
+        -2
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea183",
+      "neighbor": "JourneyAtlasSea186",
+      "host_layout": 21643256,
+      "neighbor_layout": 21644404,
+      "origin": [
+        0,
+        1
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea186",
+      "neighbor": "JourneyAtlasSea183",
+      "host_layout": 21644404,
+      "neighbor_layout": 21643256,
+      "origin": [
+        0,
+        -1
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea200",
+      "neighbor": "JourneyAtlasSea201",
+      "host_layout": 21654280,
+      "neighbor_layout": 21654828,
+      "origin": [
+        24,
+        0
+      ],
+      "reef": 579,
+      "bank": 7
+    },
+    {
+      "host": "JourneyAtlasSea201",
+      "neighbor": "JourneyAtlasSea200",
+      "host_layout": 21654828,
+      "neighbor_layout": 21654280,
+      "origin": [
+        -24,
+        0
+      ],
+      "reef": 505,
+      "bank": 8
+    },
+    {
+      "host": "JourneyAtlasSea222",
+      "neighbor": "JourneyAtlasDiveMares",
+      "host_layout": 21669336,
+      "neighbor_layout": 21658748,
+      "origin": [
+        -23,
+        -12
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea237",
+      "neighbor": "JourneyAtlasSea243",
+      "host_layout": 21682116,
+      "neighbor_layout": 21686556,
+      "origin": [
+        24,
+        8
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea238",
+      "neighbor": "JourneyAtlasScene042",
+      "host_layout": 21682536,
+      "neighbor_layout": 21699944,
+      "origin": [
+        -10,
+        24
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea243",
+      "neighbor": "JourneyAtlasSea237",
+      "host_layout": 21686556,
+      "neighbor_layout": 21682116,
+      "origin": [
+        -24,
+        -8
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea261",
+      "neighbor": "JourneyAtlasSea289",
+      "host_layout": 21706724,
+      "neighbor_layout": 21719288,
+      "origin": [
+        0,
+        26
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea289",
+      "neighbor": "JourneyAtlasScene047",
+      "host_layout": 21719288,
+      "neighbor_layout": 21720476,
+      "origin": [
+        6,
+        0
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea289",
+      "neighbor": "JourneyAtlasSea261",
+      "host_layout": 21719288,
+      "neighbor_layout": 21706724,
+      "origin": [
+        0,
+        -26
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea296",
+      "neighbor": "JourneyAtlasScene047",
+      "host_layout": 21721532,
+      "neighbor_layout": 21720476,
+      "origin": [
+        6,
+        -6
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea340",
+      "neighbor": "JourneyAtlasSea346",
+      "host_layout": 21767464,
+      "neighbor_layout": 21772324,
+      "origin": [
+        32,
+        8
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea346",
+      "neighbor": "JourneyAtlasScene064",
+      "host_layout": 21772324,
+      "neighbor_layout": 21784480,
+      "origin": [
+        -34,
+        6
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea346",
+      "neighbor": "JourneyAtlasSea340",
+      "host_layout": 21772324,
+      "neighbor_layout": 21767464,
+      "origin": [
+        -32,
+        -8
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea374",
+      "neighbor": "JourneyAtlasSea381",
+      "host_layout": 21787944,
+      "neighbor_layout": 21790908,
+      "origin": [
+        0,
+        4
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea381",
+      "neighbor": "JourneyAtlasSea374",
+      "host_layout": 21790908,
+      "neighbor_layout": 21787944,
+      "origin": [
+        0,
+        -4
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea391",
+      "neighbor": "JourneyAtlasSea394",
+      "host_layout": 21803124,
+      "neighbor_layout": 21805552,
+      "origin": [
+        0,
+        1
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea391",
+      "neighbor": "JourneyAtlasScene064",
+      "host_layout": 21803124,
+      "neighbor_layout": 21784480,
+      "origin": [
+        -10,
+        -41
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea394",
+      "neighbor": "JourneyAtlasSea391",
+      "host_layout": 21805552,
+      "neighbor_layout": 21803124,
+      "origin": [
+        0,
+        -1
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea395",
+      "neighbor": "JourneyAtlasScene072",
+      "host_layout": 21805956,
+      "neighbor_layout": 21824668,
+      "origin": [
+        -15,
+        23
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea425",
+      "neighbor": "JourneyAtlasSea452",
+      "host_layout": 21832920,
+      "neighbor_layout": 21848972,
+      "origin": [
+        -1,
+        15
+      ],
+      "reef": 579,
+      "bank": 5
+    },
+    {
+      "host": "JourneyAtlasSea440",
+      "neighbor": "JourneyAtlasSea441",
+      "host_layout": 21842844,
+      "neighbor_layout": 21843392,
+      "origin": [
+        15,
+        0
+      ],
+      "reef": 579,
+      "bank": 9
+    },
+    {
+      "host": "JourneyAtlasSea441",
+      "neighbor": "JourneyAtlasSea440",
+      "host_layout": 21843392,
+      "neighbor_layout": 21842844,
+      "origin": [
+        -15,
+        0
+      ],
+      "reef": 505,
+      "bank": 10
+    },
+    {
+      "host": "JourneyAtlasSea445",
+      "neighbor": "JourneyAtlasSea446",
+      "host_layout": 21845584,
+      "neighbor_layout": 21846132,
+      "origin": [
+        32,
+        0
+      ],
+      "reef": 505,
+      "bank": 11
+    },
+    {
+      "host": "JourneyAtlasSea446",
+      "neighbor": "JourneyAtlasSea445",
+      "host_layout": 21846132,
+      "neighbor_layout": 21845584,
+      "origin": [
+        -32,
+        0
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea449",
+      "neighbor": "JourneyAtlasSea459",
+      "host_layout": 21848288,
+      "neighbor_layout": 21852816,
+      "origin": [
+        -32,
+        9
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea451",
+      "neighbor": "JourneyAtlasScene074",
+      "host_layout": 21848920,
+      "neighbor_layout": 21835528,
+      "origin": [
+        3,
+        -10
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea452",
+      "neighbor": "JourneyAtlasScene074",
+      "host_layout": 21848972,
+      "neighbor_layout": 21835528,
+      "origin": [
+        -28,
+        -10
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea452",
+      "neighbor": "JourneyAtlasSea425",
+      "host_layout": 21848972,
+      "neighbor_layout": 21832920,
+      "origin": [
+        1,
+        -15
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea459",
+      "neighbor": "JourneyAtlasSea449",
+      "host_layout": 21852816,
+      "neighbor_layout": 21848288,
+      "origin": [
+        32,
+        -9
+      ],
+      "reef": 579,
+      "bank": 3
+    },
+    {
+      "host": "JourneyAtlasSea461",
+      "neighbor": "JourneyAtlasCoast03",
+      "host_layout": 21853048,
+      "neighbor_layout": 21849136,
+      "origin": [
+        0,
+        -8
+      ],
+      "reef": 505,
+      "bank": 12
+    },
+    {
+      "host": "JourneyAtlasSea467",
+      "neighbor": "JourneyAtlasCoast21",
+      "host_layout": 21858708,
+      "neighbor_layout": 21853212,
+      "origin": [
+        -8,
+        -2
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea467",
+      "neighbor": "JourneyAtlasScene077",
+      "host_layout": 21858708,
+      "neighbor_layout": 21857892,
+      "origin": [
+        8,
+        -2
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea468",
+      "neighbor": "JourneyAtlasScene078",
+      "host_layout": 21858864,
+      "neighbor_layout": 21865944,
+      "origin": [
+        0,
+        6
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea468",
+      "neighbor": "JourneyAtlasScene077",
+      "host_layout": 21858864,
+      "neighbor_layout": 21857892,
+      "origin": [
+        -86,
+        -2
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea474",
+      "neighbor": "JourneyAtlasScene077",
+      "host_layout": 21862408,
+      "neighbor_layout": 21857892,
+      "origin": [
+        16,
+        -8
+      ],
+      "reef": 505,
+      "bank": 12
+    },
+    {
+      "host": "JourneyAtlasSea474",
+      "neighbor": "JourneyAtlasCoast21",
+      "host_layout": 21862408,
+      "neighbor_layout": 21853212,
+      "origin": [
+        0,
+        -8
+      ],
+      "reef": 505,
+      "bank": 12
+    },
+    {
+      "host": "JourneyAtlasSea486",
+      "neighbor": "JourneyAtlasScene077",
+      "host_layout": 21870120,
+      "neighbor_layout": 21857892,
+      "origin": [
+        -16,
+        -27
+      ],
+      "reef": 505,
+      "bank": 0
+    },
+    {
+      "host": "JourneyAtlasSea499",
+      "neighbor": "JourneyAtlasScene078",
+      "host_layout": 21881368,
+      "neighbor_layout": 21865944,
+      "origin": [
+        -2,
+        -33
+      ],
+      "reef": 505,
+      "bank": 0
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+[
+  {
+    "familia": "editions",
+    "edicao": "Hard",
+    "sha256": "f137a35c152033a9a1a4251e8ab338ee62d45d3f3ff5bca682a6536a8e79549b",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1
+  },
+  {
+    "familia": "editions",
+    "edicao": "Normal",
+    "sha256": "8645fd081c45f9655d0696bdb7b649113cf174b96a5be09e243beb3b8664a05b",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1
+  },
+  {
+    "familia": "postgame",
+    "edicao": "Hard",
+    "sha256": "d69262efbb4687abe92335390aa873aa5c2c4ea0edf448bc400912dcf0a9a276",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1
+  },
+  {
+    "familia": "postgame",
+    "edicao": "Normal",
+    "sha256": "31a79d2944f45722efd6f13aea837ad85c2964177bd9e337f6c28fcb2bc6026a",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1
+  },
+  {
+    "familia": "avatar",
+    "edicao": "Hard",
+    "sha256": "3fae1139f5a891d4ddaeba875a09eda6e3a1d90e3406339da65512661b4a2b76",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1
+  },
+  {
+    "familia": "avatar",
+    "edicao": "Normal",
+    "sha256": "8d6c7d94df6dcb3853127772ec17a6c85e3fec669758a714f9a35d07570741ab",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1
+  },
+  {
+    "familia": "joint",
+    "edicao": "Normal",
+    "sha256": "35a1b63512094c707eb9c83bf9945f9cd61d22284c9310746cd289dd53201207",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1,
+    "intervalos_do_capitulo": 3
+  },
+  {
+    "familia": "joint",
+    "edicao": "Hard",
+    "sha256": "586f1de5b52425e63eb744ef9e22c9ed884a5d4637a6bd7a741549bc08ca7cb6",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1,
+    "intervalos_do_capitulo": 3
+  },
+  {
+    "familia": "158",
+    "edicao": "Normal",
+    "sha256": "5b33b7c185cf63debefb0c10eda61b889da1400802343799c652eb12058cb0c8",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1,
+    "blocos_atlas_v10": 27
+  },
+  {
+    "familia": "158",
+    "edicao": "Hard",
+    "sha256": "3b6d24de9e748cee099caa4558b5c79c23a585bbc1bb63a0a47e08bf9bd19fb1",
+    "mapas": 2047,
+    "retirado": 273,
+    "bloqueado": 74,
+    "prototipo": 1,
+    "blocos_atlas_v10": 27
+  }
+]
