@@ -20,6 +20,8 @@ ARENA_BROWSER_EVIDENCE = ROOT / 'mods/hoenn/versions-validation/browser-pwt-aren
 
 
 def browser_evidence(release):
+    if release.get('validation_scope') == 'gen1-4-atlas-campaign':
+        return ROOT / 'mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json'
     if release.get('validation_scope') == 'atlas-approved-routes':
         return ROOT / 'mods/hoenn/versions-validation/browser-atlas-approved/browser-versions.json'
     if release.get('validation_scope') == 'phione-frontier':
@@ -90,7 +92,9 @@ def stage_current_editions(site, release):
         if scope == 'phione-frontier':
             from verify_atlas_approved_routes import DIRECTORY, MAP, stage as stage_approved, sha
             profiles = stage_approved(games, profiles)
-            scope = 'atlas-approved-routes'
+            from verify_gen1_4_atlas_campaign import stage as stage_campaign
+            profiles = stage_campaign(games, profiles)
+            scope = 'gen1-4-atlas-campaign'
             chart = DIRECTORY / MAP
             chart_hash = sha(chart.read_bytes())
         variants = [{key: row[key] for key in ('file', 'bytes', 'max_national', 'perfect_trainer_ivs')}

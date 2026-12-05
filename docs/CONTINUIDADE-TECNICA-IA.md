@@ -1,3 +1,7 @@
+## 5/12/2026 · Campanha Gen 1–4 no Atlas de seis cortes
+
+O autor autorizou a IA 2 a publicar e pediu “continue levando em conta mudanças aplicadas neste meio tempo”. A montagem para o Pages reúne a campanha dos #155–#157 com os seis cortes de rotas do #158. A Normal ficou em `ad3729f5` e a Hard em `c696cdd3`. As duas passaram pelos saves de geometria 9 e 10, pelos três desvios e pelas oito divisas no mGBA. Play e Download entregaram os mesmos bytes na montagem local. O workflow de publicação repete os testes no endereço público após o merge. [Patches, resultados e reprodução](../mods/hoenn/gen1-4-atlas-campaign/README.md)
+
 ## 5/12/2026 · IA 5 incorpora Porygon ao lote da IA 2 e homologa a integração
 
 As duas Gen 1–4 partem dos GBAs do #154 e incluem o capítulo de Porygon e Arceus do #153. O manifesto em mods/hoenn/gen1-4-joint/validation.json identifica Normal (7c04ba73), Hard (2fa4a9a6) e o ELF de cada edição. O mGBA cobriu as quatro aberturas, os rivais, a creche, a Pokédex, as sete travessias costeiras, as sete pousadas, a prisão, o primeiro S.S. Tidal até o PWT e os três estados de campanha do capítulo. As baterias e a cobertura por edição estão em Aqui/ia5-homologacao/. A publicação e a conferência dos bytes de Play e Download no Pages seguem com a IA 1.

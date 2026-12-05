@@ -1,6 +1,8 @@
 # ROMs de Pokémon Journey
 
-Baixe a sua edição com os seis cortes de rotas na pasta [atlas-ABE-HJK](atlas-ABE-HJK/). [Ver o mapa](../mods/hoenn/atlas-approved-routes/mapa-ABE-HJK.png)
+O player oferece as duas Gen 1–4 com a campanha de Porygon e os seis cortes de rotas. Selecione Normal ou Hard e clique em **Download .gba**. [Jogar ou baixar](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) · [Hashes da campanha](../mods/hoenn/gen1-4-atlas-campaign/validation.json)
+
+Os cinco GBAs do #158 estão na pasta da distribuição daquele Atlas. [Arquivos do #158](atlas-ABE-HJK/) · [Mapa](../mods/hoenn/atlas-approved-routes/mapa-ABE-HJK.png)
 
 ## Arquivos-base do Atlas 172
 

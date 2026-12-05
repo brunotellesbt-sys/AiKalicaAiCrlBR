@@ -1,0 +1,440 @@
+{
+  "rom_sha256": "c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2",
+  "saves": {
+    "A": {
+      "first": [
+        [
+          90,
+          94
+        ],
+        [
+          8,
+          17
+        ],
+        10
+      ],
+      "second": [
+        [
+          90,
+          94
+        ],
+        [
+          8,
+          17
+        ],
+        10
+      ],
+      "saved_sha256": "d779279864f3aacb971f4ed944014197d7718c33b41a3ed271d6e8253dce7934"
+    },
+    "B": {
+      "first": [
+        [
+          93,
+          0
+        ],
+        [
+          4,
+          6
+        ],
+        10
+      ],
+      "second": [
+        [
+          93,
+          0
+        ],
+        [
+          4,
+          6
+        ],
+        10
+      ],
+      "saved_sha256": "0f99d8987cba6392a86e5c8ac9910f1225ff2d19d2b59f66307b8ba98581b276"
+    },
+    "E": {
+      "first": [
+        [
+          91,
+          75
+        ],
+        [
+          15,
+          18
+        ],
+        10
+      ],
+      "second": [
+        [
+          91,
+          75
+        ],
+        [
+          15,
+          18
+        ],
+        10
+      ],
+      "saved_sha256": "0b28ece7da2684bdeb59c0cf7a47ba68cb7a01571be8cf2bd4ad0a1a91701b32"
+    }
+  },
+  "barriers": [
+    "A-west",
+    "A-south",
+    "A-north-shore",
+    "A-east-shore",
+    "A-island",
+    "B-north",
+    "B-east",
+    "E-west",
+    "E-east"
+  ],
+  "trips": {
+    "A": {
+      "waypoints": [
+        [
+          "JourneyAtlasSea101",
+          12,
+          12
+        ],
+        [
+          "JourneyAtlasSea101",
+          12,
+          28
+        ],
+        [
+          "JourneyAtlasScene015",
+          30,
+          37
+        ],
+        [
+          "JourneyAtlasScene015",
+          20,
+          31
+        ],
+        [
+          "JourneyAtlasScene015",
+          20,
+          30
+        ],
+        [
+          "JourneyAtlasScene015",
+          20,
+          31
+        ],
+        [
+          "JourneyAtlasScene015",
+          30,
+          37
+        ],
+        [
+          "JourneyAtlasSea101",
+          12,
+          28
+        ],
+        [
+          "JourneyAtlasSea101",
+          12,
+          12
+        ]
+      ],
+      "steps": 178
+    },
+    "B": {
+      "waypoints": [
+        [
+          "JourneyAtlasSea300",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea300",
+          20,
+          4
+        ],
+        [
+          "JourneyAtlasSea300",
+          20,
+          20
+        ],
+        [
+          "JourneyAtlasSea300",
+          20,
+          4
+        ],
+        [
+          "JourneyAtlasSea300",
+          4,
+          4
+        ]
+      ],
+      "steps": 64
+    },
+    "E": {
+      "waypoints": [
+        [
+          "JourneyAtlasSea187",
+          4,
+          20
+        ],
+        [
+          "JourneyAtlasSea170",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasScene028",
+          18,
+          2
+        ],
+        [
+          "JourneyAtlasScene028",
+          15,
+          18
+        ],
+        [
+          "JourneyAtlasScene028",
+          18,
+          2
+        ],
+        [
+          "JourneyAtlasSea170",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea187",
+          4,
+          20
+        ]
+      ],
+      "steps": 166
+    }
+  },
+  "crossings": [
+    [
+      "JourneyAtlasSea101",
+      "JourneyAtlasSea107",
+      15
+    ],
+    [
+      "JourneyAtlasSea107",
+      "JourneyAtlasScene015",
+      15
+    ],
+    [
+      "JourneyAtlasScene015",
+      "JourneyAtlasSea107",
+      15
+    ],
+    [
+      "JourneyAtlasSea107",
+      "JourneyAtlasSea101",
+      15
+    ],
+    [
+      "JourneyAtlasSea187",
+      "JourneyAtlasSea170",
+      15
+    ],
+    [
+      "JourneyAtlasSea170",
+      "JourneyAtlasScene028",
+      15
+    ],
+    [
+      "JourneyAtlasScene028",
+      "JourneyAtlasSea170",
+      15
+    ],
+    [
+      "JourneyAtlasSea170",
+      "JourneyAtlasSea187",
+      15
+    ]
+  ],
+  "dry_landing": [
+    "JourneyAtlasScene015",
+    20,
+    30
+  ],
+  "porygon": {
+    "blocked": {
+      "galactic": 0,
+      "quest": 0,
+      "rom_sha256": "c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2",
+      "source_save_sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1"
+    },
+    "wild": {
+      "galactic": 7,
+      "protagonist": 1,
+      "previous_arceus_capture": false,
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rejected_first_note": true,
+      "saved_after_second_memory": "1febccc770a2ebb440fd5ab8917d29f5243fa901561560e68813f62c1b255da2",
+      "saved_after_first_note": "e4a060d2f050694c6bd8987c4940770e586765e37a118e6fd34180b28ee7494f",
+      "ending_save": "0aa7e130bb7471c619b68508a7ed4f9098272341968820e1656a87f2be9c6e25",
+      "original_encounter_visible": true,
+      "rom_sha256": "c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2",
+      "source_save_sha256": "3e8bea5cc5a00364cd72fdabe825e8867667535758ad2b59742833085577b3da"
+    },
+    "caught": {
+      "galactic": 7,
+      "protagonist": 1,
+      "previous_arceus_capture": true,
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rejected_first_note": true,
+      "saved_after_second_memory": "ab6555ec4e4b533b606c6c926884f0a5f0e6dc2bdf18067e085faa2f9ff34495",
+      "saved_after_first_note": "d60db6ae599ed1a50cdcc47083055de116bad240cf1aba47d0242c4bda87af1b",
+      "ending_save": "783636299d607a8a197685c2f6b69e2355bb71ca5d4a1d4299bc04a3b81aaed5",
+      "original_encounter_visible": false,
+      "rom_sha256": "c696cdd3eb2e71ba93625e15d1e8d35e9ab7855f981abf1f41b144da947ea8f2",
+      "source_save_sha256": "782f2659c52e32405ce5497c8f6e9e6be467017c302caad8192c0ab68f6de9ca"
+    }
+  },
+  "legacy": {
+    "legadoteclas": {
+      "antes": {
+        "mapa": [
+          15,
+          2
+        ],
+        "xy": [
+          5,
+          4
+        ],
+        "capitulo": 6,
+        "avatar": 1,
+        "arceus": true
+      },
+      "depois": {
+        "mapa": [
+          15,
+          2
+        ],
+        "xy": [
+          6,
+          4
+        ],
+        "capitulo": 8,
+        "avatar": 1,
+        "arceus": true
+      },
+      "save_sha256": "9cc8decf7dfd28729fe88fa65fb92b0193ffcb74733ea1d63458ebcf65107a33",
+      "arquivo": "mods/hoenn/porygon-prayer/provas/hard-teclas.sav"
+    },
+    "legadoepilogo": {
+      "antes": {
+        "mapa": [
+          15,
+          2
+        ],
+        "xy": [
+          6,
+          4
+        ],
+        "capitulo": 8,
+        "avatar": 1,
+        "arceus": true
+      },
+      "depois": {
+        "mapa": [
+          83,
+          11
+        ],
+        "xy": [
+          11,
+          9
+        ],
+        "capitulo": 8,
+        "avatar": 1,
+        "arceus": true
+      },
+      "save_sha256": "cdbf6455b1c6b6c7369d6d9913e4c8b735fa92de8354f3a71e0d40c228ef8a98",
+      "arquivo": "mods/hoenn/porygon-prayer/provas/hard-final.sav"
+    },
+    "pwt": {
+      "antes": {
+        "mapa": [
+          84,
+          0
+        ],
+        "xy": [
+          11,
+          14
+        ],
+        "capitulo": 0,
+        "avatar": 1,
+        "arceus": false
+      },
+      "depois": {
+        "mapa": [
+          84,
+          0
+        ],
+        "xy": [
+          10,
+          14
+        ],
+        "capitulo": 0,
+        "avatar": 1,
+        "arceus": false
+      },
+      "save_sha256": "6107f0dbfab1b7eafaa623f7f5454709b5b90c7ed3c8c18b8f3e1e15a001b931",
+      "arquivo": "mods/hoenn/avatar-coast-campaign/provas/hard-pwt.sav"
+    },
+    "cela-red": {
+      "antes": {
+        "mapa": [
+          83,
+          21
+        ],
+        "xy": [
+          24,
+          6
+        ],
+        "capitulo": 0,
+        "avatar": 1,
+        "arceus": false
+      },
+      "depois": {
+        "mapa": [
+          83,
+          21
+        ],
+        "xy": [
+          23,
+          6
+        ],
+        "capitulo": 0,
+        "avatar": 1,
+        "arceus": false
+      },
+      "save_sha256": "b4662bc7f00bfc1c1c4b761851819eac41f319001ec9f4b311a7969bfc6fe631",
+      "arquivo": "mods/hoenn/avatar-coast-campaign/provas/hard-cela-red.sav"
+    }
+  },
+  "quartet": {
+    "porygon-primeiro": "38e0ace56837df925c683c681f4b049fde0737c40419dfda98104c018dc7f2fa",
+    "capturas-primeiro": "16a5c3c3cd486405ee236b2097c80eca01e1046c3b1bb95307c81c2402a243c4"
+  }
+}

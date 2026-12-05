@@ -7,7 +7,7 @@ const ROOT = path.resolve(__dirname, '../..');
 const gamesDir = process.env.PLAYABLE_GAMES_DIR;
 const manifest = JSON.parse(fs.readFileSync(gamesDir ? path.join(gamesDir, 'versions.json') : path.join(ROOT, 'mods/hoenn/versions/versions.json')));
 const releases = [...manifest.variants];
-const includesTestEdition = ['atlas-surf-layout','atlas-route-pruning','pwt-complete-rosters','sootopolis-rescue','titan-story','crossover-badges','pwt-arena-positions','phione-frontier','atlas-approved-routes','extra-gyms','dewford-coast-safety','generated-area-review','coast-scenery-review','sevii-route-boundaries','game-continuity-review','arrival-coast-review','coastal-ecology','generated-world-audit','badge-story','coastal-closures','sevii-integrated-piers'].includes(manifest.validation_scope);
+const includesTestEdition = ['atlas-surf-layout','atlas-route-pruning','pwt-complete-rosters','sootopolis-rescue','titan-story','crossover-badges','pwt-arena-positions','phione-frontier','atlas-approved-routes','gen1-4-atlas-campaign','extra-gyms','dewford-coast-safety','generated-area-review','coast-scenery-review','sevii-route-boundaries','game-continuity-review','arrival-coast-review','coastal-ecology','generated-world-audit','badge-story','coastal-closures','sevii-integrated-piers'].includes(manifest.validation_scope);
 if (includesTestEdition) releases.push(JSON.parse(fs.readFileSync(gamesDir ? path.join(gamesDir, 'review.json') : path.join(ROOT,'roms/rom-de-teste/review.json'))));
 const OUT = process.env.BROWSER_VALIDATION_OUTPUT || path.join(ROOT, 'mods/hoenn/versions-validation/browser');
 const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
@@ -71,6 +71,18 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
       await page.locator('#edition').selectOption(row.file);
       const download = await page.locator('#download-rom').getAttribute('href');
       if(download !== 'games/' + row.file + '?sha256=' + row.sha256)throw new Error('Wrong edition download');
+      let downloadHash;
+      if (row.max_national === 493 && manifest.validation_scope === 'gen1-4-atlas-campaign') {
+        const event = page.waitForEvent('download');
+        await page.locator('#download-rom').click();
+        const file = await event;
+        const downloadedFile = await file.path();
+        if (!downloadedFile || file.suggestedFilename() !== row.file) throw new Error('Incorrect download filename');
+        const data = fs.readFileSync(downloadedFile);
+        downloadHash = crypto.createHash('sha256').update(data).digest('hex');
+        if (downloadHash !== row.sha256 || data.length !== row.bytes) throw new Error('Download bytes differ from manifest');
+        await file.delete();
+      }
       if (manifest.atlas) {
         const link = page.locator('#current-atlas');
         if (!await link.isVisible() || await link.getAttribute('href') !== manifest.atlas.file + '?sha256=' + manifest.atlas.sha256) {
@@ -97,7 +109,7 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
       if(!await page.locator('#game canvas').count())throw new Error('Missing native renderer');
       if(!await page.locator('#edition').isDisabled())throw new Error('Edition changed during running game');
       await page.screenshot({path:path.join(OUT,row.file+'.png'),fullPage:true});
-      checks.push({file:row.file,rom_sha256:observedHash,downloaded_bytes:bytes.length,actual_game_name:actual.name,native_frames:actual.frames,
+      checks.push({file:row.file,rom_sha256:observedHash,download_sha256:downloadHash,downloaded_bytes:bytes.length,actual_game_name:actual.name,native_frames:actual.frames,
         exported_native_state_bytes:actual.state,distinct_save_identity:true});
       console.log('Bundled mGBA boot passed:',row.file);
       await page.close();
