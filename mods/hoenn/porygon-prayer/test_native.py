@@ -130,10 +130,10 @@ class Run:
         for wait in (120,150,700):
             self.press(1, wait=wait)
         assert self.c.export_save(os.fsencode(path))
-        before = self.location(), self.position(), self.var(0x4083)
+        before = self.location(), self.position(), self.var(0x4083), self.var(0x405f)
         self.c.stop()
         self.boot(path)
-        after = self.location(), self.position(), self.var(0x4083)
+        after = self.location(), self.position(), self.var(0x4083), self.var(0x405f)
         assert before == after, (before, after)
         return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -142,6 +142,7 @@ def exercise(lib, rom, battery, folder, negative=False, field_callback=FIELD):
     run = Run(lib, rom, battery, folder, field_callback)
     try:
         assert run.var(0x4083) == 0
+        protagonist = run.var(0x405f)
         previously_caught = run.flag(0x1b32)
         run.warp(CENTER, 9, 4)
         if negative:
@@ -192,7 +193,8 @@ def exercise(lib, rom, battery, folder, negative=False, field_callback=FIELD):
         run.interact('up', 8)
         run.warp((97, 30), 14, 4)
         assert (1 in run.visible()) != previously_caught
-        return dict(galactic=7, previous_arceus_capture=previously_caught, stages=list(range(9)),
+        assert run.var(0x405f) == protagonist
+        return dict(galactic=7, protagonist=protagonist, previous_arceus_capture=previously_caught, stages=list(range(9)),
                     rejected_first_note=True, saved_after_second_memory=mid,
                     saved_after_first_note=notes, ending_save=final, original_encounter_visible=1 in run.visible())
     finally:

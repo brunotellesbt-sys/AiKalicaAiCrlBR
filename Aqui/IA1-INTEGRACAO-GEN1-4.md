@@ -24,6 +24,8 @@ Depois da entrega das entradas, restavam 72 h no orçamento original. A nova div
 
 Em 5 de dezembro, a candidata Normal ficou identificada por `7c04ba73` e a Hard por `2fa4a9a6`. A proposta de simplificar a abertura continua em revisão com o autor e sob responsabilidade da IA 1. O plano atribui à IA 4 a revisão de 671 mapas. Até a revisão-base `6a41a387`, não identificamos um novo patch dessa frente vinculado a este lote. [Distribuição do trabalho](PLANO-SEIS-IAS-GEN1-4.md)
 
+A montagem independente da IA 2 e a homologação da IA 5 no #155 chegaram aos mesmos GBAs e BPS. O instalador por edição usa o pacote compartilhado. A IA 2 confirmou também a continuação de partidas do #153 no teclado e no epílogo. [Instalador e saves testados](../mods/hoenn/porygon-campaign/README.md) · [Homologação do #155](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/578a784be79844420ba3ee4ec11a9cfb1df64f4d/Aqui/ia5-homologacao)
+
 ## ROMs que o jogador recebe
 
 Em um checkout isolado dessa revisão, a montagem com `tools/hoenn/stage_pages.py` reproduziu a camada `pwt-arena-positions`. A comparação usou os bytes dos dois arquivos GBA baixados do Pages, os arquivos montados localmente e o manifesto servido. Os três valores de SHA-256 coincidiram para cada edição.
