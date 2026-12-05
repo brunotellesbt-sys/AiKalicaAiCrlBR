@@ -20,6 +20,8 @@ ARENA_BROWSER_EVIDENCE = ROOT / 'mods/hoenn/versions-validation/browser-pwt-aren
 
 
 def browser_evidence(release):
+    if release.get('gen1_4_campaign') == 'atlas-campaign-gen1-4':
+        return ROOT / 'mods/hoenn/versions-validation/browser-atlas-campaign/browser-versions.json'
     if release.get('validation_scope') == 'atlas-approved-routes':
         return ROOT / 'mods/hoenn/versions-validation/browser-atlas-approved/browser-versions.json'
     if release.get('validation_scope') == 'phione-frontier':
@@ -89,7 +91,10 @@ def stage_current_editions(site, release):
         chart_hash = current['map_png_sha256']
         if scope == 'phione-frontier':
             from verify_atlas_approved_routes import DIRECTORY, MAP, stage as stage_approved, sha
+            from atlas_campaign_gen1_4 import campaigns, stage as stage_campaign
+            cartridges = campaigns(games)
             profiles = stage_approved(games, profiles)
+            profiles = stage_campaign(games, profiles, cartridges)
             scope = 'atlas-approved-routes'
             chart = DIRECTORY / MAP
             chart_hash = sha(chart.read_bytes())
@@ -100,6 +105,8 @@ def stage_current_editions(site, release):
         atlas = dict(file='atlas-atual.png', sha256=chart_hash)
         release = dict(validated=True, validation_scope=scope,
                        variants=variants, atlas=atlas)
+        if scope == 'atlas-approved-routes':
+            release['gen1_4_campaign'] = 'atlas-campaign-gen1-4'
         normal = next(row for row in variants if row['file'] == review['base_normal_file'])
         review = {key: review[key] for key in ('file', 'bytes', 'base_normal_file',
                   'automatic_trainer_approaches', 'random_wild_encounters', 'separate_save_identity')}

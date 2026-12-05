@@ -1,0 +1,13 @@
+{
+  "layer": "atlas-campaign-gen1-4",
+  "editions": {
+    "Normal": {
+      "rom_sha256": "5df30ebb9560e29659ec71e73b742dd487aa9032e94d4b66bb3be0b047fa688a",
+      "elf_sha256": "8862e7b690814ad4c6c7ecea93e6512785e0f3853949b539f9f4c7fa4ebe0804"
+    },
+    "Hard": {
+      "rom_sha256": "91ba2e872619dea38716bc2fe4621742be0feec983972b3cbad5809b2a8339c3",
+      "elf_sha256": "b473c401ddef9dc4723de2f4915b2aaf4ddcf21c929fbd2eb054b8f24024ebf8"
+    }
+  }
+}

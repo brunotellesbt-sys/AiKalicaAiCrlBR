@@ -1,3 +1,7 @@
+## 5/12/2026 · IA 5 · Integração do Atlas à campanha Gen 1–4
+
+Pedido do autor — “Continue”. A montagem parte das duas campanhas do #155 e dos dados do Atlas publicados no #158. Os novos hashes são 5df30ebb9560 (Normal) e 91ba2e872619 (Hard). A montagem e os testes de Play e Download estão nesta branch. A homologação em andamento usa as baterias dos dois trabalhos. O Pages público ainda depende do merge e do deploy desta integração.
+
 ## 5/12/2026 · IA 5 incorpora Porygon ao lote da IA 2 e homologa a integração
 
 As duas Gen 1–4 partem dos GBAs do #154 e incluem o capítulo de Porygon e Arceus do #153. O manifesto em mods/hoenn/gen1-4-joint/validation.json identifica Normal (7c04ba73), Hard (2fa4a9a6) e o ELF de cada edição. O mGBA cobriu as quatro aberturas, os rivais, a creche, a Pokédex, as sete travessias costeiras, as sete pousadas, a prisão, o primeiro S.S. Tidal até o PWT e os três estados de campanha do capítulo. As baterias e a cobertura por edição estão em Aqui/ia5-homologacao/. A publicação e a conferência dos bytes de Play e Download no Pages seguem com a IA 1.

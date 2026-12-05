@@ -80,24 +80,28 @@ def migrate(layer, source, view, cut, adjacent, plan):
                 queue.append(other)
     if targets.keys() != cut:
         raise ValueError('Cut contains an old save position with no reachable Surf exit')
-    # Share the native move routine with version 9. Saves already at 9 only
-    # consult the appended rows and keep the state of the former swimmer on J.
+    moves = [[*point, *dest] for point, dest in sorted(targets.items())]
     path = 'src/load_save.c'
-    text = read(layer, path).decode()
+    layer.stage(path, migration_source(read(layer, path).decode(), moves, source.identities))
+    return moves
+
+
+def migration_source(text, moves, identities):
+    """Append the approved rescues and share version 9's original save routine."""
     start = text.index('sJourneyPrunedRouteMoves[] = {')
     end = text.index('\n};', start)
     originals = re.findall(r'^    \{(\d+), (\d+), (\d+), \d+, \d+, \d+, \d+\},$', text[start:end], re.M)
     old_points = {tuple(map(int, row)) for row in originals}
     old_destinations = {tuple(map(int, row)) for row in re.findall(
         r'^    \{\d+, \d+, \d+, (\d+), (\d+), (\d+), \d+\},$', text[start:end], re.M)}
-    if old_destinations & {(source.identities[name], x, y) for name, x, y in cut}:
+    if old_destinations & {(identities[name], x, y) for name, x, y, *_ in moves}:
         raise ValueError('A historical rescue would strand the player inside the newly closed lane')
     rows = []
-    for (name, x, y), (dest, tx, ty) in sorted(targets.items()):
-        key = (source.identities[name], x, y)
+    for name, x, y, dest, tx, ty in moves:
+        key = (identities[name], x, y)
         if key in old_points:
             raise ValueError(('Save move overlaps the previous migration', key))
-        rows.append(f'    {{{key[0]}, {x}, {y}, {source.identities[dest]}, {tx}, {ty}, 1}},')
+        rows.append(f'    {{{key[0]}, {x}, {y}, {identities[dest]}, {tx}, {ty}, 1}},')
     if len(old_points) != len(originals) or len(originals) != text[start:end].count('},'):
         raise ValueError('Unrecognized version 9 migration table')
     text = text[:end] + '\n' + '\n'.join(rows) + text[end:]
@@ -117,8 +121,7 @@ def migrate(layer, source, view, cut, adjacent, plan):
         if section.count(before) != 1:
             raise ValueError(('Unexpected save migration', before))
         section = section.replace(before, after)
-    layer.stage(path, text[:start] + section + text[end:])
-    return [[*point, *dest] for point, dest in sorted(targets.items())]
+    return text[:start] + section + text[end:]
 
 
 def prepare(source_dir, inventory_source):

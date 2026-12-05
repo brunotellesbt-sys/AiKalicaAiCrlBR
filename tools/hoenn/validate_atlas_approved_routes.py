@@ -111,10 +111,11 @@ def record_connections(ns):
     return crossings
 
 
-def run(source, library, battery, output):
+def run(source, library, battery, output, migration=None):
     output.mkdir(exist_ok=True, parents=True)
     view = Source(source)
-    marker = json.loads((source / '.journey-atlas-approved-routes').read_bytes())
+    migration = migration or source / '.journey-atlas-approved-routes'
+    marker = json.loads(migration.read_bytes())
     previous = json.loads((source / '.journey-atlas-surf-layout').read_bytes())
     names = {g[0] for g in A_TRIP + B_TRIP + TRIP} | {'JourneyAtlasSea107'}
     ns = bootstrap(source, library, output, names)
@@ -177,7 +178,7 @@ def run(source, library, battery, output):
         saves[lane] = dict(old_position=origin, new_position=moved, old_battery_sha256=sha(old),
                            battery_sha256=sha(saved), continues=boots)
     report = dict(rom_sha256=sha(source/'pokeemerald.gba'), elf_sha256=sha(source/'pokeemerald.elf'),
-                  marker_sha256=sha(source/'.journey-atlas-approved-routes'), saves=saves,
+                  marker_sha256=sha(migration), saves=saves,
                   reef=bumps, trips=visits, landing=landing, crossings=crossings, captures={p.name: sha(p) for p in sorted(output.glob('*.png'))})
     (output/'navigation.json').write_text(json.dumps(report, indent=2) + '\n')
     return report
@@ -187,4 +188,5 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     for arg in ('source', 'library', 'battery', 'output'):
         parser.add_argument('--' + arg, type=Path, required=True)
+    parser.add_argument('--migration', type=Path, help='explicit migration record for a combined build')
     run(**vars(parser.parse_args()))

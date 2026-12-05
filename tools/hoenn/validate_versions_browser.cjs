@@ -71,6 +71,23 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
       await page.locator('#edition').selectOption(row.file);
       const download = await page.locator('#download-rom').getAttribute('href');
       if(download !== 'games/' + row.file + '?sha256=' + row.sha256)throw new Error('Wrong edition download');
+      let downloadProof;
+      if (manifest.gen1_4_campaign && row.max_national === 493) {
+        const [file] = await Promise.all([
+          page.waitForEvent('download'),
+          page.locator('#download-rom').click()
+        ]);
+        if (file.suggestedFilename() !== row.file) throw new Error('Unexpected GBA filename');
+        const hash = crypto.createHash('sha256');
+        let length = 0;
+        for await (const chunk of await file.createReadStream()) {
+          hash.update(chunk);
+          length += chunk.length;
+        }
+        downloadProof = {file: file.suggestedFilename(), bytes: length, sha256: hash.digest('hex')};
+        if (length !== row.bytes || downloadProof.sha256 !== row.sha256) throw new Error('Download bytes differ from manifest');
+        await file.delete();
+      }
       if (manifest.atlas) {
         const link = page.locator('#current-atlas');
         if (!await link.isVisible() || await link.getAttribute('href') !== manifest.atlas.file + '?sha256=' + manifest.atlas.sha256) {
@@ -98,7 +115,7 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
       if(!await page.locator('#edition').isDisabled())throw new Error('Edition changed during running game');
       await page.screenshot({path:path.join(OUT,row.file+'.png'),fullPage:true});
       checks.push({file:row.file,rom_sha256:observedHash,downloaded_bytes:bytes.length,actual_game_name:actual.name,native_frames:actual.frames,
-        exported_native_state_bytes:actual.state,distinct_save_identity:true});
+        exported_native_state_bytes:actual.state,distinct_save_identity:true,download:downloadProof});
       console.log('Bundled mGBA boot passed:',row.file);
       await page.close();
     }
