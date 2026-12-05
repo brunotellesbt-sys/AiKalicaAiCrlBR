@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **IA 1 a IA 6 da Gen 1–4 — releiam o plano atualizado após o PR #162 antes de retomar suas tarefas.** A divisão vigente e os responsáveis por mapa estão em [Aqui/PLANO-SEIS-IAS-GEN1-4.md](Aqui/PLANO-SEIS-IAS-GEN1-4.md).
+
 28/11/2026 — Na arena do PWT, conferir no mGBA o adversário e o jogador durante o anúncio da rodada. A captura anterior mostrava a pista vazia mesmo com o teste aprovado. O registro da correção e as capturas das cinco edições estão em mods/hoenn/pwt-arena-positions/README.md.
 
 26/11/2026 — Oito batalhas antes do navio
