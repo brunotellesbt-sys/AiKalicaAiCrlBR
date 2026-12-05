@@ -60,9 +60,9 @@ Testar a persistência após SAVE e Continue e o comportamento quando o atributo
 - **IA 4 · Design dos ginásios.** Os oito extras já receberam plantas e temas próprios, com capturas e provas históricas. O fechamento visual na rodada atual continua em aberto no #163. Conferir os oito na Normal e na Hard e corrigir os problemas de layout que aparecerem, incluindo leitura do caminho, paleta, colisão, posição de guia e treinadores, acesso ao líder, recompensa e saída. No lote de ginásios originais, registrar por mapa quais interiores precisam de revisão. [Design e provas anteriores](../docs/ginasios-extras-e-travessias.md)
 - **IA 4 · Design das cavernas e câmaras.** Já existem provas de fachadas revistas e salas individuais. Falta fechar o design e testar as mudanças deste esboço na base atual. Priorizar a troca de nomes e interiores entre Gratitude Grotto e Moon-Dream Cave, depois revisar os interiores afetados pela troca de Heatran e Jirachi. Conferir identidade visual, iluminação, percurso, colisão, captura e saída. A IA 3 cuida da aproximação marítima de Lavender, a IA 5 confere encontros e AREA e a IA 1 integra as duas edições. [Histórico das câmaras](../docs/design/legendary-chambers-review/README.md)
 
-## Cinco entregas adicionais
+## Seis entregas adicionais
 
-Este complemento acrescenta cinco entregas às 24 do #163. A referência passa a 19 entregas comprovadas de 29, cerca de **66% concluído e 34% pendente**. As cinco entregas novas seguem pendentes. [Estimativa e método](PLANO-SEIS-IAS-GEN1-4.md#estimativa-com-o-escopo-ampliado)
+Este complemento acrescenta seis entregas às 24 do #163. A referência passa a 19 entregas comprovadas de 30 (63,3%) e 11 pendentes (36,7%). As seis entregas novas seguem pendentes. [Estimativa e método](PLANO-SEIS-IAS-GEN1-4.md#estimativa-com-o-escopo-ampliado)
 
 | Entrega | Frente | Critério de conclusão na Normal e na Hard |
 | --- | --- | --- |
@@ -71,5 +71,32 @@ Este complemento acrescenta cinco entregas às 24 do #163. A referência passa a
 | Good Rod no início | IA 6, com integração da IA 1 | Receber do pai após o inicial, pescar da margem e confirmar entrega única e recuperação em save antigo elegível. |
 | Surf e Moon-Dream Cave em Lavender | IAs 3, 4 e 5 | Percorrer a curva para leste e voltar, conferir os dois zooms, testar a liberação e capturar Darkrai e Cresselia em suas salas próprias. |
 | Redistribuição das demais câmaras | IAs 4 e 5 | Conferir Shaymin na Gratitude Grotto no endereço antigo da Moon-Dream Cave, Heatran em Fiery Path e Jirachi na Victory Road. Conferir Deoxys pelo evento de Birth Island, preservar Mewtwo em Cerulean Cave e testar saídas antigas, AREA e saves com capturas anteriores. |
+| Revisão dos corredores de Surf existentes | IA 3 | Validar os três pilotos, revisar os demais trechos sinalizados pelo inventário e registrar os cortes e as rotas mantidas. Conferir os dois sentidos, câmera, Atlas e Continue nos trechos alterados. |
 
 Uma sugestão para a integração é guardar **três saves de referência por edição**. Um logo após receber o inicial, outro antes da primeira abertura das câmaras alteradas e um terceiro de uma versão anterior, com captura ou treino já registrado. A IA 1 pode usar essas partidas para verificar a entrega da vara, testar as portas antes e depois do desbloqueio e confirmar que Continue conserva capturas e atributos.
+
+## Prompts de execução
+
+### IA 4 · Ginásios extras e detecção dos treinadores
+
+> Revise os oito ginásios extras da Gen 1–4 Normal e Hard. Reaproveite as plantas e os tilesets existentes. Use um caminho curto, uma arena fácil de identificar e um elemento que dê identidade à sala. Ideias por ginásio: lamparinas e escadaria para Morty, canteiros em ferradura para Whitney, galerias metálicas para Steven, viveiro em patamares para Bugsy, piso firme junto à neve para Candice, inscrições para Clair, divisórias violetas para Karen e três estações de pesquisa para Oak.
+>
+> Posicione os treinadores em pontos estratégicos do percurso, como a saída de uma curva, a travessia de um corredor aberto ou a chegada a um patamar. O treinador deve estar visível antes da abordagem e ter espaço para caminhar até o jogador. Varie os ângulos entre as salas. Verifique disparos indevidos na porta, através de decoração e por dois treinadores ao mesmo tempo.
+>
+> Em ambas as edições, vá da entrada até o líder pelos controles, sem reposicionar o personagem. Confira os quatro treinadores de cada ginásio, o ponto de disparo, o limite do campo de visão e a passagem após a vitória. Teste SAVE e Continue em um ponto intermediário. Entregue uma cópia simples da planta com a rota e os pontos de abordagem e uma captura por interior. Comece por Morty e Candice para testar curva e leitura de piso com mudanças pequenas.
+
+### IAs 4 e 5 · Cavernas curtas com identidade
+
+> Faça interiores compactos com entrada reconhecível, caminho claro, sala de captura e volta simples. Reaproveite os recursos visuais existentes. Dê identidade pela forma, luz e terreno da sala. Preserve o caminho principal onde houver uma câmara lateral.
+>
+> Gratitude Grotto leva o nome e o interior de Shaymin ao endereço antigo da Moon-Dream Cave, com o jardim iluminado visível cedo. Moon-Dream Cave leva o nome e os interiores de Darkrai e Cresselia para Lavender. Use um vestíbulo comum, água clara no caminho de Cresselia e rocha escura na descida de Darkrai. Heatran fica numa galeria termal lateral de Fiery Path. Jirachi fica numa sala curta com vista para o céu na Victory Road de Hoenn.
+>
+> Registre a condição de abertura antes de definir a porta. Na Normal e na Hard, confira a entrada antes e depois da liberação, a captura, a volta e o Continue. A IA 5 confere AREA e o reconhecimento de uma captura anterior. Entregue uma captura por interior e liste os trechos que ainda precisam de correção.
+
+### IA 3 · Corredores de Surf redundantes e acabamento do Atlas
+
+> Comece com três pilotos. Escolha duas faixas paralelas com as mesmas saídas, um corredor largo demais e um trecho que parece navegável no Atlas, mas termina num recife. Registre os usos antes de fechar uma faixa. Preserve ramais com acesso próprio a porto, item, treinador, mergulho, praia ou caverna. A curva a leste ao norte de Lavender leva à Moon-Dream Cave.
+>
+> Mantenha o corredor mais legível e deixe espaço para manobrar nas curvas e nos desembarques. Na Normal e na Hard, confira ida e volta, troca de câmera, recifes e os dois níveis de zoom. Se o jogador podia salvar na faixa retirada, reabra um save antigo e confirme a chegada a uma casa navegável com caminho de volta.
+>
+> Entregue o antes e depois dos pilotos, com a justificativa e a prova em cada edição. Em seguida aplique os critérios ao inventário dos demais trechos e registre quais exigiram corte, ajuste visual ou preservação do ramal.
