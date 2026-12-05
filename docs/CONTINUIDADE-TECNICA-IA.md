@@ -1,6 +1,10 @@
 ## 5/12/2026 · Campanha Gen 1–4 no Atlas de seis cortes
 
-O autor autorizou a IA 2 a publicar e pediu “continue levando em conta mudanças aplicadas neste meio tempo”. A montagem para o Pages reúne a campanha dos #155–#157 com os seis cortes de rotas do #158. A Normal ficou em `ad3729f5` e a Hard em `c696cdd3`. As duas passaram pelos saves de geometria 9 e 10, pelos três desvios e pelas oito divisas no mGBA. Play e Download entregaram os mesmos bytes na montagem local. O workflow de publicação repete os testes no endereço público após o merge. [Patches, resultados e reprodução](../mods/hoenn/gen1-4-atlas-campaign/README.md)
+O autor autorizou a IA 2 a publicar e pediu “continue levando em conta mudanças aplicadas neste meio tempo”. A montagem para o Pages reúne a campanha dos #155–#157 com os seis cortes de rotas do #158. A Normal ficou em `ad3729f5` e a Hard em `c696cdd3`. As duas passaram pelos saves de geometria 9 e 10, pelos três desvios e pelas oito divisas no mGBA. Play e Download entregaram os mesmos bytes na montagem local. O workflow de publicação repete os testes no endereço público após o merge. [Patches, resultados e reprodução](../mods/hoenn/gen1-4-atlas-campaign/README.md) A publicação pública aguarda o merge e o teste no Pages. A correção marítima adicional do PR #160 tem patches próprios para as bases #156 e #158.
+
+## 5/12/2026 · IA 6 · Da Caverna Abissal à 24ª insígnia
+
+O autor pediu “Continue levando em conta mudanças já aplicadas.” Na Gen 1–4 Normal, a IA 6 venceu Giovanni e lutou ao lado de Steven. Em uma cópia de 23 insígnias, reabriu quatro etapas antigas, enfrentou Archie, despertou Rayquaza, concluiu o resgate e venceu Norman pelos controles. A bateria de 22 insígnias reproduz o bloqueio de Matt após a vitória antecipada sobre Tate e Liza. A campanha conjunta dos PRs #155 e #156 e a distribuição do Atlas do #158 preservaram esse bloqueio, o resgate e a 24ª insígnia em seis retomadas. O #157 já cobre as duas ordens de Porygon e do quarteto. A correção de Matt para esse histórico e a inclusão do capítulo na distribuição do Atlas permanecem em aberto. [Sete saves, roteiro e hashes](../Aqui/ia6-kanto/provas-percurso/crise/README.md)
 
 ## 5/12/2026 · IA 5 incorpora Porygon ao lote da IA 2 e homologa a integração
 

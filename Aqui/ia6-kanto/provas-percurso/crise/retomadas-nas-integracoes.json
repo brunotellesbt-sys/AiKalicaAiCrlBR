@@ -1,0 +1,183 @@
+{
+  "revisao": "cb2827917cceefcef4ac07fed811d790126ee3f6",
+  "emulador": "mGBA 0.10.5",
+  "edicao": "Gen 1–4 Normal",
+  "compilacoes": {
+    "campanha_conjunta_155_156": {
+      "rom_sha256": "7c04ba73375454fff65d07d11ee07404458ced2b7a79e5167e4989b0f58acbb3",
+      "retomadas": {
+        "esconderijo-sem-matt.sav": {
+          "mapa_id": [
+            24,
+            25
+          ],
+          "posicao": [
+            24,
+            19
+          ],
+          "insignias": {
+            "Hoenn": 6,
+            "Kanto": 8,
+            "extras": 8
+          },
+          "centro_espacial": 0,
+          "kyogre": false,
+          "sootopolis": 0,
+          "sky_pillar": 0,
+          "resgate": 0,
+          "norman": false,
+          "controles_livres": true,
+          "posicao_apos_passo": [
+            23,
+            19
+          ],
+          "atores_antes": [
+            4,
+            255
+          ],
+          "atores_apos_A": [
+            4,
+            255
+          ],
+          "matt_oculto": true,
+          "matt_vencido": false,
+          "save_sha256": "f90eda4e739296f94e8a970ea9ee7ab3412a2e3986bbefcee0e3bd6abfb4e4a6"
+        },
+        "porto-resgate-concluido.sav": {
+          "mapa_id": [
+            76,
+            40
+          ],
+          "posicao": [
+            8,
+            12
+          ],
+          "insignias": {
+            "Hoenn": 7,
+            "Kanto": 8,
+            "extras": 8
+          },
+          "centro_espacial": 3,
+          "kyogre": true,
+          "sootopolis": 5,
+          "sky_pillar": 3,
+          "resgate": 4,
+          "norman": false,
+          "controles_livres": true,
+          "save_sha256": "5f6986e8f8a24ff2a0374665ecd5c60e8b8e27f16c1a448d29285da71072c886"
+        },
+        "norman-24.sav": {
+          "mapa_id": [
+            8,
+            0
+          ],
+          "posicao": [
+            2,
+            4
+          ],
+          "insignias": {
+            "Hoenn": 8,
+            "Kanto": 8,
+            "extras": 8
+          },
+          "centro_espacial": 3,
+          "kyogre": true,
+          "sootopolis": 5,
+          "sky_pillar": 3,
+          "resgate": 4,
+          "norman": true,
+          "controles_livres": true,
+          "save_sha256": "b4b49bb9d3015512967ad97e92b7b8982c40defe53f791a45473f39847204b0e"
+        }
+      }
+    },
+    "distribuicao_atlas_158": {
+      "rom_sha256": "d79eb11593835d9a873aa7aff450bcd1eb211362a6ef518b7124b40e5cfaa4df",
+      "retomadas": {
+        "esconderijo-sem-matt.sav": {
+          "mapa_id": [
+            24,
+            25
+          ],
+          "posicao": [
+            24,
+            19
+          ],
+          "insignias": {
+            "Hoenn": 6,
+            "Kanto": 8,
+            "extras": 8
+          },
+          "centro_espacial": 0,
+          "kyogre": false,
+          "sootopolis": 0,
+          "sky_pillar": 0,
+          "resgate": 0,
+          "norman": false,
+          "controles_livres": true,
+          "posicao_apos_passo": [
+            23,
+            19
+          ],
+          "atores_antes": [
+            4,
+            255
+          ],
+          "atores_apos_A": [
+            4,
+            255
+          ],
+          "matt_oculto": true,
+          "matt_vencido": false,
+          "save_sha256": "f90eda4e739296f94e8a970ea9ee7ab3412a2e3986bbefcee0e3bd6abfb4e4a6"
+        },
+        "porto-resgate-concluido.sav": {
+          "mapa_id": [
+            76,
+            40
+          ],
+          "posicao": [
+            8,
+            12
+          ],
+          "insignias": {
+            "Hoenn": 7,
+            "Kanto": 8,
+            "extras": 8
+          },
+          "centro_espacial": 3,
+          "kyogre": true,
+          "sootopolis": 5,
+          "sky_pillar": 3,
+          "resgate": 4,
+          "norman": false,
+          "controles_livres": true,
+          "save_sha256": "5f6986e8f8a24ff2a0374665ecd5c60e8b8e27f16c1a448d29285da71072c886"
+        },
+        "norman-24.sav": {
+          "mapa_id": [
+            8,
+            0
+          ],
+          "posicao": [
+            2,
+            4
+          ],
+          "insignias": {
+            "Hoenn": 8,
+            "Kanto": 8,
+            "extras": 8
+          },
+          "centro_espacial": 3,
+          "kyogre": true,
+          "sootopolis": 5,
+          "sky_pillar": 3,
+          "resgate": 4,
+          "norman": true,
+          "controles_livres": true,
+          "save_sha256": "b4b49bb9d3015512967ad97e92b7b8982c40defe53f791a45473f39847204b0e"
+        }
+      }
+    }
+  }
+}
