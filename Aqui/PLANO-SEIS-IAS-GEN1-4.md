@@ -61,3 +61,5 @@ O #162 também menciona Gen 1–9 e TESTE. A entrega destas seis IAs cobre **Gen
 ### Esboço de capturas e exploração
 
 As propostas de auditoria das câmaras, do trecho ao norte de Lavender Port e da entrega inicial da Good Rod estão no [esboço de capturas e itens](ESBOCO-CAPTURAS-GEN1-4.md).
+
+O complemento também registra prioridades de implementação. A IA 4 fecha o design dos ginásios e das cavernas. A IA 5 implementa os itens e a loja de treino de EVs e IVs, com validação nas duas edições.
