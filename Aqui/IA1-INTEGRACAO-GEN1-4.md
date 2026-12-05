@@ -71,3 +71,7 @@ Os cortes são A, B, E, H, J e K. A era a faixa superior no oceano central. B er
 A verificação compara os 13 blocos de terreno do PR #118, as 708 posições de Surf encerradas por A, B e E, e o local que a Pokédex indica para cinco espécies. [Testes de campo e saves antigos](../mods/hoenn/atlas-approved-routes/README.md)
 
 A IA 3 testou 34 entradas do Atlas por edição e registrou cinco divisas com mudanças de desenho durante a travessia. As coordenadas e os recortes de antes e depois estão no relatório de campo. [Resultados da IA 3](provas-gen1-4/ia3/divisas-atlas/README.md)
+
+## Recorte da costa ao sul de Lavender
+
+A candidata baseada no #158 fecha os dois braços e a faixa lateral indicados pelo autor. A linha do porto e a rota principal ao sul ficam abertas. A reprodução, a comparação visual e as pendências de saves, Pokédex e distribuição estão no [relatório do recorte](../mods/hoenn/lavender-coast-cut/README.md).
