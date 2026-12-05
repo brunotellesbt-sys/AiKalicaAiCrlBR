@@ -338,3 +338,7 @@ Na mesma dupla de ROMs, atravessei as celas da Galactic, viajei de Lilycove à F
 ### Pós-jogo na base costeira
 
 Após “Continue”, portei os três reparos do pós-jogo do #148 para as ROMs costeiras do #147, com a Pokédex do #143. Na Normal e na Hard, validei as três celas, o encontro com Scott na primeira viagem do S.S. Tidal, o Continue em Slateport e o caminho do cais até o PWT. As quatro capturas da Creation Cave foram repetidas em cada edição e confirmadas no PC após Continue. As correções costeiras conservaram todos os 46.931 bytes do #147. A integração das candidatas no player continua com a IA 1. [Saves e patches](../mods/hoenn/gen1-4-campaign-retest/coastal-frontier/README.md)
+
+## 5 de dezembro de 2026 · Porygon antes e depois das capturas
+
+Nas duas candidatas do #156, joguei a captura de Dialga, Palkia, Giratina e Arceus antes e depois do epílogo de Porygon. As quatro partidas conservaram Red, as 24 insígnias, os quatro lendários no PC e o capítulo concluído após Continue. Um trecho de 600 quadros da captura levou 10,046 s a 1× e menos de meio segundo sem limitador em cada edição. [Quatro saves, capturas e verificação](provas-ia2-gen1-4/creation-porygon/README.md)

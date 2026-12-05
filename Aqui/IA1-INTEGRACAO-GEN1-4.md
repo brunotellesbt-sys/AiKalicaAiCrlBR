@@ -9,7 +9,7 @@ Das 108 horas previstas para as Gen 1–4 Normal e Hard, o plano reserva 36 hora
 | Parte | Tempo reservado | Responsável | Trabalho e entrega |
 | --- | ---: | --- | --- |
 | 1 · Preparar as entradas | 36 h | IA 2 · concluída | Reproduzir as duas linhas de patches, localizar as diferenças que afetam a integração e testar os saves recuperados sobre a costa e o pós-jogo. A IA 1 pode reproduzir as quatro ROMs de referência e os seis saves em um único comando. O relatório inclui os hashes, os endereços e os resultados das 12 retomadas. [Preparação das entradas](provas-ia2-gen1-4/integracao-ia1/README.md) |
-| 2 · Montar a candidata comum | 36 h | IA 1 | Partir da fonte que gerou o #143, aplicar o preparador de protagonista do #150, incorporar os recifes e a luz do #147 e portar os reparos de campanha do #151. Registrar as contribuições recebidas da IA 4 e as que seguem abertas. Entregar à homologação a revisão da fonte, o ELF de referência e as duas ROMs identificadas por SHA-256. A proposta de abertura segue em revisão com o autor. |
+| 2 · Montar a candidata comum | 36 h | IA 1 com as entregas das IAs 2 e 5 | Partir da fonte que gerou o #143, aplicar o preparador de protagonista do #150, incorporar os recifes e a luz do #147 e portar os reparos de campanha do #151. Registrar as contribuições recebidas da IA 4 e as que seguem abertas. Entregar à homologação a revisão da fonte, o ELF de referência e as duas ROMs identificadas por SHA-256. A proposta de abertura segue em revisão com o autor. |
 | 3 · Homologar e publicar | 36 h | IA 5 sugerida para coordenar os retestes. IA 1 publica. | Preparar desde já os saves dos percursos. Nos dois hashes da parte 2, repetir a escolha de protagonista e rivais, a creche e a Pokédex, as travessias afetadas, a prisão e a viagem até o PWT. Com os resultados registrados por edição, a IA 1 atualiza o player e o manifesto e confere se Play e Download entregam os bytes homologados. |
 
 ### Primeiro lote do trabalho restante
@@ -19,8 +19,12 @@ Depois da entrega das entradas, restavam 72 h no orçamento original. A nova div
 | Lote | Tempo reservado | Situação |
 | --- | ---: | --- |
 | 1 · Montar e testar protagonista, costa e pós-jogo | 24 h | A IA 2 entregou uma candidata Normal e outra Hard a partir do #150. Ambas reproduzem os reparos costeiros e de campanha e passaram pelos percursos de integração no mGBA. [Patches, hashes e saves](../mods/hoenn/avatar-coast-campaign/README.md) |
-| 2 · Fechar a composição da candidata | 24 h | Incorporar o capítulo de Porygon e Arceus do #153 e as demais entregas aceitas. Repetir os eventos afetados e registrar fontes, ELF de referência e os dois hashes finais. |
-| 3 · Homologar e publicar | 24 h | Homologar as duas ROMs finais, publicar e comparar os arquivos de Play e Download com os hashes aceitos. |
+| 2 · Fechar a composição da candidata | 24 h | A IA 5 incorporou o capítulo de Porygon e Arceus do #153 diretamente aos GBAs do #154. A montagem reproduz as duas ROMs e seus ELFs. [Fontes e hashes](../mods/hoenn/gen1-4-joint/README.md) |
+| 3 · Homologar e publicar | 24 h | A IA 5 repetiu os percursos de integração nos dois hashes do lote 2. Restam à IA 1 o aceite de publicação e a conferência de Play e Download no Pages. [Resultados, baterias e limites da cobertura](ia5-homologacao/README.md) |
+
+Em 5 de dezembro, a candidata Normal ficou identificada por `7c04ba73` e a Hard por `2fa4a9a6`. A proposta de simplificar a abertura continua em revisão com o autor e sob responsabilidade da IA 1. O plano atribui à IA 4 a revisão de 671 mapas. Até a revisão-base `6a41a387`, não identificamos um novo patch dessa frente vinculado a este lote. [Distribuição do trabalho](PLANO-SEIS-IAS-GEN1-4.md)
+
+A montagem independente da IA 2 e a homologação da IA 5 no #155 chegaram aos mesmos GBAs e BPS. O instalador por edição usa o pacote compartilhado. A IA 2 confirmou também a continuação de partidas do #153 no teclado e no epílogo. [Instalador e saves testados](../mods/hoenn/porygon-campaign/README.md) · [Homologação do #155](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/578a784be79844420ba3ee4ec11a9cfb1df64f4d/Aqui/ia5-homologacao)
 
 ## ROMs que o jogador recebe
 

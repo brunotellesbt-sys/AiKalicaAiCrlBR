@@ -1,6 +1,18 @@
+## 5/12/2026 · IA 5 incorpora Porygon ao lote da IA 2 e homologa a integração
+
+As duas Gen 1–4 partem dos GBAs do #154 e incluem o capítulo de Porygon e Arceus do #153. O manifesto em mods/hoenn/gen1-4-joint/validation.json identifica Normal (7c04ba73), Hard (2fa4a9a6) e o ELF de cada edição. O mGBA cobriu as quatro aberturas, os rivais, a creche, a Pokédex, as sete travessias costeiras, as sete pousadas, a prisão, o primeiro S.S. Tidal até o PWT e os três estados de campanha do capítulo. As baterias e a cobertura por edição estão em Aqui/ia5-homologacao/. A publicação e a conferência dos bytes de Play e Download no Pages seguem com a IA 1.
+
 ## 4/12/2026 · IA 6 · Capítulo de Porygon e campanha Gen 1–4
 
 O autor confirmou “Sim, implementar o capítulo” e pediu comparar os viajantes e validar os pré-requisitos abreviados. O capítulo passou em seis casos nas candidatas Normal e Hard, com três SAVE e Continue em cada percurso completo. As duas ROMs foram reconstruídas a partir das edições do repositório. Os oito marcos foram comparados com a Hard da IA 2. A Normal passou pela porta de Norman, pela recuperação das peças Devon e pelo Centro Espacial, com a vitória de Steven e a etapa 3 preservada. A sequência da crise de Kyogre até o capitão continua em validação. A integração ao player cabe à IA 1. Patches, hashes e seis provas em mods/hoenn/porygon-prayer/. Relatório e baterias em Aqui/ia6-kanto/ritmo-e-pre-requisitos.md.
+
+## 5/12/2026 · IA 2 verifica a ordem de Porygon e das quatro capturas
+
+Após “Continue”, a IA 2 jogou a Creation Cave antes e depois de Porygon nas candidatas Normal e Hard do #156. O Continue confirmou o epílogo e o quarteto no PC nas quatro partidas. A base pública consultada ainda entrega Phione e Frontier. A publicação das candidatas continua com a IA 1. [Saves, hashes, controles e medição de fast-forward](../Aqui/provas-ia2-gen1-4/creation-porygon/README.md)
+
+## IA 2 · Capítulo de Porygon e Arceus na composição do #154
+
+Depois de “continue”, a IA 2 concluiu o segundo lote das Gen 1–4. O instalador reproduz as duas candidatas a partir das ROMs do repositório. O mGBA confirmou o bloqueio antes da Galactic, os dois estados da captura de Arceus, a retomada do teclado antigo, a prisão e o PWT. As candidatas abriram no Chromium. A comparação com a homologação da IA 5 no #155 confirmou os mesmos hashes de ROM e BPS. A publicação e a conferência pública cabem à IA 1. [Montagem, hashes e saves](../mods/hoenn/porygon-campaign/README.md)
 
 ## 4/12/2026 — IA 2 validou o pós-jogo sobre os recifes e a Pokédex
 

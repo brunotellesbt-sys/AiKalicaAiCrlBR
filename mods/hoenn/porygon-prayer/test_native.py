@@ -16,8 +16,9 @@ OBJECTS = 0x02001590
 
 
 class Run:
-    def __init__(self, core, rom, save, folder):
+    def __init__(self, core, rom, save, folder, field_callback=FIELD):
         self.c, self.rom, self.folder = core, rom, folder
+        self.field_callback = field_callback
         self.boot(save)
 
     def boot(self, save):
@@ -27,7 +28,7 @@ class Run:
         for n, k in [(480,0), (1,8), (40,0), (1,8), (200,0), (1,8), (140,0),
                      (1,1), (170,0), (1,1), (270,0)]:
             self.c.frames(n, k)
-        assert self.c.read32(0x030067d8) == FIELD
+        assert self.c.read32(0x030067d8) == self.field_callback
 
     def var(self, n):
         return self.c.read16(self.c.read32(SAVE1) + 0x2198 + 2*(n-0x4000))
@@ -47,7 +48,7 @@ class Run:
         self.c.frames(wait, 0)
 
     def unlocked(self):
-        return self.c.read32(0x030067d8) == FIELD and self.c.read8(CONTEXT-3) == 2
+        return self.c.read32(0x030067d8) == self.field_callback and self.c.read8(CONTEXT-3) == 2
 
     def warp(self, location, x, y):
         # Only the starting position for each test leg is prepared. The quest
@@ -129,18 +130,19 @@ class Run:
         for wait in (120,150,700):
             self.press(1, wait=wait)
         assert self.c.export_save(os.fsencode(path))
-        before = self.location(), self.position(), self.var(0x4083)
+        before = self.location(), self.position(), self.var(0x4083), self.var(0x405f)
         self.c.stop()
         self.boot(path)
-        after = self.location(), self.position(), self.var(0x4083)
+        after = self.location(), self.position(), self.var(0x4083), self.var(0x405f)
         assert before == after, (before, after)
         return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def exercise(lib, rom, battery, folder, negative=False):
-    run = Run(lib, rom, battery, folder)
+def exercise(lib, rom, battery, folder, negative=False, field_callback=FIELD):
+    run = Run(lib, rom, battery, folder, field_callback)
     try:
         assert run.var(0x4083) == 0
+        protagonist = run.var(0x405f)
         previously_caught = run.flag(0x1b32)
         run.warp(CENTER, 9, 4)
         if negative:
@@ -191,7 +193,8 @@ def exercise(lib, rom, battery, folder, negative=False):
         run.interact('up', 8)
         run.warp((97, 30), 14, 4)
         assert (1 in run.visible()) != previously_caught
-        return dict(galactic=7, previous_arceus_capture=previously_caught, stages=list(range(9)),
+        assert run.var(0x405f) == protagonist
+        return dict(galactic=7, protagonist=protagonist, previous_arceus_capture=previously_caught, stages=list(range(9)),
                     rejected_first_note=True, saved_after_second_memory=mid,
                     saved_after_first_note=notes, ending_save=final, original_encounter_visible=1 in run.visible())
     finally:
@@ -205,11 +208,13 @@ if __name__ == '__main__':
     parser.add_argument('save', type=Path)
     parser.add_argument('out', type=Path)
     parser.add_argument('--negative', action='store_true')
+    parser.add_argument('--field-callback', type=lambda address: int(address, 0), default=FIELD,
+                        help='Thumb address of CB2_Overworld in the tested ELF')
     args = parser.parse_args()
     args.out.mkdir(exist_ok=True, parents=True)
     core = ctypes.CDLL(str(args.library.resolve()))
     core.image.restype = ctypes.c_void_p
-    result = exercise(core,args.rom.resolve(),args.save.resolve(),args.out.resolve(),args.negative)
+    result = exercise(core,args.rom.resolve(),args.save.resolve(),args.out.resolve(),args.negative,args.field_callback)
     result.update(rom_sha256=hashlib.sha256(args.rom.read_bytes()).hexdigest(),
                   source_save_sha256=hashlib.sha256(args.save.read_bytes()).hexdigest())
     (args.out/'result.json').write_text(json.dumps(result, indent=2)+'\n')

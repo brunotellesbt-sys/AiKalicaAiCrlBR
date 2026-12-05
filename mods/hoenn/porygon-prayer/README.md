@@ -2,6 +2,8 @@
 
 Capítulo jogável nas edições Gen 1–4 Normal e Hard, depois do desfecho da Galactic no navio. Em Sootopolis, converse com o paciente do Centro Pokémon e examine a ponta direita do balcão da enfermeira. O jogador pode aceitar ficar até o fechamento a qualquer hora. Os diálogos estão em inglês, como os da campanha. [Roteiro aprovado](../../../Aqui/roteiros-gen1-4/arceus.md)
 
+Para jogar este capítulo com o protagonista persistente e os reparos da costa e do pós-jogo, o instalador oferece a opção `--integrada`. [Campanha integrada Gen 1–4](../porygon-campaign/README.md)
+
 ## Como jogar
 
 Na raiz do repositório, execute o comando da sua edição. O instalador usa Python 3, reconhece a ROM pelo conteúdo e aplica os patches que já acompanham o repositório. Escolha um nome novo para a saída. Abra o GBA resultante no mGBA. Para continuar uma campanha, coloque uma **cópia** da bateria `.sav` ao lado do GBA, com o mesmo nome antes da extensão.

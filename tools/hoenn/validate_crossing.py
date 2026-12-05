@@ -46,11 +46,12 @@ emulator_rom=Path(emulator_workspace.name)/'pokeemerald.gba'
 shutil.copy2(source/'pokeemerald.gba',emulator_rom)
 # Native-call and script-entry fixtures must never overwrite compiled game
 # data. Layer 164 approaches the former 31 MiB scratch address; reserve only
-# the verified final padding page in this emulator's private ROM copy.
+# the verified workspace below the postgame scripts at 0x09FFFE00.
 FIXTURE_ROM_BASE = 0x09FFF000
+FIXTURE_SIZE = 0xE00
 with emulator_rom.open('rb') as fixture_file:
     fixture_file.seek(FIXTURE_ROM_BASE - 0x08000000)
-    assert fixture_file.read(4096) == b'\xff' * 4096, 'Native fixture ROM page is occupied'
+    assert fixture_file.read(FIXTURE_SIZE) == b'\xff' * FIXTURE_SIZE, 'Native fixture ROM page is occupied'
 assert lib.start(str(emulator_rom).encode())
 FLAG_OFFSET=4720
 if (source/'.journey-modern-bag').exists():
@@ -113,7 +114,7 @@ def native(name, *values, max_frames=200):
         sentinels += [0x66666666]; params = [*values, s[name] | 1, scratch]
     for sentinel, value in zip(sentinels, params):
         struct.pack_into('<I', code, code.index(struct.pack('<I', sentinel)), value)
-    assert len(code) <= 0xE00, 'Native fixture exceeds the reserved padding page'
+    assert len(code) <= FIXTURE_SIZE - 0x200, 'Native fixture exceeds the reserved padding page'
     for i, b in enumerate(code): lib.raw8(FIXTURE_ROM_BASE + 0x200 + i, b)
     hook = s['gSpecials']; original = lib.read32(hook); raw32(hook, FIXTURE_ROM_BASE + 0x201)
     lib.write32(scratch, 0xdeadc0de)
