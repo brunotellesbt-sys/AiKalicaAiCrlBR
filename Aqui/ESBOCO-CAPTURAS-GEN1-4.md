@@ -62,7 +62,7 @@ Testar a persistência após SAVE e Continue e o comportamento quando o atributo
 
 ## Seis entregas adicionais
 
-Este complemento acrescenta seis entregas às 24 do #163. A referência passa a 19 entregas comprovadas de 30 (63,3%) e 11 pendentes (36,7%). As seis entregas novas seguem pendentes. [Estimativa e método](PLANO-SEIS-IAS-GEN1-4.md#estimativa-com-o-escopo-ampliado)
+Este complemento acrescenta seis entregas às 24 do #163. Com as duas entregas de rivais do #165, a referência geral é de 19 comprovadas de 32 (59,4%) e 13 pendentes (40,6%). As seis entregas deste esboço seguem pendentes. [Estimativa e método](PLANO-SEIS-IAS-GEN1-4.md#estimativa-com-o-escopo-ampliado)
 
 | Entrega | Frente | Critério de conclusão na Normal e na Hard |
 | --- | --- | --- |
