@@ -2,6 +2,8 @@
 
 A montagem da parte 2 produz Normal e Hard para a homologação da IA 5. Cada edição reúne a creche, a Pokédex e a Frontier do #143, o protagonista persistente do #150, os recifes e a iluminação do #147, a prisão Galactic, o S.S. Tidal e a praça do #151 e o capítulo de Porygon e Arceus do #153. As entradas são exatamente os GBAs do #154, já na `main` em `6a41a387`. O patch desta pasta acrescenta o capítulo aos dois binários da IA 2. [Manifesto com os hashes completos](validation.json) · [Plano de integração](../../../Aqui/IA1-INTEGRACAO-GEN1-4.md)
 
+A comparação byte a byte com as duas ROMs do #154 localizou as mudanças nos ponteiros de eventos e scripts de dois mapas, o Centro Pokémon de Sootopolis e a Creation Cave, e no espaço livre usado pelo capítulo. Os três intervalos do GBA são `[0x150825c, 0x1508264)`, `[0x150e558, 0x150e560)` e `[0x1ff0000, 0x1ff1066)`. [Provas de jogo e baterias](../../../Aqui/ia5-homologacao/README.md)
+
 ## Gerar as ROMs e os símbolos
 
 Na raiz de um checkout desta revisão, execute com Python 3. A pasta de saída deve ser nova.

@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / 'mods/hoenn/gen1-4-joint'
@@ -35,3 +36,33 @@ class JointCartridgeTests(unittest.TestCase):
                         self.assertEqual(memoryview(elf)[offset:offset + length], memoryview(rom)[cursor:cursor + length])
                         cursor += length
                 self.assertEqual(cursor, len(rom))
+
+    def test_replays_use_the_distributed_cartridge(self):
+        editions = json.loads((PACK / 'validation.json').read_bytes())['editions']
+        for edition, row in editions.items():
+            with self.subTest(edition=edition), ZipFile(ROOT / 'Aqui/ia5-homologacao' / (edition + '.zip')) as archive:
+                expected = row['rom_sha256']
+                for name in archive.namelist():
+                    if not name.endswith('.json') or name.startswith('origens/'):
+                        continue
+                    record = json.loads(archive.read(name))
+                    actual = record.get('rom_sha256') or record.get('rom') or record.get('sha')
+                    self.assertEqual(actual, expected, name)
+                    if 'elf_sha256' in record:
+                        self.assertEqual(record['elf_sha256'], row['elf_sha256'], name)
+                cases = json.loads(archive.read('geografia/percursos.json'))['casos']
+                self.assertEqual(len({case['arquivo'] for case in cases}), 14)
+                for case in cases:
+                    self.assertEqual(sha256(archive.read('origens/' + case['arquivo'])).hexdigest(), case['sha256'])
+                hatching = json.loads(archive.read('tempo/resultado.json'))
+                self.assertEqual(sha256(archive.read('creche/forward/egg.sav')).hexdigest(), hatching['save_sha256'])
+                self.assertEqual(hatching['velocidade_texto'], 'FAST')
+                pwt = json.loads(archive.read('pos-jogo/result.json'))['pwt']
+                self.assertEqual((pwt['continue'], pwt['step']), ([11, 14], [10, 14]))
+                for case in ('blocked', 'wild', 'caught'):
+                    chapter = json.loads(archive.read(f'porygon/{case}/result.json'))
+                    if case == 'blocked':
+                        self.assertEqual(chapter['quest'], 0)
+                    else:
+                        self.assertEqual(chapter['stages'], list(range(9)))
+                        self.assertEqual(chapter['original_encounter_visible'], case == 'wild')

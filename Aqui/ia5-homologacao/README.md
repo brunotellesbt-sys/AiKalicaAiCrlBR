@@ -12,6 +12,8 @@ A IA 5 incorporou Porygon e Arceus às duas ROMs da IA 2 do #154 e usou as duas 
 | Porygon e Arceus | O capítulo ficou bloqueado antes da conclusão da Galactic. Nas duas variantes de pós-jogo, o jogador passou pelas nove etapas, errou uma nota, resolveu o teclado e retomou três saves. A disponibilidade do encontro original de Arceus acompanhou a captura anterior. |
 | Chromium | O player abriu o GBA local de cada edição, identificou seu SHA-256, exibiu o jogo em canvas e exportou estado após mais de 360 quadros. |
 
+No trecho cronometrado até a eclosão, cada edição processou 47.959 quadros com texto FAST, cerca de 13 min 23 s à velocidade do GBA. O mGBA sem limite levou 19,5 s na Normal e 19,7 s na Hard nesta máquina. A medição cobre esse trecho da creche.
+
 ## Provas e repetição
 
 Os arquivos por edição contêm resultados em JSON, capturas do emulador, baterias para continuar jogando e as 14 baterias de origem para repetir as travessias. As coordenadas de partida destas foram preparadas no #151. O teste desativa encontros selvagens durante o percurso marítimo para medir a travessia e o retorno. O teste de Phione prepara os pais e o de Porygon posiciona o personagem no início de cada trecho. Os estados de campanha inicial e final vêm das baterias citadas nos relatórios. [Normal](Normal.zip) · [Hard](Hard.zip)
