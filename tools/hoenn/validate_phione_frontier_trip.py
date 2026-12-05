@@ -41,7 +41,7 @@ def choose(run, menu, index):
     for _ in range(8):
         if run.read8(cursor) == index:
             break
-        run.press(128)
+        run.press(64 if run.read8(cursor) > index else 128)
     assert run.read8(cursor) == index
     run.press()
 

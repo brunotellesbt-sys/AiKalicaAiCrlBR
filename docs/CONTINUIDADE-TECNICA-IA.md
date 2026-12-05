@@ -1,3 +1,7 @@
+## 4/12/2026 · IA 5 entrega a montagem conjunta da IA 1
+
+As duas Gen 1–4 unem protagonista, recifes, portos, prisão, qualificatória, Pokédex, creche e Porygon/Arceus. O manifesto em mods/hoenn/gen1-4-joint/validation.json identifica Normal (75ff49f8), Hard (a6a3c7d5) e o ELF de cada uma. O comando de reconstrução está no README da camada. As provas de campo e os saves para repetir os percursos ficam em Aqui/ia5-homologacao/. A publicação e a conferência dos bytes do Pages seguem com a IA 1.
+
 ## 4/12/2026 · IA 6 · Capítulo de Porygon e campanha Gen 1–4
 
 O autor confirmou “Sim, implementar o capítulo” e pediu comparar os viajantes e validar os pré-requisitos abreviados. O capítulo passou em seis casos nas candidatas Normal e Hard, com três SAVE e Continue em cada percurso completo. As duas ROMs foram reconstruídas a partir das edições do repositório. Os oito marcos foram comparados com a Hard da IA 2. A Normal passou pela porta de Norman, pela recuperação das peças Devon e pelo Centro Espacial, com a vitória de Steven e a etapa 3 preservada. A sequência da crise de Kyogre até o capitão continua em validação. A integração ao player cabe à IA 1. Patches, hashes e seis provas em mods/hoenn/porygon-prayer/. Relatório e baterias em Aqui/ia6-kanto/ritmo-e-pre-requisitos.md.
