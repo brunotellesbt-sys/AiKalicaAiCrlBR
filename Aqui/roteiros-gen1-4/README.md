@@ -28,3 +28,21 @@ Na criação de uma nova partida, primeiro escolher Red, Leaf, Brendan ou May. E
 ## Phione e Manaphy
 
 Phione nasce exclusivamente do ovo de Manaphy + Ditto, em qualquer ordem no Day Care. A correção inclui remover a captura direta antes indicada na Sea Crown Cave, revisar outros meios diretos de obtenção e ensinar a origem por ovo na Pokédex. Phione não tem missão. Manaphy continua participando do resgate em Sootopolis e mantém o próprio encontro. A IA 5 cuida da regra e a IA 4 confere com ela a câmara e o retorno. [Catálogo anterior à correção](../../docs/lendarios-miticos-paradoxos.md)
+
+## Rivais após a 19ª, 20ª e 21ª insígnias
+
+Na Gen 1–4 Normal e Hard, acrescentar um encontro dos rivais normais após cada um dos três totais. A visita da 18ª insígnia continua voltada à competição, com a ilha ainda bloqueada. O encontro de Eren no oeste da Rota 123, documentado para 20 insígnias totais, tem seu próprio gatilho e convive com o novo encontro dos rivais. [Marcos de campanha](../../docs/historia-e-missoes.md#eren-e-luffy) · [Seletor de rivais](../../docs/badge-story.md#rivais-de-acordo-com-o-personagem-e-o-início)
+
+| Total de insígnias | Encontro |
+| ---: | --- |
+| 19 | Primeiro dos três novos pontos fixos |
+| 20 | Segundo ponto fixo, com evento distinto do encontro de Eren |
+| 21 | Terceiro ponto fixo |
+
+Escolher três pontos alcançáveis em rotas já abertas e registrá-los antes da implementação. Cada gatilho usa o total de insígnias, com o mesmo local em qualquer ordem de ginásios. A identidade do rival segue o seletor da campanha. A equipe segue o número de encontros desse rival já concluídos na partida. O ginásio que concedeu a insígnia só altera o caminho que o jogador percorreu até ali. Prever encontros pendentes ao ultrapassar o total ou ao abrir um save antigo e garantir um registro de vitória por encontro.
+
+A IA 6 define os pontos, gatilhos e equipes com apoio da IA 2 para a Hard. A IA 1 acompanha a integração. Testar duas ordens de ginásios por edição, mais um save acima de 21 com encontros pendentes. Conferir os mesmos três locais, o avanço das equipes pelo histórico, a partida no Continue e a compatibilidade com Eren e o navio Galactic.
+
+## Verificação dos intervalos de campanha
+
+O guia lista os marcos totais dos viajantes em 1, 2, 5, 7, 11, 13, 15 e 20 insígnias. Os capítulos de Kanto e Hoenn também seguem contagens regionais, por isso uma lacuna na lista de marcos totais ainda pode conter uma missão. Conferir primeiro **16–17 totais**, entre o encontro de Luffy da 15ª e a competição da 18ª, e depois **8–10 totais**, entre os encontros de Luffy da 7ª e da 11ª. Em duas ordens de ginásios, registrar por insígnia o próximo objetivo, a pista que o indica e a missão regional eventualmente ativa. Propor uma intervenção apenas quando o percurso mostrar um intervalo vazio.
