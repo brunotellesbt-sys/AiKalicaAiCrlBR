@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "file": "Pokemon-Journey-Gen1-4-Normal.gba",
+      "rom_sha256": "d79eb11593835d9a873aa7aff450bcd1eb211362a6ef518b7124b40e5cfaa4df",
+      "downloaded_bytes": 33554432,
+      "actual_game_name": "Pokemon-Journey-Gen1-4-Normal.gba",
+      "native_frames": 362,
+      "exported_native_state_bytes": 528472,
+      "distinct_save_identity": true
+    },
+    {
+      "file": "Pokemon-Journey-Gen1-4-Hard.gba",
+      "rom_sha256": "b5a47e42e563f292a725b163b3e9f0b3c04f667e99a9ef9a4caf7207c2897d51",
+      "downloaded_bytes": 33554432,
+      "actual_game_name": "Pokemon-Journey-Gen1-4-Hard.gba",
+      "native_frames": 362,
+      "exported_native_state_bytes": 528472,
+      "distinct_save_identity": true
+    },
+    {
+      "file": "Pokemon-Journey-Gen1-9-Normal.gba",
+      "rom_sha256": "cc0825e070022445568080fea831f8b52f22b281ed33e2d3988dca87eed44c35",
+      "downloaded_bytes": 33554432,
+      "actual_game_name": "Pokemon-Journey-Gen1-9-Normal.gba",
+      "native_frames": 362,
+      "exported_native_state_bytes": 528472,
+      "distinct_save_identity": true
+    },
+    {
+      "file": "Pokemon-Journey-Gen1-9-Hard.gba",
+      "rom_sha256": "2e144445b4f4cde3c6103d7aa0a7ac6feec067cca850c9723ff9d7f216b2f9b8",
+      "downloaded_bytes": 33554432,
+      "actual_game_name": "Pokemon-Journey-Gen1-9-Hard.gba",
+      "native_frames": 361,
+      "exported_native_state_bytes": 528472,
+      "distinct_save_identity": true
+    },
+    {
+      "file": "Pokemon-Journey-TESTE.gba",
+      "rom_sha256": "83a8c566fffa287200c54ac4a963960de1e4d5add9ff832ebe253e2bad4d6340",
+      "downloaded_bytes": 33554432,
+      "actual_game_name": "Pokemon-Journey-TESTE.gba",
+      "native_frames": 362,
+      "exported_native_state_bytes": 528472,
+      "distinct_save_identity": true
+    }
+  ],
+  "invalid_manifest_rejected": true,
+  "incomplete_rom_rejected": true,
+  "bundled_mgba": true,
+  "stale_test_edition_rejected": true,
+  "served_atlas": {
+    "file": "atlas-atual.png",
+    "sha256": "b168f712c1a36f85da1eb1954c82bea6911af7fa0ad77ffa1faf7b592ffd3198"
+  },
+  "player_sources_sha256": {
+    "index.html": "3241a9e2a97c2344ca4f88c3c90707a1a93f6256c62be8f6258efa146a34b537",
+    "player.js": "818a044670f90f8ccd6790f9b60e09f0d1f07c0f229469770e15c496dd19ece9",
+    "style.css": "1e704b57ec26af12c314d5c7aea5f8b6e12849b5eb0bd7338abbff5ccaf478dd"
+  },
+  "desktop_and_mobile_viewports": true,
+  "full_campaign_playthrough": false
+}

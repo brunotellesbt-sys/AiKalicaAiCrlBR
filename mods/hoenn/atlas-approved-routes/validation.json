@@ -1,0 +1,335 @@
+{
+  "builds": {
+    "4": {
+      "blocks": {
+        "JourneyAtlasScene015": {
+          "offset": 21572760,
+          "sha256": "2ebc9b8137ad5265fdff3166ff0f6f4fce19b7236dc09979efd37efa60a675f7",
+          "size": 4730
+        },
+        "JourneyAtlasScene023": {
+          "offset": 21613968,
+          "sha256": "fabfea7690b74e1be5786a75ed35f99c17b5df1295d74de65e7077665b2d42a6",
+          "size": 1196
+        },
+        "JourneyAtlasScene024": {
+          "offset": 21617964,
+          "sha256": "d855ee1f72c526733da831431ff65e1d0b576b40e31c32cf43bb658cd36757ba",
+          "size": 1350
+        },
+        "JourneyAtlasScene028": {
+          "offset": 21633848,
+          "sha256": "b06d6d3d22ccf4825193e585345a29591ce470611a0f407b85ea680237a44c17",
+          "size": 2752
+        },
+        "JourneyAtlasScene056": {
+          "offset": 21755040,
+          "sha256": "23cf069a7719ddc88b702546ed76c0b5aa2390bcabf32d0569fb5abfa0d358b1",
+          "size": 800
+        },
+        "JourneyAtlasSea101": {
+          "offset": 21586652,
+          "sha256": "ef6b627edb4746e2f69137e05e8e6947ce07215664418ccc0ae5cb5b2260a0ea",
+          "size": 2048
+        },
+        "JourneyAtlasSea107": {
+          "offset": 21590540,
+          "sha256": "77b88eb4444f1b4a6efd1e6d1927a7321170c24dd80787022db879b4c7ae347b",
+          "size": 288
+        },
+        "JourneyAtlasSea119": {
+          "offset": 21606204,
+          "sha256": "7178dfcb17c11af1b69374c00de0e945fefe876c264b00d700040a840cfcaab2",
+          "size": 512
+        },
+        "JourneyAtlasSea130": {
+          "offset": 21613884,
+          "sha256": "26efbf923983b26b0c99dd598eff0d85c02d83d47a62ef9c66222d827c8f8559",
+          "size": 48
+        },
+        "JourneyAtlasSea132": {
+          "offset": 21615200,
+          "sha256": "471cb26df44097c43ba778da99956c117ea5ed710bb9c29a17e0357a0aea40c1",
+          "size": 104
+        },
+        "JourneyAtlasSea139": {
+          "offset": 21617588,
+          "sha256": "b63274cfbf8aae5021f215994ad0e21322141d924a658b82b6cff5f8b2e7b6e7",
+          "size": 112
+        },
+        "JourneyAtlasSea140": {
+          "offset": 21617736,
+          "sha256": "ddca650e81d4d1f04a9b652ad87a7be0a6ddc4dcf6321f5e45849dc204e73415",
+          "size": 192
+        },
+        "JourneyAtlasSea142": {
+          "offset": 21619352,
+          "sha256": "7433d674dfade3f797141e4e43af12073d560f7dce47edd50afaca5c886525ea",
+          "size": 240
+        },
+        "JourneyAtlasSea170": {
+          "offset": 21633308,
+          "sha256": "d2eb16cf5fb21c775968a2aaf5e48b1f8405ba255b2071d1574721d776f78553",
+          "size": 504
+        },
+        "JourneyAtlasSea187": {
+          "offset": 21653216,
+          "sha256": "581c6725a79f60ca75647682c8af045601250f75e3439e5d1f04f4cace1e54d3",
+          "size": 1044
+        },
+        "JourneyAtlasSea300": {
+          "offset": 21731252,
+          "sha256": "046b8beb2e0b8a457fc9b0c21741a5cc52c53fcb47d21ecde3f7ca85fd0eaff6",
+          "size": 1536
+        },
+        "JourneyAtlasSea326": {
+          "offset": 21757772,
+          "sha256": "8fa901ae590d8acea76df7431bb74c82babccda9125cca303860fabd1ba20548",
+          "size": 792
+        },
+        "JourneyAtlasSea361": {
+          "offset": 21787528,
+          "sha256": "fbe401cb2ca77dfb678b2cc9cbf220f5c551997ba6a26be41ac5f24f1a573c88",
+          "size": 672
+        },
+        "JourneyAtlasSea372": {
+          "offset": 21796328,
+          "sha256": "020d9818021a45f78273928b798e44ca21a6bbc7da80fde7e18195977d44c0a4",
+          "size": 192
+        },
+        "JourneyAtlasSea378": {
+          "offset": 21798584,
+          "sha256": "8268c7f86b59de70c11feee5f3759cd5d58d5237751cfb30fe3af19f5744a3bc",
+          "size": 272
+        },
+        "sAtlasBackground": {
+          "offset": 11151920,
+          "sha256": "208b341703bce9030c9b3a0f8bc1123595fd3363b882f49862b7eafe60b2b51d",
+          "size": 27240
+        },
+        "sJourneyPrunedRouteMoves": {
+          "offset": 10435116,
+          "sha256": "3997b2fd375c5de1aad93b430b3d0e6157a707e6137b73febb7ff1638c863b69",
+          "size": 19020
+        },
+        "sWorldDetailPixels": {
+          "offset": 10332752,
+          "sha256": "853c78535b190e73f0584e2f6e474ef49224909825d415d7711ff6609377de70",
+          "size": 50176
+        },
+        "sWorldDexLocations": {
+          "offset": 9455428,
+          "sha256": "851446a18bef2e0d82a436f4f43bf9984764909ca700652fc1618f7b3394c4a5",
+          "size": 20312
+        },
+        "sWorldPalette": {
+          "offset": 9537120,
+          "sha256": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+          "size": 32
+        },
+        "sWorldTilemap": {
+          "offset": 10397568,
+          "sha256": "4d824d6887540b35ae135cb5d2d35924af0a23e23253124f4090897d64c18b1e",
+          "size": 2048
+        },
+        "sWorldTiles": {
+          "offset": 10399616,
+          "sha256": "e0649a46838c8854cbcfcfbba3d4fd69fa0ab0f772009277fdb157362e89e548",
+          "size": 9088
+        }
+      },
+      "compiled_rom_sha256": "4602a359ce398f79c8e353e0d765ada64994f60ba1782bb70a355f3c1d96c74d",
+      "elf_sha256": "38929f5a7799823e06404385496fb8e9f86982f981f5963d476e63f0ff2974ff",
+      "header": "504f4b454d4f4e20454d4552425045453031960000000000000000000072",
+      "marker_sha256": "681956e824913c225f0d85f467e50090fef860af81b30c2e2fe8d0a213c07b77",
+      "parent": "phione-frontier",
+      "review": 9216990,
+      "rules": 9218384
+    },
+    "9": {
+      "blocks": {
+        "JourneyAtlasScene015": {
+          "offset": 21572208,
+          "sha256": "2ebc9b8137ad5265fdff3166ff0f6f4fce19b7236dc09979efd37efa60a675f7",
+          "size": 4730
+        },
+        "JourneyAtlasScene023": {
+          "offset": 21613416,
+          "sha256": "fabfea7690b74e1be5786a75ed35f99c17b5df1295d74de65e7077665b2d42a6",
+          "size": 1196
+        },
+        "JourneyAtlasScene024": {
+          "offset": 21617412,
+          "sha256": "d855ee1f72c526733da831431ff65e1d0b576b40e31c32cf43bb658cd36757ba",
+          "size": 1350
+        },
+        "JourneyAtlasScene028": {
+          "offset": 21633296,
+          "sha256": "b06d6d3d22ccf4825193e585345a29591ce470611a0f407b85ea680237a44c17",
+          "size": 2752
+        },
+        "JourneyAtlasScene056": {
+          "offset": 21754488,
+          "sha256": "23cf069a7719ddc88b702546ed76c0b5aa2390bcabf32d0569fb5abfa0d358b1",
+          "size": 800
+        },
+        "JourneyAtlasSea101": {
+          "offset": 21586100,
+          "sha256": "ef6b627edb4746e2f69137e05e8e6947ce07215664418ccc0ae5cb5b2260a0ea",
+          "size": 2048
+        },
+        "JourneyAtlasSea107": {
+          "offset": 21589988,
+          "sha256": "77b88eb4444f1b4a6efd1e6d1927a7321170c24dd80787022db879b4c7ae347b",
+          "size": 288
+        },
+        "JourneyAtlasSea119": {
+          "offset": 21605652,
+          "sha256": "7178dfcb17c11af1b69374c00de0e945fefe876c264b00d700040a840cfcaab2",
+          "size": 512
+        },
+        "JourneyAtlasSea130": {
+          "offset": 21613332,
+          "sha256": "26efbf923983b26b0c99dd598eff0d85c02d83d47a62ef9c66222d827c8f8559",
+          "size": 48
+        },
+        "JourneyAtlasSea132": {
+          "offset": 21614648,
+          "sha256": "471cb26df44097c43ba778da99956c117ea5ed710bb9c29a17e0357a0aea40c1",
+          "size": 104
+        },
+        "JourneyAtlasSea139": {
+          "offset": 21617036,
+          "sha256": "b63274cfbf8aae5021f215994ad0e21322141d924a658b82b6cff5f8b2e7b6e7",
+          "size": 112
+        },
+        "JourneyAtlasSea140": {
+          "offset": 21617184,
+          "sha256": "ddca650e81d4d1f04a9b652ad87a7be0a6ddc4dcf6321f5e45849dc204e73415",
+          "size": 192
+        },
+        "JourneyAtlasSea142": {
+          "offset": 21618800,
+          "sha256": "7433d674dfade3f797141e4e43af12073d560f7dce47edd50afaca5c886525ea",
+          "size": 240
+        },
+        "JourneyAtlasSea170": {
+          "offset": 21632756,
+          "sha256": "d2eb16cf5fb21c775968a2aaf5e48b1f8405ba255b2071d1574721d776f78553",
+          "size": 504
+        },
+        "JourneyAtlasSea187": {
+          "offset": 21652664,
+          "sha256": "581c6725a79f60ca75647682c8af045601250f75e3439e5d1f04f4cace1e54d3",
+          "size": 1044
+        },
+        "JourneyAtlasSea300": {
+          "offset": 21730700,
+          "sha256": "046b8beb2e0b8a457fc9b0c21741a5cc52c53fcb47d21ecde3f7ca85fd0eaff6",
+          "size": 1536
+        },
+        "JourneyAtlasSea326": {
+          "offset": 21757220,
+          "sha256": "8fa901ae590d8acea76df7431bb74c82babccda9125cca303860fabd1ba20548",
+          "size": 792
+        },
+        "JourneyAtlasSea361": {
+          "offset": 21786976,
+          "sha256": "fbe401cb2ca77dfb678b2cc9cbf220f5c551997ba6a26be41ac5f24f1a573c88",
+          "size": 672
+        },
+        "JourneyAtlasSea372": {
+          "offset": 21795776,
+          "sha256": "020d9818021a45f78273928b798e44ca21a6bbc7da80fde7e18195977d44c0a4",
+          "size": 192
+        },
+        "JourneyAtlasSea378": {
+          "offset": 21798032,
+          "sha256": "8268c7f86b59de70c11feee5f3759cd5d58d5237751cfb30fe3af19f5744a3bc",
+          "size": 272
+        },
+        "sAtlasBackground": {
+          "offset": 11151368,
+          "sha256": "208b341703bce9030c9b3a0f8bc1123595fd3363b882f49862b7eafe60b2b51d",
+          "size": 27240
+        },
+        "sJourneyPrunedRouteMoves": {
+          "offset": 10434564,
+          "sha256": "3997b2fd375c5de1aad93b430b3d0e6157a707e6137b73febb7ff1638c863b69",
+          "size": 19020
+        },
+        "sWorldDetailPixels": {
+          "offset": 10332200,
+          "sha256": "853c78535b190e73f0584e2f6e474ef49224909825d415d7711ff6609377de70",
+          "size": 50176
+        },
+        "sWorldDexLocations": {
+          "offset": 9454876,
+          "sha256": "32f91214248bda2685c4a37878f664081901d62225cb3a6f6f1a007fe5388361",
+          "size": 20312
+        },
+        "sWorldPalette": {
+          "offset": 9536568,
+          "sha256": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+          "size": 32
+        },
+        "sWorldTilemap": {
+          "offset": 10397016,
+          "sha256": "4d824d6887540b35ae135cb5d2d35924af0a23e23253124f4090897d64c18b1e",
+          "size": 2048
+        },
+        "sWorldTiles": {
+          "offset": 10399064,
+          "sha256": "e0649a46838c8854cbcfcfbba3d4fd69fa0ab0f772009277fdb157362e89e548",
+          "size": 9088
+        }
+      },
+      "compiled_rom_sha256": "b8895710501632dc7d601764829f705ee87c3bedcbd5d3b42d51e96d28700f2f",
+      "elf_sha256": "c27200957383335fc87d385763ab938d2ff8b856286ea19eeef3cce30853943e",
+      "header": "504f4b454d4f4e20454d4552425045453031960000000000000000000072",
+      "marker_sha256": "b4902746fe32d5f465e5249ef0493552088b2c7fc579b25e6a44db1e94efcb6f",
+      "parent": "pwt-arena-positions",
+      "review": 9216438,
+      "rules": 9217832
+    }
+  },
+  "editions": {
+    "Pokemon-Journey-Gen1-4-Hard.gba": {
+      "base_sha256": "0dd6f8bdac897b2d2a6db34ce6649ed769a96719afc419b5d62561d804d9ab8e",
+      "native_zip_sha256": "073807e82cb45dbba6f079a818ca794c4ee56d88fdf793739827cf6823f9b56d",
+      "patch_sha256": "8fd80e4279fe30d05ef5d0efa64a9a516ed2851bfa73595ed7b8519233e1dccd",
+      "rom_sha256": "b5a47e42e563f292a725b163b3e9f0b3c04f667e99a9ef9a4caf7207c2897d51"
+    },
+    "Pokemon-Journey-Gen1-4-Normal.gba": {
+      "base_sha256": "766ba3fb327bdee60172b973dbd7a36ec383470098923e206a088eddd2fa7a76",
+      "native_zip_sha256": "82db38e46012b80ca2be36c78d7756aec6816bf5e51ca5b11be415a85a0033d8",
+      "patch_sha256": "346b8b5882e8e04966cf84281edc5e3954c4ed50e387ca52df14154d5f76eae7",
+      "rom_sha256": "d79eb11593835d9a873aa7aff450bcd1eb211362a6ef518b7124b40e5cfaa4df"
+    },
+    "Pokemon-Journey-Gen1-9-Hard.gba": {
+      "base_sha256": "a8558247c888d234519e441473737ce76b0d64448c2be4ff7dabd4d91cbfbb11",
+      "native_zip_sha256": "57d2965b822c3911efb363d702d192a875cd097d122ab289cd7f508eae0a49a0",
+      "patch_sha256": "692d6b72cc2f9dac815ff3d4df7d1bd9a2f4f944d4bfda30f81995cd4e0f4406",
+      "rom_sha256": "2e144445b4f4cde3c6103d7aa0a7ac6feec067cca850c9723ff9d7f216b2f9b8"
+    },
+    "Pokemon-Journey-Gen1-9-Normal.gba": {
+      "base_sha256": "2dcb18bd45fd4465bb1b3af71aa24f6d1729df9b1dfa1f9f39fe55a57efdbd3e",
+      "native_zip_sha256": "be6703bb75eac4971041729e6a512232d690f6b43c7fb0e036d49229b3074951",
+      "patch_sha256": "f848f36bcce19369cd59fbd7b801ffb07368aa2631c3e7c08bb902ab5f52a66e",
+      "rom_sha256": "cc0825e070022445568080fea831f8b52f22b281ed33e2d3988dca87eed44c35"
+    },
+    "Pokemon-Journey-TESTE.gba": {
+      "base_sha256": "f492c6bb427f21f1f30ea216fb9f19accc04f3daca1384a22adb6d6ea4f12d91",
+      "native_zip_sha256": "4803ed13b3b1005d92069212e1345e7659dbf2e1b7d7970232062465ca6fb0e5",
+      "patch_sha256": "9d44c2131c3e2e81ff3423f518825490e2903ca1a93d0e4fff0593cae17f320a",
+      "rom_sha256": "83a8c566fffa287200c54ac4a963960de1e4d5add9ff832ebe253e2bad4d6340"
+    }
+  },
+  "layer": "atlas-approved-routes",
+  "map_png_sha256": "b168f712c1a36f85da1eb1954c82bea6911af7fa0ad77ffa1faf7b592ffd3198",
+  "old_battery_sha256": {
+    "A": "d779279864f3aacb971f4ed944014197d7718c33b41a3ed271d6e8253dce7934",
+    "B": "0f99d8987cba6392a86e5c8ac9910f1225ff2d19d2b59f66307b8ba98581b276",
+    "E": "0b28ece7da2684bdeb59c0cf7a47ba68cb7a01571be8cf2bd4ad0a1a91701b32"
+  }
+}

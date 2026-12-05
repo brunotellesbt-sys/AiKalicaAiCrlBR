@@ -205,9 +205,11 @@ def state(ns):
 def place(ns, point, version, *, surfing):
     ns['native']('VarSet', 0x40dc, version)
     ns['warp'](*point)
-    ns['native']('SetPlayerAvatarTransitionFlags', 8 if surfing else 1)
     ns['native']('DisableWildEncounters', 1)
-    ns['step'](180)
+    ns['step'](90)
+    if bool(ns['lib'].read8(ns['s']['gPlayerAvatar']) & 8) != surfing:
+        ns['native']('SetPlayerAvatarTransitionFlags', 8 if surfing else 1)
+    ns['step'](90)
     assert state(ns) == point and ns['player_state']()['surfing'] == surfing
 
 

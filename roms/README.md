@@ -1,7 +1,10 @@
-# ROMs-base do Atlas 172
+# ROMs de Pokémon Journey
 
-O player monta as edições com os cortes H, J e K e oferece o download direto
-da ROM corrigida ao lado do botão **Play**. [Jogar e baixar](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/).
+Baixe a sua edição com os seis cortes de rotas na pasta [atlas-ABE-HJK](atlas-ABE-HJK/). [Ver o mapa](../mods/hoenn/atlas-approved-routes/mapa-ABE-HJK.png)
+
+## Arquivos-base do Atlas 172
+
+Os arquivos desta pasta principal e de `rom-de-teste` são as bases usadas para reconstruir as versões seguintes.
 
 A camada 172 restaura os encontros terrestres em sete ilhas e os locais
 correspondentes na Pokédex das edições Gen 1–4 e Gen 1–9. A validação também
