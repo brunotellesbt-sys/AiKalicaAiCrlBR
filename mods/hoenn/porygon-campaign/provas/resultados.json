@@ -1,0 +1,438 @@
+{
+  "Normal": {
+    "capitulo": {
+      "blocked": {
+        "galactic": 0,
+        "quest": 0,
+        "rom_sha256": "7c04ba73375454fff65d07d11ee07404458ced2b7a79e5167e4989b0f58acbb3",
+        "source_save_sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1",
+        "bateria_de_origem": "Aqui/ia6-kanto/saves/normal-frontier-qualificatoria.sav"
+      },
+      "wild": {
+        "galactic": 7,
+        "protagonist": 1,
+        "previous_arceus_capture": false,
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "rejected_first_note": true,
+        "saved_after_second_memory": "edfa28f7d99365bdc17cea5a411c56601b52f0ef679d10b8976bf4e4b16c1577",
+        "saved_after_first_note": "ccfdc5e25fc337d2254245a98885ec3b0cab6edcde2aa61695c72789eb9592c0",
+        "ending_save": "d61361e4edeaceb4b60e8b3fdf2cdc8be24c5c5cd07a99364dfbe4be85bd295c",
+        "original_encounter_visible": true,
+        "rom_sha256": "7c04ba73375454fff65d07d11ee07404458ced2b7a79e5167e4989b0f58acbb3",
+        "source_save_sha256": "3e8bea5cc5a00364cd72fdabe825e8867667535758ad2b59742833085577b3da",
+        "bateria_de_origem": "Aqui/ia5-protagonista/saves/normal-creation-antes-de-arceus.sav"
+      },
+      "caught": {
+        "galactic": 7,
+        "protagonist": 1,
+        "previous_arceus_capture": true,
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "rejected_first_note": true,
+        "saved_after_second_memory": "aa4e8e1155928041b5cf8f8109118e0c55e4b1cede6ce67c6162bb4de8c3dfe8",
+        "saved_after_first_note": "6fbd691bfbf675d1e61215dde7d343e4fc9011c8748fe89f1a510a8f5d1ff7c0",
+        "ending_save": "96e20a6c5f302450879b4f755c3453bb5b8c8e90cd89ddddce2d4ec7e358eb02",
+        "original_encounter_visible": false,
+        "rom_sha256": "7c04ba73375454fff65d07d11ee07404458ced2b7a79e5167e4989b0f58acbb3",
+        "source_save_sha256": "1b77bc18054670f99ebaefca2db3c714808530ae90bd45c9ec242e16306fcd1c",
+        "bateria_de_origem": "Aqui/ia5-protagonista/saves/normal-creation-arceus.sav"
+      }
+    },
+    "saves_anteriores": {
+      "legadoteclas": {
+        "antes": {
+          "mapa": [
+            15,
+            2
+          ],
+          "xy": [
+            5,
+            4
+          ],
+          "capitulo": 6,
+          "avatar": 3,
+          "arceus": true
+        },
+        "depois": {
+          "mapa": [
+            15,
+            2
+          ],
+          "xy": [
+            6,
+            4
+          ],
+          "capitulo": 8,
+          "avatar": 3,
+          "arceus": true
+        },
+        "save_sha256": "2743586bbffda4b29e227c05bf32cfd2c07ac10c52f94431dbb76c66d119f030",
+        "arquivo": "mods/hoenn/porygon-prayer/provas/normal-teclas.sav"
+      },
+      "legadoepilogo": {
+        "antes": {
+          "mapa": [
+            15,
+            2
+          ],
+          "xy": [
+            6,
+            4
+          ],
+          "capitulo": 8,
+          "avatar": 3,
+          "arceus": true
+        },
+        "depois": {
+          "mapa": [
+            83,
+            11
+          ],
+          "xy": [
+            11,
+            9
+          ],
+          "capitulo": 8,
+          "avatar": 3,
+          "arceus": true
+        },
+        "save_sha256": "7df09ca4d194eba25f41f14d692774923fdca0b3840256d8917474db92d71266",
+        "arquivo": "mods/hoenn/porygon-prayer/provas/normal-final.sav"
+      },
+      "pwt": {
+        "antes": {
+          "mapa": [
+            84,
+            0
+          ],
+          "xy": [
+            11,
+            14
+          ],
+          "capitulo": 0,
+          "avatar": 1,
+          "arceus": false
+        },
+        "depois": {
+          "mapa": [
+            84,
+            0
+          ],
+          "xy": [
+            10,
+            14
+          ],
+          "capitulo": 0,
+          "avatar": 1,
+          "arceus": false
+        },
+        "save_sha256": "bd5cf530270d9b76dee06c9403c5acf32b7c57eb1c107ac4778cf7d07db2947a",
+        "arquivo": "mods/hoenn/avatar-coast-campaign/provas/normal-pwt.sav"
+      },
+      "cela-red": {
+        "antes": {
+          "mapa": [
+            83,
+            21
+          ],
+          "xy": [
+            24,
+            6
+          ],
+          "capitulo": 0,
+          "avatar": 1,
+          "arceus": false
+        },
+        "depois": {
+          "mapa": [
+            83,
+            21
+          ],
+          "xy": [
+            23,
+            6
+          ],
+          "capitulo": 0,
+          "avatar": 1,
+          "arceus": false
+        },
+        "save_sha256": "b4662bc7f00bfc1c1c4b761851819eac41f319001ec9f4b311a7969bfc6fe631",
+        "arquivo": "mods/hoenn/avatar-coast-campaign/provas/normal-cela-red.sav"
+      }
+    },
+    "estrutura": {
+      "intervalos_permitidos_offsets_inicio_fim_exclusivo": [
+        [
+          "0x150825c",
+          "0x1508264"
+        ],
+        [
+          "0x150e558",
+          "0x150e560"
+        ],
+        [
+          "0x1ff0000",
+          "0x1ff1066"
+        ]
+      ],
+      "bytes_diferentes": 4086,
+      "mapas": {
+        "15.2": {
+          "header": "0x1508258",
+          "objetos_antes": 4,
+          "objetos_depois": 7,
+          "warps_preservados": 4
+        },
+        "83.11": {
+          "header": "0x150e554",
+          "objetos_antes": 0,
+          "objetos_depois": 6,
+          "warps_preservados": 5
+        }
+      },
+      "intervalos_atlas_conferidos": 17
+    },
+    "chromium": {
+      "rom_sha256": "7c04ba73375454fff65d07d11ee07404458ced2b7a79e5167e4989b0f58acbb3",
+      "quadros": 381,
+      "estado_bytes": 528472
+    }
+  },
+  "Hard": {
+    "capitulo": {
+      "blocked": {
+        "galactic": 0,
+        "quest": 0,
+        "rom_sha256": "2fa4a9a68e445d24101f0c467317203f9935d76f616cbd9080bd2721b6aef6d8",
+        "source_save_sha256": "c14717e3256194adc40e379e597f51cd5c7fcbe750a69aae8822bd51c61ba8e1",
+        "bateria_de_origem": "Aqui/ia6-kanto/saves/normal-frontier-qualificatoria.sav"
+      },
+      "wild": {
+        "galactic": 7,
+        "protagonist": 1,
+        "previous_arceus_capture": false,
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "rejected_first_note": true,
+        "saved_after_second_memory": "edfa28f7d99365bdc17cea5a411c56601b52f0ef679d10b8976bf4e4b16c1577",
+        "saved_after_first_note": "ccfdc5e25fc337d2254245a98885ec3b0cab6edcde2aa61695c72789eb9592c0",
+        "ending_save": "d61361e4edeaceb4b60e8b3fdf2cdc8be24c5c5cd07a99364dfbe4be85bd295c",
+        "original_encounter_visible": true,
+        "rom_sha256": "2fa4a9a68e445d24101f0c467317203f9935d76f616cbd9080bd2721b6aef6d8",
+        "source_save_sha256": "3e8bea5cc5a00364cd72fdabe825e8867667535758ad2b59742833085577b3da",
+        "bateria_de_origem": "Aqui/ia5-protagonista/saves/normal-creation-antes-de-arceus.sav"
+      },
+      "caught": {
+        "galactic": 7,
+        "protagonist": 1,
+        "previous_arceus_capture": true,
+        "stages": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "rejected_first_note": true,
+        "saved_after_second_memory": "d4898db2db9e276e074502e9127fa521aaf1ef7c9a2aa403bcc4769e8abe3021",
+        "saved_after_first_note": "72b6f8f508691ca07337e265768fc762a4bda830a0658d77a6da76977b6cfe2e",
+        "ending_save": "17a4298dae170b7e566e1dd0a72975f66ef1b542135f874087bf9ae99c9b5bfa",
+        "original_encounter_visible": false,
+        "rom_sha256": "2fa4a9a68e445d24101f0c467317203f9935d76f616cbd9080bd2721b6aef6d8",
+        "source_save_sha256": "782f2659c52e32405ce5497c8f6e9e6be467017c302caad8192c0ab68f6de9ca",
+        "bateria_de_origem": "Aqui/provas-ia2-gen1-4/creation-cave/hard-creation-completa.sav"
+      }
+    },
+    "saves_anteriores": {
+      "legadoteclas": {
+        "antes": {
+          "mapa": [
+            15,
+            2
+          ],
+          "xy": [
+            5,
+            4
+          ],
+          "capitulo": 6,
+          "avatar": 1,
+          "arceus": true
+        },
+        "depois": {
+          "mapa": [
+            15,
+            2
+          ],
+          "xy": [
+            6,
+            4
+          ],
+          "capitulo": 8,
+          "avatar": 1,
+          "arceus": true
+        },
+        "save_sha256": "9cc8decf7dfd28729fe88fa65fb92b0193ffcb74733ea1d63458ebcf65107a33",
+        "arquivo": "mods/hoenn/porygon-prayer/provas/hard-teclas.sav"
+      },
+      "legadoepilogo": {
+        "antes": {
+          "mapa": [
+            15,
+            2
+          ],
+          "xy": [
+            6,
+            4
+          ],
+          "capitulo": 8,
+          "avatar": 1,
+          "arceus": true
+        },
+        "depois": {
+          "mapa": [
+            83,
+            11
+          ],
+          "xy": [
+            11,
+            9
+          ],
+          "capitulo": 8,
+          "avatar": 1,
+          "arceus": true
+        },
+        "save_sha256": "cdbf6455b1c6b6c7369d6d9913e4c8b735fa92de8354f3a71e0d40c228ef8a98",
+        "arquivo": "mods/hoenn/porygon-prayer/provas/hard-final.sav"
+      },
+      "pwt": {
+        "antes": {
+          "mapa": [
+            84,
+            0
+          ],
+          "xy": [
+            11,
+            14
+          ],
+          "capitulo": 0,
+          "avatar": 1,
+          "arceus": false
+        },
+        "depois": {
+          "mapa": [
+            84,
+            0
+          ],
+          "xy": [
+            10,
+            14
+          ],
+          "capitulo": 0,
+          "avatar": 1,
+          "arceus": false
+        },
+        "save_sha256": "6107f0dbfab1b7eafaa623f7f5454709b5b90c7ed3c8c18b8f3e1e15a001b931",
+        "arquivo": "mods/hoenn/avatar-coast-campaign/provas/hard-pwt.sav"
+      },
+      "cela-red": {
+        "antes": {
+          "mapa": [
+            83,
+            21
+          ],
+          "xy": [
+            24,
+            6
+          ],
+          "capitulo": 0,
+          "avatar": 1,
+          "arceus": false
+        },
+        "depois": {
+          "mapa": [
+            83,
+            21
+          ],
+          "xy": [
+            23,
+            6
+          ],
+          "capitulo": 0,
+          "avatar": 1,
+          "arceus": false
+        },
+        "save_sha256": "b4662bc7f00bfc1c1c4b761851819eac41f319001ec9f4b311a7969bfc6fe631",
+        "arquivo": "mods/hoenn/avatar-coast-campaign/provas/hard-cela-red.sav"
+      }
+    },
+    "estrutura": {
+      "intervalos_permitidos_offsets_inicio_fim_exclusivo": [
+        [
+          "0x150825c",
+          "0x1508264"
+        ],
+        [
+          "0x150e558",
+          "0x150e560"
+        ],
+        [
+          "0x1ff0000",
+          "0x1ff1066"
+        ]
+      ],
+      "bytes_diferentes": 4086,
+      "mapas": {
+        "15.2": {
+          "header": "0x1508258",
+          "objetos_antes": 4,
+          "objetos_depois": 7,
+          "warps_preservados": 4
+        },
+        "83.11": {
+          "header": "0x150e554",
+          "objetos_antes": 0,
+          "objetos_depois": 6,
+          "warps_preservados": 5
+        }
+      },
+      "intervalos_atlas_conferidos": 17
+    },
+    "chromium": {
+      "rom_sha256": "2fa4a9a68e445d24101f0c467317203f9935d76f616cbd9080bd2721b6aef6d8",
+      "quadros": 380,
+      "estado_bytes": 528472
+    }
+  }
+}

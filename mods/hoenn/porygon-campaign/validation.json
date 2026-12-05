@@ -1,0 +1,22 @@
+{
+  "parent": "avatar-coast-campaign",
+  "editions": {
+    "Normal": {
+      "parent_sha256": "7165c982f373a9d2ee3227cd322e391ecb3192d60e2a0c93a907fd8bb1e07ca8",
+      "rom_sha256": "7c04ba73375454fff65d07d11ee07404458ced2b7a79e5167e4989b0f58acbb3",
+      "patch_sha256": "09da76f27e028c12d1f7a90cee8247eaa4d0cc504aedb7bf09ddfaeb6bea293d"
+    },
+    "Hard": {
+      "parent_sha256": "f7337e4b346f1e3fdf0ee79eda4167720ce95da634e78da1b0e9cf9263c3fd59",
+      "rom_sha256": "2fa4a9a68e445d24101f0c467317203f9935d76f616cbd9080bd2721b6aef6d8",
+      "patch_sha256": "8ff3285cd0604cc36fcd0ee4339be8d025d38d5f9d1e29c0a61f9e44d9423d05"
+    }
+  },
+  "base_git": "6a41a387a9d8ef3d03e400098bc43a9cf8b82015",
+  "elf_base_sha256": "f58e032d8355df6266e7022a84e306d179e21ebb2145731ab77c5a0e5a6115dc",
+  "fontes_capitulo_sha256": {
+    "chapter.s": "052c7e2371ff03891e9cf861b21dcef14721d40691038e149c335fe4415d4bad",
+    "text.json": "0a8c42c9690bfb4080e3ea8af0f6b7fa22bd153d4892bb3aa2f9d3a7548ec4f4",
+    "build.py": "6a7b8e49ed8fed137aaab9cd88f8d9ba7cd1923453f9b52819401066b85a6d02"
+  }
+}

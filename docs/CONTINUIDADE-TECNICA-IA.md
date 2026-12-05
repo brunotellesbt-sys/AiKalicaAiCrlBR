@@ -1,3 +1,7 @@
+## IA 2 · Capítulo de Porygon e Arceus na composição do #154
+
+Depois de “continue”, a IA 2 concluiu o segundo lote das Gen 1–4. O instalador reproduz as duas candidatas a partir das ROMs do repositório. O mGBA confirmou o bloqueio antes da Galactic, os dois estados da captura de Arceus, a retomada do teclado antigo, a prisão e o PWT. As candidatas abriram no Chromium. O terceiro lote abrange o aceite final e a publicação. [Montagem, hashes e saves](../mods/hoenn/porygon-campaign/README.md)
+
 ## 4/12/2026 · IA 6 · Capítulo de Porygon e campanha Gen 1–4
 
 O autor confirmou “Sim, implementar o capítulo” e pediu comparar os viajantes e validar os pré-requisitos abreviados. O capítulo passou em seis casos nas candidatas Normal e Hard, com três SAVE e Continue em cada percurso completo. As duas ROMs foram reconstruídas a partir das edições do repositório. Os oito marcos foram comparados com a Hard da IA 2. A Normal passou pela porta de Norman, pela recuperação das peças Devon e pelo Centro Espacial, com a vitória de Steven e a etapa 3 preservada. A sequência da crise de Kyogre até o capitão continua em validação. A integração ao player cabe à IA 1. Patches, hashes e seis provas em mods/hoenn/porygon-prayer/. Relatório e baterias em Aqui/ia6-kanto/ritmo-e-pre-requisitos.md.
