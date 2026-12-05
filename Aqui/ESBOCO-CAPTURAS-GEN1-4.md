@@ -38,6 +38,17 @@ Para achar casos sem origem de verdade, cruzar os itens exigidos por portas, via
 
 [Roteiros dos bilhetes](roteiros-gen1-4/eventos-originais.md) · [Estoque e evolução](../docs/itens-e-evolucoes.md) · [Oficina e formas](../docs/encontros-especiais-e-formas.md)
 
+## Treino competitivo e reset de atributos
+
+| Função | Situação e próximo teste |
+| --- | --- |
+| Aumentar EVs | Auditar as seis vitaminas (HP Up, Protein, Iron, Calcium, Zinc e Carbos) e verificar se Wings ou Mochi também têm fornecedor. Confirmar em cada edição onde comprar ou colher, o ganho por uso e os limites por atributo e no total. |
+| Reduzir ou zerar EVs | Conferir as seis berries de redução, de Pomeg a Tamato, e se existe reset integral por Fresh-Start Mochi ou NPC. A pesquisa documental não confirmou um fornecedor de reset integral. Se faltar, avaliar um serviço que mostre os seis EVs e confirme antes de zerar. |
+| Aumentar IVs efetivos | Bottle Cap e Gold Bottle Cap constam no mercado externo da Battle Frontier. O treinador de Dewford usa as tampinhas a partir do nível 50 para melhorar um ou seis atributos. O serviço preserva os IVs usados na reprodução. Confirmar o percurso de compra até o uso na Normal e na Hard. |
+| Resetar IVs | Conferir separadamente duas operações. Desfazer Hyper Training recuperaria o valor efetivo original. Fixar em zero um IV efetivo de Ataque ou Velocidade atende outras estratégias, como Trick Room. O serviço documentado só aumenta atributos. Se faltar a opção de zero, avaliar uma opção por atributo em Dewford, com prévia e confirmação, preservando os IVs hereditários. |
+
+Testar a persistência após SAVE e Continue e o comportamento quando o atributo já está no valor desejado. [Mercado e Hyper Training](../docs/vendinha-dewford.md)
+
 ## Ideias para uma etapa futura
 
 - **Norte de Lavender Port.** Alongar um pouco a rota existente de Surf antes de virar à direita para um pequeno desembarque. A praia pode ter um item opcional e a boca de uma gruta. Reservar a gruta para Darkrai e Cresselia. A chegada à praia depende de Surf. Definir a fase de liberação das salas na auditoria e sinalizar o requisito no porto. Conferir ida, volta e os dois níveis de zoom. [Recorte de Lavender](../mods/hoenn/lavender-coast-cut/README.md)
