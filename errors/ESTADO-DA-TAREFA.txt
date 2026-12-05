@@ -1,3 +1,6 @@
+5/12/2026 · Nova distribuição após o PR #162
+Pedido do autor — “Documente tudo que falta. E divida novamente entre 6 IA'S, em tempos iguais”. Plano e alerta de releitura em Aqui/PLANO-SEIS-IAS-GEN1-4.md. Índice documental de 3/24 para 19/24 entre os PRs #125 e #162. Cada IA tem 60 h nesta rodada. As ROMs do Pages correspondem ao #161 com Matt corrigido. As próximas frentes e suas dependências estão no plano e em Aqui/redistribuicao-mapas-gen1-4.tsv. A implementação e a publicação do próximo lote continuam a cargo das frentes designadas.
+
 5/12/2026 · IA 2 · Publicação das duas Gen 1–4
 
 Pedido do autor — “É a outra I.A falou de um problema com o Matt, existe mesmo esse problema? Se sim, corrija tbm”. A IA 2 corrigiu o bloqueio de Matt do #159 no save de 22 insígnias. Na Normal (bb152f64) e na Hard (b2b30bdf), o Continue recuperou Matt, a vitória disparou a fuga do submarino e a volta ao B2F confirmou a conclusão. As duas ordens do ginásio e os percursos do Atlas e de Porygon passaram nos hashes corrigidos. A integração adicional dos reparos marítimos do #160 continua pendente. A montagem local do player passou em Jogar e Baixar. O workflow do Pages confere os downloads públicos após o merge. Provas em mods/hoenn/gen1-4-atlas-campaign/.

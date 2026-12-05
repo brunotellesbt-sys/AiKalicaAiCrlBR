@@ -1,5 +1,8 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+> [!IMPORTANT]
+> **Todas as seis IAs devem reler o plano atualizado antes de continuar.** A rodada após o PR #162 tem 60 h por IA e novos responsáveis pelos mapas. [Abrir o plano e localizar a sua tarefa](PLANO-SEIS-IAS-GEN1-4.md) · [Consultar a fila por ID](redistribuicao-mapas-gen1-4.tsv)
+
 **Integração da IA 1** · [Atlas das rotas atualizadas](IA1-INTEGRACAO-GEN1-4.md#atlas-das-rotas-jogáveis) · [ROMs de Phione e Frontier e testes no jogo](IA1-INTEGRACAO-GEN1-4.md).
 
 **Entrega da IA 5** · [Pokédex e habitats sobre a base da Frontier](IA5-POKEDEX-E-FRONTIER.md) · [Pokédex, fases de insígnias, percursos e patches atuais](IA5-ACESSO-E-POKEDEX.md) · [Phione e inventário original do PR #130](IA5-PHIONE-E-ECOLOGIA.md).

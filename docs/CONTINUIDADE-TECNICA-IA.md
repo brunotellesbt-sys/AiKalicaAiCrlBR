@@ -1,3 +1,7 @@
+## 5/12/2026 · Redistribuição das seis IAs após o PR #162
+
+O autor pediu “Documente tudo que falta. E divida novamente entre 6 IA'S, em tempos iguais”. As seis frentes passam a ter 60 h cada. A fila marítima tem desfecho para 944 IDs. A nova planilha reparte os outros 671 e prioriza localizar a cobertura já produzida. O #161 publicou a campanha com Matt corrigido. Permanecem a composição dos reparos do #160 e da candidata de Lavender do #162, o fechamento terrestre e de habitats e as decisões sobre os outros roteiros. [Plano vigente, progresso, hashes e aceite por IA](../Aqui/PLANO-SEIS-IAS-GEN1-4.md)
+
 ## 5/12/2026 · Campanha Gen 1–4 no Atlas de seis cortes
 
 A IA 2 corrigiu o bloqueio de Matt do #159 no save de 22 insígnias. Na Normal (`bb152f64`) e na Hard (`b2b30bdf`), o Continue recuperou Matt, a vitória disparou a fuga do submarino e a volta ao B2F confirmou a conclusão. As duas ordens do ginásio e os percursos do Atlas e de Porygon passaram nos hashes corrigidos. A integração adicional dos reparos marítimos do #160 continua pendente. A montagem local do player passou em Jogar e Baixar. O workflow do Pages confere os downloads públicos após o merge. [Montagem e saves](../mods/hoenn/gen1-4-atlas-campaign/README.md)
