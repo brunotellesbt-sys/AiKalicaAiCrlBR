@@ -144,6 +144,18 @@ def run(source, library, battery, output):
                 assert state(ns) == goal
                 assert ns['player_state']()['surfing'] == (goal != A_TRIP[-1])
                 if goal == A_TRIP[-1]:
+                    ns['step'](90)
+                    landing = ns['player_state']()
+                    lib, symbols = ns['lib'], ns['s']
+                    player = lib.read8(symbols['gPlayerAvatar'] + 5)
+                    sprites = (symbols['gSprites'] + 68*i for i in range(64))
+                    landing['active_surf_blobs'] = sum(
+                        bool(lib.read8(sprite+0x3e) & 1)
+                        and (lib.read32(sprite+0x1c) & ~1) == symbols['UpdateSurfBlobFieldEffect']
+                        and lib.read16(sprite+0x32) == player for sprite in sprites)
+                    assert not landing['surfing'] and landing['active_surf_blobs'] == 0, landing
+                    assert landing['elevation'] == landing['tile_elevation'] == 3, landing
+                    assert landing['object_visible'] and landing['sprite_visible']
                     ns['picture']('ilha-A')
                 visits.append(state(ns))
         capture_atlas(ns)
@@ -166,7 +178,7 @@ def run(source, library, battery, output):
                            battery_sha256=sha(saved), continues=boots)
     report = dict(rom_sha256=sha(source/'pokeemerald.gba'), elf_sha256=sha(source/'pokeemerald.elf'),
                   marker_sha256=sha(source/'.journey-atlas-approved-routes'), saves=saves,
-                  reef=bumps, trips=visits, crossings=crossings, captures={p.name: sha(p) for p in sorted(output.glob('*.png'))})
+                  reef=bumps, trips=visits, landing=landing, crossings=crossings, captures={p.name: sha(p) for p in sorted(output.glob('*.png'))})
     (output/'navigation.json').write_text(json.dumps(report, indent=2) + '\n')
     return report
 

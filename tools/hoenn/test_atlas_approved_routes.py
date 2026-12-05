@@ -20,19 +20,27 @@ class ApprovedChart(unittest.TestCase):
                 self.assertEqual(current.getpixel(tuple(5*v for v in point)), (49, 106, 180))
 
     def test_rehashed_zoom_with_the_old_lane_is_rejected(self):
+        self.check_changed_capture('atlas-2x.png', (124, 76), (49, 107, 181))
+
+    def test_surf_mount_over_the_shore_is_rejected_after_rehashing(self):
+        self.check_changed_capture('ilha-A.png', (112, 78), (0, 0, 0))
+
+    def check_changed_capture(self, name, position, color):
         manifest = json.loads((DIRECTORY / 'validation.json').read_bytes())
         edition = 'Pokemon-Journey-Gen1-4-Normal'
         row = manifest['editions'][edition + '.gba']
-        with ZipFile(DIRECTORY / (edition + '.zip')) as bundle:
+        original_bundle = (DIRECTORY / (edition + '.zip')).read_bytes()
+        check_native(original_bundle, row, manifest['builds']['4'], manifest['old_battery_sha256'])
+        with ZipFile(BytesIO(original_bundle)) as bundle:
             files = {p: bundle.read(p) for p in bundle.namelist()}
         result = json.loads(files['navigation.json'])
-        with Image.open(BytesIO(files['atlas-2x.png'])) as original:
+        with Image.open(BytesIO(files[name])) as original:
             modified = original.copy()
-        modified.putpixel((124, 76), (49, 107, 181))
+        modified.putpixel(position, color)
         png = BytesIO()
         modified.save(png, format='PNG')
-        files['atlas-2x.png'] = png.getvalue()
-        result['captures']['atlas-2x.png'] = sha(png.getvalue())
+        files[name] = png.getvalue()
+        result['captures'][name] = sha(png.getvalue())
         files['navigation.json'] = json.dumps(result).encode()
         output = BytesIO()
         with ZipFile(output, 'w') as bundle:

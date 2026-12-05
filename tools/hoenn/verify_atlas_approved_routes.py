@@ -55,6 +55,11 @@ def check_native(bundle, row, build, battery_hashes, blocks=None):
         assert report['marker_sha256'] == build['marker_sha256']
         assert report['trips'] == [list(point) for trip in (A_TRIP, B_TRIP, TRIP)
                                    for point in trip[1:] + trip[-2::-1]]
+        landing = report['landing']
+        assert [landing['map'], *landing['tile']] == list(A_TRIP[-1])
+        assert not landing['surfing'] and landing['active_surf_blobs'] == 0
+        assert landing['elevation'] == landing['tile_elevation'] == 3
+        assert landing['object_visible'] and landing['sprite_visible']
         assert len(report['reef']) == len(BARRIERS)
         for record, (label, point, dx, dy, _) in zip(report['reef'], BARRIERS):
             assert record == dict(lane=label, start=list(point), target=[point[0], point[1]+dx, point[2]+dy],
@@ -91,6 +96,12 @@ def check_native(bundle, row, build, battery_hashes, blocks=None):
         for name, digest in report['captures'].items():
             frame = Image.open(BytesIO(checked(z.read(name), digest))).convert('RGB')
             assert frame.size == (240, 160) and frame.getextrema()[0][1] > frame.getextrema()[0][0]
+            if name == 'ilha-A.png':
+                # The dismounted avatar has exposed sand at both sides and sea below.
+                assert all(frame.getpixel(at) == (239,231,140) for at in ((112,78), (127,78)))
+                assert frame.getpixel((120,70)) == (255,107,74)
+                assert all(frame.getpixel(at) in {(82,107,214), (107,132,214)}
+                           for at in ((120,89), (120,92)))
             if name == 'atlas-1x.png':
                 ocean = [(8+x, 24+y) for x, y in A | B | {(161, 64), (162, 64)}]
                 lanes = [(168, 88), (172, 88), (169, 86), (120, 83), (195, 105)]
