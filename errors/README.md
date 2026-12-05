@@ -1,5 +1,7 @@
 # Registro de erros
 
+Nas Gen 1–4, 27 amostras de recife trocavam de desenho na divisa e dois recortes de casco só apareciam ao chegar a Cinnabar ou Five Island. A balsa regular também confundia o título da região de partida com o de Hoenn. A reprodução inclui os estados de bilhete e de Scott e as capturas antes e depois do reparo. [Câmeras, barcos e embarque para a Frontier](../Aqui/provas-gen1-4/ia3/fechamento/README.md)
+
 A troca de Red por Brendan alterava os rivais a partir do save do navio. O diagnóstico compara os dois slots da bateria, os endereços da preparação do resgate e o comportamento após Continue nas duas Gen 1–4. [Correção e baterias recuperadas](../Aqui/ia5-protagonista/README.md)
 
 A correção candidata da prisão Galactic restaura a paleta e preserva a abertura das três celas após Continue. O mesmo lote restaura o S.S. Tidal nos dois portos Gen 1–4. [Reprodução, saves e colisões](2026-12-02-galactic-celas-e-graficos.txt)

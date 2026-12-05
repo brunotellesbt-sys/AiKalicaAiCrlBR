@@ -50,11 +50,10 @@ def unpack_tiles(rom, offset):
     return bytearray(struct.pack(f"<{len(tiles)}H", *tiles))
 
 
-def rebuild(parent, data_delta=0):
+def rebuild(parent, data_delta=0, private_delta=0):
     # Re-linked base ROMs can move the original map and tileset data together.
-    # The graphics allocated by this patch still start at START.
     result = bytearray(parent)
-    cursor = START
+    cursor = START + private_delta
 
     def append(data):
         nonlocal cursor
@@ -109,7 +108,8 @@ def rebuild(parent, data_delta=0):
         elf = Path(scratch) / "render.elf"
         binary = elf.with_suffix(".bin")
         subprocess.run([
-            "arm-none-eabi-gcc", "-mthumb", "-mcpu=arm7tdmi", f"-DCOASTAL_DATA_DELTA={data_delta}", "-Os", "-ffreestanding",
+            "arm-none-eabi-gcc", "-mthumb", "-mcpu=arm7tdmi", f"-DCOASTAL_DATA_DELTA={data_delta}",
+            f"-DCOASTAL_PRIVATE_DELTA={private_delta}", "-Os", "-ffreestanding",
             "-fno-builtin", "-fno-unwind-tables", "-ffunction-sections", "-fdata-sections",
             "-nostdlib", "-Wl,--build-id=none", f"-Wl,-Ttext={entry:#x}", "-Wl,-e,render",
             SOURCE / "render.c", SOURCE / "native.S", "-o", elf,

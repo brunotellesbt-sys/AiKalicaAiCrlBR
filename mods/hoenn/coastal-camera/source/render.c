@@ -16,6 +16,10 @@ typedef struct {
 #ifndef COASTAL_DATA_DELTA
 #define COASTAL_DATA_DELTA 0
 #endif
+#ifndef COASTAL_PRIVATE_DELTA
+#define COASTAL_PRIVATE_DELTA 0
+#endif
+#define PRIVATE_DATA(address) ((address) + COASTAL_PRIVATE_DELTA)
 #define NATIVE_DATA(address) ((address) + COASTAL_DATA_DELTA)
 
 static const Face active[] = {
