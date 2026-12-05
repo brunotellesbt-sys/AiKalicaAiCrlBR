@@ -59,8 +59,10 @@ Os testes cobrem as duas ordens dos pais na creche, a eclosão, os saves antigos
 
 ## Atlas das rotas jogáveis
 
-![Atlas completo após os cortes abaixo de Mossdeep e entre Kanto e Sevii](../mods/hoenn/atlas-route-pruning/mapa-HJK.png)
+![Atlas das ROMs com os seis cortes aprovados](../mods/hoenn/atlas-approved-routes/mapa-ABE-HJK.png)
 
-H era a ligação horizontal abaixo de Mossdeep. J era a vertical à esquerda, até a bifurcação superior. K era o caminho inferior entre Kanto e Sevii. O caminho superior e a saída para o sul continuam navegáveis. [Antes e depois no menu do jogo](../mods/hoenn/atlas-route-pruning/mapa-menu-antes-depois.png) · [Mapa em tamanho original no player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/atlas-atual.png)
+Os cortes são A, B, E, H, J e K. A era a faixa superior no oceano central. B era o cotovelo a sudoeste da junção oriental. E era a barra inferior entre duas bifurcações. O braço oeste para a ilha ao sul continua aberto. H e J eram as paralelas abaixo de Mossdeep, incluindo a vertical até a bifurcação superior. K era o caminho inferior entre Kanto e Sevii. [Antes e depois](../mods/hoenn/atlas-approved-routes/comparacao-ABE-HJK.png) · [Cinco ROMs com o mapa integrado](../roms/atlas-ABE-HJK/)
 
-A integração compara os 13 blocos de terreno desses cortes e os quatro conjuntos de dados gráficos do Atlas com os bytes aprovados no PR #118. A IA 3 testou 34 entradas do Atlas por edição e registrou cinco divisas com mudanças de desenho durante a travessia. As coordenadas e os recortes de antes e depois estão no relatório de campo. [Resultados da IA 3](provas-gen1-4/ia3/divisas-atlas/README.md)
+A verificação compara os 13 blocos de terreno do PR #118, as 708 posições de Surf encerradas por A, B e E, e o local que a Pokédex indica para cinco espécies. [Testes de campo e saves antigos](../mods/hoenn/atlas-approved-routes/README.md)
+
+A IA 3 testou 34 entradas do Atlas por edição e registrou cinco divisas com mudanças de desenho durante a travessia. As coordenadas e os recortes de antes e depois estão no relatório de campo. [Resultados da IA 3](provas-gen1-4/ia3/divisas-atlas/README.md)

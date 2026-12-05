@@ -114,3 +114,5 @@ ponteiro divergente nem presumir que todo mapa possui seus próprios símbolos.
 ## Personagens que entram pelo limite da câmera
 
 Na arena do PWT, `SpawnSpecialObjectEventParameterized` recebe coordenadas que incluem `MAP_OFFSET`. Conferir a posição local inicial e final do objeto no mapa, sua identidade gráfica e a imagem no instante em que o jogador deve vê-lo. A câmera pode descarregar um personagem criado cedo demais, mesmo quando a posição de destino está correta. Reproduzir o caminho do jogador e verificar o adversário no campo antes de abrir a caixa de escolha. [Capturas e reprodução](../mods/hoenn/pwt-arena-positions/README.md)
+
+No desvio da ilha de A, o jogador sai de Sea101, cruza seis tiles de Sea107 e entra em Scene015. Registre cada troca real de mapa na ida e na volta. Compare as mesmas coordenadas na faixa do vizinho antes de entrar e no layout carregado depois da travessia. Confira também a imagem do Atlas servida pelo player com o GBA selecionado. [Provas desta revisão](../mods/hoenn/atlas-approved-routes/README.md)

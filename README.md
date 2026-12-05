@@ -12,6 +12,7 @@ Na arena do PWT, o adversário entra pela pista direita para enfrentar o jogador
 - [Quatro edições GBA: Gen 1–4 / Gen 1–9, Normal / Hard](mods/hoenn/versions/START-HERE.md)
 - [Jogar e baixar as edições atualizadas](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/)
 - [Mapa-múndi atual](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/world-map.html)
+- [Cinco ROMs com o Atlas integrado](roms/atlas-ABE-HJK/) · [Ver os seis cortes de rotas](mods/hoenn/atlas-approved-routes/comparacao-ABE-HJK.png)
 - [Arquivos-base da camada 172](roms/README.md)
 - [Documentação da história, encontros, itens e equipes dos ginásios](docs/README.md)
 - [Prisão Galactic com Dialga, Giratina e Palkia](docs/images/team-galactic-final-chamber.png)
