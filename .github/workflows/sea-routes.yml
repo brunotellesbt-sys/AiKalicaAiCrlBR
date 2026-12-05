@@ -71,6 +71,7 @@ jobs:
             mods/hoenn/versions-validation/browser-pwt-arena/
             mods/hoenn/versions-validation/browser-phione-frontier/
             mods/hoenn/versions-validation/browser-atlas-approved/
+            mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/
       - name: Upload the five verified editions and current atlas
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
