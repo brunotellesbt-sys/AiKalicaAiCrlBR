@@ -1,0 +1,63 @@
+# IA 5 · Câmaras lendárias e treino em Dewford
+
+Na campanha pública Gen 1–4, **Deoxys ainda inicia uma batalha em Rusturf Tunnel**. A Pokédex aponta para essa sala nas duas dificuldades. A sala antiga de Phione também abre e tem saída, mas está vazia e não aparece na AREA da Gen 1–4. A candidata desta rodada acrescenta o balcão de EVs em Dewford. A base de comparação é a campanha do #161, com a divisão de trabalho do #166 e a continuidade até o #168. [Esboço de capturas](../ESBOCO-CAPTURAS-GEN1-4.md) · [Patches e hashes da candidata](../../mods/hoenn/gen1-4-dewford-training/README.md)
+
+## Portas, encontros e Pokédex
+
+O inventário cruza os **105 IDs atribuídos à IA 5** com os dados compilados de cada ROM. Cada linha identifica espécie, mapa de entrada, sala, coordenadas de ida e de volta, flag do ator e marcador fixo da AREA válido para a edição. Das 35 espécies até o nº 493, 34 têm marcador fixo na própria câmara. Phione tem uma linha de marcador reservada à edição Gen 1–9 e sua origem na Gen 1–4 é o ovo de Manaphy com Ditto. As outras 70 espécies excedem o limite desta edição. [Matriz das 105 câmaras](camaras.tsv) · [Regra e teste do ovo](../IA5-PHIONE-E-ECOLOGIA.md)
+
+No mGBA, em cada uma das 35 câmaras da geração e em cada edição, posicionei uma cópia do save de 24 insígnias junto à entrada. Daí em diante, usei os controles para entrar, caminhar até a posição da espécie e voltar ao mapa de origem. O ator estava visível em 34 salas. As 35 saídas funcionaram em ambas as edições. O teste cobre o trecho a partir da porta. A chegada ao mapa de origem ao longo da campanha exige outra prova. [Normal](percursos-Normal.json) · [Hard](percursos-Hard.json)
+
+Nos oito encontros abaixo, comparei duas baterias reais, posicionando o jogador junto ao ator. Com **sete insígnias de Hoenn e oito de Kanto**, os oito exibiram a mensagem de bloqueio. Com **oito de cada região**, a interação abriu o combate e a equipe adversária continha a espécie esperada. As provas registram o início da batalha. A captura e a visita posterior a um local alternativo continuam pendentes. [Normal](encontros-Normal.json) · [Hard](encontros-Hard.json)
+
+| Espécie | Entrada com batalha confirmada | O que a próxima versão precisa resolver |
+| --- | --- | --- |
+| Deoxys | Rusturf Tunnel | Preservar Birth Island, fechar a entrada de Rusturf e permitir a saída de saves antigos. |
+| Mewtwo e Mew | Genesis Cave, em salas separadas | Conferir Cerulean Cave e Faraway Island após capturar em cada ordem. |
+| Jirachi e Heatran | Fiery Path e Victory Road de Hoenn, respectivamente | Trocar os destinos e conferir as duas indicações AREA. |
+| Cresselia e Darkrai | Moon-Dream Cave, em salas separadas | Conferir o futuro acesso ao norte de Lavender e o retorno pelo vestíbulo. |
+| Shaymin | Cerulean Cave 1F | Levar Gratitude Grotto ao endereço atual de Moon-Dream Cave e atualizar a AREA. |
+
+## O que foi testado em Dewford
+
+Ao falar com o treinador, **EV supplies** abre o Poké Mart com seis vitaminas a 10.000 cada, seis berries de redução a 20 cada e Fresh-Start Mochi a 300. Usei os preços e efeitos já definidos no jogo. **Hyper Training** abre o seletor original da equipe. As penas e as tampinhas continuam à venda no mercado da Frontier. O inventário registra preço, rotina de uso, efeito e presença nos estoques conferidos de Lilycove 3F e da Frontier para 27 itens. [Inventário da ROM antes da loja](itens.tsv)
+
+| Prova nas duas candidatas | Resultado no mGBA |
+| --- | --- |
+| Porto até a loja | Partindo do save no porto com seis insígnias de Hoenn, saí pela porta, andei 13 casas ao sul e quatro a oeste e comprei um Mochi. O saldo caiu de 99.380 para 99.080. |
+| Compra e cancelamento | Os 13 produtos apareceram. Cancelar a compra de HP Up preservou dinheiro e quantidade. Cancelar na seleção do Pokémon preservou o item. |
+| Acréscimo e redução | HP Up somou 10 EVs de PS. Pomeg Berry removeu os mesmos 10. Os outros cinco atributos conservaram seus valores. |
+| Reset integral | Fresh-Start Mochi zerou os seis EVs. Tentar de novo com os seis zerados preservou o segundo Mochi. |
+| Limites | Com valores iniciais preparados numa cópia, HP Up parou em 252 por atributo e em 510 no total. Uma nova tentativa em cada teto preservou a vitamina. |
+| SAVE e Continue | Os seis EVs permaneceram zerados. O saldo, a quantidade de Mochi e os seis IVs originais do Pokémon também persistiram. |
+
+Os testes de uso partiram de uma cópia posicionada diante do balcão. O trajeto do porto e a compra nessa chegada foram feitos inteiramente pelos controles a partir do save indicado em cada prova. Os valores de limite foram preparados depois do teste de Continue. [Normal](loja-Normal.json) · [Hard](loja-Hard.json)
+
+## Pendências da IA 5
+
+- Implementar no Hyper Training as opções de restaurar o IV efetivo original e aplicar IV efetivo zero, com prévia e confirmação. Conferir valores por atributo, custo, ovos, herança na reprodução e SAVE/Continue.
+- Testar as novas salas e indicações AREA quando os mapas de Lavender e as entradas de cavernas estiverem disponíveis. Para os locais duplicados, testar captura em ambas as ordens, fuga, nocaute e Continue. Conferir o fornecedor e o embarque do AuroraTicket e do Old Sea Map nas duas campanhas.
+- Entregar os dois patches à IA 1 para composição com os outros lotes. Os resultados da loja correspondem aos hashes da candidata desta entrega.
+
+## Reproduzir
+
+Em um checkout completo, use Python 3, GNU binutils com leitura de ELF ARM, libmgba-dev, um compilador C e Pillow. Os comandos abaixo recebem as duas ROMs públicas do #161 e gravam as saídas em uma pasta de trabalho. Os hashes de entrada são verificados pelo auditor e pelo montador.
+
+```bash
+mkdir -p /tmp/ia5-gen14
+xz -dc mods/hoenn/gen1-4-joint/symbols.xz > /tmp/ia5-gen14/campanha.elf
+arm-none-eabi-nm -n /tmp/ia5-gen14/campanha.elf > /tmp/ia5-gen14/simbolos.txt
+cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/ia5-gen14/mgba.so
+
+provas=Aqui/ia5-camaras-e-treino
+treino=mods/hoenn/gen1-4-dewford-training
+dest=/tmp/ia5-gen14
+python3 "$provas/auditar.py" Pokemon-Journey-Gen1-4-{Normal,Hard}.gba "$dest/simbolos.txt" "$dest"
+for edicao in Normal Hard; do
+    rom="Pokemon-Journey-Gen1-4-$edicao.gba"
+    python3 "$provas/percursos.py" "$edicao" "$rom" "$dest/simbolos.txt" "$dest/mgba.so" "$dest/percursos-$edicao.json"
+    python3 "$provas/encontros.py" "$edicao" "$rom" "$dest/simbolos.txt" "$dest/mgba.so" "$dest/encontros-$edicao.json"
+    python3 "$treino/build.py" "$rom" "$dest/loja-$edicao.gba"
+    python3 "$treino/test_counter.py" "$edicao" "$dest/loja-$edicao.gba" "$dest/mgba.so" "$dest/loja-$edicao.json"
+done
+```

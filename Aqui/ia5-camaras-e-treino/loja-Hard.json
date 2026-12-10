@@ -1,0 +1,374 @@
+{
+  "estoque": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    534,
+    535,
+    536,
+    537,
+    538,
+    539,
+    812
+  ],
+  "compras": [
+    {
+      "item": 65,
+      "comprou": false,
+      "saldo": [
+        198884,
+        198884
+      ],
+      "quantidade": [
+        0,
+        0
+      ]
+    },
+    {
+      "item": 65,
+      "comprou": true,
+      "saldo": [
+        198884,
+        188884
+      ],
+      "quantidade": [
+        0,
+        1
+      ]
+    },
+    {
+      "item": 534,
+      "comprou": true,
+      "saldo": [
+        188884,
+        188864
+      ],
+      "quantidade": [
+        0,
+        1
+      ]
+    },
+    {
+      "item": 812,
+      "comprou": true,
+      "saldo": [
+        188864,
+        188564
+      ],
+      "quantidade": [
+        0,
+        1
+      ]
+    },
+    {
+      "item": 812,
+      "comprou": true,
+      "saldo": [
+        188564,
+        188264
+      ],
+      "quantidade": [
+        1,
+        2
+      ]
+    }
+  ],
+  "uso": [
+    {
+      "item": 65,
+      "confirmou": false,
+      "antes": [
+        54,
+        109,
+        74,
+        136,
+        39,
+        47
+      ],
+      "depois": [
+        54,
+        109,
+        74,
+        136,
+        39,
+        47
+      ],
+      "quantidade": [
+        1,
+        1
+      ]
+    },
+    {
+      "item": 65,
+      "confirmou": true,
+      "antes": [
+        54,
+        109,
+        74,
+        136,
+        39,
+        47
+      ],
+      "depois": [
+        64,
+        109,
+        74,
+        136,
+        39,
+        47
+      ],
+      "quantidade": [
+        1,
+        0
+      ]
+    },
+    {
+      "item": 534,
+      "confirmou": true,
+      "antes": [
+        64,
+        109,
+        74,
+        136,
+        39,
+        47
+      ],
+      "depois": [
+        54,
+        109,
+        74,
+        136,
+        39,
+        47
+      ],
+      "quantidade": [
+        1,
+        0
+      ]
+    },
+    {
+      "item": 812,
+      "confirmou": true,
+      "antes": [
+        54,
+        109,
+        74,
+        136,
+        39,
+        47
+      ],
+      "depois": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantidade": [
+        2,
+        1
+      ]
+    },
+    {
+      "item": 812,
+      "confirmou": true,
+      "antes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "depois": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantidade": [
+        1,
+        1
+      ]
+    }
+  ],
+  "pokemon_inicial": {
+    "pid": 2555981050,
+    "ev": [
+      54,
+      109,
+      74,
+      136,
+      39,
+      47
+    ],
+    "iv": [
+      11,
+      15,
+      13,
+      22,
+      20,
+      25
+    ]
+  },
+  "apos_continue": {
+    "pokemon": {
+      "pid": 2555981050,
+      "ev": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iv": [
+        11,
+        15,
+        13,
+        22,
+        20,
+        25
+      ]
+    },
+    "saldo": 188264,
+    "mochi": 1
+  },
+  "cancelou_balcao": true,
+  "limites_com_evs_preparados": [
+    {
+      "item": 65,
+      "confirmou": true,
+      "antes": [
+        250,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "depois": [
+        252,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantidade": [
+        3,
+        2
+      ]
+    },
+    {
+      "item": 65,
+      "confirmou": true,
+      "antes": [
+        252,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "depois": [
+        252,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantidade": [
+        2,
+        2
+      ]
+    },
+    {
+      "item": 65,
+      "confirmou": true,
+      "antes": [
+        8,
+        252,
+        246,
+        0,
+        0,
+        0
+      ],
+      "depois": [
+        12,
+        252,
+        246,
+        0,
+        0,
+        0
+      ],
+      "quantidade": [
+        2,
+        1
+      ]
+    },
+    {
+      "item": 65,
+      "confirmou": true,
+      "antes": [
+        12,
+        252,
+        246,
+        0,
+        0,
+        0
+      ],
+      "depois": [
+        12,
+        252,
+        246,
+        0,
+        0,
+        0
+      ],
+      "quantidade": [
+        1,
+        1
+      ]
+    }
+  ],
+  "porto_ate_balcao": {
+    "origem": "JourneyDewfordHarbor",
+    "posicao_inicial": [
+      11,
+      14
+    ],
+    "chegada": [
+      1,
+      16
+    ],
+    "insignias_hoenn": 6,
+    "passos_apos_sair_do_porto": [
+      "sul × 13",
+      "oeste × 4"
+    ],
+    "compra": {
+      "item": 812,
+      "comprou": true,
+      "saldo": [
+        99380,
+        99080
+      ],
+      "quantidade": [
+        0,
+        1
+      ]
+    },
+    "save_sha256": "ff5c342c4ef82362fa79a2d5895b7695145e5f928ea58c6be3d61aa057892713"
+  },
+  "edicao": "Hard",
+  "rom_sha256": "cc725094e5a8cc23cebd8abe5bda099e0cbd570ff4041adef1ded38eaf6e83bd",
+  "save_origem_sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3"
+}

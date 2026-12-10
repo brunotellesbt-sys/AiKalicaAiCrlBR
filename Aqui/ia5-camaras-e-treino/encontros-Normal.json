@@ -1,0 +1,122 @@
+{
+  "edicao": "Normal",
+  "rom_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+  "saves": {
+    "normal-23-norman.sav": "1fd3c06f22a0a6af603fc30fdf2125b46192c06412dacab119c6102fd9f7f38b",
+    "normal-24-insignias.sav": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6"
+  },
+  "casos": [
+    {
+      "dex": 150,
+      "antes": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "depois": {
+        "hoenn": 8,
+        "kanto": 8,
+        "resultado": "batalha iniciada",
+        "especie_interna": 150
+      }
+    },
+    {
+      "dex": 151,
+      "antes": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "depois": {
+        "hoenn": 8,
+        "kanto": 8,
+        "resultado": "batalha iniciada",
+        "especie_interna": 151
+      }
+    },
+    {
+      "dex": 385,
+      "antes": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "depois": {
+        "hoenn": 8,
+        "kanto": 8,
+        "resultado": "batalha iniciada",
+        "especie_interna": 385
+      }
+    },
+    {
+      "dex": 386,
+      "antes": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "depois": {
+        "hoenn": 8,
+        "kanto": 8,
+        "resultado": "batalha iniciada",
+        "especie_interna": 386
+      }
+    },
+    {
+      "dex": 485,
+      "antes": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "depois": {
+        "hoenn": 8,
+        "kanto": 8,
+        "resultado": "batalha iniciada",
+        "especie_interna": 485
+      }
+    },
+    {
+      "dex": 488,
+      "antes": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "depois": {
+        "hoenn": 8,
+        "kanto": 8,
+        "resultado": "batalha iniciada",
+        "especie_interna": 488
+      }
+    },
+    {
+      "dex": 491,
+      "antes": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "depois": {
+        "hoenn": 8,
+        "kanto": 8,
+        "resultado": "batalha iniciada",
+        "especie_interna": 491
+      }
+    },
+    {
+      "dex": 492,
+      "antes": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "depois": {
+        "hoenn": 8,
+        "kanto": 8,
+        "resultado": "batalha iniciada",
+        "especie_interna": 492
+      }
+    }
+  ]
+}
