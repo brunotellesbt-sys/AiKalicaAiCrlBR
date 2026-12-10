@@ -29,9 +29,9 @@ O índice é uma reconstrução por entregas, pois o #125 trazia horas **previst
 
 Os 79,2% medem resultados documentados. A auditoria dos 671 IDs vale um ponto inteiro mesmo consumindo muitas horas. O percentual de horas realmente trabalhadas é desconhecido. A implementação de histórias adicionais entra na estimativa de esforço quando o autor define o escopo.
 
-## O que falta e quem faz
+## Distribuição original do PR #163
 
-**Duas semanas de 30 h por IA, 360 horas-pessoa no total.** Os três blocos de cada linha somam 60 h e incluem registro das provas. As quantidades de mapas variam com a complexidade. Os 105 IDs de câmaras seguem um modelo repetível, enquanto a migração de saves em Lavender exige reproduzir posições e estados antigos. As horas são uma estimativa para esta rodada.
+A previsão original era de **duas semanas de 30 h por IA, 360 horas-pessoa no total**. Para a rodada atual, use o [cronograma revisado](#cronograma-revisado-após-o-pr-165). Os três blocos de cada linha somam 60 h e incluem registro das provas. As quantidades de mapas variam com a complexidade. Os 105 IDs de câmaras seguem um modelo repetível, enquanto a migração de saves em Lavender exige reproduzir posições e estados antigos. As horas são uma estimativa para esta rodada.
 
 | IA | Primeiro bloco independente | Segundo bloco | Último bloco e critério de entrega |
 | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ O complemento também registra prioridades de implementação. A IA 4 fecha o de
 
 ### Estimativa com o escopo ampliado
 
-O balanço do #163 registrou 19 resultados comprovados de 24. Ao acrescentar as seis entregas do esboço, o acompanhamento passa a **19 de 30 entregas comprovadas (63,3%)**, com **11 pendentes (36,7%)**. Para comunicação geral, a estimativa é **cerca de 63% concluído e 37% pendente**. Os cinco resultados em aberto do balanço original já incluem o fechamento visual dos ginásios extras e a revisão das lacunas existentes. A contagem dá o mesmo peso a cada entrega e serve para acompanhar o escopo, sem estimar horas. [Balanço original](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/163) · [Seis entregas e critérios](ESBOCO-CAPTURAS-GEN1-4.md#seis-entregas-adicionais)
+O #163 registrou **19 de 24 entregas comprovadas**. O #164 acrescentou seis. O #165 acrescentou duas entregas de jogo, cada uma com implementação e homologação próprias: o capítulo obrigatório de quatro duelos do terceiro rival e os três reencontros após 19, 20 e 21 insígnias. São **19 de 32 entregas comprovadas (59,4%)** e **13 pendentes (40,6%)**. Os PRs #164 e #165 documentaram as novas entregas. As 19 provas continuam sendo a referência do balanço anterior. Cada entrega tem peso igual, e o percentual acompanha o escopo. [Balanço original](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/163) · [Seis entregas e critérios](ESBOCO-CAPTURAS-GEN1-4.md#seis-entregas-adicionais) · [Roteiro dos rivais](roteiros-gen1-4/README.md#rivais-após-a-19ª-20ª-e-21ª-insígnias)
 
 As instruções de design e detecção dos treinadores detalham a revisão já prevista dos ginásios. O design das câmaras detalha as entregas de Lavender e da redistribuição de capturas. A revisão dos corredores de Surf duplicados e largos é a sexta entrega. [Prompts de execução](ESBOCO-CAPTURAS-GEN1-4.md#prompts-de-execução)
 
@@ -75,3 +75,20 @@ As instruções de design e detecção dos treinadores detalham a revisão já p
 A IA 6 detalha os três encontros dos rivais normais após as 19ª, 20ª e 21ª insígnias e confere os intervalos 8–10 e 16–17 com apoio da IA 2. [Locais fixos, equipes e testes](roteiros-gen1-4/README.md#rivais-após-a-19ª-20ª-e-21ª-insígnias)
 
 A IA 6 também planeja o [capítulo do terceiro rival entre regiões](roteiros-gen1-4/README.md#capítulo-do-terceiro-rival-entre-regiões), com quatro duelos obrigatórios em pontos fixos e travas de ginásio testadas nas duas ordens de abertura.
+
+
+### Cronograma revisado após o PR #165
+
+**Três semanas de trabalho em paralelo, até 30 h por IA por semana, contadas a partir do início da rodada.** A estimativa é de **492 horas-pessoa**. As horas incluem implementação e provas na Normal e na Hard. A fila de 671 IDs conserva as responsáveis do #163. Na última semana, a IA 1 começa a integração com os lotes entregues e fecha a publicação depois de homologar a candidata comum. Reavaliar na marca de 30 h se os testes de acesso, as alterações de interiores ou a migração de saves exigirem mais tempo.
+
+| IA | Semana 1 · definição e base | Semana 2 · implementação | Semana 3 · provas e entrega | Total |
+| --- | --- | --- | --- | ---: |
+| **1 · Integração e publicação** | **24 h.** Autenticar a base comum e fechar a ordem de aplicação de costa, campanha, mapas, eventos e itens. | **24 h.** Compor os lotes recebidos. Conferir compatibilidade de saves, Atlas e pré-requisitos entre regiões. | **24 h.** Homologar Normal e Hard, executar regressões cruzadas e verificar os hashes de Jogar e Baixar no Pages. | **72 h** |
+| **2 · Rotas, cidades e campanha Hard** | **24 h.** Cruzar as provas dos 144 IDs e preparar saves com ordens diferentes de ginásios. | **24 h.** Validar rotas e combates na Hard com a IA 6. Conferir marcos dos rivais, Eren e bloqueios existentes. | **24 h.** Entregar a matriz dos 144 IDs, os casos de regressão do PWT e as provas de travas, vitórias e Continue. | **72 h** |
+| **3 · Costa, Surf e Lavender** | **28 h.** Rever os 90 IDs, os saves do recorte do #162 e os três pilotos de rotas redundantes. | **28 h.** Tratar corredores de Surf e posições antigas. Preparar a curva a leste e o desembarque de Lavender com a IA 4. | **28 h.** Conferir ida, volta, barcos, câmera, dois zooms e Continue. Entregar o inventário dos cortes e das rotas preservadas. | **84 h** |
+| **4 · Design de ginásios e cavernas** | **28 h.** Reaproveitar provas dos 166 IDs e definir as abordagens dos treinadores nos oito ginásios extras. Priorizar Morty e Candice. | **28 h.** Corrigir interiores e detecção. Montar as câmaras do esboço com as IAs 3 e 5, mantendo rotas curtas e identidade própria. | **28 h.** Entregar os 166 resultados, testes de treinadores, travessias, retorno e estojo 8/8/8 após Continue. | **84 h** |
+| **5 · Encontros, Pokédex e economia de treino** | **30 h.** Cruzar os 105 IDs com a AREA e auditar itens, fornecedores e efeitos de EV e IV. | **30 h.** Integrar os encontros às novas salas e montar a loja e os itens de treino e reset, reaproveitando os que já funcionam. | **30 h.** Conferir compra, uso, limites, IVs hereditários, AREA, capturas anteriores e Continue nas duas edições. | **90 h** |
+| **6 · Interiores, roteiro dos rivais e início de campanha** | **30 h.** Cruzar os 166 IDs e validar os quatro pontos, as travas e os três locais dos reencontros. Conferir os intervalos 8–10 e 16–17. | **30 h.** Implementar os quatro duelos entre regiões, os reencontros após 19, 20 e 21 e a Good Rod entregue pelo pai. Coordenar a Hard com a IA 2. | **30 h.** Testar ordens de ginásio e portos, derrotas, saves antigos, abertura e pesca. Entregar resultados dos interiores e roteiro testado. | **90 h** |
+| **Total** | **164 h** | **164 h** | **164 h** | **492 h** |
+
+Os totais propostos para as travas do terceiro rival precisam de prova de acesso na primeira semana. A IA 4 depende do ponto de desembarque acertado com a IA 3 para fechar a entrada marítima. A IA 5 confere os encontros e a AREA nos mapas entregues. A publicação fecha depois da validação comum, com os três saves de referência por edição previstos no esboço.
