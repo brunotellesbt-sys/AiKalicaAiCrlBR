@@ -36,3 +36,24 @@ python Aqui/integracao-ia1-pos-166/lavender.py "$edicao" "$rom" /tmp/lavender.js
 ```
 
 Repetir com `edicao=Hard`. A lista de coordenadas é idêntica nas duas edições e tem SHA-256 `b494ca7068e7a6b372887b0553c1490ee0c1fd94a3f3159c59007560c083eb9c`. [Teste de rotas e saves](../../mods/hoenn/gen1-4-atlas-campaign/validate_routes.py) · [Teste de Matt](../../mods/hoenn/gen1-4-atlas-campaign/validate_matt.py) · [Auditoria dos mapas](../provas-gen1-4/ia3/fechamento/auditar_rom.py)
+
+
+## Recebimento da loja de Dewford · #170
+
+Sobre cada candidata costeira, a IA 1 integrou os 127 bytes alterados pela entrega da IA 5, autenticada no commit `e31cc9ca54c8d8f3898b2990fb40d6ba80f03d19`. O redirecionamento do treinador e o banco de código estão livres nas duas bases. A comparação integral também confere que o BPS da loja só escreve nessas duas regiões. [Entrega da IA 5](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/170) · [Quatro hashes de referência por edição e BPS](dewford.json)
+
+| Edição com a costa, os dois reparos do Atlas e a loja | SHA-256 |
+| --- | --- |
+| Normal | `e4732652a605c07d565e69bd92d899f2c2949d123ab7326e01cd761376fa67e8` |
+| Hard | `1efd12dd7a4bfb49b9215fc82cd9fddaac2915a292396a5fdcdf7a0966486fd3` |
+
+Nos dois hashes, o teste da IA 5 percorreu o caminho do porto ao balcão e conferiu os 13 produtos, o cancelamento, a compra, o uso, os limites de 252 e 510 EVs e o SAVE/Continue. A IA 1 repetiu na mesma montagem o mapa e a Pokédex nos dois zooms, as rotas A/B/E, a recuperação v9 e o save de Matt. O #171 acrescenta os saves e as provas de travessia da IA 2 para o reteste dos mapas afetados pela rodada. [Provas de Dewford e da campanha](dewford-resultados.json) · [Entrega de percursos da IA 2](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/171)
+
+Para reproduzir, use a pasta `mods/hoenn/gen1-4-dewford-training` do #170. O argumento `--pacote` também aceita esse diretório em outro checkout. O último argumento opcional executa os controles sobre a saída autenticada.
+
+```sh
+edicao=Normal
+python Aqui/integracao-ia1-pos-166/dewford.py "$edicao" \
+    "/tmp/publico/Pokemon-Journey-Gen1-4-$edicao.gba" "/tmp/Pokemon-Journey-Gen1-4-$edicao.gba" \
+    "/tmp/Dewford-$edicao.gba" --mgba /tmp/mgba-bridge.so
+```
