@@ -1,0 +1,10 @@
+{"edition": "Normal", "rom_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+ "trechos": [
+  {"de": [35, 115], "porta": [6, 5], "para": [35, 116], "chegada": [6, 7]},
+  {"de": [35, 116], "porta": [6, 1], "para": [35, 117], "chegada": [6, 7]},
+  {"de": [35, 117], "porta": [1, 5], "para": [35, 118], "chegada": [6, 7]},
+  {"de": [35, 118], "porta": [11, 5], "para": [35, 119], "chegada": [6, 7]},
+  {"de": [35, 119], "porta": [6, 9], "para": [35, 120], "chegada": [5, 9]},
+  {"de": [35, 120], "porta": [11, 7], "para": [35, 115], "chegada": [13, 5]}
+ ]
+}

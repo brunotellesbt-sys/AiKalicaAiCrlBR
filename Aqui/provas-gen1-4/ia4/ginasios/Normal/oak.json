@@ -1,0 +1,138 @@
+{
+  "leader": "OAK",
+  "exterior": [
+    38,
+    3
+  ],
+  "interior": [
+    87,
+    7
+  ],
+  "exterior_door": [
+    11,
+    6
+  ],
+  "walked_route": [
+    [
+      25,
+      58
+    ],
+    [
+      25,
+      46
+    ],
+    [
+      39,
+      46
+    ],
+    [
+      39,
+      32
+    ],
+    [
+      17,
+      32
+    ],
+    [
+      17,
+      20
+    ],
+    [
+      31,
+      20
+    ],
+    [
+      31,
+      10
+    ],
+    [
+      11,
+      10
+    ],
+    [
+      11,
+      4
+    ]
+  ],
+  "steps_to_leader": 124,
+  "steps_back_before_door": 123,
+  "save_continue_at": [
+    17,
+    20
+  ],
+  "returned_to": [
+    11,
+    6
+  ],
+  "students": [
+    {
+      "trainer": 1797,
+      "trigger": [
+        32,
+        46
+      ],
+      "player_before": [
+        31,
+        46
+      ],
+      "trainer_before": [
+        32,
+        43
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1798,
+      "trigger": [
+        39,
+        38
+      ],
+      "player_before": [
+        39,
+        39
+      ],
+      "trainer_before": [
+        42,
+        38
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1799,
+      "trigger": [
+        17,
+        25
+      ],
+      "player_before": [
+        17,
+        26
+      ],
+      "trainer_before": [
+        14,
+        25
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1800,
+      "trigger": [
+        22,
+        10
+      ],
+      "player_before": [
+        23,
+        10
+      ],
+      "trainer_before": [
+        22,
+        13
+      ],
+      "distance": 3
+    }
+  ],
+  "leader_trainer": 1767,
+  "badge_and_tm_received": true,
+  "edition": "Normal",
+  "rom_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+  "battery": "normal-24-insignias.sav"
+}
