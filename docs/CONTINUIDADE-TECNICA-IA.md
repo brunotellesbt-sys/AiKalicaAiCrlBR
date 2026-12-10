@@ -1,10 +1,14 @@
+## 10/12/2026 · IA 6 comprova o primeiro embarque nas duas aberturas
+
+## 10/12/2026 · IA 1 · Costa do #160 na campanha pública
+
+A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](../Aqui/integracao-ia1-pos-166/README.md)
+
+Pedido do autor — “Continue”. Na Gen 1–4 Normal e Hard dos hashes públicos, a IA 6 caminhou de Pallet até o cais e desembarcou em Vermilion. De Littleroot, venceu o rival da Rota 103, voltou a Birch, acompanhou Wally e chegou por terra ao cais de Petalburg, com embarque para Slateport. Os quatro percursos terminaram com zero insígnias e usaram FAST e fast-forward. As baterias de Hoenn tinham atributos preparados, e o emulador suprimiu encontros aleatórios. A tabela das casas iniciais identificou nove com o papel de pai, de 31. Os outros 22 casos precisam de um ponto de encontro com o pai para a Good Rod. As travas nos marcos propostos, os novos duelos, as demais aberturas e a implementação da vara permanecem em aberto. [Capturas, controles, saves de partida e tabela familiar](../Aqui/ia6-kanto/aberturas-e-portos/README.md)
+
 ## 10/12/2026 · IA 5 · Encontros e balcão de EVs em Dewford
 
 Pedido atual do autor — “Continue”. A IA 5 cruzou as 105 câmaras com os dados das duas ROMs do #161 e percorreu as 35 da geração em cada edição. Os oito encontros prioritários bloquearam com 7 insígnias de Hoenn e 8 de Kanto e iniciaram o combate com 8 de cada região, inclusive Deoxys em Rusturf. Na candidata Normal `10f6d497` e Hard `cc725094`, a loja de Dewford vende 13 itens, com compra, uso, limites e Continue testados. O balcão também passou sobre a costa do #169 em `e4732652` e `1efd12dd`. Faltam as duas operações de IV efetivo, a herança, os locais alternativos e a integração com os novos mapas. [Matriz, provas e próximos testes](../Aqui/ia5-camaras-e-treino/README.md) · [Patches e hashes](../mods/hoenn/gen1-4-dewford-training/README.md)
-
-## 10/12/2026 · IA 6 comprova o primeiro embarque nas duas aberturas
-
-Pedido do autor — “Continue”. Na Gen 1–4 Normal e Hard dos hashes públicos, a IA 6 caminhou de Pallet até o cais e desembarcou em Vermilion. De Littleroot, venceu o rival da Rota 103, voltou a Birch, acompanhou Wally e chegou por terra ao cais de Petalburg, com embarque para Slateport. Os quatro percursos terminaram com zero insígnias e usaram FAST e fast-forward. As baterias de Hoenn tinham atributos preparados, e o emulador suprimiu encontros aleatórios. A tabela das casas iniciais identificou nove com o papel de pai, de 31. Os outros 22 casos precisam de um ponto de encontro com o pai para a Good Rod. As travas nos marcos propostos, os novos duelos, as demais aberturas e a implementação da vara permanecem em aberto. [Capturas, controles, saves de partida e tabela familiar](../Aqui/ia6-kanto/aberturas-e-portos/README.md)
 
 ## 10/12/2026 · IA 6 assume o cronograma do #166
 

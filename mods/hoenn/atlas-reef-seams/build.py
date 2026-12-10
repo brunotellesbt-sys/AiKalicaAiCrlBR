@@ -54,6 +54,36 @@ def load_builder(path):
     return module
 
 
+def repair_campaign_atlas(rom):
+    # The #161 campaign's native buffers held 280 tiles, but #158 supplies 284.
+    # Share the expanded chart between the Start menu and Pokédex AREA.
+    original_size = 280 * 32
+    destination = 0x1ffda50
+    approved = json.loads((HERE.parent / "atlas-approved-routes/validation.json").read_bytes())
+    block = approved["builds"]["4"]["blocks"]["sWorldTiles"]
+    size = block["size"]
+    tiles = bytes(rom[0x9164b8:0x9164b8 + size])
+    neighbors = (HERE / "atlas-neighbors.bin").read_bytes()
+    if size != 284 * 32 or sha(tiles) != block["sha256"]:
+        raise ValueError("Dados inesperados do Atlas")
+    if sha(neighbors) != "52f4c65c811ad816fb88743f71d8178bb5a201d05eb435d477a2cf584a336e12":
+        raise ValueError("Dados vizinhos do Atlas divergentes da campanha #155")
+    if rom[destination:destination + size] != b"\xff" * size:
+        raise ValueError("Destino dos tiles do Atlas ocupado")
+    rom[destination:destination + size] = tiles
+    for index, (old, loaders, lengths) in enumerate((
+            (0x9164b8, (0x17a0b4, 0x17a48c), (0x179fc4, 0x17a2ec)),
+            (0x9eb118, (0x17aa40, 0x17ae10), (0x17a75e, 0x17abfa)))):
+        if rom[old:old + size] != tiles:
+            raise ValueError(f"Tiles inesperados em {old:#x}")
+        for loader, length in zip(loaders, lengths, strict=True):
+            if offset(rom, loader) != old or rom[length:length + 2] != b"\x8c\x22":
+                raise ValueError(f"Carregador inesperado em {loader:#x}")
+            struct.pack_into("<I", rom, loader, BASE + destination)
+            rom[length] = size // 64  # movs r2, #142 followed by lsls r2, r2, #6
+        rom[old + original_size:old + size] = neighbors[index * 128:(index + 1) * 128]
+
+
 def rebuild(parent, data_shift=0, profile=None):
     coastal = load_builder(COAST / "build.py")
     private_shift = 0
@@ -82,6 +112,11 @@ def rebuild(parent, data_shift=0, profile=None):
         face["neighbor_layout"] += data_shift
     target = bytearray(parent)
     cursor = 0x1ff1080 if profile == "gen1-4-joint" else START
+    # In the public campaign, the v10 migration and Matt occupy the joint
+    # profile's graphics bank. Keep the chapter and both save hooks intact.
+    public_profile = profile == "gen1-4-atlas-campaign"
+    if public_profile:
+        cursor = 0x1fe3800
     saved = {}
 
     def append(blob):
@@ -90,6 +125,13 @@ def rebuild(parent, data_shift=0, profile=None):
         if key in saved:
             return saved[key]
         pos = (cursor + 3) & ~3
+        if public_profile:
+            for start, end in ((0x1fe3800, 0x1fe8000), (0x1fe8060, 0x1ff0000)):
+                pos = max(pos, start)
+                if pos + len(blob) <= end:
+                    break
+            else:
+                raise ValueError("Espaço insuficiente para a costa na campanha pública")
         cursor = pos + len(blob)
         if parent[pos:cursor] != b"\xff" * len(blob):
             raise ValueError(f"Área ocupada em {pos:#x}")
@@ -166,6 +208,8 @@ def rebuild(parent, data_shift=0, profile=None):
     ports = importlib.util.module_from_spec(ports_spec)
     ports_spec.loader.exec_module(ports)
     ports.install(parent, target, append, data_shift, script_shift)
+    if public_profile:
+        repair_campaign_atlas(target)
     return target
 
 
