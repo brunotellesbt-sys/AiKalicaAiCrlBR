@@ -1,5 +1,9 @@
 ## 10/12/2026 · IA 6 comprova o primeiro embarque nas duas aberturas
 
+## 10/12/2026 · IA 1 · Costa do #160 na campanha pública
+
+A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](../Aqui/integracao-ia1-pos-166/README.md)
+
 Pedido do autor — “Continue”. Na Gen 1–4 Normal e Hard dos hashes públicos, a IA 6 caminhou de Pallet até o cais e desembarcou em Vermilion. De Littleroot, venceu o rival da Rota 103, voltou a Birch, acompanhou Wally e chegou por terra ao cais de Petalburg, com embarque para Slateport. Os quatro percursos terminaram com zero insígnias e usaram FAST e fast-forward. As baterias de Hoenn tinham atributos preparados, e o emulador suprimiu encontros aleatórios. A tabela das casas iniciais identificou nove com o papel de pai, de 31. Os outros 22 casos precisam de um ponto de encontro com o pai para a Good Rod. As travas nos marcos propostos, os novos duelos, as demais aberturas e a implementação da vara permanecem em aberto. [Capturas, controles, saves de partida e tabela familiar](../Aqui/ia6-kanto/aberturas-e-portos/README.md)
 
 ## 10/12/2026 · IA 6 assume o cronograma do #166

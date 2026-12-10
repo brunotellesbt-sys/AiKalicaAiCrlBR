@@ -4,7 +4,7 @@ Nas Gen 1–4 Normal e Hard, 27 recortes de recifes mudavam de desenho ao passar
 
 ## Aplicar à edição em uso
 
-Escolha a ROM de entrada pela versão que deseja jogar. O download público do #158 contém os seis cortes do Atlas e a migração v10. A candidata comum dos PRs #155 e #156 contém o capítulo de Porygon e Arceus sobre o #154. O instalador reconhece a edição e a versão pelo SHA-256, verifica o BPS e grava uma nova ROM. [Download do Atlas](../../../roms/atlas-ABE-HJK/) · [Candidata com o capítulo](../gen1-4-joint/README.md) · [Manifesto dos dez patches](validation.json)
+Escolha a ROM de entrada pela versão que deseja jogar. O download público do #158 contém os seis cortes do Atlas e a migração v10. A candidata comum dos PRs #155 e #156 contém o capítulo de Porygon e Arceus sobre o #154. O instalador reconhece a edição e a versão pelo SHA-256, verifica o BPS e grava uma nova ROM. [Download do Atlas](../../../roms/atlas-ABE-HJK/) · [Candidata com o capítulo](../gen1-4-joint/README.md) · [Manifesto dos patches](validation.json)
 
 ```sh
 python mods/hoenn/atlas-reef-seams/build.py Candidata-Normal.gba Mar-Normal.gba
@@ -13,6 +13,7 @@ python mods/hoenn/atlas-reef-seams/build.py Candidata-Hard.gba Mar-Hard.gba
 
 | Entrada | Normal | Hard |
 | --- | --- | --- |
+| #161, campanha pública com Matt e seis cortes do Atlas | [Normal-atlas-campaign.bps](Normal-atlas-campaign.bps) | [Hard-atlas-campaign.bps](Hard-atlas-campaign.bps) |
 | #158, Atlas público A/B/E + H/J/K e saves v10 | [Normal-atlas-v10.bps](Normal-atlas-v10.bps) | [Hard-atlas-v10.bps](Hard-atlas-v10.bps) |
 | #155/#156, protagonista + costa + pós-jogo + Porygon e Arceus | [Normal-gen1-4-joint.bps](Normal-gen1-4-joint.bps) | [Hard-gen1-4-joint.bps](Hard-gen1-4-joint.bps) |
 | #154, protagonista + costa + pós-jogo | [Normal-avatar.bps](Normal-avatar.bps) | [Hard-avatar.bps](Hard-avatar.bps) |
@@ -20,6 +21,8 @@ python mods/hoenn/atlas-reef-seams/build.py Candidata-Hard.gba Mar-Hard.gba
 | #147, costa sobre Frontier e Pokédex | [Normal.bps](Normal.bps) | [Hard.bps](Hard.bps) |
 
 Cada linha é uma entrada alternativa. A opção `--rebuild` remonta a saída a partir das fontes com Python 3.11 ou posterior, GNU Arm GCC 12.2.1 e binutils 2.40. O verificador de mapas compara ainda o terreno, as conexões e as saídas fixas dos 2.047 mapas da entrada e da saída. [Auditoria dos dez binários](../../../Aqui/provas-gen1-4/ia3/fechamento/auditoria.json)
+
+Na campanha do #161, os gráficos costeiros usam os dois intervalos livres anteriores ao capítulo de Porygon. O Atlas ampliado tem 284 tiles e usa um único banco a partir de `0x1ffda50`. Os quatro carregadores das duas telas passam a ler 9.088 bytes. A restauração usa os 128 bytes seguintes a cada antiga tabela da campanha #155. [Integração e prova no mGBA](../../../Aqui/integracao-ia1-pos-166/README.md)
 
 ## Mudanças no jogo
 
