@@ -1,0 +1,707 @@
+{
+  "edicao": "Hard",
+  "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+  "save_sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+  "casos": [
+    {
+      "dex": 144,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        14,
+        19
+      ],
+      "observacao": [
+        5,
+        6
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 145,
+      "partida": [
+        17,
+        17
+      ],
+      "chegada": [
+        10,
+        3
+      ],
+      "observacao": [
+        16,
+        19
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        16
+      ]
+    },
+    {
+      "dex": 146,
+      "partida": [
+        17,
+        5
+      ],
+      "chegada": [
+        10,
+        19
+      ],
+      "observacao": [
+        15,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        4
+      ]
+    },
+    {
+      "dex": 150,
+      "partida": [
+        16,
+        6
+      ],
+      "chegada": [
+        10,
+        21
+      ],
+      "observacao": [
+        5,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        16,
+        5
+      ]
+    },
+    {
+      "dex": 151,
+      "partida": [
+        5,
+        15
+      ],
+      "chegada": [
+        18,
+        22
+      ],
+      "observacao": [
+        6,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        5,
+        14
+      ]
+    },
+    {
+      "dex": 243,
+      "partida": [
+        10,
+        10
+      ],
+      "chegada": [
+        5,
+        4
+      ],
+      "observacao": [
+        12,
+        27
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        10,
+        9
+      ]
+    },
+    {
+      "dex": 244,
+      "partida": [
+        4,
+        7
+      ],
+      "chegada": [
+        16,
+        21
+      ],
+      "observacao": [
+        5,
+        6
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        6
+      ]
+    },
+    {
+      "dex": 245,
+      "partida": [
+        8,
+        6
+      ],
+      "chegada": [
+        12,
+        3
+      ],
+      "observacao": [
+        4,
+        21
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        8,
+        5
+      ]
+    },
+    {
+      "dex": 249,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        18,
+        22
+      ],
+      "observacao": [
+        6,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 250,
+      "partida": [
+        17,
+        17
+      ],
+      "chegada": [
+        7,
+        4
+      ],
+      "observacao": [
+        8,
+        9
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        16
+      ]
+    },
+    {
+      "dex": 251,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        18,
+        19
+      ],
+      "observacao": [
+        5,
+        6
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 377,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        12,
+        3
+      ],
+      "observacao": [
+        4,
+        19
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 378,
+      "partida": [
+        17,
+        17
+      ],
+      "chegada": [
+        10,
+        19
+      ],
+      "observacao": [
+        5,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        16
+      ]
+    },
+    {
+      "dex": 379,
+      "partida": [
+        17,
+        5
+      ],
+      "chegada": [
+        18,
+        22
+      ],
+      "observacao": [
+        6,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        4
+      ]
+    },
+    {
+      "dex": 380,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        5,
+        4
+      ],
+      "observacao": [
+        12,
+        27
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 381,
+      "partida": [
+        17,
+        17
+      ],
+      "chegada": [
+        20,
+        19
+      ],
+      "observacao": [
+        5,
+        6
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        16
+      ]
+    },
+    {
+      "dex": 382,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        20,
+        4
+      ],
+      "observacao": [
+        19,
+        27
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 383,
+      "partida": [
+        17,
+        17
+      ],
+      "chegada": [
+        5,
+        4
+      ],
+      "observacao": [
+        12,
+        27
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        16
+      ]
+    },
+    {
+      "dex": 384,
+      "partida": [
+        17,
+        5
+      ],
+      "chegada": [
+        16,
+        19
+      ],
+      "observacao": [
+        5,
+        6
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        4
+      ]
+    },
+    {
+      "dex": 385,
+      "partida": [
+        4,
+        7
+      ],
+      "chegada": [
+        20,
+        23
+      ],
+      "observacao": [
+        5,
+        6
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        7
+      ]
+    },
+    {
+      "dex": 386,
+      "partida": [
+        31,
+        16
+      ],
+      "chegada": [
+        16,
+        3
+      ],
+      "observacao": [
+        4,
+        23
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        31,
+        15
+      ]
+    },
+    {
+      "dex": 480,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        16,
+        3
+      ],
+      "observacao": [
+        4,
+        19
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 481,
+      "partida": [
+        17,
+        17
+      ],
+      "chegada": [
+        10,
+        19
+      ],
+      "observacao": [
+        5,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        16
+      ]
+    },
+    {
+      "dex": 482,
+      "partida": [
+        17,
+        5
+      ],
+      "chegada": [
+        18,
+        22
+      ],
+      "observacao": [
+        6,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        4
+      ]
+    },
+    {
+      "dex": 483,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        5,
+        4
+      ],
+      "observacao": [
+        12,
+        27
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 484,
+      "partida": [
+        17,
+        17
+      ],
+      "chegada": [
+        22,
+        19
+      ],
+      "observacao": [
+        5,
+        6
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        16
+      ]
+    },
+    {
+      "dex": 485,
+      "partida": [
+        38,
+        4
+      ],
+      "chegada": [
+        10,
+        23
+      ],
+      "observacao": [
+        5,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        38,
+        3
+      ]
+    },
+    {
+      "dex": 486,
+      "partida": [
+        10,
+        11
+      ],
+      "chegada": [
+        7,
+        4
+      ],
+      "observacao": [
+        5,
+        8
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        10,
+        10
+      ]
+    },
+    {
+      "dex": 487,
+      "partida": [
+        17,
+        5
+      ],
+      "chegada": [
+        18,
+        3
+      ],
+      "observacao": [
+        4,
+        19
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        4
+      ]
+    },
+    {
+      "dex": 488,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        14,
+        3
+      ],
+      "observacao": [
+        4,
+        19
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 489,
+      "partida": [
+        4,
+        5
+      ],
+      "chegada": [
+        7,
+        4
+      ],
+      "observacao": [
+        5,
+        8
+      ],
+      "ator_visivel": false,
+      "retorno": [
+        4,
+        4
+      ]
+    },
+    {
+      "dex": 490,
+      "partida": [
+        17,
+        17
+      ],
+      "chegada": [
+        20,
+        4
+      ],
+      "observacao": [
+        19,
+        27
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        16
+      ]
+    },
+    {
+      "dex": 491,
+      "partida": [
+        17,
+        17
+      ],
+      "chegada": [
+        10,
+        19
+      ],
+      "observacao": [
+        15,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        17,
+        16
+      ]
+    },
+    {
+      "dex": 492,
+      "partida": [
+        5,
+        7
+      ],
+      "chegada": [
+        5,
+        4
+      ],
+      "observacao": [
+        12,
+        27
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        5,
+        6
+      ]
+    },
+    {
+      "dex": 493,
+      "partida": [
+        10,
+        11
+      ],
+      "chegada": [
+        10,
+        19
+      ],
+      "observacao": [
+        15,
+        5
+      ],
+      "ator_visivel": true,
+      "retorno": [
+        10,
+        10
+      ]
+    }
+  ]
+}

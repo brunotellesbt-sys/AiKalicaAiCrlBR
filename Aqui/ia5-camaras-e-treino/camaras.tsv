@@ -1,0 +1,106 @@
+dex	especie	sala	id_sala	entrada	id_entrada	porta	retorno	flag	area_gen14	encontro
+144	ARTICUNO	JourneyLegendRoom0144	97.0	JourneySanctuaryTempestades	83.0	4,4	14,19	0x1ad0	97.0@123,57	câmara
+145	ZAPDOS	JourneyLegendRoom0145	97.1	JourneySanctuaryTempestades	83.0	17,16	10,2	0x1ad1	97.1@123,57	câmara
+146	MOLTRES	JourneyLegendRoom0146	97.2	JourneySanctuaryTempestades	83.0	17,4	10,19	0x1ae0	97.2@123,57	câmara
+150	MEWTWO	JourneyLegendRoom0150	97.51	JourneyCaveCoral	85.6	16,5	10,21	0x1ad8	97.51@173,79	câmara
+151	MEW	JourneyLegendRoom0151	97.52	JourneyCaveCoral	85.6	5,14	18,22	0x1b0a	97.52@173,79	câmara
+243	RAIKOU	JourneyLegendRoom0243	97.41	JourneyCaveFarol	85.1	10,9	5,4	0x1ad2	97.41@110,49	câmara
+244	ENTEI	JourneyLegendRoom0244	97.42	JourneyCaveFarol	85.1	4,6	16,21	0x1ae1	97.42@110,49	câmara
+245	SUICUNE	JourneyLegendRoom0245	97.43	JourneyCaveFarol	85.1	8,5	12,2	0x1b17	97.43@110,49	câmara
+249	LUGIA	JourneyLegendRoom0249	97.3	JourneySanctuaryAurora	83.1	4,4	18,22	0x1b1c	97.3@137,55	câmara
+250	HO_OH	JourneyLegendRoom0250	97.4	JourneySanctuaryAurora	83.1	17,16	7,3	0x1ae2	97.4@137,55	câmara
+251	CELEBI	JourneyLegendRoom0251	97.14	JourneySanctuaryFloresta	83.4	4,4	18,19	0x1af1	97.14@161,72	câmara
+377	REGIROCK	JourneyLegendRoom0377	97.8	JourneySanctuaryTitans	83.3	4,4	12,2	0x1ae8	97.8@200,55	câmara
+378	REGICE	JourneyLegendRoom0378	97.9	JourneySanctuaryTitans	83.3	17,16	10,19	0x1b11	97.9@200,55	câmara
+379	REGISTEEL	JourneyLegendRoom0379	97.10	JourneySanctuaryTitans	83.3	17,4	18,22	0x1ae9	97.10@200,55	câmara
+380	LATIAS	JourneyLegendRoom0380	97.20	JourneySanctuaryEstrelas	83.7	4,4	5,4	0x1b1d	97.20@180,92	câmara
+381	LATIOS	JourneyLegendRoom0381	97.21	JourneySanctuaryEstrelas	83.7	17,16	20,19	0x1b1e	97.21@180,92	câmara
+382	KYOGRE	JourneyLegendRoom0382	97.5	JourneySanctuaryVulcao	83.2	4,4	20,4	0x1b24	97.5@162,55	câmara
+383	GROUDON	JourneyLegendRoom0383	97.6	JourneySanctuaryVulcao	83.2	17,16	5,4	0x1ae3	97.6@162,55	câmara
+384	RAYQUAZA	JourneyLegendRoom0384	97.7	JourneySanctuaryVulcao	83.2	17,4	16,19	0x1b01	97.7@162,55	câmara
+385	JIRACHI	JourneyLegendRoom0385	98.31	FieryPath	24.14	4,6	20,23	0x1b2b	98.31@48,75	câmara
+386	DEOXYS_NORMAL	JourneyLegendRoom0386	98.32	RusturfTunnel	24.4	31,15	16,2	0x1ad9	98.32@33,84	câmara
+480	UXIE	JourneyLegendRoom0480	97.22	JourneySanctuaryCristais	83.8	4,4	16,2	0x1b0b	97.22@196,77	câmara
+481	MESPRIT	JourneyLegendRoom0481	97.23	JourneySanctuaryCristais	83.8	17,16	10,19	0x1b2c	97.23@196,77	câmara
+482	AZELF	JourneyLegendRoom0482	97.24	JourneySanctuaryCristais	83.8	17,4	18,22	0x1ada	97.24@196,77	câmara
+483	DIALGA	JourneyLegendRoom0483	97.27	JourneySanctuaryOrigens	83.11	4,4	5,4	0x1b02	97.27@135,87	câmara
+484	PALKIA	JourneyLegendRoom0484	97.28	JourneySanctuaryOrigens	83.11	17,16	22,19	0x1b18	97.28@135,87	câmara
+485	HEATRAN	JourneyLegendRoom0485	98.33	VictoryRoad_1F	24.43	38,3	10,23	0x1aea	98.33@138,94	câmara
+486	REGIGIGAS	JourneyLegendRoom0486	97.11	JourneySanctuaryTitans	83.3	10,10	7,3	0x1af9	97.11@200,55	câmara
+487	GIRATINA_ALTERED	JourneyLegendRoom0487	97.29	JourneySanctuaryOrigens	83.11	17,4	18,2	0x1afa	97.29@135,87	câmara
+488	CRESSELIA	JourneyLegendRoom0488	97.15	JourneySanctuaryEclipse	83.5	4,4	14,2	0x1b0c	97.15@182,72	câmara
+489	PHIONE	JourneyLegendRoom0489	97.25	JourneySanctuaryMares	83.9	4,4	7,3	0x1b25	—	ovo
+490	MANAPHY	JourneyLegendRoom0490	97.26	JourneySanctuaryMares	83.9	17,16	20,4	0x1b19	97.26@125,68	câmara
+491	DARKRAI	JourneyLegendRoom0491	97.16	JourneySanctuaryEclipse	83.5	17,16	10,19	0x1afb	97.16@182,72	câmara
+492	SHAYMIN_LAND	JourneyLegendRoom0492	98.44	CeruleanCave_1F_Frlg	35.72	5,6	5,4	0x1af2	98.44@68,14	câmara
+493	ARCEUS_NORMAL	JourneyLegendRoom0493	97.30	JourneySanctuaryOrigens	83.11	10,10	10,19	0x1b32	97.30@135,87	câmara
+494	VICTINI	JourneyLegendRoom0494	98.34	VictoryRoad_B1F	24.44	4,4	18,22	0x1b2d	—	fora da geração
+638	COBALION	JourneyLegendRoom0638	97.44	JourneyCaveBrisa	85.3	19,3	10,21	0x1b03	—	fora da geração
+639	TERRAKION	JourneyLegendRoom0639	97.45	JourneyCaveBrisa	85.3	6,24	18,22	0x1b12	—	fora da geração
+640	VIRIZION	JourneyLegendRoom0640	97.46	JourneyCaveBrisa	85.3	23,19	7,3	0x1af3	—	fora da geração
+641	TORNADUS_INCARNATE	JourneyLegendRoom0641	97.31	JourneySanctuaryProfundezas	83.13	4,4	18,22	0x1ad3	—	fora da geração
+642	THUNDURUS_INCARNATE	JourneyLegendRoom0642	97.32	JourneySanctuaryProfundezas	83.13	17,16	7,3	0x1ad4	—	fora da geração
+643	RESHIRAM	JourneyLegendRoom0643	97.17	JourneySanctuaryDragoes	83.6	4,4	18,22	0x1b04	—	fora da geração
+644	ZEKROM	JourneyLegendRoom0644	97.18	JourneySanctuaryDragoes	83.6	17,16	7,3	0x1b1f	—	fora da geração
+645	LANDORUS_INCARNATE	JourneyLegendRoom0645	97.33	JourneySanctuaryProfundezas	83.13	17,4	20,4	0x1ae4	—	fora da geração
+646	KYUREM	JourneyLegendRoom0646	97.19	JourneySanctuaryDragoes	83.6	17,4	20,4	0x1b13	—	fora da geração
+647	KELDEO_ORDINARY	JourneyLegendRoom0647	97.47	JourneyCaveBrisa	85.3	10,10	20,4	0x1b26	—	fora da geração
+648	MELOETTA_ARIA	JourneyLegendRoom0648	98.35	VictoryRoad_B2F	24.45	3,6	7,3	0x1adb	—	fora da geração
+649	GENESECT	JourneyLegendRoom0649	98.36	VictoryRoad_1F_Frlg	35.39	18,17	20,4	0x1b33	—	fora da geração
+716	XERNEAS_NEUTRAL	JourneyLegendRoom0716	97.48	JourneyCaveHorizonte	85.5	3,26	5,4	0x1b0d	—	fora da geração
+717	YVELTAL	JourneyLegendRoom0717	97.49	JourneyCaveHorizonte	85.5	17,32	18,21	0x1afc	—	fora da geração
+718	ZYGARDE_50	JourneyLegendRoom0718	97.50	JourneyCaveHorizonte	85.5	10,29	14,2	0x1b05	—	fora da geração
+719	DIANCIE	JourneyLegendRoom0719	98.37	VictoryRoad_2F_Frlg	35.40	40,19	5,4	0x1aeb	—	fora da geração
+720	HOOPA_CONFINED	JourneyLegendRoom0720	98.38	VictoryRoad_3F_Frlg	35.41	40,15	22,23	0x1b2e	—	fora da geração
+721	VOLCANION	JourneyLegendRoom0721	98.39	RockTunnel_1F_Frlg	35.81	45,12	18,2	0x1b1a	—	fora da geração
+772	TYPE_NULL	JourneyLegendRoom0772	98.18	MeteorFalls_B1F_1R	24.2	22,35	12,2	0x1b34	—	fora da geração
+773	SILVALLY_NORMAL	JourneyLegendRoom0773	98.19	MeteorFalls_B1F_1R	24.2	3,7	10,23	0x1af4	—	fora da geração
+785	TAPU_KOKO	JourneyLegendRoom0785	97.53	JourneyCaveAlvorada	85.8	5,3	7,3	0x1adc	—	fora da geração
+786	TAPU_LELE	JourneyLegendRoom0786	97.54	JourneyCaveAlvorada	85.8	10,7	20,4	0x1b0e	—	fora da geração
+787	TAPU_BULU	JourneyLegendRoom0787	97.55	JourneyCaveAlvorada	85.8	4,7	5,4	0x1af5	—	fora da geração
+788	TAPU_FINI	JourneyLegendRoom0788	97.56	JourneyCaveAlvorada	85.8	9,3	20,21	0x1b27	—	fora da geração
+789	COSMOG	JourneyLegendRoom0789	97.35	JourneySanctuaryDimensoes	83.15	4,4	14,21	0x1b20	—	fora da geração
+790	COSMOEM	JourneyLegendRoom0790	97.36	JourneySanctuaryDimensoes	83.15	17,16	10,2	0x1b2f	—	fora da geração
+791	SOLGALEO	JourneyLegendRoom0791	97.37	JourneySanctuaryDimensoes	83.15	17,4	10,21	0x1aec	—	fora da geração
+792	LUNALA	JourneyLegendRoom0792	97.38	JourneySanctuaryDimensoes	83.15	10,10	18,22	0x1b30	—	fora da geração
+793	NIHILEGO	JourneyLegendRoom0793	97.40	JourneySanctuaryAbismo	83.17	4,4	20,4	0x1b14	—	fora da geração
+794	BUZZWOLE	JourneyLegendRoom0794	98.9	GraniteCave_B1F	24.8	29,16	5,4	0x1b35	—	fora da geração
+795	PHEROMOSA	JourneyLegendRoom0795	98.10	GraniteCave_B1F	24.8	24,11	14,23	0x1b36	—	fora da geração
+796	XURKITREE	JourneyLegendRoom0796	98.8	GraniteCave_1F	24.7	16,9	20,4	0x1ad5	—	fora da geração
+797	CELESTEELA	JourneyLegendRoom0797	98.11	GraniteCave_B2F	24.9	4,18	10,2	0x1aed	—	fora da geração
+798	KARTANA	JourneyLegendRoom0798	98.12	GraniteCave_B2F	24.9	27,12	10,23	0x1af6	—	fora da geração
+799	GUZZLORD	JourneyLegendRoom0799	98.13	GraniteCave_StevensRoom	24.10	10,9	18,22	0x1afd	—	fora da geração
+800	NECROZMA	JourneyLegendRoom0800	97.39	JourneySanctuaryDimensoes	83.15	4,16	7,3	0x1add	—	fora da geração
+801	MAGEARNA	JourneyLegendRoom0801	98.40	RockTunnel_B1F_Frlg	35.82	3,35	10,23	0x1b0f	—	fora da geração
+802	MARSHADOW	JourneyLegendRoom0802	98.41	MtMoon_1F_Frlg	35.1	44,32	18,22	0x1afe	—	fora da geração
+803	POIPOLE	JourneyLegendRoom0803	98.14	MeteorFalls_1F_1R	24.0	3,38	7,3	0x1b37	—	fora da geração
+804	NAGANADEL	JourneyLegendRoom0804	98.15	MeteorFalls_1F_1R	24.0	28,7	20,4	0x1b06	—	fora da geração
+805	STAKATAKA	JourneyLegendRoom0805	98.16	MeteorFalls_1F_2R	24.1	25,15	5,4	0x1aee	—	fora da geração
+806	BLACEPHALON	JourneyLegendRoom0806	98.17	MeteorFalls_1F_2R	24.1	8,28	16,23	0x1ae5	—	fora da geração
+807	ZERAORA	JourneyLegendRoom0807	98.42	MtMoon_B1F_Frlg	35.2	23,16	7,3	0x1ad6	—	fora da geração
+808	MELTAN	JourneyLegendRoom0808	98.20	MeteorFalls_B1F_2R	24.3	3,4	18,22	0x1aef	—	fora da geração
+809	MELMETAL	JourneyLegendRoom0809	98.21	MeteorFalls_B1F_2R	24.3	7,14	7,3	0x1af0	—	fora da geração
+888	ZACIAN_HERO	JourneyLegendRoom0888	97.57	JourneyCaveEspuma	85.10	13,26	16,2	0x1ade	—	fora da geração
+889	ZAMAZENTA_HERO	JourneyLegendRoom0889	97.58	JourneyCaveEspuma	85.10	10,2	10,21	0x1b07	—	fora da geração
+890	ETERNATUS	JourneyLegendRoom0890	97.59	JourneyCaveEspuma	85.10	5,16	18,22	0x1b21	—	fora da geração
+891	KUBFU	JourneyLegendRoom0891	98.22	MeteorFalls_StevensCave	24.107	19,6	20,4	0x1b08	—	fora da geração
+892	URSHIFU_SINGLE_STRIKE	JourneyLegendRoom0892	98.23	MeteorFalls_StevensCave	24.107	6,24	5,4	0x1b28	—	fora da geração
+893	ZARUDE	JourneyLegendRoom0893	98.43	MtMoon_B2F_Frlg	35.3	4,3	20,4	0x1b29	—	fora da geração
+894	REGIELEKI	JourneyLegendRoom0894	97.12	JourneySanctuaryTitans	83.3	4,16	20,4	0x1ad7	—	fora da geração
+895	REGIDRAGO	JourneyLegendRoom0895	97.13	JourneySanctuaryTitans	83.3	10,19	5,4	0x1b22	—	fora da geração
+896	GLASTRIER	JourneyLegendRoom0896	98.0	JourneyCaveOcaso	85.12	13,26	7,3	0x1b15	—	fora da geração
+897	SPECTRIER	JourneyLegendRoom0897	98.1	JourneyCaveOcaso	85.12	22,2	20,4	0x1aff	—	fora da geração
+898	CALYREX	JourneyLegendRoom0898	98.2	JourneyCaveOcaso	85.12	8,11	5,4	0x1af7	—	fora da geração
+905	ENAMORUS_INCARNATE	JourneyLegendRoom0905	97.34	JourneySanctuaryProfundezas	83.13	10,10	5,4	0x1b10	—	fora da geração
+1001	WO_CHIEN	JourneyLegendRoom1001	98.24	ShoalCave_LowTideInnerRoom	24.47	2,4	18,23	0x1b2a	—	fora da geração
+1002	CHIEN_PAO	JourneyLegendRoom1002	98.25	ShoalCave_LowTideInnerRoom	24.47	42,32	14,2	0x1b16	—	fora da geração
+1003	TING_LU	JourneyLegendRoom1003	98.26	ShoalCave_LowTideInnerRoom	24.47	37,2	10,23	0x1ae6	—	fora da geração
+1004	CHI_YU	JourneyLegendRoom1004	98.27	ShoalCave_LowTideInnerRoom	24.47	19,21	18,22	0x1ae7	—	fora da geração
+1007	KORAIDON	JourneyLegendRoom1007	98.28	ShoalCave_LowTideLowerRoom	24.49	28,8	7,3	0x1b09	—	fora da geração
+1008	MIRAIDON	JourneyLegendRoom1008	98.29	ShoalCave_LowTideLowerRoom	24.49	6,4	20,4	0x1b23	—	fora da geração
+1014	OKIDOGI	JourneyLegendRoom1014	98.3	JourneyCaveMare	85.14	6,2	22,21	0x1b38	—	fora da geração
+1015	MUNKIDORI	JourneyLegendRoom1015	98.4	JourneyCaveMare	85.14	30,16	18,2	0x1b31	—	fora da geração
+1016	FEZANDIPITI	JourneyLegendRoom1016	98.5	JourneyCaveMare	85.14	11,17	10,21	0x1adf	—	fora da geração
+1017	OGERPON_TEAL	JourneyLegendRoom1017	98.6	JourneyCaveMare	85.14	18,7	18,22	0x1af8	—	fora da geração
+1024	TERAPAGOS_NORMAL	JourneyLegendRoom1024	98.30	ShoalCave_LowTideIceRoom	24.83	7,17	5,4	0x1b1b	—	fora da geração
+1025	PECHARUNT	JourneyLegendRoom1025	98.7	JourneyCaveMare	85.14	1,12	7,3	0x1b00	—	fora da geração
