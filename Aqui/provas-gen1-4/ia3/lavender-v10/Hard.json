@@ -1,0 +1,442 @@
+{
+  "edition": "Hard",
+  "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+  "cases": {
+    "oeste": {
+      "start": {
+        "map": [
+          91,
+          15
+        ],
+        "xy": [
+          3,
+          1
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "saved": {
+        "map": [
+          91,
+          15
+        ],
+        "xy": [
+          4,
+          1
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "continued": {
+        "map": [
+          91,
+          15
+        ],
+        "xy": [
+          4,
+          1
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "save_sha256": "ce78404e3768ca47ec14886002fdd7b6448baff517e99bcb056cfdfbf2b1a31b"
+    },
+    "centro": {
+      "start": {
+        "map": [
+          95,
+          53
+        ],
+        "xy": [
+          3,
+          2
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "saved": {
+        "map": [
+          95,
+          53
+        ],
+        "xy": [
+          4,
+          2
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "continued": {
+        "map": [
+          95,
+          53
+        ],
+        "xy": [
+          4,
+          2
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "save_sha256": "a45525b5e804f766841c39617e7227fcb160c0b061b7ed37808334936717d9d7"
+    },
+    "leste": {
+      "start": {
+        "map": [
+          90,
+          81
+        ],
+        "xy": [
+          16,
+          10
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "saved": {
+        "map": [
+          90,
+          81
+        ],
+        "xy": [
+          17,
+          10
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "continued": {
+        "map": [
+          90,
+          81
+        ],
+        "xy": [
+          17,
+          10
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "save_sha256": "c25cdf367718cbd14a4ad07cc211f882bd8dafe29d8e3da5f452ca6e82cc1285"
+    },
+    "porto-norte": {
+      "start": {
+        "map": [
+          76,
+          17
+        ],
+        "xy": [
+          2,
+          0
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "arrival": {
+        "map": [
+          90,
+          2
+        ],
+        "xy": [
+          3,
+          7
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "returned": {
+        "map": [
+          76,
+          17
+        ],
+        "xy": [
+          2,
+          0
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      }
+    },
+    "porto-sul": {
+      "start": {
+        "map": [
+          76,
+          17
+        ],
+        "xy": [
+          30,
+          59
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "arrival": {
+        "map": [
+          90,
+          24
+        ],
+        "xy": [
+          4,
+          0
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "returned": {
+        "map": [
+          76,
+          17
+        ],
+        "xy": [
+          30,
+          59
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      }
+    },
+    "destino-oeste": {
+      "start": {
+        "map": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "arrival": {
+        "map": [
+          91,
+          37
+        ],
+        "xy": [
+          5,
+          3
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "returned": {
+        "map": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      }
+    },
+    "destino-centro": {
+      "start": {
+        "map": [
+          91,
+          32
+        ],
+        "xy": [
+          49,
+          6
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "arrival": {
+        "map": [
+          91,
+          32
+        ],
+        "xy": [
+          48,
+          6
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "returned": {
+        "map": [
+          91,
+          32
+        ],
+        "xy": [
+          49,
+          6
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      }
+    },
+    "destino-leste": {
+      "start": {
+        "map": [
+          95,
+          50
+        ],
+        "xy": [
+          28,
+          2
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "arrival": {
+        "map": [
+          95,
+          50
+        ],
+        "xy": [
+          28,
+          3
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "returned": {
+        "map": [
+          95,
+          50
+        ],
+        "xy": [
+          28,
+          2
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      }
+    },
+    "JourneyRoute12SailorsLodge": {
+      "save_sha256": "470994aa8227abc934cb1c5a25ddcbcc9b85bc681857784794a84c09b9c8dd64",
+      "from_xy": [
+        5,
+        9
+      ],
+      "quay": "JourneyRoute12Shipyard",
+      "exit_xy": [
+        11,
+        41
+      ],
+      "terminal": "JourneyLavenderHarbor",
+      "entrance_xy": [
+        11,
+        14
+      ],
+      "returned": [
+        11,
+        41
+      ]
+    },
+    "JourneyCinnabarSailorsLodge": {
+      "save_sha256": "5530203587e911678740d888b7c5d3b83654ac81372f5b730e64d6c920304e54",
+      "from_xy": [
+        5,
+        9
+      ],
+      "quay": "CinnabarIsland_Frlg",
+      "exit_xy": [
+        7,
+        15
+      ],
+      "terminal": "JourneyCinnabarHarbor",
+      "entrance_xy": [
+        11,
+        14
+      ],
+      "returned": [
+        7,
+        15
+      ]
+    },
+    "JourneyMossdeepSailorsLodge": {
+      "save_sha256": "51db6f5911c042a2ebe288d9ffebd89550fa473b6e1822aec705591d31221d15",
+      "from_xy": [
+        6,
+        7
+      ],
+      "quay": "MossdeepCity",
+      "exit_xy": [
+        5,
+        31
+      ],
+      "terminal": "JourneyMossdeepHarbor",
+      "entrance_xy": [
+        11,
+        14
+      ],
+      "returned": [
+        5,
+        31
+      ]
+    },
+    "JourneyPalletTownPortLodge": {
+      "save_sha256": "43cd667e515fabb9d43873572ef6aba7b9bf498cf3ece7a7a4e025bbeddcbe90",
+      "from_xy": [
+        4,
+        6
+      ],
+      "quay": "PalletTown_Frlg",
+      "exit_xy": [
+        18,
+        24
+      ],
+      "terminal": "JourneyPalletHarbor",
+      "entrance_xy": [
+        11,
+        14
+      ],
+      "returned": [
+        18,
+        24
+      ]
+    },
+    "JourneyRoute19PortLodge": {
+      "save_sha256": "14dadce0a83a3f41c6217fb1e8a1e12ffdd58c62237fe652030e2733755530bb",
+      "from_xy": [
+        4,
+        6
+      ],
+      "quay": "Route19_Frlg",
+      "exit_xy": [
+        4,
+        16
+      ],
+      "terminal": "JourneyFuchsiaHarbor",
+      "entrance_xy": [
+        11,
+        14
+      ],
+      "returned": [
+        4,
+        16
+      ]
+    }
+  }
+}
