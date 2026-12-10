@@ -1,3 +1,7 @@
+## 10/12/2026 · IA 6 entrega candidata da Good Rod Gen 1–4
+
+O pai entrega uma única Good Rod nas 31 aberturas. O mGBA conferiu as 30 casas com partidas posicionadas, a cena de Wally e Norman nas duas partidas de Littleroot, a recuperação de saves de 23 insígnias e a pesca de margem com zero insígnias. SAVE e Continue em Pallet preservaram a vara. A entrega espera o inicial, reconhece as flags dos dois pescadores e aceita uma nova tentativa após liberar espaço na bolsa. A IA 1 ainda precisa integrar as candidatas. Os duelos entre regiões e as travas de ginásio seguem pendentes na IA 6. [Patches, procedimento e provas](../mods/hoenn/gen1-4-good-rod/README.md)
+
 ## 10/12/2026 · IA 6 comprova o primeiro embarque nas duas aberturas
 
 Pedido do autor — “Continue”. Na Gen 1–4 Normal e Hard dos hashes públicos, a IA 6 caminhou de Pallet até o cais e desembarcou em Vermilion. De Littleroot, venceu o rival da Rota 103, voltou a Birch, acompanhou Wally e chegou por terra ao cais de Petalburg, com embarque para Slateport. Os quatro percursos terminaram com zero insígnias e usaram FAST e fast-forward. As baterias de Hoenn tinham atributos preparados, e o emulador suprimiu encontros aleatórios. A tabela das casas iniciais identificou nove com o papel de pai, de 31. Os outros 22 casos precisam de um ponto de encontro com o pai para a Good Rod. As travas nos marcos propostos, os novos duelos, as demais aberturas e a implementação da vara permanecem em aberto. [Capturas, controles, saves de partida e tabela familiar](../Aqui/ia6-kanto/aberturas-e-portos/README.md)

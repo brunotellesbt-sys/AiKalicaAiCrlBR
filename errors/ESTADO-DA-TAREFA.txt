@@ -1,3 +1,11 @@
+10/12/2026 · IA 6 · Good Rod nas 31 aberturas Gen 1–4
+A candidata Normal e Hard cobre 30 casas e o início de Littleroot com Norman.
+A referência upstream usa outro ID para a flag do inicial. O binário público usa
+0x0B56, confirmado no código da campanha e verificado pelo gerador. O comando de
+checagem do PC é 0x4A. Os testes finais comprovaram bolsa, PC, falta de espaço,
+recuperação em save de 23 insígnias, SAVE/Continue e pesca com zero insígnias.
+A IA 1 integra os BPS aos outros lotes. Provas e hashes em mods/hoenn/gen1-4-good-rod/.
+
 10/12/2026 · IA 6 · Aberturas e acesso inicial ao barco
 
 Pedido do autor — “Continue”. Concluídos quatro percursos, Pallet a Vermilion e Littleroot a Slateport na Normal e na Hard. As partidas registraram zero insígnias. Hoenn inclui o duelo da Rota 103, o retorno a Birch e a demonstração de Wally, com atributos preparados e encontros aleatórios suprimidos. A inspeção dos hashes públicos achou 22 de 31 casas iniciais sem o papel de pai na tabela da família. A entrega da Good Rod precisa cobrir essas aberturas e os dois doadores antigos. Os marcos 7, 11, 15 e 18 devem ser testados na implementação com as missões ativas. Evidência em Aqui/ia6-kanto/aberturas-e-portos/.
