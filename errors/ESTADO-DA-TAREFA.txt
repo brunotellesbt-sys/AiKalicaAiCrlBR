@@ -1,10 +1,13 @@
-10/12/2026 · IA 2 · Rotas públicas da Gen 1–4
-
-Pedido do autor — “Continue”. A matriz atribuída à IA 2 cobre 144 IDs em Normal e Hard. Em 111 mapas por edição, houve ida, volta, SAVE e Continue em um novo núcleo mGBA. Em seis deles repetimos a prova com a bateria da outra região, totalizando 234 saves. O ensaio posicionou o personagem perto de uma passagem de cada vez. Faltam 33 acessos dirigidos e a jornada com diferentes ordens de ginásio. Consultar a coluna proxima_verificacao e usar as baterias da edição correspondente em Aqui/provas-ia2-gen1-4/rodada-144/. Os SHA-256 das ROMs e dos ZIPs estão em manifesto.json.
+10/12/2026 · IA 1 · Atlas e portos nas duas Gen 1–4
+Pedido do autor — “Você agora é a IA 1 DE ACORDO COM O NOVO ARRANJO DO GITHUB. COMECE”. O Atlas do #161 excedia em 128 bytes duas tabelas e o mapa carregava uma paleta corrompida nas duas ROMs públicas. Reparo conferido no mGBA, em 1×, 2× e retorno, no mapa e na Pokédex de cada candidata. Integração da costa, regressões e preparo de Lavender em Aqui/integracao-ia1-pos-166/README.md.
 
 10/12/2026 · IA 6 · Aberturas e acesso inicial ao barco
 
 Pedido do autor — “Continue”. Concluídos quatro percursos, Pallet a Vermilion e Littleroot a Slateport na Normal e na Hard. As partidas registraram zero insígnias. Hoenn inclui o duelo da Rota 103, o retorno a Birch e a demonstração de Wally, com atributos preparados e encontros aleatórios suprimidos. A inspeção dos hashes públicos achou 22 de 31 casas iniciais sem o papel de pai na tabela da família. A entrega da Good Rod precisa cobrir essas aberturas e os dois doadores antigos. Os marcos 7, 11, 15 e 18 devem ser testados na implementação com as missões ativas. Evidência em Aqui/ia6-kanto/aberturas-e-portos/.
+
+10/12/2026 · IA 2 · Rotas públicas da Gen 1–4
+
+Pedido do autor — “Continue”. A matriz atribuída à IA 2 cobre 144 IDs em Normal e Hard. Em 111 mapas por edição, houve ida, volta, SAVE e Continue em um novo núcleo mGBA. Em seis deles repetimos a prova com a bateria da outra região, totalizando 234 saves. O ensaio posicionou o personagem perto de uma passagem de cada vez. Faltam 33 acessos dirigidos e a jornada com diferentes ordens de ginásio. Consultar a coluna proxima_verificacao e usar as baterias da edição correspondente em Aqui/provas-ia2-gen1-4/rodada-144/. Os SHA-256 das ROMs e dos ZIPs estão em manifesto.json.
 
 10/12/2026 · IA 6 · Validação inicial do #166
 
