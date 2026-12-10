@@ -1,0 +1,18 @@
+{
+  "Normal": {
+    "rom_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+    "zip_sha256": "2451e88d4b21ca75c96c24c6665c2dd745afe6ed954627f2162ae89161c98894",
+    "confirmados": {
+      "campo": 111,
+      "cruzado": 6
+    }
+  },
+  "Hard": {
+    "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+    "zip_sha256": "7cdcda1ef683c79ec7285a53b0379ecef8ec66c3140bb8d62511a93e15ac4bc5",
+    "confirmados": {
+      "campo": 111,
+      "cruzado": 6
+    }
+  }
+}

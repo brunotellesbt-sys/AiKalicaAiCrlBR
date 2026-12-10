@@ -1,5 +1,9 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 10/12/2026 · Matriz de rotas e cidades após o PR #168
+
+Nas duas ROMs Gen 1–4 públicas, confirmamos uma ida e volta seguida de SAVE e Continue em 111 dos 144 mapas atribuídos à IA 2. Seis mapas por edição passaram de novo com a primeira insígnia da outra região. Os 234 saves estão disponíveis para retomar as viagens, e os 33 IDs pendentes têm uma indicação de acesso na matriz. O posicionamento inicial perto de cada passagem deixa a jornada desde a abertura e a comparação entre ordens de ginásio para as etapas de campanha. [Matriz, saves e método](provas-ia2-gen1-4/rodada-144/README.md)
+
 30/11/2026. Branch `work/ia2-gen1-4-hoenn`, base `4037467729fa85b9c874db672a09b169393efe98`. As duas partidas começaram pelo menu NEW GAME, com Red em Littleroot e Mudkip como inicial. Usei mGBA 0.10.5 com entradas por quadro, fast-forward durante os trechos repetitivos e a opção de texto FAST do próprio jogo. Os confrontos foram jogados com controles. O atalho de cura usado na viagem antes de Eren está registrado junto ao teste.
 
 | Edição | SHA-256 da ROM publicada | Ponto alcançado na partida |
