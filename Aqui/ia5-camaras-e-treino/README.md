@@ -33,11 +33,13 @@ Ao falar com o treinador, **EV supplies** abre o Poké Mart com seis vitaminas a
 
 Os testes de uso partiram de uma cópia posicionada diante do balcão. O trajeto do porto e a compra nessa chegada foram feitos inteiramente pelos controles a partir do save indicado em cada prova. Os valores de limite foram preparados depois do teste de Continue. [Normal](loja-Normal.json) · [Hard](loja-Hard.json)
 
+O teste completo da loja também passou após aplicar o montador sobre as candidatas de costa e Atlas do #169. Os relatórios reproduziram todos os valores das compras, dos EVs e da retomada observados na base pública. O hash da ROM identifica qual composição foi testada. [Conferência das duas composições](costa-169.json)
+
 ## Pendências da IA 5
 
 - Implementar no Hyper Training as opções de restaurar o IV efetivo original e aplicar IV efetivo zero, com prévia e confirmação. Conferir valores por atributo, custo, ovos, herança na reprodução e SAVE/Continue.
 - Testar as novas salas e indicações AREA quando os mapas de Lavender e as entradas de cavernas estiverem disponíveis. Para os locais duplicados, testar captura em ambas as ordens, fuga, nocaute e Continue. Conferir o fornecedor e o embarque do AuroraTicket e do Old Sea Map nas duas campanhas.
-- Entregar os dois patches à IA 1 para composição com os outros lotes. Os resultados da loja correspondem aos hashes da candidata desta entrega.
+- A IA 1 pode usar os BPS sobre o #161 ou o montador sobre o #169. A publicação e a homologação da composição final com os demais lotes seguem na frente de integração.
 
 ## Reproduzir
 

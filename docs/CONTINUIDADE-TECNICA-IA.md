@@ -1,6 +1,6 @@
 ## 10/12/2026 · IA 5 · Encontros e balcão de EVs em Dewford
 
-Pedido atual do autor — “Continue”. A IA 5 cruzou as 105 câmaras com os dados das duas ROMs do #161 e percorreu as 35 da geração em cada edição. Os oito encontros prioritários bloquearam com 7 insígnias de Hoenn e 8 de Kanto e iniciaram o combate com 8 de cada região, inclusive Deoxys em Rusturf. Na candidata Normal `10f6d497` e Hard `cc725094`, a loja de Dewford vende 13 itens, com compra, uso, limites e Continue testados. Faltam as duas operações de IV efetivo, a herança, os locais alternativos e a integração com os novos mapas. [Matriz, provas e próximos testes](../Aqui/ia5-camaras-e-treino/README.md) · [Patches e hashes](../mods/hoenn/gen1-4-dewford-training/README.md)
+Pedido atual do autor — “Continue”. A IA 5 cruzou as 105 câmaras com os dados das duas ROMs do #161 e percorreu as 35 da geração em cada edição. Os oito encontros prioritários bloquearam com 7 insígnias de Hoenn e 8 de Kanto e iniciaram o combate com 8 de cada região, inclusive Deoxys em Rusturf. Na candidata Normal `10f6d497` e Hard `cc725094`, a loja de Dewford vende 13 itens, com compra, uso, limites e Continue testados. O balcão também passou sobre a costa do #169 em `e4732652` e `1efd12dd`. Faltam as duas operações de IV efetivo, a herança, os locais alternativos e a integração com os novos mapas. [Matriz, provas e próximos testes](../Aqui/ia5-camaras-e-treino/README.md) · [Patches e hashes](../mods/hoenn/gen1-4-dewford-training/README.md)
 
 ## 10/12/2026 · IA 6 comprova o primeiro embarque nas duas aberturas
 

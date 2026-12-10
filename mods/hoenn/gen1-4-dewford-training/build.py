@@ -13,13 +13,18 @@ HERE = Path(__file__).resolve().parent
 BASE = 0x08000000
 TRAINER = 0x3F2BD6
 COUNTER = 0x1FF1800
-PARENT = HERE.parent / "gen1-4-atlas-campaign/validation.json"
+MANIFEST = HERE / "validation.json"
 
 
 def build(parent):
-    digests = {r["rom_sha256"] for r in json.loads(PARENT.read_text())["editions"].values()}
-    if hashlib.sha256(parent).hexdigest() not in digests:
-        raise ValueError("Use a campanha Gen 1–4 Normal ou Hard do PR #161")
+    targets = {
+        entry["parent_sha256"]: entry["rom_sha256"]
+        for edition in json.loads(MANIFEST.read_text()).values()
+        for entry in (edition, edition["coast_169"])
+    }
+    parent_digest = hashlib.sha256(parent).hexdigest()
+    if parent_digest not in targets:
+        raise ValueError("Use a campanha Gen 1–4 do #161 ou a candidata de costa do #169")
     # Load the same English text encoder as the installed Porygon chapter.
     spec = importlib.util.spec_from_file_location("chapter", HERE.parent / "porygon-prayer/build.py")
     chapter = importlib.util.module_from_spec(spec)
@@ -46,6 +51,8 @@ def build(parent):
     rom = bytearray(parent)
     rom[TRAINER : TRAINER + len(hook)] = hook
     rom[COUNTER : COUNTER + len(code)] = code
+    if hashlib.sha256(rom).hexdigest() != targets[parent_digest]:
+        raise ValueError("O balcão gerou um hash diferente do perfil validado")
     return bytes(rom)
 
 

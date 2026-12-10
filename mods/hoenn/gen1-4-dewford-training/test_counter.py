@@ -256,7 +256,8 @@ if __name__ == "__main__":
     args = p.parse_args()
     rom_digest = hashlib.sha256(args.rom.read_bytes()).hexdigest()
     manifest = json.loads(Path(__file__).with_name("validation.json").read_text())
-    if rom_digest != manifest[args.edition]["rom_sha256"]:
+    edition = manifest[args.edition]
+    if rom_digest not in (edition["rom_sha256"], edition["coast_169"]["rom_sha256"]):
         raise ValueError("Use o patch de Dewford da edição selecionada")
     save = ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{args.edition.lower()}-24-insignias.sav"
     core = ctypes.CDLL(str(args.library.resolve()))
