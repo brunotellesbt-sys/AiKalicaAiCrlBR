@@ -42,7 +42,7 @@
         "geometry": 10,
         "surf": true
       },
-      "save_sha256": "ce78404e3768ca47ec14886002fdd7b6448baff517e99bcb056cfdfbf2b1a31b"
+      "save_sha256": "d73f1a82c1c056a10456d299a43926bdb3fdba60b8f5dc3d315a422643bca337"
     },
     "centro": {
       "start": {
@@ -84,7 +84,7 @@
         "geometry": 10,
         "surf": true
       },
-      "save_sha256": "a45525b5e804f766841c39617e7227fcb160c0b061b7ed37808334936717d9d7"
+      "save_sha256": "9bca962519ff01cb80897865f1649c0eedbe0a57e3637653e51219f2685dc519"
     },
     "leste": {
       "start": {
@@ -126,7 +126,133 @@
         "geometry": 10,
         "surf": true
       },
-      "save_sha256": "c25cdf367718cbd14a4ad07cc211f882bd8dafe29d8e3da5f452ca6e82cc1285"
+      "save_sha256": "eb4adf8c7c744811265b21a4f1744bf5262412e6467018850281ecbc135fc14a"
+    },
+    "nadador-5": {
+      "start": {
+        "map": [
+          91,
+          16
+        ],
+        "xy": [
+          20,
+          14
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "saved": {
+        "map": [
+          91,
+          16
+        ],
+        "xy": [
+          21,
+          14
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "continued": {
+        "map": [
+          91,
+          16
+        ],
+        "xy": [
+          21,
+          14
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "save_sha256": "10c95800bd68eae90c206e799c23152dfe871aef86d906fd95854e330b472bfe"
+    },
+    "nadador-86": {
+      "start": {
+        "map": [
+          91,
+          37
+        ],
+        "xy": [
+          6,
+          1
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "saved": {
+        "map": [
+          91,
+          37
+        ],
+        "xy": [
+          7,
+          1
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "continued": {
+        "map": [
+          91,
+          37
+        ],
+        "xy": [
+          7,
+          1
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "save_sha256": "392329d8a5ed2006867e87ca248454cc5d4fb2f752478039bac7a7df5f97d21a"
+    },
+    "nadador-59": {
+      "start": {
+        "map": [
+          91,
+          32
+        ],
+        "xy": [
+          46,
+          3
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "saved": {
+        "map": [
+          91,
+          32
+        ],
+        "xy": [
+          47,
+          3
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "continued": {
+        "map": [
+          91,
+          32
+        ],
+        "xy": [
+          47,
+          3
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "save_sha256": "283cbdc712cf9846ff624ac6e7b21698f6bd1edabcd1d11112414214dfebaed7"
     },
     "porto-norte": {
       "start": {
@@ -334,7 +460,7 @@
       }
     },
     "JourneyRoute12SailorsLodge": {
-      "save_sha256": "470994aa8227abc934cb1c5a25ddcbcc9b85bc681857784794a84c09b9c8dd64",
+      "save_sha256": "e0dbdd588238dc162b0201c37c7e30b79204af6c954940cba5ccd28ecd3f11e7",
       "from_xy": [
         5,
         9
@@ -355,7 +481,7 @@
       ]
     },
     "JourneyCinnabarSailorsLodge": {
-      "save_sha256": "5530203587e911678740d888b7c5d3b83654ac81372f5b730e64d6c920304e54",
+      "save_sha256": "1a61d9737faf7b8823d4eecc880ef95380a6912b5903ec61ffee66cd0bce23b1",
       "from_xy": [
         5,
         9
@@ -376,7 +502,7 @@
       ]
     },
     "JourneyMossdeepSailorsLodge": {
-      "save_sha256": "51db6f5911c042a2ebe288d9ffebd89550fa473b6e1822aec705591d31221d15",
+      "save_sha256": "19261cb3fa4777fc851e94d60fa67f4b9e36d54d63c1150c624a299be52c46a2",
       "from_xy": [
         6,
         7
@@ -397,7 +523,7 @@
       ]
     },
     "JourneyPalletTownPortLodge": {
-      "save_sha256": "43cd667e515fabb9d43873572ef6aba7b9bf498cf3ece7a7a4e025bbeddcbe90",
+      "save_sha256": "b178d079ec04020b0e18d67f99d67e854bb8ccd7433b2d57f3a6d925fcbc79c7",
       "from_xy": [
         4,
         6
@@ -418,7 +544,7 @@
       ]
     },
     "JourneyRoute19PortLodge": {
-      "save_sha256": "14dadce0a83a3f41c6217fb1e8a1e12ffdd58c62237fe652030e2733755530bb",
+      "save_sha256": "3408deeeefc5d5155f90d674ab06465317b979fe1b2f80fa34da2598b4d04962",
       "from_xy": [
         4,
         6

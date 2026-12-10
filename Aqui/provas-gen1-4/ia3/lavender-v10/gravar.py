@@ -24,6 +24,11 @@ CUTS = {
     'centro': ('JourneyAtlasSea116', 3, 2),
     'leste': ('JourneyAtlasSea081', 16, 10),
 }
+OVERLAPS = {
+    'nadador-5': ('JourneyAtlasScene019', 20, 14),
+    'nadador-86': ('JourneyAtlasSea137', 6, 1),
+    'nadador-59': ('JourneyAtlasScene021', 46, 3),
+}
 # map, x, y, outgoing button, destination, x, y, return button
 CONTROLS = {
     'porto-norte': ('JourneyRoute12Shipyard',2,0,'up','JourneyAtlasCoast07',3,7,'down'),
@@ -84,14 +89,14 @@ def record(edition, rom, library, output):
     with tempfile.TemporaryDirectory() as temp:
         folder = Path(temp)
         seed = folder/'start.sav'
-        for case,spec in (CUTS | CONTROLS).items():
+        for case,spec in (CUTS | OVERLAPS | CONTROLS).items():
             name,x,y = spec[:3]
             seed.write_bytes(prepare(edition,'surf',name,x,y))
             run = Run(core,rom,seed,folder,FIELD)
             try:
                 start = observe(run)
                 assert (run.location(),run.position()) == (ids[name],(x,y))
-                if case in CUTS:
+                if case in CUTS or case in OVERLAPS:
                     run.walk('right',1)
                     assert (run.location(),run.position()) == (ids[name],(x+1,y))
                     saved = observe(run)
