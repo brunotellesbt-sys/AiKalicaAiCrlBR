@@ -1,3 +1,7 @@
+## 10/12/2026 · IA 6 assume o cronograma do #166
+
+O autor pediu “Você agora é a IA 6, de acordo com o novo rearranjo no github. COMECE”. A IA 6 autenticou as duas ROMs Gen 1–4 públicas e comprovou quatro circuitos de balsa com zero insígnias, saindo de Vermilion e Slateport. As 16 viagens e visitas aos pontos externos incluem o estaleiro da Rota 12 no acesso a Lavender. O registro dos 166 interiores confirma grupo, número, dimensões, grade e contagem de warps iguais nas duas edições. Ainda faltam o caminho até o primeiro terminal em cada abertura, a implementação dos duelos e das travas, os reencontros e a Good Rod. Os pescadores da Rota 118 e de Fuchsia têm flags próprias e precisam reconhecer a futura entrega inicial. [Provas, hashes e limites do lote](../Aqui/ia6-kanto/primeira-rodada/README.md)
+
 ## 5/12/2026 · Redistribuição das seis IAs após o PR #162
 
 O autor pediu “Documente tudo que falta. E divida novamente entre 6 IA'S, em tempos iguais”. As seis frentes passam a ter 60 h cada. A fila marítima tem desfecho para 944 IDs. A nova planilha reparte os outros 671 e prioriza localizar a cobertura já produzida. O #161 publicou a campanha com Matt corrigido. Permanecem a composição dos reparos do #160 e da candidata de Lavender do #162, o fechamento terrestre e de habitats e as decisões sobre os outros roteiros. [Plano vigente, progresso, hashes e aceite por IA](../Aqui/PLANO-SEIS-IAS-GEN1-4.md)
