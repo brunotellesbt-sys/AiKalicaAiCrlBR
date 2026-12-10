@@ -68,6 +68,8 @@ O complemento também registra prioridades de implementação. A IA 4 fecha o de
 
 O #163 registrou **19 de 24 entregas comprovadas**. O #164 acrescentou seis. O #165 acrescentou duas entregas de jogo, cada uma com implementação e homologação próprias: o capítulo obrigatório de quatro duelos do terceiro rival e os três reencontros após 19, 20 e 21 insígnias. São **19 de 32 entregas comprovadas (59,4%)** e **13 pendentes (40,6%)**. Os PRs #164 e #165 documentaram as novas entregas. As 19 provas continuam sendo a referência do balanço anterior. Cada entrega tem peso igual, e o percentual acompanha o escopo. [Balanço original](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/163) · [Seis entregas e critérios](ESBOCO-CAPTURAS-GEN1-4.md#seis-entregas-adicionais) · [Roteiro dos rivais](roteiros-gen1-4/README.md#rivais-após-a-19ª-20ª-e-21ª-insígnias)
 
+Em 10/12, a Good Rod passou nos critérios do esboço nas duas candidatas da IA 6. Com essa prova, o balanço passa a **20 de 32 entregas comprovadas (62,5%)**, com **12 pendentes (37,5%)**. A integração da vara ao download público segue com a IA 1. [Provas da Good Rod](../mods/hoenn/gen1-4-good-rod/README.md)
+
 As instruções de design e detecção dos treinadores detalham a revisão já prevista dos ginásios. O design das câmaras detalha as entregas de Lavender e da redistribuição de capturas. A revisão dos corredores de Surf duplicados e largos é a sexta entrega. [Prompts de execução](ESBOCO-CAPTURAS-GEN1-4.md#prompts-de-execução)
 
 ### Ritmo da campanha e encontros dos rivais
