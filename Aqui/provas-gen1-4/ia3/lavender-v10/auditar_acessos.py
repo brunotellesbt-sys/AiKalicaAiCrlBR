@@ -55,6 +55,14 @@ def audit(source, edition, rom):
         for target in [(g,n) for _,_,g,n in links] + [(g,n) for _,_,_,_,n,g in doors]:
             if identity!=target:
                 inbound[target]+=1
+    def evidence(stem):
+        item = json.loads((HERE/f'{stem}-{edition}.json').read_bytes())
+        assert item['edition']==edition and item['rom_sha256']==digest
+        return item
+    doors_by_id = {row['map_id']:row for row in evidence('portas')['results']}
+    storage = evidence('deposito')
+    tides = evidence('mares')['phases']
+    assert set(tides)=={'alta','baixa'}
     result = []
     for r in assigned:
         name = source.by_id[r['map_id']]
@@ -79,6 +87,25 @@ def audit(source, edition, rom):
         elif name.startswith('AquaHideout_UnusedRubyMap'):
             assert not (inbound[loc] or doors or links)
             status='sem entrada ou saída fixa; eventos dinâmicos pendentes'
+        door = doors_by_id.get(r['map_id'])
+        if door and door['status']=='percurso':
+            assert tuple(door['indices'])==loc
+            status = 'porta percorrida nos dois sentidos'
+            reference = reference or 'portas'
+            if name=='AquaHideout_B2F':
+                reference='Matt #161'
+        if name=='AbandonedShip_Room_B1F':
+            assert storage['continued_at'][:2]==list(loc) and storage['locked_at']==storage['returned_to']
+            status,reference='porta, chave, SAVE e Continue','deposito'
+        if name.startswith('ShoalCave_HighTide'):
+            room='entrada' if name.endswith('EntranceRoom') else 'interior'
+            assert tides['alta'][room]['high'] and not tides['baixa'][room]['high']
+            status,reference='travessia nas duas marés',low
+        if name.startswith('AquaHideout_UnusedRubyMap'):
+            row=source.maps[name]
+            assert all(not row[k] for k in ('object_events','bg_events','coord_events','warp_events','connections'))
+            assert source.read(f'data/maps/{name}/scripts.inc').decode().split()==[name+'_MapScripts::','.byte','0']
+            status,reference='sem entrada fixa ou evento local','mapa reservado'
         result.append((r['map_id'],name,*loc,r['layout'],inbound[loc],len(doors),len(links),sha,status,reference))
     return result
 

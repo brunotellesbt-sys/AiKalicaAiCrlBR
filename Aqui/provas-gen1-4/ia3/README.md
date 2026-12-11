@@ -107,3 +107,7 @@ Reunimos os ajustes dos PRs #140 e #144 sobre as ROMs Gen 1–4 do PR #143. Nas 
 ## Continue nas sete pousadas antigas de Sevii
 
 Nas edições Gen 1–4 Normal e Hard, a candidata do PR #147 reabriu os saves gravados dentro das sete pousadas no PR #143. Em todos os 14 casos, o jogador saiu para o cais, entrou no terminal atual e retomou o controle após um novo SAVE e Continue no exterior. Na Ilha Quatro, o teste incluiu a conversa de Leaf. Com essas sete pousadas, a planilha reúne provas para 192 dos 944 mapas. [Percursos, capturas e reprodução](pousadas-sevii/README.md)
+
+## Lavender e acessos marítimos da Gen 1–4
+
+As candidatas v11 recuperam saves nas faixas de Surf retiradas, nas duas enseadas isoladas e nas três casas ocupadas pelos nadadores transferidos. Em cada edição, 15 baterias v10 e três v9 passaram por SAVE e dois Continues. A planilha identifica o alcance das provas para os 90 IDs da nova distribuição. [Candidatas, capturas e reprodução](lavender-v10/README.md)

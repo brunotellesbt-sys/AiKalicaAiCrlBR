@@ -121,6 +121,8 @@ def stage(directory):
         if hashlib.sha256(source.read(path)).hexdigest() != digest:
             raise ValueError(('Coastal source differs from its marker',path))
     if (existing := layer.existing()):
+        if existing.get('interval_sha256') != PROOF_SHA or existing.get('shore_interval_sha256') != SHORES_SHA:
+            raise ValueError('Rebuild this older private prototype from the Lavender cut')
         return existing
     plan = atlas['geometry_plan']
     cut = plan_cut(plan)

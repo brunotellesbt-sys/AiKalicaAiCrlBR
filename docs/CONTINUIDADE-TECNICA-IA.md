@@ -1,3 +1,7 @@
+## 11/12/2026 · IA 3 entrega a migração de Lavender
+
+Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
+
 ## 11/12/2026 · IA 6 · Quatro duelos do terceiro rival
 
 A candidata Normal e Hard registra uma vitória por porto em Vermilion, Slateport, One Island e Lavender. A IA 6 completou as duas ordens de portos por edição com zero insígnias e retomou os saves após a segunda vitória. A derrota permitiu uma nova tentativa. A composição move a Good Rod para uma área livre na base do #169 e preserva a entrega em Pallet e com Norman. O balanceamento, as travas dos ginásios e os reencontros pós-19 seguem pendentes. [Posições, patches e controles](../mods/hoenn/gen1-4-third-rival/README.md)
