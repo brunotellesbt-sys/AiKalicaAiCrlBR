@@ -1,0 +1,103 @@
+{
+  "edition": "Normal",
+  "parent_sha256": "07062559d8c0e6d0eda62f2df6fb5732488f265dd4e33d1a0a694d768f8b1a5a",
+  "rom_sha256": "66fe3b4bac38b593330a1c73d90304be7f429971227513906e113372aacb7ea4",
+  "cases": [
+    {
+      "dex": 385,
+      "gate": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "walked": {
+        "dex": 385,
+        "partida": [
+          38,
+          4
+        ],
+        "chegada": [
+          20,
+          23
+        ],
+        "observacao": [
+          5,
+          6
+        ],
+        "ator_visivel": true,
+        "retorno": [
+          38,
+          3
+        ]
+      },
+      "caught": true,
+      "terrain_tiles_verified": 728,
+      "area_marker": [
+        138,
+        94
+      ],
+      "actor_absent_after_continue": true,
+      "battery_sha256": "bf94892f51464e94ccd8437756085da920b62f985c65ec6cfef7ce991e819de1",
+      "returned": [
+        38,
+        3
+      ],
+      "previous_save": {
+        "battery_sha256": "71ab23534751859e27ee5807c6de610cb5de7a8cc155c6b7f98be4906a05544d",
+        "returned": [
+          38,
+          3
+        ],
+        "capture_preserved": true
+      }
+    },
+    {
+      "dex": 485,
+      "gate": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "walked": {
+        "dex": 485,
+        "partida": [
+          4,
+          7
+        ],
+        "chegada": [
+          10,
+          23
+        ],
+        "observacao": [
+          5,
+          5
+        ],
+        "ator_visivel": true,
+        "retorno": [
+          4,
+          7
+        ]
+      },
+      "caught": true,
+      "terrain_tiles_verified": 567,
+      "area_marker": [
+        48,
+        75
+      ],
+      "actor_absent_after_continue": true,
+      "battery_sha256": "0775a61a09ee2240af4dd31594d548300d3cd5614f7bf5ca8ca76847d42e770f",
+      "returned": [
+        4,
+        7
+      ],
+      "previous_save": {
+        "battery_sha256": "2a772fffb85a5328497ef93f0c28893d386d81801a291bd7353b97c9c17df6e8",
+        "returned": [
+          4,
+          7
+        ],
+        "capture_preserved": true
+      }
+    }
+  ]
+}

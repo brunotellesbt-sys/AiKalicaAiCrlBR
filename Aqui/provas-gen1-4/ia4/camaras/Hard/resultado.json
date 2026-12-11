@@ -1,0 +1,103 @@
+{
+  "edition": "Hard",
+  "parent_sha256": "2c9929c75b297222f06a3f738e292691f7c3490e36aa8833aee4b6076f303beb",
+  "rom_sha256": "8aa70e96bb7c4e1889ca3f53a499f56bde654d79469dacb695a2366ef1c782c5",
+  "cases": [
+    {
+      "dex": 385,
+      "gate": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "walked": {
+        "dex": 385,
+        "partida": [
+          38,
+          4
+        ],
+        "chegada": [
+          20,
+          23
+        ],
+        "observacao": [
+          5,
+          6
+        ],
+        "ator_visivel": true,
+        "retorno": [
+          38,
+          3
+        ]
+      },
+      "caught": true,
+      "terrain_tiles_verified": 728,
+      "area_marker": [
+        138,
+        94
+      ],
+      "actor_absent_after_continue": true,
+      "battery_sha256": "cb87ee163c650deb7ed67f20e98d665a66921b8233a01a1166f128f540bacfcc",
+      "returned": [
+        38,
+        3
+      ],
+      "previous_save": {
+        "battery_sha256": "9d3eae0054c2a70ed116b721ddc3f295ad1a4c172590ef654748832949d4ecff",
+        "returned": [
+          38,
+          3
+        ],
+        "capture_preserved": true
+      }
+    },
+    {
+      "dex": 485,
+      "gate": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "walked": {
+        "dex": 485,
+        "partida": [
+          4,
+          7
+        ],
+        "chegada": [
+          10,
+          23
+        ],
+        "observacao": [
+          5,
+          5
+        ],
+        "ator_visivel": true,
+        "retorno": [
+          4,
+          7
+        ]
+      },
+      "caught": true,
+      "terrain_tiles_verified": 567,
+      "area_marker": [
+        48,
+        75
+      ],
+      "actor_absent_after_continue": true,
+      "battery_sha256": "627a9cb6fc44cdb95701d509cd94b9fe270f836f6ac6a5a07af41c9b0bd87332",
+      "returned": [
+        4,
+        7
+      ],
+      "previous_save": {
+        "battery_sha256": "45ca146bef6df7fbbda13c6bd561e4b6ba145f15c0514105b4edce38a736d48e",
+        "returned": [
+          4,
+          7
+        ],
+        "capture_preserved": true
+      }
+    }
+  ]
+}
