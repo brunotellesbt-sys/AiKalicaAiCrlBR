@@ -67,15 +67,19 @@ def main():
     parser.add_argument("parent", type=Path)
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
-    coast = json.loads((HERE.parent / "atlas-reef-seams/validation.json").read_text())["campaign"][
-        args.edition
-    ]
     raw = args.parent.read_bytes()
-    if sha256(raw).hexdigest() != coast["sha256"]:
-        raise ValueError("Use a candidata costeira da IA 1 para esta edição")
+    parents = json.loads((HERE / "validation.json").read_text())[args.edition]
+    supported = {
+        entry["parent_sha256"]: entry["rom_sha256"]
+        for entry in (parents, parents["loja"], parents["rivais"])
+    }
+    before = sha256(raw).hexdigest()
+    if before not in supported:
+        raise ValueError(
+            "Use uma base autenticada da edição: costa #169, costa com loja #170 ou rivais #174"
+        )
     target = build(raw)
-    expected = json.loads((HERE / "validation.json").read_text())[args.edition]
-    if sha256(target).hexdigest() != expected["rom_sha256"]:
+    if sha256(target).hexdigest() != supported[before]:
         raise ValueError("Resultado diferente da candidata testada")
     with args.output.open("xb") as out:
         out.write(target)

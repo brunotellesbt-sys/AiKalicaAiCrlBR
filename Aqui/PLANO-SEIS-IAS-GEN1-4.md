@@ -93,4 +93,6 @@ A IA 6 também planeja o [capítulo do terceiro rival entre regiões](roteiros-g
 | **6 · Interiores, roteiro dos rivais e início de campanha** | **30 h.** Cruzar os 166 IDs e validar os quatro pontos, as travas e os três locais dos reencontros. Conferir os intervalos 8–10 e 16–17. | **30 h.** Implementar os quatro duelos entre regiões, os reencontros após 19, 20 e 21 e a Good Rod entregue pelo pai. Coordenar a Hard com a IA 2. | **30 h.** Testar ordens de ginásio e portos, derrotas, saves antigos, abertura e pesca. Entregar resultados dos interiores e roteiro testado. | **90 h** |
 | **Total** | **164 h** | **164 h** | **164 h** | **492 h** |
 
+A IA 2 reuniu as provas dos acessos terrestres e marítimos em uma matriz por ID. O lote inclui a correção da primeira visita a Four Island e separa os percursos públicos dos confirmados na candidata corrigida. [Matriz dos 144 mapas, saves e acessos pendentes](provas-ia2-gen1-4/acessos-dirigidos/README.md)
+
 Os totais propostos para as travas do terceiro rival precisam de prova de acesso na primeira semana. A IA 4 depende do ponto de desembarque acertado com a IA 3 para fechar a entrada marítima. A IA 5 confere os encontros e a AREA nos mapas entregues. A publicação fecha depois da validação comum, com os três saves de referência por edição previstos no esboço.

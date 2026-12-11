@@ -21,10 +21,9 @@ def expected_rom(edition, version):
     coast = json.loads((ROOT / "mods/hoenn/atlas-reef-seams/validation.json").read_bytes())["campaign"][
         edition
     ]
-    if version == "corrigida":
-        return json.loads((ROOT / "mods/hoenn/gen1-4-four-island/validation.json").read_bytes())[edition][
-            "rom_sha256"
-        ]
+    if version in {"corrigida", "loja", "rivais"}:
+        patch = json.loads((ROOT / "mods/hoenn/gen1-4-four-island/validation.json").read_bytes())[edition]
+        return (patch if version == "corrigida" else patch[version])["rom_sha256"]
     return coast["parent" if version == "publica" else "sha256"]
 
 
@@ -82,7 +81,7 @@ def exercise(run, case, output, metadata):
         report["confirmacoes_da_cena"] = finish_dialogue(run)
         assert run.var(scene) == 1 and report["confirmacoes_da_cena"] > 0
         report["variavel_da_cena"] = [scene, 0, 1]
-    if name == "MAP_FOUR_ISLAND" and metadata["versao"] != "corrigida":
+    if name == "MAP_FOUR_ISLAND" and metadata["versao"] in {"publica", "candidata"}:
         at(run, case["origem"], case["partida"])
         assert report["primeira_casa"] == case["chegada"]
         screenshot(run.c, output / (name + ".png"))
@@ -129,7 +128,7 @@ def main():
     cases = json.loads((HERE / "percursos.json").read_bytes())
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("edicao", choices=["Normal", "Hard"])
-    parser.add_argument("versao", choices=["publica", "candidata", "corrigida"])
+    parser.add_argument("versao", choices=["publica", "candidata", "corrigida", "loja", "rivais"])
     for arg in ("rom", "biblioteca", "saida"):
         parser.add_argument(arg, type=lambda v: Path(v).resolve())
     parser.add_argument("--map", choices=[r.get("controle", r["map_id"]) for r in cases])

@@ -6,10 +6,16 @@ A correção consulta a coluna do jogador no momento da despedida. Na coluna zer
 
 ## Para a integração
 
-Aplique o BPS da edição na candidata costeira do #169. O manifesto registra o SHA-256 de cada entrada, patch e saída. O gerador também reconhece a cena pela tabela de mapas, verifica as instruções de movimento e exige que a área escolhida para o código esteja livre. A IA 1 pode conferir o intervalo `0x1ffff00–0x1ffff22` ao compor os outros lotes. [Normal.bps](Normal.bps) · [Hard.bps](Hard.bps) · [Hashes](validation.json)
+Aplique o BPS da edição na candidata costeira do #169. O manifesto registra o SHA-256 de cada entrada, patch e saída. O gerador aceita também a costa com a loja do #170 e a candidata do terceiro rival do #174, que já contém a Good Rod relocada. As chegadas de Surf e por terra passaram nas duas edições de cada uma dessas composições. O gerador reconhece a cena pela tabela de mapas, verifica as instruções de movimento e exige que a área escolhida para o código esteja livre. A IA 1 pode conferir o intervalo `0x1ffff00–0x1ffff22` ao compor os outros lotes. [Normal.bps](Normal.bps) · [Hard.bps](Hard.bps) · [Hashes](validation.json)
 
-Da raiz do repositório, este comando reproduz a candidata corrigida a partir da candidata costeira da mesma edição.
+Da raiz do repositório, este comando reproduz a candidata corrigida a partir de uma das três bases aceitas da mesma edição.
 
 ```sh
 python3 mods/hoenn/gen1-4-four-island/build.py Hard /tmp/Hard-costa.gba /tmp/Hard-four-island.gba
+```
+
+O verificador recompila o reparo, compara os bytes do resultado e percorre as tabelas de terreno, conexões e warps dos 2.047 mapas. Sobre a costa do #169, ele também reaplica o BPS e confere o resultado.
+
+```sh
+python3 mods/hoenn/gen1-4-four-island/validar_reparo.py Hard /tmp/Hard-costa.gba /tmp/Hard-four-island.gba
 ```
