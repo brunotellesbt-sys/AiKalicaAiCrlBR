@@ -18,10 +18,10 @@ MESSAGES = {
     "Original": "Restore original IV",
     "Zero": "Set IV to zero",
     "Leave": "Leave",
-    "RestorePrompt": "{1}: IV {2} to {3}.\nRestore the original for free?",
+    "RestorePrompt": "{1}: IV {2} to {3}.\nRestore for free?",
     "ZeroPrompt": "{1}: IV {2} to {3}.\nUse one Bottle Cap?",
-    "NoChange": "There is nothing to change.",
-    "Finished": "Training complete.\nBreeding IVs are unchanged.",
+    "NoChange": "IV already set.",
+    "Finished": "Done. Breeding IVs are unchanged.",
     "BottleDescription": "In Dewford, sets an\nIV to 31 or zero.\nKeeps breeding IVs.",
 }
 
@@ -93,22 +93,26 @@ def branch_link(source, target):
 def build(parent, prefix="arm-none-eabi-"):
     profiles = json.loads((HERE / "validation.json").read_text())["editions"].values()
     digest = hashlib.sha256(parent).hexdigest()
-    current = {p["parent_sha256"]: p["candidate_sha256"] for p in profiles}
-    if digest in current:
-        expected = current[digest]
+    supported = {
+        entry["parent_sha256"]: entry
+        for profile in profiles
+        for entry in (profile, *profile["alternate_inputs"].values())
+    }
+    if digest not in supported:
+        raise ValueError("A entrada precisa ser uma das candidatas Gen 1–4 do manifesto de IVs")
+    profile = supported[digest]
+    if profile.get("install_ev_counter", False):
         spec = importlib.util.spec_from_file_location("ev_counter", EV_COUNTER)
         ev = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(ev)
         parent = ev.install_counter(parent)
-    else:
-        alternate = {
-            a["parent_sha256"]: a["candidate_sha256"]
-            for p in profiles
-            for a in p["alternate_inputs"].values()
-        }
-        if digest not in alternate:
-            raise ValueError("Use a candidata de Dewford do #170 ou a campanha de Four Island do #175 sobre o terceiro rival")
-        expected = alternate[digest]
+    result = install_services(parent, prefix)
+    if hashlib.sha256(result).hexdigest() != profile["candidate_sha256"]:
+        raise ValueError("O resultado difere da ROM validada. Confira a versão da ferramenta ARM.")
+    return result
+
+
+def install_services(parent, prefix):
     symbols, sections = assemble(prefix)
     rom = bytearray(parent)
 
@@ -117,7 +121,7 @@ def build(parent, prefix="arm-none-eabi-"):
             raise ValueError(f"Unexpected campaign bytes at {at:#x}")
         rom[at : at + len(old)] = new
 
-    for name, at in [("service", 0x1FD7680), ("menu", 0x1FF1900)]:
+    for name, at in [("service", symbols["ServiceStart"] - BASE), ("menu", symbols["CounterIV"] - BASE)]:
         data = sections[name]
         put(at, b"\xff" * len(data), data)
 
@@ -139,8 +143,6 @@ def build(parent, prefix="arm-none-eabi-"):
         put(call, branch_link(call, old_target), branch_link(call, veneer))
     put(0x3F2BD6, bytes.fromhex("050018ff09"), b"\x05" + struct.pack("<I", symbols["CounterIV"]))
     put(0x895098, bytes.fromhex("12c34008"), struct.pack("<I", symbols["BottleDescription"]))
-    if hashlib.sha256(rom).hexdigest() != expected:
-        raise ValueError("O resultado difere da ROM validada. Confira a versão da ferramenta ARM.")
     return bytes(rom)
 
 

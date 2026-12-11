@@ -296,8 +296,9 @@ def main():
     reference = json.loads(Path(__file__).with_name("validation.json").read_text())["editions"][
         args.edition
     ]
-    if rom_hash != reference["candidate_sha256"]:
-        raise ValueError("Use a candidata de IVs sobre o #175 da edição selecionada")
+    candidates = (reference, *reference["alternate_inputs"].values())
+    if not any(c["candidate_sha256"] == rom_hash for c in candidates):
+        raise ValueError("Use uma candidata de IVs autenticada da edição selecionada")
     core = ctypes.CDLL(str(args.library.resolve()))
     core.image.restype = ctypes.c_void_p
     with tempfile.TemporaryDirectory() as directory:

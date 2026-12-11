@@ -4,10 +4,16 @@ Aplique o BPS da sua edição à **candidata do #175 com o terceiro rival**, ide
 
 | Edição | SHA-256 da entrada do #175 | SHA-256 da saída com IVs |
 | --- | --- | --- |
-| [Normal.bps](Normal.bps) | `99699f43a4585425bef20353403fa84be3f76ed6382a00d47f4fb0f139aacf70` | `16548cf62ed91124a55b59e4078712dabb61f6adcdaed97f0ba5085061f46092` |
-| [Hard.bps](Hard.bps) | `87bbaf9eed7fd480b80403c430bc883ec60ce324507e8f6edc0554c72d9ddc3c` | `6d05593bae9717c1d102a0082f35055b50a10028e928abe07c8bd23d3de96d79` |
+| [Normal.bps](Normal.bps) | `99699f43a4585425bef20353403fa84be3f76ed6382a00d47f4fb0f139aacf70` | `2e0d6155db060b3d0a4cb07806def17b183a30c286320e1a01bc8656cc1f8f28` |
+| [Hard.bps](Hard.bps) | `87bbaf9eed7fd480b80403c430bc883ec60ce324507e8f6edc0554c72d9ddc3c` | `388de4fcc7a51b4b85824668dba36b73e20104b42acb23ce724b189678707167` |
 
 O montador também aceita as candidatas autenticadas da loja de EVs do #170 com ou sem a costa do #169. O manifesto registra as saídas para essas entradas. Na composição atual, os 5.212 bytes que a Good Rod realocada e o circuito do rival alteraram em relação ao #169 conservaram seu valor em cada edição. Os 36 bytes do reparo de Four Island também permaneceram íntegros. A chegada por Surf, o Continue na borda oeste e a entrada por terra foram testados no mGBA com os IVs instalados. [Manifesto](validation.json)
+
+## Bases das IAs 1, 4 e 6
+
+O gerador também instala o balcão diretamente nas candidatas dos PRs #176 (com Four Island), #177 (Fiery Path e Victory Road) e #178 (Lavender). Use o arquivo GBA de uma dessas entregas como primeiro argumento de `build.py`. O manifesto autentica a entrada e a saída de cada edição. A comparação cobriu cada base individualmente. [Hashes de todas as composições](validation.json) · [Resultados por base](../../../Aqui/ia5-camaras-e-treino/ivs/compatibilidade.json)
+
+A primeira versão do #179 disputava 645 bytes com os dados de Jirachi no #177 e 179 bytes com os dados dos nadadores de Lavender no #178. Agora o código e o menu usam uma faixa contínua a partir de `0x1ff1ac0`, logo depois dos três registros de nadadores. O linker limita a instalação ao fim exclusivo `0x1ff2000`. O montador exige espaço livre e verifica os bytes originais de cada instrução redirecionada.
 
 ## Reprodução
 

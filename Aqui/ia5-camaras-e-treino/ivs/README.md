@@ -13,6 +13,8 @@ Manaphy segurava um Power Bracer, que determina a herança de Ataque. Depois de 
 
 O #175 corrigiu a primeira chegada a Four Island. Com os IVs instalados, a cena do rival terminou na ilha tanto ao chegar por Surf na casa (0, 35) quanto ao entrar por terra. O Continue preservou a posição, e a segunda chegada por Surf dispensou o rival nas duas edições. [Resultados por edição e tipo de chegada](four-island.json)
 
+A conferência com as IAs que trabalhavam em paralelo identificou duas sobreposições no rascunho. Realocamos o serviço e repetimos o balcão e a creche nas candidatas com as câmaras do #177 e com Lavender do #178. O montador também reproduziu as duas composições do #176 com Four Island. [Resultados por base e edição](compatibilidade.json)
+
 ## Cobertura no mGBA
 
 - **Seis atributos.** Zeramos e restauramos cada atributo separadamente. O teste comparou os IVs efetivos com os que alimentam a tela de resumo e conferiu os atributos recalculados. Também zeramos Ataque e Velocidade ao mesmo tempo, salvamos e reabrimos. Restaurar só o Ataque manteve a Velocidade em zero.

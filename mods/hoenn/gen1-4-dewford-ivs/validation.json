@@ -4,37 +4,73 @@
   "editions": {
     "Normal": {
       "parent_sha256": "99699f43a4585425bef20353403fa84be3f76ed6382a00d47f4fb0f139aacf70",
-      "candidate_sha256": "16548cf62ed91124a55b59e4078712dabb61f6adcdaed97f0ba5085061f46092",
-      "patch_sha256": "7821e4ba8e2e90863ed133425d2875d3c81ce95c48b8603cb51569c1573114d0",
+      "candidate_sha256": "2e0d6155db060b3d0a4cb07806def17b183a30c286320e1a01bc8656cc1f8f28",
+      "patch_sha256": "f476ea283eebed58df982aa6c1ba084b922ba9e29097d04d02cd627ccf2bc51e",
       "alternate_inputs": {
         "EV170": {
           "parent_sha256": "10f6d497c7d4f49081731b2683641bbeb292ff36ac95c550ebb74a8985ecd04e",
-          "candidate_sha256": "ab978b6996abc1a310418ca045f764d76401699478564d376bf37f50659941ee"
+          "candidate_sha256": "1f3887f58af4946389d9b782a4252efe8bd3d1d4ec89a80f5dd9654a51cc3dc0",
+          "install_ev_counter": false
         },
         "EV170_coast169": {
           "parent_sha256": "e4732652a605c07d565e69bd92d899f2c2949d123ab7326e01cd761376fa67e8",
-          "candidate_sha256": "b77208da49873cc564c7e2e5e81ea59b301eb6152576b8862c07ebe65cb743c2"
+          "candidate_sha256": "b3d5d76f4dbddd380bed75e71e5d919d10cc992bc5bf872ea6464c523a81813f",
+          "install_ev_counter": false
+        },
+        "PR176": {
+          "parent_sha256": "3d9ef0185c803eef2fbb67e45f83f28d39300d35e72ac470637404567fd4f253",
+          "candidate_sha256": "779569495fa2184d3f4f624f77ddce599eba02c595300f25ebb0d55318ace134",
+          "install_ev_counter": true
+        },
+        "PR177": {
+          "parent_sha256": "66fe3b4bac38b593330a1c73d90304be7f429971227513906e113372aacb7ea4",
+          "candidate_sha256": "08dcd9c4c11a69e029ba9e933e2770b68d934f1873f06e33b5643fcaa3de9425",
+          "install_ev_counter": false
+        },
+        "PR178": {
+          "parent_sha256": "fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084",
+          "candidate_sha256": "147ab125af964e1ef1143976ec5be660047106d97bbb16c9c403c989a7e9853a",
+          "install_ev_counter": false
         }
       },
       "preserved_changed_bytes_from_174": 5212,
-      "preserved_changed_bytes_from_175": 36
+      "preserved_changed_bytes_from_175": 36,
+      "install_ev_counter": true
     },
     "Hard": {
       "parent_sha256": "87bbaf9eed7fd480b80403c430bc883ec60ce324507e8f6edc0554c72d9ddc3c",
-      "candidate_sha256": "6d05593bae9717c1d102a0082f35055b50a10028e928abe07c8bd23d3de96d79",
-      "patch_sha256": "e9efd06e4b40a5cf1fbfbb2f4560a7424587f3d19dee495afcc4dbb67cb28276",
+      "candidate_sha256": "388de4fcc7a51b4b85824668dba36b73e20104b42acb23ce724b189678707167",
+      "patch_sha256": "6a9e0f8648379ecbcc59b381b663f0ad7fb81f71121d5980746f01d0e05862f8",
       "alternate_inputs": {
         "EV170": {
           "parent_sha256": "cc725094e5a8cc23cebd8abe5bda099e0cbd570ff4041adef1ded38eaf6e83bd",
-          "candidate_sha256": "efdbadbd45b6f1bc7c988e0e80a2326a29b8e792e2e5137e950554a836ff8785"
+          "candidate_sha256": "404585a62916cb651646413d0854f2dda354105b51bef721f7cebbe712b5980f",
+          "install_ev_counter": false
         },
         "EV170_coast169": {
           "parent_sha256": "1efd12dd7a4bfb49b9215fc82cd9fddaac2915a292396a5fdcdf7a0966486fd3",
-          "candidate_sha256": "cb57aa8a9f49fc710b12ecb50d7d8ed7adfd264ad7e4b4cc8a8fa4a0bc8f8f5f"
+          "candidate_sha256": "e589b4f25c553837b8d96895c1716aba3fd2c1b6ada0d900efdbab4222324d5d",
+          "install_ev_counter": false
+        },
+        "PR176": {
+          "parent_sha256": "668dbd20e4debd2cc8608e57dd4453a775224af999f15b4d6fe1c1001596aabd",
+          "candidate_sha256": "314d436064c77e1412a9422c24710bb26d23e12519910ed4497cd195ccb255b7",
+          "install_ev_counter": true
+        },
+        "PR177": {
+          "parent_sha256": "8aa70e96bb7c4e1889ca3f53a499f56bde654d79469dacb695a2366ef1c782c5",
+          "candidate_sha256": "dc2065d8dbafd8018a2ca6324610aca4e36c9d910ebab392d8c03fca64f4b935",
+          "install_ev_counter": false
+        },
+        "PR178": {
+          "parent_sha256": "9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7",
+          "candidate_sha256": "8422fcb3d626900a416d2da8ff96db76756feb2c5ec86b266b6ed3b415b3763d",
+          "install_ev_counter": false
         }
       },
       "preserved_changed_bytes_from_174": 5212,
-      "preserved_changed_bytes_from_175": 36
+      "preserved_changed_bytes_from_175": 36,
+      "install_ev_counter": true
     }
   }
 }

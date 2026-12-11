@@ -1,11 +1,10 @@
 ENTRY(CounterIV)
 SECTIONS {
-    .service 0x09fd7680 : { *(.text*) *(.rodata*) }
-    .menu 0x09ff1900 : { *(.menu) }
+    .service 0x09ff1ac0 : { ServiceStart = .; *(.text*) *(.rodata*) }
+    .menu ALIGN(4) : { *(.menu) }
     /DISCARD/ : { *(.ARM.attributes) *(.comment) }
 }
-ASSERT(SIZEOF(.service) <= 0x980, "service overlaps the next coastal bank")
-ASSERT(SIZEOF(.menu) <= 0x700, "counter overlaps the Atlas bank")
+ASSERT(ADDR(.menu) + SIZEOF(.menu) <= 0x09ff2000, "IV counter exceeds its free space after the Lavender swimmers")
 ConstantMod24 = 0x081c3c4c;  /* ARM */
 GetMonData2 = 0x081c550d;
 SetMonData = 0x081c679d;
