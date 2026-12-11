@@ -220,11 +220,16 @@ def trip(run, loc, case):
     return None
 
 
-def exercise(edition, rom_path, library, out, origin, subset):
+def exercise(edition, rom_path, library, out, origin, subset, base="publica"):
     raw = rom_path.read_bytes()
     rom_hash = digest(raw)
-    pack = ROOT / "mods/hoenn/gen1-4-atlas-campaign"
-    assert rom_hash == json.loads((pack / (edition + "-native.json")).read_bytes())["rom_sha256"]
+    if base == "four-island":
+        manifest = ROOT / "mods/hoenn/gen1-4-four-island/validation.json"
+        expected = json.loads(manifest.read_bytes())[edition]["rom_sha256"]
+    else:
+        manifest = ROOT / "mods/hoenn/gen1-4-atlas-campaign" / (edition + "-native.json")
+        expected = json.loads(manifest.read_bytes())["rom_sha256"]
+    assert rom_hash == expected
     world = World(raw)
     seed = SEEDS[origin]
     core = ctypes.CDLL(str(library))
@@ -299,6 +304,7 @@ if __name__ == "__main__":
     parser.add_argument("edition", choices=("Normal", "Hard"))
     for key in ("rom_path", "library", "out"):
         parser.add_argument(key, type=lambda value: Path(value).resolve())
+    parser.add_argument("--base", choices=["publica", "four-island"], default="publica")
     parser.add_argument("--origin", choices=SEEDS)
     parser.add_argument("--map", action="append", dest="subset")
     args = vars(parser.parse_args())

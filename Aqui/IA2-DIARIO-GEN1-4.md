@@ -1,5 +1,9 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 11/12/2026 · Acessos dirigidos e correção em Four Island
+
+Confirmamos a primeira chegada pela costa e pela casa em Four Island, o SAVE e o Continue nas duas candidatas corrigidas. A despedida do rival agora permite ficar na ilha ao entrar pela coluna zero. O controle da Rota 4 partiu do save de Kanto após Eren. Os percursos da recepção da Frontier e do atendente do PWT também passaram. A matriz desta rodada reúne os testes dos 144 IDs, as pendências e as provas de compatibilidade com a loja de Dewford e o circuito do terceiro rival. [Matriz, capturas e saves](provas-ia2-gen1-4/acessos-dirigidos/README.md)
+
 ## 10/12/2026 · Matriz de rotas e cidades após o PR #168
 
 Nas duas ROMs Gen 1–4 públicas, confirmamos uma ida e volta seguida de SAVE e Continue em 111 dos 144 mapas atribuídos à IA 2. Seis mapas por edição passaram de novo com a primeira insígnia da outra região. Os 234 saves estão disponíveis para retomar as viagens, e os 33 IDs pendentes têm uma indicação de acesso na matriz. O posicionamento inicial perto de cada passagem deixa a jornada desde a abertura e a comparação entre ordens de ginásio para as etapas de campanha. [Matriz, saves e método](provas-ia2-gen1-4/rodada-144/README.md)

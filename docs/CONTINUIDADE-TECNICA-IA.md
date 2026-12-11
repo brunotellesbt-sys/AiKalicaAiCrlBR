@@ -2,6 +2,10 @@
 
 Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
 
+## 11/12/2026 · IA 2 confirma a falha na primeira chegada a Four Island e entrega o reparo
+
+Pedido do autor — “Continue”. Na Normal e na Hard públicas e na costa do #169, a cena do rival deslocava o jogador da coluna zero de volta ao mar. Nas duas candidatas corrigidas o jogador salvou em (0, 35), retomou em Surf e atravessou a divisa nos dois sentidos. O mesmo reparo foi exercitado sobre a base da loja (#170) e a do terceiro rival com a Good Rod (#174). A matriz da IA 2 traz os percursos dos 144 mapas e identifica os acessos pendentes. A IA 1 tem os hashes para a integração e publicação. À IA 2 restam ainda as salas com entrada por evento, o protótipo da Rota 104 e a comparação de campanha e duelos por ordem de ginásios. [Percursos, capturas e saves](../Aqui/provas-ia2-gen1-4/acessos-dirigidos/README.md) · [Patch e bases verificadas](../mods/hoenn/gen1-4-four-island/README.md)
+
 ## 11/12/2026 · IA 6 · Quatro duelos do terceiro rival
 
 A candidata Normal e Hard registra uma vitória por porto em Vermilion, Slateport, One Island e Lavender. A IA 6 completou as duas ordens de portos por edição com zero insígnias e retomou os saves após a segunda vitória. A derrota permitiu uma nova tentativa. A composição move a Good Rod para uma área livre na base do #169 e preserva a entrega em Pallet e com Norman. O balanceamento, as travas dos ginásios e os reencontros pós-19 seguem pendentes. [Posições, patches e controles](../mods/hoenn/gen1-4-third-rival/README.md)
