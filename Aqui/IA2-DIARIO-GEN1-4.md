@@ -1,5 +1,9 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 11/12/2026 · Concursos, arenas e Hall da Fama
+
+Fechamos os 12 IDs restantes da fila nas duas edições. Dez tiveram entrada e saída pelo evento. ContestHall é a base das cinco categorias e a Rota 104 protótipo tem uma única casa sem acesso identificado. São 142 percursos na candidata corrigida e 141 na pública por edição. As 32 baterias incluem os retornos aos saguões e o título de Hoenn depois do Continue. [Matriz, capturas e reprodução](provas-ia2-gen1-4/salas-de-evento/README.md)
+
 ## 11/12/2026 · Acessos dirigidos e correção em Four Island
 
 Confirmamos a primeira chegada pela costa e pela casa em Four Island, o SAVE e o Continue nas duas candidatas corrigidas. A despedida do rival agora permite ficar na ilha ao entrar pela coluna zero. O controle da Rota 4 partiu do save de Kanto após Eren. Os percursos da recepção da Frontier e do atendente do PWT também passaram. A matriz desta rodada reúne os testes dos 144 IDs, as pendências e as provas de compatibilidade com a loja de Dewford e o circuito do terceiro rival. [Matriz, capturas e saves](provas-ia2-gen1-4/acessos-dirigidos/README.md)
