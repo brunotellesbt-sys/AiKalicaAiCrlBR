@@ -1,0 +1,28 @@
+id	item	preco_base	uso_na_bolsa	efeito	estoque_auditado
+65	HP Up	10000	ItemUseOutOfBattle_Medicine	gItemEffect_HPUp	Lilycove 3F
+66	Protein	10000	ItemUseOutOfBattle_Medicine	gItemEffect_Protein	Lilycove 3F
+67	Iron	10000	ItemUseOutOfBattle_Medicine	gItemEffect_Iron	Lilycove 3F
+68	Calcium	10000	ItemUseOutOfBattle_Medicine	gItemEffect_Calcium	Lilycove 3F
+69	Zinc	10000	ItemUseOutOfBattle_Medicine	gItemEffect_Zinc	Lilycove 3F
+70	Carbos	10000	ItemUseOutOfBattle_Medicine	gItemEffect_Carbos	Lilycove 3F
+73	Health Feather	15000	ItemUseOutOfBattle_Medicine	gItemEffect_HpFeather	Battle Frontier
+74	Muscle Feather	15000	ItemUseOutOfBattle_Medicine	gItemEffect_AtkFeather	Battle Frontier
+75	Resist Feather	15000	ItemUseOutOfBattle_Medicine	gItemEffect_DefFeather	Battle Frontier
+76	Genius Feather	15000	ItemUseOutOfBattle_Medicine	gItemEffect_SpatkFeather	Battle Frontier
+77	Clever Feather	15000	ItemUseOutOfBattle_Medicine	gItemEffect_SpdefFeather	Battle Frontier
+78	Swift Feather	15000	ItemUseOutOfBattle_Medicine	gItemEffect_SpeedFeather	Battle Frontier
+133	Bottle Cap	100000	ItemUseOutOfBattle_CannotUse	—	Battle Frontier
+134	Gold Bottle Cap	500000	ItemUseOutOfBattle_CannotUse	—	Battle Frontier
+534	Pomeg Berry	20	ItemUseOutOfBattle_ReduceEV	gItemEffect_PomegBerry	—
+535	Kelpsy Berry	20	ItemUseOutOfBattle_ReduceEV	gItemEffect_KelpsyBerry	—
+536	Qualot Berry	20	ItemUseOutOfBattle_ReduceEV	gItemEffect_QualotBerry	—
+537	Hondew Berry	20	ItemUseOutOfBattle_ReduceEV	gItemEffect_HondewBerry	—
+538	Grepa Berry	20	ItemUseOutOfBattle_ReduceEV	gItemEffect_GrepaBerry	—
+539	Tamato Berry	20	ItemUseOutOfBattle_ReduceEV	gItemEffect_TamatoBerry	—
+806	Health Mochi	500	ItemUseOutOfBattle_Medicine	gItemEffect_HpMochi	—
+807	Muscle Mochi	500	ItemUseOutOfBattle_Medicine	gItemEffect_AtkMochi	—
+808	Resist Mochi	500	ItemUseOutOfBattle_Medicine	gItemEffect_DefMochi	—
+809	Genius Mochi	500	ItemUseOutOfBattle_Medicine	gItemEffect_SpatkMochi	—
+810	Clever Mochi	500	ItemUseOutOfBattle_Medicine	gItemEffect_SpdefMochi	—
+811	Swift Mochi	500	ItemUseOutOfBattle_Medicine	gItemEffect_SpeedMochi	—
+812	Fresh-Start Mochi	300	ItemUseOutOfBattle_ResetEVs	gItemEffect_ResetMochi	—

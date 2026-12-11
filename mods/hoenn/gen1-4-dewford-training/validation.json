@@ -1,0 +1,20 @@
+{
+  "Normal": {
+    "parent_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+    "rom_sha256": "10f6d497c7d4f49081731b2683641bbeb292ff36ac95c550ebb74a8985ecd04e",
+    "patch_sha256": "00e03db3e94def69ac369f04945dd9cd63a3c62c7e33639df1ac9307ec876cc9",
+    "coast_169": {
+      "parent_sha256": "cb5e43dc0370621bed749b60bc256db178b71631e098b070c42be1d8ed39d7e5",
+      "rom_sha256": "e4732652a605c07d565e69bd92d899f2c2949d123ab7326e01cd761376fa67e8"
+    }
+  },
+  "Hard": {
+    "parent_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+    "rom_sha256": "cc725094e5a8cc23cebd8abe5bda099e0cbd570ff4041adef1ded38eaf6e83bd",
+    "patch_sha256": "79cfa54e33543ccc5dcede7e0e8eae781a162b39eb5c2a53757b53df65b9e09a",
+    "coast_169": {
+      "parent_sha256": "f2738c41be17624735c3417280dc5e119471e169bb2b67e101f716364a2dc526",
+      "rom_sha256": "1efd12dd7a4bfb49b9215fc82cd9fddaac2915a292396a5fdcdf7a0966486fd3"
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "leader": "STEVEN",
+  "exterior": [
+    0,
+    8
+  ],
+  "interior": [
+    87,
+    2
+  ],
+  "exterior_door": [
+    11,
+    54
+  ],
+  "walked_route": [
+    [
+      19,
+      64
+    ],
+    [
+      19,
+      52
+    ],
+    [
+      8,
+      52
+    ],
+    [
+      8,
+      40
+    ],
+    [
+      19,
+      40
+    ],
+    [
+      19,
+      28
+    ],
+    [
+      29,
+      28
+    ],
+    [
+      29,
+      16
+    ],
+    [
+      19,
+      16
+    ],
+    [
+      19,
+      4
+    ]
+  ],
+  "steps_to_leader": 102,
+  "steps_back_before_door": 101,
+  "save_continue_at": [
+    19,
+    28
+  ],
+  "returned_to": [
+    11,
+    55
+  ],
+  "students": [
+    {
+      "trainer": 1777,
+      "trigger": [
+        14,
+        52
+      ],
+      "player_before": [
+        15,
+        52
+      ],
+      "trainer_before": [
+        14,
+        49
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1778,
+      "trigger": [
+        8,
+        45
+      ],
+      "player_before": [
+        8,
+        46
+      ],
+      "trainer_before": [
+        5,
+        45
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1779,
+      "trigger": [
+        24,
+        28
+      ],
+      "player_before": [
+        23,
+        28
+      ],
+      "trainer_before": [
+        24,
+        31
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1780,
+      "trigger": [
+        29,
+        21
+      ],
+      "player_before": [
+        29,
+        22
+      ],
+      "trainer_before": [
+        32,
+        21
+      ],
+      "distance": 3
+    }
+  ],
+  "leader_trainer": 1762,
+  "badge_and_tm_received": true,
+  "edition": "Hard",
+  "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+  "battery": "hard-24-insignias.sav"
+}

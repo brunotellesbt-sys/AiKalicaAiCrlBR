@@ -1,0 +1,130 @@
+{
+  "leader": "WHITNEY",
+  "exterior": [
+    0,
+    5
+  ],
+  "interior": [
+    87,
+    1
+  ],
+  "exterior_door": [
+    47,
+    25
+  ],
+  "walked_route": [
+    [
+      21,
+      52
+    ],
+    [
+      21,
+      40
+    ],
+    [
+      7,
+      40
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      35,
+      12
+    ],
+    [
+      35,
+      39
+    ],
+    [
+      29,
+      39
+    ],
+    [
+      29,
+      33
+    ]
+  ],
+  "steps_to_leader": 121,
+  "steps_back_before_door": 120,
+  "save_continue_at": [
+    35,
+    12
+  ],
+  "returned_to": [
+    47,
+    26
+  ],
+  "students": [
+    {
+      "trainer": 1773,
+      "trigger": [
+        14,
+        40
+      ],
+      "player_before": [
+        15,
+        40
+      ],
+      "trainer_before": [
+        14,
+        37
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1774,
+      "trigger": [
+        7,
+        27
+      ],
+      "player_before": [
+        7,
+        28
+      ],
+      "trainer_before": [
+        4,
+        27
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1775,
+      "trigger": [
+        21,
+        12
+      ],
+      "player_before": [
+        20,
+        12
+      ],
+      "trainer_before": [
+        21,
+        15
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1776,
+      "trigger": [
+        35,
+        23
+      ],
+      "player_before": [
+        35,
+        22
+      ],
+      "trainer_before": [
+        38,
+        23
+      ],
+      "distance": 3
+    }
+  ],
+  "leader_trainer": 1761,
+  "badge_and_tm_received": true,
+  "edition": "Normal",
+  "rom_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+  "battery": "normal-24-insignias.sav"
+}

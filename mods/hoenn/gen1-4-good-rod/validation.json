@@ -1,0 +1,310 @@
+{
+  "editions": {
+    "Normal": {
+      "parent_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+      "rom_sha256": "2572f26b7eff5b474ad1b20782592d547671824438f67963fa41bede97a17819",
+      "patch": "Pokemon-Journey-Gen1-4-Normal-good-rod.bps",
+      "patch_sha256": "e99753a0460ce51fa701b07c8e7dd1b40f3f44dda0664c5c39ab1962ef7d69ae"
+    },
+    "Hard": {
+      "parent_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+      "rom_sha256": "14774df48e5ad9fe5ee481eebd8356d8c5de630b22f6ab877a1f5f37ec9a7c4f",
+      "patch": "Pokemon-Journey-Gen1-4-Hard-good-rod.bps",
+      "patch_sha256": "3179a878d1a7648bbce583ce7edcf95fbd53634ed48fa6f56c6de5b718ca7de1"
+    }
+  },
+  "placements": [
+    {
+      "home": 1,
+      "map": "2600",
+      "added": true,
+      "local_id": 2,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 74
+    },
+    {
+      "home": 2,
+      "map": "5000",
+      "local_id": 2,
+      "added": false
+    },
+    {
+      "home": 3,
+      "map": "5001",
+      "added": true,
+      "local_id": 5,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 72
+    },
+    {
+      "home": 4,
+      "map": "5002",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 73
+    },
+    {
+      "home": 5,
+      "map": "5003",
+      "added": true,
+      "local_id": 5,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 72
+    },
+    {
+      "home": 6,
+      "map": "5004",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 73
+    },
+    {
+      "home": 7,
+      "map": "5005",
+      "local_id": 2,
+      "added": false
+    },
+    {
+      "home": 8,
+      "map": "5006",
+      "local_id": 2,
+      "added": false
+    },
+    {
+      "home": 9,
+      "map": "5007",
+      "added": true,
+      "local_id": 5,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 72
+    },
+    {
+      "home": 10,
+      "map": "5008",
+      "local_id": 2,
+      "added": false
+    },
+    {
+      "home": 11,
+      "map": "5009",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 73
+    },
+    {
+      "home": 12,
+      "map": "500a",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 73
+    },
+    {
+      "home": 13,
+      "map": "500b",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 73
+    },
+    {
+      "home": 14,
+      "map": "500c",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 73
+    },
+    {
+      "home": 15,
+      "map": "500d",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 73
+    },
+    {
+      "home": 16,
+      "map": "500e",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        2,
+        4
+      ],
+      "reachable_floor": 73
+    },
+    {
+      "home": 17,
+      "source": "Norman",
+      "added": false
+    },
+    {
+      "home": 18,
+      "map": "5200",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        9,
+        4
+      ],
+      "reachable_floor": 56
+    },
+    {
+      "home": 19,
+      "map": "5201",
+      "local_id": 2,
+      "added": false
+    },
+    {
+      "home": 20,
+      "map": "5202",
+      "added": true,
+      "local_id": 5,
+      "position": [
+        9,
+        4
+      ],
+      "reachable_floor": 55
+    },
+    {
+      "home": 21,
+      "map": "5203",
+      "local_id": 2,
+      "added": false
+    },
+    {
+      "home": 22,
+      "map": "5204",
+      "local_id": 2,
+      "added": false
+    },
+    {
+      "home": 23,
+      "map": "5205",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        9,
+        4
+      ],
+      "reachable_floor": 56
+    },
+    {
+      "home": 24,
+      "map": "5206",
+      "added": true,
+      "local_id": 5,
+      "position": [
+        9,
+        4
+      ],
+      "reachable_floor": 55
+    },
+    {
+      "home": 25,
+      "map": "5207",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        9,
+        4
+      ],
+      "reachable_floor": 56
+    },
+    {
+      "home": 26,
+      "map": "5208",
+      "added": true,
+      "local_id": 5,
+      "position": [
+        9,
+        4
+      ],
+      "reachable_floor": 55
+    },
+    {
+      "home": 27,
+      "map": "5209",
+      "added": true,
+      "local_id": 5,
+      "position": [
+        9,
+        4
+      ],
+      "reachable_floor": 55
+    },
+    {
+      "home": 28,
+      "map": "520a",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        9,
+        4
+      ],
+      "reachable_floor": 56
+    },
+    {
+      "home": 29,
+      "map": "520b",
+      "local_id": 2,
+      "added": false
+    },
+    {
+      "home": 30,
+      "map": "520c",
+      "added": true,
+      "local_id": 4,
+      "position": [
+        9,
+        4
+      ],
+      "reachable_floor": 56
+    },
+    {
+      "home": 31,
+      "map": "520d",
+      "local_id": 2,
+      "added": false
+    }
+  ],
+  "payload_offset": "1fe3800",
+  "payload_size": 3072
+}

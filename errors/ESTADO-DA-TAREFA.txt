@@ -1,10 +1,37 @@
+11/12/2026 · IA 6 · Circuito dos portos Gen 1–4
+IDs acima da tabela de treinadores causavam uma asserção na entrada do duelo.
+A candidata usa IDs válidos com um banco alternativo só durante a batalha.
+One Island perdeu a passagem na primeira posição ensaiada. O rival foi para
+a ponta da passarela e, em Vermilion, liberou o lado norte do capitão.
+A costa do #169 já ocupava o bloco usado para a Good Rod do #172. A composição
+reloca a entrega e comprova SAVE/Continue em Pallet e o retorno de Wally.
+Provas e hashes em mods/hoenn/gen1-4-third-rival/. As travas ficam para o próximo lote.
+
+10/12/2026 · IA 1 · Atlas e portos nas duas Gen 1–4
+Pedido do autor — “Você agora é a IA 1 DE ACORDO COM O NOVO ARRANJO DO GITHUB. COMECE”. O Atlas do #161 excedia em 128 bytes duas tabelas e o mapa carregava uma paleta corrompida nas duas ROMs públicas. Reparo conferido no mGBA, em 1×, 2× e retorno, no mapa e na Pokédex de cada candidata. Integração da costa, regressões e preparo de Lavender em Aqui/integracao-ia1-pos-166/README.md.
+
+10/12/2026 · IA 5 · Câmaras e treino Gen 1–4
+Pedido do autor — “Continue”. Concluídos o cruzamento de 105 IDs, 35 percursos por edição, oito encontros antes/depois da trava regional e a loja de EVs com 13 itens. Deoxys ainda luta em Rusturf. Phione tem saída e fica invisível na sala antiga. Compra, cancelamento, limites 252/510 e reset integral passaram no mGBA, inclusive após Continue. Candidatas Normal 10f6d497 e Hard cc725094. A composição sobre o #169 repetiu o teste completo da loja, inclusive o trajeto desde o porto. Permanecem os serviços de IV efetivo original/zero, a reprodução, a captura nos locais alternativos, as novas câmaras e a integração da IA 1. Arquivos e reprodução em Aqui/ia5-camaras-e-treino/README.md e mods/hoenn/gen1-4-dewford-training/README.md.
+
 10/12/2026 · IA 6 · Aberturas e acesso inicial ao barco
 
 Pedido do autor — “Continue”. Concluídos quatro percursos, Pallet a Vermilion e Littleroot a Slateport na Normal e na Hard. As partidas registraram zero insígnias. Hoenn inclui o duelo da Rota 103, o retorno a Birch e a demonstração de Wally, com atributos preparados e encontros aleatórios suprimidos. A inspeção dos hashes públicos achou 22 de 31 casas iniciais sem o papel de pai na tabela da família. A entrega da Good Rod precisa cobrir essas aberturas e os dois doadores antigos. Os marcos 7, 11, 15 e 18 devem ser testados na implementação com as missões ativas. Evidência em Aqui/ia6-kanto/aberturas-e-portos/.
 
+10/12/2026 · IA 2 · Rotas públicas da Gen 1–4
+
+Pedido do autor — “Continue”. A matriz atribuída à IA 2 cobre 144 IDs em Normal e Hard. Em 111 mapas por edição, houve ida, volta, SAVE e Continue em um novo núcleo mGBA. Em seis deles repetimos a prova com a bateria da outra região, totalizando 234 saves. O ensaio posicionou o personagem perto de uma passagem de cada vez. Faltam 33 acessos dirigidos e a jornada com diferentes ordens de ginásio. Consultar a coluna proxima_verificacao e usar as baterias da edição correspondente em Aqui/provas-ia2-gen1-4/rodada-144/. Os SHA-256 das ROMs e dos ZIPs estão em manifesto.json.
+
 10/12/2026 · IA 6 · Validação inicial do #166
 
 Pedido do autor — “Você agora é a IA 6, de acordo com o novo rearranjo no github. COMECE”. Concluídos o teste a pé dos quatro pontos propostos em dois circuitos por edição e a extração dos dados dos 166 interiores nas ROMs públicas autenticadas. O ensaio posicionou o jogador uma vez no primeiro porto. Depois disso, 16 viagens e 16 visitas passaram pelos controles com zero insígnias. Em One Island e Vermilion, um ponto escolhido pela grade falhou no passo com direcional; o relatório registra as casas que passaram. Não foi detectada regressão nas ROMs. Próximo lote da IA 6: verificar o percurso natural da abertura aos terminais e então definir as travas, os reencontros e a entrega da Good Rod, incluindo os dois doadores atuais. Resultados, hashes, controles e capturas em Aqui/ia6-kanto/primeira-rodada/.
+
+10/12/2026 · IA 6 · Good Rod nas 31 aberturas Gen 1–4
+A candidata Normal e Hard cobre 30 casas e o início de Littleroot com Norman.
+A referência upstream usa outro ID para a flag do inicial. O binário público usa
+0x0B56, confirmado no código da campanha e verificado pelo gerador. O comando de
+checagem do PC é 0x4A. Os testes finais comprovaram bolsa, PC, falta de espaço,
+recuperação em save de 23 insígnias, SAVE/Continue e pesca com zero insígnias.
+A IA 1 integra os BPS aos outros lotes. Provas e hashes em mods/hoenn/gen1-4-good-rod/.
 
 5/12/2026 · Nova distribuição após o PR #162
 Pedido do autor — “Documente tudo que falta. E divida novamente entre 6 IA'S, em tempos iguais”. Plano e alerta de releitura em Aqui/PLANO-SEIS-IAS-GEN1-4.md. Índice documental de 3/24 para 19/24 entre os PRs #125 e #162. Cada IA tem 60 h nesta rodada. As ROMs do Pages correspondem ao #161 com Matt corrigido. As próximas frentes e suas dependências estão no plano e em Aqui/redistribuicao-mapas-gen1-4.tsv. A implementação e a publicação do próximo lote continuam a cargo das frentes designadas.

@@ -58,6 +58,10 @@ Manter as batalhas existentes de Kanto e Hoenn para qualquer região inicial. O 
 | Saída do porto de One Island | O rival transforma a travessia por Sevii em parte do próprio treino. |
 | Entrada terrestre de Lavender Port | Quarto ponto de duelo. As falas de encerramento acompanham a quarta vitória, onde quer que ela aconteça. O acesso fica em terra, independente da futura Moon-Dream Cave. |
 
+### Candidata dos duelos
+
+A IA 6 montou os quatro desafios na Normal e na Hard, com uma vitória por porto e quatro equipes em sequência para cada rival. A candidata usa o papel 1 do seletor atual, o rival de sexo oposto da outra região. Esse papel já aparece em parte dos encontros nativos e ganha aqui o seu próprio circuito. A passarela de One Island e o lado norte da saída do capitão de Vermilion têm espaço para o jogador circular. [Patches, posições e provas](../../mods/hoenn/gen1-4-third-rival/README.md)
+
 ### Travas de ginásio e integração
 
 - Ligar as quatro vitórias a travas de ginásio, aproveitando o sistema de missões da campanha. Como ponto de partida para a IA 6, avaliar **uma vitória antes da 7ª insígnia total, duas antes da 11ª, três antes da 15ª e quatro antes da 18ª**. Confirmar os marcos nas duas regiões iniciais, inclusive quando o jogador adia uma travessia. Antecipar as pistas e ajustar os totais antes de implementar se algum cais depender de uma insígnia que a própria trava impediria.

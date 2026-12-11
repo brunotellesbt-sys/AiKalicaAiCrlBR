@@ -1,0 +1,48 @@
+# IA 4 · Ginásios, estojo e passagens da Gen 1–4
+
+Testes no mGBA 0.10.5 sobre as duas ROMs de campanha de `dc4099f`. Cada resultado JSON identifica a edição e o SHA-256 da ROM. A planilha cruza os resultados com a atribuição oficial de 166 IDs. [Resultados por mapa](mapas/resumo.tsv) · [Distribuição oficial](../../redistribuicao-mapas-gen1-4.tsv)
+
+## Ginásios e estojo
+
+Morty, Whitney, Steven, Bugsy, Candice, Clair, Karen e Oak receberam uma visita completa por edição. Depois de atravessar a entrada, o personagem percorreu os corredores pelos controles. Os quatro treinadores de cada sala estavam ao alcance da tela no passo anterior e iniciaram batalhas individuais a três casas do personagem. O jogo registrou as quatro vitórias, a vitória sobre o líder e as flags de entrega da insígnia e da TM. O teste salvou no meio de cada ginásio, reiniciou o emulador, retomou no mesmo ponto e saiu pela porta de entrada. Os PNGs mostram o líder antes da batalha. [Plantas com os pontos de abordagem](ginasios/plantas.png) · [Normal](ginasios/Normal) · [Hard](ginasios/Hard)
+
+O cartão do treinador abriu pelo menu depois de um reinício com o save de 24 insígnias. As três páginas exibiram Hoenn 8/8, Kanto 8/8 e Extras 8/8. Os botões R e L voltaram da última página à primeira e da primeira à última. [Capturas da Normal](estojo/Normal) · [Capturas da Hard](estojo/Hard)
+
+## Passagens dos 166 mapas
+
+| Prova atribuída a cada ID | IDs por edição | O que aconteceu no emulador |
+| --- | ---: | --- |
+| Porta recíproca | 139 | O personagem atravessou e retornou à vizinhança da porta de origem. |
+| Circuito da Lost Cave | 12 adicionais | A caminhada visitou a entrada e as 14 salas, atravessou as salas de itens e terminou em Resort Gorgeous após a batalha de Selphy. |
+| Circuito da Dotted Hole | 4 adicionais | A caminhada desceu os quatro subsolos, chegou à sala da safira e voltou ao primeiro andar. |
+| Condição preparada | 7 | A comparação usou duas cópias do save. A porta pôde ser percorrida na ida e na volta depois de preparar o estado de abertura. |
+| Passagem específica | 4 | Rustboro com o save de Littleroot, entrada do Galactic Hall pelo diálogo do guarda, retorno do Scorched Slab e passagem interna entre os dois mapas da Terra Cave. |
+
+Cada ID aparece uma vez na contagem. Nos registros brutos, `pendente_de_percurso` e `sem_par_reciproco` descrevem o teste genérico daquela porta. Os registros dos circuitos, das condições e das quatro passagens complementam o resultado. As ligações internas da Terra Cave e das três salas antigas marcadas `UNUSED_RUBY_SAPPHIRE` documentam a navegação local. A chegada a esses conjuntos partindo de uma cidade continua fora dessa prova.
+
+Os sete testes condicionais preparam diretamente o estado persistido das três ruínas dos Regis, das duas salas da Sealed Chamber, do Rocket Warehouse e de New Mauville. Obter esses estados jogando as missões é uma verificação separada. As cópias dos saves dos ginásios reabrem os combates e usam texto rápido e atributos elevados na equipe do jogador. O teste dos circuitos desativa encontros aleatórios e resolve as batalhas obrigatórias. [Portas na Normal](mapas/Normal.json) · [Portas na Hard](mapas/Hard.json)
+
+## Reprodução
+
+Use Python 3, Pillow, uma instalação de desenvolvimento do mGBA 0.10.5 e as ROMs com os hashes de `estojo/validar.py`. Da raiz do repositório, compile a ponte e indique os dois arquivos locais de ROM. Todos os saves de partida usados estão em `Aqui/provas-ia2-gen1-4`.
+
+```bash
+cc -O2 -fPIC -shared tools/rom_hacks/mgba_bridge.c -o /tmp/ia4-mgba.so -lmgba
+base=Aqui/provas-gen1-4/ia4
+for ed in Normal Hard; do
+    rom="/caminho/para/Pokemon-Journey-Gen1-4-$ed.gba"
+    python "$base/estojo/validar.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/estojo/$ed"
+    python "$base/ginasios/percorrer.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/ginasios/$ed"
+    python "$base/mapas/portas.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/mapas/$ed.json"
+    for circuito in lost dotted; do
+        python "$base/mapas/circuitos.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/mapas/$circuito-$ed.json" --circuit "$circuito"
+    done
+    for caso in condicoes passagens; do
+        python "$base/mapas/$caso.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/mapas/$caso-$ed.json"
+    done
+done
+python "$base/mapas/resumir.py"
+python "$base/ginasios/planta.py" /caminho/para/Pokemon-Journey-Gen1-4-Normal.gba "$base/ginasios/Normal" "$base/ginasios/plantas.png"
+```
+
+A redistribuição das câmaras de Shaymin, Darkrai, Cresselia, Heatran e Jirachi continua em conjunto com as IAs 3 e 5. A montagem e os testes de acesso, captura, saída e compatibilidade dos saves dessa mudança seguem o esboço compartilhado. [Requisitos das câmaras](../../ESBOCO-CAPTURAS-GEN1-4.md)

@@ -1,0 +1,30 @@
+{
+  "pr": 169,
+  "commit": "0510ad587884683e4465a04256b8e81811f432ef",
+  "edicoes": {
+    "Normal": {
+      "parent_sha256": "cb5e43dc0370621bed749b60bc256db178b71631e098b070c42be1d8ed39d7e5",
+      "rom_sha256": "e4732652a605c07d565e69bd92d899f2c2949d123ab7326e01cd761376fa67e8",
+      "bytes_alterados_pela_loja": 127,
+      "bytes_em_conflito": 0,
+      "teste": "test_counter.py",
+      "relatorio_correspondente": "loja-Normal.json",
+      "campos_distintos": [
+        "rom_sha256"
+      ],
+      "sha256_do_relatorio_reproduzido": "ee702b0715e5eb213c33ffe260fb93a884533dd51157c1fdf4fb8f0780477cca"
+    },
+    "Hard": {
+      "parent_sha256": "f2738c41be17624735c3417280dc5e119471e169bb2b67e101f716364a2dc526",
+      "rom_sha256": "1efd12dd7a4bfb49b9215fc82cd9fddaac2915a292396a5fdcdf7a0966486fd3",
+      "bytes_alterados_pela_loja": 127,
+      "bytes_em_conflito": 0,
+      "teste": "test_counter.py",
+      "relatorio_correspondente": "loja-Hard.json",
+      "campos_distintos": [
+        "rom_sha256"
+      ],
+      "sha256_do_relatorio_reproduzido": "f6968e2d6d81105a93c258e9eebe246d2455b85e2dda360a74bdfdb986d0a581"
+    }
+  }
+}

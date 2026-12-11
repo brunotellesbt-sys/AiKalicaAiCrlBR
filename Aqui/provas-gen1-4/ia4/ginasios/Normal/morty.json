@@ -1,0 +1,130 @@
+{
+  "leader": "MORTY",
+  "exterior": [
+    37,
+    4
+  ],
+  "interior": [
+    87,
+    0
+  ],
+  "exterior_door": [
+    27,
+    13
+  ],
+  "walked_route": [
+    [
+      20,
+      52
+    ],
+    [
+      20,
+      39
+    ],
+    [
+      8,
+      39
+    ],
+    [
+      8,
+      23
+    ],
+    [
+      25,
+      23
+    ],
+    [
+      25,
+      9
+    ],
+    [
+      20,
+      9
+    ],
+    [
+      20,
+      4
+    ]
+  ],
+  "steps_to_leader": 82,
+  "steps_back_before_door": 81,
+  "save_continue_at": [
+    25,
+    23
+  ],
+  "returned_to": [
+    27,
+    14
+  ],
+  "students": [
+    {
+      "trainer": 1769,
+      "trigger": [
+        14,
+        39
+      ],
+      "player_before": [
+        15,
+        39
+      ],
+      "trainer_before": [
+        14,
+        36
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1770,
+      "trigger": [
+        8,
+        30
+      ],
+      "player_before": [
+        8,
+        31
+      ],
+      "trainer_before": [
+        5,
+        30
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1771,
+      "trigger": [
+        17,
+        23
+      ],
+      "player_before": [
+        16,
+        23
+      ],
+      "trainer_before": [
+        17,
+        26
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1772,
+      "trigger": [
+        25,
+        14
+      ],
+      "player_before": [
+        25,
+        15
+      ],
+      "trainer_before": [
+        28,
+        14
+      ],
+      "distance": 3
+    }
+  ],
+  "leader_trainer": 1760,
+  "badge_and_tm_received": true,
+  "edition": "Normal",
+  "rom_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+  "battery": "normal-24-insignias.sav"
+}

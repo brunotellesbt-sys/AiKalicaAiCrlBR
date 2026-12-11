@@ -1,10 +1,30 @@
+## 11/12/2026 · IA 6 · Quatro duelos do terceiro rival
+
+A candidata Normal e Hard registra uma vitória por porto em Vermilion, Slateport, One Island e Lavender. A IA 6 completou as duas ordens de portos por edição com zero insígnias e retomou os saves após a segunda vitória. A derrota permitiu uma nova tentativa. A composição move a Good Rod para uma área livre na base do #169 e preserva a entrega em Pallet e com Norman. O balanceamento, as travas dos ginásios e os reencontros pós-19 seguem pendentes. [Posições, patches e controles](../mods/hoenn/gen1-4-third-rival/README.md)
+
+## 10/12/2026 · IA 6 entrega candidata da Good Rod Gen 1–4
+
+O pai entrega uma única Good Rod nas 31 aberturas. O mGBA conferiu as 30 casas com partidas posicionadas, a cena de Wally e Norman nas duas partidas de Littleroot, a recuperação de saves de 23 insígnias e a pesca de margem com zero insígnias. SAVE e Continue em Pallet preservaram a vara. A entrega espera o inicial, reconhece as flags dos dois pescadores e aceita uma nova tentativa após liberar espaço na bolsa. A IA 1 ainda precisa integrar as candidatas. Os duelos entre regiões e as travas de ginásio seguem pendentes na IA 6. [Patches, procedimento e provas](../mods/hoenn/gen1-4-good-rod/README.md)
+
+## 10/12/2026 · IA 1 · Costa do #160 na campanha pública
+
+A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](../Aqui/integracao-ia1-pos-166/README.md)
+
 ## 10/12/2026 · IA 6 comprova o primeiro embarque nas duas aberturas
 
 Pedido do autor — “Continue”. Na Gen 1–4 Normal e Hard dos hashes públicos, a IA 6 caminhou de Pallet até o cais e desembarcou em Vermilion. De Littleroot, venceu o rival da Rota 103, voltou a Birch, acompanhou Wally e chegou por terra ao cais de Petalburg, com embarque para Slateport. Os quatro percursos terminaram com zero insígnias e usaram FAST e fast-forward. As baterias de Hoenn tinham atributos preparados, e o emulador suprimiu encontros aleatórios. A tabela das casas iniciais identificou nove com o papel de pai, de 31. Os outros 22 casos precisam de um ponto de encontro com o pai para a Good Rod. As travas nos marcos propostos, os novos duelos, as demais aberturas e a implementação da vara permanecem em aberto. [Capturas, controles, saves de partida e tabela familiar](../Aqui/ia6-kanto/aberturas-e-portos/README.md)
 
+## 10/12/2026 · IA 5 · Encontros e balcão de EVs em Dewford
+
+Pedido atual do autor — “Continue”. A IA 5 cruzou as 105 câmaras com os dados das duas ROMs do #161 e percorreu as 35 da geração em cada edição. Os oito encontros prioritários bloquearam com 7 insígnias de Hoenn e 8 de Kanto e iniciaram o combate com 8 de cada região, inclusive Deoxys em Rusturf. Na candidata Normal `10f6d497` e Hard `cc725094`, a loja de Dewford vende 13 itens, com compra, uso, limites e Continue testados. O balcão também passou sobre a costa do #169 em `e4732652` e `1efd12dd`. Faltam as duas operações de IV efetivo, a herança, os locais alternativos e a integração com os novos mapas. [Matriz, provas e próximos testes](../Aqui/ia5-camaras-e-treino/README.md) · [Patches e hashes](../mods/hoenn/gen1-4-dewford-training/README.md)
+
 ## 10/12/2026 · IA 6 assume o cronograma do #166
 
 O autor pediu “Você agora é a IA 6, de acordo com o novo rearranjo no github. COMECE”. A IA 6 autenticou as duas ROMs Gen 1–4 públicas e comprovou quatro circuitos de balsa com zero insígnias, saindo de Vermilion e Slateport. As 16 viagens e visitas aos pontos externos incluem o estaleiro da Rota 12 no acesso a Lavender. O registro dos 166 interiores confirma grupo, número, dimensões, grade e contagem de warps iguais nas duas edições. Ainda faltam o caminho até o primeiro terminal em cada abertura, a implementação dos duelos e das travas, os reencontros e a Good Rod. Os pescadores da Rota 118 e de Fuchsia têm flags próprias e precisam reconhecer a futura entrega inicial. [Provas, hashes e limites do lote](../Aqui/ia6-kanto/primeira-rodada/README.md)
+
+## 10/12/2026 · IA 2 entrega a matriz de 144 mapas e 234 saves
+
+Pedido do autor — “Continue”. A IA 2 assumiu as rotas e a campanha Hard no cronograma do #166. As duas ROMs do Pages confirmaram uma passagem de ida e volta com SAVE e Continue nos mesmos 111 IDs. Seis deles passaram de novo em cada edição com a primeira insígnia da outra região. O ensaio começa perto de cada passagem. Faltam 33 acessos dirigidos e a comparação contínua entre ordens de ginásio. A próxima sessão pode abrir os saves, consultar os 33 próximos percursos na matriz e reaproveitar os acessos aos portos comprovados pela IA 6 nos PRs #167 e #168. [Matriz, método, hashes e baterias](../Aqui/provas-ia2-gen1-4/rodada-144/README.md)
 
 ## 5/12/2026 · Redistribuição das seis IAs após o PR #162
 
