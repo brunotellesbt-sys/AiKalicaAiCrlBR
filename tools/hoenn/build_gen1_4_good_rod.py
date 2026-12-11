@@ -17,11 +17,16 @@ from remove_hm_walls import bps
 
 BASE = 0x08000000
 PAYLOAD = 0x1FE3800
+COAST_PAYLOAD = 0x4EA000
 MAP_GROUPS = 0x1516C90
 FAMILY_HOMES = 0x8A9E7C
 PUBLIC = {
     'Normal': 'bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da',
     'Hard': 'b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5',
+}
+COAST = {
+    'Normal': 'cb5e43dc0370621bed749b60bc256db178b71631e098b070c42be1d8ed39d7e5',
+    'Hard': 'f2738c41be17624735c3417280dc5e119471e169bb2b67e101f716364a2dc526',
 }
 GOOD_ROD = 0x02C6
 STARTER_RECEIVED = 0x0B56
@@ -58,13 +63,14 @@ def u32(data, offset):
 class EventScripts:
     """Emit native field script commands and resolve their ROM pointers."""
 
-    def __init__(self):
+    def __init__(self, start=PAYLOAD):
+        self.start = start
         self.data = bytearray()
         self.labels = {}
         self.references = []
 
     def label(self, name):
-        self.labels[name] = PAYLOAD + len(self.data)
+        self.labels[name] = self.start + len(self.data)
 
     def raw(self, data):
         self.data.extend(bytes.fromhex(data) if isinstance(data, str) else data)
@@ -87,7 +93,7 @@ class EventScripts:
 
     def text(self, name, value):
         self.label(name)
-        alphabet = {' ': 0, '!': 0xAB, '.': 0xAD, ',': 0xB8, '\n': 0xFE}
+        alphabet = {' ': 0, '!': 0xAB, '?': 0xAC, '.': 0xAD, ',': 0xB8, '\n': 0xFE}
         alphabet.update({chr(65 + i): 0xBB + i for i in range(26)})
         alphabet.update({chr(97 + i): 0xD5 + i for i in range(26)})
         self.raw(bytes(alphabet[c] for c in value) + b'\xff')
@@ -98,8 +104,8 @@ class EventScripts:
         return self.data
 
 
-def make_scripts():
-    s = EventScripts()
+def make_scripts(start):
+    s = EventScripts(start)
     s.label('owns_rod')
     # Read both original donor flags, plus the Bag and PC from older saves.
     for flag in (ROUTE118_GIFT, FUCHSIA_GIFT):
@@ -246,9 +252,9 @@ def add_visitor(source, target, script, map_id, home_index):
     struct.pack_into('<BH', entry, 0, local_id, graphics)
     struct.pack_into('<hhBB', entry, 4, *tile, 3, 8)  # elevation 3, idle facing down
     entry[16:20] = address(script.labels['pallet_visitor' if home_index == 1 else 'home_visitor'])
-    new_objects = PAYLOAD + len(script.data)
+    new_objects = script.start + len(script.data)
     script.raw(existing + entry)
-    new_events = PAYLOAD + len(script.data)
+    new_events = script.start + len(script.data)
     event_record = bytearray(source[events:events + 20])
     event_record[0] = count + 1
     event_record[4:8] = address(new_objects)
@@ -258,12 +264,29 @@ def add_visitor(source, target, script, map_id, home_index):
                 position=tile, reachable_floor=len(after))
 
 
+def coast_candidate(public, edition):
+    patch = ROOT / 'mods' / 'hoenn' / 'atlas-reef-seams' / f'{edition}-atlas-campaign.bps'
+    coast = apply(patch.read_bytes(), public)
+    if sha(coast) != COAST[edition]:
+        raise ValueError(f'Unexpected PR #169 candidate for {edition}')
+    return coast
+
+
 def transform(source):
-    if sha(source) not in PUBLIC.values():
-        raise ValueError('Expected the Gen 1–4 Normal or Hard public campaign SHA-256')
+    digest = sha(source)
+    if digest in PUBLIC.values():
+        start, fill = PAYLOAD, 0xFF
+    elif digest in COAST.values():
+        # The coast patch uses the old payload. Both verified binaries select
+        # the Normal trainer bank, leaving this part of the Easy bank empty.
+        if source[0x112148:0x11214C].hex() != '01207047':
+            raise ValueError('Unexpected active trainer bank')
+        start, fill = COAST_PAYLOAD, 0x00
+    else:
+        raise ValueError('Expected an authenticated Gen 1–4 campaign ROM')
     if u32(source, 0x174380) != STARTER_RECEIVED:
         raise ValueError('Unexpected native starter flag')
-    script = make_scripts()
+    script = make_scripts(start)
     target = bytearray(source)
 
     def redirect(at, expected, label):
@@ -294,9 +317,9 @@ def transform(source):
         else:
             placements.append(add_visitor(source, target, script, living, index))
     payload = script.resolve()
-    if source[PAYLOAD:PAYLOAD + len(payload)] != b'\xff' * len(payload):
+    if source[start:start + len(payload)] != bytes([fill]) * len(payload):
         raise ValueError('Good Rod payload would overwrite existing ROM data')
-    target[PAYLOAD:PAYLOAD + len(payload)] = payload
+    target[start:start + len(payload)] = payload
     return bytes(target), placements, len(payload)
 
 
@@ -304,6 +327,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base', required=True, type=Path, help='Directory with both public Gen 1–4 ROMs')
     parser.add_argument('--out', required=True, type=Path, help='Directory for BPS patches and manifest')
+    parser.add_argument('--coast', action='store_true', help='Build against the coast/Atlas candidate from PR #169')
     parser.add_argument('--candidate-roms', type=Path, help='Optional local directory for emulator candidates')
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
@@ -315,6 +339,9 @@ def main():
         source = (args.base / (name + '.gba')).read_bytes()
         if sha(source) != digest:
             raise ValueError(f'Unexpected base for {edition}')
+        if args.coast:
+            source = coast_candidate(source, edition)
+            digest = COAST[edition]
         result, placements, payload_size = transform(source)
         patch = bps(source, result)
         if apply(patch, source) != result:
@@ -325,7 +352,7 @@ def main():
             (args.candidate_roms / (name + '.gba')).write_bytes(result)
         editions[edition] = dict(parent_sha256=digest, rom_sha256=sha(result), patch=filename,
                                  patch_sha256=sha(patch))
-    manifest = dict(editions=editions, placements=placements, payload_offset=f'{PAYLOAD:x}',
+    manifest = dict(editions=editions, placements=placements, payload_offset=f'{COAST_PAYLOAD if args.coast else PAYLOAD:x}',
                     payload_size=payload_size)
     (args.out / 'validation.json').write_text(json.dumps(manifest, indent=2) + '\n')
 
