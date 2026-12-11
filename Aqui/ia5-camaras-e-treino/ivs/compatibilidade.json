@@ -1,0 +1,124 @@
+{
+  "175": {
+    "commit": "787918c693fed71aab7c66573b895804722d725b",
+    "edicoes": {
+      "Normal": {
+        "entrada_sha256": "99699f43a4585425bef20353403fa84be3f76ed6382a00d47f4fb0f139aacf70",
+        "saida_sha256": "2e0d6155db060b3d0a4cb07806def17b183a30c286320e1a01bc8656cc1f8f28",
+        "montagem_conferida": true,
+        "cobertura": "balcão de IVs, retorno do porto, loja de EVs, criação de Phione e Continue no mGBA",
+        "iv_nascimento_manaphy": 19,
+        "iv_efetivo_apos_continue": 0,
+        "ovo_apos_continue": {
+          "species": 489,
+          "egg": true,
+          "attack_iv": 19,
+          "zero_mask": 0
+        },
+        "atributos_testados": 6
+      },
+      "Hard": {
+        "entrada_sha256": "87bbaf9eed7fd480b80403c430bc883ec60ce324507e8f6edc0554c72d9ddc3c",
+        "saida_sha256": "388de4fcc7a51b4b85824668dba36b73e20104b42acb23ce724b189678707167",
+        "montagem_conferida": true,
+        "cobertura": "balcão de IVs, retorno do porto, loja de EVs, criação de Phione e Continue no mGBA",
+        "iv_nascimento_manaphy": 7,
+        "iv_efetivo_apos_continue": 0,
+        "ovo_apos_continue": {
+          "species": 489,
+          "egg": true,
+          "attack_iv": 7,
+          "zero_mask": 0
+        },
+        "atributos_testados": 6
+      }
+    }
+  },
+  "176": {
+    "commit": "52cdda62680f1d223391d1f7f819576413ae4ca8",
+    "edicoes": {
+      "Normal": {
+        "entrada_sha256": "3d9ef0185c803eef2fbb67e45f83f28d39300d35e72ac470637404567fd4f253",
+        "saida_sha256": "779569495fa2184d3f4f624f77ddce599eba02c595300f25ebb0d55318ace134",
+        "montagem_conferida": true,
+        "cobertura": "montagem e comparação de bytes"
+      },
+      "Hard": {
+        "entrada_sha256": "668dbd20e4debd2cc8608e57dd4453a775224af999f15b4d6fe1c1001596aabd",
+        "saida_sha256": "314d436064c77e1412a9422c24710bb26d23e12519910ed4497cd195ccb255b7",
+        "montagem_conferida": true,
+        "cobertura": "montagem e comparação de bytes"
+      }
+    }
+  },
+  "177": {
+    "commit": "683617ab7220a98b2db646fd36f6feb64e529abe",
+    "edicoes": {
+      "Normal": {
+        "entrada_sha256": "66fe3b4bac38b593330a1c73d90304be7f429971227513906e113372aacb7ea4",
+        "saida_sha256": "08dcd9c4c11a69e029ba9e933e2770b68d934f1873f06e33b5643fcaa3de9425",
+        "montagem_conferida": true,
+        "cobertura": "balcão de IVs, retorno do porto, loja de EVs, criação de Phione e Continue no mGBA",
+        "iv_nascimento_manaphy": 19,
+        "iv_efetivo_apos_continue": 0,
+        "ovo_apos_continue": {
+          "species": 489,
+          "egg": true,
+          "attack_iv": 19,
+          "zero_mask": 0
+        },
+        "atributos_testados": 6
+      },
+      "Hard": {
+        "entrada_sha256": "8aa70e96bb7c4e1889ca3f53a499f56bde654d79469dacb695a2366ef1c782c5",
+        "saida_sha256": "dc2065d8dbafd8018a2ca6324610aca4e36c9d910ebab392d8c03fca64f4b935",
+        "montagem_conferida": true,
+        "cobertura": "balcão de IVs, retorno do porto, loja de EVs, criação de Phione e Continue no mGBA",
+        "iv_nascimento_manaphy": 7,
+        "iv_efetivo_apos_continue": 0,
+        "ovo_apos_continue": {
+          "species": 489,
+          "egg": true,
+          "attack_iv": 7,
+          "zero_mask": 0
+        },
+        "atributos_testados": 6
+      }
+    }
+  },
+  "178": {
+    "commit": "181a65c4431e567a4bbb2abfba1496d7775ff303",
+    "edicoes": {
+      "Normal": {
+        "entrada_sha256": "fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084",
+        "saida_sha256": "147ab125af964e1ef1143976ec5be660047106d97bbb16c9c403c989a7e9853a",
+        "montagem_conferida": true,
+        "cobertura": "balcão de IVs, retorno do porto, loja de EVs, criação de Phione e Continue no mGBA",
+        "iv_nascimento_manaphy": 19,
+        "iv_efetivo_apos_continue": 0,
+        "ovo_apos_continue": {
+          "species": 489,
+          "egg": true,
+          "attack_iv": 19,
+          "zero_mask": 0
+        },
+        "atributos_testados": 6
+      },
+      "Hard": {
+        "entrada_sha256": "9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7",
+        "saida_sha256": "8422fcb3d626900a416d2da8ff96db76756feb2c5ec86b266b6ed3b415b3763d",
+        "montagem_conferida": true,
+        "cobertura": "balcão de IVs, retorno do porto, loja de EVs, criação de Phione e Continue no mGBA",
+        "iv_nascimento_manaphy": 7,
+        "iv_efetivo_apos_continue": 0,
+        "ovo_apos_continue": {
+          "species": 489,
+          "egg": true,
+          "attack_iv": 7,
+          "zero_mask": 0
+        },
+        "atributos_testados": 6
+      }
+    }
+  }
+}

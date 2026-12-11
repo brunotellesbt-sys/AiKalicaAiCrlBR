@@ -25,6 +25,14 @@ def build(parent):
     parent_digest = hashlib.sha256(parent).hexdigest()
     if parent_digest not in targets:
         raise ValueError("Use a campanha Gen 1–4 do #161 ou a candidata de costa do #169")
+    rom = install_counter(parent)
+    if hashlib.sha256(rom).hexdigest() != targets[parent_digest]:
+        raise ValueError("O balcão gerou um hash diferente do perfil validado")
+    return rom
+
+
+def install_counter(parent):
+    """Install the same guarded counter on a campaign authenticated by the caller."""
     # Load the same English text encoder as the installed Porygon chapter.
     spec = importlib.util.spec_from_file_location("chapter", HERE.parent / "porygon-prayer/build.py")
     chapter = importlib.util.module_from_spec(spec)
@@ -51,8 +59,6 @@ def build(parent):
     rom = bytearray(parent)
     rom[TRAINER : TRAINER + len(hook)] = hook
     rom[COUNTER : COUNTER + len(code)] = code
-    if hashlib.sha256(rom).hexdigest() != targets[parent_digest]:
-        raise ValueError("O balcão gerou um hash diferente do perfil validado")
     return bytes(rom)
 
 

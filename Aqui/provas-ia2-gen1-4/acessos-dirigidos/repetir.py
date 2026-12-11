@@ -18,6 +18,9 @@ from campo import field_ready, place_outside
 
 
 def expected_rom(edition, version):
+    if version == "ivs-dewford":
+        ivs = ROOT / "mods/hoenn/gen1-4-dewford-ivs/validation.json"
+        return json.loads(ivs.read_bytes())["editions"][edition]["candidate_sha256"]
     coast = json.loads((ROOT / "mods/hoenn/atlas-reef-seams/validation.json").read_bytes())["campaign"][
         edition
     ]
@@ -128,7 +131,7 @@ def main():
     cases = json.loads((HERE / "percursos.json").read_bytes())
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("edicao", choices=["Normal", "Hard"])
-    parser.add_argument("versao", choices=["publica", "candidata", "corrigida", "loja", "rivais"])
+    parser.add_argument("versao", choices=["publica", "candidata", "corrigida", "loja", "rivais", "ivs-dewford"])
     for arg in ("rom", "biblioteca", "saida"):
         parser.add_argument(arg, type=lambda v: Path(v).resolve())
     parser.add_argument("--map", choices=[r.get("controle", r["map_id"]) for r in cases])
