@@ -1,0 +1,441 @@
+{
+  "edition": "Hard",
+  "rom_sha256": "a3b065656bab35dce93452c5fffb2e64c676f945e4d1c842772c10ed5e451925",
+  "save_sha256": "0357257ae079fb1248a42e332f34be2d55a0732e330afa6daededb3f581fecef",
+  "initial": {
+    "pid": 3770277234,
+    "ev": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "iv": [
+      21,
+      7,
+      22,
+      31,
+      31,
+      31
+    ],
+    "effective": [
+      21,
+      7,
+      22,
+      31,
+      31,
+      31
+    ],
+    "stats": [
+      228,
+      145,
+      170,
+      162,
+      162,
+      145
+    ]
+  },
+  "purchases": [
+    {
+      "item": 133,
+      "saldo": [
+        950000,
+        850000
+      ],
+      "quantidade": [
+        0,
+        1
+      ]
+    },
+    {
+      "item": 133,
+      "saldo": [
+        850000,
+        750000
+      ],
+      "quantidade": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": 133,
+      "saldo": [
+        750000,
+        650000
+      ],
+      "quantidade": [
+        2,
+        3
+      ]
+    },
+    {
+      "item": 133,
+      "saldo": [
+        650000,
+        550000
+      ],
+      "quantidade": [
+        3,
+        4
+      ]
+    },
+    {
+      "item": 134,
+      "saldo": [
+        550000,
+        50000
+      ],
+      "quantidade": [
+        0,
+        1
+      ]
+    }
+  ],
+  "adjustments": [
+    {
+      "operation": "zero",
+      "stat": 1,
+      "confirmed": false,
+      "effective_before": [
+        21,
+        7,
+        22,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        21,
+        7,
+        22,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        4,
+        4
+      ]
+    },
+    {
+      "operation": "zero",
+      "stat": 1,
+      "confirmed": true,
+      "effective_before": [
+        21,
+        7,
+        22,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        21,
+        0,
+        22,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        4,
+        3
+      ]
+    },
+    {
+      "operation": "restore",
+      "stat": 1,
+      "confirmed": false,
+      "effective_before": [
+        21,
+        0,
+        22,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        21,
+        0,
+        22,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        3,
+        3
+      ]
+    },
+    {
+      "operation": "restore",
+      "stat": 1,
+      "confirmed": true,
+      "effective_before": [
+        21,
+        0,
+        22,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        21,
+        7,
+        22,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        3,
+        3
+      ]
+    },
+    {
+      "operation": "maximum",
+      "stat": 6,
+      "confirmed": true,
+      "effective_before": [
+        21,
+        7,
+        22,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        1,
+        0
+      ]
+    },
+    {
+      "operation": "restore",
+      "stat": 1,
+      "confirmed": true,
+      "effective_before": [
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        31,
+        7,
+        31,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        3,
+        3
+      ]
+    },
+    {
+      "operation": "zero",
+      "stat": 1,
+      "confirmed": true,
+      "effective_before": [
+        31,
+        7,
+        31,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        31,
+        0,
+        31,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        3,
+        2
+      ]
+    },
+    {
+      "operation": "maximum",
+      "stat": 1,
+      "confirmed": true,
+      "effective_before": [
+        31,
+        0,
+        31,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        2,
+        1
+      ]
+    },
+    {
+      "operation": "restore",
+      "stat": 1,
+      "confirmed": true,
+      "effective_before": [
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        31,
+        7,
+        31,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        1,
+        1
+      ]
+    },
+    {
+      "operation": "zero",
+      "stat": 1,
+      "confirmed": true,
+      "effective_before": [
+        31,
+        7,
+        31,
+        31,
+        31,
+        31
+      ],
+      "effective_after": [
+        31,
+        0,
+        31,
+        31,
+        31,
+        31
+      ],
+      "caps": [
+        1,
+        0
+      ]
+    }
+  ],
+  "egg_save_sha256": "f3f89cee130a7f926a9a75da14155eab439a22f00a93acbac87f9ccc475d55c1",
+  "zero_after_continue": {
+    "pid": 3770277234,
+    "ev": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "iv": [
+      21,
+      7,
+      22,
+      31,
+      31,
+      31
+    ],
+    "effective": [
+      21,
+      0,
+      22,
+      31,
+      31,
+      31
+    ],
+    "stats": [
+      228,
+      141,
+      170,
+      162,
+      162,
+      145
+    ]
+  },
+  "offspring_after_continue": {
+    "species": 489,
+    "egg": true,
+    "attack_iv": 7,
+    "zero_mask": 0
+  },
+  "per_stat": [
+    {
+      "stat": 0,
+      "iv_zero": 0,
+      "stat_zero": 214,
+      "restored_iv": 21
+    },
+    {
+      "stat": 1,
+      "iv_zero": 0,
+      "stat_zero": 141,
+      "restored_iv": 7
+    },
+    {
+      "stat": 2,
+      "iv_zero": 0,
+      "stat_zero": 155,
+      "restored_iv": 22
+    },
+    {
+      "stat": 3,
+      "iv_zero": 0,
+      "stat_zero": 141,
+      "restored_iv": 31
+    },
+    {
+      "stat": 4,
+      "iv_zero": 0,
+      "stat_zero": 141,
+      "restored_iv": 31
+    },
+    {
+      "stat": 5,
+      "iv_zero": 0,
+      "stat_zero": 126,
+      "restored_iv": 31
+    }
+  ],
+  "attack_and_speed_after_continue": [
+    21,
+    0,
+    22,
+    0,
+    31,
+    31
+  ],
+  "rejected_egg": true,
+  "rejected_level_30": true,
+  "rejected_missing_cap": true,
+  "ev_shop_and_harbor_match_pr170": true
+}

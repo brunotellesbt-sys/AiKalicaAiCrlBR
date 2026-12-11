@@ -1,0 +1,38 @@
+{
+  "source": "#174",
+  "compiler": "GNU Arm Embedded GCC 14.2.1",
+  "editions": {
+    "Normal": {
+      "parent_sha256": "a8f660574fa05a145c65157a80740099c9bb0cbd2df53ab30997587c0afc6426",
+      "candidate_sha256": "f862033bf613a396847a3966a97701ee7a427d5580b4488cbc64eca86cbf166e",
+      "patch_sha256": "c7860374510376ebe02aaa7cbbae03205135af0eced1259ce069bbc333dc1435",
+      "alternate_inputs": {
+        "EV170": {
+          "parent_sha256": "10f6d497c7d4f49081731b2683641bbeb292ff36ac95c550ebb74a8985ecd04e",
+          "candidate_sha256": "ab978b6996abc1a310418ca045f764d76401699478564d376bf37f50659941ee"
+        },
+        "EV170_coast169": {
+          "parent_sha256": "e4732652a605c07d565e69bd92d899f2c2949d123ab7326e01cd761376fa67e8",
+          "candidate_sha256": "b77208da49873cc564c7e2e5e81ea59b301eb6152576b8862c07ebe65cb743c2"
+        }
+      },
+      "preserved_changed_bytes_from_174": 5212
+    },
+    "Hard": {
+      "parent_sha256": "c43c700583a8bb2bc447acf096de0350612546ac8455657a67f3c2eae8e2c98c",
+      "candidate_sha256": "a3b065656bab35dce93452c5fffb2e64c676f945e4d1c842772c10ed5e451925",
+      "patch_sha256": "a37952264bef393ad197f96396c0fa6ab750ef8311bf34e52d9dceb411909f20",
+      "alternate_inputs": {
+        "EV170": {
+          "parent_sha256": "cc725094e5a8cc23cebd8abe5bda099e0cbd570ff4041adef1ded38eaf6e83bd",
+          "candidate_sha256": "efdbadbd45b6f1bc7c988e0e80a2326a29b8e792e2e5137e950554a836ff8785"
+        },
+        "EV170_coast169": {
+          "parent_sha256": "1efd12dd7a4bfb49b9215fc82cd9fddaac2915a292396a5fdcdf7a0966486fd3",
+          "candidate_sha256": "cb57aa8a9f49fc710b12ecb50d7d8ed7adfd264ad7e4b4cc8a8fa4a0bc8f8f5f"
+        }
+      },
+      "preserved_changed_bytes_from_174": 5212
+    }
+  }
+}
