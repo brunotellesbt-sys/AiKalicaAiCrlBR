@@ -2,6 +2,10 @@
 
 Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
 
+## 11/12/2026 · IA 2 conclui a classificação dos 144 mapas
+
+Os cinco concursos de Lilycove, o Battle Palace, a arena do PWT, Wallace e a cerimônia de Hoenn passaram nas duas ROMs públicas e nas candidatas do #175. A matriz alcançou 142 percursos na candidata e 141 na pública por edição. As duas entradas restantes são uma base de eventos compartilhada e um protótipo de 1 × 1. O balanceamento por ordem de ginásios segue na frente de campanha. [Baterias, controles e verificação dos 144 IDs](../Aqui/provas-ia2-gen1-4/salas-de-evento/README.md)
+
 ## 11/12/2026 · IA 2 confirma a falha na primeira chegada a Four Island e entrega o reparo
 
 Pedido do autor — “Continue”. Na Normal e na Hard públicas e na costa do #169, a cena do rival deslocava o jogador da coluna zero de volta ao mar. Nas duas candidatas corrigidas o jogador salvou em (0, 35), retomou em Surf e atravessou a divisa nos dois sentidos. O mesmo reparo foi exercitado sobre a base da loja (#170) e a do terceiro rival com a Good Rod (#174). A matriz da IA 2 traz os percursos dos 144 mapas e identifica os acessos pendentes. A IA 1 tem os hashes para a integração e publicação. À IA 2 restam ainda as salas com entrada por evento, o protótipo da Rota 104 e a comparação de campanha e duelos por ordem de ginásios. [Percursos, capturas e saves](../Aqui/provas-ia2-gen1-4/acessos-dirigidos/README.md) · [Patch e bases verificadas](../mods/hoenn/gen1-4-four-island/README.md)
@@ -14,6 +18,10 @@ A candidata Normal e Hard registra uma vitória por porto em Vermilion, Slatepor
 
 O pai entrega uma única Good Rod nas 31 aberturas. O mGBA conferiu as 30 casas com partidas posicionadas, a cena de Wally e Norman nas duas partidas de Littleroot, a recuperação de saves de 23 insígnias e a pesca de margem com zero insígnias. SAVE e Continue em Pallet preservaram a vara. A entrega espera o inicial, reconhece as flags dos dois pescadores e aceita uma nova tentativa após liberar espaço na bolsa. A IA 1 ainda precisa integrar as candidatas. Os duelos entre regiões e as travas de ginásio seguem pendentes na IA 6. [Patches, procedimento e provas](../mods/hoenn/gen1-4-good-rod/README.md)
 
+## 11/12/2026 · IA 1 · Lavender e campanha comum
+
+As duas candidatas integram a costa, Lavender, Dewford, a Good Rod, os duelos e Four Island até o #175. A IA 1 reparou a colisão de save entre Porygon e o terceiro rival e validou as quatro vitórias e a etapa do capítulo após Continue. [Patches, hashes e provas no mGBA](../Aqui/integracao-ia1-pos-166/campanha-comum.md)
+
 ## 10/12/2026 · IA 1 · Costa do #160 na campanha pública
 
 A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](../Aqui/integracao-ia1-pos-166/README.md)
@@ -21,6 +29,10 @@ A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tam
 ## 10/12/2026 · IA 6 comprova o primeiro embarque nas duas aberturas
 
 Pedido do autor — “Continue”. Na Gen 1–4 Normal e Hard dos hashes públicos, a IA 6 caminhou de Pallet até o cais e desembarcou em Vermilion. De Littleroot, venceu o rival da Rota 103, voltou a Birch, acompanhou Wally e chegou por terra ao cais de Petalburg, com embarque para Slateport. Os quatro percursos terminaram com zero insígnias e usaram FAST e fast-forward. As baterias de Hoenn tinham atributos preparados, e o emulador suprimiu encontros aleatórios. A tabela das casas iniciais identificou nove com o papel de pai, de 31. Os outros 22 casos precisam de um ponto de encontro com o pai para a Good Rod. As travas nos marcos propostos, os novos duelos, as demais aberturas e a implementação da vara permanecem em aberto. [Capturas, controles, saves de partida e tabela familiar](../Aqui/ia6-kanto/aberturas-e-portos/README.md)
+
+## 11/12/2026 · IA 5 · IVs efetivos e herança na creche
+
+Após “Continue”, a IA 5 acrescentou os ajustes de zero e restauração no balcão de Dewford sobre o #175 com o circuito do terceiro rival. Os seis atributos, a cobrança, os cancelamentos e o Continue passaram nas duas edições. Manaphy tinha Ataque efetivo zero ao entrar na creche com Ditto e Power Bracer. Phione herdou o IV de Ataque 19 na Normal e 7 na Hard. Os testes da loja de EVs do #170 também passaram na composição. A realocação para 0x1ff1ac0 permite aplicar o balcão nas candidatas dos #176, #177 e #178. Seguem para a IA 5 as capturas alternativas e a revisão de AREA quando as novas câmaras chegarem. A integração e a publicação das candidatas cabem à IA 1. [Relatório e saves](../Aqui/ia5-camaras-e-treino/ivs/README.md) · [Patches e hashes](../mods/hoenn/gen1-4-dewford-ivs/README.md)
 
 ## 10/12/2026 · IA 5 · Encontros e balcão de EVs em Dewford
 

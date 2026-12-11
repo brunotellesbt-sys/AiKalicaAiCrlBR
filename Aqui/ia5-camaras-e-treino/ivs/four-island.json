@@ -1,0 +1,310 @@
+{
+  "Normal": {
+    "surf": {
+      "edicao": "Normal",
+      "versao": "ivs-dewford",
+      "rom_sha256": "2e0d6155db060b3d0a4cb07806def17b183a30c286320e1a01bc8656cc1f8f28",
+      "bateria": "Aqui/provas-ia2-gen1-4/24-insignias/normal-24-insignias.sav",
+      "bateria_sha256": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+      "map_id": "MAP_FOUR_ISLAND",
+      "progresso": {
+        "insignias": [
+          255,
+          255,
+          255
+        ],
+        "protagonista": 1,
+        "equipe": [
+          [
+            2555981050,
+            1896592681,
+            37
+          ],
+          [
+            919306380,
+            1896592681,
+            13
+          ],
+          [
+            3081547376,
+            1896592681,
+            10
+          ],
+          [
+            2224772051,
+            1896592681,
+            6
+          ],
+          [
+            1062552462,
+            1896592681,
+            8
+          ],
+          [
+            914303944,
+            1896592681,
+            9
+          ]
+        ],
+        "texto": 2
+      },
+      "primeira_casa": [
+        0,
+        35
+      ],
+      "confirmacoes_da_cena": 11,
+      "variavel_da_cena": [
+        16774,
+        0,
+        1
+      ],
+      "estado": "ida, Continue e volta",
+      "grupo_numero": [
+        37,
+        15
+      ],
+      "depois_continue": [
+        0,
+        35
+      ],
+      "save_sha256": "ca131711673e8b6cd60bd088fabbd987238656e4dd73d5698c4383f989917d08",
+      "surf_depois_continue": true,
+      "retorno": [
+        7,
+        6
+      ],
+      "revisita_sem_cena": [
+        0,
+        35
+      ]
+    },
+    "terra": {
+      "edicao": "Normal",
+      "versao": "ivs-dewford",
+      "rom_sha256": "2e0d6155db060b3d0a4cb07806def17b183a30c286320e1a01bc8656cc1f8f28",
+      "bateria": "Aqui/provas-ia2-gen1-4/24-insignias/normal-24-insignias.sav",
+      "bateria_sha256": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+      "map_id": "MAP_FOUR_ISLAND",
+      "progresso": {
+        "insignias": [
+          255,
+          255,
+          255
+        ],
+        "protagonista": 1,
+        "equipe": [
+          [
+            2555981050,
+            1896592681,
+            37
+          ],
+          [
+            919306380,
+            1896592681,
+            13
+          ],
+          [
+            3081547376,
+            1896592681,
+            10
+          ],
+          [
+            2224772051,
+            1896592681,
+            6
+          ],
+          [
+            1062552462,
+            1896592681,
+            8
+          ],
+          [
+            914303944,
+            1896592681,
+            9
+          ]
+        ],
+        "texto": 2
+      },
+      "primeira_casa": [
+        25,
+        15
+      ],
+      "confirmacoes_da_cena": 12,
+      "variavel_da_cena": [
+        16774,
+        0,
+        1
+      ],
+      "estado": "ida, Continue e volta",
+      "grupo_numero": [
+        37,
+        15
+      ],
+      "depois_continue": [
+        24,
+        15
+      ],
+      "save_sha256": "b5a29b6566587b1d7763791649ccb1903face0920d793ec0f3e1e702aed77afb",
+      "surf_depois_continue": false,
+      "retorno": [
+        4,
+        7
+      ]
+    }
+  },
+  "Hard": {
+    "surf": {
+      "edicao": "Hard",
+      "versao": "ivs-dewford",
+      "rom_sha256": "388de4fcc7a51b4b85824668dba36b73e20104b42acb23ce724b189678707167",
+      "bateria": "Aqui/provas-ia2-gen1-4/24-insignias/hard-24-insignias.sav",
+      "bateria_sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+      "map_id": "MAP_FOUR_ISLAND",
+      "progresso": {
+        "insignias": [
+          255,
+          255,
+          255
+        ],
+        "protagonista": 1,
+        "equipe": [
+          [
+            2555981050,
+            1896592681,
+            37
+          ],
+          [
+            919306380,
+            1896592681,
+            9
+          ],
+          [
+            3081547376,
+            1896592681,
+            10
+          ],
+          [
+            2224772051,
+            1896592681,
+            10
+          ],
+          [
+            1062552462,
+            1896592681,
+            8
+          ],
+          [
+            914303944,
+            1896592681,
+            9
+          ]
+        ],
+        "texto": 2
+      },
+      "primeira_casa": [
+        0,
+        35
+      ],
+      "confirmacoes_da_cena": 11,
+      "variavel_da_cena": [
+        16774,
+        0,
+        1
+      ],
+      "estado": "ida, Continue e volta",
+      "grupo_numero": [
+        37,
+        15
+      ],
+      "depois_continue": [
+        0,
+        35
+      ],
+      "save_sha256": "7f4c71a4c17c53eeafd8c83af2eac3361f9cf441f211e01edae92e96bce28980",
+      "surf_depois_continue": true,
+      "retorno": [
+        7,
+        6
+      ],
+      "revisita_sem_cena": [
+        0,
+        35
+      ]
+    },
+    "terra": {
+      "edicao": "Hard",
+      "versao": "ivs-dewford",
+      "rom_sha256": "388de4fcc7a51b4b85824668dba36b73e20104b42acb23ce724b189678707167",
+      "bateria": "Aqui/provas-ia2-gen1-4/24-insignias/hard-24-insignias.sav",
+      "bateria_sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+      "map_id": "MAP_FOUR_ISLAND",
+      "progresso": {
+        "insignias": [
+          255,
+          255,
+          255
+        ],
+        "protagonista": 1,
+        "equipe": [
+          [
+            2555981050,
+            1896592681,
+            37
+          ],
+          [
+            919306380,
+            1896592681,
+            9
+          ],
+          [
+            3081547376,
+            1896592681,
+            10
+          ],
+          [
+            2224772051,
+            1896592681,
+            10
+          ],
+          [
+            1062552462,
+            1896592681,
+            8
+          ],
+          [
+            914303944,
+            1896592681,
+            9
+          ]
+        ],
+        "texto": 2
+      },
+      "primeira_casa": [
+        25,
+        15
+      ],
+      "confirmacoes_da_cena": 12,
+      "variavel_da_cena": [
+        16774,
+        0,
+        1
+      ],
+      "estado": "ida, Continue e volta",
+      "grupo_numero": [
+        37,
+        15
+      ],
+      "depois_continue": [
+        24,
+        15
+      ],
+      "save_sha256": "e48d44537448600a0f9e6158efd991ec9c0a23e440024cb0ee61ac87a2f5c63b",
+      "surf_depois_continue": false,
+      "retorno": [
+        4,
+        7
+      ]
+    }
+  }
+}

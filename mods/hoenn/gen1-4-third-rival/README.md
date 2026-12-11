@@ -9,6 +9,8 @@ O terceiro rival desafia o jogador em quatro pontos fixos. Depois de receber o p
 | One Island | Ponta da passarela de Treasure Beach | (28, 6) |
 | Lavender Port | Estaleiro da Rota 12, junto à entrada terrestre do terminal | (13, 42) |
 
+A montagem de integração do #178 separa o histórico dos portos da etapa de Porygon. Use essa base para jogar o circuito e retomar saves. [Campanha do #178](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/178)
+
 O circuito usa o rival de sexo oposto da outra região, papel 1 do seletor existente, que tem menos batalhas nativas na outra região. Red, Leaf, Brendan e May têm equipes próprias em quatro etapas. Os mesmos IDs nativos usados em outras batalhas continuam consultando suas equipes originais. A candidata seleciona o banco alternativo durante o duelo deste circuito e usa uma variável de save livre para marcar os quatro locais.
 
 Em One Island, o primeiro ponto levantado cortava a passarela. Em Vermilion, a saída pelo norte do capitão permite chamar o menu mundial. A posição final do rival deixa esse acesso livre. Os dados de layout, conexões e saídas vêm da base do #169. [Manifesto dos mapas e equipes](validation.json)
@@ -40,4 +42,4 @@ A bateria de derrota começou com 1 HP. O retorno ao último centro de cura pres
 
 [May no início de Kanto](provas/normal-kanto-may.png) · [Red no início de Hoenn](provas/hard-hoenn-red.png) · [Revisita após Continue](provas/normal-continue.png) · [Quarta vitória](provas/hard-quarta-vitoria.png) · [Good Rod em Pallet](provas/hard-good-rod.png)
 
-As travas de ginásio antes das insígnias 7, 11, 15 e 18 e os três reencontros após 19, 20 e 21 seguem pendentes. O balanceamento com equipes jogadas sem atributos preparados pertence à homologação do circuito.
+Os patches seguintes ligam as vitórias aos ginásios antes das insígnias 7, 11, 15 e 18. Os três reencontros após 19, 20 e 21 e o balanceamento com equipes de campanha continuam pendentes. [Travas de ginásio](../gen1-4-third-rival-gates/README.md)

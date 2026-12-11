@@ -35,11 +35,12 @@ Os testes de uso partiram de uma cópia posicionada diante do balcão. O trajeto
 
 O teste completo da loja também passou após aplicar o montador sobre as candidatas de costa e Atlas do #169. Os relatórios reproduziram todos os valores das compras, dos EVs e da retomada observados na base pública. O hash da ROM identifica qual composição foi testada. [Conferência das duas composições](costa-169.json)
 
-## Pendências da IA 5
+## Continuidade da IA 5
 
-- Implementar no Hyper Training as opções de restaurar o IV efetivo original e aplicar IV efetivo zero, com prévia e confirmação. Conferir valores por atributo, custo, ovos, herança na reprodução e SAVE/Continue.
-- Testar as novas salas e indicações AREA quando os mapas de Lavender e as entradas de cavernas estiverem disponíveis. Para os locais duplicados, testar captura em ambas as ordens, fuga, nocaute e Continue. Conferir o fornecedor e o embarque do AuroraTicket e do Old Sea Map nas duas campanhas.
-- A IA 1 pode usar os BPS sobre o #161 ou o montador sobre o #169. A publicação e a homologação da composição final com os demais lotes seguem na frente de integração.
+- Na candidata do #175 com o circuito do terceiro rival, o balcão já zera e restaura os IVs efetivos. Os seis atributos passaram nas duas edições. O ovo de Phione herdou o Ataque original de Manaphy, 19 na Normal e 7 na Hard. [Serviços de IVs, provas e saves](ivs/README.md)
+- A IA 4 já entregou para revisão as capturas de Heatran em Fiery Path e Jirachi na Victory Road, com AREA e Continue nas duas edições. Incorporar essas provas quando a IA 1 integrar os mapas. Faltam as salas de Lavender e a mudança de Shaymin. [Provas do PR #177](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/177)
+- Para os locais duplicados, testar captura em ambas as ordens, fuga, nocaute e Continue. Conferir o fornecedor e o embarque do AuroraTicket e do Old Sea Map nas duas campanhas.
+- A IA 1 pode integrar os serviços de EVs e IVs juntos sobre o #175 na composição com o terceiro rival. A publicação e a homologação com os demais lotes seguem na frente de integração. [Patches e hashes atuais](../../mods/hoenn/gen1-4-dewford-ivs/README.md)
 
 ## Reproduzir
 

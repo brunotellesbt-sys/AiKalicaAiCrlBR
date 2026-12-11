@@ -1,0 +1,16 @@
+{
+  "Normal": {
+    "public_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+    "combined_parent_sha256": "07062559d8c0e6d0eda62f2df6fb5732488f265dd4e33d1a0a694d768f8b1a5a",
+    "rom_sha256": "66fe3b4bac38b593330a1c73d90304be7f429971227513906e113372aacb7ea4",
+    "patch": "Normal-fiery-victory.bps",
+    "patch_sha256": "01181b3aa1441ef14f4591271ddb8da70ff19fbae67790862056da6504730106"
+  },
+  "Hard": {
+    "public_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+    "combined_parent_sha256": "2c9929c75b297222f06a3f738e292691f7c3490e36aa8833aee4b6076f303beb",
+    "rom_sha256": "8aa70e96bb7c4e1889ca3f53a499f56bde654d79469dacb695a2366ef1c782c5",
+    "patch": "Hard-fiery-victory.bps",
+    "patch_sha256": "f080e96c9840b25a24164ba7209f4c4036be2fef094ce930d60e745cc1988162"
+  }
+}

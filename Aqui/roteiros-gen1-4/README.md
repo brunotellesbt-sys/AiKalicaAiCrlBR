@@ -35,13 +35,15 @@ Na Gen 1–4 Normal e Hard, acrescentar um encontro dos rivais normais após cad
 
 | Total de insígnias | Encontro |
 | ---: | --- |
-| 19 | Primeiro dos três novos pontos fixos |
-| 20 | Segundo ponto fixo, com evento distinto do encontro de Eren |
-| 21 | Terceiro ponto fixo |
+| 19 | Orla de Pallet, a leste da porta do terminal (21, 24). Reencontro com o rival local e conversa sobre a competição. |
+| 20 | Rota 107, junto ao desembarque de Dewford (1, 5). Duelo com o rival de mesmo sexo da outra região. |
+| 21 | Rota 19, a oeste do desembarque de Fuchsia (1, 16). Reencontro com o rival local e pista sobre o navio abandonado. |
 
-Escolher três pontos alcançáveis em rotas já abertas e registrá-los antes da implementação. Cada gatilho usa o total de insígnias, com o mesmo local em qualquer ordem de ginásios. A identidade do rival segue o seletor da campanha. A equipe segue o número de encontros desse rival já concluídos na partida. O ginásio que concedeu a insígnia só altera o caminho que o jogador percorreu até ali. Prever encontros pendentes ao ultrapassar o total ou ao abrir um save antigo e garantir um registro de vitória por encontro.
+O acesso aos três pontos pelo serviço WORLD PORTS e pelos direcionais foi confirmado nas duas edições com zero insígnias em partidas posicionadas em Vermilion. Cada duelo fica disponível a partir do seu marco. Pallet e a Rota 19 compartilham o histórico do rival local. É possível disputar primeiro qualquer um dos dois que estiver disponível. Cada gatilho usa o total de insígnias, com o mesmo local em qualquer ordem de ginásios. A identidade do rival segue o seletor da campanha. A equipe segue o número de encontros desse rival já concluídos na partida. O ginásio que concedeu a insígnia só altera o caminho que o jogador percorreu até ali. Prever encontros pendentes ao ultrapassar o total ou ao abrir um save antigo e garantir um registro de vitória por encontro.
 
-A IA 6 define os pontos, gatilhos e equipes com apoio da IA 2 para a Hard. A IA 1 acompanha a integração. Testar duas ordens de ginásios por edição, mais um save acima de 21 com encontros pendentes. Conferir os mesmos três locais, o avanço das equipes pelo histórico, a partida no Continue e a compatibilidade com Eren e o navio Galactic.
+A IA 6 implementou os pontos, gatilhos e equipes nas duas candidatas. A Rota 123 preservou Eren e o guarda do navio manteve o marco de 22 insígnias. [Patches e provas](../../mods/hoenn/gen1-4-rival-reunions/README.md)
+
+A IA 1 acompanha a integração. Testar duas ordens de ginásios por edição, mais um save acima de 21 com encontros pendentes. Conferir os mesmos três locais, o avanço das equipes pelo histórico, a partida no Continue e a compatibilidade com Eren e o navio Galactic.
 
 ## Verificação dos intervalos de campanha
 
@@ -63,6 +65,8 @@ Manter as batalhas existentes de Kanto e Hoenn para qualquer região inicial. O 
 A IA 6 montou os quatro desafios na Normal e na Hard, com uma vitória por porto e quatro equipes em sequência para cada rival. A candidata usa o papel 1 do seletor atual, o rival de sexo oposto da outra região. Esse papel já aparece em parte dos encontros nativos e ganha aqui o seu próprio circuito. A passarela de One Island e o lado norte da saída do capitão de Vermilion têm espaço para o jogador circular. [Patches, posições e provas](../../mods/hoenn/gen1-4-third-rival/README.md)
 
 ### Travas de ginásio e integração
+
+A IA 6 entregou a candidata Normal e Hard com os quatro marcos propostos, o aviso com o próximo porto pendente e a checagem de saves antigos. A ordem de visitas aos portos continua livre. [Patches e provas](../../mods/hoenn/gen1-4-third-rival-gates/README.md)
 
 - Ligar as quatro vitórias a travas de ginásio, aproveitando o sistema de missões da campanha. Como ponto de partida para a IA 6, avaliar **uma vitória antes da 7ª insígnia total, duas antes da 11ª, três antes da 15ª e quatro antes da 18ª**. Confirmar os marcos nas duas regiões iniciais, inclusive quando o jogador adia uma travessia. Antecipar as pistas e ajustar os totais antes de implementar se algum cais depender de uma insígnia que a própria trava impediria.
 - Quando a trava estiver ativa, o guia do ginásio indica um **local ainda pendente e alcançável**, e o terminal informa o caminho. A vitória que completa a exigência libera o desafio assim que as demais missões do ginásio estiverem resolvidas. Manter disponíveis as rotas e os embarques necessários ao capítulo.

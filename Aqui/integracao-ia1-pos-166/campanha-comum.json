@@ -1,0 +1,2316 @@
+{
+  "Normal": {
+    "rom_sha256": "fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084",
+    "montagem": {
+      "entrada": "e4732652a605c07d565e69bd92d899f2c2949d123ab7326e01cd761376fa67e8",
+      "arte": {
+        "sWorldTiles": "b12f60f8c316d575cc311945784782bb4c71006e0c3c3cb5caa0abe058486d9b",
+        "sWorldTilemap": "3647554efb286f6968cea07235f1b4fb6ff80eddada79bc9d98ed346a28d08e7",
+        "sWorldPalette": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+        "sWorldDetailPixels": "fb153fbb38b6baf72a02d5f7926c2288c2ced72472bc518c8d367b1f634a174a"
+      },
+      "mapas": {
+        "JourneyAtlasScene007": {
+          "posicoes": 218,
+          "palavras_alteradas": 39
+        },
+        "JourneyAtlasSea080": {
+          "posicoes": 8,
+          "palavras_alteradas": 9
+        },
+        "JourneyAtlasSea081": {
+          "posicoes": 432,
+          "palavras_alteradas": 80
+        },
+        "JourneyAtlasSea082": {
+          "posicoes": 18,
+          "palavras_alteradas": 4
+        },
+        "JourneyAtlasCoast26": {
+          "posicoes": 32,
+          "palavras_alteradas": 2
+        },
+        "JourneyAtlasSea085": {
+          "posicoes": 8,
+          "palavras_alteradas": 8
+        },
+        "JourneyAtlasCoast25": {
+          "posicoes": 54,
+          "palavras_alteradas": 16
+        },
+        "JourneyAtlasSea091": {
+          "posicoes": 23,
+          "palavras_alteradas": 1
+        },
+        "JourneyAtlasSea092": {
+          "posicoes": 192,
+          "palavras_alteradas": 32
+        },
+        "JourneyAtlasScene016": {
+          "posicoes": 370,
+          "palavras_alteradas": 88
+        },
+        "JourneyAtlasSea094": {
+          "posicoes": 103,
+          "palavras_alteradas": 17
+        },
+        "JourneyAtlasSea095": {
+          "posicoes": 100,
+          "palavras_alteradas": 28
+        },
+        "JourneyAtlasSea099": {
+          "posicoes": 42,
+          "palavras_alteradas": 14
+        },
+        "JourneyAtlasSea110": {
+          "posicoes": 24,
+          "palavras_alteradas": 8
+        },
+        "JourneyAtlasSea115": {
+          "posicoes": 108,
+          "palavras_alteradas": 20
+        },
+        "JourneyAtlasSea116": {
+          "posicoes": 48,
+          "palavras_alteradas": 16
+        },
+        "JourneyAtlasSea126": {
+          "posicoes": 18,
+          "palavras_alteradas": 4
+        },
+        "JourneyAtlasScene021": {
+          "posicoes": 30,
+          "palavras_alteradas": 16
+        },
+        "JourneyAtlasSea137": {
+          "posicoes": 8,
+          "palavras_alteradas": 8
+        }
+      },
+      "faixas_de_cenario": 5572,
+      "nadadores": [
+        {
+          "script": "JourneyAtlasSwimmer5",
+          "origem": [
+            "JourneyAtlasSea092",
+            16,
+            4
+          ],
+          "destino": [
+            "JourneyAtlasScene019",
+            21,
+            14
+          ]
+        },
+        {
+          "script": "JourneyAtlasSwimmer86",
+          "origem": [
+            "JourneyAtlasSea115",
+            8,
+            4
+          ],
+          "destino": [
+            "JourneyAtlasSea137",
+            7,
+            1
+          ]
+        },
+        {
+          "script": "JourneyAtlasSwimmer59",
+          "origem": [
+            "JourneyAtlasSea116",
+            2,
+            4
+          ],
+          "destino": [
+            "JourneyAtlasScene021",
+            47,
+            3
+          ]
+        }
+      ],
+      "publico": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+      "costa": "cb5e43dc0370621bed749b60bc256db178b71631e098b070c42be1d8ed39d7e5",
+      "dewford": "e4732652a605c07d565e69bd92d899f2c2949d123ab7326e01cd761376fa67e8",
+      "lavender": "4abde92a914c31f525fa6b120db075014ec10e251f69ca59cf3db32d47f1389b",
+      "vara_e_rival": "a8f660574fa05a145c65157a80740099c9bb0cbd2df53ab30997587c0afc6426",
+      "four_island": "8b6f1d6738a9ed0c9ecfe89bfe6626739f03a89319b72d2e03825fc8e1875c7d"
+    },
+    "campo": {
+      "barreiras": {
+        "oeste": [
+          "JourneyAtlasSea137",
+          4,
+          1
+        ],
+        "centro": [
+          "JourneyAtlasScene021",
+          46,
+          3
+        ],
+        "leste": [
+          "JourneyAtlasSea095",
+          25,
+          2
+        ]
+      },
+      "porto": {
+        "norte": [
+          [
+            "JourneyRoute12Shipyard",
+            2,
+            0
+          ],
+          [
+            "JourneyAtlasCoast07",
+            3,
+            7
+          ],
+          [
+            "JourneyRoute12Shipyard",
+            2,
+            0
+          ]
+        ],
+        "sul": [
+          [
+            "JourneyRoute12Shipyard",
+            30,
+            59
+          ],
+          [
+            "JourneyAtlasCoast08",
+            4,
+            0
+          ],
+          [
+            "JourneyRoute12Shipyard",
+            30,
+            59
+          ]
+        ]
+      },
+      "nadadores": {
+        "JourneyAtlasSwimmer5": [
+          "JourneyAtlasScene019",
+          21,
+          14,
+          271
+        ],
+        "JourneyAtlasSwimmer86": [
+          "JourneyAtlasSea137",
+          7,
+          1,
+          270
+        ],
+        "JourneyAtlasSwimmer59": [
+          "JourneyAtlasScene021",
+          47,
+          3,
+          271
+        ]
+      },
+      "corredor_sul": {
+        "extremos": [
+          [
+            "JourneyAtlasSea137",
+            3,
+            4
+          ],
+          [
+            "JourneyAtlasSea139",
+            3,
+            4
+          ]
+        ],
+        "passos": 336,
+        "mapas": [
+          "JourneyAtlasSea137",
+          "JourneyAtlasScene021",
+          "JourneyAtlasSea138",
+          "JourneyAtlasScene019",
+          "JourneyAtlasScene022",
+          "JourneyAtlasSea139"
+        ]
+      }
+    },
+    "telas": {
+      "telas": {
+        "mapa": {
+          "paleta": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+          "zoom_1x_e_retorno": "b12f60f8c316d575cc311945784782bb4c71006e0c3c3cb5caa0abe058486d9b",
+          "zoom_2x": "d0303b696990cc4be8f73f1ec8111f8c99aa7bad46cf8a8fd91fe0311f22f914",
+          "origem_zoom_2x": [
+            0,
+            56
+          ]
+        },
+        "pokedex": {
+          "paleta": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+          "zoom_1x_e_retorno": "b12f60f8c316d575cc311945784782bb4c71006e0c3c3cb5caa0abe058486d9b",
+          "zoom_2x": "f85f0e404822b8e46b958df2bf1c447846538191778f3600ce860e91b49c3825",
+          "origem_zoom_2x": [
+            112,
+            44
+          ]
+        }
+      }
+    },
+    "portos": {
+      "casos": {
+        "JourneyAtlasCoast02-6": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "JourneyAtlasCoast05-4": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "JourneyAtlasCoast05-5": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "JourneyAtlasCoast06-14": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "JourneyAtlasCoast33-11": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "campeao-hoenn": [
+          "inicio",
+          "ida-chegada",
+          "volta-chegada"
+        ],
+        "campeao-kanto": [
+          "inicio",
+          "ida-chegada",
+          "volta-chegada"
+        ],
+        "campeao-sevii": [
+          "inicio",
+          "ida-chegada",
+          "volta-chegada"
+        ]
+      }
+    },
+    "campanha": {
+      "vitorias": [
+        [
+          0,
+          1312,
+          27969
+        ],
+        [
+          1,
+          1313,
+          27971
+        ],
+        [
+          2,
+          1314,
+          27975
+        ],
+        [
+          3,
+          1315,
+          27983
+        ]
+      ],
+      "porygon_depois_do_continue": 2,
+      "good_rod_depois_do_continue": 1,
+      "dewford": {
+        "balcao": {
+          "estoque": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            812
+          ],
+          "compras": [
+            {
+              "item": 65,
+              "comprou": false,
+              "saldo": [
+                198884,
+                198884
+              ],
+              "quantidade": [
+                0,
+                0
+              ]
+            },
+            {
+              "item": 65,
+              "comprou": true,
+              "saldo": [
+                198884,
+                188884
+              ],
+              "quantidade": [
+                0,
+                1
+              ]
+            },
+            {
+              "item": 534,
+              "comprou": true,
+              "saldo": [
+                188884,
+                188864
+              ],
+              "quantidade": [
+                0,
+                1
+              ]
+            },
+            {
+              "item": 812,
+              "comprou": true,
+              "saldo": [
+                188864,
+                188564
+              ],
+              "quantidade": [
+                0,
+                1
+              ]
+            },
+            {
+              "item": 812,
+              "comprou": true,
+              "saldo": [
+                188564,
+                188264
+              ],
+              "quantidade": [
+                1,
+                2
+              ]
+            }
+          ],
+          "uso": [
+            {
+              "item": 65,
+              "confirmou": false,
+              "antes": [
+                47,
+                94,
+                60,
+                99,
+                34,
+                45
+              ],
+              "depois": [
+                47,
+                94,
+                60,
+                99,
+                34,
+                45
+              ],
+              "quantidade": [
+                1,
+                1
+              ]
+            },
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                47,
+                94,
+                60,
+                99,
+                34,
+                45
+              ],
+              "depois": [
+                57,
+                94,
+                60,
+                99,
+                34,
+                45
+              ],
+              "quantidade": [
+                1,
+                0
+              ]
+            },
+            {
+              "item": 534,
+              "confirmou": true,
+              "antes": [
+                57,
+                94,
+                60,
+                99,
+                34,
+                45
+              ],
+              "depois": [
+                47,
+                94,
+                60,
+                99,
+                34,
+                45
+              ],
+              "quantidade": [
+                1,
+                0
+              ]
+            },
+            {
+              "item": 812,
+              "confirmou": true,
+              "antes": [
+                47,
+                94,
+                60,
+                99,
+                34,
+                45
+              ],
+              "depois": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                2,
+                1
+              ]
+            },
+            {
+              "item": 812,
+              "confirmou": true,
+              "antes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                1,
+                1
+              ]
+            }
+          ],
+          "pokemon_inicial": {
+            "pid": 2555981050,
+            "ev": [
+              47,
+              94,
+              60,
+              99,
+              34,
+              45
+            ],
+            "iv": [
+              11,
+              15,
+              13,
+              22,
+              20,
+              25
+            ]
+          },
+          "apos_continue": {
+            "pokemon": {
+              "pid": 2555981050,
+              "ev": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "iv": [
+                11,
+                15,
+                13,
+                22,
+                20,
+                25
+              ]
+            },
+            "saldo": 188264,
+            "mochi": 1
+          },
+          "cancelou_balcao": true,
+          "limites_com_evs_preparados": [
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                250,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                252,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                3,
+                2
+              ]
+            },
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                252,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                252,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                2,
+                2
+              ]
+            },
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                8,
+                252,
+                246,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                12,
+                252,
+                246,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                2,
+                1
+              ]
+            },
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                12,
+                252,
+                246,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                12,
+                252,
+                246,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "porto": {
+          "origem": "JourneyDewfordHarbor",
+          "posicao_inicial": [
+            11,
+            14
+          ],
+          "chegada": [
+            1,
+            16
+          ],
+          "insignias_hoenn": 6,
+          "passos_apos_sair_do_porto": [
+            "sul × 13",
+            "oeste × 4"
+          ],
+          "compra": {
+            "item": 812,
+            "comprou": true,
+            "saldo": [
+              99380,
+              99080
+            ],
+            "quantidade": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "save_174_recuperado": "4592863f1ded8131e0c477b39a7c059b9b9d6edefc5287c0b7079b722878e802"
+    },
+    "four_island_e_mapas": {
+      "mapas": 2047,
+      "terrenos_alterados": [
+        "JourneyAtlasCoast25",
+        "JourneyAtlasCoast26",
+        "JourneyAtlasScene007",
+        "JourneyAtlasScene016",
+        "JourneyAtlasScene021",
+        "JourneyAtlasSea080",
+        "JourneyAtlasSea081",
+        "JourneyAtlasSea082",
+        "JourneyAtlasSea085",
+        "JourneyAtlasSea091",
+        "JourneyAtlasSea092",
+        "JourneyAtlasSea094",
+        "JourneyAtlasSea095",
+        "JourneyAtlasSea099",
+        "JourneyAtlasSea110",
+        "JourneyAtlasSea115",
+        "JourneyAtlasSea116",
+        "JourneyAtlasSea126",
+        "JourneyAtlasSea137"
+      ],
+      "ilha": {
+        "divisa": {
+          "edicao": "Normal",
+          "versao": "integrada",
+          "rom_sha256": "fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084",
+          "bateria_sha256": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+          "map_id": "MAP_FOUR_ISLAND",
+          "progresso": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                37
+              ],
+              [
+                919306380,
+                1896592681,
+                13
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2
+          },
+          "primeira_casa": [
+            0,
+            35
+          ],
+          "confirmacoes_da_cena": 11,
+          "variavel_da_cena": [
+            16774,
+            0,
+            1
+          ],
+          "estado": "ida, Continue e volta",
+          "grupo_numero": [
+            37,
+            15
+          ],
+          "depois_continue": [
+            0,
+            35
+          ],
+          "save_sha256": "a7a301f12a24306b5d720cb8cf4568c0a948d44e36c66b72ea88ef96677991ce",
+          "surf_depois_continue": true,
+          "retorno": [
+            7,
+            6
+          ],
+          "revisita_sem_cena": [
+            0,
+            35
+          ]
+        },
+        "primeira visita por terra": {
+          "edicao": "Normal",
+          "versao": "integrada",
+          "rom_sha256": "fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084",
+          "bateria_sha256": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+          "map_id": "MAP_FOUR_ISLAND",
+          "progresso": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                37
+              ],
+              [
+                919306380,
+                1896592681,
+                13
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2
+          },
+          "primeira_casa": [
+            25,
+            15
+          ],
+          "confirmacoes_da_cena": 12,
+          "variavel_da_cena": [
+            16774,
+            0,
+            1
+          ],
+          "estado": "ida, Continue e volta",
+          "grupo_numero": [
+            37,
+            15
+          ],
+          "depois_continue": [
+            24,
+            15
+          ],
+          "save_sha256": "b2285eecd02f908e0a74e3e97cac30b9841b8a337ba05482d69519215b2f2c40",
+          "surf_depois_continue": false,
+          "retorno": [
+            4,
+            7
+          ]
+        }
+      }
+    },
+    "rotas_e_saves": {
+      "saves": {
+        "A": {
+          "first": [
+            [
+              90,
+              94
+            ],
+            [
+              8,
+              17
+            ],
+            10
+          ],
+          "second": [
+            [
+              90,
+              94
+            ],
+            [
+              8,
+              17
+            ],
+            10
+          ],
+          "saved_sha256": "d779279864f3aacb971f4ed944014197d7718c33b41a3ed271d6e8253dce7934"
+        },
+        "B": {
+          "first": [
+            [
+              93,
+              0
+            ],
+            [
+              4,
+              6
+            ],
+            10
+          ],
+          "second": [
+            [
+              93,
+              0
+            ],
+            [
+              4,
+              6
+            ],
+            10
+          ],
+          "saved_sha256": "0f99d8987cba6392a86e5c8ac9910f1225ff2d19d2b59f66307b8ba98581b276"
+        },
+        "E": {
+          "first": [
+            [
+              91,
+              75
+            ],
+            [
+              15,
+              18
+            ],
+            10
+          ],
+          "second": [
+            [
+              91,
+              75
+            ],
+            [
+              15,
+              18
+            ],
+            10
+          ],
+          "saved_sha256": "0b28ece7da2684bdeb59c0cf7a47ba68cb7a01571be8cf2bd4ad0a1a91701b32"
+        }
+      },
+      "barriers": [
+        "A-west",
+        "A-south",
+        "A-north-shore",
+        "A-east-shore",
+        "A-island",
+        "B-north",
+        "B-east",
+        "E-west",
+        "E-east"
+      ],
+      "trips": {
+        "A": {
+          "waypoints": [
+            [
+              "JourneyAtlasSea101",
+              12,
+              12
+            ],
+            [
+              "JourneyAtlasSea101",
+              12,
+              28
+            ],
+            [
+              "JourneyAtlasScene015",
+              30,
+              37
+            ],
+            [
+              "JourneyAtlasScene015",
+              20,
+              31
+            ],
+            [
+              "JourneyAtlasScene015",
+              20,
+              30
+            ],
+            [
+              "JourneyAtlasScene015",
+              20,
+              31
+            ],
+            [
+              "JourneyAtlasScene015",
+              30,
+              37
+            ],
+            [
+              "JourneyAtlasSea101",
+              12,
+              28
+            ],
+            [
+              "JourneyAtlasSea101",
+              12,
+              12
+            ]
+          ],
+          "steps": 178
+        },
+        "B": {
+          "waypoints": [
+            [
+              "JourneyAtlasSea300",
+              4,
+              4
+            ],
+            [
+              "JourneyAtlasSea300",
+              20,
+              4
+            ],
+            [
+              "JourneyAtlasSea300",
+              20,
+              20
+            ],
+            [
+              "JourneyAtlasSea300",
+              20,
+              4
+            ],
+            [
+              "JourneyAtlasSea300",
+              4,
+              4
+            ]
+          ],
+          "steps": 64
+        },
+        "E": {
+          "waypoints": [
+            [
+              "JourneyAtlasSea187",
+              4,
+              20
+            ],
+            [
+              "JourneyAtlasSea170",
+              4,
+              2
+            ],
+            [
+              "JourneyAtlasScene028",
+              18,
+              2
+            ],
+            [
+              "JourneyAtlasScene028",
+              15,
+              18
+            ],
+            [
+              "JourneyAtlasScene028",
+              18,
+              2
+            ],
+            [
+              "JourneyAtlasSea170",
+              4,
+              2
+            ],
+            [
+              "JourneyAtlasSea187",
+              4,
+              20
+            ]
+          ],
+          "steps": 166
+        }
+      },
+      "crossings": [
+        [
+          "JourneyAtlasSea101",
+          "JourneyAtlasSea107",
+          15
+        ],
+        [
+          "JourneyAtlasSea107",
+          "JourneyAtlasScene015",
+          15
+        ],
+        [
+          "JourneyAtlasScene015",
+          "JourneyAtlasSea107",
+          15
+        ],
+        [
+          "JourneyAtlasSea107",
+          "JourneyAtlasSea101",
+          15
+        ],
+        [
+          "JourneyAtlasSea187",
+          "JourneyAtlasSea170",
+          15
+        ],
+        [
+          "JourneyAtlasSea170",
+          "JourneyAtlasScene028",
+          15
+        ],
+        [
+          "JourneyAtlasScene028",
+          "JourneyAtlasSea170",
+          15
+        ],
+        [
+          "JourneyAtlasSea170",
+          "JourneyAtlasSea187",
+          15
+        ]
+      ],
+      "dry_landing": [
+        "JourneyAtlasScene015",
+        20,
+        30
+      ]
+    },
+    "matt": {
+      "save_sha256": "f90eda4e739296f94e8a970ea9ee7ab3412a2e3986bbefcee0e3bd6abfb4e4a6",
+      "actors_on_continue": [
+        1,
+        4,
+        255
+      ],
+      "after_battle_save_sha256": "cc5a2ed9f43473b90d49720a72747ae0e0b42740b2c5132110345e65c280f223",
+      "actors_on_revisit": [
+        255
+      ],
+      "gym_before_escape_keeps_grunts": true,
+      "gym_after_escape_hides_grunts": true,
+      "before_theft_preserves_hidden_flag": true
+    },
+    "reproducao_no_174": {
+      "rom_sha256": "a8f660574fa05a145c65157a80740099c9bb0cbd2df53ab30997587c0afc6426",
+      "porygon_antes": 1,
+      "porygon_depois": 27969,
+      "treinador": 1312
+    }
+  },
+  "Hard": {
+    "rom_sha256": "9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7",
+    "montagem": {
+      "entrada": "1efd12dd7a4bfb49b9215fc82cd9fddaac2915a292396a5fdcdf7a0966486fd3",
+      "arte": {
+        "sWorldTiles": "b12f60f8c316d575cc311945784782bb4c71006e0c3c3cb5caa0abe058486d9b",
+        "sWorldTilemap": "3647554efb286f6968cea07235f1b4fb6ff80eddada79bc9d98ed346a28d08e7",
+        "sWorldPalette": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+        "sWorldDetailPixels": "fb153fbb38b6baf72a02d5f7926c2288c2ced72472bc518c8d367b1f634a174a"
+      },
+      "mapas": {
+        "JourneyAtlasScene007": {
+          "posicoes": 218,
+          "palavras_alteradas": 39
+        },
+        "JourneyAtlasSea080": {
+          "posicoes": 8,
+          "palavras_alteradas": 9
+        },
+        "JourneyAtlasSea081": {
+          "posicoes": 432,
+          "palavras_alteradas": 80
+        },
+        "JourneyAtlasSea082": {
+          "posicoes": 18,
+          "palavras_alteradas": 4
+        },
+        "JourneyAtlasCoast26": {
+          "posicoes": 32,
+          "palavras_alteradas": 2
+        },
+        "JourneyAtlasSea085": {
+          "posicoes": 8,
+          "palavras_alteradas": 8
+        },
+        "JourneyAtlasCoast25": {
+          "posicoes": 54,
+          "palavras_alteradas": 16
+        },
+        "JourneyAtlasSea091": {
+          "posicoes": 23,
+          "palavras_alteradas": 1
+        },
+        "JourneyAtlasSea092": {
+          "posicoes": 192,
+          "palavras_alteradas": 32
+        },
+        "JourneyAtlasScene016": {
+          "posicoes": 370,
+          "palavras_alteradas": 88
+        },
+        "JourneyAtlasSea094": {
+          "posicoes": 103,
+          "palavras_alteradas": 17
+        },
+        "JourneyAtlasSea095": {
+          "posicoes": 100,
+          "palavras_alteradas": 28
+        },
+        "JourneyAtlasSea099": {
+          "posicoes": 42,
+          "palavras_alteradas": 14
+        },
+        "JourneyAtlasSea110": {
+          "posicoes": 24,
+          "palavras_alteradas": 8
+        },
+        "JourneyAtlasSea115": {
+          "posicoes": 108,
+          "palavras_alteradas": 20
+        },
+        "JourneyAtlasSea116": {
+          "posicoes": 48,
+          "palavras_alteradas": 16
+        },
+        "JourneyAtlasSea126": {
+          "posicoes": 18,
+          "palavras_alteradas": 4
+        },
+        "JourneyAtlasScene021": {
+          "posicoes": 30,
+          "palavras_alteradas": 16
+        },
+        "JourneyAtlasSea137": {
+          "posicoes": 8,
+          "palavras_alteradas": 8
+        }
+      },
+      "faixas_de_cenario": 5572,
+      "nadadores": [
+        {
+          "script": "JourneyAtlasSwimmer5",
+          "origem": [
+            "JourneyAtlasSea092",
+            16,
+            4
+          ],
+          "destino": [
+            "JourneyAtlasScene019",
+            21,
+            14
+          ]
+        },
+        {
+          "script": "JourneyAtlasSwimmer86",
+          "origem": [
+            "JourneyAtlasSea115",
+            8,
+            4
+          ],
+          "destino": [
+            "JourneyAtlasSea137",
+            7,
+            1
+          ]
+        },
+        {
+          "script": "JourneyAtlasSwimmer59",
+          "origem": [
+            "JourneyAtlasSea116",
+            2,
+            4
+          ],
+          "destino": [
+            "JourneyAtlasScene021",
+            47,
+            3
+          ]
+        }
+      ],
+      "publico": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+      "costa": "f2738c41be17624735c3417280dc5e119471e169bb2b67e101f716364a2dc526",
+      "dewford": "1efd12dd7a4bfb49b9215fc82cd9fddaac2915a292396a5fdcdf7a0966486fd3",
+      "lavender": "a3280c5089a1f8734ac133f216a45d73a6de15eeaf23f427058976b9e830276b",
+      "vara_e_rival": "c43c700583a8bb2bc447acf096de0350612546ac8455657a67f3c2eae8e2c98c",
+      "four_island": "3559a08fff9dc76e6eaffeac99c5dbd535b95b13cffe38ce8dc975f74e95bf85"
+    },
+    "campo": {
+      "barreiras": {
+        "oeste": [
+          "JourneyAtlasSea137",
+          4,
+          1
+        ],
+        "centro": [
+          "JourneyAtlasScene021",
+          46,
+          3
+        ],
+        "leste": [
+          "JourneyAtlasSea095",
+          25,
+          2
+        ]
+      },
+      "porto": {
+        "norte": [
+          [
+            "JourneyRoute12Shipyard",
+            2,
+            0
+          ],
+          [
+            "JourneyAtlasCoast07",
+            3,
+            7
+          ],
+          [
+            "JourneyRoute12Shipyard",
+            2,
+            0
+          ]
+        ],
+        "sul": [
+          [
+            "JourneyRoute12Shipyard",
+            30,
+            59
+          ],
+          [
+            "JourneyAtlasCoast08",
+            4,
+            0
+          ],
+          [
+            "JourneyRoute12Shipyard",
+            30,
+            59
+          ]
+        ]
+      },
+      "nadadores": {
+        "JourneyAtlasSwimmer5": [
+          "JourneyAtlasScene019",
+          21,
+          14,
+          271
+        ],
+        "JourneyAtlasSwimmer86": [
+          "JourneyAtlasSea137",
+          7,
+          1,
+          270
+        ],
+        "JourneyAtlasSwimmer59": [
+          "JourneyAtlasScene021",
+          47,
+          3,
+          271
+        ]
+      },
+      "corredor_sul": {
+        "extremos": [
+          [
+            "JourneyAtlasSea137",
+            3,
+            4
+          ],
+          [
+            "JourneyAtlasSea139",
+            3,
+            4
+          ]
+        ],
+        "passos": 336,
+        "mapas": [
+          "JourneyAtlasSea137",
+          "JourneyAtlasScene021",
+          "JourneyAtlasSea138",
+          "JourneyAtlasScene019",
+          "JourneyAtlasScene022",
+          "JourneyAtlasSea139"
+        ]
+      }
+    },
+    "telas": {
+      "telas": {
+        "mapa": {
+          "paleta": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+          "zoom_1x_e_retorno": "b12f60f8c316d575cc311945784782bb4c71006e0c3c3cb5caa0abe058486d9b",
+          "zoom_2x": "d0303b696990cc4be8f73f1ec8111f8c99aa7bad46cf8a8fd91fe0311f22f914",
+          "origem_zoom_2x": [
+            0,
+            56
+          ]
+        },
+        "pokedex": {
+          "paleta": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+          "zoom_1x_e_retorno": "b12f60f8c316d575cc311945784782bb4c71006e0c3c3cb5caa0abe058486d9b",
+          "zoom_2x": "f85f0e404822b8e46b958df2bf1c447846538191778f3600ce860e91b49c3825",
+          "origem_zoom_2x": [
+            112,
+            44
+          ]
+        }
+      }
+    },
+    "portos": {
+      "casos": {
+        "JourneyAtlasCoast02-6": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "JourneyAtlasCoast05-4": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "JourneyAtlasCoast05-5": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "JourneyAtlasCoast06-14": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "JourneyAtlasCoast33-11": [
+          "aproximacao",
+          "cidade",
+          "volta"
+        ],
+        "campeao-hoenn": [
+          "inicio",
+          "ida-chegada",
+          "volta-chegada"
+        ],
+        "campeao-kanto": [
+          "inicio",
+          "ida-chegada",
+          "volta-chegada"
+        ],
+        "campeao-sevii": [
+          "inicio",
+          "ida-chegada",
+          "volta-chegada"
+        ]
+      }
+    },
+    "campanha": {
+      "vitorias": [
+        [
+          0,
+          1312,
+          27969
+        ],
+        [
+          1,
+          1313,
+          27971
+        ],
+        [
+          2,
+          1314,
+          27975
+        ],
+        [
+          3,
+          1315,
+          27983
+        ]
+      ],
+      "porygon_depois_do_continue": 2,
+      "good_rod_depois_do_continue": 1,
+      "dewford": {
+        "balcao": {
+          "estoque": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            812
+          ],
+          "compras": [
+            {
+              "item": 65,
+              "comprou": false,
+              "saldo": [
+                198884,
+                198884
+              ],
+              "quantidade": [
+                0,
+                0
+              ]
+            },
+            {
+              "item": 65,
+              "comprou": true,
+              "saldo": [
+                198884,
+                188884
+              ],
+              "quantidade": [
+                0,
+                1
+              ]
+            },
+            {
+              "item": 534,
+              "comprou": true,
+              "saldo": [
+                188884,
+                188864
+              ],
+              "quantidade": [
+                0,
+                1
+              ]
+            },
+            {
+              "item": 812,
+              "comprou": true,
+              "saldo": [
+                188864,
+                188564
+              ],
+              "quantidade": [
+                0,
+                1
+              ]
+            },
+            {
+              "item": 812,
+              "comprou": true,
+              "saldo": [
+                188564,
+                188264
+              ],
+              "quantidade": [
+                1,
+                2
+              ]
+            }
+          ],
+          "uso": [
+            {
+              "item": 65,
+              "confirmou": false,
+              "antes": [
+                54,
+                109,
+                74,
+                136,
+                39,
+                47
+              ],
+              "depois": [
+                54,
+                109,
+                74,
+                136,
+                39,
+                47
+              ],
+              "quantidade": [
+                1,
+                1
+              ]
+            },
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                54,
+                109,
+                74,
+                136,
+                39,
+                47
+              ],
+              "depois": [
+                64,
+                109,
+                74,
+                136,
+                39,
+                47
+              ],
+              "quantidade": [
+                1,
+                0
+              ]
+            },
+            {
+              "item": 534,
+              "confirmou": true,
+              "antes": [
+                64,
+                109,
+                74,
+                136,
+                39,
+                47
+              ],
+              "depois": [
+                54,
+                109,
+                74,
+                136,
+                39,
+                47
+              ],
+              "quantidade": [
+                1,
+                0
+              ]
+            },
+            {
+              "item": 812,
+              "confirmou": true,
+              "antes": [
+                54,
+                109,
+                74,
+                136,
+                39,
+                47
+              ],
+              "depois": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                2,
+                1
+              ]
+            },
+            {
+              "item": 812,
+              "confirmou": true,
+              "antes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                1,
+                1
+              ]
+            }
+          ],
+          "pokemon_inicial": {
+            "pid": 2555981050,
+            "ev": [
+              54,
+              109,
+              74,
+              136,
+              39,
+              47
+            ],
+            "iv": [
+              11,
+              15,
+              13,
+              22,
+              20,
+              25
+            ]
+          },
+          "apos_continue": {
+            "pokemon": {
+              "pid": 2555981050,
+              "ev": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "iv": [
+                11,
+                15,
+                13,
+                22,
+                20,
+                25
+              ]
+            },
+            "saldo": 188264,
+            "mochi": 1
+          },
+          "cancelou_balcao": true,
+          "limites_com_evs_preparados": [
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                250,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                252,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                3,
+                2
+              ]
+            },
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                252,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                252,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                2,
+                2
+              ]
+            },
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                8,
+                252,
+                246,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                12,
+                252,
+                246,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                2,
+                1
+              ]
+            },
+            {
+              "item": 65,
+              "confirmou": true,
+              "antes": [
+                12,
+                252,
+                246,
+                0,
+                0,
+                0
+              ],
+              "depois": [
+                12,
+                252,
+                246,
+                0,
+                0,
+                0
+              ],
+              "quantidade": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "porto": {
+          "origem": "JourneyDewfordHarbor",
+          "posicao_inicial": [
+            11,
+            14
+          ],
+          "chegada": [
+            1,
+            16
+          ],
+          "insignias_hoenn": 6,
+          "passos_apos_sair_do_porto": [
+            "sul × 13",
+            "oeste × 4"
+          ],
+          "compra": {
+            "item": 812,
+            "comprou": true,
+            "saldo": [
+              99380,
+              99080
+            ],
+            "quantidade": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "save_174_recuperado": "2ec2c0510f7984aa7520cdb43d6cb9ed44c75d75e744172620ed7bb71bca27ca"
+    },
+    "four_island_e_mapas": {
+      "mapas": 2047,
+      "terrenos_alterados": [
+        "JourneyAtlasCoast25",
+        "JourneyAtlasCoast26",
+        "JourneyAtlasScene007",
+        "JourneyAtlasScene016",
+        "JourneyAtlasScene021",
+        "JourneyAtlasSea080",
+        "JourneyAtlasSea081",
+        "JourneyAtlasSea082",
+        "JourneyAtlasSea085",
+        "JourneyAtlasSea091",
+        "JourneyAtlasSea092",
+        "JourneyAtlasSea094",
+        "JourneyAtlasSea095",
+        "JourneyAtlasSea099",
+        "JourneyAtlasSea110",
+        "JourneyAtlasSea115",
+        "JourneyAtlasSea116",
+        "JourneyAtlasSea126",
+        "JourneyAtlasSea137"
+      ],
+      "ilha": {
+        "divisa": {
+          "edicao": "Hard",
+          "versao": "integrada",
+          "rom_sha256": "9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7",
+          "bateria_sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+          "map_id": "MAP_FOUR_ISLAND",
+          "progresso": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                37
+              ],
+              [
+                919306380,
+                1896592681,
+                9
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                10
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2
+          },
+          "primeira_casa": [
+            0,
+            35
+          ],
+          "confirmacoes_da_cena": 11,
+          "variavel_da_cena": [
+            16774,
+            0,
+            1
+          ],
+          "estado": "ida, Continue e volta",
+          "grupo_numero": [
+            37,
+            15
+          ],
+          "depois_continue": [
+            0,
+            35
+          ],
+          "save_sha256": "a743b2ed841ef8bc1ab014ae062edb203d18df97ca8742ea1de76cc0ee36d717",
+          "surf_depois_continue": true,
+          "retorno": [
+            7,
+            6
+          ],
+          "revisita_sem_cena": [
+            0,
+            35
+          ]
+        },
+        "primeira visita por terra": {
+          "edicao": "Hard",
+          "versao": "integrada",
+          "rom_sha256": "9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7",
+          "bateria_sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+          "map_id": "MAP_FOUR_ISLAND",
+          "progresso": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                37
+              ],
+              [
+                919306380,
+                1896592681,
+                9
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                10
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2
+          },
+          "primeira_casa": [
+            25,
+            15
+          ],
+          "confirmacoes_da_cena": 12,
+          "variavel_da_cena": [
+            16774,
+            0,
+            1
+          ],
+          "estado": "ida, Continue e volta",
+          "grupo_numero": [
+            37,
+            15
+          ],
+          "depois_continue": [
+            24,
+            15
+          ],
+          "save_sha256": "bff8f1badb69751dc3d3deb7c8c57aa35ae9951611bcc0bbb21aa926c142c153",
+          "surf_depois_continue": false,
+          "retorno": [
+            4,
+            7
+          ]
+        }
+      }
+    },
+    "rotas_e_saves": {
+      "saves": {
+        "A": {
+          "first": [
+            [
+              90,
+              94
+            ],
+            [
+              8,
+              17
+            ],
+            10
+          ],
+          "second": [
+            [
+              90,
+              94
+            ],
+            [
+              8,
+              17
+            ],
+            10
+          ],
+          "saved_sha256": "d779279864f3aacb971f4ed944014197d7718c33b41a3ed271d6e8253dce7934"
+        },
+        "B": {
+          "first": [
+            [
+              93,
+              0
+            ],
+            [
+              4,
+              6
+            ],
+            10
+          ],
+          "second": [
+            [
+              93,
+              0
+            ],
+            [
+              4,
+              6
+            ],
+            10
+          ],
+          "saved_sha256": "0f99d8987cba6392a86e5c8ac9910f1225ff2d19d2b59f66307b8ba98581b276"
+        },
+        "E": {
+          "first": [
+            [
+              91,
+              75
+            ],
+            [
+              15,
+              18
+            ],
+            10
+          ],
+          "second": [
+            [
+              91,
+              75
+            ],
+            [
+              15,
+              18
+            ],
+            10
+          ],
+          "saved_sha256": "0b28ece7da2684bdeb59c0cf7a47ba68cb7a01571be8cf2bd4ad0a1a91701b32"
+        }
+      },
+      "barriers": [
+        "A-west",
+        "A-south",
+        "A-north-shore",
+        "A-east-shore",
+        "A-island",
+        "B-north",
+        "B-east",
+        "E-west",
+        "E-east"
+      ],
+      "trips": {
+        "A": {
+          "waypoints": [
+            [
+              "JourneyAtlasSea101",
+              12,
+              12
+            ],
+            [
+              "JourneyAtlasSea101",
+              12,
+              28
+            ],
+            [
+              "JourneyAtlasScene015",
+              30,
+              37
+            ],
+            [
+              "JourneyAtlasScene015",
+              20,
+              31
+            ],
+            [
+              "JourneyAtlasScene015",
+              20,
+              30
+            ],
+            [
+              "JourneyAtlasScene015",
+              20,
+              31
+            ],
+            [
+              "JourneyAtlasScene015",
+              30,
+              37
+            ],
+            [
+              "JourneyAtlasSea101",
+              12,
+              28
+            ],
+            [
+              "JourneyAtlasSea101",
+              12,
+              12
+            ]
+          ],
+          "steps": 178
+        },
+        "B": {
+          "waypoints": [
+            [
+              "JourneyAtlasSea300",
+              4,
+              4
+            ],
+            [
+              "JourneyAtlasSea300",
+              20,
+              4
+            ],
+            [
+              "JourneyAtlasSea300",
+              20,
+              20
+            ],
+            [
+              "JourneyAtlasSea300",
+              20,
+              4
+            ],
+            [
+              "JourneyAtlasSea300",
+              4,
+              4
+            ]
+          ],
+          "steps": 64
+        },
+        "E": {
+          "waypoints": [
+            [
+              "JourneyAtlasSea187",
+              4,
+              20
+            ],
+            [
+              "JourneyAtlasSea170",
+              4,
+              2
+            ],
+            [
+              "JourneyAtlasScene028",
+              18,
+              2
+            ],
+            [
+              "JourneyAtlasScene028",
+              15,
+              18
+            ],
+            [
+              "JourneyAtlasScene028",
+              18,
+              2
+            ],
+            [
+              "JourneyAtlasSea170",
+              4,
+              2
+            ],
+            [
+              "JourneyAtlasSea187",
+              4,
+              20
+            ]
+          ],
+          "steps": 166
+        }
+      },
+      "crossings": [
+        [
+          "JourneyAtlasSea101",
+          "JourneyAtlasSea107",
+          15
+        ],
+        [
+          "JourneyAtlasSea107",
+          "JourneyAtlasScene015",
+          15
+        ],
+        [
+          "JourneyAtlasScene015",
+          "JourneyAtlasSea107",
+          15
+        ],
+        [
+          "JourneyAtlasSea107",
+          "JourneyAtlasSea101",
+          15
+        ],
+        [
+          "JourneyAtlasSea187",
+          "JourneyAtlasSea170",
+          15
+        ],
+        [
+          "JourneyAtlasSea170",
+          "JourneyAtlasScene028",
+          15
+        ],
+        [
+          "JourneyAtlasScene028",
+          "JourneyAtlasSea170",
+          15
+        ],
+        [
+          "JourneyAtlasSea170",
+          "JourneyAtlasSea187",
+          15
+        ]
+      ],
+      "dry_landing": [
+        "JourneyAtlasScene015",
+        20,
+        30
+      ]
+    },
+    "matt": {
+      "save_sha256": "f90eda4e739296f94e8a970ea9ee7ab3412a2e3986bbefcee0e3bd6abfb4e4a6",
+      "actors_on_continue": [
+        1,
+        4,
+        255
+      ],
+      "after_battle_save_sha256": "cc5a2ed9f43473b90d49720a72747ae0e0b42740b2c5132110345e65c280f223",
+      "actors_on_revisit": [
+        255
+      ],
+      "gym_before_escape_keeps_grunts": true,
+      "gym_after_escape_hides_grunts": true,
+      "before_theft_preserves_hidden_flag": true
+    },
+    "reproducao_no_174": {
+      "rom_sha256": "c43c700583a8bb2bc447acf096de0350612546ac8455657a67f3c2eae8e2c98c",
+      "porygon_antes": 1,
+      "porygon_depois": 27969,
+      "treinador": 1312
+    }
+  }
+}

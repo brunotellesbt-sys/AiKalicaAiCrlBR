@@ -1,0 +1,534 @@
+{
+  "edition": "Normal",
+  "rom_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+  "gyms": {
+    "MORTY": [
+      {
+        "trainer": 1769,
+        "blind_spot": [
+          15,
+          42
+        ],
+        "detected_at": [
+          14,
+          42
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          14,
+          43
+        ]
+      },
+      {
+        "trainer": 1770,
+        "blind_spot": [
+          11,
+          29
+        ],
+        "detected_at": [
+          11,
+          30
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          12,
+          30
+        ]
+      },
+      {
+        "trainer": 1771,
+        "blind_spot": [
+          16,
+          20
+        ],
+        "detected_at": [
+          17,
+          20
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          17,
+          19
+        ]
+      },
+      {
+        "trainer": 1772,
+        "blind_spot": [
+          22,
+          15
+        ],
+        "detected_at": [
+          22,
+          14
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          21,
+          14
+        ]
+      }
+    ],
+    "WHITNEY": [
+      {
+        "trainer": 1773,
+        "blind_spot": [
+          15,
+          43
+        ],
+        "detected_at": [
+          14,
+          43
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          14,
+          44
+        ]
+      },
+      {
+        "trainer": 1774,
+        "blind_spot": [
+          10,
+          26
+        ],
+        "detected_at": [
+          10,
+          27
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          11,
+          27
+        ]
+      },
+      {
+        "trainer": 1775,
+        "blind_spot": [
+          20,
+          9
+        ],
+        "detected_at": [
+          21,
+          9
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          21,
+          8
+        ]
+      },
+      {
+        "trainer": 1776,
+        "blind_spot": [
+          32,
+          24
+        ],
+        "detected_at": [
+          32,
+          23
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          31,
+          23
+        ]
+      }
+    ],
+    "STEVEN": [
+      {
+        "trainer": 1777,
+        "blind_spot": [
+          15,
+          55
+        ],
+        "detected_at": [
+          14,
+          55
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          14,
+          56
+        ]
+      },
+      {
+        "trainer": 1778,
+        "blind_spot": [
+          11,
+          44
+        ],
+        "detected_at": [
+          11,
+          45
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          12,
+          45
+        ]
+      },
+      {
+        "trainer": 1779,
+        "blind_spot": [
+          23,
+          25
+        ],
+        "detected_at": [
+          24,
+          25
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          24,
+          24
+        ]
+      },
+      {
+        "trainer": 1780,
+        "blind_spot": [
+          26,
+          22
+        ],
+        "detected_at": [
+          26,
+          21
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          25,
+          21
+        ]
+      }
+    ],
+    "BUGSY": [
+      {
+        "trainer": 1781,
+        "blind_spot": [
+          19,
+          46
+        ],
+        "detected_at": [
+          18,
+          46
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          18,
+          47
+        ]
+      },
+      {
+        "trainer": 1782,
+        "blind_spot": [
+          12,
+          34
+        ],
+        "detected_at": [
+          12,
+          35
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          13,
+          35
+        ]
+      },
+      {
+        "trainer": 1783,
+        "blind_spot": [
+          22,
+          25
+        ],
+        "detected_at": [
+          22,
+          24
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          21,
+          24
+        ]
+      },
+      {
+        "trainer": 1784,
+        "blind_spot": [
+          34,
+          14
+        ],
+        "detected_at": [
+          35,
+          14
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          35,
+          13
+        ]
+      }
+    ],
+    "CANDICE": [
+      {
+        "trainer": 1785,
+        "blind_spot": [
+          16,
+          54
+        ],
+        "detected_at": [
+          15,
+          54
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          15,
+          55
+        ]
+      },
+      {
+        "trainer": 1786,
+        "blind_spot": [
+          34,
+          32
+        ],
+        "detected_at": [
+          34,
+          31
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          33,
+          31
+        ]
+      },
+      {
+        "trainer": 1787,
+        "blind_spot": [
+          22,
+          20
+        ],
+        "detected_at": [
+          23,
+          20
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          23,
+          19
+        ]
+      },
+      {
+        "trainer": 1788,
+        "blind_spot": [
+          13,
+          13
+        ],
+        "detected_at": [
+          13,
+          14
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          14,
+          14
+        ]
+      }
+    ],
+    "CLAIR": [
+      {
+        "trainer": 1789,
+        "blind_spot": [
+          23,
+          53
+        ],
+        "detected_at": [
+          23,
+          54
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          24,
+          54
+        ]
+      },
+      {
+        "trainer": 1790,
+        "blind_spot": [
+          28,
+          52
+        ],
+        "detected_at": [
+          27,
+          52
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          27,
+          53
+        ]
+      },
+      {
+        "trainer": 1791,
+        "blind_spot": [
+          30,
+          36
+        ],
+        "detected_at": [
+          30,
+          35
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          29,
+          35
+        ]
+      },
+      {
+        "trainer": 1792,
+        "blind_spot": [
+          25,
+          20
+        ],
+        "detected_at": [
+          26,
+          20
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          26,
+          19
+        ]
+      }
+    ],
+    "KAREN": [
+      {
+        "trainer": 1793,
+        "blind_spot": [
+          16,
+          51
+        ],
+        "detected_at": [
+          15,
+          51
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          15,
+          52
+        ]
+      },
+      {
+        "trainer": 1794,
+        "blind_spot": [
+          10,
+          26
+        ],
+        "detected_at": [
+          10,
+          27
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          11,
+          27
+        ]
+      },
+      {
+        "trainer": 1795,
+        "blind_spot": [
+          24,
+          7
+        ],
+        "detected_at": [
+          25,
+          7
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          25,
+          6
+        ]
+      },
+      {
+        "trainer": 1796,
+        "blind_spot": [
+          40,
+          28
+        ],
+        "detected_at": [
+          40,
+          27
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          39,
+          27
+        ]
+      }
+    ],
+    "OAK": [
+      {
+        "trainer": 1797,
+        "blind_spot": [
+          33,
+          49
+        ],
+        "detected_at": [
+          32,
+          49
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          32,
+          50
+        ]
+      },
+      {
+        "trainer": 1798,
+        "blind_spot": [
+          36,
+          39
+        ],
+        "detected_at": [
+          36,
+          38
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          35,
+          38
+        ]
+      },
+      {
+        "trainer": 1799,
+        "blind_spot": [
+          20,
+          24
+        ],
+        "detected_at": [
+          20,
+          25
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          21,
+          25
+        ]
+      },
+      {
+        "trainer": 1800,
+        "blind_spot": [
+          21,
+          7
+        ],
+        "detected_at": [
+          22,
+          7
+        ],
+        "distance": 6,
+        "wall_beyond": [
+          22,
+          6
+        ]
+      }
+    ]
+  }
+}

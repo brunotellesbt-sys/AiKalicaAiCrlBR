@@ -1,0 +1,182 @@
+{
+  "sites": [
+    {
+      "map": "PalletTown_Frlg",
+      "map_id": 9472,
+      "tile": [
+        21,
+        24
+      ],
+      "approach": [
+        20,
+        24
+      ],
+      "badges": 19,
+      "rival_slot": 0,
+      "local_id": 5
+    },
+    {
+      "map": "Route107",
+      "map_id": 22,
+      "tile": [
+        1,
+        5
+      ],
+      "approach": [
+        1,
+        4
+      ],
+      "badges": 20,
+      "rival_slot": 2,
+      "local_id": 10
+    },
+    {
+      "map": "Route19_Frlg",
+      "map_id": 9509,
+      "tile": [
+        1,
+        16
+      ],
+      "approach": [
+        2,
+        16
+      ],
+      "badges": 21,
+      "rival_slot": 0,
+      "local_id": 14
+    }
+  ],
+  "editions": {
+    "Normal": {
+      "parent": "#178",
+      "input_sha256": "fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084",
+      "output_sha256": "67fea5dddbc59804ea19437fd9552fafbc9fe86b7da1e19223ee6f6a5a848110",
+      "patch": "Pokemon-Journey-Gen1-4-Normal-rival-reunions.bps",
+      "patch_sha256": "0eef93ddd346b35bc75fc1f846cf6289e9e2164f69e30c2506a88db11cb6a145"
+    },
+    "Hard": {
+      "parent": "#178",
+      "input_sha256": "9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7",
+      "output_sha256": "52f43939d424f5f5acdc1cf5869c6382f60a3602217daa8d5426c4ef76fd6bfe",
+      "patch": "Pokemon-Journey-Gen1-4-Hard-rival-reunions.bps",
+      "patch_sha256": "fdccf48fdbfa60f5213988e12666223aa840682d3460d9fa120e0b371621a58b"
+    }
+  },
+  "teams": {
+    "Red": [
+      [
+        3,
+        18,
+        26,
+        143,
+        131
+      ],
+      [
+        3,
+        18,
+        26,
+        59,
+        143,
+        131
+      ],
+      [
+        3,
+        18,
+        26,
+        59,
+        143
+      ]
+    ],
+    "Leaf": [
+      [
+        6,
+        45,
+        53,
+        57,
+        36
+      ],
+      [
+        6,
+        45,
+        53,
+        57,
+        36,
+        135
+      ],
+      [
+        6,
+        45,
+        53,
+        36,
+        135
+      ]
+    ],
+    "Brendan": [
+      [
+        254,
+        286,
+        277,
+        295,
+        310
+      ],
+      [
+        254,
+        286,
+        277,
+        295,
+        310,
+        330
+      ],
+      [
+        254,
+        286,
+        295,
+        310,
+        330
+      ]
+    ],
+    "May": [
+      [
+        260,
+        264,
+        282,
+        279,
+        306
+      ],
+      [
+        260,
+        264,
+        282,
+        279,
+        306,
+        359
+      ],
+      [
+        260,
+        264,
+        282,
+        306,
+        359
+      ]
+    ]
+  },
+  "save_var": "0x407F",
+  "payload_offset": "0x4ed000",
+  "payload_size": 4952,
+  "with_gym_gates": {
+    "Normal": {
+      "parent": "#178 + #176",
+      "input_sha256": "ea6f0b53062b8968f54263b4cda1286bfca9ab0232361e455e8b4c9be8e709d8",
+      "output_sha256": "8af5decf627fdaa9f4d4167bcf8543ebf80e8a6a63c4afe613baaaa1b66e3864",
+      "patch": "with-gym-gates/Pokemon-Journey-Gen1-4-Normal-rival-reunions.bps",
+      "patch_sha256": "fa990000aa36b2a67af4fd325d6afb010025f51b11501f0890351e231e56dac1"
+    },
+    "Hard": {
+      "parent": "#178 + #176",
+      "input_sha256": "749f8388488f4a65eb59370b7ac00bbc1659fb1fd35ac8d21d51d72d50d4c090",
+      "output_sha256": "f5d84855e7cd2ee43f7dae5f08546802ca20a4617f64dac59e34eb6fb71d9c50",
+      "patch": "with-gym-gates/Pokemon-Journey-Gen1-4-Hard-rival-reunions.bps",
+      "patch_sha256": "2544c0892bc318c338377754146536b22e06d8429f3b64b8842c9f6fad247a59"
+    }
+  }
+}

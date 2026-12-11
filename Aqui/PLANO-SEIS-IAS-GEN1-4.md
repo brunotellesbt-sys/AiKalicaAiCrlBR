@@ -74,9 +74,9 @@ As instruções de design e detecção dos treinadores detalham a revisão já p
 
 ### Ritmo da campanha e encontros dos rivais
 
-A IA 6 detalha os três encontros dos rivais normais após as 19ª, 20ª e 21ª insígnias e confere os intervalos 8–10 e 16–17 com apoio da IA 2. [Locais fixos, equipes e testes](roteiros-gen1-4/README.md#rivais-após-a-19ª-20ª-e-21ª-insígnias)
+A IA 6 entregou os reencontros após a 19ª, 20ª e 21ª insígnias. O mGBA confirmou os marcos, as duas ordens de visita e a compatibilidade com Eren e a entrada Galactic. A IA 6 confere os intervalos 8–10 e 16–17 com apoio da IA 2. [Patches, locais e provas](../mods/hoenn/gen1-4-rival-reunions/README.md)
 
-A IA 6 também planeja o [capítulo do terceiro rival entre regiões](roteiros-gen1-4/README.md#capítulo-do-terceiro-rival-entre-regiões), com quatro duelos obrigatórios em pontos fixos e travas de ginásio testadas nas duas ordens de abertura.
+A candidata da IA 6 tem quatro duelos em portos fixos e travas de ginásio nos quatro marcos. O mGBA confirmou os limites e a liberação após a vitória em Vermilion nas duas edições. As duas progressões completas de ginásios e o balanceamento com equipes de campanha continuam pendentes, por isso o total comprovado permanece em **20 de 32 entregas (62,5%)**. [Patches e provas do capítulo](../mods/hoenn/gen1-4-third-rival-gates/README.md)
 
 
 ### Cronograma revisado após o PR #165
@@ -93,6 +93,6 @@ A IA 6 também planeja o [capítulo do terceiro rival entre regiões](roteiros-g
 | **6 · Interiores, roteiro dos rivais e início de campanha** | **30 h.** Cruzar os 166 IDs e validar os quatro pontos, as travas e os três locais dos reencontros. Conferir os intervalos 8–10 e 16–17. | **30 h.** Implementar os quatro duelos entre regiões, os reencontros após 19, 20 e 21 e a Good Rod entregue pelo pai. Coordenar a Hard com a IA 2. | **30 h.** Testar ordens de ginásio e portos, derrotas, saves antigos, abertura e pesca. Entregar resultados dos interiores e roteiro testado. | **90 h** |
 | **Total** | **164 h** | **164 h** | **164 h** | **492 h** |
 
-A IA 2 reuniu as provas dos acessos terrestres e marítimos em uma matriz por ID. O lote inclui a correção da primeira visita a Four Island e separa os percursos públicos dos confirmados na candidata corrigida. [Matriz dos 144 mapas, saves e acessos pendentes](provas-ia2-gen1-4/acessos-dirigidos/README.md)
+A IA 2 classificou os 144 IDs. Cada candidata do #175 tem 142 mapas com percurso confirmado e duas entradas de uso estrutural ou protótipo. Na pública são 141 percursos por edição. A comparação da campanha Hard por ordem dos ginásios segue em andamento. [Matriz dos 144 IDs, saves e salas de evento](provas-ia2-gen1-4/salas-de-evento/README.md)
 
 Os totais propostos para as travas do terceiro rival precisam de prova de acesso na primeira semana. A IA 4 depende do ponto de desembarque acertado com a IA 3 para fechar a entrada marítima. A IA 5 confere os encontros e a AREA nos mapas entregues. A publicação fecha depois da validação comum, com os três saves de referência por edição previstos no esboço.
