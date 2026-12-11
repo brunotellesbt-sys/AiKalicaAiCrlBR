@@ -1,0 +1,2651 @@
+{
+  "edition": "Hard",
+  "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+  "battery_sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+  "results": [
+    {
+      "map_id": "MAP_ABANDONED_SHIP_CAPTAINS_OFFICE",
+      "indices": [
+        24,
+        63
+      ],
+      "dimensions": [
+        9,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        24,
+        54
+      ],
+      "porta_externa": [
+        12,
+        5
+      ],
+      "porta_interna": [
+        7,
+        6
+      ],
+      "arrival": [
+        7,
+        6
+      ],
+      "return": [
+        12,
+        6
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_CORRIDORS_1F",
+      "indices": [
+        24,
+        55
+      ],
+      "dimensions": [
+        18,
+        12
+      ],
+      "registered_exits": 12,
+      "status": "percurso",
+      "exterior": [
+        24,
+        54
+      ],
+      "porta_externa": [
+        13,
+        9
+      ],
+      "porta_interna": [
+        8,
+        11
+      ],
+      "arrival": [
+        8,
+        11
+      ],
+      "return": [
+        13,
+        10
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_CORRIDORS_B1F",
+      "indices": [
+        24,
+        57
+      ],
+      "dimensions": [
+        13,
+        10
+      ],
+      "registered_exits": 8,
+      "status": "percurso",
+      "exterior": [
+        24,
+        58
+      ],
+      "porta_externa": [
+        4,
+        1
+      ],
+      "porta_interna": [
+        5,
+        7
+      ],
+      "arrival": [
+        5,
+        7
+      ],
+      "return": [
+        4,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_DECK",
+      "indices": [
+        24,
+        54
+      ],
+      "dimensions": [
+        23,
+        21
+      ],
+      "registered_exits": 5,
+      "status": "percurso",
+      "exterior": [
+        0,
+        23
+      ],
+      "porta_externa": [
+        29,
+        6
+      ],
+      "porta_interna": [
+        13,
+        15
+      ],
+      "arrival": [
+        13,
+        15
+      ],
+      "return": [
+        29,
+        6
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS",
+      "indices": [
+        24,
+        65
+      ],
+      "dimensions": [
+        13,
+        11
+      ],
+      "registered_exits": 6,
+      "status": "percurso",
+      "exterior": [
+        24,
+        66
+      ],
+      "porta_externa": [
+        21,
+        1
+      ],
+      "porta_interna": [
+        6,
+        3
+      ],
+      "arrival": [
+        6,
+        3
+      ],
+      "return": [
+        21,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+      "indices": [
+        24,
+        66
+      ],
+      "dimensions": [
+        44,
+        15
+      ],
+      "registered_exits": 10,
+      "status": "percurso",
+      "exterior": [
+        24,
+        65
+      ],
+      "porta_externa": [
+        9,
+        8
+      ],
+      "porta_interna": [
+        36,
+        14
+      ],
+      "arrival": [
+        36,
+        14
+      ],
+      "return": [
+        9,
+        9
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_ROOMS2_1F",
+      "indices": [
+        24,
+        62
+      ],
+      "dimensions": [
+        9,
+        17
+      ],
+      "registered_exits": 3,
+      "status": "percurso",
+      "exterior": [
+        24,
+        55
+      ],
+      "porta_externa": [
+        3,
+        9
+      ],
+      "porta_interna": [
+        4,
+        16
+      ],
+      "arrival": [
+        4,
+        16
+      ],
+      "return": [
+        3,
+        10
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_ROOMS2_B1F",
+      "indices": [
+        24,
+        59
+      ],
+      "dimensions": [
+        18,
+        8
+      ],
+      "registered_exits": 4,
+      "status": "percurso",
+      "exterior": [
+        24,
+        57
+      ],
+      "porta_externa": [
+        3,
+        4
+      ],
+      "porta_interna": [
+        4,
+        7
+      ],
+      "arrival": [
+        4,
+        7
+      ],
+      "return": [
+        3,
+        5
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_ROOMS_1F",
+      "indices": [
+        24,
+        56
+      ],
+      "dimensions": [
+        18,
+        17
+      ],
+      "registered_exits": 6,
+      "status": "percurso",
+      "exterior": [
+        24,
+        55
+      ],
+      "porta_externa": [
+        11,
+        9
+      ],
+      "porta_interna": [
+        4,
+        16
+      ],
+      "arrival": [
+        4,
+        16
+      ],
+      "return": [
+        11,
+        10
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_ROOMS_B1F",
+      "indices": [
+        24,
+        58
+      ],
+      "dimensions": [
+        27,
+        8
+      ],
+      "registered_exits": 3,
+      "status": "percurso",
+      "exterior": [
+        24,
+        57
+      ],
+      "porta_externa": [
+        5,
+        7
+      ],
+      "porta_interna": [
+        4,
+        1
+      ],
+      "arrival": [
+        4,
+        2
+      ],
+      "return": [
+        5,
+        7
+      ]
+    },
+    {
+      "map_id": "MAP_ABANDONED_SHIP_ROOM_B1F",
+      "indices": [
+        24,
+        61
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "pendente_de_percurso",
+      "tentativas": [
+        [
+          [
+            24,
+            57
+          ],
+          [
+            11,
+            4
+          ],
+          64
+        ],
+        [
+          [
+            24,
+            57
+          ],
+          [
+            11,
+            4
+          ],
+          64
+        ]
+      ]
+    },
+    {
+      "map_id": "MAP_AQUA_HIDEOUT_1F",
+      "indices": [
+        24,
+        23
+      ],
+      "dimensions": [
+        28,
+        30
+      ],
+      "registered_exits": 3,
+      "status": "percurso",
+      "exterior": [
+        24,
+        24
+      ],
+      "porta_externa": [
+        29,
+        1
+      ],
+      "porta_interna": [
+        22,
+        1
+      ],
+      "arrival": [
+        22,
+        2
+      ],
+      "return": [
+        29,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_AQUA_HIDEOUT_B1F",
+      "indices": [
+        24,
+        24
+      ],
+      "dimensions": [
+        51,
+        24
+      ],
+      "registered_exits": 25,
+      "status": "percurso",
+      "exterior": [
+        24,
+        23
+      ],
+      "porta_externa": [
+        22,
+        1
+      ],
+      "porta_interna": [
+        29,
+        1
+      ],
+      "arrival": [
+        29,
+        2
+      ],
+      "return": [
+        22,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_AQUA_HIDEOUT_B2F",
+      "indices": [
+        24,
+        25
+      ],
+      "dimensions": [
+        34,
+        24
+      ],
+      "registered_exits": 10,
+      "status": "percurso",
+      "exterior": [
+        24,
+        24
+      ],
+      "porta_externa": [
+        18,
+        1
+      ],
+      "porta_interna": [
+        18,
+        1
+      ],
+      "arrival": [
+        18,
+        2
+      ],
+      "return": [
+        18,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_BIRTH_ISLAND_EXTERIOR",
+      "indices": [
+        26,
+        58
+      ],
+      "dimensions": [
+        30,
+        30
+      ],
+      "registered_exits": 1,
+      "status": "percurso",
+      "exterior": [
+        26,
+        59
+      ],
+      "porta_externa": [
+        8,
+        2
+      ],
+      "porta_interna": [
+        15,
+        24
+      ],
+      "arrival": [
+        15,
+        24
+      ],
+      "return": [
+        8,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_FARAWAY_ISLAND_ENTRANCE",
+      "indices": [
+        26,
+        56
+      ],
+      "dimensions": [
+        34,
+        46
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        57
+      ],
+      "porta_externa": [
+        12,
+        19
+      ],
+      "porta_interna": [
+        22,
+        7
+      ],
+      "arrival": [
+        22,
+        8
+      ],
+      "return": [
+        12,
+        19
+      ]
+    },
+    {
+      "map_id": "MAP_FARAWAY_ISLAND_INTERIOR",
+      "indices": [
+        26,
+        57
+      ],
+      "dimensions": [
+        29,
+        26
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        56
+      ],
+      "porta_externa": [
+        22,
+        7
+      ],
+      "porta_interna": [
+        12,
+        19
+      ],
+      "arrival": [
+        12,
+        19
+      ],
+      "return": [
+        22,
+        8
+      ]
+    },
+    {
+      "map_id": "MAP_MARINE_CAVE_END",
+      "indices": [
+        24,
+        103
+      ],
+      "dimensions": [
+        27,
+        30
+      ],
+      "registered_exits": 1,
+      "status": "percurso",
+      "exterior": [
+        24,
+        102
+      ],
+      "porta_externa": [
+        14,
+        1
+      ],
+      "porta_interna": [
+        20,
+        4
+      ],
+      "arrival": [
+        20,
+        4
+      ],
+      "return": [
+        14,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_MARINE_CAVE_ENTRANCE",
+      "indices": [
+        24,
+        102
+      ],
+      "dimensions": [
+        20,
+        20
+      ],
+      "registered_exits": 1,
+      "status": "percurso",
+      "exterior": [
+        24,
+        103
+      ],
+      "porta_externa": [
+        20,
+        4
+      ],
+      "porta_interna": [
+        14,
+        1
+      ],
+      "arrival": [
+        14,
+        2
+      ],
+      "return": [
+        20,
+        4
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_1F",
+      "indices": [
+        36,
+        36
+      ],
+      "dimensions": [
+        17,
+        26
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        54
+      ],
+      "porta_externa": [
+        4,
+        2
+      ],
+      "porta_interna": [
+        8,
+        4
+      ],
+      "arrival": [
+        8,
+        4
+      ],
+      "return": [
+        4,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_B1F",
+      "indices": [
+        26,
+        69
+      ],
+      "dimensions": [
+        23,
+        11
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        68
+      ],
+      "porta_externa": [
+        10,
+        5
+      ],
+      "porta_interna": [
+        4,
+        3
+      ],
+      "arrival": [
+        4,
+        3
+      ],
+      "return": [
+        10,
+        5
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_B1F_FRLG",
+      "indices": [
+        36,
+        54
+      ],
+      "dimensions": [
+        17,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        36
+      ],
+      "porta_externa": [
+        8,
+        4
+      ],
+      "porta_interna": [
+        4,
+        2
+      ],
+      "arrival": [
+        4,
+        2
+      ],
+      "return": [
+        8,
+        4
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_FRLG",
+      "indices": [
+        36,
+        38
+      ],
+      "dimensions": [
+        21,
+        23
+      ],
+      "registered_exits": 1,
+      "status": "percurso",
+      "exterior": [
+        36,
+        53
+      ],
+      "porta_externa": [
+        4,
+        4
+      ],
+      "porta_interna": [
+        13,
+        20
+      ],
+      "arrival": [
+        13,
+        20
+      ],
+      "return": [
+        4,
+        4
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B10F",
+      "indices": [
+        36,
+        52
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        53
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B11F",
+      "indices": [
+        36,
+        53
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        52
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B1F",
+      "indices": [
+        36,
+        43
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        55
+      ],
+      "porta_externa": [
+        26,
+        1
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        26,
+        1
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B2F",
+      "indices": [
+        36,
+        44
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        45
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B3F",
+      "indices": [
+        36,
+        45
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        44
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B4F",
+      "indices": [
+        36,
+        46
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        47
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B5F",
+      "indices": [
+        36,
+        47
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        46
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B6F",
+      "indices": [
+        36,
+        48
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        49
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B7F",
+      "indices": [
+        36,
+        49
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        48
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B8F",
+      "indices": [
+        36,
+        50
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        51
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BASE_PATH_B9F",
+      "indices": [
+        36,
+        51
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        50
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_BOTTOM",
+      "indices": [
+        26,
+        87
+      ],
+      "dimensions": [
+        22,
+        22
+      ],
+      "registered_exits": 1,
+      "status": "percurso",
+      "exterior": [
+        26,
+        86
+      ],
+      "porta_externa": [
+        5,
+        5
+      ],
+      "porta_interna": [
+        14,
+        19
+      ],
+      "arrival": [
+        14,
+        19
+      ],
+      "return": [
+        5,
+        5
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN01",
+      "indices": [
+        26,
+        76
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        70
+      ],
+      "porta_externa": [
+        22,
+        6
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        22,
+        6
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN02",
+      "indices": [
+        26,
+        77
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        78
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN03",
+      "indices": [
+        26,
+        78
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        77
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN04",
+      "indices": [
+        26,
+        79
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        80
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN05",
+      "indices": [
+        26,
+        80
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        79
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN06",
+      "indices": [
+        26,
+        81
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        82
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN07",
+      "indices": [
+        26,
+        82
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        81
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN08",
+      "indices": [
+        26,
+        83
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        84
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN09",
+      "indices": [
+        26,
+        84
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        83
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN10",
+      "indices": [
+        26,
+        85
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        86
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_DOWN11",
+      "indices": [
+        26,
+        86
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        85
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_ENTRANCE",
+      "indices": [
+        26,
+        68
+      ],
+      "dimensions": [
+        21,
+        32
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        69
+      ],
+      "porta_externa": [
+        4,
+        3
+      ],
+      "porta_interna": [
+        10,
+        5
+      ],
+      "arrival": [
+        10,
+        5
+      ],
+      "return": [
+        4,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_EXTERIOR",
+      "indices": [
+        26,
+        66
+      ],
+      "dimensions": [
+        21,
+        24
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        67
+      ],
+      "porta_externa": [
+        8,
+        2
+      ],
+      "porta_interna": [
+        10,
+        18
+      ],
+      "arrival": [
+        10,
+        18
+      ],
+      "return": [
+        8,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_FORK",
+      "indices": [
+        26,
+        70
+      ],
+      "dimensions": [
+        27,
+        86
+      ],
+      "registered_exits": 3,
+      "status": "percurso",
+      "exterior": [
+        26,
+        76
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        22,
+        6
+      ],
+      "arrival": [
+        22,
+        6
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_FORK_FRLG",
+      "indices": [
+        36,
+        55
+      ],
+      "dimensions": [
+        30,
+        100
+      ],
+      "registered_exits": 3,
+      "status": "percurso",
+      "exterior": [
+        36,
+        43
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        26,
+        1
+      ],
+      "arrival": [
+        26,
+        1
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_SUMMIT",
+      "indices": [
+        36,
+        37
+      ],
+      "dimensions": [
+        19,
+        25
+      ],
+      "registered_exits": 1,
+      "status": "percurso",
+      "exterior": [
+        36,
+        42
+      ],
+      "porta_externa": [
+        4,
+        4
+      ],
+      "porta_interna": [
+        10,
+        18
+      ],
+      "arrival": [
+        10,
+        18
+      ],
+      "return": [
+        4,
+        4
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_SUMMIT_PATH_2F",
+      "indices": [
+        36,
+        39
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        55
+      ],
+      "porta_externa": [
+        3,
+        1
+      ],
+      "porta_interna": [
+        4,
+        4
+      ],
+      "arrival": [
+        4,
+        4
+      ],
+      "return": [
+        3,
+        1
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_SUMMIT_PATH_3F",
+      "indices": [
+        36,
+        40
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        39
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_SUMMIT_PATH_4F",
+      "indices": [
+        36,
+        41
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        42
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_SUMMIT_PATH_5F",
+      "indices": [
+        36,
+        42
+      ],
+      "dimensions": [
+        7,
+        7
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        36,
+        41
+      ],
+      "porta_externa": [
+        2,
+        2
+      ],
+      "porta_interna": [
+        2,
+        2
+      ],
+      "arrival": [
+        2,
+        2
+      ],
+      "return": [
+        2,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_TOP",
+      "indices": [
+        26,
+        75
+      ],
+      "dimensions": [
+        25,
+        28
+      ],
+      "registered_exits": 1,
+      "status": "percurso",
+      "exterior": [
+        26,
+        74
+      ],
+      "porta_externa": [
+        5,
+        5
+      ],
+      "porta_interna": [
+        13,
+        20
+      ],
+      "arrival": [
+        13,
+        20
+      ],
+      "return": [
+        5,
+        5
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_UP1",
+      "indices": [
+        26,
+        71
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        70
+      ],
+      "porta_externa": [
+        4,
+        6
+      ],
+      "porta_interna": [
+        5,
+        5
+      ],
+      "arrival": [
+        5,
+        5
+      ],
+      "return": [
+        4,
+        6
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_UP2",
+      "indices": [
+        26,
+        72
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        71
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_UP3",
+      "indices": [
+        26,
+        73
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        74
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_NAVEL_ROCK_UP4",
+      "indices": [
+        26,
+        74
+      ],
+      "dimensions": [
+        9,
+        8
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        26,
+        73
+      ],
+      "porta_externa": [
+        3,
+        3
+      ],
+      "porta_interna": [
+        3,
+        3
+      ],
+      "arrival": [
+        3,
+        3
+      ],
+      "return": [
+        3,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ENTRANCE",
+      "indices": [
+        24,
+        27
+      ],
+      "dimensions": [
+        20,
+        20
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        24,
+        28
+      ],
+      "porta_externa": [
+        5,
+        18
+      ],
+      "porta_interna": [
+        10,
+        1
+      ],
+      "arrival": [
+        10,
+        2
+      ],
+      "return": [
+        5,
+        18
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ROOM1",
+      "indices": [
+        24,
+        28
+      ],
+      "dimensions": [
+        20,
+        21
+      ],
+      "registered_exits": 3,
+      "status": "percurso",
+      "exterior": [
+        24,
+        27
+      ],
+      "porta_externa": [
+        10,
+        1
+      ],
+      "porta_interna": [
+        5,
+        18
+      ],
+      "arrival": [
+        5,
+        18
+      ],
+      "return": [
+        10,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ROOM2",
+      "indices": [
+        24,
+        29
+      ],
+      "dimensions": [
+        18,
+        12
+      ],
+      "registered_exits": 4,
+      "status": "percurso",
+      "exterior": [
+        24,
+        28
+      ],
+      "porta_externa": [
+        6,
+        2
+      ],
+      "porta_interna": [
+        10,
+        7
+      ],
+      "arrival": [
+        10,
+        7
+      ],
+      "return": [
+        6,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ROOM3",
+      "indices": [
+        24,
+        30
+      ],
+      "dimensions": [
+        16,
+        17
+      ],
+      "registered_exits": 3,
+      "status": "percurso",
+      "exterior": [
+        24,
+        34
+      ],
+      "porta_externa": [
+        5,
+        1
+      ],
+      "porta_interna": [
+        9,
+        13
+      ],
+      "arrival": [
+        9,
+        13
+      ],
+      "return": [
+        5,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ROOM4",
+      "indices": [
+        24,
+        31
+      ],
+      "dimensions": [
+        18,
+        19
+      ],
+      "registered_exits": 4,
+      "status": "percurso",
+      "exterior": [
+        24,
+        29
+      ],
+      "porta_externa": [
+        4,
+        10
+      ],
+      "porta_interna": [
+        13,
+        1
+      ],
+      "arrival": [
+        13,
+        2
+      ],
+      "return": [
+        4,
+        10
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ROOM5",
+      "indices": [
+        24,
+        32
+      ],
+      "dimensions": [
+        20,
+        20
+      ],
+      "registered_exits": 3,
+      "status": "percurso",
+      "exterior": [
+        24,
+        31
+      ],
+      "porta_externa": [
+        4,
+        1
+      ],
+      "porta_interna": [
+        15,
+        12
+      ],
+      "arrival": [
+        15,
+        12
+      ],
+      "return": [
+        4,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ROOM6",
+      "indices": [
+        24,
+        33
+      ],
+      "dimensions": [
+        24,
+        23
+      ],
+      "registered_exits": 3,
+      "status": "percurso",
+      "exterior": [
+        24,
+        29
+      ],
+      "porta_externa": [
+        6,
+        1
+      ],
+      "porta_interna": [
+        11,
+        21
+      ],
+      "arrival": [
+        11,
+        21
+      ],
+      "return": [
+        6,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ROOM7",
+      "indices": [
+        24,
+        34
+      ],
+      "dimensions": [
+        23,
+        25
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        24,
+        29
+      ],
+      "porta_externa": [
+        11,
+        1
+      ],
+      "porta_interna": [
+        3,
+        23
+      ],
+      "arrival": [
+        3,
+        23
+      ],
+      "return": [
+        11,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ROOM8",
+      "indices": [
+        24,
+        35
+      ],
+      "dimensions": [
+        11,
+        14
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        24,
+        30
+      ],
+      "porta_externa": [
+        8,
+        1
+      ],
+      "porta_interna": [
+        5,
+        12
+      ],
+      "arrival": [
+        5,
+        12
+      ],
+      "return": [
+        8,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFLOOR_CAVERN_ROOM9",
+      "indices": [
+        24,
+        36
+      ],
+      "dimensions": [
+        27,
+        46
+      ],
+      "registered_exits": 1,
+      "status": "percurso",
+      "exterior": [
+        24,
+        35
+      ],
+      "porta_externa": [
+        5,
+        2
+      ],
+      "porta_interna": [
+        5,
+        4
+      ],
+      "arrival": [
+        5,
+        4
+      ],
+      "return": [
+        5,
+        3
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFOAM_ISLANDS_1F",
+      "indices": [
+        35,
+        83
+      ],
+      "dimensions": [
+        38,
+        24
+      ],
+      "registered_exits": 7,
+      "status": "percurso",
+      "exterior": [
+        35,
+        84
+      ],
+      "porta_externa": [
+        10,
+        6
+      ],
+      "porta_interna": [
+        10,
+        6
+      ],
+      "arrival": [
+        10,
+        6
+      ],
+      "return": [
+        10,
+        6
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFOAM_ISLANDS_B1F",
+      "indices": [
+        35,
+        84
+      ],
+      "dimensions": [
+        38,
+        23
+      ],
+      "registered_exits": 11,
+      "status": "percurso",
+      "exterior": [
+        35,
+        83
+      ],
+      "porta_externa": [
+        10,
+        6
+      ],
+      "porta_interna": [
+        10,
+        6
+      ],
+      "arrival": [
+        10,
+        6
+      ],
+      "return": [
+        10,
+        6
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFOAM_ISLANDS_B2F",
+      "indices": [
+        35,
+        85
+      ],
+      "dimensions": [
+        38,
+        24
+      ],
+      "registered_exits": 11,
+      "status": "percurso",
+      "exterior": [
+        35,
+        86
+      ],
+      "porta_externa": [
+        31,
+        4
+      ],
+      "porta_interna": [
+        32,
+        4
+      ],
+      "arrival": [
+        32,
+        4
+      ],
+      "return": [
+        31,
+        4
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFOAM_ISLANDS_B3F",
+      "indices": [
+        35,
+        86
+      ],
+      "dimensions": [
+        38,
+        24
+      ],
+      "registered_exits": 9,
+      "status": "percurso",
+      "exterior": [
+        35,
+        85
+      ],
+      "porta_externa": [
+        7,
+        17
+      ],
+      "porta_interna": [
+        8,
+        14
+      ],
+      "arrival": [
+        8,
+        14
+      ],
+      "return": [
+        7,
+        17
+      ]
+    },
+    {
+      "map_id": "MAP_SEAFOAM_ISLANDS_B4F",
+      "indices": [
+        35,
+        87
+      ],
+      "dimensions": [
+        38,
+        24
+      ],
+      "registered_exits": 4,
+      "status": "percurso",
+      "exterior": [
+        35,
+        86
+      ],
+      "porta_externa": [
+        12,
+        9
+      ],
+      "porta_interna": [
+        15,
+        9
+      ],
+      "arrival": [
+        15,
+        9
+      ],
+      "return": [
+        12,
+        9
+      ]
+    },
+    {
+      "map_id": "MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM",
+      "indices": [
+        24,
+        46
+      ],
+      "dimensions": [
+        35,
+        35
+      ],
+      "registered_exits": 4,
+      "status": "percurso",
+      "exterior": [
+        0,
+        40
+      ],
+      "porta_externa": [
+        22,
+        19
+      ],
+      "porta_interna": [
+        20,
+        30
+      ],
+      "arrival": [
+        20,
+        30
+      ],
+      "return": [
+        22,
+        20
+      ]
+    },
+    {
+      "map_id": "MAP_SHOAL_CAVE_LOW_TIDE_ICE_ROOM",
+      "indices": [
+        24,
+        83
+      ],
+      "dimensions": [
+        20,
+        30
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        24,
+        49
+      ],
+      "porta_externa": [
+        28,
+        11
+      ],
+      "porta_interna": [
+        17,
+        10
+      ],
+      "arrival": [
+        17,
+        10
+      ],
+      "return": [
+        28,
+        11
+      ]
+    },
+    {
+      "map_id": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+      "indices": [
+        24,
+        47
+      ],
+      "dimensions": [
+        46,
+        38
+      ],
+      "registered_exits": 12,
+      "status": "percurso",
+      "exterior": [
+        24,
+        49
+      ],
+      "porta_externa": [
+        7,
+        2
+      ],
+      "porta_interna": [
+        19,
+        14
+      ],
+      "arrival": [
+        19,
+        14
+      ],
+      "return": [
+        7,
+        2
+      ]
+    },
+    {
+      "map_id": "MAP_SHOAL_CAVE_LOW_TIDE_LOWER_ROOM",
+      "indices": [
+        24,
+        49
+      ],
+      "dimensions": [
+        31,
+        14
+      ],
+      "registered_exits": 6,
+      "status": "percurso",
+      "exterior": [
+        24,
+        47
+      ],
+      "porta_externa": [
+        19,
+        14
+      ],
+      "porta_interna": [
+        7,
+        2
+      ],
+      "arrival": [
+        7,
+        2
+      ],
+      "return": [
+        19,
+        14
+      ]
+    },
+    {
+      "map_id": "MAP_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM",
+      "indices": [
+        24,
+        48
+      ],
+      "dimensions": [
+        21,
+        15
+      ],
+      "registered_exits": 2,
+      "status": "percurso",
+      "exterior": [
+        24,
+        47
+      ],
+      "porta_externa": [
+        42,
+        4
+      ],
+      "porta_interna": [
+        7,
+        4
+      ],
+      "arrival": [
+        7,
+        4
+      ],
+      "return": [
+        42,
+        4
+      ]
+    }
+  ]
+}

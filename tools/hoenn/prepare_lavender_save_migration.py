@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 
 from atlas_surf_geometry import chunk_water
+from atlas_surf_route_borders import _neighbor
 from atlas_surf_source import CARDINAL, Source
 from candidate_layer import Layer
 from prepare_atlas_approved_routes import BEFORE_FRONTIER, FRONTIER, LAYER as ATLAS
@@ -15,6 +16,7 @@ from prepare_lavender_coast_cut import LAYER as CUT_LAYER, TRAINERS, plan_cut
 LAYER = 'lavender-save-migration'
 PROOF = Path(__file__).resolve().parents[2]/'Aqui/provas-gen1-4/ia3/lavender-v10/resgates.tsv'
 PROOF_SHA = 'e5878d605808139f3050533f55bc40b5001536de26ff2a709d70fde7abef3626'
+SHORES_SHA = '758c70ea710ea04bb3bc53f9aa4c9fa24e63e8d0ad037e853788d8b6ef9f0756'
 CURRENT = 'JOURNEY_SEVII_GEOMETRY_VERSION_CURRENT'
 
 
@@ -22,6 +24,38 @@ def once(text, original, replacement):
     if text.count(original) != 1:
         raise ValueError(('Unexpected save migration source',original))
     return text.replace(original,replacement)
+
+
+def stranded_shores(source, plan, cut):
+    """Include land in the flood. Even a one-way exit rules out a forced rescue."""
+    name = 'JourneyAtlasScene016'
+    row, = (r for r in plan['chunks'] if r['name'] == name)
+    if any(source.maps[name][key] for key in ('warp_events','coord_events','bg_events','object_events')):
+        raise ValueError('Review the island events before relocating saved players')
+    surviving = {(x,y) for x,y in chunk_water(row) if (name,x,y) not in cut}
+    remaining = {(x,y) for y in range(row['height']) for x in range(row['width'])
+                 if not source.word(name,x,y) & 0xc00}
+    result = set()
+    while remaining:
+        queue = [remaining.pop()]
+        exit_found = False
+        for x,y in queue:
+            for dx,dy in CARDINAL.values():
+                other = _neighbor(source,name,x,y,dx,dy)
+                if other is None:
+                    continue
+                dest,xx,yy = other
+                if dest != name:
+                    if not source.word(*other) & 0xc00:
+                        exit_found = True
+                elif (xx,yy) in remaining:
+                    remaining.remove((xx,yy))
+                    queue.append((xx,yy))
+        if surviving.intersection(queue) and not exit_found:
+            result.update((name,x,y) for x,y in queue)
+    if result & cut or len(result) != 355:
+        raise ValueError('Unexpected bounds of the stranded native shores')
+    return result
 
 
 def rescue_intervals(source, plan, cut, reader):
@@ -92,10 +126,14 @@ def stage(directory):
     cut = plan_cut(plan)
     if Counter(n for n,x,y in cut) != {n:r['cut'] for n,r in parent['maps'].items()}:
         raise ValueError('The retired positions differ from the applied coastal cut')
-    if hashlib.sha256(PROOF.read_bytes()).hexdigest() != PROOF_SHA:
-        raise ValueError('The published-cartridge rescue table changed')
-    with PROOF.open() as file:
-        spans = rescue_intervals(source,plan,cut,csv.DictReader(file,delimiter='\t'))
+    stranded = stranded_shores(source,plan,cut)
+    intervals = []
+    for path,sha in [(PROOF,PROOF_SHA),(PROOF.with_name('enseadas.tsv'),SHORES_SHA)]:
+        if hashlib.sha256(path.read_bytes()).hexdigest() != sha:
+            raise ValueError(('The published-cartridge rescue table changed',path))
+        with path.open() as file:
+            intervals.extend(csv.DictReader(file,delimiter='\t'))
+    spans = rescue_intervals(source,plan,cut | stranded,intervals)
     path = 'src/load_save.c'
     old = source.read(path).decode()
     # An earlier migration must never move a battery into a newly retired position.
@@ -143,7 +181,8 @@ def stage(directory):
     layer.stage(header,once(source.read(header).decode(),CURRENT+'           8',CURRENT+'           11'))
     source.assert_unchanged()
     return layer.finish(parent=CUT_LAYER,geometry_version=11,retired=len(cut),
-                        swimmer_overlaps=len(TRAINERS),interval_sha256=PROOF_SHA)
+                        stranded=len(stranded),swimmer_overlaps=len(TRAINERS),
+                        interval_sha256=PROOF_SHA,shore_interval_sha256=SHORES_SHA)
 
 
 if __name__ == '__main__':

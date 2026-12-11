@@ -42,7 +42,7 @@
         "geometry": 10,
         "surf": true
       },
-      "save_sha256": "1282d9e1ffad9a56ecb8f71b1886a21a89850d25dc68f6019beee9860bcf5cf1"
+      "save_sha256": "7ff1629b905e59cf40fdc3420758ae71f97a17ae5d9e50bf26aefb1f8120c01b"
     },
     "centro": {
       "start": {
@@ -84,7 +84,7 @@
         "geometry": 10,
         "surf": true
       },
-      "save_sha256": "bc23527655d43df667d465a89576268eb7d15806b5d35171700e0693a18c3aa8"
+      "save_sha256": "dbc14c5571a0bf0023895339d537133015d47a9b257ee09230363a76c1ec4250"
     },
     "leste": {
       "start": {
@@ -126,7 +126,7 @@
         "geometry": 10,
         "surf": true
       },
-      "save_sha256": "d09f19e69db4f2e20277dd53fda54b83ff8aaa6d7e2cd44d85421b68b450685c"
+      "save_sha256": "b8b5b3fc715bdd113bf7309c929b356e5f877acc27435af46e14c460f4213975"
     },
     "nadador-5": {
       "start": {
@@ -168,7 +168,7 @@
         "geometry": 10,
         "surf": true
       },
-      "save_sha256": "be63c6ac4e217ccec24d639fd69f49c82983d9337d80ee5d24aa1431f2e75a14"
+      "save_sha256": "fd0f3ac786f69ff6faff1216b6d722f45e1829cffb9abba89a551ac006abc726"
     },
     "nadador-86": {
       "start": {
@@ -210,7 +210,7 @@
         "geometry": 10,
         "surf": true
       },
-      "save_sha256": "550d0e7985f5108b7ac8b6a1394585a10ad223696607486becb09490322d6a00"
+      "save_sha256": "76452ec3e778cae2fea7a5ec6b6132a90f923eeae359026f8d6759f2eeef364c"
     },
     "nadador-59": {
       "start": {
@@ -252,7 +252,175 @@
         "geometry": 10,
         "surf": true
       },
-      "save_sha256": "9fab064107d040cf2fcc8cfd43e65d1ff83dc72cb2a6197cb0a5827a8f7d6fdb"
+      "save_sha256": "821c0ffe549a3c14d20d513fc4ef75e2f3676dd6ca5045b9fc0a83fc1615ac5d"
+    },
+    "enseada-oeste": {
+      "start": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          8,
+          8
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "saved": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          9,
+          8
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "continued": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          9,
+          8
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "save_sha256": "e42bab99257e08870a100923b3fbaef8d01fb78ff123c0926e789dce8d0df16a"
+    },
+    "enseada-leste": {
+      "start": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          52,
+          15
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "saved": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          53,
+          15
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "continued": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          53,
+          15
+        ],
+        "word": 4395,
+        "geometry": 10,
+        "surf": true
+      },
+      "save_sha256": "9f2882e150a48437c1b2001c05158feaf9aad21e39850f28ddbfa1f27469200e"
+    },
+    "terra-oeste": {
+      "start": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          10,
+          9
+        ],
+        "word": 12557,
+        "geometry": 10,
+        "surf": false
+      },
+      "saved": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          11,
+          9
+        ],
+        "word": 13265,
+        "geometry": 10,
+        "surf": false
+      },
+      "continued": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          11,
+          9
+        ],
+        "word": 13265,
+        "geometry": 10,
+        "surf": false
+      },
+      "save_sha256": "35e3695832cb8a9a30cc7d6caa97a3fea232e675db488439a82748dd0c98d138"
+    },
+    "terra-leste": {
+      "start": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          28,
+          9
+        ],
+        "word": 12289,
+        "geometry": 10,
+        "surf": false
+      },
+      "saved": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          29,
+          9
+        ],
+        "word": 12289,
+        "geometry": 10,
+        "surf": false
+      },
+      "continued": {
+        "map": [
+          90,
+          98
+        ],
+        "xy": [
+          29,
+          9
+        ],
+        "word": 12289,
+        "geometry": 10,
+        "surf": false
+      },
+      "save_sha256": "c3291275a6430ad6d18eefc2494d3d978cc1bbb04507bc864e8bf5b20936b074"
     },
     "porto-norte": {
       "start": {
@@ -460,7 +628,7 @@
       }
     },
     "JourneyRoute12SailorsLodge": {
-      "save_sha256": "a6ebb1b2269d2f992cfe7f8fd88a99e9af655c5416c00b4c6ce602becf1ee3f2",
+      "save_sha256": "c50bd3483dbba210451ae535d9d6af0b22c55d325cb874788b1a4c131ca3ff00",
       "from_xy": [
         5,
         9
@@ -481,7 +649,7 @@
       ]
     },
     "JourneyCinnabarSailorsLodge": {
-      "save_sha256": "3325a9fafa5a36cfaa3da9c691ab9be59e84796876b603273c01c7f576b999f4",
+      "save_sha256": "50c588225240943c1e38c70b84a867834579c0ff8431e87e3b3bc67cbfb27cf6",
       "from_xy": [
         5,
         9
@@ -502,7 +670,7 @@
       ]
     },
     "JourneyMossdeepSailorsLodge": {
-      "save_sha256": "b50186bf4ccc1e984b9a1789c3a11a63611361e67d1477d434af4f77f1f04da9",
+      "save_sha256": "daebc9f8ccf5012b63dfd263f80351353110ae460a1905ccce2f0fdaa6da3f7d",
       "from_xy": [
         6,
         7
@@ -523,7 +691,7 @@
       ]
     },
     "JourneyPalletTownPortLodge": {
-      "save_sha256": "26fb137ce5b78c096d201102c6bfd66b5da1c9a811567f7cb3a3e4bc5af8bd59",
+      "save_sha256": "9f4cfb292c53e7d090c3533f0677e38a2b115b880237af20790180db49ec529d",
       "from_xy": [
         4,
         6
@@ -544,7 +712,7 @@
       ]
     },
     "JourneyRoute19PortLodge": {
-      "save_sha256": "15414ce650c032b79d032a7a87a0fcb09fb31ed96187c43c87f14f2bd22ac2bf",
+      "save_sha256": "5b6c7e41a7cb4679fa0661bcdbd21e62060a09e2eabe99e6a39b7abcb050407c",
       "from_xy": [
         4,
         6
