@@ -8,6 +8,8 @@ Morty, Whitney, Steven, Bugsy, Candice, Clair, Karen e Oak receberam uma visita 
 
 O cartão do treinador abriu pelo menu depois de um reinício com o save de 24 insígnias. As três páginas exibiram Hoenn 8/8, Kanto 8/8 e Extras 8/8. Os botões R e L voltaram da última página à primeira e da primeira à última. [Capturas da Normal](estojo/Normal) · [Capturas da Hard](estojo/Hard)
 
+Em um teste independente, os 32 treinadores de cada edição deixaram o jogador parado ao lado da linha de visão por 150 quadros. Ao pisar na sexta casa em frente ao treinador, o jogador foi desafiado e venceu a batalha correspondente. A sétima casa é uma parede nas 32 abordagens. [Alcance na Normal](ginasios/alcance-Normal.json) · [Alcance na Hard](ginasios/alcance-Hard.json)
+
 ## Passagens dos 166 mapas
 
 | Prova atribuída a cada ID | IDs por edição | O que aconteceu no emulador |
@@ -33,6 +35,7 @@ for ed in Normal Hard; do
     rom="/caminho/para/Pokemon-Journey-Gen1-4-$ed.gba"
     python "$base/estojo/validar.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/estojo/$ed"
     python "$base/ginasios/percorrer.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/ginasios/$ed"
+    python "$base/ginasios/alcance.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/ginasios/alcance-$ed.json"
     python "$base/mapas/portas.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/mapas/$ed.json"
     for circuito in lost dotted; do
         python "$base/mapas/circuitos.py" "$ed" "$rom" /tmp/ia4-mgba.so "$base/mapas/$circuito-$ed.json" --circuit "$circuito"
@@ -45,4 +48,8 @@ python "$base/mapas/resumir.py"
 python "$base/ginasios/planta.py" /caminho/para/Pokemon-Journey-Gen1-4-Normal.gba "$base/ginasios/Normal" "$base/ginasios/plantas.png"
 ```
 
-A redistribuição das câmaras de Shaymin, Darkrai, Cresselia, Heatran e Jirachi continua em conjunto com as IAs 3 e 5. A montagem e os testes de acesso, captura, saída e compatibilidade dos saves dessa mudança seguem o esboço compartilhado. [Requisitos das câmaras](../../ESBOCO-CAPTURAS-GEN1-4.md)
+## Câmaras da candidata
+
+A passagem lateral de Fiery Path leva à câmara de Heatran. Jirachi fica na Victory Road de Hoenn. Nas duas edições, os testes cobriram o bloqueio com sete insígnias de Hoenn, a captura com oito, a volta, a AREA e a retomada de saves da versão anterior. Os testes usaram a candidata composta sobre a campanha do #161 com os lotes incorporados até o #175. [Patches, capturas e resultados](../../../mods/hoenn/gen1-4-fiery-victory/README.md)
+
+A mudança de Darkrai e Cresselia para a costa de Lavender depende do desembarque da IA 3. A transferência de Shaymin para a entrada atual da Moon-Dream Cave acompanha essa mudança. [Esboço compartilhado](../../ESBOCO-CAPTURAS-GEN1-4.md)
