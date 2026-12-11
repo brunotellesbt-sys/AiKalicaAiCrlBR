@@ -1,3 +1,7 @@
+## 11/12/2026 · IA 3 entrega a migração de Lavender
+
+Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
+
 ## 11/12/2026 · IA 2 conclui a classificação dos 144 mapas
 
 Os cinco concursos de Lilycove, o Battle Palace, a arena do PWT, Wallace e a cerimônia de Hoenn passaram nas duas ROMs públicas e nas candidatas do #175. A matriz alcançou 142 percursos na candidata e 141 na pública por edição. As duas entradas restantes são uma base de eventos compartilhada e um protótipo de 1 × 1. O balanceamento por ordem de ginásios segue na frente de campanha. [Baterias, controles e verificação dos 144 IDs](../Aqui/provas-ia2-gen1-4/salas-de-evento/README.md)

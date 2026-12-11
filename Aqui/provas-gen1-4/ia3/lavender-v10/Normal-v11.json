@@ -1,0 +1,320 @@
+{
+  "edition": "Normal",
+  "old_rom_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+  "candidate_sha256": "1e450edb0ad42dedb704b985eb994242bed379adeb722d208b3bdbb3caca7287",
+  "compiled_sha256": "09df80649069e12d85d916d0a1d7bdf341fce1c90db16c6812cb9b00e6223d16",
+  "elf_sha256": "9848aa7825b68871b25459b4b1b8b9250e959bd1f61ecdea3ff8ca2f758e0617",
+  "marker_sha256": "e6c09f2d410317dd6bfc341d525130ccb00eb10fcbdc71fe9dda1ee05cd6ee42",
+  "rules_offset": 9218648,
+  "compiled_positions": 2194,
+  "cases": {
+    "oeste": {
+      "before_sha256": "7ff1629b905e59cf40fdc3420758ae71f97a17ae5d9e50bf26aefb1f8120c01b",
+      "after_sha256": "deda9f7b9ef5469d6db215b48cb7e52951342429756b6809b6af0a864818e8ce",
+      "map": [
+        91,
+        37
+      ],
+      "xy": [
+        4,
+        3
+      ],
+      "surf": true,
+      "second_continue_sha256": "c840ea15cda13ffe59d306d5ade9897b44398d80b97d4462e33fdefee4b08221",
+      "surf_roundtrip": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "centro": {
+      "before_sha256": "dbc14c5571a0bf0023895339d537133015d47a9b257ee09230363a76c1ec4250",
+      "after_sha256": "2f08a6d5a966b3566a1903b46e4673a1a31bdc4ee834ac5463811084b0edbfd3",
+      "map": [
+        91,
+        32
+      ],
+      "xy": [
+        49,
+        6
+      ],
+      "surf": true,
+      "second_continue_sha256": "82a3eccb9e200f338d891fff46234d5f1dee1a403189bbefed95870c8fcb2bc9",
+      "surf_roundtrip": [
+        [
+          49,
+          6
+        ],
+        [
+          48,
+          6
+        ],
+        [
+          49,
+          6
+        ]
+      ]
+    },
+    "leste": {
+      "before_sha256": "b8b5b3fc715bdd113bf7309c929b356e5f877acc27435af46e14c460f4213975",
+      "after_sha256": "90856c66699614f20ad9f600d7f3166f0676f9235b0be616727936cfb91fe71d",
+      "map": [
+        95,
+        50
+      ],
+      "xy": [
+        28,
+        2
+      ],
+      "surf": true,
+      "second_continue_sha256": "052f8c0cd77dad8b3610326d95d4c1e229314593f08c0031f39115f185721cf2",
+      "surf_roundtrip": [
+        [
+          28,
+          2
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          28,
+          2
+        ]
+      ]
+    },
+    "nadador-5": {
+      "before_sha256": "fd0f3ac786f69ff6faff1216b6d722f45e1829cffb9abba89a551ac006abc726",
+      "after_sha256": "103d9df0f738c8b95dc7e71705307aa0cdee1e7d46807b8e70dff9021b357877",
+      "map": [
+        91,
+        16
+      ],
+      "xy": [
+        20,
+        14
+      ],
+      "surf": true,
+      "second_continue_sha256": "03aa88aeea29026eb2f978c313c07664facc3a1b95d3137f4401ff9b0ba357d6"
+    },
+    "nadador-86": {
+      "before_sha256": "76452ec3e778cae2fea7a5ec6b6132a90f923eeae359026f8d6759f2eeef364c",
+      "after_sha256": "accd68416ca0a3d46633cba21fdc9380c8136e040c9d0258880cc2f18841a462",
+      "map": [
+        91,
+        37
+      ],
+      "xy": [
+        7,
+        2
+      ],
+      "surf": true,
+      "second_continue_sha256": "ea176777d0047677b29050ad09f2f39b1758e60d5368fc1557d970c5c7e48091"
+    },
+    "nadador-59": {
+      "before_sha256": "821c0ffe549a3c14d20d513fc4ef75e2f3676dd6ca5045b9fc0a83fc1615ac5d",
+      "after_sha256": "1cf7df5a93cabaca29d0f0e4493f3bf5cf2680f810dfe00b5efb3139c44336a8",
+      "map": [
+        91,
+        32
+      ],
+      "xy": [
+        47,
+        4
+      ],
+      "surf": true,
+      "second_continue_sha256": "87b6f9659d4b791429a1cafbf62b62da222f4c14c4b7e460a1a67ed2209435f7"
+    },
+    "enseada-oeste": {
+      "before_sha256": "e42bab99257e08870a100923b3fbaef8d01fb78ff123c0926e789dce8d0df16a",
+      "after_sha256": "113082f569233e62d62d670d499a8867a4b2475c0436b915eee9a7664be34d44",
+      "map": [
+        91,
+        37
+      ],
+      "xy": [
+        4,
+        3
+      ],
+      "surf": true,
+      "second_continue_sha256": "147e37ace35b700f7ca7b98c912a660333047088bfa9c58d3e0d11e547bde476",
+      "surf_roundtrip": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "enseada-leste": {
+      "before_sha256": "9f2882e150a48437c1b2001c05158feaf9aad21e39850f28ddbfa1f27469200e",
+      "after_sha256": "dbf3ae852b6694db968198ca75d14a37d5478cca6cdb8211bdd90d09be9bf2ae",
+      "map": [
+        91,
+        37
+      ],
+      "xy": [
+        4,
+        3
+      ],
+      "surf": true,
+      "second_continue_sha256": "208ba61c2f32a323eaa68841069061ed15fe0c36555712ce2304cdf3f45199ac",
+      "surf_roundtrip": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "terra-oeste": {
+      "before_sha256": "35e3695832cb8a9a30cc7d6caa97a3fea232e675db488439a82748dd0c98d138",
+      "after_sha256": "e2a714eca978315780b8a13f8ae42388e2bfe6820b2b5c43cc01bdd9860d197c",
+      "map": [
+        91,
+        37
+      ],
+      "xy": [
+        4,
+        3
+      ],
+      "surf": true,
+      "second_continue_sha256": "8d46b71c10b0b213b884def870f01f8aeb2244884c8043b0fd2959d5afd8d1ec",
+      "surf_roundtrip": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "terra-leste": {
+      "before_sha256": "c3291275a6430ad6d18eefc2494d3d978cc1bbb04507bc864e8bf5b20936b074",
+      "after_sha256": "b95c4c893053f73089b059ff80e228a56ac4c4a757a25c8157836178e6f34b26",
+      "map": [
+        91,
+        37
+      ],
+      "xy": [
+        4,
+        3
+      ],
+      "surf": true,
+      "second_continue_sha256": "677b922a02a753ff68eeae89e2dd101ef4993b2004bff9f055301a27728524a8",
+      "surf_roundtrip": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "JourneyRoute12SailorsLodge": {
+      "before_sha256": "c50bd3483dbba210451ae535d9d6af0b22c55d325cb874788b1a4c131ca3ff00",
+      "after_sha256": "ea86d6c00a35ef1cc0e94cd1c487d29e52ff520455010b61fc5a215e15b0fb4b",
+      "map": [
+        76,
+        19
+      ],
+      "xy": [
+        5,
+        9
+      ],
+      "surf": false,
+      "second_continue_sha256": "b3514ab7b484f7b8a2dc24c18db3f070617d8b247f3a32731393fa7d8caed9f6"
+    },
+    "JourneyCinnabarSailorsLodge": {
+      "before_sha256": "50c588225240943c1e38c70b84a867834579c0ff8431e87e3b3bc67cbfb27cf6",
+      "after_sha256": "4f70bfaaa1932e68a135f28011d236ee98bed37b6a3ff31041486baa281f9d09",
+      "map": [
+        76,
+        29
+      ],
+      "xy": [
+        5,
+        9
+      ],
+      "surf": false,
+      "second_continue_sha256": "19b22c995922b67c6c2429e7f6f81e1e905e03eb8c7f59a956917e2282017e39"
+    },
+    "JourneyMossdeepSailorsLodge": {
+      "before_sha256": "daebc9f8ccf5012b63dfd263f80351353110ae460a1905ccce2f0fdaa6da3f7d",
+      "after_sha256": "1eb01f2babfea8ccb3b691fbb66c9ac06f7e8ba833540cd9911cf23a93c69c7e",
+      "map": [
+        76,
+        30
+      ],
+      "xy": [
+        6,
+        7
+      ],
+      "surf": false,
+      "second_continue_sha256": "a929d5f9e678ec0664d7f99a96529ad5e31161ef98bee053cc7ba1319716c982"
+    },
+    "JourneyPalletTownPortLodge": {
+      "before_sha256": "9f4cfb292c53e7d090c3533f0677e38a2b115b880237af20790180db49ec529d",
+      "after_sha256": "72a01cbe9ba7e8554417f08f684a0bd6e9563e6c94f2bf2658f21165b6a4ca9d",
+      "map": [
+        76,
+        38
+      ],
+      "xy": [
+        4,
+        6
+      ],
+      "surf": false,
+      "second_continue_sha256": "3db3a65e38a94fb7d437e9589fafb9a5ed1b74a52898810fd1a0cd4b6a2bc003"
+    },
+    "JourneyRoute19PortLodge": {
+      "before_sha256": "5b6c7e41a7cb4679fa0661bcdbd21e62060a09e2eabe99e6a39b7abcb050407c",
+      "after_sha256": "743bb0466452279a727e4a293afd558508b402a49a655e31734181c522518072",
+      "map": [
+        76,
+        39
+      ],
+      "xy": [
+        4,
+        6
+      ],
+      "surf": false,
+      "second_continue_sha256": "9a2438d67d090f2fc90adcb4ab06aa03e00204b9085a6c7a6e01b9f54872fcb2"
+    }
+  }
+}

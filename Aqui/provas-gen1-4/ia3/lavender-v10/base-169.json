@@ -1,0 +1,132 @@
+{
+  "Normal": {
+    "rom_sha256": "cb5e43dc0370621bed749b60bc256db178b71631e098b070c42be1d8ed39d7e5",
+    "retired": 1836,
+    "maps": 19,
+    "swimmers": [
+      {
+        "script": "JourneyAtlasSwimmer5",
+        "origem": [
+          "JourneyAtlasSea092",
+          16,
+          4
+        ],
+        "destino_previsto": [
+          "JourneyAtlasScene019",
+          21,
+          14
+        ]
+      },
+      {
+        "script": "JourneyAtlasSwimmer86",
+        "origem": [
+          "JourneyAtlasSea115",
+          8,
+          4
+        ],
+        "destino_previsto": [
+          "JourneyAtlasSea137",
+          7,
+          1
+        ]
+      },
+      {
+        "script": "JourneyAtlasSwimmer59",
+        "origem": [
+          "JourneyAtlasSea116",
+          2,
+          4
+        ],
+        "destino_previsto": [
+          "JourneyAtlasScene021",
+          47,
+          3
+        ]
+      }
+    ],
+    "targets": [
+      [
+        "JourneyAtlasScene021",
+        49,
+        6
+      ],
+      [
+        "JourneyAtlasSea095",
+        28,
+        2
+      ],
+      [
+        "JourneyAtlasSea137",
+        4,
+        3
+      ]
+    ],
+    "shore_positions": 355,
+    "shore_words_sha256": "09c3d1cf1c4a24d4b3da963aefa1ebb35ba82c7cf52029d58e811fced906766d"
+  },
+  "Hard": {
+    "rom_sha256": "f2738c41be17624735c3417280dc5e119471e169bb2b67e101f716364a2dc526",
+    "retired": 1836,
+    "maps": 19,
+    "swimmers": [
+      {
+        "script": "JourneyAtlasSwimmer5",
+        "origem": [
+          "JourneyAtlasSea092",
+          16,
+          4
+        ],
+        "destino_previsto": [
+          "JourneyAtlasScene019",
+          21,
+          14
+        ]
+      },
+      {
+        "script": "JourneyAtlasSwimmer86",
+        "origem": [
+          "JourneyAtlasSea115",
+          8,
+          4
+        ],
+        "destino_previsto": [
+          "JourneyAtlasSea137",
+          7,
+          1
+        ]
+      },
+      {
+        "script": "JourneyAtlasSwimmer59",
+        "origem": [
+          "JourneyAtlasSea116",
+          2,
+          4
+        ],
+        "destino_previsto": [
+          "JourneyAtlasScene021",
+          47,
+          3
+        ]
+      }
+    ],
+    "targets": [
+      [
+        "JourneyAtlasScene021",
+        49,
+        6
+      ],
+      [
+        "JourneyAtlasSea095",
+        28,
+        2
+      ],
+      [
+        "JourneyAtlasSea137",
+        4,
+        3
+      ]
+    ],
+    "shore_positions": 355,
+    "shore_words_sha256": "09c3d1cf1c4a24d4b3da963aefa1ebb35ba82c7cf52029d58e811fced906766d"
+  }
+}

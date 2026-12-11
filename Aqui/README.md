@@ -5,6 +5,8 @@
 
 **Integração da IA 1** · [Atlas das rotas atualizadas](IA1-INTEGRACAO-GEN1-4.md#atlas-das-rotas-jogáveis) · [ROMs de Phione e Frontier e testes no jogo](IA1-INTEGRACAO-GEN1-4.md).
 
+
+**Entrega da IA 3** · [Migração de Lavender, Atlas 1× e 2× e resultados dos 90 acessos marítimos](provas-gen1-4/ia3/lavender-v10/README.md).
 **Entrega da IA 5** · [IVs de Dewford e herança de Phione nas duas edições](ia5-camaras-e-treino/ivs/README.md) · [Câmaras, AREA e loja de EVs em Dewford](ia5-camaras-e-treino/README.md) · [Pokédex e habitats sobre a base da Frontier](IA5-POKEDEX-E-FRONTIER.md) · [Pokédex, fases de insígnias, percursos e patches atuais](IA5-ACESSO-E-POKEDEX.md) · [Phione e inventário original do PR #130](IA5-PHIONE-E-ECOLOGIA.md).
 
 Para trabalhar nas edições Normal e Hard, abra o [plano, a divisão por IA e os pontos de integração](PLANO-SEIS-IAS-GEN1-4.md). A IA 3 e a IA 4 usam a [fila única de mapas](mapas-seis-ias-gen1-4.tsv). Os [roteiros para revisão do autor](roteiros-gen1-4/README.md) reúnem as quatro aventuras, a escolha condicional dos rivais, a abertura e os eventos originais. Phione é obtido exclusivamente do ovo de Manaphy + Ditto. Consulte a [medição de fast-forward e texto FAST](IA5-VELOCIDADE-E-TEXTO.md) nas duas ROMs. Os registros históricos de outras edições seguem abaixo.
