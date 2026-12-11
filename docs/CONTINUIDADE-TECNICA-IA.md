@@ -1,6 +1,6 @@
 ## 11/12/2026 · IA 5 · IVs efetivos e herança na creche
 
-Após “Continue”, a IA 5 acrescentou os ajustes de zero e restauração no balcão de Dewford sobre o #174. Os seis atributos, a cobrança, os cancelamentos e o Continue passaram nas duas edições. Manaphy tinha Ataque efetivo zero ao entrar na creche com Ditto e Power Bracer. Phione herdou o IV de Ataque 19 na Normal e 7 na Hard. Os testes da loja de EVs do #170 também passaram na composição. Seguem para a IA 5 as capturas alternativas e a revisão de AREA quando as novas câmaras chegarem. A integração e a publicação das candidatas cabem à IA 1. [Relatório e saves](../Aqui/ia5-camaras-e-treino/ivs/README.md) · [Patches e hashes](../mods/hoenn/gen1-4-dewford-ivs/README.md)
+Após “Continue”, a IA 5 acrescentou os ajustes de zero e restauração no balcão de Dewford sobre o #175 com o circuito do terceiro rival. Os seis atributos, a cobrança, os cancelamentos e o Continue passaram nas duas edições. Manaphy tinha Ataque efetivo zero ao entrar na creche com Ditto e Power Bracer. Phione herdou o IV de Ataque 19 na Normal e 7 na Hard. Os testes da loja de EVs do #170 também passaram na composição. Seguem para a IA 5 as capturas alternativas e a revisão de AREA quando as novas câmaras chegarem. A integração e a publicação das candidatas cabem à IA 1. [Relatório e saves](../Aqui/ia5-camaras-e-treino/ivs/README.md) · [Patches e hashes](../mods/hoenn/gen1-4-dewford-ivs/README.md)
 
 ## 11/12/2026 · IA 2 confirma a falha na primeira chegada a Four Island e entrega o reparo
 

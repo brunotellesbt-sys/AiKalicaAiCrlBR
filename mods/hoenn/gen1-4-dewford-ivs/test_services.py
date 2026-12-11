@@ -297,7 +297,7 @@ def main():
         args.edition
     ]
     if rom_hash != reference["candidate_sha256"]:
-        raise ValueError("Use a candidata de IVs sobre o #174 da edição selecionada")
+        raise ValueError("Use a candidata de IVs sobre o #175 da edição selecionada")
     core = ctypes.CDLL(str(args.library.resolve()))
     core.image.restype = ctypes.c_void_p
     with tempfile.TemporaryDirectory() as directory:

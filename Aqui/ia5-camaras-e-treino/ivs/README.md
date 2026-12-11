@@ -1,6 +1,6 @@
 # Dewford · Ajuste de IVs e herança de Phione
 
-Na Normal e na Hard Gen 1–4, o treinador da barraca de Dewford oferece dois ajustes para Pokémon a partir do nível 50. **Set IV to zero** custa uma Bottle Cap comum e zera o IV efetivo do atributo escolhido. **Restore original IV** recupera o valor de nascimento gratuitamente, inclusive depois do Hyper Training. A prévia mostra o Pokémon, o atributo, o valor atual e o valor que será aplicado. A tampinha é consumida ao confirmar. O menu anterior de Hyper Training continua oferecendo 31 para um atributo com a Bottle Cap ou para todos com a Gold Bottle Cap. [Patches para a campanha do #174 e instruções](../../../mods/hoenn/gen1-4-dewford-ivs/README.md)
+Na Normal e na Hard Gen 1–4, o treinador da barraca de Dewford oferece dois ajustes para Pokémon a partir do nível 50. **Set IV to zero** custa uma Bottle Cap comum e zera o IV efetivo do atributo escolhido. **Restore original IV** recupera o valor de nascimento gratuitamente, inclusive depois do Hyper Training. A prévia mostra o Pokémon, o atributo, o valor atual e o valor que será aplicado. A tampinha é consumida ao confirmar. O menu anterior de Hyper Training continua oferecendo 31 para um atributo com a Bottle Cap ou para todos com a Gold Bottle Cap. [Patches para a campanha de Four Island do #175 e instruções](../../../mods/hoenn/gen1-4-dewford-ivs/README.md)
 
 ## O que Phione herdou
 
@@ -10,6 +10,8 @@ Manaphy segurava um Power Bracer, que determina a herança de Ataque. Depois de 
 | --- | ---: | ---: | ---: | ---: | --- |
 | Normal | 19 | 0 | 153 → 141 | **19** | [Medições](Normal.json) · [Save com o ovo](ovo-Normal.sav) |
 | Hard | 7 | 0 | 145 → 141 | **7** | [Medições](Hard.json) · [Save com o ovo](ovo-Hard.sav) |
+
+O #175 corrigiu a primeira chegada a Four Island. Com os IVs instalados, a cena do rival terminou na ilha tanto ao chegar por Surf na casa (0, 35) quanto ao entrar por terra. O Continue preservou a posição, e a segunda chegada por Surf dispensou o rival nas duas edições. [Resultados por edição e tipo de chegada](four-island.json)
 
 ## Cobertura no mGBA
 

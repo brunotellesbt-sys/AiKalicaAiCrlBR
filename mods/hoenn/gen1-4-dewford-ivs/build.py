@@ -107,7 +107,7 @@ def build(parent, prefix="arm-none-eabi-"):
             for a in p["alternate_inputs"].values()
         }
         if digest not in alternate:
-            raise ValueError("Use a candidata de Dewford do #170 ou a campanha do terceiro rival do #174")
+            raise ValueError("Use a candidata de Dewford do #170 ou a campanha de Four Island do #175 sobre o terceiro rival")
         expected = alternate[digest]
     symbols, sections = assemble(prefix)
     rom = bytearray(parent)
