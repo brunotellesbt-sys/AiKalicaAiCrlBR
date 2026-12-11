@@ -1,7 +1,3 @@
-## 11/12/2026 · IA 6 · Travas do terceiro rival
-
-A candidata Gen 1–4 Normal e Hard liga uma, duas, três e quatro vitórias nos portos à 7ª, 11ª, 15ª e 18ª insígnias, respectivamente. O aviso indica um porto pendente. A porta de Petalburg preserva a introdução de Wally, e a checagem do líder cobre saves posicionados dentro do ginásio. Os patches aceitam a composição do #174 com o reparo de Four Island do #175. A homologação das campanhas completas e os reencontros após a 19ª, 20ª e 21ª continuam no roteiro da IA 6. [Provas e hashes](../mods/hoenn/gen1-4-third-rival-gates/README.md)
-
 ## 11/12/2026 · IA 2 confirma a falha na primeira chegada a Four Island e entrega o reparo
 
 Pedido do autor — “Continue”. Na Normal e na Hard públicas e na costa do #169, a cena do rival deslocava o jogador da coluna zero de volta ao mar. Nas duas candidatas corrigidas o jogador salvou em (0, 35), retomou em Surf e atravessou a divisa nos dois sentidos. O mesmo reparo foi exercitado sobre a base da loja (#170) e a do terceiro rival com a Good Rod (#174). A matriz da IA 2 traz os percursos dos 144 mapas e identifica os acessos pendentes. A IA 1 tem os hashes para a integração e publicação. À IA 2 restam ainda as salas com entrada por evento, o protótipo da Rota 104 e a comparação de campanha e duelos por ordem de ginásios. [Percursos, capturas e saves](../Aqui/provas-ia2-gen1-4/acessos-dirigidos/README.md) · [Patch e bases verificadas](../mods/hoenn/gen1-4-four-island/README.md)

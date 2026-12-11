@@ -13,9 +13,11 @@ from build_gen1_4_good_rod import (
 )
 from build_gen1_4_third_rival import GCC_FLAGS
 
-ROOT = Path(__file__).resolve().parents[2]
-PARENT_MANIFEST = ROOT / 'mods/hoenn/gen1-4-third-rival/validation.json'
-FOUR_ISLAND_MANIFEST = ROOT / 'mods/hoenn/gen1-4-four-island/validation.json'
+# Published campaign candidate hashes from PR #178.
+PARENT = {
+    'Normal': 'fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084',
+    'Hard': '9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7',
+}
 PAYLOAD = 0x4EB000
 DOOR_HOOK = 0x172F18
 STAIR_TEST_CALL = 0x137368
@@ -147,7 +149,7 @@ def build_rom(source, runtime, symbols):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--base', required=True, type=Path, help='Directory with the two PR #174 candidates, optionally with the #175 repair')
+    parser.add_argument('--base', required=True, type=Path, help='Directory with the two PR #178 campaign candidates')
     parser.add_argument('--toolchain', required=True, type=Path)
     parser.add_argument('--out', required=True, type=Path)
     parser.add_argument('--candidate-roms', type=Path)
@@ -156,20 +158,14 @@ def main():
     if args.candidate_roms:
         args.candidate_roms.mkdir(parents=True, exist_ok=True)
 
-    current = json.loads(PARENT_MANIFEST.read_text())['editions']
-    four_island = json.loads(FOUR_ISLAND_MANIFEST.read_text())
     runtime, symbols = compile_runtime(args.toolchain.resolve())
     report = {}
-    for edition, data in current.items():
+    for edition, expected in PARENT.items():
         name = f'Pokemon-Journey-Gen1-4-{edition}'
         source = (args.base / f'{name}.gba').read_bytes()
         input_hash = sha(source)
-        repaired = four_island[edition]['rivais']
-        if repaired['parent_sha256'] != data['output_sha256']:
-            raise ValueError(f'Inconsistent #174/#175 manifests for {edition}')
-        parent = {data['output_sha256']: '#174', repaired['rom_sha256']: '#174 + #175'}.get(input_hash)
-        if parent is None:
-            raise ValueError(f'Unexpected Gen 1–4 #174 or #175 base for {edition}')
+        if input_hash != expected:
+            raise ValueError(f'Unexpected Gen 1–4 #178 base for {edition}')
         candidate, size = build_rom(source, runtime, symbols)
         filename = name + '-gym-gates.bps'
         patch = bps(source, candidate)
@@ -178,7 +174,7 @@ def main():
         (args.out / filename).write_bytes(patch)
         if args.candidate_roms:
             (args.candidate_roms / (name + '.gba')).write_bytes(candidate)
-        report[edition] = dict(parent=parent, input_sha256=input_hash, output_sha256=sha(candidate),
+        report[edition] = dict(parent='#178', input_sha256=input_hash, output_sha256=sha(candidate),
                                patch=filename, patch_sha256=sha(patch))
     details = dict(editions=report, gyms=[dict(room=room, city=city, room_id=room_id, city_id=city_id,
                    badge=index, leader=leader, entrance=point)

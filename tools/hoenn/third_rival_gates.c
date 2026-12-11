@@ -11,7 +11,7 @@ typedef signed short s16;
 #define RESULT HALF(0x02001506)
 #define PORT_MASK 0x000F
 #define PORT_TAG 0x6D40
-#define PORT_WINS 0x4083
+#define PORT_WINS_OFFSET 0x9A
 
 struct Gym
 {
@@ -44,7 +44,8 @@ static u32 Required(u32 badges)
 
 static u32 Progress(void)
 {
-    u32 value = VarGet(PORT_WINS);
+    u32 save = WORD(0x030052D0);
+    u32 value = HALF(save + PORT_WINS_OFFSET);
     return (value & ~PORT_MASK) == PORT_TAG ? value & PORT_MASK : 0;
 }
 

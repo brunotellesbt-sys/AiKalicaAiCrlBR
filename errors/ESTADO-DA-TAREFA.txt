@@ -1,14 +1,3 @@
-11/12/2026 · IA 6 · Travas dos ginásios Gen 1–4
-
-Candidatas Normal e Hard com trava do terceiro rival nas 24 entradas de
-ginásio, a partir de 6, 10, 14 e 17 insígnias. As missões regionais têm
-prioridade. A introdução de Wally e as revisitas após a insígnia continuam
-acessíveis. A escada do Oak passou nos casos de recusa e liberação.
-A composição com o #175 produz os mesmos bytes nas duas ordens. Patches,
-hashes e provas em mods/hoenn/gen1-4-third-rival-gates/.
-Pendentes: homologação de duas campanhas inteiras sem atributos preparados
-e implementação dos reencontros após a 19ª, 20ª e 21ª insígnias.
-
 11/12/2026 · IA 2 · Cena do rival na chegada a Four Island
 
 Pedido do autor — “Continue”. A primeira chegada de Surf pela margem oeste terminava de volta ao mar após a despedida. A cena usava um passo para a esquerda na coluna zero. O reparo usa um giro no lugar nessa coluna. A chegada por terra conservou o passo original. O teste no mGBA abrange as duas edições, o SAVE e o Continue e as composições com a loja do #170 e os rivais do #174. A próxima rodada da IA 2 retoma os acessos de evento e o balanceamento da campanha. Evidências em Aqui/provas-ia2-gen1-4/acessos-dirigidos/. Hashes e patches em mods/hoenn/gen1-4-four-island/validation.json.

@@ -9,6 +9,8 @@ O terceiro rival desafia o jogador em quatro pontos fixos. Depois de receber o p
 | One Island | Ponta da passarela de Treasure Beach | (28, 6) |
 | Lavender Port | Estaleiro da Rota 12, junto à entrada terrestre do terminal | (13, 42) |
 
+A montagem de integração do #178 separa o histórico dos portos da etapa de Porygon. Use essa base para jogar o circuito e retomar saves. [Campanha do #178](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/178)
+
 O circuito usa o rival de sexo oposto da outra região, papel 1 do seletor existente, que tem menos batalhas nativas na outra região. Red, Leaf, Brendan e May têm equipes próprias em quatro etapas. Os mesmos IDs nativos usados em outras batalhas continuam consultando suas equipes originais. A candidata seleciona o banco alternativo durante o duelo deste circuito e usa uma variável de save livre para marcar os quatro locais.
 
 Em One Island, o primeiro ponto levantado cortava a passarela. Em Vermilion, a saída pelo norte do capitão permite chamar o menu mundial. A posição final do rival deixa esse acesso livre. Os dados de layout, conexões e saídas vêm da base do #169. [Manifesto dos mapas e equipes](validation.json)

@@ -1,18 +1,18 @@
 {
   "editions": {
     "Normal": {
-      "input_sha256": "a8f660574fa05a145c65157a80740099c9bb0cbd2df53ab30997587c0afc6426",
-      "output_sha256": "ea9ad47ad7dbfc4d5ad5a6b857b2da847442a45fcfd52fd478f93d87d0c79d0a",
+      "parent": "#178",
+      "input_sha256": "fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084",
+      "output_sha256": "ea6f0b53062b8968f54263b4cda1286bfca9ab0232361e455e8b4c9be8e709d8",
       "patch": "Pokemon-Journey-Gen1-4-Normal-gym-gates.bps",
-      "patch_sha256": "3f954d62438a93434299ed3ff7224bf92bce53b6d12f144517a90ad69f92aa83",
-      "parent": "#174"
+      "patch_sha256": "cd273ba9a09fd065b2b86d47b58560f58c6c0c02881920f824de874a45fbc245"
     },
     "Hard": {
-      "input_sha256": "c43c700583a8bb2bc447acf096de0350612546ac8455657a67f3c2eae8e2c98c",
-      "output_sha256": "98ef2a25d145a804c167c59b06df4a323b19937ed9ad8c685148e1b73d537334",
+      "parent": "#178",
+      "input_sha256": "9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7",
+      "output_sha256": "749f8388488f4a65eb59370b7ac00bbc1659fb1fd35ac8d21d51d72d50d4c090",
       "patch": "Pokemon-Journey-Gen1-4-Hard-gym-gates.bps",
-      "patch_sha256": "7619feb68830dbf15ed2b917cfd90260365205e9681d98ff30cebad44ee8b399",
-      "parent": "#174"
+      "patch_sha256": "dfa029bdb5e4a8ee26ed81b32334aa27c00ea4f321e67408423696c3e4ca6d95"
     }
   },
   "gyms": [
@@ -312,21 +312,5 @@
     18
   ],
   "payload_offset": "0x4eb000",
-  "payload_size": 1384,
-  "with_four_island": {
-    "Normal": {
-      "parent": "#174 + #175",
-      "input_sha256": "99699f43a4585425bef20353403fa84be3f76ed6382a00d47f4fb0f139aacf70",
-      "output_sha256": "3d9ef0185c803eef2fbb67e45f83f28d39300d35e72ac470637404567fd4f253",
-      "patch": "four-island/Pokemon-Journey-Gen1-4-Normal-gym-gates.bps",
-      "patch_sha256": "1abcb07d93c97a56cdccfe4608fcededa90a53eb7785d7eecaac90b324f3e2a2"
-    },
-    "Hard": {
-      "parent": "#174 + #175",
-      "input_sha256": "87bbaf9eed7fd480b80403c430bc883ec60ce324507e8f6edc0554c72d9ddc3c",
-      "output_sha256": "668dbd20e4debd2cc8608e57dd4453a775224af999f15b4d6fe1c1001596aabd",
-      "patch": "four-island/Pokemon-Journey-Gen1-4-Hard-gym-gates.bps",
-      "patch_sha256": "e6085cdb186292a5ac1de006936bbdbf9591f7d652642bbe244459a750c6a782"
-    }
-  }
+  "payload_size": 1380
 }
