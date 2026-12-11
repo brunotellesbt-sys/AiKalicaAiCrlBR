@@ -1,0 +1,171 @@
+{
+  "editions": {
+    "Normal": {
+      "input_sha256": "cb5e43dc0370621bed749b60bc256db178b71631e098b070c42be1d8ed39d7e5",
+      "output_sha256": "a8f660574fa05a145c65157a80740099c9bb0cbd2df53ab30997587c0afc6426",
+      "patch": "Pokemon-Journey-Gen1-4-Normal-third-rival.bps",
+      "patch_sha256": "caf2895b8732cae7029a03062db9dc26549b5374cee023b018f51f8816c4f067",
+      "good_rod_sha256": "33b26e14f8a975b132d29714edcf64c6eee57ef4ae7ec610908e82acfe10526c",
+      "circuit_only_sha256": "92eb86eb2400d1e841753301b24897aef9631e1264da658645c2967d1eb96871"
+    },
+    "Hard": {
+      "input_sha256": "f2738c41be17624735c3417280dc5e119471e169bb2b67e101f716364a2dc526",
+      "output_sha256": "c43c700583a8bb2bc447acf096de0350612546ac8455657a67f3c2eae8e2c98c",
+      "patch": "Pokemon-Journey-Gen1-4-Hard-third-rival.bps",
+      "patch_sha256": "fd5712c42912516367253b5a8e99743cd240f48d947dd30ff0bf1d3507598ce5",
+      "good_rod_sha256": "bcef4390d2fd435f75034865885a1c21c0e1af4073e24163c03cea5de45fac5a",
+      "circuit_only_sha256": "e2291f98a13a351548f6a6bfcc8594110d04917cf2b6cb38be8f16c07a240108"
+    }
+  },
+  "sites": [
+    {
+      "map": "VermilionCity_Frlg",
+      "group": 37,
+      "number": 5,
+      "tile": [
+        22,
+        32
+      ],
+      "approach": [
+        23,
+        32
+      ],
+      "local_id": 14
+    },
+    {
+      "map": "SlateportCity",
+      "group": 0,
+      "number": 1,
+      "tile": [
+        26,
+        14
+      ],
+      "approach": [
+        26,
+        15
+      ],
+      "local_id": 36
+    },
+    {
+      "map": "OneIsland_TreasureBeach_Frlg",
+      "group": 37,
+      "number": 46,
+      "tile": [
+        28,
+        6
+      ],
+      "approach": [
+        27,
+        6
+      ],
+      "local_id": 5
+    },
+    {
+      "map": "JourneyRoute12Shipyard",
+      "group": 76,
+      "number": 17,
+      "tile": [
+        13,
+        42
+      ],
+      "approach": [
+        12,
+        42
+      ],
+      "local_id": 10
+    }
+  ],
+  "code_offset": "4e8000",
+  "payload_size": 5292,
+  "win_variable": "0x4083",
+  "trainer_ids": [
+    1300,
+    1315
+  ],
+  "teams": {
+    "Red": [
+      [
+        1,
+        16
+      ],
+      [
+        1,
+        25
+      ],
+      [
+        2,
+        25,
+        17
+      ],
+      [
+        2,
+        25,
+        17,
+        12
+      ]
+    ],
+    "Leaf": [
+      [
+        4,
+        43
+      ],
+      [
+        4,
+        52
+      ],
+      [
+        5,
+        52,
+        43
+      ],
+      [
+        5,
+        52,
+        44,
+        56
+      ]
+    ],
+    "Brendan": [
+      [
+        252,
+        285
+      ],
+      [
+        252,
+        276
+      ],
+      [
+        253,
+        276,
+        285
+      ],
+      [
+        253,
+        276,
+        285,
+        293
+      ]
+    ],
+    "May": [
+      [
+        258,
+        263
+      ],
+      [
+        258,
+        280
+      ],
+      [
+        259,
+        280,
+        263
+      ],
+      [
+        259,
+        281,
+        263,
+        278
+      ]
+    ]
+  }
+}

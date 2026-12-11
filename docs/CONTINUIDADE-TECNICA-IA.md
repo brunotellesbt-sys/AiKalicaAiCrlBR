@@ -1,3 +1,7 @@
+## 11/12/2026 · IA 6 · Quatro duelos do terceiro rival
+
+A candidata Normal e Hard registra uma vitória por porto em Vermilion, Slateport, One Island e Lavender. A IA 6 completou as duas ordens de portos por edição com zero insígnias e retomou os saves após a segunda vitória. A derrota permitiu uma nova tentativa. A composição move a Good Rod para uma área livre na base do #169 e preserva a entrega em Pallet e com Norman. O balanceamento, as travas dos ginásios e os reencontros pós-19 seguem pendentes. [Posições, patches e controles](../mods/hoenn/gen1-4-third-rival/README.md)
+
 ## 10/12/2026 · IA 6 entrega candidata da Good Rod Gen 1–4
 
 O pai entrega uma única Good Rod nas 31 aberturas. O mGBA conferiu as 30 casas com partidas posicionadas, a cena de Wally e Norman nas duas partidas de Littleroot, a recuperação de saves de 23 insígnias e a pesca de margem com zero insígnias. SAVE e Continue em Pallet preservaram a vara. A entrega espera o inicial, reconhece as flags dos dois pescadores e aceita uma nova tentativa após liberar espaço na bolsa. A IA 1 ainda precisa integrar as candidatas. Os duelos entre regiões e as travas de ginásio seguem pendentes na IA 6. [Patches, procedimento e provas](../mods/hoenn/gen1-4-good-rod/README.md)
