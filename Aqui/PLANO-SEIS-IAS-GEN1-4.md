@@ -74,7 +74,7 @@ As instruções de design e detecção dos treinadores detalham a revisão já p
 
 ### Ritmo da campanha e encontros dos rivais
 
-A IA 6 detalha os três encontros dos rivais normais após as 19ª, 20ª e 21ª insígnias e confere os intervalos 8–10 e 16–17 com apoio da IA 2. [Locais fixos, equipes e testes](roteiros-gen1-4/README.md#rivais-após-a-19ª-20ª-e-21ª-insígnias)
+A IA 6 entregou os reencontros após a 19ª, 20ª e 21ª insígnias. O mGBA confirmou os marcos, as duas ordens de visita e a compatibilidade com Eren e a entrada Galactic. A IA 6 confere os intervalos 8–10 e 16–17 com apoio da IA 2. [Patches, locais e provas](../mods/hoenn/gen1-4-rival-reunions/README.md)
 
 A candidata da IA 6 tem quatro duelos em portos fixos e travas de ginásio nos quatro marcos. O mGBA confirmou os limites e a liberação após a vitória em Vermilion nas duas edições. As duas progressões completas de ginásios e o balanceamento com equipes de campanha continuam pendentes, por isso o total comprovado permanece em **20 de 32 entregas (62,5%)**. [Patches e provas do capítulo](../mods/hoenn/gen1-4-third-rival-gates/README.md)
 
