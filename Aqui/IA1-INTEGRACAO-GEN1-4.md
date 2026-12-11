@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## 11/12/2026 · IA 1 · Lavender e campanha comum
+
+As duas candidatas integram a costa, Lavender, Dewford, a Good Rod, os duelos e Four Island até o #175. A IA 1 reparou a colisão de save entre Porygon e o terceiro rival e validou as quatro vitórias e a etapa do capítulo após Continue. [Patches, hashes e provas no mGBA](integracao-ia1-pos-166/campanha-comum.md)
+
 ## 10/12/2026 · IA 1 · Costa do #160 na campanha pública
 
 A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](integracao-ia1-pos-166/README.md)
