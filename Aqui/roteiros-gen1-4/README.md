@@ -49,6 +49,8 @@ A IA 1 acompanha a integração. Testar duas ordens de ginásios por edição, m
 
 O guia lista os marcos totais dos viajantes em 1, 2, 5, 7, 11, 13, 15 e 20 insígnias. Os capítulos de Kanto e Hoenn também seguem contagens regionais, por isso uma lacuna na lista de marcos totais ainda pode conter uma missão. Conferir primeiro **16–17 totais**, entre o encontro de Luffy da 15ª e a competição da 18ª, e depois **8–10 totais**, entre os encontros de Luffy da 7ª e da 11ª. Em duas ordens de ginásios, registrar por insígnia o próximo objetivo, a pista que o indica e a missão regional eventualmente ativa. Propor uma intervenção apenas quando o percurso mostrar um intervalo vazio.
 
+A IA 6 conferiu as entradas e as pistas em dois perfis de insígnias na Normal e na Hard. Nas etapas de 9 e 16, os percursos de teste encontraram ginásios abertos ou uma missão regional em andamento. Os avisos com 10 e 17 indicaram os portos pendentes. O convés de Luffy e a praça da qualificatória confirmaram a transição para 11 e 18. A verificação usou checkpoints preparados. [Matriz, correção das equipes e provas](../../mods/hoenn/gen1-4-rival-team-fix/README.md)
+
 ## Capítulo do terceiro rival entre regiões
 
 Manter as batalhas existentes de Kanto e Hoenn para qualquer região inicial. O seletor identifica o terceiro rival, aquele que ficaria sem uma sequência própria de duelos fora da competição. Esse personagem ganha quatro encontros obrigatórios nos mesmos pontos físicos em qualquer abertura. A ordem de visita pode variar. Cada local registra uma única vitória, e falas e equipes avançam pelo número de vitórias já concluídas com esse rival.

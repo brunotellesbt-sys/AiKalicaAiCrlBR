@@ -1,5 +1,7 @@
 # Reencontros após 19, 20 e 21 insígnias · Gen 1–4
 
+A correção das equipes deve ser aplicada após a composição dos duelos. Ela faz o motor ler o número de Pokémon previsto para cada rival. [Patch e provas](../gen1-4-rival-team-fix/README.md)
+
 Os três duelos ficam disponíveis nas edições Normal e Hard a partir do total indicado. Use WORLD PORTS e saia do terminal para encontrar o rival a pé.
 
 | Insígnias totais | Local | Rival |
