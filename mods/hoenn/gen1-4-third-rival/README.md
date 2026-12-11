@@ -40,4 +40,4 @@ A bateria de derrota começou com 1 HP. O retorno ao último centro de cura pres
 
 [May no início de Kanto](provas/normal-kanto-may.png) · [Red no início de Hoenn](provas/hard-hoenn-red.png) · [Revisita após Continue](provas/normal-continue.png) · [Quarta vitória](provas/hard-quarta-vitoria.png) · [Good Rod em Pallet](provas/hard-good-rod.png)
 
-As travas de ginásio antes das insígnias 7, 11, 15 e 18 e os três reencontros após 19, 20 e 21 seguem pendentes. O balanceamento com equipes jogadas sem atributos preparados pertence à homologação do circuito.
+Os patches seguintes ligam as vitórias aos ginásios antes das insígnias 7, 11, 15 e 18. Os três reencontros após 19, 20 e 21 e o balanceamento com equipes de campanha continuam pendentes. [Travas de ginásio](../gen1-4-third-rival-gates/README.md)

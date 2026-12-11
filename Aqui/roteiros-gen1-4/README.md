@@ -64,6 +64,8 @@ A IA 6 montou os quatro desafios na Normal e na Hard, com uma vitória por porto
 
 ### Travas de ginásio e integração
 
+A IA 6 entregou a candidata Normal e Hard com os quatro marcos propostos, o aviso com o próximo porto pendente e a checagem de saves antigos. A ordem de visitas aos portos continua livre. [Patches e provas](../../mods/hoenn/gen1-4-third-rival-gates/README.md)
+
 - Ligar as quatro vitórias a travas de ginásio, aproveitando o sistema de missões da campanha. Como ponto de partida para a IA 6, avaliar **uma vitória antes da 7ª insígnia total, duas antes da 11ª, três antes da 15ª e quatro antes da 18ª**. Confirmar os marcos nas duas regiões iniciais, inclusive quando o jogador adia uma travessia. Antecipar as pistas e ajustar os totais antes de implementar se algum cais depender de uma insígnia que a própria trava impediria.
 - Quando a trava estiver ativa, o guia do ginásio indica um **local ainda pendente e alcançável**, e o terminal informa o caminho. A vitória que completa a exigência libera o desafio assim que as demais missões do ginásio estiverem resolvidas. Manter disponíveis as rotas e os embarques necessários ao capítulo.
 - Distinguir estes quatro duelos dos reencontros após 19, 20 e 21 insígnias e do evento de Eren. Reutilizar o histórico individual do rival para evoluir a equipe, sem contar o mesmo duelo duas vezes. Preservar insígnias já ganhas em saves antigos e oferecer as etapas pendentes ao retomar o jogo.
