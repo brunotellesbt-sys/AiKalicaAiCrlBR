@@ -1,5 +1,7 @@
 # Registro de erros
 
+Na primeira visita a Four Island pela divisa oeste, o passo para a esquerda na despedida do rival devolvia o jogador ao mar. O teste cobre a visita de Surf e a saída de uma casa nas candidatas Normal e Hard, com SAVE e Continue. [Reprodução, capturas e correção](../Aqui/provas-ia2-gen1-4/acessos-dirigidos/README.md)
+
 Nas Gen 1–4, 27 amostras de recife trocavam de desenho na divisa e dois recortes de casco só apareciam ao chegar a Cinnabar ou Five Island. A balsa regular também confundia o título da região de partida com o de Hoenn. A reprodução inclui os estados de bilhete e de Scott e as capturas antes e depois do reparo. [Câmeras, barcos e embarque para a Frontier](../Aqui/provas-gen1-4/ia3/fechamento/README.md)
 
 A troca de Red por Brendan alterava os rivais a partir do save do navio. O diagnóstico compara os dois slots da bateria, os endereços da preparação do resgate e o comportamento após Continue nas duas Gen 1–4. [Correção e baterias recuperadas](../Aqui/ia5-protagonista/README.md)
