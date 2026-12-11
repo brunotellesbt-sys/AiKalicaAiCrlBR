@@ -25,7 +25,7 @@ def zoom_tiles(detail, left, top):
     return bytes(output)
 
 
-def check(library, rom, edition):
+def check(library, rom, edition, lavender=False):
     approved = json.loads((ROOT / 'mods/hoenn/atlas-approved-routes/validation.json').read_bytes())
     name = f'Pokemon-Journey-Gen1-4-{edition}.gba'
     donor = (ROOT / 'roms/atlas-ABE-HJK' / name).read_bytes()
@@ -35,6 +35,23 @@ def check(library, rom, edition):
     def asset(name):
         row = blocks[name]
         return donor[row['offset']:row['offset'] + row['size']]
+
+    if lavender:
+        sys.path.insert(0, str(ROOT / 'tools/hoenn'))
+        import struct
+        from atlas_surf_truth import ART_ARRAYS, array_values
+        from prepare_atlas_route_pruning import edit_atlas
+        from prepare_lavender_coast_cut import CUT
+        lines = []
+        for symbol in ART_ARRAYS:
+            fmt = '<H' if symbol in ('sWorldPalette', 'sWorldTilemap') else '<B'
+            values = ','.join(str(v) for v, in struct.iter_unpack(fmt, asset(symbol)))
+            lines.append(symbol + '[] = {' + values + '}')
+        header, _ = edit_atlas('\n'.join(lines), CUT)
+        graphics_assets = {name: bytes(array_values(header, name))
+                           for name in ('sWorldTiles', 'sWorldDetailPixels')}
+    else:
+        graphics_assets = {name: asset(name) for name in ('sWorldTiles', 'sWorldDetailPixels')}
 
     core = ctypes.CDLL(str(library.resolve()))
     output = {}
@@ -74,15 +91,15 @@ def check(library, rom, edition):
                     return sha256(actual).hexdigest()
 
                 palette = verify(0x05000000 + palette_bank * 32, asset('sWorldPalette'))
-                normal = verify(graphics, asset('sWorldTiles'))
+                normal = verify(graphics, graphics_assets['sWorldTiles'])
                 run.press(zoom_key, wait=100)
                 assert core.read8(state + zoom_offset) == 1
                 view = state + zoom_offset + (2 if screen == 'pokedex' else 1)
                 left, top = core.read8(view), core.read8(view + 1)
-                zoom = verify(graphics, zoom_tiles(asset('sWorldDetailPixels'), left, top))
+                zoom = verify(graphics, zoom_tiles(graphics_assets['sWorldDetailPixels'], left, top))
                 run.press(zoom_key, wait=100)
                 assert core.read8(state + zoom_offset) == 0
-                assert verify(graphics, asset('sWorldTiles')) == normal
+                assert verify(graphics, graphics_assets['sWorldTiles']) == normal
                 output[screen] = dict(paleta=palette, zoom_1x_e_retorno=normal, zoom_2x=zoom,
                                       origem_zoom_2x=[left, top])
             finally:
@@ -95,5 +112,6 @@ if __name__ == '__main__':
     parser.add_argument('edition', choices=('Normal', 'Hard'))
     for name in ('library', 'rom', 'output'):
         parser.add_argument(name, type=Path)
+    parser.add_argument('--lavender', action='store_true', help='Comparar a VRAM com a arte do #162')
     args = parser.parse_args()
-    args.output.write_text(json.dumps(check(args.library, args.rom, args.edition), indent=2) + '\n')
+    args.output.write_text(json.dumps(check(args.library, args.rom, args.edition, args.lavender), indent=2) + '\n')

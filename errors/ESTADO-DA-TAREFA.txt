@@ -11,6 +11,9 @@ A costa do #169 já ocupava o bloco usado para a Good Rod do #172. A composiçã
 reloca a entrega e comprova SAVE/Continue em Pallet e o retorno de Wally.
 Provas e hashes em mods/hoenn/gen1-4-third-rival/. As travas ficam para o próximo lote.
 
+11/12/2026 · IA 1 · Save do terceiro rival e de Porygon
+O #174 gravava ambos em 0x4083. No mGBA, a primeira vitória substituiu a etapa 1 de Porygon por 0x6d41 nas duas edições. Nas candidatas que incluem o #175, o perfil guarda as vitórias em SaveBlock2 + 0x9a e dois Continues preservaram o circuito e a etapa de Porygon. Recuperação e limite dos saves históricos em Aqui/integracao-ia1-pos-166/campanha-comum.md.
+
 10/12/2026 · IA 1 · Atlas e portos nas duas Gen 1–4
 Pedido do autor — “Você agora é a IA 1 DE ACORDO COM O NOVO ARRANJO DO GITHUB. COMECE”. O Atlas do #161 excedia em 128 bytes duas tabelas e o mapa carregava uma paleta corrompida nas duas ROMs públicas. Reparo conferido no mGBA, em 1×, 2× e retorno, no mapa e na Pokédex de cada candidata. Integração da costa, regressões e preparo de Lavender em Aqui/integracao-ia1-pos-166/README.md.
 
