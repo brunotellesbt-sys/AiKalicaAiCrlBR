@@ -1,0 +1,316 @@
+{
+  "editions": {
+    "Normal": {
+      "parent": "#178",
+      "input_sha256": "fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084",
+      "output_sha256": "ea6f0b53062b8968f54263b4cda1286bfca9ab0232361e455e8b4c9be8e709d8",
+      "patch": "Pokemon-Journey-Gen1-4-Normal-gym-gates.bps",
+      "patch_sha256": "cd273ba9a09fd065b2b86d47b58560f58c6c0c02881920f824de874a45fbc245"
+    },
+    "Hard": {
+      "parent": "#178",
+      "input_sha256": "9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7",
+      "output_sha256": "749f8388488f4a65eb59370b7ac00bbc1659fb1fd35ac8d21d51d72d50d4c090",
+      "patch": "Pokemon-Journey-Gen1-4-Hard-gym-gates.bps",
+      "patch_sha256": "dfa029bdb5e4a8ee26ed81b32334aa27c00ea4f321e67408423696c3e4ca6d95"
+    }
+  },
+  "gyms": [
+    {
+      "room": "RustboroCity_Gym",
+      "city": "RustboroCity",
+      "room_id": 2819,
+      "city_id": 3,
+      "badge": 0,
+      "leader": 265,
+      "entrance": [
+        27,
+        19
+      ]
+    },
+    {
+      "room": "DewfordTown_Gym",
+      "city": "DewfordTown",
+      "room_id": 771,
+      "city_id": 11,
+      "badge": 1,
+      "leader": 266,
+      "entrance": [
+        8,
+        17
+      ]
+    },
+    {
+      "room": "MauvilleCity_Gym",
+      "city": "MauvilleCity",
+      "room_id": 2560,
+      "city_id": 2,
+      "badge": 2,
+      "leader": 267,
+      "entrance": [
+        8,
+        5
+      ]
+    },
+    {
+      "room": "LavaridgeTown_Gym_1F",
+      "city": "LavaridgeTown",
+      "room_id": 1025,
+      "city_id": 12,
+      "badge": 3,
+      "leader": 268,
+      "entrance": [
+        5,
+        15
+      ]
+    },
+    {
+      "room": "PetalburgCity_Gym",
+      "city": "PetalburgCity",
+      "room_id": 2049,
+      "city_id": 0,
+      "badge": 4,
+      "leader": 269,
+      "entrance": [
+        15,
+        8
+      ]
+    },
+    {
+      "room": "FortreeCity_Gym",
+      "city": "FortreeCity",
+      "room_id": 3073,
+      "city_id": 4,
+      "badge": 5,
+      "leader": 270,
+      "entrance": [
+        22,
+        11
+      ]
+    },
+    {
+      "room": "MossdeepCity_Gym",
+      "city": "MossdeepCity",
+      "room_id": 3584,
+      "city_id": 6,
+      "badge": 6,
+      "leader": 271,
+      "entrance": [
+        38,
+        9
+      ]
+    },
+    {
+      "room": "SootopolisCity_Gym_1F",
+      "city": "SootopolisCity",
+      "room_id": 3840,
+      "city_id": 7,
+      "badge": 7,
+      "leader": 272,
+      "entrance": [
+        31,
+        32
+      ]
+    },
+    {
+      "room": "PewterCity_Gym_Frlg",
+      "city": "PewterCity_Frlg",
+      "room_id": 10242,
+      "city_id": 9474,
+      "badge": 8,
+      "leader": 1168,
+      "entrance": [
+        15,
+        16
+      ]
+    },
+    {
+      "room": "CeruleanCity_Gym_Frlg",
+      "city": "CeruleanCity_Frlg",
+      "room_id": 10501,
+      "city_id": 9475,
+      "badge": 9,
+      "leader": 1169,
+      "entrance": [
+        31,
+        21
+      ]
+    },
+    {
+      "room": "VermilionCity_Gym_Frlg",
+      "city": "VermilionCity_Frlg",
+      "room_id": 11014,
+      "city_id": 9477,
+      "badge": 10,
+      "leader": 1170,
+      "entrance": [
+        14,
+        25
+      ]
+    },
+    {
+      "room": "CeladonCity_Gym_Frlg",
+      "city": "CeladonCity_Frlg",
+      "room_id": 11280,
+      "city_id": 9478,
+      "badge": 11,
+      "leader": 1171,
+      "entrance": [
+        11,
+        30
+      ]
+    },
+    {
+      "room": "FuchsiaCity_Gym_Frlg",
+      "city": "FuchsiaCity_Frlg",
+      "room_id": 11523,
+      "city_id": 9479,
+      "badge": 12,
+      "leader": 1172,
+      "entrance": [
+        9,
+        32
+      ]
+    },
+    {
+      "room": "SaffronCity_Gym_Frlg",
+      "city": "SaffronCity_Frlg",
+      "room_id": 12291,
+      "city_id": 9482,
+      "badge": 13,
+      "leader": 1174,
+      "entrance": [
+        46,
+        12
+      ]
+    },
+    {
+      "room": "CinnabarIsland_Gym_Frlg",
+      "city": "CinnabarIsland_Frlg",
+      "room_id": 11776,
+      "city_id": 9480,
+      "badge": 14,
+      "leader": 1173,
+      "entrance": [
+        20,
+        4
+      ]
+    },
+    {
+      "room": "ViridianCity_Gym_Frlg",
+      "city": "ViridianCity_Frlg",
+      "room_id": 9985,
+      "city_id": 9473,
+      "badge": 15,
+      "leader": 1550,
+      "entrance": [
+        36,
+        10
+      ]
+    },
+    {
+      "room": "JourneyLavenderGym",
+      "city": "LavenderTown_Frlg",
+      "room_id": 22272,
+      "city_id": 9476,
+      "badge": 16,
+      "leader": 1760,
+      "entrance": [
+        27,
+        13
+      ]
+    },
+    {
+      "room": "JourneyLilycoveGym",
+      "city": "LilycoveCity",
+      "room_id": 22273,
+      "city_id": 5,
+      "badge": 17,
+      "leader": 1761,
+      "entrance": [
+        47,
+        25
+      ]
+    },
+    {
+      "room": "JourneyEverGrandeGym",
+      "city": "EverGrandeCity",
+      "room_id": 22274,
+      "city_id": 8,
+      "badge": 18,
+      "leader": 1762,
+      "entrance": [
+        11,
+        54
+      ]
+    },
+    {
+      "room": "JourneyFallarborGym",
+      "city": "FallarborTown",
+      "room_id": 22275,
+      "city_id": 13,
+      "badge": 19,
+      "leader": 1763,
+      "entrance": [
+        14,
+        22
+      ]
+    },
+    {
+      "room": "JourneySlateportGym",
+      "city": "SlateportCity",
+      "room_id": 22276,
+      "city_id": 1,
+      "badge": 20,
+      "leader": 1764,
+      "entrance": [
+        13,
+        21
+      ]
+    },
+    {
+      "room": "JourneySixIslandGym",
+      "city": "SixIsland_Frlg",
+      "room_id": 22277,
+      "city_id": 9490,
+      "badge": 21,
+      "leader": 1765,
+      "entrance": [
+        5,
+        17
+      ]
+    },
+    {
+      "room": "JourneyThreeIslandGym",
+      "city": "ThreeIsland_Frlg",
+      "room_id": 22278,
+      "city_id": 9486,
+      "badge": 22,
+      "leader": 1766,
+      "entrance": [
+        4,
+        18
+      ]
+    },
+    {
+      "room": "JourneyOakBasementGym",
+      "city": "PalletTown_ProfessorOaksLab_Frlg",
+      "room_id": 22279,
+      "city_id": 9731,
+      "badge": 23,
+      "leader": 1767,
+      "entrance": [
+        11,
+        6
+      ]
+    }
+  ],
+  "thresholds": [
+    7,
+    11,
+    15,
+    18
+  ],
+  "payload_offset": "0x4eb000",
+  "payload_size": 1380
+}
