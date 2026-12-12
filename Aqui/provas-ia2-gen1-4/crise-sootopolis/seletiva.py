@@ -13,6 +13,10 @@ HALL = (83, 21)
 class Qualifier(Rescue):
     rounds = None
 
+    def start_round(self, entry):
+        assert 1801 <= entry["treinador"] <= 1806
+        self.capture(f"rodada-{len(self.rounds)}")
+
     def press(self, *args, **kwargs):
         super().press(*args, **kwargs)
         if self.rounds is None:
@@ -21,11 +25,10 @@ class Qualifier(Rescue):
         active = self.rounds and "resultado" not in self.rounds[-1]
         if callback == BATTLE and self.c.read32(0x030024FC) == BATTLE_MENU and not active:
             trainer = self.c.read16(0x0200081A)
-            assert 1801 <= trainer <= 1806
             self.rounds.append(
                 {"treinador": trainer, "equipe": roster(self.c), "adversarios": roster(self.c, True)}
             )
-            self.capture(f"rodada-{len(self.rounds)}")
+            self.start_round(self.rounds[-1])
         elif callback == FIELD and active:
             self.rounds[-1]["resultado"] = self.c.read8(0x02000148)
             print(
