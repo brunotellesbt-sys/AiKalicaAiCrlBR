@@ -1,3 +1,9 @@
+## 12/12/2026 · IA 3 testa três cortes de Surf sobre Lavender v11
+
+As candidatas privadas Gen 1–4 Normal e Hard passaram pelos três percursos e pelo Continue direto de v10 e v11 para v12. A camada altera oito mapas, os dois zooms e o resgate de 540 casas. O [relatório com as provas e a reprodução](../Aqui/provas-gen1-4/ia3/pilotos/README.md) registra também nove outras pontas visitadas no mGBA e preservadas nesta etapa. A próxima entrega de mapa é a curva a leste ao norte do porto de Lavender. Combinar o desembarque com a IA 4 e os encontros e a AREA com a IA 5.
+
+Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa de fundo e os atores, incorporar os deltas na ordem e testar os hashes resultantes. Os binários de campo v12 são privados. As cinco edições públicas seguem no pacote anterior.
+
 ## 12/12/2026 · IA 4 · Interiores e Continue das câmaras
 
 Pedido do autor — “Continue”. A campanha Gen 1–4 do #183 recebeu o vestíbulo lunar, as salas de Cresselia e Darkrai e o jardim de Shaymin. A revisão do Continue corrigiu a visão de saves antigos em quatro mapas, incluindo Heatran e Jirachi. As duas ordens de captura, a volta, a AREA e os saves anteriores passaram nas duas edições. Há também uma revisão visual dos 16 ginásios originais sobre o #177. A chegada pela praia depende da definição do desembarque da IA 3. Depois vêm a troca das portas, a atualização da AREA com a IA 5 e a integração da IA 1 com a migração da costa. [Hashes e BPS](../mods/hoenn/gen1-4-fiery-victory/interiores.md) · [Percursos e imagens](../Aqui/provas-gen1-4/ia4/camaras/interiores/README.md) · [Ginásios](../Aqui/provas-gen1-4/ia4/ginasios/originais/README.md)
