@@ -230,7 +230,7 @@ def report_rows(data, route):
             name = "Leaf em " + ports[int(other[0])]
         else:
             hero = ("Red", "Leaf", "Brendan", "May")[(e["treinador"] - 1316) // 3]
-            name = hero + " em " + stops[i]
+            name = hero + (" em " if i == 0 else " na ") + stops[i]
         before = e["estado_inicial"]
         team = e["equipe"]
         enemy = e["adversarios"]
@@ -243,7 +243,7 @@ def report_rows(data, route):
             " ".join(str(m["nivel"]) for m in team),
             " ".join(str(m["nivel"]) for m in enemy),
             "vitória" if e["resultado"] == 1 else "derrota",
-            sum(m["ps"] > 0 for m in e["apos"]),
+            sum(m["ps"] > 0 for m in e["apos"]) if e["resultado"] == 1 else "—",
             e["duelo"] + "-luta.png",
         )
         yield "\t".join(map(str, values)) + "\n"
@@ -275,8 +275,9 @@ def main():
     parser.add_argument("--empacotar", type=Path)
     args = parser.parse_args()
     sums = []
+    pending_archives = {}
     rows = [
-        "edição\ttrecho\tinsígnias antes\tduelo\tID\tníveis da equipe\tníveis adversários\tresultado\tequipe de pé\tcaptura no trecho\n"
+        "edição\ttrecho\tinsígnias antes\tduelo\tID\tníveis da equipe\tníveis adversários\tresultado\tde pé na vitória\tcaptura no trecho\n"
     ]
     for edition in ("Normal", "Hard"):
         path = HERE / (edition + ".zip")
@@ -297,9 +298,11 @@ def main():
             check(sorted(used) == sorted(z.namelist()), edition)
             print(edition, dict(totals))
         if args.empacotar:
-            path.write_bytes(raw)
+            pending_archives[path] = raw
     table = HERE / "batalhas.tsv"
     if args.empacotar:
+        for path, raw in pending_archives.items():
+            path.write_bytes(raw)
         table.write_text("".join(rows))
     check(table.read_text() == "".join(rows), table.name)
     hashes = HERE / "SHA256SUMS"

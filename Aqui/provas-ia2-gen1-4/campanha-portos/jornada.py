@@ -168,7 +168,7 @@ class Campaign(Game):
         report = {"duelo": name, "estado_inicial": initial, "equipe": roster(self.c), "ataques": []}
         self.steps.append(report)
         trainer = None
-        for turn in range(550):
+        for turn in range(1200):
             callback = self.c.read32(MAIN)
             if callback == BATTLE:
                 handler = self.c.read32(0x030024FC)
