@@ -1,0 +1,211 @@
+{
+  "edition": "Hard",
+  "rom_sha256": "b8483ae7e4b523c8b8ff14e6972f8d854274f9178d609eae35d6c8a842d3aa71",
+  "battery": "hard-24-insignias.sav",
+  "rival_trainers": [
+    1304,
+    1305,
+    1306,
+    1307
+  ],
+  "leader": "OAK",
+  "exterior": [
+    38,
+    3
+  ],
+  "interior": [
+    87,
+    7
+  ],
+  "exterior_door": [
+    11,
+    6
+  ],
+  "walked_route": [
+    [
+      25,
+      58
+    ],
+    [
+      25,
+      46
+    ],
+    [
+      39,
+      46
+    ],
+    [
+      39,
+      32
+    ],
+    [
+      17,
+      32
+    ],
+    [
+      17,
+      20
+    ],
+    [
+      31,
+      20
+    ],
+    [
+      31,
+      10
+    ],
+    [
+      11,
+      10
+    ],
+    [
+      11,
+      4
+    ]
+  ],
+  "steps_to_leader": 124,
+  "steps_back_before_door": 123,
+  "save_continue_at": [
+    17,
+    20
+  ],
+  "returned_to": [
+    11,
+    6
+  ],
+  "students": [
+    {
+      "trainer": 1797,
+      "trigger": [
+        32,
+        46
+      ],
+      "player_before": [
+        31,
+        46
+      ],
+      "trainer_before": [
+        32,
+        43
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1798,
+      "trigger": [
+        39,
+        38
+      ],
+      "player_before": [
+        39,
+        39
+      ],
+      "trainer_before": [
+        42,
+        38
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1799,
+      "trigger": [
+        17,
+        25
+      ],
+      "player_before": [
+        17,
+        26
+      ],
+      "trainer_before": [
+        14,
+        25
+      ],
+      "distance": 3
+    },
+    {
+      "trainer": 1800,
+      "trigger": [
+        22,
+        10
+      ],
+      "player_before": [
+        23,
+        10
+      ],
+      "trainer_before": [
+        22,
+        13
+      ],
+      "distance": 3
+    }
+  ],
+  "leader_trainer": 1767,
+  "badge_and_tm_received": true,
+  "reward_after_outside_continue": true,
+  "sight": [
+    {
+      "trainer": 1797,
+      "blind_spot": [
+        33,
+        49
+      ],
+      "detected_at": [
+        32,
+        49
+      ],
+      "distance": 6,
+      "wall_beyond": [
+        32,
+        50
+      ]
+    },
+    {
+      "trainer": 1798,
+      "blind_spot": [
+        36,
+        39
+      ],
+      "detected_at": [
+        36,
+        38
+      ],
+      "distance": 6,
+      "wall_beyond": [
+        35,
+        38
+      ]
+    },
+    {
+      "trainer": 1799,
+      "blind_spot": [
+        20,
+        24
+      ],
+      "detected_at": [
+        20,
+        25
+      ],
+      "distance": 6,
+      "wall_beyond": [
+        21,
+        25
+      ]
+    },
+    {
+      "trainer": 1800,
+      "blind_spot": [
+        21,
+        7
+      ],
+      "detected_at": [
+        22,
+        7
+      ],
+      "distance": 6,
+      "wall_beyond": [
+        22,
+        6
+      ]
+    }
+  ]
+}

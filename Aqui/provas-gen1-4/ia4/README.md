@@ -4,6 +4,8 @@ Testes no mGBA 0.10.5 sobre as duas ROMs de campanha de `dc4099f`. Cada resultad
 
 ## Ginásios e estojo
 
+**Atualização de 12/12.** A [revisão de Lavaridge e das oito salas extras](ginasios/revisao/README.md) traz os percursos, as plantas com o alcance dos treinadores, a verificação do estojo e a compatibilidade dos saves nas candidatas posteriores ao #193. Os resultados abaixo são da rodada anterior.
+
 Morty, Whitney, Steven, Bugsy, Candice, Clair, Karen e Oak receberam uma visita completa por edição. Depois de atravessar a entrada, o personagem percorreu os corredores pelos controles. Os quatro treinadores de cada sala estavam ao alcance da tela no passo anterior e iniciaram batalhas individuais a três casas do personagem. O jogo registrou as quatro vitórias, a vitória sobre o líder e as flags de entrega da insígnia e da TM. O teste salvou no meio de cada ginásio, reiniciou o emulador, retomou no mesmo ponto e saiu pela porta de entrada. Os PNGs mostram o líder antes da batalha. [Plantas com os pontos de abordagem](ginasios/plantas.png) · [Normal](ginasios/Normal) · [Hard](ginasios/Hard)
 
 O cartão do treinador abriu pelo menu depois de um reinício com o save de 24 insígnias. As três páginas exibiram Hoenn 8/8, Kanto 8/8 e Extras 8/8. Os botões R e L voltaram da última página à primeira e da primeira à última. [Capturas da Normal](estojo/Normal) · [Capturas da Hard](estojo/Hard)

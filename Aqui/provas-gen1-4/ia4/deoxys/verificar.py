@@ -13,7 +13,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "Aqui/ia5-camaras-e-treino/bilhetes"))
-from bilhetes import distribution
+from bilhetes import collect, distribution, gift_state
 from provas import (
     DEX,
     FIELD,
@@ -387,6 +387,27 @@ def migrate(load, parent, tmp, out):
     return report
 
 
+def recovered_ticket(load, edition, folder):
+    # The #191 save already consumed the Oldale event but has no ticket.
+    base = ROOT / "Aqui/ia5-camaras-e-treino/bilhetes" / f"migracao-{edition}"
+    record = json.loads(base.with_suffix(".json").read_text())["apos-191"]
+    seed = folder / "oldale.sav"
+    with ZipFile(base.with_suffix(".zip")) as archive:
+        seed.write_bytes(archive.read(f"{edition}/apos-191.sav"))
+    assert digest(seed) == record["save"]
+    expected = {"pendente": 0, "autorizado": True, "quantidade": 1}
+    with load(seed) as (run, svc):
+        assert (
+            gift_state(run) == record["estado"] and record["estado"]["quantidade"] == 0
+        )
+        assert not collect(run) and gift_state(run) == expected
+        saved = svc.save_and_continue(folder / "recuperado.sav")
+        assert gift_state(run) == expected
+        if 4 in run.visible():
+            assert not collect(run) and gift_state(run) == expected
+        return {"original": record, "save": saved, "estado": gift_state(run)}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("edition", choices=["Normal", "Hard"])
@@ -394,8 +415,20 @@ def main():
     parser.add_argument("rom", type=Path)
     parser.add_argument("bridge", type=Path)
     parser.add_argument("out", type=Path)
+    parser.add_argument(
+        "--lavaridge", action="store_true", help="Require the Lavaridge build"
+    )
     args = parser.parse_args()
     manifest = json.loads((PATCH / "manifest.json").read_text())[args.edition]
+    if args.lavaridge:
+        file = PATCH.parent / "gen1-4-lavaridge/manifest.json"
+        current = json.loads(file.read_text())[args.edition]
+        assert current["birth"] == manifest["target"]
+        manifest = {
+            "parent": manifest["parent"],
+            "birth": current["birth"],
+            "target": current["target"],
+        }
     assert (
         digest(args.parent) == manifest["parent"]
         and digest(args.rom) == manifest["target"]
@@ -408,6 +441,8 @@ def main():
         tmp = Path(td)
         load = boot(core, args.rom, seed, tmp)
         result = {"edicao": args.edition, "rom": manifest, "partida": digest(seed)}
+        if args.lavaridge:
+            result["reposicao_eon"] = recovered_ticket(load, args.edition, tmp)
         result["migracao"] = migrate(load, args.parent, tmp, args.out)
         print("Migração", args.edition, flush=True)
         result["antes_galactic"] = original_scene(

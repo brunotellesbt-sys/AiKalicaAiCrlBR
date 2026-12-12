@@ -4,9 +4,9 @@ import argparse
 import ctypes
 import hashlib
 import json
-from pathlib import Path
 import sys
 import tempfile
+from pathlib import Path
 
 from PIL import Image
 
@@ -31,9 +31,16 @@ def main():
     p.add_argument("rom", type=Path)
     p.add_argument("bridge", type=Path)
     p.add_argument("output", type=Path)
+    p.add_argument(
+        "--lavaridge", action="store_true", help="Require the Lavaridge build"
+    )
     args = p.parse_args()
     rom_hash = hashlib.sha256(args.rom.read_bytes()).hexdigest()
-    assert rom_hash == ROMS[args.edition], "Unexpected ROM revision"
+    expected = ROMS[args.edition]
+    if args.lavaridge:
+        manifest = ROOT / "mods/hoenn/gen1-4-lavaridge/manifest.json"
+        expected = json.loads(manifest.read_text())[args.edition]["target"]
+    assert rom_hash == expected, "Unexpected ROM revision"
     battery = (
         ROOT
         / "Aqui/provas-ia2-gen1-4/24-insignias"
@@ -82,17 +89,17 @@ def main():
             assert capture(core).crop((20, 136, 232, 148)).tobytes() == pages[2]
             run.press(2, wait=150)
             assert run.location() == location and run.unlocked()
-            result = dict(
-                edition=args.edition,
-                rom_sha256=rom_hash,
-                battery=battery.name,
-                battery_sha256=hashlib.sha256(battery.read_bytes()).hexdigest(),
-                counts_hoenn_kanto_extra=counts,
-                pages_after_cold_continue=3,
-                right_wrap=True,
-                left_wrap=True,
-                returned_to_field=True,
-            )
+            result = {
+                "edition": args.edition,
+                "rom_sha256": rom_hash,
+                "battery": battery.name,
+                "battery_sha256": hashlib.sha256(battery.read_bytes()).hexdigest(),
+                "counts_hoenn_kanto_extra": counts,
+                "pages_after_cold_continue": 3,
+                "right_wrap": True,
+                "left_wrap": True,
+                "returned_to_field": True,
+            }
             (args.output / "resultado.json").write_text(
                 json.dumps(result, indent=2) + "\n"
             )

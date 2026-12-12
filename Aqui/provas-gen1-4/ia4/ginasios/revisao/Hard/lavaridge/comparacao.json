@@ -1,0 +1,61 @@
+{
+  "edition": "Hard",
+  "hashes": {
+    "parent": "ef22c538eb43d292d6fb3f35b4260c2a7f2debd43bc50813c89058979c689784",
+    "birth": "9ff986b97d1f5c51f82acea5975b755fcba1192763e64525080f8aae0550a348",
+    "target": "b8483ae7e4b523c8b8ff14e6972f8d854274f9178d609eae35d6c8a842d3aa71",
+    "bps_192": "ddbe6a2bc6b8ec27f4e7918325fc4371e5d2a292fe0956200923e8dee963476e",
+    "bps_191": "81b8d0b54f71df6d2f1790340af663a8b9ca0e3b41bace45e1f3ee67ae9f2619"
+  },
+  "changed_palette_bytes": 51,
+  "changed_tile_attributes": 40,
+  "antes": [
+    23.74,
+    19.93,
+    35.3,
+    44.53,
+    46.29,
+    31.59
+  ],
+  "depois": [
+    46.79,
+    50.15,
+    60.26,
+    69.95,
+    66.33,
+    56.05
+  ],
+  "migration": [
+    {
+      "room": [
+        4,
+        1
+      ],
+      "point": [
+        13,
+        10
+      ],
+      "objects": [
+        1,
+        6,
+        255
+      ],
+      "walk_and_resave": true
+    },
+    {
+      "room": [
+        4,
+        2
+      ],
+      "point": [
+        3,
+        3
+      ],
+      "objects": [
+        2,
+        255
+      ],
+      "walk_and_resave": true
+    }
+  ]
+}
