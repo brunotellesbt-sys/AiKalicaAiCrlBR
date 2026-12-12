@@ -2,7 +2,9 @@
 
 **Status** — Solicitado pelo autor em 12/12/2026. Implementação pendente.
 
-**Responsável** — A IA mais avançada no momento da distribuição desta tarefa. Comparar as entregas concluídas e validadas de cada IA antes de atribuir o trabalho.
+**Responsável pela implementação e pelos testes nas cinco ROMs** — [IA 5](ia5-camaras-e-treino/README.md). A IA 1 recebe as alterações validadas para integração e publicação.
+
+A atribuição considera as entregas da IA 5 nas duas dificuldades da Gen 1–4. Ela classificou os [105 IDs de câmaras](ia5-camaras-e-treino/camaras.tsv), percorreu as 35 aplicáveis em cada edição, validou os [ajustes de IVs e a herança](ia5-camaras-e-treino/ivs/README.md) e conferiu as [contagens de localização das 493 espécies](ia5-camaras-e-treino/area/README.md).
 
 ## Regra para as cinco ROMs
 
