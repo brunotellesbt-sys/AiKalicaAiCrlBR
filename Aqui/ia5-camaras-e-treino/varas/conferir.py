@@ -44,12 +44,15 @@ def read(z, ed, name, expected, town, donors):
     return block
 
 
-def verify(z, ed):
-    data = json.loads((HERE / f"{ed}.json").read_bytes())
-    meta = json.loads((PACK / "manifest.json").read_bytes())[ed]
-    parent = json.loads((PACK.parent / "gen1-4-area-paginas/manifest.json").read_bytes())[ed]
+def verify(z, ed, *, v12=False):
+    pack = PACK.parent / "gen1-4-varas-sevii" if v12 else PACK
+    here = pack / "native" if v12 else HERE
+    source = "gen1-4-surf-v12" if v12 else "gen1-4-area-paginas"
+    data = json.loads((here / f"{ed}.json").read_bytes())
+    meta = json.loads((pack / "manifest.json").read_bytes())[ed]
+    parent = json.loads((PACK.parent / source / "manifest.json").read_bytes())[ed]
     assert meta["parent_sha256"] == parent["rom_sha256"]
-    assert sha256((PACK / f"{ed}.bps").read_bytes()).hexdigest() == meta["bps_sha256"]
+    assert sha256((pack / f"{ed}.bps").read_bytes()).hexdigest() == meta["bps_sha256"]
     assert data["edicao"] == ed and meta.items() <= data.items()
     assert data["legado"] == ["pc", "bolsa", "duplicada", "recibo"]
     for i, (a, b, first, other) in enumerate(
@@ -58,13 +61,17 @@ def verify(z, ed):
         assert a["primeiro"] == b["primeiro"] == first and a["segundo"] == b["segundo"] == other
         assert a["quantidade"] == (2, 1, 2)[i % 3] and b["quantidade"] == 1
         assert b["recibos"] == [first]
-        read(z, ed, first, b["save"], first, (HOENN if i < 3 else KANTO)[: i % 3 + 1])
+        block = read(z, ed, first, b["save"], first, (HOENN if i < 3 else KANTO)[: i % 3 + 1])
+        if v12:
+            assert struct.unpack_from("<H", block, 0x2198 + 2 * 0xDC)[0] == 12
     for row, item, town in zip(
         data["pesca"], (709, 710, 711), ("Dewford", "Route118", "Route12"), strict=True
     ):
         assert row["vara"] == item and row["origem"] == town and row["area"]
         assert row["fase"] == (0 if item == 709 else 2) and row["lancamentos"] >= 1
         block = read(z, ed, f"pesca-{item}", row["save"], town, [town])
+        if v12:
+            assert struct.unpack_from("<H", block, 0x2198 + 2 * 0xDC)[0] == 12
         assert struct.unpack_from("<hh", block) == tuple(row["margem"])
         assert struct.unpack_from("<H", block, 0x496)[0] == item
         dex = row["especie"] - 1
@@ -73,6 +80,12 @@ def verify(z, ed):
 
 
 if __name__ == "__main__":
+    if not __debug__:
+        raise RuntimeError("Execute a conferência sem -O")
+    with ZipFile(PACK.parent / "gen1-4-varas-sevii/native/saves.zip") as archive:
+        assert len(archive.namelist()) == 18
+        for ed in ("Normal", "Hard"):
+            verify(archive, ed, v12=True)
     with ZipFile(HERE / "saves.zip") as archive:
         assert len(archive.namelist()) == 18
         for ed in ("Normal", "Hard"):

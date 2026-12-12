@@ -35,6 +35,7 @@ parser.add_argument("parents", type=Path)
 parser.add_argument("games", type=Path)
 parser.add_argument("bridge", type=Path)
 parser.add_argument("output", type=Path)
+parser.add_argument("--varas-sevii", action="store_true", help="Testar a campanha com pesca e casas")
 args = parser.parse_args()
 core = ctypes.CDLL(str(args.bridge.resolve()))
 core.image.restype = ctypes.c_void_p
@@ -137,7 +138,12 @@ with ZipFile(ia3 / "provas.zip") as arch:
         rom = args.games.resolve() / f"Pokemon-Journey-Gen1-4-{e}.gba"
         parent = args.parents.resolve() / rom.name
         row = json.loads((HERE / "manifest.json").read_bytes())[e]
-        assert digest(rom) == row["rom_sha256"] and digest(parent) == row["parent_sha256"]
+        assert digest(parent) == row["parent_sha256"]
+        if args.varas_sevii:
+            combined = json.loads((HERE.parent / "gen1-4-varas-sevii/manifest.json").read_bytes())[e]
+            assert combined["parent_sha256"] == row["rom_sha256"]
+            row = combined
+        assert digest(rom) == row["rom_sha256"]
         view = Fields(rom.read_bytes())
         info = json.loads(arch.read(e + "/percurso.json"))
         assert (

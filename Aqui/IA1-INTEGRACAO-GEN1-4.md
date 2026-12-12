@@ -1,5 +1,11 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 1 · Pesca e portas de Sevii na v12
+
+O [Pages do #205](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49025073425) entregou os dois GBAs e o Atlas da seção seguinte. A nova montagem junta as varas do #204 e as casas do #206 nessa base. Os resultados são `03ff6b09` na Normal e `c2326a1d` na Hard. [Patches e reprodução](../mods/hoenn/gen1-4-varas-sevii/README.md) · [18 saves de pesca](../mods/hoenn/gen1-4-varas-sevii/native/saves.zip) · [12 saves de Surf](../mods/hoenn/gen1-4-varas-sevii/native/surf.zip)
+
+A bolsa e o PC impedem uma segunda Old Rod ou Super Rod entre Hoenn e Kanto. Duplicatas antigas permanecem. Em Sevii, o personagem chega ao centro do tapete em sua casa e pode sair para baixo nas sete ilhas. Para continuar de uma posição antiga na ponta direita, ande uma casa à esquerda e desça. Guarde uma cópia do `.sav` antes de atualizar.
+
 ## IA 1 · Surf v12 e as cinco páginas da AREA
 
 A distribuição parte da campanha do #200. Integra os três recortes marítimos do #194 com a paginação do #202. A Normal começa por `49eeadd5` e a Hard por `86ac1d6a`. O [pacote de montagem e testes](../mods/hoenn/gen1-4-surf-v12/README.md) inclui os patches cumulativos, os hashes e os percursos por edição.

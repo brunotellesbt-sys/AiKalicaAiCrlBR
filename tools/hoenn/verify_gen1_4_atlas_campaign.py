@@ -188,6 +188,24 @@ def install_interiors(parent, edition, installer):
     return bytes(rom)
 
 
+def check_surf_saves(directory, edition, digest, archive_name):
+    trips = json.loads((directory / 'native/percursos.json').read_bytes())[edition]
+    routes = trips['trechos']
+    if (trips['rom_sha256'] != digest
+            or trips['geometria'] != 12 or set(routes) != {'paralela', 'largo', 'recife'}
+            or sum(r['passos'] for r in routes.values()) != 280
+            or sum(r['colisoes'] for r in routes.values()) != 7
+            or any(len(r['fronteiras']) != 4 or r['bytes_flags_preservados'] != 872
+                   or r['save_200'] == r['save_v12'] for r in routes.values())):
+        raise ValueError(f'Incomplete Surf or save checks for {edition}')
+    with ZipFile(directory / 'native' / archive_name) as archive:
+        for route, row in routes.items():
+            for version in ('200', 'v12'):
+                battery = archive.read(f'{edition}-{route}-{version}.sav')
+                if len(battery) != 131072 or hashlib.sha256(battery).hexdigest() != row[f'save_{version}']:
+                    raise ValueError(f'Unexpected {edition} {route} battery for {version}')
+
+
 def install_surf_v12(parent, edition, installer):
     """Apply the cumulative Surf + AREA patch only after proving the #200 campaign."""
     meta = json.loads((V12 / 'manifest.json').read_bytes())[edition]
@@ -210,24 +228,12 @@ def install_surf_v12(parent, edition, installer):
         return row
 
     legacy, lookup = evidence('legacy'), evidence('lookup')
-    trips = evidence('percursos')
-    routes = trips['trechos']
     if (len(legacy['casos']) != 18 or set(legacy['atlas']) != {'mapa', 'pokedex'}
             or any(r['flags_preservadas'] != 872 for r in legacy['casos'].values())
             or len(lookup['removed']) != 8 or sum(lookup['removed'].values()) != 540
-            or lookup['retained'] != 1448 or lookup['scenery'] != 577
-            or trips['geometria'] != 12 or set(routes) != {'paralela', 'largo', 'recife'}
-            or sum(r['passos'] for r in routes.values()) != 280
-            or sum(r['colisoes'] for r in routes.values()) != 7
-            or any(len(r['fronteiras']) != 4 or r['bytes_flags_preservados'] != 872
-                   or r['save_200'] == r['save_v12'] for r in routes.values())):
-        raise ValueError(f'Incomplete Surf or save checks for {edition}')
-    with ZipFile(V12 / 'native/saves.zip') as archive:
-        for route, row in routes.items():
-            for version in ('200', 'v12'):
-                battery = archive.read(f'{edition}-{route}-{version}.sav')
-                if len(battery) != 131072 or hashlib.sha256(battery).hexdigest() != row[f'save_{version}']:
-                    raise ValueError(f'Unexpected {edition} {route} battery for {version}')
+            or lookup['retained'] != 1448 or lookup['scenery'] != 577):
+        raise ValueError(f'Incomplete Surf or migration checks for {edition}')
+    check_surf_saves(V12, edition, meta['rom_sha256'], 'saves.zip')
     dex, field = evidence('pokedex'), evidence('field')
     if (dex['especies'] != 493 or dex['total'] != 975 or len(dex['entradas']) != 18
             or [(f['dex'], f['badges']) for f in field['sea465']] != [(456, 5), (457, 12)]
@@ -239,6 +245,38 @@ def install_surf_v12(parent, edition, installer):
         if (points['paginas'] != [32, 32, 32, 32, 2] or points['centros_conferidos'] != 130
                 or points['passos_zoom'] != 260 or points['registro_99'] != [24417, 178, 99]):
             raise ValueError(f'Incorrect AREA pagination for {edition} #{species}')
+    return result
+
+
+def install_rods_and_homes(parent, edition, installer):
+    """Verify the combined #204 + #206 delta against the tested #205 cartridge."""
+    directory = PACKS / 'gen1-4-varas-sevii'
+    houses = PACKS / 'gen1-4-sevii-homes'
+    meta = json.loads((directory / 'manifest.json').read_bytes())[edition]
+    reference = json.loads((houses / 'surf.json').read_bytes())[edition]['both']
+    patch = (directory / f'{edition}.bps').read_bytes()
+    if (hashlib.sha256(parent).hexdigest() != meta['parent_sha256']
+            or hashlib.sha256(patch).hexdigest() != meta['bps_sha256']):
+        raise ValueError(f'Unexpected fishing and Sevii base or patch for {edition}')
+    result = installer['apply'](patch, parent)
+    if (len(result) != len(parent) or hashlib.sha256(result).hexdigest() != meta['rom_sha256']
+            or meta['rom_sha256'] != reference['target']):
+        raise ValueError(f'Unexpected fishing and Sevii cartridge for {edition}')
+
+    # Reverse just the four fishing events and compare with the independent homes-only fix.
+    entries = (0x2A08DC, 0x359DA3, 0x2DC523, 0x369D3F)
+    rod_bytes = {entry + i for entry in entries for i in range(5)}
+    rod_bytes.update(range(0x1FE7F10, 0x1FE7FD0))
+    homes_only = bytearray(result)
+    for offset in rod_bytes:
+        homes_only[offset] = parent[offset]
+    if (len(changed_bytes(parent, result)) != 226
+            or homes_only != run_path(str(houses / 'build.py'))['fix'](parent)):
+        raise ValueError(f'Changes outside fishing events or Sevii doors for {edition}')
+    check_surf_saves(directory, edition, meta['rom_sha256'], 'surf.zip')
+    proof = run_path(str(ROOT / 'Aqui/ia5-camaras-e-treino/varas/conferir.py'))
+    with ZipFile(directory / 'native/saves.zip') as archive:
+        proof['verify'](archive, edition, v12=True)
     return result
 
 
@@ -274,7 +312,8 @@ def stage(games, profiles):
         birth = install_birth_island(campaign, edition, installer)
         recovered = install_ticket_recovery(campaign, birth, edition, installer)
         interiors = install_interiors(recovered, edition, installer)
-        outputs[name] = install_surf_v12(interiors, edition, installer)
+        surf = install_surf_v12(interiors, edition, installer)
+        outputs[name] = install_rods_and_homes(surf, edition, installer)
     profiles = profiles.copy()
     for name, rom in outputs.items():
         (games / name).write_bytes(rom)

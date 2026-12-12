@@ -1,3 +1,7 @@
+IA 1 · Pesca e chegada em casa
+
+Pedido literal do autor — “Continue”. Na v12 do #205, os pescadores podiam entregar duas Old Rod ou duas Super Rod. As sete casas de família de Sevii deixavam o jogador na ponta do tapete. Com o #204 e o #206, cada ordem de visita manteve uma vara e cada porta permitiu a saída direta. Os percursos de Surf e as três capturas foram repetidos nas duas Gen 1–4. Ver mods/hoenn/gen1-4-varas-sevii/README.md.
+
 IA 1 · Migração de Surf e espaço da paleta de Darkrai
 
 Pedido literal do autor — “Continue”. A tabela de cenário do #194 ultrapassaria em 76 bytes o início da paleta de Darkrai na campanha do #200. A montagem realoca a paleta inteira, confere o ponteiro e compara os 512 bytes carregados pelo mGBA nas duas versões. As duas Gen 1–4 passaram pelas 540 posições retiradas, 1.448 preservadas, três trajetos de Surf e pelos encontros no canal de Sea465. Ver mods/hoenn/gen1-4-surf-v12/README.md.
