@@ -1,4 +1,4 @@
-"""Prevent duplicate Old/Super Rods on the two Gen 1–4 campaigns from PR #202."""
+"""Prevent duplicate Old/Super Rods on the two Gen 1–4 campaigns from #202 or #205."""
 
 import argparse
 import json
@@ -21,9 +21,12 @@ DONORS = {
 PARENT = json.loads((HERE.parent / "gen1-4-area-paginas/manifest.json").read_text())
 
 
-def transform(source, edition):
-    if sha(source) != PARENT[edition]["rom_sha256"]:
-        raise ValueError(f"Base diferente da campanha #202 {edition}")
+def transform(source, edition, *, v12=False):
+    parent = PARENT
+    if v12:
+        parent = json.loads((HERE.parent / "gen1-4-surf-v12/manifest.json").read_text())
+    if sha(source) != parent[edition]["rom_sha256"]:
+        raise ValueError(f"Base diferente da campanha #{205 if v12 else 202} {edition}")
     target = bytearray(source)
     script = EventScripts(START)
     for town, (entry, receipt, rod, already) in DONORS.items():
@@ -51,13 +54,17 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("base", type=Path, help="Normal.gba e Hard.gba do #202")
     parser.add_argument("out", type=Path, help="diretório novo para BPS e manifesto")
+    parser.add_argument("--v12", action="store_true", help="usar a distribuição do #205 como base")
     args = parser.parse_args()
     args.out.mkdir(exist_ok=True, parents=True)
     manifest = {}
     for edition in ("Normal", "Hard"):
         source = (args.base / f"{edition}.gba").read_bytes()
-        target = transform(source, edition)
+        target = transform(source, edition, v12=args.v12)
         patch = bytes(bps(source, target))
+        # BPS stores its three CRCs in the last 12 bytes. Keep the #204 edit stream identical.
+        if args.v12 and patch[:-12] != (HERE / f"{edition}.bps").read_bytes()[:-12]:
+            raise ValueError(f"Alterações diferentes do #204 em {edition}")
         if apply(patch, source) != target:
             raise ValueError(f"Falha na reaplicação de {edition}")
         (args.out / f"{edition}.bps").write_bytes(patch)

@@ -92,6 +92,10 @@ O #174 gravava ambos em 0x4083. No mGBA, a primeira vitória substituiu a etapa 
 10/12/2026 · IA 1 · Atlas e portos nas duas Gen 1–4
 Pedido do autor — “Você agora é a IA 1 DE ACORDO COM O NOVO ARRANJO DO GITHUB. COMECE”. O Atlas do #161 excedia em 128 bytes duas tabelas e o mapa carregava uma paleta corrompida nas duas ROMs públicas. Reparo conferido no mGBA, em 1×, 2× e retorno, no mapa e na Pokédex de cada candidata. Integração da costa, regressões e preparo de Lavender em Aqui/integracao-ia1-pos-166/README.md.
 
+12/12/2026 · IA 5 · Varas sobre a v12 do #205
+
+Pedido literal do autor — “Continue”. O #204 resolveu a duplicação sobre o #202. A v12 do #205 saiu da base do #200 com a paginação, ainda sem as varas. A IA 5 reproduziu o problema na v12 e preparou `mods/hoenn/gen1-4-varas/v12/` para a Normal 0929b786 e a Hard 4cc8c39b. O mGBA retomou 18 baterias e gravou outras 12 após o segundo fornecedor. Provas em `Aqui/ia5-camaras-e-treino/varas/v12/`. A integração e a publicação ainda cabem à IA 1. A auditoria de golpes está separada no PR #208.
+
 12/12/2026 · IA 5 · Varas de pesca após o #202
 
 Pedido literal do autor — “Continue”. O #202 já integrou a paginação da AREA à main. Na base do #202, os pescadores de regiões diferentes podiam dar duas Old Rods ou duas Super Rods. A IA 5 preparou `mods/hoenn/gen1-4-varas/` para Normal 68e6a8db e Hard 89e587cc. No mGBA, os seis fornecedores passaram nas duas ordens, inclusive após bolsa cheia e Continue. As 18 baterias em `Aqui/ia5-camaras-e-treino/varas/` incluem capturas de Azurill, Cloyster e Wailord. As probabilidades originais e as cópias antigas permanecem. A IA 1 ainda precisa integrar e publicar. O #203 atribuiu à IA 5 a revisão de golpes. Começar pelas duas Gen 1–4 dentro do escopo desta sessão.
