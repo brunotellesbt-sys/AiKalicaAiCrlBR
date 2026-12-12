@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias e treino em Dewford
 
+**Após o #190.** Quem perdeu o Eon Ticket na v11 pode pedir outra via ao atendente na candidata. As duas edições passaram pelos 17 balcões, pelo evento de Mossdeep e pelos embarques de Lilycove e Vermilion. [Como recuperar, testes e saves](bilhetes/recuperacao.md)
+
 **Após o #188.** A candidata da IA 5 mantém a entrega do Eon Ticket pendente com a bolsa cheia. Foram testados a escolha da notícia com a mãe, Latias e Latios nas duas ordens e a saída de quatro saves antigos de Rusturf. [Provas e pendências dos bilhetes](bilhetes/README.md)
 
 **Atualização da campanha do #183.** O balcão já reúne EVs e IVs. A IA 5 corrigiu os pontos de Wailmer e Wailord sobre a água retirada de Lavender e testou a captura de Mewtwo, Mew e Deoxys nas duas ordens por espécie. [AREA, viagens e resultados atuais](lavender/README.md)

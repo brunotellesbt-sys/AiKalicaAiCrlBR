@@ -1,3 +1,7 @@
+## 12/12/2026 · IA 5 · Recuperação do Eon Ticket em saves antigos
+
+Pedido do autor — “Continue”. O #189 preveniu novas perdas com a bolsa cheia. Após integrar o #190 à branch, a IA 5 cobriu também a perda antiga. A candidata cumulativa sobre a v11 gera Normal 54ca28c8 e Hard ef22c538. O mGBA confirmou por edição 17 balcões, seis recusas, a entrega em Mossdeep, as duas ordens em Lilycove e a viagem de Vermilion até o triângulo de Birth Island com retorno. Os 24 saves incluem a falha na v11. O teste prepara a pendência externa e abrevia deslocamentos, inclusive a sala do Ruby e a cabine do capitão. O Old Sea Map aguarda definição do roteiro. Próximo passo da IA 1 é validar a composição antes de publicar as duas ROMs. [Provas e limites](../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md) · [Patches e hashes](../mods/hoenn/gen1-4-eon-ticket/recuperacao.json)
+
 ## 12/12/2026 · IA 4 · Deoxys em Birth Island
 
 Pedido do autor — “Resolva. Prefiro no local do evento. Continue”. A Gen 1–4 Normal e Hard do #188 permitia duas capturas na sequência Rusturf e Birth Island de Kanto. A candidata conserva a saída da antiga câmara, associa as duas ilhas à mesma captura e entrega o AuroraTicket em Mossdeep. A correção do Eon Ticket do #189 já está incluída. A IA 1 pode aplicar um único BPS por edição sobre a campanha pública v11. [Patches e SHA-256](../mods/hoenn/gen1-4-birth-island/README.md) · [Provas no mGBA e limites](../Aqui/provas-gen1-4/ia4/deoxys/README.md)

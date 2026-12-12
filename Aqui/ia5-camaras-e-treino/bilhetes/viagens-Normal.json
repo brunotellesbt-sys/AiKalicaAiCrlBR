@@ -1,0 +1,206 @@
+{
+  "candidata": "54ca28c897e11b62724c665482c0795c1299ac417d6b6c01ece0d244cf1d8c66",
+  "recuperado": "b9400b0009f72ffe0e724160e8c0f0ef752ef93143982fb20e0274406e55bb91",
+  "lilycove": [
+    [
+      {
+        "menu": [
+          2,
+          4,
+          6
+        ],
+        "opcao": 2,
+        "mapa": [
+          26,
+          9
+        ],
+        "posicao": [
+          13,
+          22
+        ],
+        "retorno": [
+          8,
+          11
+        ],
+        "save": "53d82345c3c2fcdb9cd8cc62dd9d08c003c52c8ac3b6bc1faa8580390ace0a0e"
+      },
+      {
+        "menu": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "opcao": 4,
+        "mapa": [
+          26,
+          59
+        ],
+        "posicao": [
+          8,
+          4
+        ],
+        "retorno": [
+          8,
+          11
+        ]
+      }
+    ],
+    [
+      {
+        "menu": [
+          2,
+          4,
+          6
+        ],
+        "opcao": 4,
+        "mapa": [
+          26,
+          59
+        ],
+        "posicao": [
+          8,
+          4
+        ],
+        "retorno": [
+          8,
+          11
+        ],
+        "save": "15c507cdbf2fbf5503f908c8ca3023b9d87b1ae275d8628d5fbdd013cb2537c8"
+      },
+      {
+        "menu": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "opcao": 2,
+        "mapa": [
+          26,
+          9
+        ],
+        "posicao": [
+          13,
+          22
+        ],
+        "retorno": [
+          8,
+          11
+        ]
+      }
+    ],
+    [
+      {
+        "menu": [
+          2,
+          4,
+          6
+        ],
+        "opcao": 6,
+        "mapa": [
+          13,
+          10
+        ],
+        "posicao": [
+          8,
+          11
+        ],
+        "save": "f7725284eb2c4ef835b2b421ff8910a2642d0f945c373c66f7e4a329a4a1710c"
+      },
+      {
+        "menu": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "opcao": 2,
+        "mapa": [
+          26,
+          9
+        ],
+        "posicao": [
+          13,
+          22
+        ],
+        "retorno": [
+          8,
+          11
+        ]
+      },
+      {
+        "menu": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "opcao": 4,
+        "mapa": [
+          26,
+          59
+        ],
+        "posicao": [
+          8,
+          4
+        ],
+        "retorno": [
+          8,
+          11
+        ]
+      }
+    ]
+  ],
+  "ambos": "3d78fe41f303333390fdfe54e9c524a7c54b79b46fe1803e4643a8cdd74d0277",
+  "vermilion": {
+    "tri_pass_rainbow_pass_ruby": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "celio": 5,
+    "saida_ss_anne": 3,
+    "save_porto": "dab884f41171baa8b5df63c828b957f487d9bf0335e5880f9795f96bc30ef0f5",
+    "menus": [
+      "0x83e4f05",
+      "0x8340abf"
+    ],
+    "desembarque": [
+      36,
+      58
+    ],
+    "posicao": [
+      8,
+      5
+    ],
+    "save_triangulo": "ad720ea03edea10cb11b6b3948607e6eb7c2f4fb52a50829782ae02206a6a63d",
+    "save_retorno": "1e05353e72a9a85b8002c1ec5702998f45d841fd808d8609447fb8d9debb4bc4",
+    "retorno": [
+      37,
+      5
+    ],
+    "posicao_final": [
+      23,
+      32
+    ],
+    "bolsa": {
+      "SS": 1,
+      "Eon": 1,
+      "Aurora": 1,
+      "OldSeaMap": 0
+    }
+  }
+}
