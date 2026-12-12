@@ -1,0 +1,152 @@
+{
+  "Normal": {
+    "rom_sha256": "49eeadd5be02cf277c85abad3bcb11dceed1e02e90b9acf8bc434fa755f787b4",
+    "darkrai": {
+      "palette_sha256": "7b48d43cd08e68072c28e7487eacd0f701e3e2aa30b35db8adfa7c21c9d2d08d",
+      "legacy": [
+        {
+          "dex": 488,
+          "save_sha256": "a8657c58cd5970501aa0c0d0cf837e03e5e6600dbde7862023a3c71dde1a49fb",
+          "tiles_per_continue": 575,
+          "returned": [
+            4,
+            4
+          ],
+          "exterior": [
+            20,
+            18
+          ]
+        },
+        {
+          "dex": 491,
+          "save_sha256": "a08db93964ac53637967a10a9753c6a9600d26677f2301bf602292fa8d732572",
+          "tiles_per_continue": 483,
+          "returned": [
+            17,
+            16
+          ],
+          "exterior": [
+            20,
+            18
+          ]
+        },
+        {
+          "dex": 492,
+          "save_sha256": "95abe9e39b3ff159be2d04df4b564e2e082a5b2b589e73bd9858220643b7104e",
+          "tiles_per_continue": 810,
+          "returned": [
+            5,
+            6
+          ],
+          "exterior": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "sea465": [
+      {
+        "badges": 5,
+        "dex": 456,
+        "xy": [
+          21,
+          0
+        ],
+        "atlas": [
+          178,
+          99
+        ],
+        "steps": 252
+      },
+      {
+        "badges": 12,
+        "dex": 457,
+        "xy": [
+          21,
+          0
+        ],
+        "atlas": [
+          178,
+          99
+        ],
+        "steps": 252
+      }
+    ]
+  },
+  "Hard": {
+    "rom_sha256": "86ac1d6aa82c932b6ceac3a3e47e03c0f461e4cd3db2a6fce505e066e0d75224",
+    "darkrai": {
+      "palette_sha256": "7b48d43cd08e68072c28e7487eacd0f701e3e2aa30b35db8adfa7c21c9d2d08d",
+      "legacy": [
+        {
+          "dex": 488,
+          "save_sha256": "0bd366a46b1d8846601feb56eb1c0b0b3a7536fa2b69dcb10ddc7d0d816f4636",
+          "tiles_per_continue": 575,
+          "returned": [
+            4,
+            4
+          ],
+          "exterior": [
+            20,
+            18
+          ]
+        },
+        {
+          "dex": 491,
+          "save_sha256": "0bc569910ef7bb9bfda44977347e9ae96719ab291fd13d2f4d654a49c0f229db",
+          "tiles_per_continue": 483,
+          "returned": [
+            17,
+            16
+          ],
+          "exterior": [
+            20,
+            18
+          ]
+        },
+        {
+          "dex": 492,
+          "save_sha256": "578db869c34286337efa9b39ad82c8f386e9a4da15d099dbd3742ac7777381cc",
+          "tiles_per_continue": 810,
+          "returned": [
+            5,
+            6
+          ],
+          "exterior": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "sea465": [
+      {
+        "badges": 5,
+        "dex": 456,
+        "xy": [
+          21,
+          0
+        ],
+        "atlas": [
+          178,
+          99
+        ],
+        "steps": 252
+      },
+      {
+        "badges": 12,
+        "dex": 457,
+        "xy": [
+          21,
+          0
+        ],
+        "atlas": [
+          178,
+          99
+        ],
+        "steps": 252
+      }
+    ]
+  }
+}
