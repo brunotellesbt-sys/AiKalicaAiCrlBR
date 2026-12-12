@@ -43,7 +43,7 @@ O acesso aos três pontos pelo serviço WORLD PORTS e pelos direcionais foi conf
 
 A IA 6 implementou os pontos, gatilhos e equipes nas duas candidatas. A Rota 123 preservou Eren e o guarda do navio manteve o marco de 22 insígnias. [Patches e provas](../../mods/hoenn/gen1-4-rival-reunions/README.md)
 
-A IA 1 acompanha a integração. Testar duas ordens de ginásios por edição, mais um save acima de 21 com encontros pendentes. Conferir os mesmos três locais, o avanço das equipes pelo histórico, a partida no Continue e a compatibilidade com Eren e o navio Galactic.
+A IA 6 confirmou [duas ordens de ginásios por edição da 17ª à 22ª](../ia6-kanto/progressao-17-22/README.md). O rival local usou cinco e depois seis Pokémon. O visitante usou cinco em Dewford, inclusive no teste avulso com 22 insígnias e os reencontros pendentes. Os quatro percursos preservaram as vitórias após SAVE e Continue. O guarda do navio passou a indicar o resgate na 22ª. Depois do resgate, a [pista de Eren](../../mods/hoenn/gen1-4-wishstar-clue/README.md) aponta para a câmara de Jirachi na Victory Road de Hoenn. A IA 1 acompanha a integração e a comparação de campanhas completas continua com as IAs 2 e 6.
 
 ## Verificação dos intervalos de campanha
 

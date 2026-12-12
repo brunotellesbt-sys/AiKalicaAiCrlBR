@@ -76,6 +76,8 @@ As instruções de design e detecção dos treinadores detalham a revisão já p
 
 A IA 6 entregou os reencontros após a 19ª, 20ª e 21ª insígnias. O mGBA confirmou os marcos, as duas ordens de visita e a compatibilidade com Eren e a entrada Galactic. A IA 6 testou os intervalos 8–10 e 16–17 em dois perfis nas duas edições e corrigiu a contagem de Pokémon dos 28 registros dos rivais. A homologação continua com campanhas completas e equipes variadas. [Matriz e correção](../mods/hoenn/gen1-4-rival-team-fix/README.md) · [Patches e locais dos reencontros](../mods/hoenn/gen1-4-rival-reunions/README.md)
 
+Em 12/12, a IA 6 concluiu a [sequência da 17ª à 22ª](ia6-kanto/progressao-17-22/README.md) em duas ordens por edição na campanha do #183. A quarta vitória em Lavender ou Slateport abriu o ginásio seguinte. Os reencontros ocorreram nos três locais previstos. Em Dewford, reservas fracas reduziram o nível do rival mesmo nocauteadas. Nos quatro portos, o mesmo Marshtomp venceu 24 de 24 duelos com as reservas fracas e perdeu os 24 com as evoluídas. O teste manteve as cinco reservas nocauteadas. Falta medir equipes de níveis próximos em campanha contínua. A IA 1 recebeu a [correção das pistas de Eren e dos nomes de Wishstar e Magma Heart](../mods/hoenn/gen1-4-wishstar-clue/README.md) para a composição que inclui o #177.
+
 A candidata da IA 6 tem quatro duelos em portos fixos e travas de ginásio nos quatro marcos. O mGBA confirmou os limites e a liberação após a vitória em Vermilion nas duas edições. As duas progressões completas de ginásios e o balanceamento com equipes de campanha continuam pendentes, por isso o total comprovado permanece em **20 de 32 entregas (62,5%)**. [Patches e provas do capítulo](../mods/hoenn/gen1-4-third-rival-gates/README.md)
 
 
