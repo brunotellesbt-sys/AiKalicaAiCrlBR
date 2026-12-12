@@ -25,6 +25,12 @@ Em Sea465 a tabela da AREA ainda apontava para (176,99) e a tela limitava a sele
 11/12/2026 · IA 3 · Saves anteriores ao recorte de Lavender
 As 1.836 casas cortadas não cobriam duas enseadas de Scene016. A busca por saída incluiu os tiles secos e identificou mais 25 e 330 posições isoladas. A migração v11 recompilada inclui ambas e as três posições dos novos nadadores. As provas de campo distinguem a campanha pública #161, a candidata privada v11 e a conferência das coordenadas sobre o #169. A integração da campanha e a publicação seguem com a IA 1. Arquivos em Aqui/provas-gen1-4/ia3/lavender-v10/.
 
+12/12/2026 · IA 2 · Quatro campanhas até a crise climática
+
+Pedido literal do autor — “Continue.” Concluído no commit e72bfb3d o trecho de cinco a 23 insígnias em duas ordens por edição, com 336 vitórias, 12 derrotas, 360 saves reabertos e 48 de controle. A IA 2 corrigiu a repetição de Wally e o desaparecimento de Steven na conversa em casa. Provas em Aqui/provas-ia2-gen1-4/campanha-v11/ com seguir.py, verificar_v11.py, batalhas.tsv, capturas e SHA256SUMS. Normal.zip 4447a333 e Hard.zip 119a5f1d. As candidatas de mods/hoenn/gen1-4-norman/ preservam os bilhetes. Com a oficina do #195 e o ginásio do #196, os hashes começam por ed2b7202 e ea7caf1e. A integração da v12 de Surf e a publicação cabem à IA 1.
+
+Pendente a jornada completa e o balanceamento com níveis próximos. Houve teletransporte, avanço rápido e texto FAST. A partida herdou Rare Candies e Master Balls. Continuar a partir de A/clima/clima.sav e B/clima/clima.sav de cada ZIP, verificar a crise climática, os capítulos seguintes e a 24ª insígnia antes das Ligas. Falta conferir a revanche de Norman após a Liga.
+
 12/12/2026 · IA 2 · Rival nos portos e retomadas na campanha do #183
 
 Pedido do autor — “Continue”. Resultado entregue em Aqui/provas-ia2-gen1-4/campanha-portos/ com README.md, batalhas.tsv, SHA256SUMS e os arquivos Normal.zip e Hard.zip. As duas ordens passaram pelas travas anteriores à 7ª, 11ª, 15ª e 18ª insígnias. Conferidos os 138 saves, as 14 derrotas diante de Bugsy e Oak com revanche e a etapa 2 de Porygon sem perder os quatro portos. Execute python3 Aqui/provas-ia2-gen1-4/campanha-portos/conferir.py na raiz.

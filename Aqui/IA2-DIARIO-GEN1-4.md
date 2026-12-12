@@ -1,5 +1,15 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 12/12/2026 · De Fiery Path à crise climática
+
+Retomei a mesma partida de cinco insígnias em duas ordens por edição. Os trechos antes separados agora usam a gravação anterior até a 23ª insígnia. As quatro partidas passaram pelos portos, pelos seis encontros restantes de Eren e Luffy e pelos reencontros com 19, 20 e 21 insígnias. A Hard B registrou quatro derrotas contra Bugsy logo no início. No total houve 336 vitórias e 12 derrotas. O avanço rápido, o texto FAST e o posicionamento assistido reduziram o tempo por trecho. O nível do inicial e os atalhos herdados limitam as conclusões sobre dificuldade.
+
+Duas falhas apareceram ao seguir a campanha. As vitórias em Hoenn faziam Norman repetir a demonstração de Wally. Depois de vencer com Steven no Centro Espacial, o jogador conversava com a sala vazia. Repeti os dois casos com a correção e conferi a volta à casa antes e depois da aliança com Giovanni. A variante que inclui a oficina e Lavaridge passou por Flannery, Norman e a conversa de Steven em ambas as edições.
+
+[360 saves da campanha, 48 de controle e capturas](provas-ia2-gen1-4/campanha-v11/README.md) · [Correções e integração](../mods/hoenn/gen1-4-norman/README.md)
+
+Próximo trecho em cada ZIP — partir de `A/clima/clima.sav` e `B/clima/clima.sav`. O guia de Mossdeep indica a crise climática. Preservar os quatro percursos ao avançar até Rayquaza, resgate, capítulos seguintes, última insígnia e Ligas. Repetir os encontros com uma equipe de níveis próximos em uma série separada.
+
 ## 12/12/2026 · Duas ordens, quatro portos e reencontros
 
 A candidata de campanha do #183 passou pelas quatro travas antes das insígnias 7, 11, 15 e 18 nas duas ordens, na Normal e na Hard. Foram 136 batalhas e 138 saves reabertos no mGBA com avanço rápido e texto FAST. Bugsy e Oak concentraram as 14 derrotas de ginásio. A retomada preservou os portos e as insígnias em todas elas. No pós-jogo, a segunda etapa de Porygon conservou as quatro vitórias.
