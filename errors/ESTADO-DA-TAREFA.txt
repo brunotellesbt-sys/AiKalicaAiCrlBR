@@ -94,6 +94,10 @@ Provas e hashes em mods/hoenn/gen1-4-third-rival/. As travas ficam para o próxi
 
 Pedido literal do autor — “continue”. Uma prova antiga podia reabrir a bateria de geometria 9 sem confirmar a substituição no menu. A posição parecia correta porque o Continue repetia a migração. Agora a rotina confirma a gravação, lê a versão 11 no bloco exportado, verifica os 872 bytes de flags e reabre o arquivo. Cada edição passou em 15 casos da geometria 10 e três da 9. O leitor do bolso de bolas das provas de AREA também foi atualizado para a interface de testes do #184. As revisões finais de Wailmer e Wailord usam a tabela do #185, com 29 marcadores por espécie. Provas e hashes em mods/hoenn/gen1-4-campaign-v11/.
 
+12/12/2026 · IA 5 · Primeira auditoria de golpes após o #203
+
+Pedido literal do autor — “Continue”. O #204 entrou na main. O #205 ainda não contém a correção das varas. Para o #203, a IA 5 comparou as duas Gen 1–4 da v12 do #205, Normal 49eeadd5 e Hard 86ac1d6a, em `Aqui/ia5-camaras-e-treino/golpes/`. As 685 categorias conferem com @pkmn/dex 0.11.2. Os 30 turnos de Waterfall, Surf e Rain Dance e os seis saves confirmaram a divisão e o gasto de PP. O PR #208 também verifica as 493 espécies principais, com 2.465 criações e 5.075 ofertas por nível em cada edição. As rotinas internas passaram. A escolha de substituição no menu ainda precisa de prova. Strength mantém o tipo Pedra do projeto. Próximo passo — conferir as exceções da matriz com as fontes oficiais, equipes, aprendizado e efeitos. As três edições adicionais do #203 ficam fora do escopo atual desta sessão. Nenhuma ROM foi alterada neste lote.
+
 11/12/2026 · IA 1 · Save do terceiro rival e de Porygon
 O #174 gravava ambos em 0x4083. No mGBA, a primeira vitória substituiu a etapa 1 de Porygon por 0x6d41 nas duas edições. Nas candidatas que incluem o #175, o perfil guarda as vitórias em SaveBlock2 + 0x9a e dois Continues preservaram o circuito e a etapa de Porygon. Recuperação e limite dos saves históricos em Aqui/integracao-ia1-pos-166/campanha-comum.md.
 
