@@ -1,3 +1,6 @@
+12/12/2026 · IA 3 · Três pilotos sobre a migração de Lavender
+A geometria da camada atlas-approved-routes ainda contém as faixas retiradas em Lavender. Reconstruir o estado v11 com o delta do corte e a tabela de cenário atual antes de aplicar surf-pilots. O ensaio em (203,62–63) isolava as aproximações de Scene027 e foi descartado. Na travessia de Sea465, a coordenada local de transição podia ser negativa por alguns quadros. O gravador captura o movimento e espera o campo estabilizar antes de comparar a posição, sem escrever no jogo. No zoom, o marcador cobria a ponta. A verificação usa uma segunda câmera do Atlas. Ver Aqui/provas-gen1-4/ia3/pilotos/README.md para os limites do ensaio e a ordem de integração.
+
 IA 1 · Integração dos bilhetes e de Birth Island
 
 Pedido literal do autor — “Continue”. A campanha #188 podia encerrar a distribuição do Eon Ticket sem o item e permitia duas capturas de Deoxys. A IA 1 integrou o BPS do #190 que já incorpora o #189. Nas duas edições, uma entrega pendente sobreviveu à bolsa cheia e ao SAVE. Quem já tinha o bilhete continuou com um. O save antigo em que a entrega já tinha sido consumida continuou sem o item. A prova da Galactic preserva cada recompensa obtida ao liberar uma vaga por vez e usa uma cópia do save para falar com o cientista. Relatórios e hashes em mods/hoenn/gen1-4-birth-island/.
