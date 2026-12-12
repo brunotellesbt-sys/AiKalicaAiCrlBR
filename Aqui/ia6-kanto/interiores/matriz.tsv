@@ -1,0 +1,167 @@
+id	grupo	numero	mapa	caso	pasta	entrada	retorno	nota
+0	44	12	CeladonCity_PokemonCenter_1F_Frlg	SAVE	salas/000	CeladonCity_Frlg	CeladonCity_Frlg	—
+1	41	6	CeruleanCity_BikeShop_Frlg	SAVE	salas/001	CeruleanCity_Frlg	CeruleanCity_Frlg	—
+2	41	3	CeruleanCity_PokemonCenter_1F_Frlg	SAVE	salas/002	CeruleanCity_Frlg	CeruleanCity_Frlg	—
+3	45	5	FuchsiaCity_PokemonCenter_1F_Frlg	SAVE	salas/003	FuchsiaCity_Frlg	FuchsiaCity_Frlg	—
+4	45	7	FuchsiaCity_WardensHouse_Frlg	SAVE	salas/004	FuchsiaCity_Frlg	FuchsiaCity_Frlg	—
+5	47	0	IndigoPlateau_PokemonCenter_1F_Frlg	SAVE	salas/005	IndigoPlateau_Exterior_Frlg	IndigoPlateau_Exterior_Frlg	—
+6	25	40	InsideOfTruck	dinâmico				Caminhão sem entrada fixa e com três saídas dinâmicas
+7	84	2	JourneyLavenderWorkshop	reparo	torre/recovery/novo	LavenderTown_Frlg	LavenderTown_Frlg	BPS da oficina sobre #192. Ver também v11, eon e birth.
+8	79	0	JourneyFamilyBedroom01	quarto	casas/02	ViridianCity_House_Frlg	ViridianCity_House_Frlg	SAVE no quarto
+9	79	1	JourneyFamilyBedroom02	quarto	casas/03	PewterCity_House1_Frlg	PewterCity_House1_Frlg	SAVE no quarto
+10	79	2	JourneyFamilyBedroom03	quarto	casas/04	CeruleanCity_House1_Frlg	CeruleanCity_House1_Frlg	SAVE no quarto
+11	79	3	JourneyFamilyBedroom04	quarto	casas/05	VermilionCity_House3_Frlg	VermilionCity_House3_Frlg	SAVE no quarto
+12	79	4	JourneyFamilyBedroom05	quarto	casas/06	LavenderTown_House2_Frlg	LavenderTown_House2_Frlg	SAVE no quarto
+13	79	5	JourneyFamilyBedroom06	quarto	casas/07	CeladonCity_House1_Frlg	CeladonCity_House1_Frlg	SAVE no quarto
+14	79	6	JourneyFamilyBedroom07	quarto	casas/08	FuchsiaCity_House1_Frlg	FuchsiaCity_House1_Frlg	SAVE no quarto
+15	79	7	JourneyFamilyBedroom08	quarto	casas/09	SaffronCity_House_Frlg	SaffronCity_House_Frlg	SAVE no quarto
+16	79	8	JourneyFamilyBedroom09	quarto	casas/10	OneIsland_House1_Frlg	OneIsland_House1_Frlg	SAVE no quarto
+17	79	9	JourneyFamilyBedroom10	quarto	casas/11	TwoIsland_House_Frlg	TwoIsland_House_Frlg	SAVE no quarto
+18	79	10	JourneyFamilyBedroom11	quarto	casas/12	ThreeIsland_House3_Frlg	ThreeIsland_House3_Frlg	SAVE no quarto
+19	79	11	JourneyFamilyBedroom12	quarto	casas/13	FourIsland_House2_Frlg	FourIsland_House2_Frlg	SAVE no quarto
+20	79	12	JourneyFamilyBedroom13	quarto	casas/14	FiveIsland_House1_Frlg	FiveIsland_House1_Frlg	SAVE no quarto
+21	79	13	JourneyFamilyBedroom14	quarto	casas/15	SixIsland_House_Frlg	SixIsland_House_Frlg	SAVE no quarto
+22	79	14	JourneyFamilyBedroom15	quarto	casas/16	SevenIsland_House_Room1_Frlg	SevenIsland_House_Room1_Frlg	SAVE no quarto
+23	80	0	JourneyFamilyLiving01	sala	casas/02	ViridianCity_Frlg	ViridianCity_Frlg	Sala dinâmica sobre ViridianCity_House_Frlg
+24	80	1	JourneyFamilyLiving02	sala	casas/03	PewterCity_Frlg	PewterCity_Frlg	Sala dinâmica sobre PewterCity_House1_Frlg
+25	80	2	JourneyFamilyLiving03	sala	casas/04	CeruleanCity_Frlg	CeruleanCity_Frlg	Sala dinâmica sobre CeruleanCity_House1_Frlg
+26	80	3	JourneyFamilyLiving04	sala	casas/05	VermilionCity_Frlg	VermilionCity_Frlg	Sala dinâmica sobre VermilionCity_House3_Frlg
+27	80	4	JourneyFamilyLiving05	sala	casas/06	LavenderTown_Frlg	LavenderTown_Frlg	Sala dinâmica sobre LavenderTown_House2_Frlg
+28	80	5	JourneyFamilyLiving06	sala	casas/07	CeladonCity_Frlg	CeladonCity_Frlg	Sala dinâmica sobre CeladonCity_House1_Frlg
+29	80	6	JourneyFamilyLiving07	sala	casas/08	FuchsiaCity_Frlg	FuchsiaCity_Frlg	Sala dinâmica sobre FuchsiaCity_House1_Frlg
+30	80	7	JourneyFamilyLiving08	sala	casas/09	SaffronCity_Frlg	SaffronCity_Frlg	Sala dinâmica sobre SaffronCity_House_Frlg
+31	80	8	JourneyFamilyLiving09	sala	casas/10	OneIsland_Frlg	OneIsland_Frlg	Sala dinâmica sobre OneIsland_House1_Frlg
+32	80	9	JourneyFamilyLiving10	sala	casas/11	TwoIsland_Frlg	TwoIsland_Frlg	Sala dinâmica sobre TwoIsland_House_Frlg
+33	80	10	JourneyFamilyLiving11	sala	casas/12	ThreeIsland_Frlg	ThreeIsland_Frlg	Sala dinâmica sobre ThreeIsland_House3_Frlg
+34	80	11	JourneyFamilyLiving12	sala	casas/13	FourIsland_Frlg	FourIsland_Frlg	Sala dinâmica sobre FourIsland_House2_Frlg
+35	80	12	JourneyFamilyLiving13	sala	casas/14	FiveIsland_Frlg	FiveIsland_Frlg	Sala dinâmica sobre FiveIsland_House1_Frlg
+36	80	13	JourneyFamilyLiving14	sala	casas/15	SixIsland_Frlg	SixIsland_Frlg	Sala dinâmica sobre SixIsland_House_Frlg
+37	80	14	JourneyFamilyLiving15	sala	casas/16	SevenIsland_Frlg	SevenIsland_Frlg	Sala dinâmica sobre SevenIsland_House_Room1_Frlg
+38	81	0	JourneyHoennBedroom01	quarto	casas/18	OldaleTown_House1	OldaleTown_House1	SAVE no quarto
+39	81	1	JourneyHoennBedroom02	quarto	casas/19	PetalburgCity_House1	PetalburgCity_House1	SAVE no quarto
+40	81	2	JourneyHoennBedroom03	quarto	casas/20	RustboroCity_House2	RustboroCity_House2	SAVE no quarto
+41	81	3	JourneyHoennBedroom04	quarto	casas/21	DewfordTown_House1	DewfordTown_House1	SAVE no quarto
+42	81	4	JourneyHoennBedroom05	quarto	casas/22	SlateportCity_House	SlateportCity_House	SAVE no quarto
+43	81	5	JourneyHoennBedroom06	quarto	casas/23	MauvilleCity_House2	MauvilleCity_House2	SAVE no quarto
+44	81	6	JourneyHoennBedroom07	quarto	casas/24	VerdanturfTown_House	VerdanturfTown_House	SAVE no quarto
+45	81	7	JourneyHoennBedroom08	quarto	casas/25	FallarborTown_MoveRelearnersHouse	FallarborTown_MoveRelearnersHouse	SAVE no quarto
+46	81	8	JourneyHoennBedroom09	quarto	casas/26	LavaridgeTown_House	LavaridgeTown_House	SAVE no quarto
+47	81	9	JourneyHoennBedroom10	quarto	casas/27	FortreeCity_House1	FortreeCity_House1	SAVE no quarto
+48	81	10	JourneyHoennBedroom11	quarto	casas/28	LilycoveCity_House1	LilycoveCity_House1	SAVE no quarto
+49	81	11	JourneyHoennBedroom12	quarto	casas/29	MossdeepCity_House1	MossdeepCity_House1	SAVE no quarto
+50	81	12	JourneyHoennBedroom13	quarto	casas/30	SootopolisCity_House1	SootopolisCity_House1	SAVE no quarto
+51	81	13	JourneyHoennBedroom14	quarto	casas/31	PacifidlogTown_House1	PacifidlogTown_House1	SAVE no quarto
+52	82	0	JourneyHoennLiving01	sala	casas/18	OldaleTown	OldaleTown	Sala dinâmica sobre OldaleTown_House1
+53	82	1	JourneyHoennLiving02	sala	casas/19	PetalburgCity	PetalburgCity	Sala dinâmica sobre PetalburgCity_House1
+54	82	2	JourneyHoennLiving03	sala	casas/20	RustboroCity	RustboroCity	Sala dinâmica sobre RustboroCity_House2
+55	82	3	JourneyHoennLiving04	sala	casas/21	DewfordTown	DewfordTown	Sala dinâmica sobre DewfordTown_House1
+56	82	4	JourneyHoennLiving05	sala	casas/22	SlateportCity	SlateportCity	Sala dinâmica sobre SlateportCity_House
+57	82	5	JourneyHoennLiving06	sala	casas/23	MauvilleCity	MauvilleCity	Sala dinâmica sobre MauvilleCity_House2
+58	82	6	JourneyHoennLiving07	sala	casas/24	VerdanturfTown	VerdanturfTown	Sala dinâmica sobre VerdanturfTown_House
+59	82	7	JourneyHoennLiving08	sala	casas/25	FallarborTown	FallarborTown	Sala dinâmica sobre FallarborTown_MoveRelearnersHouse
+60	82	8	JourneyHoennLiving09	sala	casas/26	LavaridgeTown	LavaridgeTown	Sala dinâmica sobre LavaridgeTown_House
+61	82	9	JourneyHoennLiving10	sala	casas/27	FortreeCity	FortreeCity	Sala dinâmica sobre FortreeCity_House1
+62	82	10	JourneyHoennLiving11	sala	casas/28	LilycoveCity	LilycoveCity	Sala dinâmica sobre LilycoveCity_House1
+63	82	11	JourneyHoennLiving12	sala	casas/29	MossdeepCity	MossdeepCity	Sala dinâmica sobre MossdeepCity_House1
+64	82	12	JourneyHoennLiving13	sala	casas/30	SootopolisCity	SootopolisCity	Sala dinâmica sobre SootopolisCity_House1
+65	82	13	JourneyHoennLiving14	sala	casas/31	PacifidlogTown	PacifidlogTown	Sala dinâmica sobre PacifidlogTown_House1
+66	42	2	LavenderTown_VolunteerPokemonHouse_Frlg	SAVE	salas/066	LavenderTown_Frlg	LavenderTown_Frlg	—
+67	13	6	LilycoveCity_PokemonCenter_1F	SAVE	salas/067	LilycoveCity	LilycoveCity	—
+68	1	0	LittlerootTown_BrendansHouse_1F	SAVE	salas/068	LittlerootTown_BrendansHouse_2F	LittlerootTown_BrendansHouse_2F	—
+69	1	1	LittlerootTown_BrendansHouse_2F	SAVE	salas/069	LittlerootTown_BrendansHouse_1F	LittlerootTown_BrendansHouse_1F	—
+70	1	2	LittlerootTown_MaysHouse_1F	SAVE	salas/070	LittlerootTown_MaysHouse_2F	LittlerootTown_MaysHouse_2F	—
+71	1	3	LittlerootTown_MaysHouse_2F	SAVE	salas/071	LittlerootTown_MaysHouse_1F	LittlerootTown_MaysHouse_1F	—
+72	1	4	LittlerootTown_ProfessorBirchsLab	SAVE	salas/072	LittlerootTown	LittlerootTown	0x40d3=2
+73	10	1	MauvilleCity_BikeShop	SAVE	salas/073	MauvilleCity	MauvilleCity	—
+74	10	3	MauvilleCity_GameCorner	SAVE	salas/074	MauvilleCity	MauvilleCity	—
+75	10	2	MauvilleCity_House1	SAVE	salas/075	MauvilleCity	MauvilleCity	—
+76	10	5	MauvilleCity_PokemonCenter_1F	SAVE	salas/076	MauvilleCity	MauvilleCity	—
+77	14	3	MossdeepCity_PokemonCenter_1F	SAVE	salas/077	MossdeepCity	MossdeepCity	—
+78	14	9	MossdeepCity_SpaceCenter_1F	SAVE	salas/078	MossdeepCity	MossdeepCity	—
+79	14	10	MossdeepCity_SpaceCenter_2F	SAVE	salas/079	MossdeepCity_SpaceCenter_1F	MossdeepCity_SpaceCenter_1F	0x409f=2 0x405d=3
+80	14	7	MossdeepCity_StevensHouse	SAVE	salas/080	MossdeepCity	MossdeepCity	—
+81	19	1	MtChimney_CableCarStation	SAVE	salas/081	MtChimney	MtChimney	—
+82	24	15	MtPyre_1F	SAVE	salas/082	Route122	Route122	—
+83	24	16	MtPyre_2F	SAVE	salas/083	MtPyre_1F	MtPyre_1F	—
+84	24	17	MtPyre_3F	SAVE	salas/084	MtPyre_2F	MtPyre_2F	—
+85	24	18	MtPyre_4F	SAVE	salas/085	MtPyre_5F	MtPyre_5F	—
+86	24	19	MtPyre_5F	SAVE	salas/086	MtPyre_6F	MtPyre_6F	—
+87	24	20	MtPyre_6F	SAVE	salas/087	MtPyre_5F	MtPyre_5F	—
+88	7	4	PacifidlogTown_House3	SAVE	salas/088	PacifidlogTown	PacifidlogTown	—
+89	7	0	PacifidlogTown_PokemonCenter_1F	SAVE	salas/089	PacifidlogTown	PacifidlogTown	—
+90	38	0	PalletTown_PlayersHouse_1F_Frlg	SAVE	salas/090	PalletTown_Frlg	PalletTown_Frlg	—
+91	38	1	PalletTown_PlayersHouse_2F_Frlg	SAVE	salas/091	PalletTown_PlayersHouse_1F_Frlg	PalletTown_PlayersHouse_1F_Frlg	—
+92	38	3	PalletTown_ProfessorOaksLab_Frlg	SAVE	salas/092	PalletTown_Frlg	PalletTown_Frlg	—
+93	8	0	PetalburgCity_WallysHouse	SAVE	salas/093	PetalburgCity	PetalburgCity	—
+94	40	0	PewterCity_Museum_1F_Frlg	SAVE	salas/094	PewterCity_Frlg	PewterCity_Frlg	—
+95	40	5	PewterCity_PokemonCenter_1F_Frlg	SAVE	salas/095	PewterCity_Frlg	PewterCity_Frlg	—
+96	35	80	PokemonLeague_HallOfFame_Frlg	Liga	liga	PokemonLeague_ChampionsRoom_Frlg	PalletTown_PlayersHouse_2F_Frlg	Gravação automática após o campeão
+97	35	59	PokemonMansion_1F_Frlg	SAVE	salas/097	PokemonMansion_B1F_Frlg	PokemonMansion_B1F_Frlg	—
+98	35	60	PokemonMansion_2F_Frlg	SAVE	salas/098	PokemonMansion_3F_Frlg	PokemonMansion_3F_Frlg	—
+99	35	61	PokemonMansion_3F_Frlg	SAVE	salas/099	PokemonMansion_2F_Frlg	PokemonMansion_2F_Frlg	—
+100	35	62	PokemonMansion_B1F_Frlg	SAVE	salas/100	PokemonMansion_1F_Frlg	PokemonMansion_1F_Frlg	—
+101	35	88	PokemonTower_1F_Frlg	SAVE	salas/101	LavenderTown_Frlg	LavenderTown_Frlg	—
+102	35	90	PokemonTower_3F_Frlg	SAVE	salas/102	PokemonTower_2F_Frlg	PokemonTower_2F_Frlg	—
+103	35	91	PokemonTower_4F_Frlg	SAVE	salas/103	PokemonTower_5F_Frlg	PokemonTower_5F_Frlg	—
+104	35	92	PokemonTower_5F_Frlg	SAVE	salas/104	PokemonTower_4F_Frlg	PokemonTower_4F_Frlg	—
+105	35	93	PokemonTower_6F_Frlg	SAVE	salas/105	PokemonTower_7F_Frlg	PokemonTower_7F_Frlg	—
+106	35	95	PowerPlant_Frlg	SAVE	salas/106	Route10_Frlg	Route10_Frlg	—
+107	17	0	Route104_MrBrineysHouse	substituído	porto	Route104	JourneyPetalburgHarbor	O destino da porta é o porto. Casa sem entrada fixa.
+108	17	1	Route104_PrettyPetalFlowerShop	SAVE	salas/108	Route104	Route104	—
+109	29	12	Route110_SeasideCyclingRoadNorthEntrance	SAVE	salas/109	Route110	Route110	—
+110	29	11	Route110_SeasideCyclingRoadSouthEntrance	SAVE	salas/110	Route110	Route110	—
+111	29	3	Route110_TrickHousePuzzle1	SAVE	salas/111	Route110_TrickHouseEntrance	Route110_TrickHouseEntrance	0x4044=0 0x40a7=1
+112	29	5	Route110_TrickHousePuzzle3	SAVE	salas/112	Route110_TrickHouseEntrance	Route110_TrickHouseEntrance	0x4044=2 0x40a7=1
+113	29	6	Route110_TrickHousePuzzle4	SAVE	salas/113	Route110_TrickHouseEntrance	Route110_TrickHouseEntrance	0x4044=3 0x40a7=1
+114	19	0	Route112_CableCarStation	SAVE	salas/114	Route112	Route112	—
+115	20	1	Route114_FossilManiacsTunnel	SAVE	salas/115	Route114_FossilManiacsHouse	Route114_FossilManiacsHouse	—
+116	59	0	Route16_House_Frlg	SAVE	salas/116	Route16_Frlg	Route16_Frlg	—
+117	59	1	Route16_NorthEntrance_1F_Frlg	SAVE	salas/117	Route16_Frlg	Route16_Frlg	—
+118	60	0	Route18_EastEntrance_1F_Frlg	SAVE	salas/118	Route18_Frlg	Route18_Frlg	—
+119	61	0	Route22_NorthEntrance_Frlg	SAVE	salas/119	Route23_Frlg	Route23_Frlg	—
+120	49	2	Route2_EastBuilding_Frlg	SAVE	salas/120	Route2_Frlg	Route2_Frlg	—
+121	11	11	RustboroCity_CuttersHouse	SAVE	salas/121	RustboroCity	RustboroCity	—
+122	11	1	RustboroCity_DevonCorp_2F	SAVE	salas/122	RustboroCity_DevonCorp_1F	RustboroCity_DevonCorp_1F	—
+123	35	71	SafariZone_SecretHouse_Frlg	SAVE	salas/123	SafariZone_West_Frlg	SafariZone_West_Frlg	—
+124	63	0	SevenIsland_House_Room1_Frlg	SAVE	salas/124	SevenIsland_Frlg	SevenIsland_Frlg	—
+125	74	0	SevenIsland_SevaultCanyon_House_Frlg	SAVE	salas/125	SevenIsland_SevaultCanyon_Frlg	SevenIsland_SevaultCanyon_Frlg	—
+126	35	56	SilphCo_10F_Frlg	SAVE	salas/126	SilphCo_4F_Frlg	SilphCo_4F_Frlg	—
+127	35	57	SilphCo_11F_Frlg	SAVE	salas/127	SilphCo_10F_Frlg	SilphCo_10F_Frlg	—
+128	35	49	SilphCo_3F_Frlg	SAVE	salas/128	SilphCo_5F_Frlg	SilphCo_5F_Frlg	—
+129	35	50	SilphCo_4F_Frlg	SAVE	salas/129	SilphCo_10F_Frlg	SilphCo_10F_Frlg	—
+130	35	51	SilphCo_5F_Frlg	SAVE	salas/130	SilphCo_3F_Frlg	SilphCo_3F_Frlg	—
+131	35	52	SilphCo_6F_Frlg	SAVE	salas/131	SilphCo_7F_Frlg	SilphCo_7F_Frlg	—
+132	35	53	SilphCo_7F_Frlg	SAVE	salas/132	SilphCo_11F_Frlg	SilphCo_11F_Frlg	—
+133	35	54	SilphCo_8F_Frlg	SAVE	salas/133	SilphCo_2F_Frlg	SilphCo_2F_Frlg	Teletransporte a partir da Silph 2F
+134	9	11	SlateportCity_PokemonCenter_1F	SAVE	salas/134	SlateportCity	SlateportCity	—
+135	35	5	SSAnne_1F_Corridor_Frlg	SAVE	salas/135	SSAnne_Kitchen_Frlg	SSAnne_Kitchen_Frlg	—
+136	35	12	SSAnne_1F_Room1_Frlg	SAVE	salas/136	SSAnne_1F_Corridor_Frlg	SSAnne_1F_Corridor_Frlg	—
+137	35	13	SSAnne_1F_Room2_Frlg	SAVE	salas/137	SSAnne_1F_Corridor_Frlg	SSAnne_1F_Corridor_Frlg	—
+138	35	14	SSAnne_1F_Room3_Frlg	SAVE	salas/138	SSAnne_1F_Corridor_Frlg	SSAnne_1F_Corridor_Frlg	—
+139	35	15	SSAnne_1F_Room4_Frlg	SAVE	salas/139	SSAnne_1F_Corridor_Frlg	SSAnne_1F_Corridor_Frlg	—
+140	35	16	SSAnne_1F_Room5_Frlg	SAVE	salas/140	SSAnne_1F_Corridor_Frlg	SSAnne_1F_Corridor_Frlg	Vitória sobre o treinador 1176
+141	35	29	SSAnne_1F_Room6_Frlg	SAVE	salas/141	SSAnne_1F_Corridor_Frlg	SSAnne_1F_Corridor_Frlg	—
+142	35	17	SSAnne_1F_Room7_Frlg	SAVE	salas/142	SSAnne_1F_Corridor_Frlg	SSAnne_1F_Corridor_Frlg	—
+143	35	6	SSAnne_2F_Corridor_Frlg	SAVE	salas/143	SSAnne_2F_Room1_Frlg	SSAnne_2F_Room1_Frlg	—
+144	35	18	SSAnne_2F_Room1_Frlg	SAVE	salas/144	SSAnne_2F_Corridor_Frlg	SSAnne_2F_Corridor_Frlg	—
+145	35	19	SSAnne_2F_Room2_Frlg	SAVE	salas/145	SSAnne_2F_Corridor_Frlg	SSAnne_2F_Corridor_Frlg	—
+146	35	20	SSAnne_2F_Room3_Frlg	SAVE	salas/146	SSAnne_2F_Corridor_Frlg	SSAnne_2F_Corridor_Frlg	—
+147	35	21	SSAnne_2F_Room4_Frlg	SAVE	salas/147	SSAnne_2F_Corridor_Frlg	SSAnne_2F_Corridor_Frlg	—
+148	35	22	SSAnne_2F_Room5_Frlg	SAVE	salas/148	SSAnne_2F_Corridor_Frlg	SSAnne_2F_Corridor_Frlg	—
+149	35	23	SSAnne_2F_Room6_Frlg	SAVE	salas/149	SSAnne_2F_Corridor_Frlg	SSAnne_2F_Corridor_Frlg	—
+150	35	7	SSAnne_3F_Corridor_Frlg	SAVE	salas/150	SSAnne_Deck_Frlg	SSAnne_Deck_Frlg	—
+151	35	8	SSAnne_B1F_Corridor_Frlg	SAVE	salas/151	SSAnne_B1F_Room1_Frlg	SSAnne_B1F_Room1_Frlg	—
+152	35	24	SSAnne_B1F_Room1_Frlg	SAVE	salas/152	SSAnne_B1F_Corridor_Frlg	SSAnne_B1F_Corridor_Frlg	—
+153	35	25	SSAnne_B1F_Room2_Frlg	SAVE	salas/153	SSAnne_B1F_Corridor_Frlg	SSAnne_B1F_Corridor_Frlg	—
+154	35	26	SSAnne_B1F_Room3_Frlg	SAVE	salas/154	SSAnne_B1F_Corridor_Frlg	SSAnne_B1F_Corridor_Frlg	Vitória sobre o treinador 903
+155	35	27	SSAnne_B1F_Room4_Frlg	SAVE	salas/155	SSAnne_B1F_Corridor_Frlg	SSAnne_B1F_Corridor_Frlg	—
+156	35	28	SSAnne_B1F_Room5_Frlg	SAVE	salas/156	SSAnne_B1F_Corridor_Frlg	SSAnne_B1F_Corridor_Frlg	—
+157	35	11	SSAnne_CaptainsOffice_Frlg	SAVE	salas/157	SSAnne_2F_Corridor_Frlg	SSAnne_2F_Corridor_Frlg	—
+158	35	9	SSAnne_Deck_Frlg	SAVE	salas/158	SSAnne_3F_Corridor_Frlg	SSAnne_3F_Corridor_Frlg	—
+159	35	4	SSAnne_Exterior_Frlg	SAVE	salas/159	SSAnne_1F_Corridor_Frlg	SSAnne_1F_Corridor_Frlg	—
+160	35	10	SSAnne_Kitchen_Frlg	SAVE	salas/160	SSAnne_1F_Corridor_Frlg	SSAnne_1F_Corridor_Frlg	—
+161	25	41	SSTidalCorridor	SAVE	salas/161	SSTidalRooms	SSTidalRooms	0x40d4=1
+162	25	42	SSTidalLowerDeck	SAVE	salas/162	SSTidalCorridor	SSTidalCorridor	0x40d4=1
+163	25	43	SSTidalRooms	SAVE	salas/163	SSTidalCorridor	SSTidalCorridor	0x40d4=1
+164	6	2	VerdanturfTown_BattleTentBattleRoom	evento	tenda	VerdanturfTown	VerdanturfTown	Inscrição, desistência, SAVE na cidade e Continue
+165	43	1	VermilionCity_PokemonCenter_1F_Frlg	SAVE	salas/165	VermilionCity_Frlg	VermilionCity_Frlg	—

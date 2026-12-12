@@ -1,0 +1,54 @@
+{
+  "Normal": {
+    "v11": {
+      "parent": "23529bf3deba96c9da1dc1ab6fa661c519ef559836385fa8b7786f8a44d2afd3",
+      "target": "8d392a2c63ec27fd2b5f581103b48c10429d896435cc6e5ffd037b0e6e3ae1bf",
+      "patch": "Normal-v11.bps",
+      "bps": "7802923d28571ba4a74f034c972f5c431c417bb8dfa4df159c0d86a00e3dd3ce"
+    },
+    "eon": {
+      "parent": "6a1ed42d57ff00a18ef3a4f900df271115d7d07cf1d32cc34ac306e0ca87351e",
+      "target": "d40170316cfb7885fb0962c57d890cb7aa08ed1c6c2d078596d66ebb976a64d7",
+      "patch": "Normal-eon.bps",
+      "bps": "5d03687944e7b749aa89dded6bc55349d37efbc1720143b46941930a783ec827"
+    },
+    "birth": {
+      "parent": "a9f9812d95207714c2fc0573c3cde110db06e7c9b0c8df347c0c1dd5fa40106d",
+      "target": "231d3cd7ccb15507924f8d4143b89aaa461fa0c8147e921a0dccab22071ad883",
+      "patch": "Normal-birth.bps",
+      "bps": "091e231e294d2a2474750f9ddbaf10cc8c6771513a68684d3e60fc695759104f"
+    },
+    "recovery": {
+      "parent": "54ca28c897e11b62724c665482c0795c1299ac417d6b6c01ece0d244cf1d8c66",
+      "target": "38ece149205b761f977b6091eb2d6b8e368e9e9173254584f537348650d5792d",
+      "patch": "Normal-recovery.bps",
+      "bps": "4994d594d858d66e15dcf2bef61e0da7b5e4f046c6eaa77e0979786212ac64eb"
+    }
+  },
+  "Hard": {
+    "v11": {
+      "parent": "68e4007bccc5d06e83fde5de9678879ae54e6b2818727bc3c427857bc3def314",
+      "target": "881bf75b8f9b062a148d562522449c81596c0cfc183a995a65c4bd957ac7e5c8",
+      "patch": "Hard-v11.bps",
+      "bps": "96b2c2aecff7e4cc2f328d2ff03902e429f039ddc85083badc6771e215f8e3a7"
+    },
+    "eon": {
+      "parent": "f206f4df241b1fa50d1d1b317584bcb2d78f2a1c77e0f165a59e0865abaea285",
+      "target": "959b8e8d4cafc30c7778a78dfedb41e78ba37b8627fc74b00d8c9ecf312a5802",
+      "patch": "Hard-eon.bps",
+      "bps": "e96ec986a4a4e8563024cbb78e8a1c673c5eff0866477c991a73738034436e5a"
+    },
+    "birth": {
+      "parent": "9ff986b97d1f5c51f82acea5975b755fcba1192763e64525080f8aae0550a348",
+      "target": "1067dff27027705ded2bc757d5c974265332a24afb74310769c96f8e0fa97d8c",
+      "patch": "Hard-birth.bps",
+      "bps": "60afbefdc094992da342907b690cdfd57ebf109db8c14f113c93cfa2a00f69b6"
+    },
+    "recovery": {
+      "parent": "ef22c538eb43d292d6fb3f35b4260c2a7f2debd43bc50813c89058979c689784",
+      "target": "48009a807b78df3fd432d7fe4e2546edf4d66d92e25578deed3506a825c77877",
+      "patch": "Hard-recovery.bps",
+      "bps": "acdf0f23e3ca1fdb0ce4b1e78a7c507d4bc93655d9ac1919f41124e8e24c452c"
+    }
+  }
+}
