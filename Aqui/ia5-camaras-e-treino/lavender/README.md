@@ -60,7 +60,7 @@ Com a balsa ativa, os saves de teste receberam o S.S. Ticket, o item da viagem e
 
 Para cada viagem, três controles retiraram um requisito por vez. Sem S.S. Ticket, sem o item especial ou sem a autorização, a primeira apresentação não ocorreu. O estado do bilhete permaneceu em zero e o teste saiu do diálogo em Lilycove. Não foi testado o embarque por Vermilion.
 
-**Antes de fechar Rusturf**, confirmar que a entrega normal do AuroraTicket também ativa a autorização e que saves dentro da sala conseguem sair. Para ambos os itens, ainda faltam fornecedor acessível na campanha, entrega única, bolsa cheia e nova tentativa. Este lote não implementa as recompensas propostas nos [roteiros](../../roteiros-gen1-4/eventos-originais.md).
+**Atualização após o #191.** A [IA 4](../../provas-gen1-4/ia4/deoxys/README.md) confirmou a entrega do AuroraTicket com a autorização, a nova tentativa após liberar espaço e a saída de saves antigos de Rusturf. A [IA 5](../bilhetes/recuperacao.md) testou os embarques em Lilycove e Vermilion com o bilhete de Mossdeep. O Old Sea Map continua sem fornecedor confirmado na campanha. [Roteiros](../../roteiros-gen1-4/eventos-originais.md)
 
 ## Compatibilidade com os interiores
 
@@ -68,4 +68,4 @@ Em ambas as edições, a AREA da campanha do #183 e a da composição com [os in
 
 [AREA no #184 Normal](interiores-Normal.json) · [AREA no #184 Hard](interiores-Hard.json)
 
-A IA 1 ainda precisa integrar a migração de saves do #180 e homologar a campanha conjunta antes da publicação. A troca futura das entradas de Moon-Dream Cave e Gratitude Grotto exigirá nova verificação das coordenadas.
+A IA 1 integrou a migração de saves do #180 e a correção de Lavender no #188. A troca futura das entradas de Moon-Dream Cave e Gratitude Grotto exigirá nova verificação das coordenadas.

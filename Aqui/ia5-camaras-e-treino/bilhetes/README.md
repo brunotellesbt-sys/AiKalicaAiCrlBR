@@ -1,5 +1,9 @@
 # IA 5 · Bilhetes, Southern Island e saves de Rusturf
 
+**Atualização após o #190.** A candidata mais recente inclui a reposição para saves antigos, a entrega do AuroraTicket em Mossdeep e os testes das duas ilhas com embarque em Hoenn e Kanto. [Recuperação, viagens e 28 saves](recuperacao.md)
+
+## Registro do #189
+
 **Na campanha v11 do #188, a entrega do Eon Ticket podia ser perdida com a bolsa cheia.** Nas duas edições Gen 1–4, o atendente de Oldale autorizava a viagem e encerrava a distribuição sem entregar o item. A candidata conserva a entrega pendente e só autoriza a viagem depois que o item entra na bolsa.
 
 [Prova Normal](Normal.json) · [Prova Hard](Hard.json) · [Teste no mGBA](bilhetes.py) · [Patches, hashes e reprodução](../../../mods/hoenn/gen1-4-eon-ticket/README.md)
@@ -15,7 +19,7 @@ Use uma cópia com a distribuição do Eon Ticket pendente. Suba a escada do Cen
 | Voltar ao atendente | O bilhete continua ausente. | Recebe um Eon Ticket e libera a viagem. |
 | Receber com espaço desde o início e conversar novamente | Um bilhete após Continue. | Um bilhete após Continue. |
 
-A prova prepara a variável de distribuição do Mystery Gift em uma cópia do save. O atendente entrega o bilhete pelo script do jogo. O teste não simula o recebimento de um evento externo. Para reproduzir a falta de espaço, ocupou os 96 slots com cópias da Mach Bike e restaurou o conteúdo original antes de salvar. A correção previne novas perdas. Um save que já consumiu a distribuição sem o item não recebe uma reposição automática.
+A prova prepara a variável de distribuição do Mystery Gift em uma cópia do save. O atendente entrega o bilhete pelo script do jogo. O teste não simula o recebimento de um evento externo. Para reproduzir a falta de espaço, ocupou os 96 slots com cópias da Mach Bike e restaurou o conteúdo original antes de salvar. O #189 previne novas perdas. A [reposição no balcão](recuperacao.md) é posterior.
 
 ## O que a mãe entrega
 
@@ -45,10 +49,10 @@ O teste procurou operandos diretos dos comandos de item e de flag no trecho entr
 | AuroraTicket | Lilycove `0x2D7FB4` e Vermilion `0x3409DD` | `0x2D7FAB` e `0x3409D4` | Nenhuma |
 | Old Sea Map | Lilycove `0x2D7FE6` | `0x2D7FDD` | Nenhuma |
 
-A busca não cobre todas as chamadas em código nativo, scripts externos ou entregas por valores calculados. **Não foi identificado um fornecedor normal para os dois itens.** O [#185](../lavender/README.md) comprovou as viagens com requisitos preparados. A entrega em Mossdeep e a marinheira do arco de Giovanni ainda estão nos [roteiros em revisão](../../roteiros-gen1-4/eventos-originais.md).
+A busca não cobre todas as chamadas em código nativo, scripts externos ou entregas por valores calculados. Na v11 do #188, a busca não identificou um fornecedor normal para nenhum dos dois itens. O [#185](../lavender/README.md) comprovou as viagens com requisitos preparados. A [IA 4 implementou a entrega em Mossdeep no #190](../../provas-gen1-4/ia4/deoxys/README.md). A marinheira do arco de Giovanni permanece nos [roteiros em revisão](../../roteiros-gen1-4/eventos-originais.md).
 
 ## Saves antigos de Deoxys
 
 Nas duas edições, o mGBA abriu a ROM do #161, posicionou o jogador junto à porta em Rusturf e entrou na câmara pelos controles. O teste criou dois saves de geometria 10 no interior, um antes e outro depois de capturar Deoxys. Ao abrir cada save na candidata de geometria 11, conferiu a posição, o ator, a flag de captura e a Pokédex. O jogador voltou pelo túnel, saiu em Verdanturf (8, 2), salvou e abriu novamente o jogo. Os quatro saves mantiveram o resultado correto.
 
-A porta ainda existe. Esta prova estabelece a referência para a migração. Quando houver um caminho normal para obter o AuroraTicket e a entrada antiga for alterada, repetir a saída com os dois estados da captura.
+O #189 ainda tinha a porta de Rusturf. O [#190](../../provas-gen1-4/ia4/deoxys/README.md) removeu a entrada e repetiu os testes de saída com saves antigos.

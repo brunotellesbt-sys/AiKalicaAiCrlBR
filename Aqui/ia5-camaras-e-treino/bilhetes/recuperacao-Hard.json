@@ -1,0 +1,392 @@
+{
+  "v11": "68e4007bccc5d06e83fde5de9678879ae54e6b2818727bc3c427857bc3def314",
+  "candidata": "ef22c538eb43d292d6fb3f35b4260c2a7f2debd43bc50813c89058979c689784",
+  "campanha": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+  "perda": {
+    "mae": {
+      "cor": 1,
+      "bolsa_cheia": false,
+      "apos_repetir": {
+        "SS": 1,
+        "Eon": 0,
+        "Aurora": 0,
+        "OldSeaMap": 0
+      },
+      "save": "6325988e90661478a48dc45d7eda31851c76e23af6d27d626412563139e71bda"
+    },
+    "falha": {
+      "bolsa_cheia": true,
+      "aviso": false,
+      "save_apos_falha": "6123cac807b1ba9faa5e2bfa45cf227f56c884f5f1d2eab582cb5cf33c9e1401",
+      "apos_continue": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 0
+      },
+      "nova_tentativa": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 0
+      }
+    },
+    "save_1f": "c4fa18ce1e25d2a1c5bea4e82749de930f6fbad6a91fddb59da49a01e73ec3db"
+  },
+  "recuperacao": {
+    "save_sem_espaco": "7a5fbd4a56af996cba8f9b68388c63dc454c53576b52c804dd8be2a2aa2133da",
+    "save_recuperado": "1ccf813a10d937f72fb121746b8fb5af114fa7288a962b88b31f9faf90fdb70d",
+    "save_ilha": "29f6a79fb01d12c3ffbd9f8c36bebc90dc96f916de2f67af3d4929db98175918",
+    "quantidade": 1,
+    "atendente_apos_voltar": false,
+    "primeiro_embarque": true,
+    "especie": 380
+  },
+  "controles": [
+    {
+      "caso": "sem_autorizacao",
+      "estado_preservado": {
+        "bolsa": {
+          "SS": 1,
+          "Eon": 0,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "pc": false,
+        "pendencia": 0,
+        "flags": {
+          "0xba9": false,
+          "0x1ae": false,
+          "0x1c8": false,
+          "0x1c9": false
+        }
+      },
+      "atendente_apos_voltar": false
+    },
+    {
+      "caso": "apresentado",
+      "estado_preservado": {
+        "bolsa": {
+          "SS": 1,
+          "Eon": 0,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "pc": false,
+        "pendencia": 0,
+        "flags": {
+          "0xba9": true,
+          "0x1ae": true,
+          "0x1c8": false,
+          "0x1c9": false
+        }
+      },
+      "atendente_apos_voltar": false
+    },
+    {
+      "caso": "nocaute",
+      "estado_preservado": {
+        "bolsa": {
+          "SS": 1,
+          "Eon": 0,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "pc": false,
+        "pendencia": 0,
+        "flags": {
+          "0xba9": true,
+          "0x1ae": false,
+          "0x1c8": true,
+          "0x1c9": false
+        }
+      },
+      "atendente_apos_voltar": false
+    },
+    {
+      "caso": "captura",
+      "estado_preservado": {
+        "bolsa": {
+          "SS": 1,
+          "Eon": 0,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "pc": false,
+        "pendencia": 0,
+        "flags": {
+          "0xba9": true,
+          "0x1ae": false,
+          "0x1c8": false,
+          "0x1c9": true
+        }
+      },
+      "atendente_apos_voltar": false
+    },
+    {
+      "caso": "pc",
+      "estado_preservado": {
+        "bolsa": {
+          "SS": 1,
+          "Eon": 0,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "pc": true,
+        "pendencia": 0,
+        "flags": {
+          "0xba9": true,
+          "0x1ae": false,
+          "0x1c8": false,
+          "0x1c9": false
+        }
+      },
+      "atendente_apos_voltar": false
+    },
+    {
+      "caso": "bolsa",
+      "estado_preservado": {
+        "bolsa": {
+          "SS": 1,
+          "Eon": 1,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "pc": false,
+        "pendencia": 0,
+        "flags": {
+          "0xba9": true,
+          "0x1ae": false,
+          "0x1c8": false,
+          "0x1c9": false
+        }
+      },
+      "atendente_apos_voltar": false
+    }
+  ],
+  "distribuicao_regular": {
+    "bolsa_cheia": true,
+    "aviso": true,
+    "save_apos_falha": "9ac524aa2128a3a9ec8cf0a0c6f34567351d43edf79d09f45e57749c62b73afd",
+    "apos_continue": {
+      "pendente": 1,
+      "autorizado": false,
+      "quantidade": 0
+    },
+    "apos_entrega": {
+      "pendente": 0,
+      "autorizado": true,
+      "quantidade": 1
+    },
+    "save_apos_entrega": "ca45ce9e340e7e52d7304dd41170692accd2a25e3c9af1ed7aee2f1f4e9a41e5",
+    "apos_repetir": {
+      "pendente": 0,
+      "autorizado": true,
+      "quantidade": 1
+    }
+  },
+  "locais": [
+    {
+      "mapa": "OldaleTown_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "DewfordTown_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "LavaridgeTown_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "FallarborTown_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "VerdanturfTown_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "PacifidlogTown_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "PetalburgCity_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "SlateportCity_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "MauvilleCity_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "RustboroCity_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "FortreeCity_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "LilycoveCity_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "MossdeepCity_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "SootopolisCity_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "EverGrandeCity_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "EverGrandeCity_PokemonLeague_2F",
+      "escada_1f": [
+        2,
+        7
+      ],
+      "retorno": [
+        2,
+        7
+      ],
+      "quantidade": 1
+    },
+    {
+      "mapa": "BattleFrontier_PokemonCenter_2F",
+      "escada_1f": [
+        2,
+        6
+      ],
+      "retorno": [
+        2,
+        6
+      ],
+      "quantidade": 1
+    }
+  ]
+}
