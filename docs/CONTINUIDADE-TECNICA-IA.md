@@ -50,6 +50,14 @@ Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa d
 
 Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
 
+## 12/12/2026 · IA 2 chega ao Hall da Fama e retoma na v12
+
+Pedido literal do autor — “Continue”. O commit `23fce4b6` conclui a sequência da crise até o primeiro título regional em cada uma das quatro partidas da Gen 1–4. O #200 recebeu as baterias do #198. O #205 recebeu os registros automáticos dos dois Halls. Os arquivos baixados do Pages coincidiram com as duas montagens. Na v12, Normal `49eeadd5` e Hard `86ac1d6a`, os saves em casa preservam o título de Hoenn em A ou de Kanto em B, a seletiva, as 24 insígnias e as três recompensas da Galactic.
+
+[Relatório, scripts e gravações](../Aqui/provas-ia2-gen1-4/crise-sootopolis/README.md) em `Aqui/provas-ia2-gen1-4/crise-sootopolis`. São 154 gravações reabertas, 796 capturas e seis controles negativos. O controle de batalha em `campanha-portos/jornada.py` aceita uma função opcional para escolher golpes. Em Hoenn a revanche preserva a derrota registrada em Phoebe e corrige a insistência em Surf contra Cacnea. Sem mudança nas ROMs.
+
+Pendente partir de `retorno/{Normal,Hard}.zip`, usando `A/pos-jogo.sav` para seguir em Kanto e `B/pos-jogo.sav` para seguir em Hoenn. Conferir o segundo título, os eventos do pós-jogo e as falas ao voltar. Os quatro saves são de Red, com deslocamentos assistidos, texto FAST e avanço rápido. A comparação de dificuldade precisa de equipes com níveis próximos.
+
 ## 12/12/2026 · IA 2 retoma quatro campanhas até a crise climática
 
 Pedido literal do autor — “Continue.” Concluída a sequência da quinta à 23ª insígnia e até a saída da caverna submarina, sem substituir a bateria por saves mais avançados. A IA 2 corrigiu a repetição de Wally em Petalburg e a ausência de Steven durante a conversa de Dive. [Scripts, 360 gravações principais e 48 controles](../Aqui/provas-ia2-gen1-4/campanha-v11/README.md) · [Montagem de Norman e Steven](../mods/hoenn/gen1-4-norman/README.md). O commit e72bfb3d inclui as provas, os BPS e os manifestos. A composição de teste com a oficina e o ginásio de Flannery produziu Normal ed2b7202 e Hard ea7caf1e. A publicação e a integração da v12 de Surf pertencem à IA 1.

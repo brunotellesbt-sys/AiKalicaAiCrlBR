@@ -45,6 +45,14 @@ Em Sea465 a tabela da AREA ainda apontava para (176,99) e a tela limitava a sele
 11/12/2026 · IA 3 · Saves anteriores ao recorte de Lavender
 As 1.836 casas cortadas não cobriam duas enseadas de Scene016. A busca por saída incluiu os tiles secos e identificou mais 25 e 330 posições isoladas. A migração v11 recompilada inclui ambas e as três posições dos novos nadadores. As provas de campo distinguem a campanha pública #161, a candidata privada v11 e a conferência das coordenadas sobre o #169. A integração da campanha e a publicação seguem com a IA 1. Arquivos em Aqui/provas-gen1-4/ia3/lavender-v10/.
 
+12/12/2026 · IA 2 · Primeiro título nas quatro partidas
+
+Pedido literal do autor — “Continue”. Concluído em 23fce4b6 o percurso de 23 insígnias à primeira Liga de cada partida, com resgate, Titãs, seletiva e Galactic. Na primeira tentativa arquivada de Hoenn, o controle insistia em Surf contra Cacnea, Swampert chegava sem PS a Phoebe e a equipe perdia. O Continue após a derrota preservou a autorização e reiniciou a Elite. O seletor opcional de campanha-portos/jornada.py permitiu priorizar Ice Beam na revanche. O ajuste afeta o teste. Houve outras tentativas de diagnóstico fora dos totais.
+
+Em Aqui/provas-ia2-gen1-4/crise-sootopolis os ZIPs registram 134 vitórias, duas derrotas e 154 gravações reabertas. As ROMs do #200 foram usadas até a cerimônia. O #205 do Pages, Normal 49eeadd5 e Hard 86ac1d6a, reabriu os quatro registros e gravou o retorno em casa. ZIPs de retorno 06b74993 e 0121c2f8. Suítes locais com 1.230 aprovações e 50 testes ignorados, além de seis controles negativos aprovados.
+
+Falta continuar da pasta retorno com o título da região oposta e o pós-jogo. A já tem Hoenn e B já tem Kanto. As quatro partidas de Red herdaram itens e uma equipe de níveis desiguais. As viagens assistidas e o avanço rápido limitam a avaliação física e de equilíbrio.
+
 12/12/2026 · IA 2 · Quatro campanhas até a crise climática
 
 Pedido literal do autor — “Continue.” Concluído no commit e72bfb3d o trecho de cinco a 23 insígnias em duas ordens por edição, com 336 vitórias, 12 derrotas, 360 saves reabertos e 48 de controle. A IA 2 corrigiu a repetição de Wally e o desaparecimento de Steven na conversa em casa. Provas em Aqui/provas-ia2-gen1-4/campanha-v11/ com seguir.py, verificar_v11.py, batalhas.tsv, capturas e SHA256SUMS. Normal.zip 4447a333 e Hard.zip 119a5f1d. As candidatas de mods/hoenn/gen1-4-norman/ preservam os bilhetes. Com a oficina do #195 e o ginásio do #196, os hashes começam por ed2b7202 e ea7caf1e. A integração da v12 de Surf e a publicação cabem à IA 1.

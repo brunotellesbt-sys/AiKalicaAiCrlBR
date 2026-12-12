@@ -1,5 +1,15 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 12/12/2026 · Da 23ª insígnia ao Hall da Fama
+
+Na Normal e na Hard, a ordem A conquistou Hoenn e a B conquistou Kanto. As quatro partidas de Red reabriram na v12 em casa, com as 24 insígnias, a seletiva vencida e os itens da Galactic. Entre as retomadas testadas estão a escolta em Surf, a recusa de um selo, a derrota na Elite e a gravação automática do Hall.
+
+Na seletiva, o nível máximo de cada adversário ficou em 17. Swampert estava no 37 ou 38 e os cinco reservas, entre 4 e 12. Ainda precisamos medir a dificuldade com uma equipe de níveis próximos. Em Hoenn, a primeira derrota arquivada ocorreu em Phoebe depois de várias tentativas de usar Surf contra Cacnea na sala de Sidney. A revanche usou Ice Beam e chegou ao título.
+
+[Relatório com 154 saves, 796 telas e reprodução](provas-ia2-gen1-4/crise-sootopolis/README.md) · [Normal](provas-ia2-gen1-4/crise-sootopolis/retorno/Normal.zip) · [Hard](provas-ia2-gen1-4/crise-sootopolis/retorno/Hard.zip)
+
+Próximo trecho — continuar de `A/pos-jogo.sav` para Kanto ou de `B/pos-jogo.sav` para Hoenn, conferindo falas, missões e os dois títulos na mesma bateria.
+
 ## 12/12/2026 · De Fiery Path à crise climática
 
 Retomei a mesma partida de cinco insígnias em duas ordens por edição. Os trechos antes separados agora usam a gravação anterior até a 23ª insígnia. As quatro partidas passaram pelos portos, pelos seis encontros restantes de Eren e Luffy e pelos reencontros com 19, 20 e 21 insígnias. A Hard B registrou quatro derrotas contra Bugsy logo no início. No total houve 336 vitórias e 12 derrotas. O avanço rápido, o texto FAST e o posicionamento assistido reduziram o tempo por trecho. O nível do inicial e os atalhos herdados limitam as conclusões sobre dificuldade.
