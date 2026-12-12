@@ -34,6 +34,22 @@ def assemble(source):
         return out.read_bytes()
 
 
+def known_resume(rom):
+    if rom[0x151292:0x151296] == bytes.fromhex("98f375fe"):
+        return True
+    # After the island repair the call goes through a short wrapper.
+    # Check the complete wrapper, including its destination and island list.
+    path = str(MODS / "gen1-4-fachadas")
+    if path not in sys.path:
+        sys.path.insert(0, path)
+    from fachadas import HOOK, STUB, call, caves, loader
+
+    return (
+        rom[HOOK : HOOK + 4] == call(STUB)
+        and rom[STUB : STUB + 128] == loader(caves()).ljust(128, b"\0")
+    )
+
+
 def migrate(rom):
     # Rebuild the exact #195 routine before extending it. Preserve the tower,
     # the other static rooms and the weather reset for the garden.
@@ -48,7 +64,7 @@ def migrate(rom):
         assemble(original.replace(marker, block + marker)) for block in (tower, after)
     ]
     if (
-        rom[0x151292:0x151296] != bytes.fromhex("98f375fe")
+        not known_resume(rom)
         or rom[start:end] != old.ljust(end - start, b"\0")
         or len(new) > end - start
     ):
