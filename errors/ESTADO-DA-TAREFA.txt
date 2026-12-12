@@ -1,3 +1,7 @@
+IA 1 · Migração de Surf e espaço da paleta de Darkrai
+
+Pedido literal do autor — “Continue”. A tabela de cenário do #194 ultrapassaria em 76 bytes o início da paleta de Darkrai na campanha do #200. A montagem realoca a paleta inteira, confere o ponteiro e compara os 512 bytes carregados pelo mGBA nas duas versões. As duas Gen 1–4 passaram pelas 540 posições retiradas, 1.448 preservadas, três trajetos de Surf e pelos encontros no canal de Sea465. Ver mods/hoenn/gen1-4-surf-v12/README.md.
+
 IA 1 · Saída da oficina e contraste sob o vapor
 
 Pedido literal do autor — “Continue”. Na torre de Lavender, uma partida antiga podia reaparecer cercada por blocos sólidos. Em Lavaridge, a arena de Flannery se confundia com o piso. Os patches do #195, do #196 e do #198 partem da mesma base do #193. Norman também repetia o tutorial de Wally e Steven aparecia apenas no texto. A IA 1 aplicou cada patch em sua cópia e reuniu as mudanças após confirmar que os endereços eram distintos. O ensaio nas duas edições levou o save do #187 à rua e confirmou a recompensa do ginásio após Continue. Ver Aqui/integracao-ia1-pos-166/torre-e-ginasio.json.
@@ -83,6 +87,10 @@ O #174 gravava ambos em 0x4083. No mGBA, a primeira vitória substituiu a etapa 
 
 10/12/2026 · IA 1 · Atlas e portos nas duas Gen 1–4
 Pedido do autor — “Você agora é a IA 1 DE ACORDO COM O NOVO ARRANJO DO GITHUB. COMECE”. O Atlas do #161 excedia em 128 bytes duas tabelas e o mapa carregava uma paleta corrompida nas duas ROMs públicas. Reparo conferido no mGBA, em 1×, 2× e retorno, no mapa e na Pokédex de cada candidata. Integração da costa, regressões e preparo de Lavender em Aqui/integracao-ia1-pos-166/README.md.
+
+12/12/2026 · IA 5 · Varas de pesca após o #202
+
+Pedido literal do autor — “Continue”. O #202 já integrou a paginação da AREA à main. Na base do #202, os pescadores de regiões diferentes podiam dar duas Old Rods ou duas Super Rods. A IA 5 preparou `mods/hoenn/gen1-4-varas/` para Normal 68e6a8db e Hard 89e587cc. No mGBA, os seis fornecedores passaram nas duas ordens, inclusive após bolsa cheia e Continue. As 18 baterias em `Aqui/ia5-camaras-e-treino/varas/` incluem capturas de Azurill, Cloyster e Wailord. As probabilidades originais e as cópias antigas permanecem. A IA 1 ainda precisa integrar e publicar. O #203 atribuiu à IA 5 a revisão de golpes. Começar pelas duas Gen 1–4 dentro do escopo desta sessão.
 
 12/12/2026 · IA 5 · Paginação da AREA na campanha do #200
 

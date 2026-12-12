@@ -1,3 +1,7 @@
+## IA 1 · Geometria 12 e AREA na campanha do #200
+
+Pedido literal do autor — “Continue”. A v12 incorpora os três trechos do #194 e a paginação do #202. O montador preserva as pistas da campanha e altera somente as duas coordenadas X de Sea465 na AREA. A versão 11 consulta 48 intervalos de resgate novos. As versões anteriores preservam os tratamentos históricos. O Atlas do player usa os mesmos nove pontos retirados no jogo. [Montagem e reprodução dos percursos](../mods/hoenn/gen1-4-surf-v12/README.md)
+
 ## IA 1 · Composição dos PRs #195, #196 e #198
 
 Pedido do autor — “Continue”. Em `tools/hoenn/verify_gen1_4_atlas_campaign.py`, a base do #193 produz três variantes em memória. A montagem confere as somas de entrada, dos BPS e das saídas, recusa endereços em comum e exige o SHA-256 e os percursos da ROM conjunta. O teste independente executou `mods/hoenn/gen1-4-norman/integrar.py` com `--lavaridge` a partir do #188. As duas vias produziram os mesmos 32 MiB em cada edição. [Reprodução e hashes](../Aqui/IA1-INTEGRACAO-GEN1-4.md)
@@ -97,6 +101,10 @@ A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tam
 ## 10/12/2026 · IA 6 comprova o primeiro embarque nas duas aberturas
 
 Pedido do autor — “Continue”. Na Gen 1–4 Normal e Hard dos hashes públicos, a IA 6 caminhou de Pallet até o cais e desembarcou em Vermilion. De Littleroot, venceu o rival da Rota 103, voltou a Birch, acompanhou Wally e chegou por terra ao cais de Petalburg, com embarque para Slateport. Os quatro percursos terminaram com zero insígnias e usaram FAST e fast-forward. As baterias de Hoenn tinham atributos preparados, e o emulador suprimiu encontros aleatórios. A tabela das casas iniciais identificou nove com o papel de pai, de 31. Os outros 22 casos precisam de um ponto de encontro com o pai para a Good Rod. As travas nos marcos propostos, os novos duelos, as demais aberturas e a implementação da vara permanecem em aberto. [Capturas, controles, saves de partida e tabela familiar](../Aqui/ia6-kanto/aberturas-e-portos/README.md)
+
+## 12/12/2026 · IA 5 · Varas de pesca após o #202
+
+Pedido literal do autor — “Continue”. O #202 já integrou a paginação da AREA à main. Na base do #202, os pescadores de regiões diferentes podiam dar duas Old Rods ou duas Super Rods. A IA 5 preparou `mods/hoenn/gen1-4-varas/` para Normal 68e6a8db e Hard 89e587cc. No mGBA, os seis fornecedores passaram nas duas ordens, inclusive após bolsa cheia e Continue. As 18 baterias em `Aqui/ia5-camaras-e-treino/varas/` incluem capturas de Azurill, Cloyster e Wailord. As probabilidades originais e as cópias antigas permanecem. A IA 1 ainda precisa integrar e publicar. O #203 atribuiu à IA 5 a revisão de golpes. Começar pelas duas Gen 1–4 dentro do escopo desta sessão.
 
 ## 12/12/2026 · IA 5 · Paginação da AREA na campanha do #200
 

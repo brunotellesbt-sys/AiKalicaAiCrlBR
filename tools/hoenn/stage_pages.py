@@ -43,10 +43,10 @@ def browser_evidence(release):
 
 def stage_lavender_chart(site, variants):
     from verify_atlas_approved_routes import sha
-    chart = ROOT / 'mods/hoenn/lavender-coast-cut/mapa.png'
+    chart = ROOT / 'mods/hoenn/gen1-4-surf-v12/mapa.png'
     digest = sha(chart.read_bytes())
-    if digest != '17825b80c4474d0524c26d19ec33590629fa0739e82be03ba52bacabdb620915':
-        raise ValueError('Unexpected Gen 1–4 Lavender chart')
+    if digest != '44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1':
+        raise ValueError('Unexpected Gen 1–4 v12 chart')
     filename = 'atlas-gen1-4.png'
     shutil.copyfile(chart, site / filename)
     for row in variants:

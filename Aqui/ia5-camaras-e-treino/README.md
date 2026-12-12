@@ -10,6 +10,8 @@
 
 ## Câmaras, Pokédex e treino na Gen 1–4
 
+**Após o #202.** A candidata impede receber uma segunda Old Rod ou Super Rod na outra região. Os seis pescadores passaram nas duas ordens. Azurill, Cloyster e Wailord permaneceram registrados após Continue. [Percursos e 18 saves](varas/README.md)
+
 **Após o #200.** A tela AREA da candidata mostra os 130 registros de Finneon e os 130 de Lumineon em cinco páginas por espécie. A leitura das 493 contagens e o ensaio de 18 fichas por edição preservaram os dados da campanha. [Navegação, pistas e compatibilidade com o #194](area/README.md)
 
 **Após o #190.** Quem perdeu o Eon Ticket na v11 pode pedir outra via ao atendente na candidata. As duas edições passaram pelos 17 balcões, pelo evento de Mossdeep e pelos embarques de Lilycove e Vermilion. [Como recuperar, testes e saves](bilhetes/recuperacao.md)

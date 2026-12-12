@@ -25,7 +25,7 @@ def zoom_tiles(detail, left, top):
     return bytes(output)
 
 
-def check(library, rom, edition, lavender=False):
+def check(library, rom, edition, lavender=False, pilots=False):
     approved = json.loads((ROOT / 'mods/hoenn/atlas-approved-routes/validation.json').read_bytes())
     name = f'Pokemon-Journey-Gen1-4-{edition}.gba'
     donor = (ROOT / 'roms/atlas-ABE-HJK' / name).read_bytes()
@@ -36,7 +36,7 @@ def check(library, rom, edition, lavender=False):
         row = blocks[name]
         return donor[row['offset']:row['offset'] + row['size']]
 
-    if lavender:
+    if lavender or pilots:
         sys.path.insert(0, str(ROOT / 'tools/hoenn'))
         import struct
         from atlas_surf_truth import ART_ARRAYS, array_values
@@ -48,6 +48,9 @@ def check(library, rom, edition, lavender=False):
             values = ','.join(str(v) for v, in struct.iter_unpack(fmt, asset(symbol)))
             lines.append(symbol + '[] = {' + values + '}')
         header, _ = edit_atlas('\n'.join(lines), CUT)
+        if pilots:
+            from prepare_surf_pilots import PILOTS
+            header, _ = edit_atlas(header, set.union(*PILOTS.values()))
         graphics_assets = {name: bytes(array_values(header, name))
                            for name in ('sWorldTiles', 'sWorldDetailPixels')}
     else:

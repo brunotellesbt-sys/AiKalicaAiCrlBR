@@ -1,0 +1,470 @@
+{
+  "Normal": {
+    "rom_sha256": "49eeadd5be02cf277c85abad3bcb11dceed1e02e90b9acf8bc434fa755f787b4",
+    "especies": 493,
+    "total": 975,
+    "entradas": {
+      "456": {
+        "registros": 130,
+        "paginas": [
+          32,
+          32,
+          32,
+          32,
+          2
+        ],
+        "posicoes_distintas": 128,
+        "rodapes": [
+          "b4e8e3e9ad7311070b61d7548f7ec89d20bc5118ec67cefbc54fefadf2b9b516",
+          "1e2debb2d88a14b1b7f80e23f20d2bd8fb102ee7164c0b93ceb2c8c26aba497e",
+          "abcb7a978bbb90690a6523039d78350be4148fa9e081bf0bd83ed40e247c79d5",
+          "c204e0bea8e16a7cf5ca84e4e22f4ba7882b3d76eaee78f251d1ce2ea3e94b63",
+          "21ba016943e2a1ec7eadf93e21cac0850df93b4404b29d418fa8b05b0c2c1e12"
+        ],
+        "centro_amarelo_32": true,
+        "passos_zoom": 260,
+        "centros_conferidos": 130,
+        "registro_99": [
+          24417,
+          178,
+          99
+        ]
+      },
+      "457": {
+        "registros": 130,
+        "paginas": [
+          32,
+          32,
+          32,
+          32,
+          2
+        ],
+        "posicoes_distintas": 128,
+        "rodapes": [
+          "6a812d5eed6a953fc109acd4dfa9aa569a0cf230018421c560d933832fbe4060",
+          "62a0ea1f8602302504f778f92f0ea5adc7c3f0fda0102ad46b72bce4b333f33a",
+          "8c9ef32c3c5f6624b8516beefcc8d8642ea843059b1be602506ac5cedacedb90",
+          "c1b5f16428afc5401195245c40b491f632cc1fad2af374cca55ee48ccbd3cf64",
+          "304aad3434b86ba9f2a6b48467f595c32484a486167638863536f0e4060e9f75"
+        ],
+        "centro_amarelo_32": true,
+        "passos_zoom": 260,
+        "centros_conferidos": 130,
+        "registro_99": [
+          24417,
+          178,
+          99
+        ]
+      },
+      "152": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "53f6367557d1013717ed718c6d2c89ad1aca92f4b550c110a57317ff00398a15"
+        ],
+        "passos_zoom": 1
+      },
+      "153": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "a7adefbf68d3f35155e30a1fd3f262abeae16873d7ad1ff07fc70ae84b291a19"
+        ],
+        "passos_zoom": 1
+      },
+      "154": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "152ee1b663a37f688b1101bee69592fdb927ac06cb96d029478d68a4145230b8"
+        ],
+        "passos_zoom": 1
+      },
+      "284": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "be141fe1b25c1e7aac8d0fc8e6e1cb348fe32614fe698e33b4ffbe06710acaa6"
+        ],
+        "passos_zoom": 1
+      },
+      "320": {
+        "registros": 29,
+        "paginas": [
+          29
+        ],
+        "posicoes_distintas": 29,
+        "rodapes": [
+          "ab1ff43599da9e33a76b1993d0fa4b8a1d4f442379d5cf50457b832ffad9e125"
+        ],
+        "passos_zoom": 58
+      },
+      "321": {
+        "registros": 29,
+        "paginas": [
+          29
+        ],
+        "posicoes_distintas": 29,
+        "rodapes": [
+          "2380c4f70b60b51484bb687f9a3476696a16a5dad651886a271d071e710ca539"
+        ],
+        "passos_zoom": 58
+      },
+      "333": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "8fa3421b30f818d73eb939477a34dc3d70777184f1a5eb97db02a1627325f310"
+        ],
+        "passos_zoom": 1
+      },
+      "334": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "1bb32e373fe16026b925a6a99abe24b7500c975a5598b900b5803de6b5fd999a"
+        ],
+        "passos_zoom": 1
+      },
+      "385": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "032b224ef84224c7dffd2e7f774deb8f414e70c5e87a48d5e178d5f70be89136"
+        ],
+        "passos_zoom": 1
+      },
+      "386": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "38f7a962c2bf02faca78c0973ef614228423cd762c4ef836f0cbd564d40665f2"
+        ],
+        "passos_zoom": 1
+      },
+      "485": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "5738ac25e5e3692d28eba31f766fcb533cd63dcda947921c90897757a88d0547"
+        ],
+        "passos_zoom": 1
+      },
+      "488": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "4bd45131d1567d4ffefdc1b8824c27ee3cb46e29ef40381c17aa059396c0c8d9"
+        ],
+        "passos_zoom": 1
+      },
+      "489": {
+        "registros": 0,
+        "paginas": [
+          0
+        ],
+        "posicoes_distintas": 0,
+        "rodapes": [
+          "a7a5941c02efabb9e539e2cce973d030468c1dea92b7a1fc82dbc0b3ca4786e5"
+        ]
+      },
+      "490": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "12dd93c32f5df4bd3825761e299c62a83f7a1754f0d2e8e6c000b475e575a8e6"
+        ],
+        "passos_zoom": 1
+      },
+      "491": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "15ef664b46a1640c66fae12bee940a5e674bab2eeb79f20e7183b6e0737c7100"
+        ],
+        "passos_zoom": 1
+      },
+      "492": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "4c3052afa4224685851c3155028b82db2cb3713d3fe85ee4c9fa70a0a7fbc8e4"
+        ],
+        "passos_zoom": 1
+      }
+    }
+  },
+  "Hard": {
+    "rom_sha256": "86ac1d6aa82c932b6ceac3a3e47e03c0f461e4cd3db2a6fce505e066e0d75224",
+    "especies": 493,
+    "total": 975,
+    "entradas": {
+      "456": {
+        "registros": 130,
+        "paginas": [
+          32,
+          32,
+          32,
+          32,
+          2
+        ],
+        "posicoes_distintas": 128,
+        "rodapes": [
+          "b4e8e3e9ad7311070b61d7548f7ec89d20bc5118ec67cefbc54fefadf2b9b516",
+          "1e2debb2d88a14b1b7f80e23f20d2bd8fb102ee7164c0b93ceb2c8c26aba497e",
+          "abcb7a978bbb90690a6523039d78350be4148fa9e081bf0bd83ed40e247c79d5",
+          "c204e0bea8e16a7cf5ca84e4e22f4ba7882b3d76eaee78f251d1ce2ea3e94b63",
+          "21ba016943e2a1ec7eadf93e21cac0850df93b4404b29d418fa8b05b0c2c1e12"
+        ],
+        "centro_amarelo_32": true,
+        "passos_zoom": 260,
+        "centros_conferidos": 130,
+        "registro_99": [
+          24417,
+          178,
+          99
+        ]
+      },
+      "457": {
+        "registros": 130,
+        "paginas": [
+          32,
+          32,
+          32,
+          32,
+          2
+        ],
+        "posicoes_distintas": 128,
+        "rodapes": [
+          "6a812d5eed6a953fc109acd4dfa9aa569a0cf230018421c560d933832fbe4060",
+          "62a0ea1f8602302504f778f92f0ea5adc7c3f0fda0102ad46b72bce4b333f33a",
+          "8c9ef32c3c5f6624b8516beefcc8d8642ea843059b1be602506ac5cedacedb90",
+          "c1b5f16428afc5401195245c40b491f632cc1fad2af374cca55ee48ccbd3cf64",
+          "304aad3434b86ba9f2a6b48467f595c32484a486167638863536f0e4060e9f75"
+        ],
+        "centro_amarelo_32": true,
+        "passos_zoom": 260,
+        "centros_conferidos": 130,
+        "registro_99": [
+          24417,
+          178,
+          99
+        ]
+      },
+      "152": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "53f6367557d1013717ed718c6d2c89ad1aca92f4b550c110a57317ff00398a15"
+        ],
+        "passos_zoom": 1
+      },
+      "153": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "a7adefbf68d3f35155e30a1fd3f262abeae16873d7ad1ff07fc70ae84b291a19"
+        ],
+        "passos_zoom": 1
+      },
+      "154": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "152ee1b663a37f688b1101bee69592fdb927ac06cb96d029478d68a4145230b8"
+        ],
+        "passos_zoom": 1
+      },
+      "284": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "be141fe1b25c1e7aac8d0fc8e6e1cb348fe32614fe698e33b4ffbe06710acaa6"
+        ],
+        "passos_zoom": 1
+      },
+      "320": {
+        "registros": 29,
+        "paginas": [
+          29
+        ],
+        "posicoes_distintas": 29,
+        "rodapes": [
+          "ab1ff43599da9e33a76b1993d0fa4b8a1d4f442379d5cf50457b832ffad9e125"
+        ],
+        "passos_zoom": 58
+      },
+      "321": {
+        "registros": 29,
+        "paginas": [
+          29
+        ],
+        "posicoes_distintas": 29,
+        "rodapes": [
+          "2380c4f70b60b51484bb687f9a3476696a16a5dad651886a271d071e710ca539"
+        ],
+        "passos_zoom": 58
+      },
+      "333": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "8fa3421b30f818d73eb939477a34dc3d70777184f1a5eb97db02a1627325f310"
+        ],
+        "passos_zoom": 1
+      },
+      "334": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "1bb32e373fe16026b925a6a99abe24b7500c975a5598b900b5803de6b5fd999a"
+        ],
+        "passos_zoom": 1
+      },
+      "385": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "032b224ef84224c7dffd2e7f774deb8f414e70c5e87a48d5e178d5f70be89136"
+        ],
+        "passos_zoom": 1
+      },
+      "386": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "38f7a962c2bf02faca78c0973ef614228423cd762c4ef836f0cbd564d40665f2"
+        ],
+        "passos_zoom": 1
+      },
+      "485": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "5738ac25e5e3692d28eba31f766fcb533cd63dcda947921c90897757a88d0547"
+        ],
+        "passos_zoom": 1
+      },
+      "488": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "4bd45131d1567d4ffefdc1b8824c27ee3cb46e29ef40381c17aa059396c0c8d9"
+        ],
+        "passos_zoom": 1
+      },
+      "489": {
+        "registros": 0,
+        "paginas": [
+          0
+        ],
+        "posicoes_distintas": 0,
+        "rodapes": [
+          "a7a5941c02efabb9e539e2cce973d030468c1dea92b7a1fc82dbc0b3ca4786e5"
+        ]
+      },
+      "490": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "12dd93c32f5df4bd3825761e299c62a83f7a1754f0d2e8e6c000b475e575a8e6"
+        ],
+        "passos_zoom": 1
+      },
+      "491": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "15ef664b46a1640c66fae12bee940a5e674bab2eeb79f20e7183b6e0737c7100"
+        ],
+        "passos_zoom": 1
+      },
+      "492": {
+        "registros": 1,
+        "paginas": [
+          1
+        ],
+        "posicoes_distintas": 1,
+        "rodapes": [
+          "4c3052afa4224685851c3155028b82db2cb3713d3fe85ee4c9fa70a0a7fbc8e4"
+        ],
+        "passos_zoom": 1
+      }
+    }
+  }
+}
