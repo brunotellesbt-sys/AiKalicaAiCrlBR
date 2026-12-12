@@ -18,7 +18,7 @@ sys.path[:0] = [
         "Aqui/provas-gen1-4/ia3/fechamento",
     )
 ]
-from testar import ACTION, BALLS, BATTLE, FIELD, Run, fingerprint, place, stock_ball
+from testar import ACTION, BAG, BAG_POCKET, BATTLE, FIELD, Run, fingerprint, place, stock_ball
 from test_services import Services
 from percursos import transfer
 from preparar_save import prepare
@@ -93,10 +93,11 @@ def battle(run, dex, site, face=64):
 def throw(run):
     run.press(16, wait=15)
     run.press(1, wait=200)
+    assert run.c.read32(0x030067D8) == BAG
     for _ in range(8):
-        if fingerprint(run, (31, 8, 96, 24)) == BALLS:
+        if run.c.read8(BAG_POCKET) == 1:
             break
-        run.press(16, wait=65)
+        run.press(16, wait=150)
     else:
         raise AssertionError("Bolso de bolas")
     for _ in range(3):
@@ -467,13 +468,19 @@ def main():
     p.add_argument(
         "--case", choices=["area", "surf", "retry", "captures", "ferry", *SITES, "all"], default="all"
     )
-    p.add_argument("--profile", choices=["183-campanha", "184-interiores"], default="183-campanha")
+    p.add_argument("--profile", choices=["183-campanha", "184-interiores", "v11"], default="183-campanha")
     a = p.parse_args()
     base = a.parent.resolve()
     rom = a.candidate.resolve()
     profile = json.loads((ROOT / "mods/hoenn/gen1-4-lavender-habitats/validation.json").read_bytes())[
         a.edition
-    ][a.profile]
+    ]
+    if a.profile == "v11":
+        manifest = ROOT / "mods/hoenn/gen1-4-campaign-v11/validation.json"
+        version = json.loads(manifest.read_bytes())[a.edition]
+        profile = dict(entrada=version["campaign_183_sha256"], saida=version["rom_sha256"])
+    else:
+        profile = profile[a.profile]
     assert (
         sha256(base.read_bytes()).hexdigest() == profile["entrada"]
         and sha256(rom.read_bytes()).hexdigest() == profile["saida"]
@@ -484,6 +491,8 @@ def main():
     result = dict(
         rom=profile["saida"], base=profile["entrada"], save_origem=sha256(seed.read_bytes()).hexdigest()
     )
+    if a.profile == "v11":
+        result["rom_sha256"] = profile["saida"]
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
         if a.case in ("all", "area"):

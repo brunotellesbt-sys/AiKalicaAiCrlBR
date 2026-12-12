@@ -29,7 +29,8 @@ def check(library, rom, edition):
     digest = hashlib.sha256(raw).hexdigest()
     expected = json.loads((MOD/'validation.json').read_bytes())['campaign'][edition]['sha256']
     common = json.loads((MOD.parent / "gen1-4-lavender-campaign/validation.json").read_bytes())[edition]
-    if digest not in (expected, common["rom_sha256"]):
+    v11 = json.loads((MOD.parent / "gen1-4-campaign-v11/validation.json").read_bytes())[edition]
+    if digest not in (expected, common["rom_sha256"], v11["rom_sha256"]):
         raise ValueError(f'ROM differs from the {edition} campaign candidate')
     with (PROOF/'registro.tsv').open() as stream:
         maps = {r['mapa']:(int(r['grupo']),int(r['numero'])) for r in csv.DictReader(stream,delimiter='\t')}

@@ -8,6 +8,7 @@ let launching = false;
 let objectUrl;
 const edition = document.querySelector('#edition');
 let editions;
+let defaultAtlas;
 let editionError;
 const editionsReady = fetch('games/versions.json', {cache: 'no-store'}).then(async response => {
   if (response.status === 404) return;
@@ -40,9 +41,7 @@ const editionsReady = fetch('games/versions.json', {cache: 'no-store'}).then(asy
   document.querySelector('#edition-label').hidden = false;
   document.querySelector('#edition-description').hidden = false;
   if (info.atlas?.file === 'atlas-atual.png') {
-    const atlas = document.querySelector('#current-atlas');
-    atlas.href = info.atlas.file + '?sha256=' + info.atlas.sha256;
-    atlas.hidden = false;
+    defaultAtlas = info.atlas;
   }
   updateDownload();
 }).catch(error => { editionError = error; status.textContent = error.message; });
@@ -60,7 +59,14 @@ function editionUrl(row) {
 }
 function updateDownload() {
   const row = editions?.find(row => row.file === edition.value);
-  if (row) document.querySelector('#download-rom').href = editionUrl(row);
+  if (!row) return;
+  document.querySelector('#download-rom').href = editionUrl(row);
+  const chart = row.atlas?.file === 'atlas-gen1-4.png' ? row.atlas : defaultAtlas;
+  if (chart) {
+    const link = document.querySelector('#current-atlas');
+    link.href = chart.file + '?sha256=' + chart.sha256;
+    link.hidden = false;
+  }
 }
 edition.addEventListener('change', updateDownload);
 

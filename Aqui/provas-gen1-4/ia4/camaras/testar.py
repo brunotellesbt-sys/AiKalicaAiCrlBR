@@ -226,6 +226,19 @@ def check_area(run, dex, expected, out):
     return marker
 
 
+def check_loaded_floor(run, cart, name):
+    # Old saves cache a rectangle of block numbers from the previous tileset.
+    width, height, tiles = cart.terrain(name)
+    stride = run.c.read32(0x03002610)
+    grid = run.c.read32(0x03002618)
+    assert stride == width + 15
+    for y in range(height):
+        for x in range(width):
+            tile = run.c.read16(grid + 2 * ((y + 7) * stride + x + 7))
+            assert tile == tiles[y * width + x], (name, x, y, tile)
+    return width * height
+
+
 def terrain_signature(cart, room):
     width, height, tiles = cart.terrain(room)
     layout = cart.word(cart.symbols[room])
@@ -250,11 +263,25 @@ def main():
     p.add_argument("edition", choices=patch.PARENTS)
     for key in ("parent", "candidate", "bridge", "output"):
         p.add_argument(key, type=Path)
+    p.add_argument("--campanha-v11", action="store_true")
     a = p.parse_args()
     parent = patch.from_public(a.parent.read_bytes())
     data = a.candidate.read_bytes()
     assert hashlib.sha256(parent).hexdigest() in patch.PARENTS[a.edition]
-    assert data == patch.build(parent)
+    chambers = patch.build(parent)
+    if a.campanha_v11:
+        manifest = ROOT / "mods/hoenn/gen1-4-campaign-v11/validation.json"
+        assert hashlib.sha256(data).hexdigest() == json.loads(manifest.read_bytes())[a.edition]["rom_sha256"]
+        # The #184 palette and layout pointers supersede some of the #177 bytes.
+        sys.path.insert(0, str(ROOT / "tools/hoenn"))
+        from build_gen1_4_rival_team_fix import apply_release
+        rooms = json.loads((PACKAGE / "interiores.json").read_bytes())[a.edition]
+        reference = apply_release(a.parent.read_bytes(), PACKAGE.name, rooms["patch"],
+                                  rooms["patch_sha256"], rooms["rom_sha256"])
+        # Chamber layouts, doors and graphics must survive the AREA / migration patches.
+        assert all(reference[i] == data[i] for i, (x, y) in enumerate(zip(parent, chambers, strict=True)) if x != y)
+    else:
+        assert data == chambers
     chamber_rows = [r for r in rows() if r["national_dex"] in FLAGS]
     cart = ChamberMaps(data, chamber_rows)
     old_cart = ChamberMaps(parent, chamber_rows)
@@ -317,6 +344,13 @@ def main():
                 try:
                     assert run.location() == rid and run.position() == (x, y + 1)
                     assert run.flag(flag) and 1 not in run.visible()
+                    if a.campanha_v11:
+                        assert run.var(0x40DC) == 11
+                        checked_tiles = check_loaded_floor(run, cart, new["room"])
+                        if legacy:
+                            run.save_continue(tmp / "converted.sav")
+                            assert run.flag(flag) and 1 not in run.visible()
+                            check_loaded_floor(run, cart, new["room"])
                     returned = go_out(run, cart, new)
                     if legacy:
                         old = dict(
@@ -344,6 +378,8 @@ def main():
                     previous_save=old,
                 )
             )
+            if a.campanha_v11:
+                cases[-1]["loaded_tiles_after_both_continues"] = checked_tiles
             print(a.edition, dex, "captured, returned, migrated", flush=True)
     (a.output / "resultado.json").write_text(
         json.dumps(
