@@ -40,6 +40,25 @@ O script lê os ponteiros de cada espécie e as tabelas efetivas de máquinas e 
 
 Os outros 305 IDs permanecem separados. A fonte marca 227 como `Past`, 17 como `Future` e dois como `LGPE`. Há 29 sem chave na referência do repositório e 30 sem tabela direta para os métodos comparados. Por exemplo, Deoxys Defesa e Rotom Wash exigem conferir o compartilhamento de repertórios e as mudanças de forma. A coluna `geracao_local` indica a origem do repertório por nível no repositório quando conhecida. Um traço indica lista vazia ou falta de comparação, conforme o grupo.
 
+## Criação e aprendizado no mGBA
+
+O teste executou as rotinas nativas da v12 em cópias descartáveis dos saves de 24 insígnias. A matriz inclui todas as 493 espécies principais. O objetivo é verificar se o jogo aplica o repertório que está na ROM. Para as espécies fora de Scarlet e Violet, a comparação usa o repertório local de origem.
+
+| Verificação por edição | Resultado na Normal e na Hard |
+| --- | ---: |
+| Criação nos níveis 1, 5, 20, 50 e 100 | 2.465 de 2.465 |
+| Ofertas por nível acima de 1 | 5.075 em 4.975 grupos de nível |
+| Ofertas marcadas como evolução, nível zero | 124 |
+| Ofertas adicionais da rotina de evolução, nível 100 | 4 |
+
+Em cada criação, o teste decifra os quatro espaços da equipe, confere a ordem dos golpes e os PP iniciais. Para as ofertas por nível ou evolução, prepara espaços vazios e pede os golpes do grupo à rotina do jogo até encerrar a lista. Isso permite conferir os grupos com vários golpes, sem passar pela escolha de qual golpe substituir.
+
+A rotina de evolução também lista Psychic de Mew, Perish Song de Celebi, Seed Flare de Shaymin e Judgment de Arceus, todos do nível 100. Esses quatro registros seguem o comportamento previsto no [teste histórico](../../../tools/hoenn/validate_learnsets.py). A chamada isolada não demonstra uma oferta antecipada durante uma evolução de campanha.
+
+[Resultados da Normal](aprendizado-Normal.json.gz) · [Resultados da Hard](aprendizado-Hard.json.gz) · [Execução](aprender.py)
+
+Cada vetor no JSON traz os quatro IDs e depois os quatro valores de PP. O verificador compara as duas edições, confere as ofertas com a referência do repositório e exige que cada golpe inicial esteja disponível no nível indicado.
+
 ## O que ainda falta
 
 - Resolver a referência oficial de cada exceção e distinguir formas, transferências e acesso real a máquinas, tutores e creche.
@@ -56,10 +75,11 @@ p=Aqui/ia5-camaras-e-treino/golpes
 tmp=$(mktemp -d)
 npm install --prefix "$tmp" --ignore-scripts --no-audit --no-fund @pkmn/dex@0.11.2
 NODE_PATH="$tmp/node_modules" node "$p/referencia.cjs" > "$tmp/sv.json"
-python3 "$p/auditar.py" "$tmp/sv.json" "$CAMPANHA205" "$tmp/saida"
+python3 "$p/auditar_sv.py" "$tmp/sv.json" "$CAMPANHA205" "$tmp/saida"
 cmp "$p/auditoria.json" "$tmp/saida/auditoria.json"
 cc -O2 -fPIC -shared "$p/estado.c" -o "$tmp/estado.so" -lmgba
 for ed in Normal Hard; do
     python3 "$p/batalha.py" "$tmp/estado.so" "$ed" "$CAMPANHA205/$ed.gba" "$tmp/saida"
+    python3 "$p/aprender.py" "$tmp/estado.so" "$ed" "$CAMPANHA205/$ed.gba" "$tmp/saida/aprendizado-$ed.json.gz"
 done
 ```

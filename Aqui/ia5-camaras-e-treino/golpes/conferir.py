@@ -1,6 +1,7 @@
 """Check the two audits and decrypt the first party member in six archived saves."""
 
 import csv
+import gzip
 from hashlib import sha256
 from itertools import permutations
 import json
@@ -36,6 +37,44 @@ def read(file):
         return list(csv.DictReader(f, delimiter="\t"))
 
 
+def check_party(slots, reference):
+    assert len(slots) == 8
+    moves = [m for m in slots[:4] if m]
+    assert slots[:4] == moves + [0] * (4 - len(moves))
+    assert slots[4:] == [reference[str(m)]["pp"] if m else 0 for m in slots[:4]]
+    return moves
+
+
+def check_learning(ed, log):
+    evidence = json.loads(gzip.decompress((HERE / f"aprendizado-{ed}.json.gz").read_bytes()))
+    assert evidence["rom"] == log["rom"] and evidence["semente"] == log["semente"]
+    reference = json.loads((TOOLS / "data/scarlet-violet-database.json").read_bytes())
+    catalog = json.loads((TOOLS / "catalog_metadata.json").read_bytes())["canonical_species"]
+    assert set(evidence["especies"]) == set(map(str, range(1, 494)))
+    total = 0
+    for dex, record in evidence["especies"].items():
+        assert catalog[dex] == record["id"]
+        levels = reference["species"][str(record["id"])]["learnset"]
+        assert set(record["criacao"]) == {"1", "5", "20", "50", "100"}
+        for at, slots in record["criacao"].items():
+            available = {m for level, m in levels if 0 < level <= int(at)}
+            known = check_party(slots, reference["moves"])
+            assert set(known) <= available and len(known) == min(4, len(available))
+        expected = sorted((l, m) for l, m in levels if l > 1)
+        found = sorted(
+            (int(l), m)
+            for l, slots in record["nivel"].items()
+            for m in check_party(slots, reference["moves"])
+        )
+        assert found == expected, dex
+        total += len(found)
+        evolution = check_party(record["evolucao"], reference["moves"])
+        assert sorted(evolution) == sorted(m for l, m in levels if l in (0, 100))
+    assert total == 5075
+    print(ed, "· 493 espécies, 2.465 criações e 5.075 ofertas por nível")
+    return evidence["especies"]
+
+
 def verify():
     audit = json.loads((HERE / "auditoria.json").read_bytes())
     base = json.loads((ROOT / "mods/hoenn/gen1-4-surf-v12/manifest.json").read_bytes())
@@ -56,6 +95,7 @@ def verify():
             assert sum(len(x.split(",")) for x in entries) == counts[suffix]
     table = {row["golpe"]: row for row in read("golpes.tsv")}
     assert len(table) == 685 and [k for k, r in table.items() if r["diferencas"] != "-"] == ["strength"]
+    learning = []
     with ZipFile(HERE / "saves.zip") as z:
         assert len(z.namelist()) == 6
         for ed in ("Normal", "Hard"):
@@ -92,6 +132,8 @@ def verify():
                 assert sha256(raw).hexdigest() == record["save"]
                 assert moves(raw) == after == record["apos_continue"]
             print(ed, "· 15 turnos e 3 baterias conferidos")
+            learning.append(check_learning(ed, log))
+    assert learning[0] == learning[1]
 
 
 if __name__ == "__main__":
