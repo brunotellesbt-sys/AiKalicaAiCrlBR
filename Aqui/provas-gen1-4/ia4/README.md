@@ -10,6 +10,8 @@ O cartão do treinador abriu pelo menu depois de um reinício com o save de 24 i
 
 Em um teste independente, os 32 treinadores de cada edição deixaram o jogador parado ao lado da linha de visão por 150 quadros. Ao pisar na sexta casa em frente ao treinador, o jogador foi desafiado e venceu a batalha correspondente. A sétima casa é uma parede nas 32 abordagens. [Alcance na Normal](ginasios/alcance-Normal.json) · [Alcance na Hard](ginasios/alcance-Hard.json)
 
+Nos 16 ginásios originais, a inspeção da entrada e da arena identificou a névoa sobre a plataforma de Flannery como prioridade de contraste. Em Petalburg e Mauville, o registro distingue a localização dos líderes em cada estado de campanha. [Revisão por ginásio e painéis das duas edições](ginasios/originais/README.md)
+
 ## Passagens dos 166 mapas
 
 | Prova atribuída a cada ID | IDs por edição | O que aconteceu no emulador |
@@ -51,5 +53,7 @@ python "$base/ginasios/planta.py" /caminho/para/Pokemon-Journey-Gen1-4-Normal.gb
 ## Câmaras da candidata
 
 A passagem lateral de Fiery Path leva à câmara de Heatran. Jirachi fica na Victory Road de Hoenn. Nas duas edições, os testes cobriram o bloqueio com sete insígnias de Hoenn, a captura com oito, a volta, a AREA e a retomada de saves da versão anterior. Os testes usaram a candidata composta sobre a campanha do #161 com os lotes incorporados até o #175. [Patches, capturas e resultados](../../../mods/hoenn/gen1-4-fiery-victory/README.md)
+
+Há três saves antigos por edição para conferir a captura e a saída após atualizar a ROM. [Baterias de Cresselia, Darkrai e Shaymin](camaras/antes-de-lavender/README.md)
 
 A mudança de Darkrai e Cresselia para a costa de Lavender depende do desembarque da IA 3. A transferência de Shaymin para a entrada atual da Moon-Dream Cave acompanha essa mudança. [Esboço compartilhado](../../ESBOCO-CAPTURAS-GEN1-4.md)

@@ -2,6 +2,7 @@
 
 import argparse
 import ctypes
+import csv
 import hashlib
 import importlib.util
 import json
@@ -37,10 +38,11 @@ FLAGS = {385: 0x1B2B, 485: 0x1AEA}
 FIELD = 0x081A7A31
 BATTLE = 0x080853FD
 ACTION = "e870a386462bc516d2c970b3b36925c8e8e672fa88c8c828423b77e779e3b556"
-BALLS = "cf2a83613fb18ed73fd8715a795e31332dd19036c2fb16945e98e835cf41e5d9"
+BAG = 0x08169C4D
+BAG_POCKET = 0x02006BA4 + 5
 
 
-class PairMaps(Cartridge):
+class ChamberMaps(Cartridge):
     def __init__(self, data, chambers):
         self.rom = data
         self.symbols = {
@@ -49,17 +51,18 @@ class PairMaps(Cartridge):
             "JourneySanctuary_LockedText": 0x083E995F,
         }
         self.map_ids = {}
+        with (ROOT / "Aqui/ia5-camaras-e-treino/camaras.tsv").open() as table:
+            by_dex = {int(r["dex"]): r for r in csv.DictReader(table, delimiter="\t")}
         for row in chambers:
-            _, number, parent, *_ = patch.ROOMS[
-                "Jirachi" if row["national_dex"] == 385 else "Heatran"
-            ]
-            for name, group, n in (
-                (row["room"], 98, number),
-                (row["parent"], 24, parent),
+            record = by_dex[row["national_dex"]]
+            for name, indices in (
+                (row["room"], record["id_sala"]),
+                (row["parent"], record["id_entrada"]),
             ):
-                addr = patch.BASE + patch.header(data, group, n)
+                group, number = map(int, indices.split("."))
+                addr = patch.BASE + patch.header(data, group, number)
                 self.symbols[name] = addr
-                self.map_ids[addr] = (group, n)
+                self.map_ids[addr] = (group, number)
 
 
 def fingerprint(run, box):
@@ -77,9 +80,8 @@ def stock_ball(run):
         c.write16(addr + 2, key ^ (1 if slot == 0 else 0))
 
 
-def catch(run, row, out):
+def catch(run, row, out, flag):
     dex = row["national_dex"]
-    flag = FLAGS[dex]
     assert not run.flag(flag) and 1 in run.visible()
     stock_ball(run)
     run.press(64, hold=2, wait=30)
@@ -98,10 +100,11 @@ def catch(run, row, out):
     screen(run.c).save(out / (str(dex) + "-encontro.png"))
     run.press(16, wait=15)
     run.press(1, wait=200)
-    for _ in range(7):
-        if fingerprint(run, (31, 8, 96, 24)) == BALLS:
+    assert run.c.read32(0x030067D8) == BAG
+    for _ in range(6):
+        if run.c.read8(BAG_POCKET) == 1:
             break
-        run.press(16, wait=65)
+        run.press(16, wait=150)
     else:
         raise AssertionError("Ball pocket")
     for _ in range(3):
@@ -151,12 +154,16 @@ def go_out(run, cart, row):
     path = path_to(floor, run.position(), door, occupied(cart, row["room"]) - {door})
     for button in path[:-1]:
         run.walk(button, 1)
-    for _ in range(4):
-        run.press(BUTTONS[path[-1]], hold=11, wait=170)
-        if run.location() != rid:
+    # An arrow can face away from the last step. Stop on its tile before
+    # pressing the exit direction, especially when approaching from the side.
+    before = run.position()
+    for _ in range(8):
+        run.c.frames(3, BUTTONS[path[-1]])
+        if run.position() != before:
             break
+    run.c.frames(170, 0)
     if run.location() == rid:
-        assert run.position() == door
+        assert run.position() == door, (rid, before, run.position(), door)
         layout = cart.word(cart.symbols[row["room"]])
         tile = floor[2][door[1] * floor[0] + door[0]] & 1023
         tileset = cart.word(layout + (16 if tile < 512 else 20))
@@ -241,8 +248,8 @@ def main():
     assert hashlib.sha256(parent).hexdigest() in patch.PARENTS[a.edition]
     assert data == patch.build(parent)
     chamber_rows = [r for r in rows() if r["national_dex"] in FLAGS]
-    cart = PairMaps(data, chamber_rows)
-    old_cart = PairMaps(parent, chamber_rows)
+    cart = ChamberMaps(data, chamber_rows)
+    old_cart = ChamberMaps(parent, chamber_rows)
     for row in chamber_rows:
         assert cart.terrain(row["parent"]) == old_cart.terrain(row["parent"])
         assert terrain_signature(cart, row["room"]) == terrain_signature(
@@ -292,7 +299,7 @@ def main():
                     else:
                         enter_and_approach(run, cart, new, walked["partida"])
                     images = tmp if legacy else a.output
-                    catch(run, new, images)
+                    catch(run, new, images, flag)
                     save = tmp / ("previous.sav" if legacy else "captured.sav")
                     battery_hash = run.save_continue(save)
                     assert run.flag(flag) and 1 not in run.visible()
