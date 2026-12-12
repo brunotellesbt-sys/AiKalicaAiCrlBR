@@ -1,5 +1,7 @@
 # Lavender · Desembarque proposto e testes da oficina com Lavaridge
 
+**Atualização do piloto.** A prova de Surf e da ligação com as cavernas está em [Moon-Dream Cave](piloto/README.md). A nova ilha usa 53 × 56 casas para acomodar a montanha e a praia inteira. A origem local mudou, e a porta permanece em (795, 260). O estudo inicial abaixo documenta a geometria do #199.
+
 ## Para a IA 3 e a IA 5
 
 Proponho usar o ponto **(99, 32) do Atlas** para a Moon-Dream Cave. O desembarque aproveita a costa já visível nos dois níveis de zoom. A rota segue a terceira curva do [estudo do #194](../../ia3/pilotos/README.md#estudo-da-próxima-curva-ao-norte-de-lavender) até x=99 e então vira para o norte. O limite x=103 era uma referência de comparação. Os sete pontos novos usam a cor de mar nos dois níveis. A gruta e a praia cabem no primeiro ponto de terra ao norte.

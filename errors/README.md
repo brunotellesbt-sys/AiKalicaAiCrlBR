@@ -4,6 +4,8 @@ Na primeira visita a Four Island pela divisa oeste, o passo para a esquerda na d
 
 Nas Gen 1–4, 27 amostras de recife trocavam de desenho na divisa e dois recortes de casco só apareciam ao chegar a Cinnabar ou Five Island. A balsa regular também confundia o título da região de partida com o de Hoenn. A reprodução inclui os estados de bilhete e de Scott e as capturas antes e depois do reparo. [Câmeras, barcos e embarque para a Frontier](../Aqui/provas-gen1-4/ia3/fechamento/README.md)
 
+Na praia de teste da Moon-Dream Cave, a porta funcionava mesmo com as duas quinas superiores da montanha em contato com o mar. O teste novo confere a areia nas diagonais, percorre a ilha a pé e retoma a partida nos dois cantos. Também compara as duas câmeras na divisa marítima em oito fases da água. [Defeito original, correção e provas privadas](../docs/design/ia4-moon-dream-gen1-4.md)
+
 Em saves gravados após a perda do Eon Ticket no #188, a autorização já concedida impedia pedir o item de novo. A candidata posterior ao #190 verifica também a apresentação no porto, o progresso na ilha e a posse na bolsa ou no PC. A prova abre o save com falha e testa a reposição em 17 balcões nas duas edições. [Reprodução e controles](../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md)
 
 Nas duas Gen 1–4, o retorno a Norman com 18 insígnias repetia a captura de Ralts. Após o Centro Espacial, Steven falava sem aparecer na casa. A candidata separa o progresso de Petalburg das outras vitórias e restaura o controle de presença de Steven pela missão. [Reprodução das duas falhas, correções e controles](../mods/hoenn/gen1-4-norman/README.md)
