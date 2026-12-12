@@ -1,0 +1,1172 @@
+{
+  "edition": "Hard",
+  "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+  "pilot_sha256": "e1c875f548f07733ca82282d280c5ae329b5f197c17ac51482f37717b3c36b21",
+  "totals": {
+    "islands": 18,
+    "unchanged_pixels": 6099712,
+    "steps": 682,
+    "rejected": 72,
+    "freed": 395,
+    "cells_per_load": 24916
+  },
+  "faces_rgb": {
+    "65": "95ca21a0a4305d99cd21d5074c2a8bd2d400f31c9c053311af64c74b0ec83a8f",
+    "81": "4474b1aaaa35579526afa7a8aaa6caeb9e257f3b169dbbe530363139fc862561",
+    "46": "f1532c8aefb9dbc48cfd691eecdc6063c2bb8fd94846535e6a96a0f4f507d365"
+  },
+  "cases": [
+    {
+      "route": {
+        "door": [
+          16,
+          17,
+          3,
+          0,
+          8,
+          85
+        ],
+        "inside": [
+          85,
+          8
+        ],
+        "entry": [
+          7,
+          16
+        ],
+        "steps": 40,
+        "surf": [
+          16,
+          24
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 0,
+        "map": [
+          93,
+          33
+        ],
+        "connected_sand": 226
+      },
+      "save": {
+        "map": [
+          93,
+          33
+        ],
+        "old_sha256": "335ba12120b02bb04515820aeb42cdc699f9151fde733b5e94f6a40797a2f3d4",
+        "old_position": [
+          20,
+          10
+        ],
+        "after_sha256": "78a547b852e757230211c768852e35117f665cddfb81ecf9c419069af986ae1b",
+        "new_position": [
+          16,
+          9
+        ],
+        "checked_tiles_per_boot": 1089,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          93,
+          33
+        ],
+        "surf": [
+          16,
+          8
+        ],
+        "old_sha256": "31888bce243c5dd6a1adda5fee2e29ea4e5f072f5e1a51c1ecf0d16068fe9efd",
+        "checked_tiles": 1089
+      },
+      "panorama_rgb": "78192aa2a6df7f5c427871944e44e5f7e3e1b5a24a3baadac06907db21dcbe0e",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          16,
+          17,
+          3,
+          2,
+          100,
+          24
+        ],
+        "inside": [
+          24,
+          100
+        ],
+        "entry": [
+          11,
+          17
+        ],
+        "steps": 44,
+        "surf": [
+          16,
+          28
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 1,
+        "map": [
+          94,
+          88
+        ],
+        "connected_sand": 240
+      },
+      "save": {
+        "map": [
+          94,
+          88
+        ],
+        "old_sha256": "578a070b0cced75bb6639fdb7dcc766e90b895d78e02af8ea05c082995dea0ae",
+        "old_position": [
+          22,
+          14
+        ],
+        "after_sha256": "55f1804962869b15dfe76ea0197b6e533cf2f80c899c42273214b0e4ce650cb0",
+        "new_position": [
+          21,
+          16
+        ],
+        "checked_tiles_per_boot": 1089,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          94,
+          88
+        ],
+        "surf": [
+          16,
+          4
+        ],
+        "old_sha256": "a1070dc636655cd7a886b82d84f92ef5109de8e9c59572d68e5ca70ef16475d3",
+        "checked_tiles": 1089
+      },
+      "panorama_rgb": "a00c1c916368c47be77905ce0e9b8172c73a04312b3eefa397a9c5f0b300f5f6",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          16,
+          17,
+          3,
+          0,
+          3,
+          85
+        ],
+        "inside": [
+          85,
+          3
+        ],
+        "entry": [
+          10,
+          29
+        ],
+        "steps": 44,
+        "surf": [
+          16,
+          30
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 2,
+        "map": [
+          90,
+          39
+        ],
+        "connected_sand": 270
+      },
+      "save": {
+        "map": [
+          90,
+          39
+        ],
+        "old_sha256": "1fe0827c3391773ccf3da9da94cfccb96756cb3d3a2cd87f00b3ae728c8d5221",
+        "old_position": [
+          22,
+          14
+        ],
+        "after_sha256": "ddf4f496cd07a9fd3252c9f2ed276400de35f8bfd3f4c4090e43d185492915f1",
+        "new_position": [
+          21,
+          16
+        ],
+        "checked_tiles_per_boot": 1089,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          90,
+          39
+        ],
+        "surf": [
+          16,
+          4
+        ],
+        "old_sha256": "e539788f6e8f3983ee28d193d043b52e8c569888d971264007a711e41560436e",
+        "checked_tiles": 1089
+      },
+      "panorama_rgb": "eba2778ba023dbd2c8fba7babe165c86e3c4fa85b0a15e8b3d2e3a26d03a51ac",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          16,
+          17,
+          3,
+          0,
+          10,
+          85
+        ],
+        "inside": [
+          85,
+          10
+        ],
+        "entry": [
+          5,
+          4
+        ],
+        "steps": 44,
+        "surf": [
+          16,
+          26
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 3,
+        "map": [
+          95,
+          2
+        ],
+        "connected_sand": 210
+      },
+      "save": {
+        "map": [
+          95,
+          2
+        ],
+        "old_sha256": "efd24b77acbd90b5bcb866b93b30558ed1e54f771bbfb89ed4d527a1d4876876",
+        "old_position": [
+          22,
+          14
+        ],
+        "after_sha256": "13f5e288a0741ca51247f3faf9f0a4a70b637425b5914f8f7472ae4ae3c10a45",
+        "new_position": [
+          21,
+          16
+        ],
+        "checked_tiles_per_boot": 1089,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          95,
+          2
+        ],
+        "surf": [
+          16,
+          4
+        ],
+        "old_sha256": "3db356f37ed31e811c105eee5184ef2fe2cb4a6116c06f62fee3d7efd36c5e6d",
+        "checked_tiles": 1089
+      },
+      "panorama_rgb": "fcf372829aaf8717c370543db2d7bc91c7b408394212ce398aaceb59128229ec",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          16,
+          17,
+          3,
+          0,
+          1,
+          85
+        ],
+        "inside": [
+          85,
+          1
+        ],
+        "entry": [
+          7,
+          4
+        ],
+        "steps": 40,
+        "surf": [
+          16,
+          24
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 4,
+        "map": [
+          90,
+          42
+        ],
+        "connected_sand": 256
+      },
+      "save": {
+        "map": [
+          90,
+          42
+        ],
+        "old_sha256": "867ecdf6bffae90fac15460ee3051003786c6d534d3ac147a12094d878e27254",
+        "old_position": [
+          20,
+          10
+        ],
+        "after_sha256": "d4188e79b4aa313e31522b75b8fa0164cbc7de86a53b7f96ea5b6a7ee41b42ae",
+        "new_position": [
+          16,
+          9
+        ],
+        "checked_tiles_per_boot": 1089,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          90,
+          42
+        ],
+        "surf": [
+          16,
+          8
+        ],
+        "old_sha256": "9652307d969a8efe2eb475601a819e71a7cf9681629806a6d30bb1f0e0beb3f2",
+        "checked_tiles": 1089
+      },
+      "panorama_rgb": "b9500c3c615b5cc9eb1af09459eced9a5cca7e517dfb69f50c2bceefeab76c9e",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          16,
+          17,
+          3,
+          0,
+          5,
+          85
+        ],
+        "inside": [
+          85,
+          5
+        ],
+        "entry": [
+          14,
+          33
+        ],
+        "steps": 40,
+        "surf": [
+          16,
+          24
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 5,
+        "map": [
+          91,
+          86
+        ],
+        "connected_sand": 286
+      },
+      "save": {
+        "map": [
+          91,
+          86
+        ],
+        "old_sha256": "d6098c50eb578d66b7b9bac13cd1886f68e09b74fd8c2b9a0ef88aa7d2b97ef3",
+        "old_position": [
+          20,
+          10
+        ],
+        "after_sha256": "deb858789876ab77e7d78a0f558b66e0032e97152f21c7641f7293a51aa0ce51",
+        "new_position": [
+          16,
+          9
+        ],
+        "checked_tiles_per_boot": 1089,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          91,
+          86
+        ],
+        "surf": [
+          16,
+          8
+        ],
+        "old_sha256": "f066bfa685df4f63bd648eeb09592967569d4fea77ca924441c4974d7600f6c2",
+        "checked_tiles": 1089
+      },
+      "panorama_rgb": "a55d8dc516e599b2ae1cc95ca2d988a670f57cf180fc92522244911fd089eb3b",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          16,
+          17,
+          3,
+          0,
+          14,
+          85
+        ],
+        "inside": [
+          85,
+          14
+        ],
+        "entry": [
+          18,
+          22
+        ],
+        "steps": 44,
+        "surf": [
+          16,
+          26
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 6,
+        "map": [
+          95,
+          26
+        ],
+        "connected_sand": 210
+      },
+      "save": {
+        "map": [
+          95,
+          26
+        ],
+        "old_sha256": "ec48a3331df54fbe9c4311ef81e94242b9a81f8acc3637ff176c87492f55f363",
+        "old_position": [
+          22,
+          14
+        ],
+        "after_sha256": "bb4bb0c297e8c35a889240f479efc4c10d521f4212bcc5de474ff8b25667d44d",
+        "new_position": [
+          21,
+          16
+        ],
+        "checked_tiles_per_boot": 1089,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          95,
+          26
+        ],
+        "surf": [
+          16,
+          4
+        ],
+        "old_sha256": "8e20b3f9c8675e6cc3ae8b118da797fda37bd791ed813dd6dcc93382ce66effb",
+        "checked_tiles": 1089
+      },
+      "panorama_rgb": "d98d9f431f7a729aee687dd646c87376859884dc69aeeaf366dffeac29467737",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          16,
+          17,
+          3,
+          0,
+          12,
+          85
+        ],
+        "inside": [
+          85,
+          12
+        ],
+        "entry": [
+          20,
+          4
+        ],
+        "steps": 40,
+        "surf": [
+          16,
+          24
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 7,
+        "map": [
+          95,
+          27
+        ],
+        "connected_sand": 256
+      },
+      "save": {
+        "map": [
+          95,
+          27
+        ],
+        "old_sha256": "66ea7cce1b6050f3501ca5365c16aa132b4bd5ab4babdde6936a4bae2e4cc3db",
+        "old_position": [
+          20,
+          10
+        ],
+        "after_sha256": "0449060b30fc35e44ecc2cbb10e322288ccdb5875c5481a122abe4461765f26f",
+        "new_position": [
+          16,
+          9
+        ],
+        "checked_tiles_per_boot": 1089,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          95,
+          27
+        ],
+        "surf": [
+          16,
+          8
+        ],
+        "old_sha256": "b7f4b863e9ed9cdb3165b3831a7ba32e19e0b7eed671d5a1956d0f76aebf81c7",
+        "checked_tiles": 1089
+      },
+      "panorama_rgb": "73c66cb7ebc31ad755b6ef42a96bd1ca76abaca94504b9972218c03fb6980545",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          20,
+          17,
+          3,
+          0,
+          0,
+          83
+        ],
+        "inside": [
+          83,
+          0
+        ],
+        "entry": [
+          14,
+          19
+        ],
+        "steps": 34,
+        "surf": [
+          21,
+          25
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 8,
+        "map": [
+          90,
+          95
+        ],
+        "connected_sand": 228
+      },
+      "save": {
+        "map": [
+          90,
+          95
+        ],
+        "old_sha256": "e4c4b771fed61bc182772c6279b5b28ff11235b76878673e08b6f2e17802d1d1",
+        "old_position": [
+          24,
+          10
+        ],
+        "after_sha256": "15852367f1ebc0a6ac3a5575dae4603097505190cbe417b8abc96db3afc4d30d",
+        "new_position": [
+          20,
+          9
+        ],
+        "checked_tiles_per_boot": 1404,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          90,
+          95
+        ],
+        "surf": [
+          20,
+          8
+        ],
+        "old_sha256": "64e1fe03c3023b30396249047adc85b149a40710851617a3d65e2936fd67940e",
+        "checked_tiles": 1404
+      },
+      "panorama_rgb": "61d5e1a91a239ae2d2651e41ba7283b4bddeec641cf2fc783a53d92adaa6d53c",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          21,
+          17,
+          3,
+          0,
+          1,
+          83
+        ],
+        "inside": [
+          83,
+          1
+        ],
+        "entry": [
+          14,
+          19
+        ],
+        "steps": 34,
+        "surf": [
+          21,
+          27
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 9,
+        "map": [
+          90,
+          69
+        ],
+        "connected_sand": 242
+      },
+      "save": {
+        "map": [
+          90,
+          69
+        ],
+        "old_sha256": "4d9cfec40a8870def7cb63b08dcccde0051191770b1f27dc5589cf17f3b6f39d",
+        "old_position": [
+          25,
+          10
+        ],
+        "after_sha256": "dc51498605ea442f9b055b132f1069be2eac21ca31adb639da7bcd8b0c4f1a1b",
+        "new_position": [
+          21,
+          9
+        ],
+        "checked_tiles_per_boot": 1440,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          90,
+          69
+        ],
+        "surf": [
+          21,
+          8
+        ],
+        "old_sha256": "a102cfaeaeb7eb6e3508167189ac792a672434572f63340c346dcf5a430601ed",
+        "checked_tiles": 1440
+      },
+      "panorama_rgb": "f97bd333411ba7117278be383e3ce0e66067dbc99562bebacd7bcbe5802a20cb",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          18,
+          17,
+          3,
+          0,
+          2,
+          83
+        ],
+        "inside": [
+          83,
+          2
+        ],
+        "entry": [
+          14,
+          19
+        ],
+        "steps": 34,
+        "surf": [
+          18,
+          24
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 10,
+        "map": [
+          90,
+          74
+        ],
+        "connected_sand": 200
+      },
+      "save": {
+        "map": [
+          90,
+          74
+        ],
+        "old_sha256": "a272d73e12c62131ff58b33f86e688486264abc5077d1ff98de39190714977c8",
+        "old_position": [
+          22,
+          10
+        ],
+        "after_sha256": "df28769ca94f25e49ebdf6ae60c7b8e0c8f1b0e70998e02384d791aecdb70f8d",
+        "new_position": [
+          18,
+          9
+        ],
+        "checked_tiles_per_boot": 1258,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          90,
+          74
+        ],
+        "surf": [
+          18,
+          8
+        ],
+        "old_sha256": "970ad85b5a96a762ff212e3c0c88f4401c8161a2b31a4d5b941784fab57c4935",
+        "checked_tiles": 1258
+      },
+      "panorama_rgb": "10c79474268d1e6cda0bd54f9f6069172fddf1f262095e2ef9d7c257a622a0be",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          20,
+          19,
+          3,
+          0,
+          3,
+          83
+        ],
+        "inside": [
+          83,
+          3
+        ],
+        "entry": [
+          14,
+          19
+        ],
+        "steps": 34,
+        "surf": [
+          20,
+          26
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 11,
+        "map": [
+          90,
+          68
+        ],
+        "connected_sand": 257
+      },
+      "save": {
+        "map": [
+          90,
+          68
+        ],
+        "old_sha256": "01d2f4cb885acc2dd033da06c50101e3918e08d5e1048444c3dc3678b95ebd25",
+        "old_position": [
+          24,
+          12
+        ],
+        "after_sha256": "45b0facb7dfc2caf07107dda9056708005bfd82d2442939e7d1f1493e4ebfc6f",
+        "new_position": [
+          20,
+          11
+        ],
+        "checked_tiles_per_boot": 3234,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          90,
+          68
+        ],
+        "surf": [
+          23,
+          11
+        ],
+        "old_sha256": "a5413dac5968e72c64a20ff027075c63d8ad0fc61a30c0c0d7650df07958137c",
+        "checked_tiles": 3234
+      },
+      "panorama_rgb": "140dae77dff0feb757a49a9ed27fa70adf986bffc4c5e611bbd936f3fad64f0b",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          19,
+          17,
+          3,
+          0,
+          4,
+          83
+        ],
+        "inside": [
+          83,
+          4
+        ],
+        "entry": [
+          14,
+          19
+        ],
+        "steps": 34,
+        "surf": [
+          19,
+          31
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 12,
+        "map": [
+          92,
+          35
+        ],
+        "connected_sand": 237
+      },
+      "save": {
+        "map": [
+          92,
+          35
+        ],
+        "old_sha256": "53aa57165656053b8be87050206ca1b5f786044a067c5dfcecbef79d7c972519",
+        "old_position": [
+          23,
+          10
+        ],
+        "after_sha256": "629c3ce9b82c489e2b509c7efc3758dfa617219add3fc101ab737bad23cb27cf",
+        "new_position": [
+          19,
+          9
+        ],
+        "checked_tiles_per_boot": 1560,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          92,
+          35
+        ],
+        "surf": [
+          19,
+          8
+        ],
+        "old_sha256": "c022b010f3edfe28e7f65d40cf7e5b546512e2a33062abf6e11613670f40750b",
+        "checked_tiles": 1560
+      },
+      "panorama_rgb": "d18339f11a513ac28c243322b6801a1b9c06e192cfcc7bb1f7f794fd3fbd6280",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          20,
+          17,
+          3,
+          0,
+          5,
+          83
+        ],
+        "inside": [
+          83,
+          5
+        ],
+        "entry": [
+          14,
+          19
+        ],
+        "steps": 34,
+        "surf": [
+          20,
+          27
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 13,
+        "map": [
+          92,
+          36
+        ],
+        "connected_sand": 222
+      },
+      "save": {
+        "map": [
+          92,
+          36
+        ],
+        "old_sha256": "f063a5342d2e217b22a28f73632da52fbee5cc3dd5b56455533513d3a068b1bf",
+        "old_position": [
+          24,
+          10
+        ],
+        "after_sha256": "8f0be7c2dd837d34323f4e4d543409effd99e69f921afe81273b96b0e3b46e56",
+        "new_position": [
+          20,
+          9
+        ],
+        "checked_tiles_per_boot": 1440,
+        "unpatched_cache": 1177
+      },
+      "surf_save": {
+        "map": [
+          92,
+          36
+        ],
+        "surf": [
+          20,
+          8
+        ],
+        "old_sha256": "26a44e252f32511441eba472316ca32dfa8c89f0ff72db01bc2fe392298ccc63",
+        "checked_tiles": 1440
+      },
+      "panorama_rgb": "6923e8ffac618c6a56d0818c04813f4e238d101b8c18c9069ecebf37e7196251",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          16,
+          17,
+          3,
+          0,
+          6,
+          85
+        ],
+        "inside": [
+          85,
+          6
+        ],
+        "entry": [
+          11,
+          17
+        ],
+        "steps": 40,
+        "surf": [
+          16,
+          24
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 14,
+        "map": [
+          92,
+          76
+        ],
+        "connected_sand": 286
+      },
+      "save": {
+        "map": [
+          92,
+          76
+        ],
+        "old_sha256": "409446564b87783b5e328298fc0f6420f1ca4aab88299f8e7a0b2668e1cd87ac",
+        "old_position": [
+          20,
+          10
+        ],
+        "after_sha256": "5e35fd9620a91df4bed6a76e489e62359681a54bc6bf9977f73c43c547643655",
+        "new_position": [
+          16,
+          9
+        ],
+        "checked_tiles_per_boot": 1089,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          92,
+          76
+        ],
+        "surf": [
+          16,
+          8
+        ],
+        "old_sha256": "85e259fc7db161f03c63a7014825462218b0e1686fb52e4588fab5200b8a12b7",
+        "checked_tiles": 1089
+      },
+      "panorama_rgb": "74deed96bae21640ba7a09570a5c206f08aa6027735d4b2e50aa6a9429cf2cbb",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          19,
+          17,
+          3,
+          0,
+          6,
+          83
+        ],
+        "inside": [
+          83,
+          6
+        ],
+        "entry": [
+          14,
+          19
+        ],
+        "steps": 34,
+        "surf": [
+          19,
+          26
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 15,
+        "map": [
+          93,
+          90
+        ],
+        "connected_sand": 247
+      },
+      "save": {
+        "map": [
+          93,
+          90
+        ],
+        "old_sha256": "c2937c17a11d043bac7f316a235c9cbbfc6ce539946ca3e581fbc11cbea0b9c0",
+        "old_position": [
+          23,
+          10
+        ],
+        "after_sha256": "48e43307c012055a5cf6ac690ad0f01069c023353ffdb1e129173b0414ed2850",
+        "new_position": [
+          19,
+          9
+        ],
+        "checked_tiles_per_boot": 1476,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          93,
+          90
+        ],
+        "surf": [
+          19,
+          8
+        ],
+        "old_sha256": "bd032b16b573be486d591eba267c0a0e96be8d72ac662fa620b03dc77c1b00a8",
+        "checked_tiles": 1476
+      },
+      "panorama_rgb": "b7125a19beb6ca1f5e0b20d79c24b73a370c440ee574c2fc52e690d542535588",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          26,
+          17,
+          3,
+          0,
+          7,
+          83
+        ],
+        "inside": [
+          83,
+          7
+        ],
+        "entry": [
+          14,
+          19
+        ],
+        "steps": 34,
+        "surf": [
+          26,
+          26
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 16,
+        "map": [
+          93,
+          87
+        ],
+        "connected_sand": 332
+      },
+      "save": {
+        "map": [
+          93,
+          87
+        ],
+        "old_sha256": "c70a08bfc63f02721601f3be39e95958d3a4c670f6c13d162afd46b828d0c7eb",
+        "old_position": [
+          30,
+          10
+        ],
+        "after_sha256": "46a01970c5551e995e5e959ce4960e3cae98f00229c89dd7573cf19a5d1e63ac",
+        "new_position": [
+          26,
+          9
+        ],
+        "checked_tiles_per_boot": 1786,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          93,
+          87
+        ],
+        "surf": [
+          26,
+          8
+        ],
+        "old_sha256": "201a113eec695acca46018f0f3b23a95f40497dcce544a7f7cec95c4fcdd8b9b",
+        "checked_tiles": 1786
+      },
+      "panorama_rgb": "8925502d92593cf996ee26bfcae985db9f3b60b1aef47909ce3f62127beecdce",
+      "rejected": 4
+    },
+    {
+      "route": {
+        "door": [
+          20,
+          17,
+          3,
+          0,
+          8,
+          83
+        ],
+        "inside": [
+          83,
+          8
+        ],
+        "entry": [
+          14,
+          19
+        ],
+        "steps": 34,
+        "surf": [
+          20,
+          28
+        ],
+        "rom_sha256": "73432616019066ac898365323a40ed2cbc890ab3249c036df6eb832316061fb7",
+        "island": 17,
+        "map": [
+          92,
+          60
+        ],
+        "connected_sand": 244
+      },
+      "save": {
+        "map": [
+          92,
+          60
+        ],
+        "old_sha256": "4c14e2998a39f7d50e7f8454135ced81d66f90cbbe7b4e14d3cd8d9afbad3f38",
+        "old_position": [
+          24,
+          10
+        ],
+        "after_sha256": "fabc022d74a524bc77405677beb1c14ab4b468129e5948312b15d28f9166bd01",
+        "new_position": [
+          20,
+          9
+        ],
+        "checked_tiles_per_boot": 1517,
+        "unpatched_cache": null
+      },
+      "surf_save": {
+        "map": [
+          92,
+          60
+        ],
+        "surf": [
+          20,
+          8
+        ],
+        "old_sha256": "10177aa8e7584442f2500d9da32a73801069c5eee4d2df75bce4c679fc445bf4",
+        "checked_tiles": 1517
+      },
+      "panorama_rgb": "a75a23e089793f494d982e109601e52d10e04fc30718b42fcab90255d0c6aaac",
+      "rejected": 4
+    }
+  ]
+}

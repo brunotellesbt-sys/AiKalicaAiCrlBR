@@ -290,6 +290,11 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     parent = args.rom.read_bytes()
     data = candidate(parent, ed)
+    exercise(args, out, parent, data)
+
+
+def exercise(args, out, parent, data):
+    ed = args.edition
     records, cart, sizes = maps(data, parent)
     core = ctypes.CDLL(str(args.bridge.resolve()))
     core.image.restype = ctypes.c_void_p

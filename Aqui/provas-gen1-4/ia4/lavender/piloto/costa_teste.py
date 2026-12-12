@@ -192,16 +192,17 @@ def island(rom):
             block = corners[0] if corners else 0x3115
         sand[x, y] = block
 
-    # All 81 parts of the existing Route 20 mountain in the island map.
+    # Cave01 has the same 81 blocks as the original Cave13. Use it even
+    # after the latter has been reduced to make room for the beach.
     # The sea bank needs sand-backed right edges rather than the opaque faces.
-    source = ptr(rom, header(rom, 92, 36))
-    assert struct.unpack_from("<II", rom, source) == (40, 36)
+    source = ptr(rom, header(rom, 94, 88))
+    assert struct.unpack_from("<II", rom, source) == (33, 33)
     tiles = ptr(rom, source + 12)
     rock = {}
     for dy, half in enumerate([2, 3, 4, 5, 5, 5, 5, 4, 3], -8):
         for dx in range(-half, half + 1):
             tile = struct.unpack_from(
-                "<H", rom, tiles + 2 * ((17 + dy) * 40 + 20 + dx)
+                "<H", rom, tiles + 2 * ((17 + dy) * 33 + 16 + dx)
             )[0]
             if dx == half:
                 tile = {0x475: 0x4A2, 0x47D: 0x4AA}.get(tile, tile)
