@@ -291,13 +291,18 @@ def main():
     for name in ("rom", "library", "output"):
         p.add_argument(name, type=Path)
     p.add_argument("--egg-save", type=Path, help="Export the battery collected from the Day Care")
+    p.add_argument("--campanha-v11", action="store_true")
     args = p.parse_args()
     rom_hash = hashlib.sha256(args.rom.read_bytes()).hexdigest()
     reference = json.loads(Path(__file__).with_name("validation.json").read_text())["editions"][
         args.edition
     ]
     candidates = (reference, *reference["alternate_inputs"].values())
-    if not any(c["candidate_sha256"] == rom_hash for c in candidates):
+    if args.campanha_v11:
+        manifest = ROOT / "mods/hoenn/gen1-4-campaign-v11/validation.json"
+        if rom_hash != json.loads(manifest.read_bytes())[args.edition]["rom_sha256"]:
+            raise ValueError("A ROM diverge da campanha v11")
+    elif not any(c["candidate_sha256"] == rom_hash for c in candidates):
         raise ValueError("Use uma candidata de IVs autenticada da edição selecionada")
     core = ctypes.CDLL(str(args.library.resolve()))
     core.image.restype = ctypes.c_void_p

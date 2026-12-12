@@ -83,10 +83,17 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
         if (downloadHash !== row.sha256 || data.length !== row.bytes) throw new Error('Download bytes differ from manifest');
         await file.delete();
       }
-      if (manifest.atlas) {
+      const chart = row.atlas || manifest.atlas;
+      if (chart) {
         const link = page.locator('#current-atlas');
-        if (!await link.isVisible() || await link.getAttribute('href') !== manifest.atlas.file + '?sha256=' + manifest.atlas.sha256) {
+        if (!await link.isVisible() || await link.getAttribute('href') !== chart.file + '?sha256=' + chart.sha256) {
           throw new Error('Current atlas not linked from the player');
+        }
+        if (row.atlas) {
+          const response = await page.request.get(new URL(await link.getAttribute('href'), url).href);
+          if (!response.ok() || crypto.createHash('sha256').update(await response.body()).digest('hex') !== chart.sha256) {
+            throw new Error('Wrong edition map for ' + row.file);
+          }
         }
       }
       // Hash the real server response and pass those same bytes to the player.
@@ -109,7 +116,7 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
       if(!await page.locator('#game canvas').count())throw new Error('Missing native renderer');
       if(!await page.locator('#edition').isDisabled())throw new Error('Edition changed during running game');
       await page.screenshot({path:path.join(OUT,row.file+'.png'),fullPage:true});
-      checks.push({file:row.file,rom_sha256:observedHash,download_sha256:downloadHash,downloaded_bytes:bytes.length,actual_game_name:actual.name,native_frames:actual.frames,
+      checks.push({file:row.file,rom_sha256:observedHash,download_sha256:downloadHash,atlas:row.atlas,downloaded_bytes:bytes.length,actual_game_name:actual.name,native_frames:actual.frames,
         exported_native_state_bytes:actual.state,distinct_save_identity:true});
       console.log('Bundled mGBA boot passed:',row.file);
       await page.close();

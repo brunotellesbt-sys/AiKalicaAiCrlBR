@@ -15,12 +15,19 @@ from auditar_rom import index
 from repetir import exercise, Field, FIELD
 
 
-def check(library, parent_path, cartridge, edition):
+def check(library, parent_path, cartridge, edition, v11=False):
     parent, raw = parent_path.read_bytes(), cartridge.read_bytes()
-    pack = ROOT / 'mods/hoenn/gen1-4-lavender-campaign/validation.json'
+    name = 'gen1-4-campaign-v11' if v11 else 'gen1-4-lavender-campaign'
+    pack = ROOT / 'mods/hoenn' / name / 'validation.json'
     record = json.loads(pack.read_bytes())[edition]
     assert sha256(parent).hexdigest() == record['parent_sha256']
     assert sha256(raw).hexdigest() == record['rom_sha256']
+    if v11:
+        # Include the approved chamber warps and four decorated interiors in the baseline.
+        from build_gen1_4_rival_team_fix import apply_release
+        rooms = json.loads((ROOT / 'mods/hoenn/gen1-4-fiery-victory/interiores.json').read_bytes())[edition]
+        parent = apply_release(parent, 'gen1-4-fiery-victory', rooms['patch'],
+                               rooms['patch_sha256'], rooms['rom_sha256'])
     view = Fields(raw)
     with REGISTRY.open() as stream:
         regs = list(csv.DictReader(stream, delimiter='\t'))
@@ -32,7 +39,7 @@ def check(library, parent_path, cartridge, edition):
         assert old[key][1:3] == new[key][1:3], key  # Connections and fixed warps.
         if old[key][0] != new[key][0]:
             name = view.names[key]
-            assert name in preview, name
+            assert not v11 and name in preview, name
             changed.append(name)
     core = ctypes.CDLL(str(library.resolve()))
     core.image.restype = ctypes.c_void_p
@@ -60,6 +67,7 @@ if __name__ == '__main__':
     parser.add_argument('edition', choices=['Normal', 'Hard'])
     for name in ('library', 'public', 'rom', 'report'):
         parser.add_argument(name, type=Path)
+    parser.add_argument('--campanha-v11', action='store_true')
     args = parser.parse_args()
-    report = check(args.library, args.public, args.rom, args.edition)
+    report = check(args.library, args.public, args.rom, args.edition, args.campanha_v11)
     args.report.write_text(json.dumps(report, indent=2) + '\n')

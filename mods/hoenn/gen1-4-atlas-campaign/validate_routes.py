@@ -12,6 +12,8 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path[:0] = [str(ROOT/'tools/hoenn'), str(HERE.parent/'porygon-prayer')]
+sys.path.insert(0, str(HERE.parent / 'gen1-4-dewford-ivs'))
+from test_services import Services
 from test_native import Run
 from validate_atlas_approved_routes import A_TRIP, B_TRIP, TRIP, BARRIERS
 from verify_atlas_approved_routes import DIRECTORY, LAYOUTS, SAVES
@@ -61,8 +63,11 @@ def path(start, end, water):
     return route[::-1]
 
 
-def test_rom(library, rom_path, output):
+def test_rom(library, rom_path, output, version=10):
     raw = rom_path.read_bytes()
+    if version == 11:
+        manifest = json.loads((HERE.parent / 'gen1-4-campaign-v11/validation.json').read_bytes())
+        assert sha256(raw).hexdigest() in {record['rom_sha256'] for record in manifest.values()}
     layouts, names, water = world(raw)
     ids = {name:divmod(row[0],256) for name,row in layouts.items()}
     core = ctypes.CDLL(str(library.resolve()))
@@ -85,17 +90,18 @@ def test_rom(library, rom_path, output):
             source = DIRECTORY / ('v9.sav' if lane == 'E' else f'v9-{lane}.sav')
             run = Run(core, rom_path, source, folder, FIELD)
             try:
-                expected = (tuple(location),tuple(xy),10)
+                expected = (tuple(location),tuple(xy),version)
                 def state():
                     return run.location(),run.position(),run.var(0x40dc)
                 first = state()
                 assert first == expected
-                save = run.save_continue(folder/f'v10-{lane}.sav')
+                # v9 batteries can require explicit confirmation before overwrite.
+                save = Services(run).save_and_continue(folder/f'v{version}-{lane}.sav')
                 assert state() == expected
                 result['saves'][lane] = dict(first=first, second=state(), saved_sha256=save)
             finally:
                 core.stop()
-        run = Run(core, rom_path, folder/'v10-E.sav', folder, FIELD)
+        run = Run(core, rom_path, folder/f'v{version}-E.sav', folder, FIELD)
         try:
             # Mark the 96 Atlas swimmers defeated in this disposable traversal save.
             flags = core.read32(0x030052cc) + 0x1e30
@@ -162,5 +168,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     for arg in ('library','rom','output'):
         parser.add_argument(arg,type=Path)
+    parser.add_argument('--version', type=int, choices=(10, 11), default=10)
     args = parser.parse_args()
-    test_rom(args.library,args.rom,args.output)
+    test_rom(args.library,args.rom,args.output,args.version)

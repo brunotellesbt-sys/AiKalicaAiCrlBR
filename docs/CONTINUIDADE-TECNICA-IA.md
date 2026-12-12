@@ -28,6 +28,10 @@ A candidata Normal e Hard registra uma vitória por porto em Vermilion, Slatepor
 
 O pai entrega uma única Good Rod nas 31 aberturas. O mGBA conferiu as 30 casas com partidas posicionadas, a cena de Wally e Norman nas duas partidas de Littleroot, a recuperação de saves de 23 insígnias e a pesca de margem com zero insígnias. SAVE e Continue em Pallet preservaram a vara. A entrega espera o inicial, reconhece as flags dos dois pescadores e aceita uma nova tentativa após liberar espaço na bolsa. A IA 1 ainda precisa integrar as candidatas. Os duelos entre regiões e as travas de ginásio seguem pendentes na IA 6. [Patches, procedimento e provas](../mods/hoenn/gen1-4-good-rod/README.md)
 
+## 11/12/2026 · IA 1 · Migração e distribuição Gen 1–4
+
+Pedido do autor — “continue”. A compilação usa as campanhas do #183 e as revisões do #184, #185 e #187. A rotina Thumb do #180 foi adaptada para os bancos da campanha comum. São 2.194 origens de resgate, incluindo as duas enseadas e os nadadores. Os testes conferem a versão 11 na bateria exportada e na segunda abertura. A prova dos interiores também compara a grade carregada. A distribuição recompõe primeiro o #161 e autentica os BPS, os relatórios nativos, o Atlas e as ROMs entregues por Jogar e Baixar. Na próxima composição usar a Normal `23529bf3` e a Hard `68e4007b`. A mudança das portas de Lavender aguarda o acesso marítimo. [Montagem e provas por edição](../mods/hoenn/gen1-4-campaign-v11/README.md)
+
 ## 11/12/2026 · IA 1 · Lavender e campanha comum
 
 As duas candidatas integram a costa, Lavender, Dewford, a Good Rod, os duelos e Four Island até o #175. A IA 1 reparou a colisão de save entre Porygon e o terceiro rival e validou as quatro vitórias e a etapa do capítulo após Continue. [Patches, hashes e provas no mGBA](../Aqui/integracao-ia1-pos-166/campanha-comum.md)

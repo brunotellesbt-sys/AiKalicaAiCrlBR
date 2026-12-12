@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## 11/12/2026 · IA 1 · Distribuição com geometria 11
+
+A Normal `23529bf3` e a Hard `68e4007b` integram o resgate de Lavender do #180, a campanha do #183, os interiores do #184, a AREA do #185 e a pista de Eren do #187. O player usa o mapa atualizado somente nas duas Gen 1–4. A conferência pública deve comparar os hashes completos da distribuição antes de registrar o aceite do Pages. [BPS, manifesto, instruções para saves e provas por edição](../mods/hoenn/gen1-4-campaign-v11/README.md)
+
 ## 11/12/2026 · IA 1 · Lavender e campanha comum
 
 As duas candidatas integram a costa, Lavender, Dewford, a Good Rod, os duelos e Four Island até o #175. A IA 1 reparou a colisão de save entre Porygon e o terceiro rival e validou as quatro vitórias e a etapa do capítulo após Continue. [Patches, hashes e provas no mGBA](integracao-ia1-pos-166/campanha-comum.md)

@@ -41,6 +41,19 @@ def browser_evidence(release):
     return ROOT / 'mods/hoenn/versions-validation/browser/browser-versions.json'
 
 
+def stage_lavender_chart(site, variants):
+    from verify_atlas_approved_routes import sha
+    chart = ROOT / 'mods/hoenn/lavender-coast-cut/mapa.png'
+    digest = sha(chart.read_bytes())
+    if digest != '17825b80c4474d0524c26d19ec33590629fa0739e82be03ba52bacabdb620915':
+        raise ValueError('Unexpected Gen 1–4 Lavender chart')
+    filename = 'atlas-gen1-4.png'
+    shutil.copyfile(chart, site / filename)
+    for row in variants:
+        if row['max_national'] == 493:
+            row['atlas'] = dict(file=filename, sha256=digest)
+
+
 def stage_current_editions(site, release):
     """Build the exact editions served by Play and Download from sealed inputs."""
     from package_review_rom import verify as verify_review
@@ -101,6 +114,8 @@ def stage_current_editions(site, release):
                     for row in release['variants']]
         for row in variants:
             row['sha256'] = profiles[row['file']]['rom_sha256']
+        if scope == 'gen1-4-atlas-campaign':
+            stage_lavender_chart(site, variants)
         atlas = dict(file='atlas-atual.png', sha256=chart_hash)
         release = dict(validated=True, validation_scope=scope,
                        variants=variants, atlas=atlas)

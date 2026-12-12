@@ -27,8 +27,10 @@ def verify_browser(release, *, review=None, report_path=None):
         expected[review['file']]=review['sha256']
     if 'atlas' in release:
         assert report['served_atlas'] == release['atlas']
+    charts = {r['file']: r.get('atlas') for r in release['variants']}
     checks=report['checks'];assert len(checks)==len(expected) and {c['file'] for c in checks}==set(expected)
     for row in checks:
+        assert row.get('atlas') == charts.get(row['file']), ('Stale edition map', row['file'])
         assert row['rom_sha256']==expected[row['file']] and row['actual_game_name']==row['file'], ('Stale browser evidence; rerun validate_versions_browser.cjs', row['file'])
         if release.get('validation_scope') == 'gen1-4-atlas-campaign' and row['file'].startswith('Pokemon-Journey-Gen1-4-'):
             assert row['download_sha256'] == expected[row['file']], ('Stale Download evidence', row['file'])

@@ -179,11 +179,18 @@ def main():
     parser.add_argument("edition", choices=["Normal", "Hard"])
     for name in ("parent", "rom", "bridge", "out"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--campanha-v11", action="store_true")
     args = parser.parse_args()
     edition = args.edition
     data = args.rom.read_bytes()
     parent = args.parent.read_bytes()
-    assert data == interiores.build(parent, edition)
+    if args.campanha_v11:
+        manifest = PACKAGE.parent / "gen1-4-campaign-v11/validation.json"
+        version = json.loads(manifest.read_bytes())[edition]
+        assert sha256(parent).hexdigest() == version["campaign_183_sha256"]
+        assert sha256(data).hexdigest() == version["rom_sha256"]
+    else:
+        assert data == interiores.build(parent, edition)
     records = {
         row["national_dex"]: row for row in rows() if row["national_dex"] in SAVE_FLAGS
     }

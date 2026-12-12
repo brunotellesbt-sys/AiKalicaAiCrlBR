@@ -26,6 +26,10 @@ A costa do #169 já ocupava o bloco usado para a Good Rod do #172. A composiçã
 reloca a entrega e comprova SAVE/Continue em Pallet e o retorno de Wally.
 Provas e hashes em mods/hoenn/gen1-4-third-rival/. As travas ficam para o próximo lote.
 
+11/12/2026 · IA 1 · Geometria 11 e confirmação de SAVE
+
+Pedido literal do autor — “continue”. Uma prova antiga podia reabrir a bateria de geometria 9 sem confirmar a substituição no menu. A posição parecia correta porque o Continue repetia a migração. Agora a rotina confirma a gravação, lê a versão 11 no bloco exportado, verifica os 872 bytes de flags e reabre o arquivo. Cada edição passou em 15 casos da geometria 10 e três da 9. O leitor do bolso de bolas das provas de AREA também foi atualizado para a interface de testes do #184. As revisões finais de Wailmer e Wailord usam a tabela do #185, com 29 marcadores por espécie. Provas e hashes em mods/hoenn/gen1-4-campaign-v11/.
+
 11/12/2026 · IA 1 · Save do terceiro rival e de Porygon
 O #174 gravava ambos em 0x4083. No mGBA, a primeira vitória substituiu a etapa 1 de Porygon por 0x6d41 nas duas edições. Nas candidatas que incluem o #175, o perfil guarda as vitórias em SaveBlock2 + 0x9a e dois Continues preservaram o circuito e a etapa de Porygon. Recuperação e limite dos saves históricos em Aqui/integracao-ia1-pos-166/campanha-comum.md.
 
