@@ -6,6 +6,8 @@ Nas Gen 1–4, 27 amostras de recife trocavam de desenho na divisa e dois recort
 
 Em saves gravados após a perda do Eon Ticket no #188, a autorização já concedida impedia pedir o item de novo. A candidata posterior ao #190 verifica também a apresentação no porto, o progresso na ilha e a posse na bolsa ou no PC. A prova abre o save com falha e testa a reposição em 17 balcões nas duas edições. [Reprodução e controles](../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md)
 
+Nas duas Gen 1–4, o retorno a Norman com 18 insígnias repetia a captura de Ralts. Após o Centro Espacial, Steven falava sem aparecer na casa. A candidata separa o progresso de Petalburg das outras vitórias e restaura o controle de presença de Steven pela missão. [Reprodução das duas falhas, correções e controles](../mods/hoenn/gen1-4-norman/README.md)
+
 No #188, o atendente de Oldale consumia a distribuição do Eon Ticket mesmo quando o bolso de itens-chave estava cheio. A candidata só ativa a autorização após a entrega. O ensaio confere a falha original, o aviso corrigido, a nova tentativa depois de Continue e o embarque em Lilycove. [Provas e limites](../Aqui/ia5-camaras-e-treino/bilhetes/README.md)
 
 Na campanha Gen 1–4 do #183, a AREA de Wailmer e Wailord ainda desenhava oito pontos sobre a água retirada de Lavender. A correção elimina seis registros e desloca dois até a faixa navegável de Scene021. [Antes e depois, encontros por Surf e provas no mGBA](../Aqui/ia5-camaras-e-treino/lavender/README.md)

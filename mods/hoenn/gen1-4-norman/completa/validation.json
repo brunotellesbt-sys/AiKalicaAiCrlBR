@@ -1,0 +1,16 @@
+{
+  "Normal": {
+    "parent_sha256": "23529bf3deba96c9da1dc1ab6fa661c519ef559836385fa8b7786f8a44d2afd3",
+    "patch_sha256": "e26bdccaf3bc6a08e222a3b953bb1a78f17e1ad6352571adb1974140036b662b",
+    "rom_sha256": "20f52f30f12e9f86d6f8ad60a3fd2fdda8e99ae0c5699508f99af2daa1fc7bfb",
+    "delta_sha256": "9ff4f7263d922445db6443c1e47e35b961cadb999b5e27accb21b2005f5ceb46",
+    "base_delta_sha256": "54ca28c897e11b62724c665482c0795c1299ac417d6b6c01ece0d244cf1d8c66"
+  },
+  "Hard": {
+    "parent_sha256": "68e4007bccc5d06e83fde5de9678879ae54e6b2818727bc3c427857bc3def314",
+    "patch_sha256": "f381ef3ba957ea76400b21ed2653a87ed4b91f6f00b8850e4477972c3005fe19",
+    "rom_sha256": "31bab67985e21dfcc6caf80c3de37d996e6130d6f845e4f5f18e26c6bb92ac20",
+    "delta_sha256": "63e34f51a8de057f3abb1ffc800e484b01c81bdd6bb24b5e66a746e36c30ba23",
+    "base_delta_sha256": "ef22c538eb43d292d6fb3f35b4260c2a7f2debd43bc50813c89058979c689784"
+  }
+}
