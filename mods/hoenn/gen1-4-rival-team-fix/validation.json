@@ -1,0 +1,30 @@
+{
+  "Normal": {
+    "rivais": {
+      "input_sha256": "8af5decf627fdaa9f4d4167bcf8543ebf80e8a6a63c4afe613baaaa1b66e3864",
+      "output_sha256": "ddc5d62c7eafba06804b4ec24bd43e760345a6b522c79a3806f9963f4d894d84",
+      "patch": "Normal-rivais.bps",
+      "patch_sha256": "59504591706ff66f3dca4e05d363da4b1e8562b169c44495b086365d47e2ebf5"
+    },
+    "campanha": {
+      "input_sha256": "4536a85f5567f5b7e7d346449034e91d86e71c9cdb3954687f026d249144e99b",
+      "output_sha256": "a3578a3e09018082a15d49b6086866e7461f3ca1e519bb000c97fa4b0462787a",
+      "patch": "Normal-campanha.bps",
+      "patch_sha256": "338c212c697fb81d822cfad7f24796dd58e80aa643145119ab7066edb26b5717"
+    }
+  },
+  "Hard": {
+    "rivais": {
+      "input_sha256": "f5d84855e7cd2ee43f7dae5f08546802ca20a4617f64dac59e34eb6fb71d9c50",
+      "output_sha256": "de5027ed22acf1b987a14debd4469d7246cbeb6a3353272b7aa18e813fdab025",
+      "patch": "Hard-rivais.bps",
+      "patch_sha256": "c10b8e16f290e20dabaaadcb30c5dcd56cba3a5e3503f7707bc573843b709b24"
+    },
+    "campanha": {
+      "input_sha256": "b07948a4ca3a8c74420f4c40f672e0606f3225ad3de9039e93a6cee0cd731965",
+      "output_sha256": "3f0c045031ef59f0c91ad4640c6923c644347aeb87952820e104067e21d26e51",
+      "patch": "Hard-campanha.bps",
+      "patch_sha256": "d42ba23039c1c1b1c86aa5471e3f69b7a902310af45954a162b0a5db6241532e"
+    }
+  }
+}

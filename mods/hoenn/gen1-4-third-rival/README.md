@@ -1,5 +1,7 @@
 # Quatro duelos do terceiro rival · Gen 1–4
 
+A correção das equipes deve ser aplicada após a composição dos duelos. Ela faz o motor ler o número de Pokémon previsto para cada rival. [Patch e provas](../gen1-4-rival-team-fix/README.md)
+
 O terceiro rival desafia o jogador em quatro pontos fixos. Depois de receber o primeiro Pokémon, fale com o rival em qualquer ordem de portos. Cada ponto registra uma vitória. A próxima conversa e a próxima equipe dependem do número de vitórias já registradas. A derrota deixa o desafio disponível.
 
 | Porto | Local do duelo | Coordenadas do rival |
