@@ -1,0 +1,12 @@
+{
+  "Normal": {
+    "parent_sha256": "23529bf3deba96c9da1dc1ab6fa661c519ef559836385fa8b7786f8a44d2afd3",
+    "patch_sha256": "360923d3d4bce6f97c320d19e51c842ae98813f54d08fa07adba2928c7e8993d",
+    "rom_sha256": "a5f58175c8f8c46035cc5dede4aba19575bec28325e82f03dcb94fc96bb8384a"
+  },
+  "Hard": {
+    "parent_sha256": "68e4007bccc5d06e83fde5de9678879ae54e6b2818727bc3c427857bc3def314",
+    "patch_sha256": "9740eb589b8e6dc069c29cd5e1e983763f46e0ebb6f47f46a9e695527197e499",
+    "rom_sha256": "4794ff3aa683c760134b3ae2aa1d28b4c070825b4f8b8214bd40c437d2cf53b5"
+  }
+}
