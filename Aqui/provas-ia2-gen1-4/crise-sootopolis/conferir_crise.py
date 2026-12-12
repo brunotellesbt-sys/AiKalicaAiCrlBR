@@ -7,7 +7,7 @@ from io import BytesIO
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from crise import HERE, GYM_BUILD, digest
+from crise import GYM_BUILD, HERE, digest
 from PIL import Image
 from verificar_v11 import block, check, files, slots, transition
 
@@ -107,10 +107,12 @@ def verify(read, edition, order):
     print(edition, order, n, "saves,", len(screens), "telas")
 
 
-def main():
+def package(verify, root, captures):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--empacotar", type=Path)
     args = parser.parse_args()
+    if args.empacotar:
+        root.mkdir(parents=True, exist_ok=True)
     outputs = {}
     for ed in ("Normal", "Hard"):
         archive = ed + ".zip"
@@ -128,7 +130,7 @@ def main():
                         )
             outputs[archive] = buf.getvalue()
         else:
-            outputs[archive] = (ROOT / archive).read_bytes()
+            outputs[archive] = (root / archive).read_bytes()
         with ZipFile(BytesIO(outputs[archive])) as z:
             seen = set()
 
@@ -140,15 +142,15 @@ def main():
                 verify(read, ed, order)
             check(sorted(seen) == sorted(z.namelist()), archive)
             if ed == "Hard":
-                for name in ["confronto", "escolha", "voo", "guia-resgate"]:
+                for name in captures:
                     outputs[name + ".png"] = z.read("A/" + name + ".png")
     outputs["SHA256SUMS"] = "".join(f"{digest(raw)}  {name}\n" for name, raw in outputs.items()).encode()
     for name, raw in outputs.items():
         if args.empacotar:
-            (ROOT / name).write_bytes(raw)
+            (root / name).write_bytes(raw)
         else:
-            check((ROOT / name).read_bytes() == raw, name)
+            check((root / name).read_bytes() == raw, name)
 
 
 if __name__ == "__main__":
-    main()
+    package(verify, ROOT, ["confronto", "escolha", "voo", "guia-resgate"])

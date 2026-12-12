@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "campanha-v11"))
-from seguir import DOWN, FIELD, HERE, UP, GYM_BUILD, A, Journey, digest
+from seguir import DOWN, FIELD, GYM_BUILD, HERE, UP, A, Journey, digest
 from verificar_v11 import slots, transition
 
 
@@ -82,7 +82,7 @@ def campanha(g):
     g.capture("guia-fechado")
 
 
-def main():
+def execute(play, folder, source, game=Journey):
     if not __debug__:
         raise RuntimeError("Execute sem -O")
     p = argparse.ArgumentParser(description=__doc__)
@@ -98,12 +98,12 @@ def main():
     c.read32.restype = ctypes.c_uint32
     c.image.restype = ctypes.c_void_p
     with TemporaryDirectory() as tmp:
-        seed = Path(tmp) / "clima.sav"
-        original = a.order + "/clima/clima.sav"
-        with ZipFile(HERE / (a.edition + ".zip")) as z:
+        seed = Path(tmp) / Path(source).name
+        original = a.order + "/" + source
+        with ZipFile(folder / (a.edition + ".zip")) as z:
             seed.write_bytes(z.read(original))
         raw = seed.read_bytes()
-        g = Journey(c, a.rom.resolve(), seed, Path(tmp), FIELD)
+        g = game(c, a.rom.resolve(), seed, Path(tmp), FIELD)
         try:
             g.output = a.output / a.edition / a.order
             g.output.mkdir(parents=True, exist_ok=True)
@@ -118,7 +118,7 @@ def main():
             g.steps = []
             g.fast_text()
             g.capture("partida")
-            campanha(g)
+            play(g)
             g.write()
             slot = slots(raw)[1]
             for e in g.steps:
@@ -133,4 +133,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    execute(campanha, HERE, "clima/clima.sav")
