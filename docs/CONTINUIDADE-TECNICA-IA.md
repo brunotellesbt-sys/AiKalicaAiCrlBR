@@ -1,3 +1,7 @@
+## IA 1 · Geometria 12 e AREA na campanha do #200
+
+Pedido literal do autor — “Continue”. A v12 incorpora os três trechos do #194 e a paginação do #202. O montador preserva as pistas da campanha e altera somente as duas coordenadas X de Sea465 na AREA. A versão 11 consulta 48 intervalos de resgate novos. As versões anteriores preservam os tratamentos históricos. O Atlas do player usa os mesmos nove pontos retirados no jogo. [Montagem e reprodução dos percursos](../mods/hoenn/gen1-4-surf-v12/README.md)
+
 ## IA 1 · Composição dos PRs #195, #196 e #198
 
 Pedido do autor — “Continue”. Em `tools/hoenn/verify_gen1_4_atlas_campaign.py`, a base do #193 produz três variantes em memória. A montagem confere as somas de entrada, dos BPS e das saídas, recusa endereços em comum e exige o SHA-256 e os percursos da ROM conjunta. O teste independente executou `mods/hoenn/gen1-4-norman/integrar.py` com `--lavaridge` a partir do #188. As duas vias produziram os mesmos 32 MiB em cada edição. [Reprodução e hashes](../Aqui/IA1-INTEGRACAO-GEN1-4.md)

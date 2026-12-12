@@ -1,0 +1,592 @@
+{
+  "Normal": {
+    "rom_sha256": "49eeadd5be02cf277c85abad3bcb11dceed1e02e90b9acf8bc434fa755f787b4",
+    "casos": {
+      "oeste": {
+        "origem": 10,
+        "antes": "7ff1629b905e59cf40fdc3420758ae71f97a17ae5d9e50bf26aefb1f8120c01b",
+        "depois": "a24b0b7493976e60dbd752fb92cae5289f0b6662d4a56ee6b583d2f05a2bb058",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "centro": {
+        "origem": 10,
+        "antes": "dbc14c5571a0bf0023895339d537133015d47a9b257ee09230363a76c1ec4250",
+        "depois": "ec9b3b8e700966694a63670e9e3c73ad182e36500964546835cea2969e8c724d",
+        "mapa": [
+          91,
+          32
+        ],
+        "xy": [
+          49,
+          6
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "leste": {
+        "origem": 10,
+        "antes": "b8b5b3fc715bdd113bf7309c929b356e5f877acc27435af46e14c460f4213975",
+        "depois": "7c12ee266ee3c3685079b01212ca6bdf1086010edc4b482b4c52c3524daecd13",
+        "mapa": [
+          95,
+          50
+        ],
+        "xy": [
+          28,
+          2
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "nadador-5": {
+        "origem": 10,
+        "antes": "fd0f3ac786f69ff6faff1216b6d722f45e1829cffb9abba89a551ac006abc726",
+        "depois": "2bd0dda520abb776475d7ec869f01824db1f755845f94cc887e2f76a9c66236e",
+        "mapa": [
+          91,
+          16
+        ],
+        "xy": [
+          20,
+          14
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "nadador-86": {
+        "origem": 10,
+        "antes": "76452ec3e778cae2fea7a5ec6b6132a90f923eeae359026f8d6759f2eeef364c",
+        "depois": "0f1a0c289fbc628c182e60ca13afc59a0617e4bbac776b40a5d9344f2723cd32",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          7,
+          2
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "nadador-59": {
+        "origem": 10,
+        "antes": "821c0ffe549a3c14d20d513fc4ef75e2f3676dd6ca5045b9fc0a83fc1615ac5d",
+        "depois": "fc4207a74e9c2125358f8677367109080d1821b7b6b5bd77d452d97f0d2a9a6e",
+        "mapa": [
+          91,
+          32
+        ],
+        "xy": [
+          47,
+          4
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "enseada-oeste": {
+        "origem": 10,
+        "antes": "e42bab99257e08870a100923b3fbaef8d01fb78ff123c0926e789dce8d0df16a",
+        "depois": "245d2c493d2c55e53c393b4719b7f7eb60c8c539cd5c736246587e470b844942",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "enseada-leste": {
+        "origem": 10,
+        "antes": "9f2882e150a48437c1b2001c05158feaf9aad21e39850f28ddbfa1f27469200e",
+        "depois": "8b15f4f738adc87e103425779066a706bd7525b172bf56d256bbf48b55a7f4f9",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "terra-oeste": {
+        "origem": 10,
+        "antes": "35e3695832cb8a9a30cc7d6caa97a3fea232e675db488439a82748dd0c98d138",
+        "depois": "158a1ac52806011325d0c5735c47322536e542612f2a6e0fbbd37a7b9404a87a",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "terra-leste": {
+        "origem": 10,
+        "antes": "c3291275a6430ad6d18eefc2494d3d978cc1bbb04507bc864e8bf5b20936b074",
+        "depois": "42e2a25c03bb04e8ccf42b6a4f7239b17e9fcd6a6751240051795df931808a23",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "JourneyRoute12SailorsLodge": {
+        "origem": 10,
+        "antes": "c50bd3483dbba210451ae535d9d6af0b22c55d325cb874788b1a4c131ca3ff00",
+        "depois": "9ad13fa6bea08c55ee19383249b952965b79525c5cfa7fbdbe9de75867c584f5",
+        "mapa": [
+          76,
+          19
+        ],
+        "xy": [
+          5,
+          9
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "JourneyCinnabarSailorsLodge": {
+        "origem": 10,
+        "antes": "50c588225240943c1e38c70b84a867834579c0ff8431e87e3b3bc67cbfb27cf6",
+        "depois": "d3a315170a0e6a374b1f41b5178c0b94e5e6cfff73ccd1f9a6e8259076d68695",
+        "mapa": [
+          76,
+          29
+        ],
+        "xy": [
+          5,
+          9
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "JourneyMossdeepSailorsLodge": {
+        "origem": 10,
+        "antes": "daebc9f8ccf5012b63dfd263f80351353110ae460a1905ccce2f0fdaa6da3f7d",
+        "depois": "f9306fb88b162e6121e0974ab7aff530d01ce5e792359f55bd0f0ca322cdf05d",
+        "mapa": [
+          76,
+          30
+        ],
+        "xy": [
+          6,
+          7
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "JourneyPalletTownPortLodge": {
+        "origem": 10,
+        "antes": "9f4cfb292c53e7d090c3533f0677e38a2b115b880237af20790180db49ec529d",
+        "depois": "12b2a7097d9f3278e8a2a2730c44262242788d42aa3e26d03efac1958b22b1cd",
+        "mapa": [
+          76,
+          38
+        ],
+        "xy": [
+          4,
+          6
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "JourneyRoute19PortLodge": {
+        "origem": 10,
+        "antes": "5b6c7e41a7cb4679fa0661bcdbd21e62060a09e2eabe99e6a39b7abcb050407c",
+        "depois": "d82e290524a30b9315f29eba306004900e56be06f185c3dc5362ba73d133c11a",
+        "mapa": [
+          76,
+          39
+        ],
+        "xy": [
+          4,
+          6
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "A": {
+        "origem": 9,
+        "antes": "d779279864f3aacb971f4ed944014197d7718c33b41a3ed271d6e8253dce7934",
+        "depois": "f28727becd0538102383017be5e0f2d09fe46d3934bd6ab1a23499e184b98684",
+        "mapa": [
+          90,
+          94
+        ],
+        "xy": [
+          8,
+          17
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "B": {
+        "origem": 9,
+        "antes": "0f99d8987cba6392a86e5c8ac9910f1225ff2d19d2b59f66307b8ba98581b276",
+        "depois": "46f96194fa3c55e518a85c2b56d271830477e3b76e0b48339a6bd504d283ec96",
+        "mapa": [
+          93,
+          0
+        ],
+        "xy": [
+          4,
+          6
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "E": {
+        "origem": 9,
+        "antes": "0b28ece7da2684bdeb59c0cf7a47ba68cb7a01571be8cf2bd4ad0a1a91701b32",
+        "depois": "b2202406b907113e0ef685dd80a6e72b45b1bb34b7198c91b41d0c3132628949",
+        "mapa": [
+          91,
+          75
+        ],
+        "xy": [
+          15,
+          18
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      }
+    },
+    "atlas": {
+      "mapa": {
+        "paleta": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+        "zoom_1x_e_retorno": "c434657bd4e496f3a91db34f36ab5aa7d883a9f4b097d79ad6474dacd7ac71c6",
+        "zoom_2x": "062c27ec0e405e8a3999fd44f86ca9bc5829a071c127d424b66921cfc7d3b411",
+        "origem_zoom_2x": [
+          0,
+          56
+        ]
+      },
+      "pokedex": {
+        "paleta": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+        "zoom_1x_e_retorno": "c434657bd4e496f3a91db34f36ab5aa7d883a9f4b097d79ad6474dacd7ac71c6",
+        "zoom_2x": "59c7c8fe119424d42f4620f2cec32419bdfb971559aac476d085e4884a5847bc",
+        "origem_zoom_2x": [
+          112,
+          44
+        ]
+      }
+    }
+  },
+  "Hard": {
+    "rom_sha256": "86ac1d6aa82c932b6ceac3a3e47e03c0f461e4cd3db2a6fce505e066e0d75224",
+    "casos": {
+      "oeste": {
+        "origem": 10,
+        "antes": "123a99bb5237937fc6b7238505316cdb6aa5297b0eed8a01b3dbe443ae83aa80",
+        "depois": "d102c7224e0a4ac55913f4c894085cab4c39cf11ecb446d87531e2c501893b28",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "centro": {
+        "origem": 10,
+        "antes": "44a969fcf93ac6626d65d5c047276c7aa7b0e93c2a850963da31074b4eda0b31",
+        "depois": "7d699d3948c48cdc4c1dfaf92096b538743f361ca213c15a0611e90266e02554",
+        "mapa": [
+          91,
+          32
+        ],
+        "xy": [
+          49,
+          6
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "leste": {
+        "origem": 10,
+        "antes": "f7fbbe6f93b211211ad11a8daabc2f8ca657b236c1bd9a613542af8ec0adc12b",
+        "depois": "97d8bb4101efe0bdc176fddf67ced56a9dcccc1496cf8b947c2dd99e0edf054b",
+        "mapa": [
+          95,
+          50
+        ],
+        "xy": [
+          28,
+          2
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "nadador-5": {
+        "origem": 10,
+        "antes": "a9971a5990a946374e432fc436670f583078522de465a83d8a397f45557becc7",
+        "depois": "0cd51ed2451b6268360ca87fc866e105010fe34f2350807259f6f35446c8df97",
+        "mapa": [
+          91,
+          16
+        ],
+        "xy": [
+          20,
+          14
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "nadador-86": {
+        "origem": 10,
+        "antes": "32ed7d6888dc2086cd4c6cb52971e11474a39c8a426c1c073045ea6d05d23724",
+        "depois": "9a53052872a7704f54cab10f07831b33b5845f44eb92b7c9841158f9c814a124",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          7,
+          2
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "nadador-59": {
+        "origem": 10,
+        "antes": "3aa746df8d34abbd850aa3002db3ba0b9dba8111582d9274bcdd086953df3ed8",
+        "depois": "d4e509e1660c1f4f998bb76a1adcfa20a2d42d80d6f1acd33a3fc7ab02854acf",
+        "mapa": [
+          91,
+          32
+        ],
+        "xy": [
+          47,
+          4
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "enseada-oeste": {
+        "origem": 10,
+        "antes": "27bedd77406f84d734a0e952a29464d8e906ae7c1fe7ac272cce5884293e0b75",
+        "depois": "6fc30017677eeb243f32447558c6eeda8d3f5eddd3fe975b4b573d1fdd1f9cb7",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "enseada-leste": {
+        "origem": 10,
+        "antes": "a1fc9bb55e77b30a716227edefc36ef55cdc064334545b8447383a4ed3f9a50d",
+        "depois": "59689d0e2e0b674f6f37d936d47ceea018df8bee6f14dd549bf440b65bd184ae",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "terra-oeste": {
+        "origem": 10,
+        "antes": "5c6543bbd5f7014f328bb186761ff4cafbeeed9cbab84c7e19954e493bf088b8",
+        "depois": "48354f12e91ccab7f0a9301116d42d71eb82bd21be25f64b5d65ac1cec9273a5",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "terra-leste": {
+        "origem": 10,
+        "antes": "2274e168e1fca25ef670d96efb7a656515c76d1a917d04993b8739e0e68136da",
+        "depois": "15475976cb7750aa7bdc217ba3b1b1cd71e318f26af1986e60cbdd7209a5b1ea",
+        "mapa": [
+          91,
+          37
+        ],
+        "xy": [
+          4,
+          3
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "JourneyRoute12SailorsLodge": {
+        "origem": 10,
+        "antes": "c4aafd911f89b8a04c98e49d7800cca7ca49f41a849ad84f216f810eaa00d693",
+        "depois": "78a2b72100339269181e8058ed256465fed14179da79c55fe4ccfcc39b6a0c03",
+        "mapa": [
+          76,
+          19
+        ],
+        "xy": [
+          5,
+          9
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "JourneyCinnabarSailorsLodge": {
+        "origem": 10,
+        "antes": "8dee7ef48272e9488d81b91b828626fdcb7243f3a9f80217485df3cd83daab81",
+        "depois": "f8bf7967569f43386ea7114a7f9980339213ab1467bb596ffbf785d9c02a1059",
+        "mapa": [
+          76,
+          29
+        ],
+        "xy": [
+          5,
+          9
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "JourneyMossdeepSailorsLodge": {
+        "origem": 10,
+        "antes": "0023b1e26b8283d3fb6b861cdaefabcf4848799e6e4d0749c58c525589dc11c4",
+        "depois": "53d3ebb7941b26624897cc4006da2c48a3e0f0c110060d6f5839d4690d4ef324",
+        "mapa": [
+          76,
+          30
+        ],
+        "xy": [
+          6,
+          7
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "JourneyPalletTownPortLodge": {
+        "origem": 10,
+        "antes": "8fec9d9ce2cfcc41089b37f1a298afa3d5d9b2d40943b86be6e8040076bcb305",
+        "depois": "768bc74709dedb81e841d973f3edf7b2a5aa170f17d69372918bd46d399e983f",
+        "mapa": [
+          76,
+          38
+        ],
+        "xy": [
+          4,
+          6
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "JourneyRoute19PortLodge": {
+        "origem": 10,
+        "antes": "49aa83630efa5407557043d49eaacddfe4dfffd18718b24d29aafb9bab6e3cc2",
+        "depois": "17dc38d4957fdd46c15284b79d13a0bdabd958e4111b08a073308914288292c8",
+        "mapa": [
+          76,
+          39
+        ],
+        "xy": [
+          4,
+          6
+        ],
+        "surf": false,
+        "flags_preservadas": 872
+      },
+      "A": {
+        "origem": 9,
+        "antes": "d779279864f3aacb971f4ed944014197d7718c33b41a3ed271d6e8253dce7934",
+        "depois": "f28727becd0538102383017be5e0f2d09fe46d3934bd6ab1a23499e184b98684",
+        "mapa": [
+          90,
+          94
+        ],
+        "xy": [
+          8,
+          17
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "B": {
+        "origem": 9,
+        "antes": "0f99d8987cba6392a86e5c8ac9910f1225ff2d19d2b59f66307b8ba98581b276",
+        "depois": "46f96194fa3c55e518a85c2b56d271830477e3b76e0b48339a6bd504d283ec96",
+        "mapa": [
+          93,
+          0
+        ],
+        "xy": [
+          4,
+          6
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      },
+      "E": {
+        "origem": 9,
+        "antes": "0b28ece7da2684bdeb59c0cf7a47ba68cb7a01571be8cf2bd4ad0a1a91701b32",
+        "depois": "b2202406b907113e0ef685dd80a6e72b45b1bb34b7198c91b41d0c3132628949",
+        "mapa": [
+          91,
+          75
+        ],
+        "xy": [
+          15,
+          18
+        ],
+        "surf": true,
+        "flags_preservadas": 872
+      }
+    },
+    "atlas": {
+      "mapa": {
+        "paleta": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+        "zoom_1x_e_retorno": "c434657bd4e496f3a91db34f36ab5aa7d883a9f4b097d79ad6474dacd7ac71c6",
+        "zoom_2x": "062c27ec0e405e8a3999fd44f86ca9bc5829a071c127d424b66921cfc7d3b411",
+        "origem_zoom_2x": [
+          0,
+          56
+        ]
+      },
+      "pokedex": {
+        "paleta": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+        "zoom_1x_e_retorno": "c434657bd4e496f3a91db34f36ab5aa7d883a9f4b097d79ad6474dacd7ac71c6",
+        "zoom_2x": "59c7c8fe119424d42f4620f2cec32419bdfb971559aac476d085e4884a5847bc",
+        "origem_zoom_2x": [
+          112,
+          44
+        ]
+      }
+    }
+  }
+}

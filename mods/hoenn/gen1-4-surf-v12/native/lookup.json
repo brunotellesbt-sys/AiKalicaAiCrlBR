@@ -1,0 +1,32 @@
+{
+  "Normal": {
+    "rom_sha256": "49eeadd5be02cf277c85abad3bcb11dceed1e02e90b9acf8bc434fa755f787b4",
+    "removed": {
+      "JourneyAtlasSea124": 12,
+      "JourneyAtlasSea144": 120,
+      "JourneyAtlasSea237": 54,
+      "JourneyAtlasSea243": 240,
+      "JourneyAtlasSea244": 66,
+      "JourneyAtlasSea419": 30,
+      "JourneyAtlasSea465": 12,
+      "JourneyAtlasSea469": 6
+    },
+    "retained": 1448,
+    "scenery": 577
+  },
+  "Hard": {
+    "rom_sha256": "86ac1d6aa82c932b6ceac3a3e47e03c0f461e4cd3db2a6fce505e066e0d75224",
+    "removed": {
+      "JourneyAtlasSea124": 12,
+      "JourneyAtlasSea144": 120,
+      "JourneyAtlasSea237": 54,
+      "JourneyAtlasSea243": 240,
+      "JourneyAtlasSea244": 66,
+      "JourneyAtlasSea419": 30,
+      "JourneyAtlasSea465": 12,
+      "JourneyAtlasSea469": 6
+    },
+    "retained": 1448,
+    "scenery": 577
+  }
+}
