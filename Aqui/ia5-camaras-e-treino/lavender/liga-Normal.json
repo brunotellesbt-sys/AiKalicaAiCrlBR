@@ -1,0 +1,75 @@
+{
+  "rom": "51a86eb39d2185afeccf419f2b64a1524f623f7b73a45049055bd1c39269b648",
+  "origem": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+  "nocaute": 1,
+  "titulo_kanto_antes": false,
+  "batalhas": [
+    {
+      "sala": 75,
+      "adversario_por_turno": [
+        86,
+        238,
+        79,
+        90,
+        86
+      ],
+      "resultado": 1
+    },
+    {
+      "sala": 76,
+      "adversario_por_turno": [
+        95,
+        95,
+        95,
+        95,
+        66,
+        236,
+        236
+      ],
+      "resultado": 1
+    },
+    {
+      "sala": 77,
+      "adversario_por_turno": [
+        92,
+        92,
+        23,
+        92,
+        41
+      ],
+      "resultado": 1
+    },
+    {
+      "sala": 78,
+      "adversario_por_turno": [
+        129,
+        147,
+        142,
+        147,
+        147
+      ],
+      "resultado": 1
+    },
+    {
+      "sala": 79,
+      "adversario_por_turno": [
+        16,
+        4,
+        129,
+        102,
+        111,
+        63
+      ],
+      "resultado": 1
+    }
+  ],
+  "save_hall": "d3e770b71b92509682b05855e201904d15ba5284466731736fcc719a1fb10bc2",
+  "mapa_continue": [
+    1,
+    1
+  ],
+  "titulo_kanto_depois": true,
+  "derrota_mewtwo_persistiu": true,
+  "visivel_cerulean": false,
+  "batalha_genesis": 150
+}

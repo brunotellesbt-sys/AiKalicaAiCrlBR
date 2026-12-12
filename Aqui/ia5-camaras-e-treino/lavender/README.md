@@ -39,7 +39,15 @@ Cada ordem começou com uma cópia independente do [save de 24 insígnias da IA 
 
 **Fuga e nocaute.** Nos seis locais por edição, fugir permitiu uma nova batalha ao voltar. Depois de nocautear, salvar e reabrir, a Pokédex continuou sem captura. As três câmaras permitiram nova tentativa. Os três eventos originais permaneceram sem o ator na revisita imediata e foi possível batalhar na câmara correspondente. Para controlar o resultado da luta, o ensaio restaurou os PP e aumentou atributos temporários do aliado em batalha.
 
-**Rotina pós-Liga.** Outra cópia de cada save após nocaute executou diretamente o script do Hall da Fama da região. Em Hoenn, a rotina `0x08389F63` limpou as flags de derrota de Mew e Deoxys e as duas batalhas reabriram. Em Kanto, `0x08389FA7` manteve a flag `0x1A38` e Mewtwo continuou ausente em Cerulean. O teste isolou esses scripts. Ainda falta conferir o efeito de vencer a Liga pelo percurso integral. Manter a alternativa de Genesis Cave enquanto a recuperação de Mewtwo estiver em aberto.
+**Rotina pós-Liga.** Outra cópia de cada save após nocaute executou diretamente o script do Hall da Fama da região. Em Hoenn, a rotina `0x08389F63` limpou as flags de derrota de Mew e Deoxys e as duas batalhas reabriram. Em Kanto, `0x08389FA7` manteve a flag `0x1A38` e Mewtwo continuou ausente em Cerulean. O teste isolou esses scripts. A prova adicional abaixo percorreu a Liga de Kanto.
+
+### Mewtwo após o primeiro título de Kanto
+
+Nas duas edições, o save de 24 insígnias começou sem o título de Kanto. Depois do nocaute em Cerulean, o jogador foi posicionado no Centro Pokémon do Planalto Índigo. Dali até o Hall da Fama, os controles atravessaram as portas e venceram Lorelei, Bruno, Agatha, Lance e Blue. O ensaio restaurou a equipe entre as batalhas e reforçou os atributos e os PP de Ice Beam do aliado durante as lutas.
+
+A gravação automática do Hall da Fama foi reaberta após reiniciar o emulador. O título permaneceu registrado e a espécie nº 150 continuou sem captura. Nas revisitas com posição preparada, **Mewtwo permaneceu ausente em Cerulean e abriu batalha em Genesis Cave**. Essa prova cobre a primeira vitória em Kanto. A recuperação depois de outros títulos não foi avaliada. Preservar a alternativa de Genesis Cave ao revisar os acessos.
+
+[Percurso da Liga](liga.py) · [Normal](liga-Normal.json) · [Hard](liga-Hard.json)
 
 ## De Lilycove até as ilhas e de volta
 

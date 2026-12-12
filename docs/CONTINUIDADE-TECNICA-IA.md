@@ -38,7 +38,7 @@ Pedido do autor — “Continue”. Na Gen 1–4 Normal e Hard dos hashes públi
 
 Pedidos do autor — “Tem alguns conflitos, resolva e continue seu trabalho em seguida” e “Continue”. O conflito dos três registros do #180 foi conciliado em `7a7edfc`. O PR entrou na main em `89c4657` com os dois checks aprovados. Sobre a campanha do #183, a IA 5 corrigiu oito registros AREA por ROM. A Normal `51a86eb3` e a Hard `b40ad8a7` passaram no mGBA com três fases de Surf, seis ordens de captura, fuga e nocaute nos seis locais por edição e ida e volta por Lilycove. A AREA das sete espécies também passou sobre os interiores do #184 em `8074c42`. [Provas, preparação dos saves e limites](../Aqui/ia5-camaras-e-treino/lavender/README.md) · [Montador e hashes](../mods/hoenn/gen1-4-lavender-habitats/README.md)
 
-Faltam as entregas de AuroraTicket e Old Sea Map pelo percurso normal, a recuperação de Mewtwo em Cerulean após a Liga completa e a prova das novas entradas quando forem transferidas. A IA 1 ainda precisa reunir a migração do #180 com a campanha, a tabela AREA e os demais lotes antes da publicação.
+Após nocaute em Cerulean, as duas edições passaram pelas cinco batalhas de Kanto, pelo salvamento do Hall da Fama e pelo Continue. O primeiro título manteve Mewtwo ausente em Cerulean e a alternativa de Genesis Cave disponível. Os BPS para a base do #184 integrado resultam em Normal `78bbb408` e Hard `e079768b`. Faltam as entregas de AuroraTicket e Old Sea Map pelo percurso normal e a prova das novas entradas quando forem transferidas. A IA 1 ainda precisa reunir a migração do #180 com a campanha, a tabela AREA e os demais lotes antes da publicação.
 
 ## 11/12/2026 · IA 5 · IVs efetivos e herança na creche
 

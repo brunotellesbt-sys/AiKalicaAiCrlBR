@@ -11,6 +11,8 @@ Os arquivos [Normal.bps](Normal.bps) e [Hard.bps](Hard.bps) partem da composiç�
 | Normal | `a3578a3e09018082a15d49b6086866e7461f3ca1e519bb000c97fa4b0462787a` | `51a86eb39d2185afeccf419f2b64a1524f623f7b73a45049055bd1c39269b648` |
 | Hard | `3f0c045031ef59f0c91ad4640c6923c644347aeb87952820e104067e21d26e51` | `b40ad8a7ec421ac94e24c31e31c2561a189dde801b351764c711897053c27b94` |
 
+Para quem já usa os [interiores do #184](../gen1-4-fiery-victory/interiores.md), aplique somente [Normal-interiores.bps](Normal-interiores.bps) ou [Hard-interiores.bps](Hard-interiores.bps) sobre a respectiva candidata. O resultado começa por `78bbb408` na Normal e `e079768b` na Hard. Escolha um único patch conforme a edição e a base.
+
 O [montador](build.py) também aceita os hashes das composições #178, #179 sobre #178, #182 com travas e #184 com interiores em `8074c42`. O [manifesto](validation.json) fixa as entradas e saídas para cada perfil. A migração v11 dos saves do #180 ainda precisa entrar na compilação conjunta. Ao integrar em outra base, compare a tabela e repita as provas antes de registrar um novo hash.
 
 ## Como reproduzir
@@ -28,6 +30,8 @@ for ed in Normal Hard; do
   python3 mods/hoenn/gen1-4-lavender-habitats/build.py "$ed" "$base" "$tmp/$ed.gba"
   python3 Aqui/ia5-camaras-e-treino/lavender/provas.py "$ed" "$base" "$tmp/$ed.gba" \
     "$tmp/mgba.so" "$tmp/$ed.json"
+  python3 Aqui/ia5-camaras-e-treino/lavender/liga.py "$ed" "$tmp/$ed.gba" \
+    "$tmp/mgba.so" "$tmp/liga-$ed.json"
 done
 ```
 

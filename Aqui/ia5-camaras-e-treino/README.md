@@ -43,7 +43,7 @@ O teste completo da loja também passou após aplicar o montador sobre as candid
 
 - Na candidata do #175 com o circuito do terceiro rival, o balcão já zera e restaura os IVs efetivos. Os seis atributos passaram nas duas edições. O ovo de Phione herdou o Ataque original de Manaphy, 19 na Normal e 7 na Hard. [Serviços de IVs, provas e saves](ivs/README.md)
 - A campanha do #183 reúne os [serviços de EVs e IVs](../../mods/hoenn/gen1-4-dewford-ivs/README.md) e as [salas trocadas do #177](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/177). Falta atualizar a AREA quando mudarem as entradas de Moon-Dream Cave e Gratitude Grotto.
-- As viagens com itens preparados passaram nas duas edições. Ainda faltam as entregas naturais dos bilhetes e a conferência da recuperação de Mewtwo após vencer a Liga pelo percurso completo. [Viagens, nocaute e próximos passos](lavender/README.md)
+- As viagens com itens preparados passaram nas duas edições. O primeiro título de Kanto manteve Mewtwo ausente em Cerulean após nocaute. Genesis Cave continuou acessível. Faltam as entregas naturais dos bilhetes e autorizações. [Viagens, nocaute e próximos passos](lavender/README.md)
 - A IA 1 integra a migração do #180, a correção de Lavender e os demais lotes antes da publicação. [Patches de AREA e reprodução](../../mods/hoenn/gen1-4-lavender-habitats/README.md)
 
 ## Reproduzir
