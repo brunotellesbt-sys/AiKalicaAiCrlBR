@@ -6,6 +6,10 @@ IA 1 · Integração dos bilhetes e de Birth Island
 
 Pedido literal do autor — “Continue”. A campanha #188 podia encerrar a distribuição do Eon Ticket sem o item e permitia duas capturas de Deoxys. A IA 1 integrou o BPS do #190 que já incorpora o #189. Nas duas edições, uma entrega pendente sobreviveu à bolsa cheia e ao SAVE. Quem já tinha o bilhete continuou com um. O save antigo em que a entrega já tinha sido consumida continuou sem o item. A prova da Galactic preserva cada recompensa obtida ao liberar uma vaga por vez e usa uma cópia do save para falar com o cientista. Relatórios e hashes em mods/hoenn/gen1-4-birth-island/.
 
+12/12/2026 · IA 4 · Margem da câmera na proposta ao norte de Lavender
+
+Pedido do autor — “Continue”. No estudo da curva do #194, a largura de 44 casas a partir de x=761 deixava a extremidade leste sem a margem prevista. Com 46 casas, a projeção das 342 casas novas de Surf e do patamar seco passa nas duas edições. A checagem é geométrica. A divisa com Sea000, as câmeras e o retorno pelo mar precisam de teste na ROM da IA 3. A torre e Flannery passaram no mGBA com o #195 e o #196 juntos. Provas em Aqui/provas-gen1-4/ia4/lavender/.
+
 12/12/2026 · IA 4 · Borda da arena de Lavaridge
 
 Pedido do autor — “Continue”. Com o jogador em (13, 10) no mapa 4.1 do #191, o vapor reduz a diferença de cor entre a borda da arena e o piso. As paletas locais dos mapas 4.1 e 4.2 corrigem a leitura nas seis amostras de cada edição. O BPS incremental sobre o #193 altera 91 bytes. O cumulativo sobre o #191 inclui a reposição do Eon Ticket. A primeira tentativa de repetir os ginásios com a bateria antiga de 24 insígnias parou na porta de Morty por faltar o terceiro rival. O teste vence os quatro duelos antes das revanches e preserva a trava. Resultados em Aqui/provas-gen1-4/ia4/ginasios/revisao/ e hashes em mods/hoenn/gen1-4-lavaridge/manifest.json. Publicação com a IA 1.
