@@ -1,0 +1,26 @@
+{
+  "Normal": {
+    "surf": {
+      "parent": "49eeadd5be02cf277c85abad3bcb11dceed1e02e90b9acf8bc434fa755f787b4",
+      "target": "64ec0b7f388a5ba917ea02fb33350bc829050253b96b8c3afa82547fe841489c",
+      "bps": "6cbca42a7e6a84fe6bea3ae994ad9b2964932db93bf8ec0fc0fb985fc35e621f"
+    },
+    "both": {
+      "parent": "0929b7860ce7542c05d026bbe72a76015603603976c43b28e29145875d1a9f1e",
+      "target": "03ff6b09761377b9cabb92402a733b8ec349f25430c85e170d7f44bf722ab29e",
+      "bps": "ae8163d1b5a892675735e8fc3bb466d14b745fcf832a2de48435cdf847436850"
+    }
+  },
+  "Hard": {
+    "surf": {
+      "parent": "86ac1d6aa82c932b6ceac3a3e47e03c0f461e4cd3db2a6fce505e066e0d75224",
+      "target": "07ccd8ddd8a9a9099037b733a2e603abca857470f1bafcb6bfbda4b88dfa5b12",
+      "bps": "4320d87d47c5ac3b9978e2c52d275064b699a0df94351bbd2a342ba3d45ba6b2"
+    },
+    "both": {
+      "parent": "4cc8c39b979668bf531f50f9704b92fafaaa2dbe3706b20d475f3777909f3fed",
+      "target": "c2326a1d85ec7b32cb9f8753e23f46405cbe4e9fed4ae0f19ee88228f30381d9",
+      "bps": "c09560ec965559d7d59f9aac59fe5433744cd591452d673de50aaa3a1289c3f2"
+    }
+  }
+}

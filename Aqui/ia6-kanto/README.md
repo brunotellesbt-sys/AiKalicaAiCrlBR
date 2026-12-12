@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+[Quatro protagonistas em 24 partidas novas](quatro-aberturas/README.md) · [Correção da entrada das sete casas de Sevii](../../mods/hoenn/gen1-4-sevii-homes/README.md) · [Decisões dos roteiros](../roteiros-gen1-4/decisoes.md)
+
 [Acesso aos 166 interiores e recuperação de saves na oficina de Lavender](interiores/README.md) · [Patches da torre](../../mods/hoenn/gen1-4-lavender-workshop/README.md)
 
 [Da 17ª à 22ª insígnia nas duas edições](progressao-17-22/README.md) · [Pista de Eren e acesso a Wishstar](../../mods/hoenn/gen1-4-wishstar-clue/README.md)

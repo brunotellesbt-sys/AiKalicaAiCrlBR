@@ -58,6 +58,8 @@ Na marca de **30 h por IA**, comparar horas gastas, IDs com desfecho e lacunas c
 
 ### Decisões narrativas e escopo futuro
 
+Em 12/12, a IA 6 separou as cenas em revisão dos eventos já entregues no [quadro de decisões](roteiros-gen1-4/decisoes.md). Na distribuição do #200, as [24 partidas novas](ia6-kanto/quatro-aberturas/README.md) preservaram personagem, casa, inicial e Good Rod. A [correção para a IA 1](../mods/hoenn/gen1-4-sevii-homes/README.md) alinha a entrada das sete casas familiares de Sevii. As portas passaram também na composição local dos PRs #204 e #205. Os IDs já constavam da matriz de interiores do #197, por isso o teste mantém a contagem de 165 de 166.
+
 A IA 6 reúne a decisão do autor sobre a **abertura em uma única seleção de personagem e cidade**, os capítulos de **Ho-Oh e os três cães**, **Heatran** e **Uxie, Mesprit e Azelf**, e os eventos originais de **Latias/Latios, Deoxys, Mew e Mewtwo**. Registrar para cada proposta se deve implementar, ajustar, adiar ou arquivar. Para as aprovadas, estimar cenas, variantes de rival, captura anterior, bolsa cheia, entrega única de Eon Ticket, AuroraTicket ou Old Sea Map quando aplicável e SAVE/Continue. Porygon e Arceus já têm aprovação, implementação e distribuição. [Roteiros e matriz dos rivais](roteiros-gen1-4/README.md) · [Eventos e condições de captura](roteiros-gen1-4/eventos-originais.md)
 
 O #162 também menciona Gen 1–9 e TESTE. A divisão de mapas e campanhas cobre **Gen 1–4 Normal e Hard**. A atualização dos golpes pela IA 5 abrange as cinco ROMs. A coordenação geral recebe as demais pendências das outras três edições. [Escopo do recorte](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/162)

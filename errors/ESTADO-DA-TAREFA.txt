@@ -53,6 +53,10 @@ O mGBA completou os cinco concursos, as desistências nativas da arena do PWT e 
 
 Pedido do autor — “Continue”. A primeira chegada de Surf pela margem oeste terminava de volta ao mar após a despedida. A cena usava um passo para a esquerda na coluna zero. O reparo usa um giro no lugar nessa coluna. A chegada por terra conservou o passo original. O teste no mGBA abrange as duas edições, o SAVE e o Continue e as composições com a loja do #170 e os rivais do #174. A próxima rodada da IA 2 retoma os acessos de evento e o balanceamento da campanha. Evidências em Aqui/provas-ia2-gen1-4/acessos-dirigidos/. Hashes e patches em mods/hoenn/gen1-4-four-island/validation.json.
 
+12/12/2026 · IA 6 · Abertura e retorno às casas de Sevii
+
+Pedido do autor — “continue”. Concluídos os 24 inícios do #200, as provas da Good Rod com os quatro protagonistas e o reparo local de 80.8 a 80.14. Branch ia6/quatro-aberturas-gen1-4. Provas em Aqui/ia6-kanto/quatro-aberturas e BPS em mods/hoenn/gen1-4-sevii-homes. Normal cee06239 e Hard 081eba44 sobre o #200. Com os PRs #204 e #205, Normal 03ff6b09 e Hard c2326a1d. O verificador das baterias e o dos 14 bytes passaram. A IA 1 integra e confere a distribuição. Seguem abertas as respostas em Aqui/roteiros-gen1-4/decisoes.md, a entrada de 17.0 e as campanhas completas. Próximo teste da IA 6 — comparar os primeiros rivais dos quatro protagonistas com as baterias novas.
+
 12/12/2026 · IA 6 · Complemento dos interiores após o #195
 
 Pedido do autor — “Continue”. Os testes com NEW GAME na Normal e Hard confirmam o caminhão 25.40 nas duas regiões. Em 17.0 e 76.30, só a saída foi comprovada por SAVE e Continue. A reentrada conduz aos portos. A fila inclui 17.0 e mantém a contagem de entradas em 165/166 IDs. Conferir Aqui/ia6-kanto/interiores/abertura-e-portos.zip e conferir.py. Segue pendente repetir a oficina no jogo publicado pela IA 1.

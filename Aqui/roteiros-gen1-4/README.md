@@ -2,6 +2,8 @@
 
 Estes roteiros registram as cenas apresentadas ao autor e as condições de entrada e retorno. O capítulo de Porygon foi aprovado e implementado nas duas Gen 1–4. Os demais textos desta lista seguem como propostas para leitura. O plano de seis semanas inclui revisão do texto; a estimativa da implementação está no [plano das seis IAs](../PLANO-SEIS-IAS-GEN1-4.md). Para a campanha já jogável, consultar [história e missões](../../docs/historia-e-missoes.md). Os [roteiros anteriores](../../docs/IDEIAS-HISTORIAS-LENDARIOS.md) conservam seus desfechos específicos por geração.
 
+[Quadro de decisões e critérios por capítulo](decisoes.md) · [Abertura atual com os quatro protagonistas na Normal e na Hard](../ia6-kanto/quatro-aberturas/README.md)
+
 ## Protagonista e três rivais
 
 A escolha de personagem distribui os três restantes. Cada rival acompanha uma única aventura e tem uma decisão e um reencontro próprios. A região e a cidade iniciais podem variar livremente com qualquer protagonista. O quarto capítulo, de Arceus, é uma aventura independente entre o jogador e Porygon.
