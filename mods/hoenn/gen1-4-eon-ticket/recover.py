@@ -13,7 +13,8 @@ sys.path[:0] = [str(ROOT / "tools/rom_hacks"), str(ROOT / "tools/unova")]
 from bps import apply
 from remove_hm_walls import bps
 
-PARENT = json.loads((HERE / "validation.json").read_bytes())
+BIRTH = HERE.parent / "gen1-4-birth-island"
+PARENT = json.loads((BIRTH / "manifest.json").read_bytes())
 V11 = json.loads((HERE.parent / "gen1-4-campaign-v11/validation.json").read_bytes())
 # Unused FF padding between the legacy save hook and the next Atlas routine.
 BANK, LIMIT = 0x1FF1340, 0x1FF1400
@@ -75,15 +76,15 @@ def recover(source):
 
 
 def with_prevention(edition, source):
-    """Accept the public v11 or the validated #189 candidate. Never use an unverified base."""
+    """The #190 candidate includes #189. Verify it even when starting from v11."""
     meta = PARENT[edition]
-    if sha256(source).hexdigest() == meta["parent_sha256"]:
-        patch = (HERE / f"{edition}.bps").read_bytes()
-        if sha256(patch).hexdigest() != meta["patch_sha256"]:
-            raise ValueError("BPS do #189 divergente")
+    if sha256(source).hexdigest() == meta["parent"]:
+        patch = (BIRTH / f"Pokemon-Journey-Gen1-4-{edition}.bps").read_bytes()
+        if sha256(patch).hexdigest() != meta["bps"]:
+            raise ValueError("BPS do #190 divergente")
         source = apply(patch, source)
-    if sha256(source).hexdigest() != meta["rom_sha256"]:
-        raise ValueError("Use a campanha v11 do #188 ou a candidata do #189 da mesma edição")
+    if sha256(source).hexdigest() != meta["target"]:
+        raise ValueError("Use a campanha v11 do #188 ou a candidata do #190 da mesma edição")
     return source
 
 
@@ -101,6 +102,7 @@ def package(edition, public, directory):
     (directory / f"{edition}-recuperacao.bps").write_bytes(patch)
     return dict(
         parent_sha256=sha256(public).hexdigest(),
+        birth_sha256=PARENT[edition]["target"],
         patch_sha256=sha256(patch).hexdigest(),
         rom_sha256=sha256(target).hexdigest(),
     )
