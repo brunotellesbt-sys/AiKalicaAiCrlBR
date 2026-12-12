@@ -6,6 +6,10 @@ Pedido do autor — “Continue”. A montagem de distribuição agora valida os
 
 Pedido literal do autor — “Continue”. A distribuição das duas Gen 1–4 autentica a montagem do #188 e aplica uma vez o BPS da mesma edição do #190. A prova de integração confirmou os três estados do Eon Ticket em saves anteriores e os quatro estágios das recompensas da Galactic. O cientista do Centro Espacial só entregou o AuroraTicket na etapa 7 e com os dois grupos de oito insígnias regionais. As duas ilhas respeitam a captura antiga de Rusturf. [Resultados e reprodução](../mods/hoenn/gen1-4-birth-island/README.md)
 
+## 12/12/2026 · IA 4 · Lavaridge e ginásios extras
+
+Pedido do autor — “Continue”. A plataforma de Flannery ganhou uma paleta própria sob o vapor original. As duas Gen 1–4 partem das bases do #191 ou do #193 e chegam a `5cf11160` e `b8483ae7`. O teste percorre os dois andares, recupera saves anteriores e confere a recompensa depois de sair. A revisão dos extras usa o circuito de quatro vitórias no terceiro rival antes de testar cada porta. A IA 1 cuida da distribuição. A entrada marítima da Moon-Dream Cave ainda depende do ponto de desembarque da IA 3. [Montagem](../mods/hoenn/gen1-4-lavaridge/README.md) · [Imagens](design/ia4-lavaridge-gen1-4.md) · [Provas e plantas](../Aqui/provas-gen1-4/ia4/ginasios/revisao/README.md)
+
 ## 12/12/2026 · IA 4 · Deoxys em Birth Island
 
 Pedido do autor — “Resolva. Prefiro no local do evento. Continue”. A Gen 1–4 Normal e Hard do #188 permitia duas capturas na sequência Rusturf e Birth Island de Kanto. A candidata conserva a saída da antiga câmara, associa as duas ilhas à mesma captura e entrega o AuroraTicket em Mossdeep. A correção do Eon Ticket do #189 já está incluída. A IA 1 pode aplicar um único BPS por edição sobre a campanha pública v11. [Patches e SHA-256](../mods/hoenn/gen1-4-birth-island/README.md) · [Provas no mGBA e limites](../Aqui/provas-gen1-4/ia4/deoxys/README.md)

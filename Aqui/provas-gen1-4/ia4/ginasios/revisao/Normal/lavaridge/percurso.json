@@ -1,0 +1,168 @@
+{
+  "wells": [
+    {
+      "controls": "ULLLLUUUUUUUUL",
+      "well": [
+        8,
+        9
+      ],
+      "map": [
+        4,
+        2
+      ],
+      "landing": [
+        8,
+        9
+      ]
+    },
+    {
+      "controls": "DDDDDDDLLDLLLLLL",
+      "well": [
+        0,
+        17
+      ],
+      "map": [
+        4,
+        1
+      ],
+      "landing": [
+        1,
+        17
+      ]
+    },
+    {
+      "controls": "ULUUUUUU",
+      "well": [
+        0,
+        10
+      ],
+      "map": [
+        4,
+        2
+      ],
+      "landing": [
+        0,
+        10
+      ]
+    },
+    {
+      "controls": "UUUU",
+      "well": [
+        0,
+        6
+      ],
+      "map": [
+        4,
+        1
+      ],
+      "landing": [
+        1,
+        6
+      ]
+    },
+    {
+      "controls": "UURU",
+      "well": [
+        2,
+        3
+      ],
+      "map": [
+        4,
+        2
+      ],
+      "landing": [
+        2,
+        3
+      ]
+    },
+    {
+      "controls": "RRRRU",
+      "well": [
+        7,
+        2
+      ],
+      "map": [
+        4,
+        1
+      ],
+      "landing": [
+        8,
+        2
+      ]
+    },
+    {
+      "controls": "RRDDDD",
+      "well": [
+        10,
+        6
+      ],
+      "map": [
+        4,
+        2
+      ],
+      "landing": [
+        10,
+        6
+      ]
+    },
+    {
+      "controls": "DDDDRRD",
+      "well": [
+        12,
+        12
+      ],
+      "map": [
+        4,
+        1
+      ],
+      "landing": [
+        13,
+        12
+      ]
+    }
+  ],
+  "save_continue": [
+    [
+      [
+        4,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        4,
+        1
+      ],
+      [
+        13,
+        10
+      ]
+    ],
+    [
+      [
+        0,
+        12
+      ],
+      [
+        5,
+        16
+      ]
+    ]
+  ],
+  "trainer_flag": 1548,
+  "badge": 2912,
+  "tm_flag": 168,
+  "tm": 631,
+  "after_continue": [
+    true,
+    true,
+    true,
+    1
+  ],
+  "edition": "Normal",
+  "rom_sha256": "5cf1116024e076704ddfa5450594262dad5ecdef65eca06eb0c6866df496bb84"
+}

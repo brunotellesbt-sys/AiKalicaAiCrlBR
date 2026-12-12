@@ -1,0 +1,210 @@
+{
+  "edicao": "Hard",
+  "rom": {
+    "parent": "68e4007bccc5d06e83fde5de9678879ae54e6b2818727bc3c427857bc3def314",
+    "birth": "9ff986b97d1f5c51f82acea5975b755fcba1192763e64525080f8aae0550a348",
+    "target": "b8483ae7e4b523c8b8ff14e6972f8d854274f9178d609eae35d6c8a842d3aa71"
+  },
+  "partida": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+  "reposicao_eon": {
+    "original": {
+      "save": "37c294895dbecdad26e637e3ec835e87e6b1ae6296edae8342a27938e1f9467d",
+      "estado": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 0
+      }
+    },
+    "save": "557239b7d5ada6b1c52b68fab0ca01feff1c6cb85057899fc0f66292913f15dc",
+    "estado": {
+      "pendente": 0,
+      "autorizado": true,
+      "quantidade": 1
+    }
+  },
+  "migracao": {
+    "escada": {
+      "origem": "bb664db261bd6409758b7cd01684490b49169e95acb4e6bcaab0c566397f090e",
+      "mapa": [
+        24,
+        4
+      ],
+      "posicao": [
+        31,
+        16
+      ],
+      "deoxys": [],
+      "triangulo_disponivel": true
+    },
+    "camara": {
+      "origem": "85191b6f0518c3511e4c32ac1ebcb0f919b4dc57bf6606eee813b59a7e1e943b",
+      "mapa": [
+        98,
+        32
+      ],
+      "posicao": [
+        4,
+        23
+      ],
+      "deoxys": [],
+      "triangulo_disponivel": true
+    },
+    "rusturf": {
+      "origem": "67263daba2500626f96b0e71b8432e4db4103b6c1fccfae688e3a8c7cf2b964e",
+      "mapa": [
+        98,
+        32
+      ],
+      "posicao": [
+        4,
+        23
+      ],
+      "deoxys": [
+        {
+          "storage": "pc",
+          "slot": 2,
+          "species": 386,
+          "pid": "0x4c08a638",
+          "checksum": "0x981a"
+        }
+      ],
+      "triangulo_disponivel": false
+    },
+    "triangulo": {
+      "origem": "fd5edb2a48fc2287318c9b75cefb716c48d79125e1f0ea827e466d3a1caa6f36",
+      "mapa": [
+        36,
+        56
+      ],
+      "posicao": [
+        15,
+        13
+      ],
+      "deoxys": [
+        {
+          "storage": "pc",
+          "slot": 2,
+          "species": 386,
+          "pid": "0x4c08a638",
+          "checksum": "0x981a"
+        }
+      ],
+      "triangulo_disponivel": false
+    },
+    "duplo": {
+      "origem": "184baaac12d2768c7cc7f455523c0b4f020af691711d670b1384e2a76cb03674",
+      "mapa": [
+        36,
+        56
+      ],
+      "posicao": [
+        15,
+        11
+      ],
+      "deoxys": [
+        {
+          "storage": "pc",
+          "slot": 2,
+          "species": 386,
+          "pid": "0x4c08a638",
+          "checksum": "0x981a"
+        },
+        {
+          "storage": "pc",
+          "slot": 3,
+          "species": 386,
+          "pid": "0xceaff3d0",
+          "checksum": "0xa189"
+        }
+      ],
+      "triangulo_disponivel": false
+    }
+  },
+  "antes_galactic": "08e184d8dfa0558789327da458a248285dfd86a3365ff5e06a542d2b7e6ad66d",
+  "magma": "73bac7ad4c283c046fafed631bcf54b73b6f0e8db47ddbfd6468c4bf59555da4",
+  "bilhete": {
+    "slots_preenchidos": 91,
+    "nova_tentativa": true,
+    "reparou_permissao": true
+  },
+  "hoenn": {
+    "bilhete_sha256": "60e0cc0a9c978749fbfe2684abefc933068b021b7c0628316e5f03ed51b5c7b8",
+    "viagem": {
+      "dex": 386,
+      "posicao_batalha": [
+        15,
+        11
+      ],
+      "save_sha256": "6de20d48e739610017685095436967a93189c730ec25c010fa72f128b53c89dd",
+      "retorno": [
+        13,
+        10
+      ],
+      "posicao_final": [
+        8,
+        11
+      ]
+    },
+    "deoxys": [
+      {
+        "storage": "pc",
+        "slot": 2,
+        "species": 386,
+        "pid": "0xf3ac9e3f",
+        "checksum": "0x835"
+      }
+    ],
+    "area": [
+      198,
+      107
+    ]
+  },
+  "eon": {
+    "bolsa_cheia": true,
+    "aviso": true,
+    "save_apos_falha": "896c03bf30f00ec24668b4abc4f9db1af53f59af80e44a9560f4e155bf8287ac",
+    "apos_continue": {
+      "pendente": 1,
+      "autorizado": false,
+      "quantidade": 0
+    },
+    "apos_entrega": {
+      "pendente": 0,
+      "autorizado": true,
+      "quantidade": 1
+    },
+    "save_apos_entrega": "1756758a2b027af72ec483b7ce05fccadc4b66b512fe165f39c8a60769314308",
+    "apos_repetir": {
+      "pendente": 0,
+      "autorizado": true,
+      "quantidade": 1
+    }
+  },
+  "kanto": {
+    "fuga_e_nova_tentativa": [
+      [
+        26,
+        58
+      ],
+      [
+        36,
+        56
+      ]
+    ],
+    "save_sha256": "91081742e8c489982c0c478bdf7563bcdd1584c09ae7160059f0f35416795267",
+    "deoxys": [
+      {
+        "storage": "pc",
+        "slot": 2,
+        "species": 386,
+        "pid": "0x9dfb275c",
+        "checksum": "0x229f"
+      }
+    ]
+  },
+  "nocaute_hoenn": {
+    "script": "0x8389f63",
+    "flag_derrota": "0x1ac",
+    "reabriu": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "edition": "Normal",
+  "hashes": {
+    "parent": "54ca28c897e11b62724c665482c0795c1299ac417d6b6c01ece0d244cf1d8c66",
+    "birth": "a9f9812d95207714c2fc0573c3cde110db06e7c9b0c8df347c0c1dd5fa40106d",
+    "target": "5cf1116024e076704ddfa5450594262dad5ecdef65eca06eb0c6866df496bb84",
+    "bps_192": "fcd53a4479a4e7988b44a59001d4829ee4faa86a0bc5573b5e7932111ad4580b",
+    "bps_191": "969010af645150889a41796207ce96df97c47eabc2ae84d5efb0dfca45d3d593"
+  },
+  "changed_palette_bytes": 51,
+  "changed_tile_attributes": 40,
+  "antes": [
+    23.74,
+    19.93,
+    35.3,
+    44.53,
+    46.29,
+    31.59
+  ],
+  "depois": [
+    46.79,
+    50.15,
+    60.26,
+    69.95,
+    66.33,
+    56.05
+  ],
+  "migration": [
+    {
+      "room": [
+        4,
+        1
+      ],
+      "point": [
+        13,
+        10
+      ],
+      "objects": [
+        1,
+        6,
+        255
+      ],
+      "walk_and_resave": true
+    },
+    {
+      "room": [
+        4,
+        2
+      ],
+      "point": [
+        3,
+        3
+      ],
+      "objects": [
+        2,
+        255
+      ],
+      "walk_and_resave": true
+    }
+  ]
+}
