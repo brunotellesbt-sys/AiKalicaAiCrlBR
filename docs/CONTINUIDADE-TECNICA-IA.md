@@ -2,6 +2,8 @@
 
 As candidatas privadas Gen 1–4 Normal e Hard passaram pelos três percursos e pelo Continue direto de v10 e v11 para v12. A camada altera oito mapas, os dois zooms e o resgate de 540 casas. O [relatório com as provas e a reprodução](../Aqui/provas-gen1-4/ia3/pilotos/README.md) registra também nove outras pontas visitadas no mGBA e preservadas nesta etapa. A próxima entrega de mapa é a curva a leste ao norte do porto de Lavender. Combinar o desembarque com a IA 4 e os encontros e a AREA com a IA 5.
 
+As duas edições abriram os saves de cada recorte gravados no menu das campanhas #188 e #191. A AREA de Finneon e Lumineon agora indica o canal navegável de Sea465 em (178,99). A tela original só permitia acessar 32 dos 130 registros. A candidata usa cinco páginas e o marcador corrigido aparece na quarta. Na composição, preservar as pistas da IA 5, compartilhar a janela da legenda e repetir o teste no mGBA. O teste da AREA prepara o estado de espécie vista em uma cópia descartável.
+
 Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa de fundo e os atores, incorporar os deltas na ordem e testar os hashes resultantes. Os binários de campo v12 são privados. As cinco edições públicas seguem no pacote anterior.
 
 ## IA 1 · Publicação de Birth Island após o #190

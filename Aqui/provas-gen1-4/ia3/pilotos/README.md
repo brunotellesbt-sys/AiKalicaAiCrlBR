@@ -33,11 +33,25 @@ A ROM contém 48 intervalos novos e três destinos. A verificação leu as duas 
 
 Em cada edição, o ensaio preparou apenas a posição inicial dos três percursos da v11. O jogo gravou cada bateria pelo menu. A v12 abriu esse arquivo diretamente, salvou e abriu de novo. Os percursos da v12 somaram 280 passos, 12 travessias de divisa e sete colisões dirigidas contra recifes. A gravação inclui a aproximação, o movimento e quatro momentos da animação a partir da entrada. Em Sea465 a câmera cruza um mapa de duas linhas. A leitura da posição local ocorre depois da rolagem.
 
-Outras 15 baterias v10 por edição passaram diretamente para a v12, inclusive as enseadas de Lavender e as pousadas antigas. As verificações comparam a posição, a versão gravada e os 872 bytes de flags. Os 540 pontos têm prova de tabela. O teste nativo de migração v11 usou uma bateria por trecho e edição.
+Outras 15 baterias v10 por edição passaram diretamente para a v12, inclusive as enseadas de Lavender e as pousadas antigas. As verificações comparam a posição, a versão gravada e os 872 bytes de flags. Os 540 pontos têm prova de tabela. O teste nativo da v11 privada usou uma bateria por trecho e edição.
+
+Repetimos o teste com as campanhas públicas do #188 e do #191. Em cada versão, preparamos a posição inicial em Surf nas três faixas, gravamos pelo menu e reabrimos o jogo em ambas as edições. Cada um dos 12 saves públicos entrou na v12 por Continue e passou por outro ciclo de SAVE e Continue. O resgate manteve as flags e a posição nova. O arquivo contém 66 baterias, 478 PNGs e as tabelas e relatórios de controle. O ensaio de transferência cobre a migração costeira. As candidatas privadas não incorporam o restante da campanha do #191. Use cópias dos saves para reproduzir os testes.
 
 O marcador do jogador cobre parte do desenho. Por isso, conferimos a cor dos nove pontos a partir de outras posições e movemos o cursor para conferir a ponta no zoom 2×. Dos 36 subpixels, 35 passaram de rota para mar. O detalhe verde em (103,74) permaneceu. A auditoria dos 663 layouts conectados coincidiu antes e depois. Ela não cobre automaticamente todos os estados de scripts.
 
 [Provas das duas edições](provas.zip) · [Validação](../../../../tools/hoenn/test_surf_pilots.py) · [Preparador](../../../../tools/hoenn/prepare_surf_pilots.py)
+
+## Pokédex e canal de Sea465
+
+A ponta retirada em (176,99) ainda constava na AREA de Finneon e Lumineon. As 12 casas navegáveis restantes do mesmo mapa pertencem ao ponto (178,99). O percurso passou por (20,0) e (20,1) em Sea465 nos dois sentidos. Dos 20.312 bytes da tabela de localizações, só mudaram as duas coordenadas X. O mapa de origem e as tabelas de encontros continuam os mesmos.
+
+O teste no mGBA revelou um segundo defeito. Cada espécie tinha 130 registros válidos, mas a tela só mostrava os 32 primeiros. Sea465 era o 99º. A Gen 1–4 agora usa cinco páginas de 32, 32, 32, 32 e 2 marcadores, reaproveitando os mesmos 32 sprites. Em 1×, cima e baixo mudam de página. Em 2×, percorrem os pontos e atravessam a divisão das páginas. A alterna o zoom e B fecha a tela. A segunda linha da legenda cabe na janela revista.
+
+| Finneon na v11 Normal | Finneon na v12 Normal | Lumineon na v12 Hard |
+| --- | --- | --- |
+| ![Primeira página e legenda cortada](antes/area.png) | ![Quarta página da AREA](depois/area.png) | ![Sea465 com ampliação](depois/area-2x.png) |
+
+O [ensaio da Pokédex](area.py) usa uma cópia descartável da bateria de 24 insígnias da IA 2. A função nativa marca a espécie como vista para que seja possível consultar a AREA. Em seguida o ensaio usa o controle. Confirmamos a falha original, a volta circular, a mudança de página nos dois sentidos e os pixels do marcador nas duas escalas. Wailmer serviu de controle com uma única página de 32 pontos. O ensaio não mede taxa de encontro nem comprova a captura.
 
 ## Aplicação dos critérios ao restante do Atlas
 
@@ -49,7 +63,7 @@ A [triagem](triagem.tsv) agrupou 70 quadrados azuis de 2×2 em oito áreas cont�
 
 ## Reprodução e integração
 
-Usar ARM GCC 14.2.1, binutils, Pillow e a biblioteca mGBA. A fonte v11 é a privada do #180. A campanha #178 fornece a comparação das oito grades originais em cada edição. A cópia da v11 deve incluir os marcadores ocultos e os arquivos de compilação. A partir da raiz, definir V11, V12, ROMS161, CAMPANHA178, BRIDGE e OUT com caminhos absolutos. V12 e OUT devem apontar para novos diretórios de trabalho.
+Usar ARM GCC 14.2.1, binutils, Pillow e a biblioteca mGBA. A fonte v11 é a privada do #180. O gravador compara as oito grades originais com as da campanha #188. Para testar também o #191, aplica o BPS autenticado de Birth Island a uma cópia da mesma edição do #188. A cópia da v11 deve incluir os marcadores ocultos e os arquivos de compilação. Os diretórios de ROMs contêm Normal.gba e Hard.gba. A partir da raiz, definir V11, V12, ROMS161, CAMPANHA188, BRIDGE e OUT com caminhos absolutos. V12 e OUT devem apontar para novos diretórios de trabalho.
 
 ```sh
 set -eu
@@ -66,7 +80,9 @@ python3 tools/hoenn/audit_neighbor_layouts.py --source "$V12" --output "$OUT/dep
 python3 "$d/inventario.py" "$V12" "$OUT/triagem.tsv"
 cmp "$d/triagem.tsv" "$OUT/triagem.tsv"
 for ed in Normal Hard; do
-    python3 "$d/percorrer.py" "$V11" "$V12" "$ROMS161/$ed.gba" "$CAMPANHA178/$ed.gba" "$BRIDGE" "$ed" "$OUT/provas/$ed"
+    python3 "$d/percorrer.py" "$V11" "$V12" "$ROMS161/$ed.gba" "$CAMPANHA188/$ed.gba" "$BRIDGE" "$ed" "$OUT/provas/$ed"
+    python3 "$d/area.py" "$V11" "$ROMS161/$ed.gba" "$BRIDGE" "$ed" 11 "$OUT/provas/$ed/area/v11"
+    python3 "$d/area.py" "$V12" "$ROMS161/$ed.gba" "$BRIDGE" "$ed" 12 "$OUT/provas/$ed/area/v12"
     python3 "$d/pontas.py" "$V12" "$ROMS161/$ed.gba" "$BRIDGE" "$ed" "$OUT/pontas/$ed"
 done
 python3 "$d/empacotar.py" "$OUT/provas" "$OUT/antes.json" "$OUT/depois.json" "$OUT/provas.zip"
@@ -79,5 +95,9 @@ Os testes do repositório conferem as provas arquivadas. O relógio, as animaç�
 | --- | --- |
 | Normal | `79eecd8bcbc0216a82a636cb6c43613bd3a857c9264bc0a2c7b681e458e020f1` |
 | Hard | `68ad2887a7b4e3aaba9806b47dd563fd0d64b3c6ac50434ab82461ffdecd2510` |
+
+O ELF da v12 tem SHA-256 `858bbb45784fd3919e473b5dac5c804273a86ff22b1824ef0ccb97524f87d522`. A ROM compilada antes da aplicação dos dois perfis tem SHA-256 `2017ec32886fca621f5315f307c1e6389d94da2681265e34f8cdaa823556dcdb`. Uma cópia intermediária sem a paginação final precisa ser refeita a partir da v11. O preparador recusa seu reaproveitamento.
+
+Na campanha integrada, preservar as pistas de habitat da IA 5. O rodapé de três linhas de tiles já está presente nessa base. Incorporar a navegação e o contador sem duplicar a janela nem sobrescrever as pistas. Repetir os testes com as pistas e com Wailmer, Finneon e Lumineon no binário integrado.
 
 A IA 1 deve conciliar a nova tabela de migração, a versão de geometria e os mapas com a campanha e repetir as provas nos binários integrados. A curva de Surf para leste ao norte do porto de Lavender e o desembarque da Moon-Dream Cave continuam pendentes. Combinar a entrada com a IA 4 e conferir os encontros e a AREA com a IA 5. As salas internas do #184 usam as portas anteriores.
