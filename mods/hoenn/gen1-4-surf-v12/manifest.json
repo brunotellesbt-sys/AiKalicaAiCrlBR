@@ -1,0 +1,30 @@
+{
+  "Normal": {
+    "parent_sha256": "ed2b720299aa31672372124d2398118e998be7d5adbfdcc2353b9f83f5e1dd43",
+    "pages_sha256": "58bd7994906296d2f5fb915f9d4d647cad3a6fbbbc1d901820e48dc46cf83251",
+    "rom_sha256": "49eeadd5be02cf277c85abad3bcb11dceed1e02e90b9acf8bc434fa755f787b4",
+    "chart_sha256": "44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1",
+    "migration_sha256": "3f4b44ed80d5fd776a197ba0cf35851e0f01d5c6a0e02b7a7815614c2aec1d27",
+    "area_offsets": [
+      9470744,
+      9473216
+    ],
+    "area_sha256": "e3efce198a0b38e889a73548b79a61cbac368810ba9aa83eb08a6d0f87220edd",
+    "patch": "Normal.bps",
+    "patch_sha256": "334419e3d863fe2f907e7fd2d0814f64445880eb0c9dab14c78a73eb7dde720d"
+  },
+  "Hard": {
+    "parent_sha256": "ea7caf1eeabcb7c5a92b3845ca82c0f2955e165f8268c347ca9c593e93ce477e",
+    "pages_sha256": "77ed033199ce7841c1dc958e8a642b5de2396ea27f0e786092a0006c0e6d1aec",
+    "rom_sha256": "86ac1d6aa82c932b6ceac3a3e47e03c0f461e4cd3db2a6fce505e066e0d75224",
+    "chart_sha256": "44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1",
+    "migration_sha256": "3f4b44ed80d5fd776a197ba0cf35851e0f01d5c6a0e02b7a7815614c2aec1d27",
+    "area_offsets": [
+      9470744,
+      9473216
+    ],
+    "area_sha256": "e3efce198a0b38e889a73548b79a61cbac368810ba9aa83eb08a6d0f87220edd",
+    "patch": "Hard.bps",
+    "patch_sha256": "01110d57cc535399c583629fc2b5040a8fdd2bbf4d004467d8a9e406038880a8"
+  }
+}

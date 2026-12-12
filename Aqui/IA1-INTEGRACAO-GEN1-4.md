@@ -1,5 +1,13 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 1 · Surf v12 e as cinco páginas da AREA
+
+A distribuição parte da campanha do #200. Integra os três recortes marítimos do #194 com a paginação do #202. A Normal começa por `49eeadd5` e a Hard por `86ac1d6a`. O [pacote de montagem e testes](../mods/hoenn/gen1-4-surf-v12/README.md) inclui os patches cumulativos, os hashes e os percursos por edição.
+
+Para retomar uma partida, faça uma cópia do `.sav`, abra **Continue** e salve pelo menu. Em cada edição, as três partidas de Surf passaram pelos canais preservados e voltaram à origem após a migração. Os 18 saves das versões 9 e 10 conservaram os destinos anteriores. [Saves de Surf](../mods/hoenn/gen1-4-surf-v12/native/saves.zip) · [Atlas atualizado](../mods/hoenn/gen1-4-surf-v12/mapa.png)
+
+Na Pokédex, use cima e baixo para virar as páginas da AREA de Finneon ou Lumineon. Com o zoom ligado, as setas percorrem cada registro. O canal de Sea465 em (178, 99) tem encontros confirmados para os dois peixes. A curva de Lavender e a mudança da entrada da Moon-Dream Cave continuam separadas desta montagem.
+
 ## IA 1 · Lavender, Lavaridge, Norman e Steven
 
 Se uma partida antiga ficou presa na escada da oficina, guarde uma cópia do arquivo `.sav`. Abra a edição correspondente, escolha **Continue** e desça duas casas. O corredor à esquerda leva à porta da torre. Um estado instantâneo do emulador pode restaurar os blocos antigos. Em Lavaridge, a plataforma de Flannery ficou vermelha e os poços ganharam uma borda dourada.

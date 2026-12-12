@@ -3,10 +3,13 @@ import hashlib
 import json
 from pathlib import Path
 from runpy import run_path
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[2]
 PACKS = ROOT / 'mods/hoenn'
 DIRECTORY = PACKS / 'gen1-4-atlas-campaign'
+V12 = PACKS / 'gen1-4-surf-v12'
+PAGES = PACKS / 'gen1-4-area-paginas'
 V11 = PACKS / 'gen1-4-campaign-v11'
 BIRTH = PACKS / 'gen1-4-birth-island'
 DEOXYS = ROOT / 'Aqui/provas-gen1-4/ia4/deoxys'
@@ -185,6 +188,60 @@ def install_interiors(parent, edition, installer):
     return bytes(rom)
 
 
+def install_surf_v12(parent, edition, installer):
+    """Apply the cumulative Surf + AREA patch only after proving the #200 campaign."""
+    meta = json.loads((V12 / 'manifest.json').read_bytes())[edition]
+    pages = json.loads((PAGES / 'manifest.json').read_bytes())[edition]
+    digest = hashlib.sha256(parent).hexdigest()
+    if (digest != meta['parent_sha256'] or digest != pages['parent_sha256']
+            or hashlib.sha256((PAGES / f'{edition}.bps').read_bytes()).hexdigest() != pages['bps_sha256']
+            or pages['rom_sha256'] != meta['pages_sha256']):
+        raise ValueError(f'Unexpected paged AREA base or patch for {edition}')
+    result = installer['checked_patch'](parent, V12, edition, meta)
+    if (len(result) != len(parent)
+            or hashlib.sha256(result[0x90495c:0x9098b4]).hexdigest() != meta['area_sha256']
+            or hashlib.sha256((V12 / 'mapa.png').read_bytes()).hexdigest() != meta['chart_sha256']):
+        raise ValueError(f'Unexpected cartridge, AREA or chart for {edition}')
+
+    def evidence(name):
+        row = json.loads((V12 / 'native' / f'{name}.json').read_bytes())[edition]
+        if row['rom_sha256'] != meta['rom_sha256']:
+            raise ValueError(f'Wrong {name} evidence for {edition}')
+        return row
+
+    legacy, lookup = evidence('legacy'), evidence('lookup')
+    trips = evidence('percursos')
+    routes = trips['trechos']
+    if (len(legacy['casos']) != 18 or set(legacy['atlas']) != {'mapa', 'pokedex'}
+            or any(r['flags_preservadas'] != 872 for r in legacy['casos'].values())
+            or len(lookup['removed']) != 8 or sum(lookup['removed'].values()) != 540
+            or lookup['retained'] != 1448 or lookup['scenery'] != 577
+            or trips['geometria'] != 12 or set(routes) != {'paralela', 'largo', 'recife'}
+            or sum(r['passos'] for r in routes.values()) != 280
+            or sum(r['colisoes'] for r in routes.values()) != 7
+            or any(len(r['fronteiras']) != 4 or r['bytes_flags_preservados'] != 872
+                   or r['save_200'] == r['save_v12'] for r in routes.values())):
+        raise ValueError(f'Incomplete Surf or save checks for {edition}')
+    with ZipFile(V12 / 'native/saves.zip') as archive:
+        for route, row in routes.items():
+            for version in ('200', 'v12'):
+                battery = archive.read(f'{edition}-{route}-{version}.sav')
+                if len(battery) != 131072 or hashlib.sha256(battery).hexdigest() != row[f'save_{version}']:
+                    raise ValueError(f'Unexpected {edition} {route} battery for {version}')
+    dex, field = evidence('pokedex'), evidence('field')
+    if (dex['especies'] != 493 or dex['total'] != 975 or len(dex['entradas']) != 18
+            or [(f['dex'], f['badges']) for f in field['sea465']] != [(456, 5), (457, 12)]
+            or any(f['atlas'] != [178, 99] for f in field['sea465'])
+            or {r['dex'] for r in field['darkrai']['legacy']} != {488, 491, 492}):
+        raise ValueError(f'Incomplete encounters or AREA evidence for {edition}')
+    for species in ('456', '457'):
+        points = dex['entradas'][species]
+        if (points['paginas'] != [32, 32, 32, 32, 2] or points['centros_conferidos'] != 130
+                or points['passos_zoom'] != 260 or points['registro_99'] != [24417, 178, 99]):
+            raise ValueError(f'Incorrect AREA pagination for {edition} #{species}')
+    return result
+
+
 def stage(games, profiles):
     installer = run_path(str(PACKS / 'porygon-prayer/install.py'))
     manifest = json.loads((DIRECTORY / 'validation.json').read_bytes())['editions']
@@ -216,7 +273,8 @@ def stage(games, profiles):
         campaign = install_v11(result, edition, installer)
         birth = install_birth_island(campaign, edition, installer)
         recovered = install_ticket_recovery(campaign, birth, edition, installer)
-        outputs[name] = install_interiors(recovered, edition, installer)
+        interiors = install_interiors(recovered, edition, installer)
+        outputs[name] = install_surf_v12(interiors, edition, installer)
     profiles = profiles.copy()
     for name, rom in outputs.items():
         (games / name).write_bytes(rom)
