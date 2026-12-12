@@ -2,7 +2,7 @@
 
 ## Golpes de Scarlet e Violet nas cinco ROMs
 
-**Em andamento desde 12/12/2026.** A [primeira auditoria nas duas Gen 1–4](golpes/README.md) cobre 685 golpes, 701 IDs de espécies e formas, três golpes em batalha e seis saves. A implementação segue pendente. A IA 5 responde pela atualização e pelos testes na Gen 1–4 Normal e Hard, na Gen 1–9 Normal e Hard e na edição TESTE. Seguir o [planejamento de golpes e os critérios de aceite](../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).
+**Em andamento desde 12/12/2026.** A [primeira auditoria nas duas Gen 1–4](golpes/README.md) cobre 685 golpes, 701 IDs de espécies e formas, três golpes em batalha e seis saves. A [correção do tutor de Two Island](golpes/menus/README.md) inclui 16 saves da prova de aprendizado, reaprendizado e retorno ao campo. A integração segue pendente. A IA 5 responde pela atualização e pelos testes na Gen 1–4 Normal e Hard, na Gen 1–9 Normal e Hard e na edição TESTE. Seguir o [planejamento de golpes e os critérios de aceite](../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).
 
 1. Comparar a versão atual de Scarlet e Violet com os dados compilados de cada edição. Registrar diferenças por espécie, forma, método de aprendizado e equipe, incluindo os casos ausentes da referência.
 2. Atualizar os repertórios e a categoria de cada golpe. Na Gen 1–4, preservar o limite de espécies e permitir os golpes posteriores compatíveis. Conferir se a categoria exibida e os atributos usados no cálculo de dano seguem a regra de cada golpe.

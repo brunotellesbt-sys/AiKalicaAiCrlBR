@@ -17,18 +17,23 @@ sys.path.insert(0, str(TOOLS))
 from recover_ia6_avatar_saves import checksum, sections
 
 
-def moves(raw):
+def latest_slot(raw):
     slots = [sections(raw, i) for i in (0, 1)]
-    slot = max(slots, key=lambda s: struct.unpack_from("<I", raw, s[0] + 4092)[0])
-    start = slot[1]
+    return max(slots, key=lambda s: struct.unpack_from("<I", raw, s[0] + 4092)[0])
+
+
+def moves(raw, position=(7, 13, 35, 74), species=None):
+    start = latest_slot(raw)[1]
     assert checksum(raw, start) == struct.unpack_from("<H", raw, start + 4086)[0]
-    assert struct.unpack_from("<hhBB", raw, start) == (7, 13, 35, 74)
+    assert struct.unpack_from("<hhBB", raw, start) == position
     mon = start + 568
     pid, owner = struct.unpack_from("<II", raw, mon)
     order = list(permutations(range(4)))[pid % 24]
     words = struct.unpack_from("<12I", raw, mon + 32)
     decoded = struct.pack("<12I", *(v ^ pid ^ owner for v in words))
     assert sum(struct.unpack("<24H", decoded)) & 0xFFFF == struct.unpack_from("<H", raw, mon + 28)[0]
+    if species is not None:
+        assert struct.unpack_from("<H", decoded, 12 * order.index(0))[0] & 2047 == species
     return list(struct.unpack_from("<4H4B", decoded, 12 * order.index(1)))
 
 

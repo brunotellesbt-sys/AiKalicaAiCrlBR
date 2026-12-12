@@ -17,3 +17,5 @@ for f in manifest.json Normal.bps Hard.bps; do cmp "$p/$f" "$candidatas/$f" || e
 ```
 
 O [manifesto](manifest.json) identifica cada entrada, patch e saída. O gerador confere os hashes de origem, os comandos originais e a reaplicação de cada BPS. A IA 1 cuida da integração e da publicação.
+
+[Ensaio no mGBA, instruções, relatórios e 16 saves](../../../Aqui/ia5-camaras-e-treino/golpes/menus/README.md) · A Normal e a Hard passaram nas duas opções de pagamento, na desistência em duas posições da equipe e no retorno a Surf e à batalha.
