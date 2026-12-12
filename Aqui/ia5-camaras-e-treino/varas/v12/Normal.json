@@ -1,0 +1,66 @@
+{
+  "parent_sha256": "49eeadd5be02cf277c85abad3bcb11dceed1e02e90b9acf8bc434fa755f787b4",
+  "rom_sha256": "0929b7860ce7542c05d026bbe72a76015603603976c43b28e29145875d1a9f1e",
+  "bps_sha256": "8201e07b61c8e22aad413d469c7edafd0097c8f3dd575cc87ba3010431547a21",
+  "entregas": [
+    {
+      "origem": "Dewford",
+      "destino": "Vermilion",
+      "v12": 2,
+      "corrigida": 1,
+      "save": "ca13cd0a65c09b046e2564ad3648689c910115186f6f95d9ee575aa5d6e01c23"
+    },
+    {
+      "origem": "Route118",
+      "destino": "Fuchsia",
+      "v12": 1,
+      "corrigida": 1,
+      "save": "5dda70ed8c8c2bdc06ed6984a22caf1b42a8cbf0f9a05a4ae9605528317151f5"
+    },
+    {
+      "origem": "Mossdeep",
+      "destino": "Route12",
+      "v12": 2,
+      "corrigida": 1,
+      "save": "4c66fee8c82e07bd503f56215bfb7ea083399f2072174500252dd7e87d681fe8"
+    },
+    {
+      "origem": "Vermilion",
+      "destino": "Dewford",
+      "v12": 2,
+      "corrigida": 1,
+      "save": "f6cc89ede828dcb31704075b793c99a399cd95ef51c1cb675babe6d760fa96a1"
+    },
+    {
+      "origem": "Fuchsia",
+      "destino": "Route118",
+      "v12": 1,
+      "corrigida": 1,
+      "save": "ef22c30211131cfab46bfbeb10a7ef752db29874abe152823374c1e46d02dedf"
+    },
+    {
+      "origem": "Route12",
+      "destino": "Mossdeep",
+      "v12": 2,
+      "corrigida": 1,
+      "save": "20c339a388ff491ff9cf16f2469c496ca08f0b5b6e314da1e138e7bc989723bd"
+    }
+  ],
+  "capturas": [
+    {
+      "vara": 709,
+      "especie": 298,
+      "origem": "360e3e2583b5f68df0fba948958677d942a4252d278554639562ab87a464fe6e"
+    },
+    {
+      "vara": 710,
+      "especie": 91,
+      "origem": "043c1acdd358022e4a6ca0f8e6bf66949c3995293bbd7f29add04d1aae394261"
+    },
+    {
+      "vara": 711,
+      "especie": 321,
+      "origem": "34ac6a7a6e238da2c80f553955502ec44df52bec4b1635edd90471f1a4810aac"
+    }
+  ]
+}

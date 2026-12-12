@@ -8,6 +8,14 @@
 | Good Rod | Rota 118 | Fuchsia | 1 | 1 |
 | Super Rod | Mossdeep | Rota 12 | 2 | 1 |
 
+## Retomada na v12 do #205
+
+O #205 partiu da campanha do #200 e incluiu a paginação do #202. A correção das varas entrou na main separadamente pelo #204. **A v12 distribuída ainda entregava duas Old Rods e duas Super Rods.** A IA 5 preparou [patches para essa base](../../../mods/hoenn/gen1-4-varas/README.md).
+
+Nas duas edições, o mGBA abriu os seis saves da primeira entrega, visitou o fornecedor da outra região e comparou a v12 com a candidata. O teste posiciona o personagem perto do segundo fornecedor e usa os controles na aproximação, conversa e saída. A candidata manteve uma unidade nas duas ordens após novo SAVE e Continue. Reabrimos também as três capturas de cada edição e conferimos a posição, a vara, o atalho e a Pokédex.
+
+[Normal v12](v12/Normal.json) · [Hard v12](v12/Hard.json) · [12 saves depois do segundo pescador](v12/saves.zip) · [Ensaio](retomar_v12.py)
+
 ## Caminho e persistência
 
 Nas duas edições, cada região foi a primeira em uma cópia independente da bateria de [24 insígnias](../../provas-ia2-gen1-4/24-insignias). A IA 5 posicionou o personagem do lado de fora de cada casa ou perto do pescador ao ar livre. A entrada, o caminho até o ator, a conversa e a saída usam os controles. A troca entre cidades foi preparada. A prova não cobre a viagem completa entre elas.

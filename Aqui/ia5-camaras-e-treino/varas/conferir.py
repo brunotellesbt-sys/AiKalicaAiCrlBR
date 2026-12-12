@@ -72,8 +72,32 @@ def verify(z, ed):
     print(f"{ed} · 6 entregas e 3 capturas conferidas nas baterias")
 
 
+def verify_v12(z, ed):
+    data = json.loads((HERE / "v12" / f"{ed}.json").read_bytes())
+    meta = json.loads((PACK / "v12/manifest.json").read_bytes())[ed]
+    parent = json.loads((PACK.parent / "gen1-4-surf-v12/manifest.json").read_bytes())[ed]
+    patch = (PACK / "v12" / f"{ed}.bps").read_bytes()
+    assert meta["parent_sha256"] == parent["rom_sha256"] and meta.items() <= data.items()
+    assert sha256(patch).hexdigest() == meta["bps_sha256"]
+    assert patch[:-12] == (PACK / f"{ed}.bps").read_bytes()[:-12]
+    for i, (row, first, second) in enumerate(
+        zip(data["entregas"], HOENN + KANTO, KANTO + HOENN, strict=True)
+    ):
+        assert (row["origem"], row["destino"]) == (first, second)
+        assert row["v12"] == (2, 1, 2)[i % 3] and row["corrigida"] == 1
+        read(z, ed, first, row["save"], second, (HOENN if i < 3 else KANTO)[: i % 3 + 1])
+    records = json.loads((HERE / f"{ed}.json").read_bytes())
+    for row, original in zip(data["capturas"], records["pesca"], strict=True):
+        assert row == dict(vara=original["vara"], especie=original["especie"], origem=original["save"])
+    print(ed, "· 6 baterias após o segundo fornecedor na v12")
+
+
 if __name__ == "__main__":
     with ZipFile(HERE / "saves.zip") as archive:
         assert len(archive.namelist()) == 18
         for ed in ("Normal", "Hard"):
             verify(archive, ed)
+    with ZipFile(HERE / "v12/saves.zip") as archive:
+        assert len(archive.namelist()) == 12
+        for ed in ("Normal", "Hard"):
+            verify_v12(archive, ed)
