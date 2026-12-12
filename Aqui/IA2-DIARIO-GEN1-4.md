@@ -1,5 +1,11 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 12/12/2026 · Duas ordens, quatro portos e reencontros
+
+A candidata de campanha do #183 passou pelas quatro travas antes das insígnias 7, 11, 15 e 18 nas duas ordens, na Normal e na Hard. Foram 136 batalhas e 138 saves reabertos no mGBA com avanço rápido e texto FAST. Bugsy e Oak concentraram as 14 derrotas de ginásio. A retomada preservou os portos e as insígnias em todas elas. No pós-jogo, a segunda etapa de Porygon conservou as quatro vitórias.
+
+O teste isolado em Pallet começou com Swampert 37 e 129 PS. Com cinco reservas nos níveis 8 a 10, May abriu com Mudkip 8. Na cópia com Swampert sozinho, May abriu com Swampert 37. O controle passou de três vitórias para três derrotas em cada edição. Com a equipe de Blastoise e o protagonista Red recuperado, a última Leaf da Rota 19 venceu na Hard e perdeu na Normal. As partidas partiram de marcos antigos com atalhos, em trechos independentes. [Percursos e limitações](provas-ia2-gen1-4/campanha-portos/README.md) · [Tabela dos combates](provas-ia2-gen1-4/campanha-portos/batalhas.tsv)
+
 ## 11/12/2026 · Concursos, arenas e Hall da Fama
 
 Fechamos os 12 IDs restantes da fila nas duas edições. Dez tiveram entrada e saída pelo evento. ContestHall é a base das cinco categorias e a Rota 104 protótipo tem uma única casa sem acesso identificado. São 142 percursos na candidata corrigida e 141 na pública por edição. As 32 baterias incluem os retornos aos saguões e o título de Hoenn depois do Continue. [Matriz, capturas e reprodução](provas-ia2-gen1-4/salas-de-evento/README.md)
