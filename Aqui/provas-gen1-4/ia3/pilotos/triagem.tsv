@@ -1,0 +1,87 @@
+tipo	pixels	casas_na_janela	vizinhos_externos	mapas	usos	triagem
+faixas	109,73 109,74 110,73 110,74 111,73 111,74 112,73 112,74 113,73 113,74 114,73 114,74	648	2	Sea244 Sea245	JourneyAtlasSwimmer15	preservar
+faixas	116,59 116,60 117,59 117,60 118,59 118,60 119,59 119,60 120,59 120,60	540	2	Cave08 Scene015 Sea120 Sea121 Sea124 Sea143 Sea144 Sea150	JourneyAtlasSwimmer11 | cave | stamp	preservar
+faixas	123,59 123,60 124,59 124,60 125,59 125,60 126,59 126,60 127,59 127,60 128,59 128,60 129,59 129,60 130,59 130,60 131,59 131,60 132,59 132,60 133,59 133,60 134,59 134,60	1332	5	Cave08 Scene018 Sea122 Sea123 Sea124 Sea125 Sea144 Sea145 Sea146	JourneyAtlasSwimmer50 | JourneyTeam_Trainer1541 | cave | piso sem Surf | stamp	preservar
+faixas	127,84 127,85 127,86 127,87 127,88 127,89 128,84 128,85 128,86 128,87 128,88 128,89 129,84 129,85 129,86 129,87 130,84 130,85 130,86 130,87 131,84 131,85 131,86 131,87 132,78 132,79 132,80 132,81 132,82 132,83 132,84 132,85 132,86 132,87 133,78 133,79 133,80 133,81 133,82 133,83 133,84 133,85 133,86 134,78 134,79 134,80 134,81 134,82 134,83 134,84 134,85 134,86	2952	6	Coast09 Coast10 Coast17 Coast19 DiveOrigens Scene045 Scene046 Scene051 Scene056 Scene063 Scene067 Sea274 Sea278 Sea282 Sea287 Sea295 Sea306 Sea308 Sea312 Sea313 Sea320 Sea327 Sea328 Sea331 Sea332 Sea334 Sea342 Sea361 Sea362 Sea363 Sea372 Sea373 Sea380 Sea384 Sea385	JourneyAtlasSwimmer25 | MossdeepCity | Route125 | Route127 | adapter | dive | piso sem Surf | stamp	preservar
+faixas	134,53 134,54 134,55 134,56 135,53 135,54 135,55 135,56	444	3	Cave09 Sea065 Sea102	cave | piso sem Surf	preservar
+faixas	157,97 157,98 157,99 157,100 157,101 157,102 158,97 158,98 158,99 158,100 158,101 158,102 159,97 159,98 159,99 159,100 159,101 159,102	1020	4	Coast28 Scene072 Sea472 Sea482 Sea485	JourneyAtlasSwimmer81 | SevenIsland_Frlg | adapter | piso sem Surf | stamp	preservar
+faixas	185,79 185,80 186,79 186,80 187,79 187,80	348	4	Coast05 Sea280 Sea285 Sea300 Sea301 Sea304	FiveIsland_Frlg | adapter	preservar
+faixas	203,62 203,63 203,64 204,62 204,63 204,64	348	4	Scene027 Sea199	piso sem Surf | stamp	preservar
+ponta	13,90	48	1	DiveDimensoes	dive	preservar
+ponta	14,100	48	1	DiveAbismo	dive	preservar
+ponta	16,77	48	1	Coast15 Scene041	Route115 | adapter | stamp	preservar
+ponta	16,84	48	1	Scene048 Sea322	stamp	preservar
+ponta	23,97	48	1	Sea430		revisar em campo
+ponta	33,51	48	1	Sea053 Sea062	JourneyAtlasSwimmer7	preservar
+ponta	57,98	48	1	Coast31	SlateportCity | adapter	preservar
+ponta	57,101	48	1	Sea479		revisar em campo
+ponta	68,58	48	1	Scene020 Sea112 Sea113	stamp	preservar
+ponta	91,98	48	1	Sea448		revisar em campo
+ponta	93,39	0	0		arte fora da malha gerada	preservar
+ponta	93,98	0	0		arte fora da malha gerada	preservar
+ponta	94,40	0	0		arte fora da malha gerada	preservar
+ponta	95,98	0	0	Sea455	arte fora da malha gerada	preservar
+ponta	96,37	48	1	Coast07 Sea000	JourneyAtlasSwimmer63 | adapter	preservar
+ponta	96,38	48	1	Coast07	JourneyRoute12Shipyard | adapter	preservar
+ponta	96,40	0	0		arte fora da malha gerada	preservar
+ponta	96,42	48	1	Coast08	JourneyRoute12Shipyard | adapter	preservar
+ponta	96,99	48	1	Sea455		revisar em campo
+ponta	98,39	48	1	Coast22	Route12_Frlg | adapter	preservar
+ponta	108,49	60	2	Cave04 Scene005 Sea047	cave | continuação sob a arte | junção | stamp	preservar
+ponta	110,50	48	1	Cave04	cave | piso sem Surf	preservar
+ponta	114,85	48	1	Sea323		revisar em campo
+ponta	114,92	48	1	Coast18	Route126 | adapter	preservar
+ponta	118,89	48	1	Sea382	JourneyAtlasSwimmer40	preservar
+ponta	119,103	60	2	Cave01 Sea466	cave | continuação sob a arte | junção	preservar
+ponta	119,106	48	1	Cave01	cave | continuação sob a arte | piso sem Surf	preservar
+ponta	123,58	48	1	Cave08	cave | piso sem Surf	preservar
+ponta	125,69	48	1	DiveMares	dive	preservar
+ponta	129,109	48	1	Cave03	cave | piso sem Surf	preservar
+ponta	131,39	48	1	Coast12	OneIsland_Frlg | adapter	preservar
+ponta	133,89	48	1	Scene063	continuação sob a arte | stamp	preservar
+ponta	134,98	48	1	DiveProfundezas	dive	preservar
+ponta	135,41	0	0		arte fora da malha gerada	preservar
+ponta	135,42	0	0		arte fora da malha gerada	preservar
+ponta	135,48	48	1	Coast13	OneIsland_TreasureBeach_Frlg | adapter	preservar
+ponta	135,60	48	1	Scene018	piso sem Surf | stamp	preservar
+ponta	136,85	48	1	Scene051	piso sem Surf | stamp	preservar
+ponta	137,56	48	1	Cave09	JourneyTeam_Trainer1509 | cave | piso sem Surf	preservar
+ponta	140,90	48	1	Scene065	stamp	preservar
+ponta	141,39	48	1	Sea014		revisar em campo
+ponta	141,109	60	2	Cave07	cave | continuação sob a arte | junção | piso sem Surf	preservar
+ponta	141,111	48	1	Cave07	cave | continuação sob a arte | piso sem Surf	preservar
+ponta	156,68	48	1	Sea224	FourIsland_Frlg	preservar
+ponta	157,69	48	1	Sea224 Sea229		revisar em campo
+ponta	160,68	48	1	Sea210 Sea216	JourneyAtlasSwimmer67	preservar
+ponta	161,73	48	1	Cave12	cave | piso sem Surf	preservar
+ponta	162,56	48	1	Cave10	cave | piso sem Surf	preservar
+ponta	163,43	48	1	Coast33	TwoIsland_Frlg | adapter	preservar
+ponta	163,105	48	1	Coast29	SevenIsland_TanobyRuins_Frlg | adapter	preservar
+ponta	166,94	48	1	Cave15	cave | piso sem Surf	preservar
+ponta	168,106	48	1	Sea491		revisar em campo
+ponta	169,43	48	1	Sea025		revisar em campo
+ponta	170,49	48	1	Cave02	cave | piso sem Surf	preservar
+ponta	173,80	48	1	Cave14	cave | piso sem Surf	preservar
+ponta	174,72	48	1	Scene037	JourneyTeam_Trainer1516 | piso sem Surf | stamp	preservar
+ponta	178,71	48	1	Scene038	piso sem Surf | stamp	preservar
+ponta	180,93	48	1	Cave16	cave | piso sem Surf	preservar
+ponta	182,73	48	1	Cave13	cave | piso sem Surf	preservar
+ponta	183,50	48	1	Scene009 Sea043	stamp	preservar
+ponta	185,77	48	1	Scene043	JourneyTeam_Trainer1522 | stamp	preservar
+ponta	188,91	48	1	Scene066	JourneyTeam_Trainer1524 | piso sem Surf | stamp	preservar
+ponta	189,50	0	0		arte fora da malha gerada	preservar
+ponta	189,78	48	1	Scene040	piso sem Surf | stamp	preservar
+ponta	191,80	48	1	Scene040 Sea304	stamp	preservar
+ponta	192,50	0	0		arte fora da malha gerada	preservar
+ponta	193,96	48	1	Coast30	SixIsland_Frlg | adapter	preservar
+ponta	197,78	48	1	Cave17	cave | piso sem Surf	preservar
+ponta	199,111	48	1	Cave06	cave | piso sem Surf	preservar
+ponta	200,109	60	2	Cave06	cave | continuação sob a arte | junção | piso sem Surf	preservar
+ponta	200,111	60	2	Cave06	cave | continuação sob a arte | junção | piso sem Surf	preservar
+ponta	205,53	48	1	Scene014	JourneyTeam_Trainer1512 | piso sem Surf | stamp	preservar
+ponta	209,86	60	2	Cave00 Scene060	cave | continuação sob a arte | junção | stamp	preservar
+ponta	210,64	60	2	Cave05	cave | continuação sob a arte | junção | piso sem Surf	preservar
+ponta	210,66	60	2	Cave05	cave | continuação sob a arte | junção | piso sem Surf	preservar
+ponta	210,87	60	2	Cave00	cave | continuação sob a arte | junção | piso sem Surf	preservar
+ponta	211,66	48	1	Cave05	cave | piso sem Surf	preservar
+ponta	211,87	48	1	Cave00	cave | piso sem Surf	preservar
