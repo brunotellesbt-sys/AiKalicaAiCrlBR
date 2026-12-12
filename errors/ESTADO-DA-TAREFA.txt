@@ -1,3 +1,7 @@
+12/12/2026 · IA 4 · Blocos antigos ao retomar salas com banco privado
+
+Pedido do autor — “Continue”. Nas duas Gen 1–4 do #183, abrir uma partida do #161 dentro da sala de Jirachi ou de Heatran restaurava 157 ou 156 blocos incompatíveis. Na primeira candidata do jardim de Shaymin o passo para cima em (11, 27) também ficava bloqueado. A rotina interiores-continue.s descarta a visão salva só nos quatro interiores renumerados e remove a névoa antiga na sala de Shaymin. Os testes de dois Continues, posição, captura e saída passaram no mGBA. Os hashes c939de9b e 513f0b24 estão em mods/hoenn/gen1-4-fiery-victory/interiores.json. Reprodução e provas em Aqui/provas-gen1-4/ia4/camaras/interiores/. Pendente a ligação marítima com a IA 3, seguida da mudança das portas e da AREA.
+
 11/12/2026 · IA 3 · Saves anteriores ao recorte de Lavender
 As 1.836 casas cortadas não cobriam duas enseadas de Scene016. A busca por saída incluiu os tiles secos e identificou mais 25 e 330 posições isoladas. A migração v11 recompilada inclui ambas e as três posições dos novos nadadores. As provas de campo distinguem a campanha pública #161, a candidata privada v11 e a conferência das coordenadas sobre o #169. A integração da campanha e a publicação seguem com a IA 1. Arquivos em Aqui/provas-gen1-4/ia3/lavender-v10/.
 

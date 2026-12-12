@@ -1,5 +1,7 @@
 # Heatran em Fiery Path e Jirachi na Victory Road
 
+A [candidata posterior com os interiores de Moon-Dream e Gratitude](interiores.md) corrige a exibição de saves antigos de Heatran e Jirachi. Os resultados abaixo documentam a entrega do #177.
+
 Nas candidatas Gen 1–4 Normal e Hard, a porta lateral de Fiery Path leva à galeria termal de Heatran. Em Victory Road de Hoenn, a passagem do primeiro andar leva à câmara de Jirachi, com uma abertura para o céu. Os dois encontros exigem oito insígnias de Hoenn. Quem salvou dentro da sala antiga reaparece na mesma posição e pode sair para o novo destino.
 
 | Espécie | Acesso e porta | Ponto na AREA | Capturas do emulador |

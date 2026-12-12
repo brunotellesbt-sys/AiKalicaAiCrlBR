@@ -1,0 +1,58 @@
+{
+  "edition": "Hard",
+  "rom_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+  "base_save_sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+  "cases": [
+    {
+      "dex": 488,
+      "species": "SPECIES_CRESSELIA",
+      "room": "JourneyLegendRoom0488",
+      "position": [
+        4,
+        19
+      ],
+      "flag": "0x1b0c",
+      "parent": "JourneySanctuaryEclipse",
+      "returned": [
+        4,
+        4
+      ],
+      "save": "Hard-488.sav",
+      "sha256": "0bd366a46b1d8846601feb56eb1c0b0b3a7536fa2b69dcb10ddc7d0d816f4636"
+    },
+    {
+      "dex": 491,
+      "species": "SPECIES_DARKRAI",
+      "room": "JourneyLegendRoom0491",
+      "position": [
+        15,
+        5
+      ],
+      "flag": "0x1afb",
+      "parent": "JourneySanctuaryEclipse",
+      "returned": [
+        17,
+        16
+      ],
+      "save": "Hard-491.sav",
+      "sha256": "0bc569910ef7bb9bfda44977347e9ae96719ab291fd13d2f4d654a49c0f229db"
+    },
+    {
+      "dex": 492,
+      "species": "SPECIES_SHAYMIN_LAND",
+      "room": "JourneyLegendRoom0492",
+      "position": [
+        12,
+        27
+      ],
+      "flag": "0x1af2",
+      "parent": "CeruleanCave_1F_Frlg",
+      "returned": [
+        5,
+        6
+      ],
+      "save": "Hard-492.sav",
+      "sha256": "578db869c34286337efa9b39ad82c8f386e9a4da15d099dbd3742ac7777381cc"
+    }
+  ]
+}

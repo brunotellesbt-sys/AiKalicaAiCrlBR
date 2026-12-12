@@ -1,0 +1,632 @@
+{
+  "edition": "Normal",
+  "rom_sha256": "66fe3b4bac38b593330a1c73d90304be7f429971227513906e113372aacb7ea4",
+  "battery": "normal-24-insignias.sav",
+  "results": [
+    {
+      "city": "Rustboro",
+      "map_id": "MAP_RUSTBORO_CITY_GYM",
+      "room": [
+        11,
+        3
+      ],
+      "leaders": [
+        1
+      ],
+      "observations": [
+        {
+          "position": [
+            5,
+            18
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            5,
+            3
+          ],
+          "leaders_loaded": [
+            1
+          ],
+          "leader_tiles": {
+            "1": [
+              5,
+              2
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Dewford",
+      "map_id": "MAP_DEWFORD_TOWN_GYM",
+      "room": [
+        3,
+        3
+      ],
+      "leaders": [
+        1
+      ],
+      "observations": [
+        {
+          "position": [
+            5,
+            26
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            4,
+            4
+          ],
+          "leaders_loaded": [
+            1
+          ],
+          "leader_tiles": {
+            "1": [
+              4,
+              3
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Mauville",
+      "map_id": "MAP_MAUVILLE_CITY_GYM",
+      "room": [
+        10,
+        0
+      ],
+      "leaders": [
+        1
+      ],
+      "observations": [
+        {
+          "position": [
+            4,
+            19
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            5,
+            3
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        }
+      ],
+      "earlier_battery": {
+        "save": "Littleroot-Normal.sav",
+        "observations": [
+          {
+            "position": [
+              4,
+              19
+            ],
+            "leaders_loaded": [],
+            "leader_tiles": {}
+          },
+          {
+            "position": [
+              5,
+              3
+            ],
+            "leaders_loaded": [
+              1
+            ],
+            "leader_tiles": {
+              "1": [
+                5,
+                2
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "city": "Lavaridge",
+      "map_id": "MAP_LAVARIDGE_TOWN_GYM_1F",
+      "room": [
+        4,
+        1
+      ],
+      "leaders": [
+        1
+      ],
+      "observations": [
+        {
+          "position": [
+            13,
+            17
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            13,
+            10
+          ],
+          "leaders_loaded": [
+            1
+          ],
+          "leader_tiles": {
+            "1": [
+              13,
+              9
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Petalburg",
+      "map_id": "MAP_PETALBURG_CITY_GYM",
+      "room": [
+        8,
+        1
+      ],
+      "leaders": [
+        1
+      ],
+      "observations": [
+        {
+          "position": [
+            4,
+            110
+          ],
+          "leaders_loaded": [
+            1
+          ],
+          "leader_tiles": {
+            "1": [
+              4,
+              107
+            ]
+          }
+        },
+        {
+          "position": [
+            4,
+            3
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Fortree",
+      "map_id": "MAP_FORTREE_CITY_GYM",
+      "room": [
+        12,
+        1
+      ],
+      "leaders": [
+        1
+      ],
+      "observations": [
+        {
+          "position": [
+            15,
+            23
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            15,
+            3
+          ],
+          "leaders_loaded": [
+            1
+          ],
+          "leader_tiles": {
+            "1": [
+              15,
+              2
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Mossdeep",
+      "map_id": "MAP_MOSSDEEP_CITY_GYM",
+      "room": [
+        14,
+        0
+      ],
+      "leaders": [
+        1,
+        9
+      ],
+      "observations": [
+        {
+          "position": [
+            6,
+            34
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            23,
+            8
+          ],
+          "leaders_loaded": [
+            1,
+            9
+          ],
+          "leader_tiles": {
+            "1": [
+              23,
+              7
+            ],
+            "9": [
+              24,
+              7
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Sootopolis",
+      "map_id": "MAP_SOOTOPOLIS_CITY_GYM_1F",
+      "room": [
+        15,
+        0
+      ],
+      "leaders": [
+        1
+      ],
+      "observations": [
+        {
+          "position": [
+            8,
+            24
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            8,
+            3
+          ],
+          "leaders_loaded": [
+            1
+          ],
+          "leader_tiles": {
+            "1": [
+              8,
+              2
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Pewter",
+      "map_id": "MAP_PEWTER_CITY_GYM",
+      "room": [
+        40,
+        2
+      ],
+      "leaders": [
+        1
+      ],
+      "observations": [
+        {
+          "position": [
+            5,
+            13
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            6,
+            6
+          ],
+          "leaders_loaded": [
+            1
+          ],
+          "leader_tiles": {
+            "1": [
+              6,
+              5
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Cerulean",
+      "map_id": "MAP_CERULEAN_CITY_GYM",
+      "room": [
+        41,
+        5
+      ],
+      "leaders": [
+        3
+      ],
+      "observations": [
+        {
+          "position": [
+            7,
+            17
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            8,
+            7
+          ],
+          "leaders_loaded": [
+            3
+          ],
+          "leader_tiles": {
+            "3": [
+              8,
+              6
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Vermilion",
+      "map_id": "MAP_VERMILION_CITY_GYM",
+      "room": [
+        43,
+        6
+      ],
+      "leaders": [
+        1
+      ],
+      "observations": [
+        {
+          "position": [
+            4,
+            18
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            5,
+            3
+          ],
+          "leaders_loaded": [
+            1
+          ],
+          "leader_tiles": {
+            "1": [
+              5,
+              2
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Celadon",
+      "map_id": "MAP_CELADON_CITY_GYM",
+      "room": [
+        44,
+        16
+      ],
+      "leaders": [
+        7
+      ],
+      "observations": [
+        {
+          "position": [
+            5,
+            17
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            6,
+            5
+          ],
+          "leaders_loaded": [
+            7
+          ],
+          "leader_tiles": {
+            "7": [
+              6,
+              4
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Fuchsia",
+      "map_id": "MAP_FUCHSIA_CITY_GYM",
+      "room": [
+        45,
+        3
+      ],
+      "leaders": [
+        7
+      ],
+      "observations": [
+        {
+          "position": [
+            6,
+            20
+          ],
+          "leaders_loaded": [
+            7
+          ],
+          "leader_tiles": {
+            "7": [
+              7,
+              13
+            ]
+          }
+        },
+        {
+          "position": [
+            7,
+            14
+          ],
+          "leaders_loaded": [
+            7
+          ],
+          "leader_tiles": {
+            "7": [
+              7,
+              13
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Saffron",
+      "map_id": "MAP_SAFFRON_CITY_GYM",
+      "room": [
+        48,
+        3
+      ],
+      "leaders": [
+        7
+      ],
+      "observations": [
+        {
+          "position": [
+            13,
+            22
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            14,
+            12
+          ],
+          "leaders_loaded": [
+            7
+          ],
+          "leader_tiles": {
+            "7": [
+              14,
+              11
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Cinnabar",
+      "map_id": "MAP_CINNABAR_ISLAND_GYM",
+      "room": [
+        46,
+        0
+      ],
+      "leaders": [
+        8
+      ],
+      "observations": [
+        {
+          "position": [
+            24,
+            22
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            5,
+            5
+          ],
+          "leaders_loaded": [
+            8
+          ],
+          "leader_tiles": {
+            "8": [
+              5,
+              4
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    },
+    {
+      "city": "Viridian",
+      "map_id": "MAP_VIRIDIAN_CITY_GYM",
+      "room": [
+        39,
+        1
+      ],
+      "leaders": [
+        8
+      ],
+      "observations": [
+        {
+          "position": [
+            16,
+            21
+          ],
+          "leaders_loaded": [],
+          "leader_tiles": {}
+        },
+        {
+          "position": [
+            2,
+            3
+          ],
+          "leaders_loaded": [
+            8
+          ],
+          "leader_tiles": {
+            "8": [
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "earlier_battery": {}
+    }
+  ]
+}
