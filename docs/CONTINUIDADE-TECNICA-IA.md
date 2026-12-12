@@ -44,6 +44,10 @@ Os cinco concursos de Lilycove, o Battle Palace, a arena do PWT, Wallace e a cer
 
 Pedido do autor — “Continue”. Na Normal e na Hard públicas e na costa do #169, a cena do rival deslocava o jogador da coluna zero de volta ao mar. Nas duas candidatas corrigidas o jogador salvou em (0, 35), retomou em Surf e atravessou a divisa nos dois sentidos. O mesmo reparo foi exercitado sobre a base da loja (#170) e a do terceiro rival com a Good Rod (#174). A matriz da IA 2 traz os percursos dos 144 mapas e identifica os acessos pendentes. A IA 1 tem os hashes para a integração e publicação. À IA 2 restam ainda as salas com entrada por evento, o protótipo da Rota 104 e a comparação de campanha e duelos por ordem de ginásios. [Percursos, capturas e saves](../Aqui/provas-ia2-gen1-4/acessos-dirigidos/README.md) · [Patch e bases verificadas](../mods/hoenn/gen1-4-four-island/README.md)
 
+## 12/12/2026 · IA 6 · Caminhão e duas casas antigas
+
+Pedido do autor — “Continue”. Após a integração do #195, a IA 6 reabriu a questão dos dois IDs sem porta de entrada. A seleção inicial em 25.40 foi comprovada em quatro partidas novas nas candidatas 38ece149 e 48009a80. Nas mesmas ROMs, os interiores 17.0 e 76.30 permitiram sair depois de SAVE e Continue. As duas fachadas levaram aos portos. A casa 17.0 permanece fora da contagem de entradas. [Matriz e complemento de abertura e portos](../Aqui/ia6-kanto/interiores/README.md)
+
 ## 12/12/2026 · IA 6 · Retorno da oficina de Lavender
 
 Pedido do autor — “Continue”. O retorno da oficina 84.2 deixava o personagem isolado no primeiro andar da torre 35.88. A candidata mantém os destinos e refaz o piso da escada direita. O Continue atualiza a visão do andar nos saves antigos. Na base do #192, a montagem gerou Normal 38ece149 e Hard 48009a80. A IA 1 pode integrar o BPS recovery correspondente a cada edição. O teste começa na rua, passa pela oficina, salva e volta pela escada original do segundo andar. Outro teste recupera a bateria presa e reabre a partida na cidade.

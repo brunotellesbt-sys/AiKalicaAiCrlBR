@@ -29,7 +29,7 @@ def table(path):
 
 rows = table(HERE / 'matriz.tsv')
 ids = {r['mapa']: (int(r['grupo']), int(r['numero'])) for r in rows}
-ids.update({CITY: (37, 4), 'VerdanturfTown': (0, 14)})
+ids.update({CITY: (37, 4), 'VerdanturfTown': (0, 14), 'JourneyMossdeepSailorsLodge': (76, 30)})
 
 
 def fixture(values):
@@ -153,9 +153,39 @@ def check(z, edition):
     assert r['start'] == r['after']['map'] == ['VerdanturfTown', 3, 8]
     r = load(z, 'porto', rom, save=False)
     assert r['first'][0] == 'JourneyPetalburgHarbor' and r['last'][0] == 'Route104'
-    assert rows[107]['caso'] == 'substituído' and rows[6]['caso'] == 'dinâmico'
+    assert rows[107]['caso'] == 'substituído' and rows[6]['caso'] == 'abertura'
     assert rows[7]['mapa'] == SHOP and rows[7]['caso'] == 'reparo'
     tower(z, edition, rom)
+
+
+def check_opening(z, edition):
+    repair = json.loads((PATCH/'validation.json').read_text())[edition]['recovery']
+    rom = repair['target']
+    assert z.testzip() is None and len(set(z.namelist())) == len(z.namelist())
+    for region, origin, city, room in (
+            ('Hoenn', 0, ['LittlerootTown', 4, 10], ['LittlerootTown_BrendansHouse_1F', 8, 7]),
+            ('Kanto', 1, ['PalletTown_Frlg', 8, 10], ['PalletTown_PlayersHouse_2F_Frlg', 6, 6])):
+        folder = edition+'/'+region
+        row = json.loads(z.read(folder+'/resultado.json'))
+        assert row['rom'] == rom and row['input'] == digest(b'\xff'*131072)
+        controls(row, 0)
+        assert row['truck']['map'] == [rows[6]['mapa'], 2, 2]
+        assert row['city'] == city and row['arrival']['map'] == room
+        for state in (row['truck'], row['arrival']):
+            assert state['fast'] == 2 and state['ff']
+            assert state['origin'] == origin and not state['badges'] and not state['party']
+        for key in ('fast', 'escolha', 'confirma', 'caminhao', 'cidade', 'casa'):
+            assert struct.unpack_from('>II', z.read(folder+'/'+key+'.png'), 16) == (240, 160)
+    layouts = set()
+    for tag, name, city, port in (
+            ('rota', rows[107]['mapa'], ['Route104', 16, 51], 'JourneyPetalburgHarbor'),
+            ('ilha', 'JourneyMossdeepSailorsLodge', ['MossdeepCity', 5, 31], 'JourneyMossdeepHarbor')):
+        row = load(z, edition+'/'+tag, rom)
+        assert row['after']['map'] == [name, 5, 7] and tuple(row['id']) == ids[name]
+        assert row['outside'] == row['last'] == city
+        assert row['first'] == [port, 11, 14]
+        layouts.add(row['layout'])
+    assert len(layouts) == 1 and ids[rows[107]['mapa']] != ids['JourneyMossdeepSailorsLodge']
 
 
 if __name__ == '__main__':
@@ -169,4 +199,6 @@ if __name__ == '__main__':
     for edition in ('Normal', 'Hard'):
         with ZipFile(HERE / (edition+'.zip')) as archive:
             check(archive, edition)
-        print(edition, '· 166 IDs, 147 baterias e 4 variantes do reparo conferidas')
+        with ZipFile(HERE / 'abertura-e-portos.zip') as archive:
+            check_opening(archive, edition)
+        print(edition, '· 166 IDs, 149 baterias, duas aberturas e quatro variantes do reparo conferidas')

@@ -10,6 +10,8 @@ No #188, o atendente de Oldale consumia a distribuição do Eon Ticket mesmo qua
 
 Na campanha Gen 1–4 do #183, a AREA de Wailmer e Wailord ainda desenhava oito pontos sobre a água retirada de Lavender. A correção elimina seis registros e desloca dois até a faixa navegável de Scene021. [Antes e depois, encontros por Surf e provas no mGBA](../Aqui/ia5-camaras-e-treino/lavender/README.md)
 
+A ausência de uma porta fixa na lista de mapas não prova que o interior está fora de uso. O caminhão 25.40 recebe o jogador pelo NEW GAME. Já as saídas de 17.0 e 76.30 funcionam após Continue, mas voltar pelas fachadas leva aos portos. [Controles das duas aberturas e verificação das casas](../Aqui/ia6-kanto/interiores/README.md)
+
 Na torre de Lavender, o teste antigo de entrada começava em um bloco inacessível. A volta da oficina deixava o jogador cercado em (21, 9). A escada direita ganhou passagem para o corredor, e o Continue recarrega a visão do primeiro andar para os saves antigos. [Reprodução a partir da rua e baterias antes e depois](../Aqui/ia6-kanto/interiores/README.md) · [Reparo e hashes das duas edições](../mods/hoenn/gen1-4-lavender-workshop/README.md)
 
 A troca de Red por Brendan alterava os rivais a partir do save do navio. O diagnóstico compara os dois slots da bateria, os endereços da preparação do resgate e o comportamento após Continue nas duas Gen 1–4. [Correção e baterias recuperadas](../Aqui/ia5-protagonista/README.md)
