@@ -191,6 +191,13 @@ def visit(core, rom, seed, folder, n, records, phase, pics):
         core.stop()
 
 
+def format_report(proof):
+    text = json.dumps(proof, ensure_ascii=False, indent=2)
+    # Retain all 493 counts without expanding the two lists to 986 lines.
+    counts = proof["campanha"]["contagem"]
+    return text.replace(json.dumps(counts, indent=2).replace("\n", "\n    "), json.dumps(counts)) + "\n"
+
+
 def test(ed, source, bridge, output, quick=False):
     meta = json.loads((PACK / "manifest.json").read_bytes())[ed]
     base = source.read_bytes()
@@ -236,7 +243,7 @@ def test(ed, source, bridge, output, quick=False):
             for path in sorted(pics.glob("*.png")):
                 proof["imagens"][path.name] = digest(path.read_bytes())
                 z.write(path, path.name)
-        output.write_text(json.dumps(proof, ensure_ascii=False, indent=2) + "\n")
+        output.write_text(format_report(proof))
 
 
 if __name__ == "__main__":

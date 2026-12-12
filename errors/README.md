@@ -10,6 +10,8 @@ Nas duas Gen 1–4, o retorno a Norman com 18 insígnias repetia a captura de Ra
 
 No #188, o atendente de Oldale consumia a distribuição do Eon Ticket mesmo quando o bolso de itens-chave estava cheio. A candidata só ativa a autorização após a entrega. O ensaio confere a falha original, o aviso corrigido, a nova tentativa depois de Continue e o embarque em Lilycove. [Provas e limites](../Aqui/ia5-camaras-e-treino/bilhetes/README.md)
 
+Na campanha Gen 1–4 do #200, a tela AREA de Finneon e Lumineon repetia o primeiro ponto após o 32º. A rotina contava 130 registros por espécie, mas o desenho parava no limite de 32 sprites. Na candidata, cima e baixo mudam de página ou percorrem os pontos com zoom. O ponto selecionado também aparece à frente dos vizinhos para evitar que a borda do marcador 28 cubra o centro do 32. [Reprodução, testes nos dois sentidos e integração com a costa](../Aqui/ia5-camaras-e-treino/area/README.md)
+
 Na campanha Gen 1–4 do #183, a AREA de Wailmer e Wailord ainda desenhava oito pontos sobre a água retirada de Lavender. A correção elimina seis registros e desloca dois até a faixa navegável de Scene021. [Antes e depois, encontros por Surf e provas no mGBA](../Aqui/ia5-camaras-e-treino/lavender/README.md)
 
 A ausência de uma porta fixa na lista de mapas não prova que o interior está fora de uso. O caminhão 25.40 recebe o jogador pelo NEW GAME. Já as saídas de 17.0 e 76.30 funcionam após Continue, mas voltar pelas fachadas leva aos portos. [Controles das duas aberturas e verificação das casas](../Aqui/ia6-kanto/interiores/README.md)
