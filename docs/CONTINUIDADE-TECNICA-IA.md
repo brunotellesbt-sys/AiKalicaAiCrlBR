@@ -1,3 +1,7 @@
+## 12/12/2026 · IA 4 · Deoxys em Birth Island
+
+Pedido do autor — “Resolva. Prefiro no local do evento. Continue”. A Gen 1–4 Normal e Hard do #188 permitia duas capturas na sequência Rusturf e Birth Island de Kanto. A candidata conserva a saída da antiga câmara, associa as duas ilhas à mesma captura e entrega o AuroraTicket em Mossdeep. A correção do Eon Ticket do #189 já está incluída. A IA 1 pode aplicar um único BPS por edição sobre a campanha pública v11. [Patches e SHA-256](../mods/hoenn/gen1-4-birth-island/README.md) · [Provas no mGBA e limites](../Aqui/provas-gen1-4/ia4/deoxys/README.md)
+
 ## 12/12/2026 · IA 4 · Interiores e Continue das câmaras
 
 Pedido do autor — “Continue”. A campanha Gen 1–4 do #183 recebeu o vestíbulo lunar, as salas de Cresselia e Darkrai e o jardim de Shaymin. A revisão do Continue corrigiu a visão de saves antigos em quatro mapas, incluindo Heatran e Jirachi. As duas ordens de captura, a volta, a AREA e os saves anteriores passaram nas duas edições. Há também uma revisão visual dos 16 ginásios originais sobre o #177. A chegada pela praia depende da definição do desembarque da IA 3. Depois vêm a troca das portas, a atualização da AREA com a IA 5 e a integração da IA 1 com a migração da costa. [Hashes e BPS](../mods/hoenn/gen1-4-fiery-victory/interiores.md) · [Percursos e imagens](../Aqui/provas-gen1-4/ia4/camaras/interiores/README.md) · [Ginásios](../Aqui/provas-gen1-4/ia4/ginasios/originais/README.md)
