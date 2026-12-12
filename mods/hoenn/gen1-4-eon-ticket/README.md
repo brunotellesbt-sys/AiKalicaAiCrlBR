@@ -1,6 +1,8 @@
 # Gen 1–4 · Recuperar o Eon Ticket em saves da v11
 
-**Escolha um único BPS de acordo com a sua base.** Se a ROM já contém a [integração do #191](../gen1-4-birth-island/README.md), use o patch incremental de 176 bytes. Para a [campanha v11 do #188](../gen1-4-campaign-v11/README.md), use o cumulativo da segunda tabela, que incorpora os PRs #189 e #190. As duas opções produzem os mesmos bytes por edição. A distribuição pública depende da integração da IA 1. [Manifesto com todos os hashes](recuperacao.json) · [Resultados e saves do mGBA](../../../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md)
+**Para recuperar uma entrega antiga**, libere uma vaga nos itens-chave e fale com o atendente no segundo andar do Centro Pokémon de Oldale. O jogo verifica se a viagem já estava autorizada, se a distribuição terminou e se a bolsa e o PC estão sem o bilhete. A reposição só fica disponível antes da apresentação no porto e se ainda não houve nocaute ou captura na ilha. [Casos atendidos e controles](../../../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md)
+
+**Escolha um único BPS de acordo com a sua base.** Se a ROM já contém a [integração do #191](../gen1-4-birth-island/README.md), use o patch incremental de 176 bytes. Para a [campanha v11 do #188](../gen1-4-campaign-v11/README.md), use o cumulativo da segunda tabela, que incorpora os PRs #189 e #190. As duas opções produzem os mesmos bytes por edição. A montagem do Pages compara os dois caminhos de atualização antes de publicar. [Manifesto com todos os hashes](recuperacao.json) · [Resultados e saves do mGBA](../../../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md)
 
 | Incremental | SHA-256 da entrada do #191 | Saída |
 | --- | --- | --- |

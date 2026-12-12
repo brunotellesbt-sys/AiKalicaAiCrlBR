@@ -1,3 +1,7 @@
+## IA 1 · Reposição após o #191
+
+Pedido do autor — “Continue”. A montagem de distribuição agora valida os dois caminhos do #192. O incremental parte do #191 e o cumulativo do #188. Os resultados devem coincidir byte a byte. O verificador exige os 14 saves de cada edição, os 17 balcões, os seis controles de recusa e as viagens por Lilycove e Vermilion. A IA 1 repetiu no mGBA a migração da perda antiga com gravação intermediária no #191. [BPS e reprodução](../mods/hoenn/gen1-4-eon-ticket/README.md) · [Prova do navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)
+
 ## IA 1 · Publicação de Birth Island após o #190
 
 Pedido literal do autor — “Continue”. A distribuição das duas Gen 1–4 autentica a montagem do #188 e aplica uma vez o BPS da mesma edição do #190. A prova de integração confirmou os três estados do Eon Ticket em saves anteriores e os quatro estágios das recompensas da Galactic. O cientista do Centro Espacial só entregou o AuroraTicket na etapa 7 e com os dois grupos de oito insígnias regionais. As duas ilhas respeitam a captura antiga de Rusturf. [Resultados e reprodução](../mods/hoenn/gen1-4-birth-island/README.md)

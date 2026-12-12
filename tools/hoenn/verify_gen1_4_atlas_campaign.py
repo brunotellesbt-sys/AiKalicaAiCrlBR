@@ -10,6 +10,8 @@ DIRECTORY = PACKS / 'gen1-4-atlas-campaign'
 V11 = PACKS / 'gen1-4-campaign-v11'
 BIRTH = PACKS / 'gen1-4-birth-island'
 DEOXYS = ROOT / 'Aqui/provas-gen1-4/ia4/deoxys'
+EON = PACKS / 'gen1-4-eon-ticket'
+TICKETS = ROOT / 'Aqui/ia5-camaras-e-treino/bilhetes'
 
 
 def install_v11(parent, edition, installer):
@@ -107,6 +109,26 @@ def install_birth_island(parent, edition, installer):
     return result
 
 
+def install_ticket_recovery(campaign, birth, edition, installer):
+    """Compare the cumulative #188 patch with the incremental #191 release path."""
+    if not __debug__:
+        raise RuntimeError('Native ticket evidence requires Python assertions')
+    row = json.loads((EON / 'recuperacao.json').read_bytes())[edition]
+    if (hashlib.sha256(campaign).hexdigest() != row['parent_sha256']
+            or hashlib.sha256(birth).hexdigest() != row['birth_sha256']):
+        raise ValueError(f'Unexpected ticket recovery parent for {edition}')
+    # This checks both patch digests, the 14 batteries and their native results.
+    evidence = run_path(str(TICKETS / 'conferir.py'))
+    evidence['check'](edition, {'Normal': 381, 'Hard': 380}[edition])
+    delta = (EON / f'{edition}-apos-191.bps').read_bytes()
+    cumulative = (EON / f'{edition}-recuperacao.bps').read_bytes()
+    result = installer['apply'](delta, birth)
+    if (len(result) != len(campaign) or hashlib.sha256(result).hexdigest() != row['rom_sha256']
+            or installer['apply'](cumulative, campaign) != result):
+        raise ValueError(f'Ticket recovery builds differ for {edition}')
+    return result
+
+
 def stage(games, profiles):
     installer = run_path(str(PACKS / 'porygon-prayer/install.py'))
     manifest = json.loads((DIRECTORY / 'validation.json').read_bytes())['editions']
@@ -136,7 +158,8 @@ def stage(games, profiles):
                 or any(case['rom_sha256'] != row['rom_sha256'] for case in native['porygon'].values())):
             raise ValueError(f'Incomplete native validation for {edition}')
         campaign = install_v11(result, edition, installer)
-        outputs[name] = install_birth_island(campaign, edition, installer)
+        birth = install_birth_island(campaign, edition, installer)
+        outputs[name] = install_ticket_recovery(campaign, birth, edition, installer)
     profiles = profiles.copy()
     for name, rom in outputs.items():
         (games / name).write_bytes(rom)
