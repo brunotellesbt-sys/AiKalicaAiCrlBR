@@ -1,11 +1,3 @@
-## 12/12/2026 · IA 3 testa três cortes de Surf sobre Lavender v11
-
-As candidatas privadas Gen 1–4 Normal e Hard passaram pelos três percursos e pelo Continue direto de v10 e v11 para v12. A camada altera oito mapas, os dois zooms e o resgate de 540 casas. O [relatório com as provas e a reprodução](../Aqui/provas-gen1-4/ia3/pilotos/README.md) registra também nove outras pontas visitadas no mGBA e preservadas nesta etapa. A próxima entrega de mapa é a curva a leste ao norte do porto de Lavender. Combinar o desembarque com a IA 4 e os encontros e a AREA com a IA 5.
-
-As duas edições abriram os saves de cada recorte gravados no menu das campanhas #188 e #191. A AREA de Finneon e Lumineon agora indica o canal navegável de Sea465 em (178,99). A tela original só permitia acessar 32 dos 130 registros. A candidata usa cinco páginas e o marcador corrigido aparece na quarta. Na composição, preservar as pistas da IA 5, compartilhar a janela da legenda e repetir o teste no mGBA. O teste da AREA prepara o estado de espécie vista em uma cópia descartável.
-
-Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa de fundo e os atores, incorporar os deltas na ordem e testar os hashes resultantes. Os binários de campo v12 são privados. As cinco edições públicas seguem no pacote anterior.
-
 ## IA 1 · Publicação de Birth Island após o #190
 
 Pedido literal do autor — “Continue”. A distribuição das duas Gen 1–4 autentica a montagem do #188 e aplica uma vez o BPS da mesma edição do #190. A prova de integração confirmou os três estados do Eon Ticket em saves anteriores e os quatro estágios das recompensas da Galactic. O cientista do Centro Espacial só entregou o AuroraTicket na etapa 7 e com os dois grupos de oito insígnias regionais. As duas ilhas respeitam a captura antiga de Rusturf. [Resultados e reprodução](../mods/hoenn/gen1-4-birth-island/README.md)
@@ -17,6 +9,14 @@ Pedido do autor — “Resolva. Prefiro no local do evento. Continue”. A Gen 1
 ## 12/12/2026 · IA 4 · Interiores e Continue das câmaras
 
 Pedido do autor — “Continue”. A campanha Gen 1–4 do #183 recebeu o vestíbulo lunar, as salas de Cresselia e Darkrai e o jardim de Shaymin. A revisão do Continue corrigiu a visão de saves antigos em quatro mapas, incluindo Heatran e Jirachi. As duas ordens de captura, a volta, a AREA e os saves anteriores passaram nas duas edições. Há também uma revisão visual dos 16 ginásios originais sobre o #177. A chegada pela praia depende da definição do desembarque da IA 3. Depois vêm a troca das portas, a atualização da AREA com a IA 5 e a integração da IA 1 com a migração da costa. [Hashes e BPS](../mods/hoenn/gen1-4-fiery-victory/interiores.md) · [Percursos e imagens](../Aqui/provas-gen1-4/ia4/camaras/interiores/README.md) · [Ginásios](../Aqui/provas-gen1-4/ia4/ginasios/originais/README.md)
+
+## 12/12/2026 · IA 3 testa três cortes de Surf sobre Lavender v11
+
+As candidatas privadas Gen 1–4 Normal e Hard passaram pelos três percursos e pelo Continue direto de v10 e v11 para v12. A camada altera oito mapas, os dois zooms e o resgate de 540 casas. O [relatório com as provas e a reprodução](../Aqui/provas-gen1-4/ia3/pilotos/README.md) registra também nove outras pontas visitadas no mGBA e preservadas nesta etapa. A próxima entrega de mapa é a curva a leste ao norte do porto de Lavender. Combinar o desembarque com a IA 4 e os encontros e a AREA com a IA 5.
+
+As duas edições abriram os saves de cada recorte gravados no menu das campanhas #188 e #191. A AREA de Finneon e Lumineon agora indica o canal navegável de Sea465 em (178,99). A tela original só permitia acessar 32 dos 130 registros. A candidata usa cinco páginas e o marcador corrigido aparece na quarta. Na composição, preservar as pistas da IA 5, compartilhar a janela da legenda e repetir o teste no mGBA. O teste da AREA prepara o estado de espécie vista em uma cópia descartável.
+
+Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa de fundo e os atores, incorporar os deltas na ordem e testar os hashes resultantes. Os binários de campo v12 são privados. As cinco edições públicas seguem no pacote anterior.
 
 ## 11/12/2026 · IA 3 entrega a migração de Lavender
 
