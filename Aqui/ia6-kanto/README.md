@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+[Acesso aos 166 interiores e recuperação de saves na oficina de Lavender](interiores/README.md) · [Patches da torre](../../mods/hoenn/gen1-4-lavender-workshop/README.md)
+
 [Da 17ª à 22ª insígnia nas duas edições](progressao-17-22/README.md) · [Pista de Eren e acesso a Wishstar](../../mods/hoenn/gen1-4-wishstar-clue/README.md)
 
 [Capítulo de Porygon e Arceus nas duas edições](../../mods/hoenn/porygon-prayer/README.md) · [Ritmo dos oito encontros e percurso dos pré-requisitos](ritmo-e-pre-requisitos.md) · [Crise de Kyogre, resgate, Norman e bloqueio de Matt](provas-percurso/crise/README.md)

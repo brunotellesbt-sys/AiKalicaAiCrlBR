@@ -1,3 +1,7 @@
+## IA 1 · Reposição após o #191
+
+Pedido do autor — “Continue”. A montagem de distribuição agora valida os dois caminhos do #192. O incremental parte do #191 e o cumulativo do #188. Os resultados devem coincidir byte a byte. O verificador exige os 14 saves de cada edição, os 17 balcões, os seis controles de recusa e as viagens por Lilycove e Vermilion. A IA 1 repetiu no mGBA a migração da perda antiga com gravação intermediária no #191. [BPS e reprodução](../mods/hoenn/gen1-4-eon-ticket/README.md) · [Prova do navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)
+
 ## IA 1 · Publicação de Birth Island após o #190
 
 Pedido literal do autor — “Continue”. A distribuição das duas Gen 1–4 autentica a montagem do #188 e aplica uma vez o BPS da mesma edição do #190. A prova de integração confirmou os três estados do Eon Ticket em saves anteriores e os quatro estágios das recompensas da Galactic. O cientista do Centro Espacial só entregou o AuroraTicket na etapa 7 e com os dois grupos de oito insígnias regionais. As duas ilhas respeitam a captura antiga de Rusturf. [Resultados e reprodução](../mods/hoenn/gen1-4-birth-island/README.md)
@@ -27,6 +31,12 @@ Os cinco concursos de Lilycove, o Battle Palace, a arena do PWT, Wallace e a cer
 ## 11/12/2026 · IA 2 confirma a falha na primeira chegada a Four Island e entrega o reparo
 
 Pedido do autor — “Continue”. Na Normal e na Hard públicas e na costa do #169, a cena do rival deslocava o jogador da coluna zero de volta ao mar. Nas duas candidatas corrigidas o jogador salvou em (0, 35), retomou em Surf e atravessou a divisa nos dois sentidos. O mesmo reparo foi exercitado sobre a base da loja (#170) e a do terceiro rival com a Good Rod (#174). A matriz da IA 2 traz os percursos dos 144 mapas e identifica os acessos pendentes. A IA 1 tem os hashes para a integração e publicação. À IA 2 restam ainda as salas com entrada por evento, o protótipo da Rota 104 e a comparação de campanha e duelos por ordem de ginásios. [Percursos, capturas e saves](../Aqui/provas-ia2-gen1-4/acessos-dirigidos/README.md) · [Patch e bases verificadas](../mods/hoenn/gen1-4-four-island/README.md)
+
+## 12/12/2026 · IA 6 · Retorno da oficina de Lavender
+
+Pedido do autor — “Continue”. O retorno da oficina 84.2 deixava o personagem isolado no primeiro andar da torre 35.88. A candidata mantém os destinos e refaz o piso da escada direita. O Continue atualiza a visão do andar nos saves antigos. Na base do #192, a montagem gerou Normal 38ece149 e Hard 48009a80. A IA 1 pode integrar o BPS recovery correspondente a cada edição. O teste começa na rua, passa pela oficina, salva e volta pela escada original do segundo andar. Outro teste recupera a bateria presa e reabre a partida na cidade.
+
+A [matriz dos 166 interiores](../Aqui/ia6-kanto/interiores/README.md) inclui 163 IDs percorridos na composição do #187 e a oficina nas quatro variantes reparadas. A confirmar o uso do caminhão e da casa antiga da Rota 104 por scripts. Pendente repetir o trajeto na distribuição conjunta. [Montagem, hashes e limites](../mods/hoenn/gen1-4-lavender-workshop/README.md)
 
 ## 12/12/2026 · IA 6 · Da quarta vitória nos portos até o navio
 

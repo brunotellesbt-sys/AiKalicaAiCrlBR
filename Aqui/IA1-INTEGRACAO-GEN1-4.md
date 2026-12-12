@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 1 · Reposição do Eon Ticket após o #191
+
+A distribuição aplica o patch incremental do #192 sobre o resultado do #191 e compara a ROM inteira com a aplicação do cumulativo sobre o #188. A Normal tem SHA-256 iniciado por `54ca28c8…` e a Hard em `ef22c538…`. Os testes do navegador cobrem Jogar e Baixar. [Manifesto das duas montagens](../mods/hoenn/gen1-4-eon-ticket/recuperacao.json) · [Condições, partidas antigas e viagens](ia5-camaras-e-treino/bilhetes/recuperacao.md)
+
 ## IA 1 · Distribuição de Birth Island e dos bilhetes
 
 O [Pages do #188](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/48909799880) passou em Jogar e Baixar com os dois arquivos da geometria 11. Para a atualização, a IA 1 aplicou o #190 diretamente sobre esses arquivos. O patch já contém o #189. As saídas são Normal `a9f9812d` e Hard `9ff986b9`. Os saves continuam na geometria 11. [Montagem, provas e condições da entrega](../mods/hoenn/gen1-4-birth-island/README.md) · [Manifesto do site](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)

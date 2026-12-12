@@ -1,3 +1,7 @@
+IA 1 · O bilhete ausente depois de salvar no #191
+
+Pedido literal do autor — “Continue”. O #191 protege entregas pendentes, mas deixava sem o Eon Ticket quem já havia gravado a perda no #188. A integração do #192 permite recuperar uma unidade conversando com o atendente quando a autorização já existe, a distribuição terminou, não houve apresentação, nocaute ou captura na ilha e não há bilhete na bolsa nem no PC. O item continuou presente após novo SAVE e Continue. A distribuição confere o patch de cada origem e exige resultados idênticos. Ver Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md.
+
 IA 1 · Integração dos bilhetes e de Birth Island
 
 Pedido literal do autor — “Continue”. A campanha #188 podia encerrar a distribuição do Eon Ticket sem o item e permitia duas capturas de Deoxys. A IA 1 integrou o BPS do #190 que já incorpora o #189. Nas duas edições, uma entrega pendente sobreviveu à bolsa cheia e ao SAVE. Quem já tinha o bilhete continuou com um. O save antigo em que a entrega já tinha sido consumida continuou sem o item. A prova da Galactic preserva cada recompensa obtida ao liberar uma vaga por vez e usa uma cópia do save para falar com o cientista. Relatórios e hashes em mods/hoenn/gen1-4-birth-island/.
@@ -26,6 +30,10 @@ O mGBA completou os cinco concursos, as desistências nativas da arena do PWT e 
 11/12/2026 · IA 2 · Cena do rival na chegada a Four Island
 
 Pedido do autor — “Continue”. A primeira chegada de Surf pela margem oeste terminava de volta ao mar após a despedida. A cena usava um passo para a esquerda na coluna zero. O reparo usa um giro no lugar nessa coluna. A chegada por terra conservou o passo original. O teste no mGBA abrange as duas edições, o SAVE e o Continue e as composições com a loja do #170 e os rivais do #174. A próxima rodada da IA 2 retoma os acessos de evento e o balanceamento da campanha. Evidências em Aqui/provas-ia2-gen1-4/acessos-dirigidos/. Hashes e patches em mods/hoenn/gen1-4-four-island/validation.json.
+
+12/12/2026 · IA 6 · Porta da oficina de Lavender
+
+Pedido do autor — “Continue”. Gen 1–4 Normal e Hard. No #192 e nas bases anteriores, o jogador voltava ao ponto isolado (21, 9) da torre. A correção mantém a posição, abre o corredor e recarrega o desenho estático do andar no Continue. Testes com a entrada da rua, oficina, segundo andar, volta à cidade e bateria antiga nas quatro variantes. Provas e verificador em Aqui/ia6-kanto/interiores/. A IA 1 recebe os BPS em mods/hoenn/gen1-4-lavender-workshop/. Faltam a conferência das duas salas sem entrada fixa e o teste da montagem pública.
 
 12/12/2026 · IA 6 · Pistas da campanha Gen 1–4
 Pedido do autor — “continue”. A mudança física do #177 deixou os nomes dos acessos invertidos e a pista do resgate apontando para Fiery Path. O reparo para a campanha #183 passou nos testes de diálogo, entrada e retorno, Eren, guarda e Continue na Normal e na Hard. Saídas fbc4e38f873316d68529860c8876ae7ec7fc19bd8437a97df813572fa87cdf15 e d81926a3023671655a3ee0cdb2e036b01cad526a0ac226a3693ef92b0c24d482, respectivamente. Patches, hashes e provas em mods/hoenn/gen1-4-wishstar-clue/. A alternativa com os interiores #184 e a AREA #185 foi testada nas duas edições e tem hashes em interiores-area/validation.json.
