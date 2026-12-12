@@ -20,7 +20,7 @@ struct Location {
 struct Sprite {
     u8 before[50];
     s16 x, y;  /* data[2] and data[3], used by WorldDexZoom */
-    u8 after[14];
+    u8 after[13], subpriority;
 };
 _Static_assert(sizeof(struct View) == 52 && __builtin_offsetof(struct View, page) == 48, "view layout");
 _Static_assert(sizeof(struct Location) == 8 && sizeof(struct Sprite) == 68, "native layout");
@@ -94,6 +94,16 @@ __attribute__((noinline)) static void Load(struct View *v)
     }
 }
 
+/* A neighbouring orange rim can hide the centre of the selected pin,
+ * for example entry 32 behind entry 28. Draw the focus first in OAM. */
+__attribute__((noinline)) static void Focus(void)
+{
+    const struct View *v = sWorldDex;
+    for (u32 i = 0; i < v->count; ++i)
+        gSprites[v->sprites[i]].subpriority = i != v->focus;
+    WorldDexZoom();
+}
+
 void Move(u32 keys)
 {
     struct View *v = sWorldDex;
@@ -116,5 +126,5 @@ void Move(u32 keys)
     } else if (v->zoom)
         v->focus = previous ? v->count - 1 : 0;
     if (v->zoom && v->count)
-        WorldDexZoom();
+        Focus();
 }

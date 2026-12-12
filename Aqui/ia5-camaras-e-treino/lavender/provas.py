@@ -363,38 +363,44 @@ def voyage(core, rom, seed, folder, site):
             core.stop()
 
 
+def open_area(run, dex):
+    core = run.c
+    svc = Services(run)
+    svc.native(DEX, dex, 2)  # Register seen solely to open its entry, never the captured bit.
+    run.press(8, wait=100)
+    items = [core.read8(0x0203AEA0 + i) for i in range(core.read8(0x0203AEAE))]
+    target = next(
+        i for i, k in enumerate(items) if core.read32(0x09091950 + 8 * k + 4) & ~1 == 0x0821E270
+    )
+    for _ in items:
+        if core.read8(0x0203AE9C) == target:
+            break
+        run.press(128)
+    run.press(1, wait=400)
+    view = core.read32(0x02036580)
+    assert view
+    for _ in range(15000):
+        species = core.read16(view + 4 * core.read16(view + 0x100A))
+        if species == dex:
+            break
+        core.frames(1, 128 if species < dex else 64)
+    else:
+        raise AssertionError(("Lista", dex, species))
+    core.frames(70, 0)
+    for _ in range(16):
+        run.press(1, wait=50)
+        state = core.read32(0x02009A74)
+        if state:
+            break
+    core.frames(100, 0)
+    assert state and core.read16(state + 4) == dex
+    return state
+
+
 def area(core, rom, seed, folder, dex):
     run = Run(core, rom, seed, folder, field_callback=FIELD)
-    svc = Services(run)
     try:
-        svc.native(DEX, dex, 2)  # Register seen solely to open its entry, never the captured bit.
-        run.press(8, wait=100)
-        items = [core.read8(0x0203AEA0 + i) for i in range(core.read8(0x0203AEAE))]
-        target = next(
-            i for i, k in enumerate(items) if core.read32(0x09091950 + 8 * k + 4) & ~1 == 0x0821E270
-        )
-        for _ in items:
-            if core.read8(0x0203AE9C) == target:
-                break
-            run.press(128)
-        run.press(1, wait=400)
-        view = core.read32(0x02036580)
-        assert view
-        for _ in range(15000):
-            species = core.read16(view + 4 * core.read16(view + 0x100A))
-            if species == dex:
-                break
-            core.frames(1, 128 if species < dex else 64)
-        else:
-            raise AssertionError(("Lista", dex, species))
-        core.frames(70, 0)
-        for _ in range(16):
-            run.press(1, wait=50)
-            state = core.read32(0x02009A74)
-            if state:
-                break
-        core.frames(100, 0)
-        assert state and core.read16(state + 4) == dex
+        state = open_area(run, dex)
         markers = []
         for i in range(core.read8(state + 38)):
             sprite = 0x02039D50 + 68 * core.read8(state + 6 + i)

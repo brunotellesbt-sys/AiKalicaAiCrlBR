@@ -1,7 +1,7 @@
 ENTRY(Move)
 SECTIONS {
     .keys 0x0817a27c : { *(.keys) }
-    .markers 0x09ff1068 : { *(.text.Load*) }
+    .markers 0x09ff1068 : { *(.text.Load*) *(.text.Focus*) }
     .status 0x09ff1884 : { *(.text.Caption*) *(.text.Move*) }
     .counter 0x09ff12b8 : { *(.text.Count*) *(.label) }
     /DISCARD/ : { *(.ARM.attributes) *(.comment) }
