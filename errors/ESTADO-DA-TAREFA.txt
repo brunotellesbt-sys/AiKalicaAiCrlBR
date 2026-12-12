@@ -15,7 +15,7 @@ Pedido do autor — “Continue”. A primeira chegada de Surf pela margem oeste
 
 12/12/2026 · IA 6 · Pistas da campanha Gen 1–4
 Pedido do autor — “continue”. A mudança física do #177 deixou os nomes dos acessos invertidos e a pista do resgate apontando para Fiery Path. O reparo para a campanha #183 passou nos testes de diálogo, entrada e retorno, Eren, guarda e Continue na Normal e na Hard. Saídas fbc4e38f873316d68529860c8876ae7ec7fc19bd8437a97df813572fa87cdf15 e d81926a3023671655a3ee0cdb2e036b01cad526a0ac226a3693ef92b0c24d482, respectivamente. Patches, hashes e provas em mods/hoenn/gen1-4-wishstar-clue/. A alternativa com os interiores #184 e a AREA #185 foi testada nas duas edições e tem hashes em interiores-area/validation.json.
-A série da 17ª à 22ª usou a base anterior ao reparo e quatro partidas preparadas. As 42 lutas com SAVE/Continue e 48 confrontos avulsos constam em Aqui/ia6-kanto/progressao-17-22/. O cálculo inclui reservas nocauteadas. Comparar nos quatro portos com a IA 2, testar as campanhas desde o início e repassar a composição final à IA 1.
+A série da 17ª à 22ª usou a base anterior ao reparo e quatro partidas preparadas. As 42 lutas com SAVE/Continue e 48 confrontos avulsos constam em Aqui/ia6-kanto/progressao-17-22/. O cálculo inclui reservas nocauteadas. A comparação posterior de mais 48 lutas confirmou o efeito nos quatro portos com seis integrantes e só Marshtomp apto. Provas em portos.json.gz no mesmo diretório. Medir grupos de níveis próximos nas campanhas desde o início com a IA 2 e repassar a composição final à IA 1.
 
 11/12/2026 · IA 6 · Circuito dos portos Gen 1–4
 IDs acima da tabela de treinadores causavam uma asserção na entrada do duelo.

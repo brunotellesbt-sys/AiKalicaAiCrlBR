@@ -237,6 +237,59 @@ def check_series(archive, series):
     assert party == parties['fainted']
 
 
+def check_ports(archive, proof):
+    sites = manifest('third-rival')['sites']
+    low = archive.read('Dewford/fainted.sav')
+    trained = sections(archive.read('Dewford/swampert.sav'))[1][1]
+    originals = sections(low)[1]
+    assert set(proof) == set(EDITIONS)
+    for edition in EDITIONS:
+        runs = proof[edition]
+        assert len(runs) == 24
+        for i, site in enumerate(sites):
+            mask = 0x6d4f ^ (1 << i)
+            wins = []
+            for kind in ('baixas', 'evoluidas'):
+                raw = archive.read(f'Portos/{i}-{kind}.sav')
+                before = bytearray(low)
+                # Reconstrua a bateria alterando apenas o último porto, as reservas e checksums.
+                for sector in (0, 1):
+                    offset = low.index(originals[sector])
+                    assert not offset % 4096
+                    if sector == 0:
+                        struct.pack_into('<H', before, offset+0x9a, mask)
+                    elif kind == 'evoluidas':
+                        for j in range(1, 6):
+                            start = 0x238+100*j
+                            dest = offset+start
+                            assert trained[start:start+8] == before[dest:dest+8]
+                            before[dest:dest+100] = trained[start:start+100]
+                            struct.pack_into('<H', before, dest+86, 0)
+                    total = sum(struct.unpack_from('<992I', before, offset)) & 0xffffffff
+                    struct.pack_into('<H', before, offset+4086, (total + (total >> 16)) & 65535)
+                assert raw == before
+                score = 0
+                for delay in (0, 31, 67):
+                    row = runs[f'{i}-{kind}-{delay}']
+                    assert digest(raw) == row['input']
+                    controls(row)
+                    if delay:
+                        assert row['controls'][3] == [2187, delay, 0]
+                    assert row['controls'][3 + bool(delay)] == [2187+delay, 2, (64, 16, 128, 128)[i]]
+                    a, b = row['start'], row['end']
+                    check_state(raw, a)
+                    assert a['map'] == [site['map'], *site['approach']]
+                    assert len(a['badges']) == 20 and a['badges'] == b['badges']
+                    assert a['meet'] == b['meet'] == a['porygon'] == b['porygon'] == 0
+                    assert [m['hp'] for m in a['party']] == [60, 0, 0, 0, 0, 0]
+                    assert all(t[0] == 259 for t in row['battle']['turns'])
+                    won = check_battle(row, 1307, 4)
+                    assert a['ports'] == mask and b['ports'] == (0x6d4f if won else mask)
+                    score += won
+                wins.append(score)
+            print(edition, site['map'], 'vitórias com reservas baixas e evoluídas', wins)
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise SystemExit('Execute sem -O para manter as verificações ativas.')
@@ -247,3 +300,4 @@ if __name__ == '__main__':
             for profile in ORDERS:
                 check_run(saves, proof['runs'][ed][profile], ed, profile)
         check_series(saves, proof['series'])
+        check_ports(saves, json.loads(gzip.decompress((HERE / 'portos.json.gz').read_bytes())))

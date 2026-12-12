@@ -43,7 +43,20 @@ Na série de Dewford, o mesmo Marshtomp de nível 35, com 60/100 PS, venceu **6 
 | Marshtomp sozinho | 35 | 30–37 | 0/3 | 0/3 |
 | **Total** | | | **19/24** | **8/24** |
 
-O [cálculo da média](../../../tools/hoenn/wild.c) inclui os membros da equipe que não são ovos. A [regra de níveis](../../../tools/hoenn/prepare_live_gym_levels.py) usa a média menos cinco até a média mais dois para os rivais. Os líderes recebem de menos um a mais cinco. A composição pode facilitar o combate mesmo na Hard. A variante com as reservas nocauteadas manteve o benefício de enfrentar níveis menores mesmo com um único Pokémon apto a lutar. Só Marshtomp atacou nas 18 lutas desse grupo. As amostras medem essas partidas e escolhas de golpes. A [série da IA 2 no #186](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4e910deeafed52fef57a5f8f0ba21e959318e781/Aqui/provas-ia2-gen1-4/campanha-portos/README.md) também identificou o efeito com Swampert nos três reencontros. A regra de níveis permanece inalterada. O próximo teste com a IA 2 deve comparar os quatro portos com reservas fracas e treinadas, mantendo o mesmo número de membros.
+O [cálculo da média](../../../tools/hoenn/wild.c) inclui os membros da equipe que não são ovos. A [regra de níveis](../../../tools/hoenn/prepare_live_gym_levels.py) usa a média menos cinco até a média mais dois para os rivais. Os líderes recebem de menos um a mais cinco. A composição pode facilitar o combate mesmo na Hard. A variante com as reservas nocauteadas manteve o benefício de enfrentar níveis menores mesmo com um único Pokémon apto a lutar. Só Marshtomp atacou nas 18 lutas desse grupo. As amostras medem essas partidas e escolhas de golpes. A [série da IA 2 no #186](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4e910deeafed52fef57a5f8f0ba21e959318e781/Aqui/provas-ia2-gen1-4/campanha-portos/README.md) também identificou o efeito com Swampert nos três reencontros. A regra de níveis permanece inalterada.
+
+## O quarto duelo nos quatro portos
+
+Para separar o efeito da média do número de integrantes, fizemos mais 48 lutas. Cada porto foi o último do circuito em uma cópia com 20 insígnias. Nas duas variantes, Red enfrentou Leaf (1307) com Marshtomp nível 35 e 60/100 PS. Em ambas, os cinco companheiros estavam nocauteados. O teste trocou apenas os cinco registros completos pelas respectivas versões evoluídas da bateria da IA 2 e zerou os PS dessas reservas. O verificador confere a personalidade e o treinador de origem dos cinco, reconstrói os oito saves e compara byte por byte.
+
+| Reservas sem PS | Média da equipe | Níveis de Leaf | Normal | Hard |
+| --- | ---: | --- | ---: | ---: |
+| Níveis 4, 10, 6, 8 e 9 | 12 | 7–14 | 12 vitórias em 12 | 12 vitórias em 12 |
+| Níveis 24, 26, 31, 22 e 28 | 27 | 22–29 | 0 vitórias em 12 | 0 vitórias em 12 |
+
+Vermilion, Slateport, One Island e Lavender tiveram o mesmo resultado nas três esperas de 0, 31 e 67 quadros por edição. Somente Marshtomp escolheu golpes. Cada vitória completou o circuito e cada derrota manteve o porto pendente. As tentativas são independentes, sem SAVE após a luta. [Lavender na Hard com as reservas fracas](lavender-baixas.png) · [Mesma luta com as evoluídas](lavender-evoluidas.png) · [Controles e adversários dos quatro portos](portos.json.gz)
+
+**Próxima decisão de balanceamento.** Um jogador pode facilitar um duelo incluindo companheiros fracos que já caíram. Antes de alterar a regra, testar seis Pokémon de níveis próximos em campanha contínua e medir como o rival reage a baixas durante o percurso. Excluir os nocauteados da média também permitiria reduzir a dificuldade deixando cair um integrante forte.
 
 ## Método e limites
 
