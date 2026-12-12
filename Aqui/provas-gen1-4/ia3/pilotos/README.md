@@ -101,3 +101,15 @@ O ELF da v12 tem SHA-256 `858bbb45784fd3919e473b5dac5c804273a86ff22b1824ef0ccb97
 Na campanha integrada, preservar as pistas de habitat da IA 5. O rodapé de três linhas de tiles já está presente nessa base. Incorporar a navegação e o contador sem duplicar a janela nem sobrescrever as pistas. Repetir os testes com as pistas e com Wailmer, Finneon e Lumineon no binário integrado.
 
 A IA 1 deve conciliar a nova tabela de migração, a versão de geometria e os mapas com a campanha e repetir as provas nos binários integrados. A curva de Surf para leste ao norte do porto de Lavender e o desembarque da Moon-Dream Cave continuam pendentes. Combinar a entrada com a IA 4 e conferir os encontros e a AREA com a IA 5. As salas internas do #184 usam as portas anteriores.
+
+## Estudo da próxima curva ao norte de Lavender
+
+O ponto (96,37) serve ao porto. Sea000 tem seis casas de água por linha entre dois recifes e a nadadora 63 ocupa (2,3), com visão de três casas para leste. O estudo mantém esse mapa e a ligação ao sul com Coast07. Para comparar direções, usamos o mesmo limite de estudo em x=103. A praia ainda precisa de uma posição em conjunto com a IA 4.
+
+| Caminho a partir de (96,37) | Novas casas no cálculo da rota | Menor distância até o retângulo de Scene000 | Observação |
+| --- | ---: | ---: | --- |
+| Subir até (96,35) e virar a leste | 432 | 11 | (96,35) parece mar em 1×, mas contém um detalhe de costa em 2×. |
+| Subir até (96,36) e virar a leste | 384 | 3 | Passa perto demais de Scene000 para presumir que a câmera ficará livre. |
+| Subir até (96,36), seguir até (97,36), subir a (97,35) e continuar a leste | 432 | 11 | Todos os pontos usam mar nas duas escalas. Primeira opção a testar com o desembarque. |
+
+Para repetir a triagem, retirar do plano de atlas-approved-routes os pontos de Lavender e dos três cortes. Aplicar `rasterize` antes e depois de acrescentar cada traçado e comparar as casas novas com os retângulos dos mapas. A distância soma os deslocamentos horizontal e vertical até a casa mais próxima em x=793–817, y=297–321. Conferir também os quatro subpixels de cada ponto em `sWorldDetailPixels`. Em (96,35), os bytes são 0x13 e 0x11. Nenhuma das três simulações sobrepôs as casas novas aos mapas gerados. Ainda faltam as bordas, a ligação real, a câmera e a prova de ida e volta. Esta v12 não acrescenta a curva.
