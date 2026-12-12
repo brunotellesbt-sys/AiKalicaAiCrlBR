@@ -287,7 +287,9 @@ def main():
     parser.add_argument("edition", choices=["Normal", "Hard"])
     parser.add_argument("source", type=Path)
     parser.add_argument("out", type=Path)
+    parser.add_argument("--v12", action="store_true", help="Usar os BPS sobre o Surf do #205")
     args = parser.parse_args()
+    pack = PACK.parent / "gen1-4-varas-sevii" if args.v12 else PACK
     core = ctypes.CDLL(str(args.core.resolve()))
     core.image.restype = ctypes.c_void_p
     ed = args.edition
@@ -295,8 +297,8 @@ def main():
     early = SEEDS / "luffy-rota13/Dewford-equipe-curada.sav"
     directory = args.out / ed
     directory.mkdir(parents=True, exist_ok=True)
-    patch = PACK / f"{ed}.bps"
-    hashes = json.loads((PACK / "manifest.json").read_text())[ed]
+    patch = pack / f"{ed}.bps"
+    hashes = json.loads((pack / "manifest.json").read_text())[ed]
     assert hashes["parent_sha256"] == digest(args.source) and hashes["bps_sha256"] == digest(patch)
     report = dict(edicao=ed, **hashes, semente=digest(seed), dewford=digest(early))
     with tempfile.TemporaryDirectory() as td:

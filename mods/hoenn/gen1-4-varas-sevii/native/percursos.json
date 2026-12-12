@@ -1,0 +1,422 @@
+{
+  "Normal": {
+    "rom_sha256": "03ff6b09761377b9cabb92402a733b8ec349f25430c85e170d7f44bf722ab29e",
+    "geometria": 12,
+    "trechos": {
+      "paralela": {
+        "save_200": "fd4aa75755e9c1cce6c83359e53e02f26423b389407a147388b6d9033c48045c",
+        "save_v12": "a8c5d35b9e697d63127c07ef3db44652ccadfb250d3a738e50f255b553e7612a",
+        "arquivo": "Normal-paralela-v12.sav",
+        "origem": [
+          "JourneyAtlasSea144",
+          12,
+          4
+        ],
+        "inicio_e_fim": [
+          "JourneyAtlasSea124",
+          12,
+          2
+        ],
+        "colisoes": 3,
+        "passos": 88,
+        "fronteiras": [
+          [
+            [
+              "JourneyAtlasSea124",
+              4,
+              4
+            ],
+            [
+              "JourneyAtlasSea144",
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea144",
+              4,
+              0
+            ],
+            [
+              "JourneyAtlasSea124",
+              4,
+              4
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea124",
+              28,
+              4
+            ],
+            [
+              "JourneyAtlasSea144",
+              28,
+              0
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea144",
+              28,
+              0
+            ],
+            [
+              "JourneyAtlasSea124",
+              28,
+              4
+            ]
+          ]
+        ],
+        "bytes_flags_preservados": 872
+      },
+      "largo": {
+        "save_200": "b69434ff05f5010669e7ff156a8e5949774f4a0a5b341ad74301be1c2657d526",
+        "save_v12": "92171b2a6cf82086077f8d1d0ebf7f366b252bfe882ca018cfbe53615e088751",
+        "arquivo": "Normal-largo-v12.sav",
+        "origem": [
+          "JourneyAtlasSea243",
+          20,
+          12
+        ],
+        "inicio_e_fim": [
+          "JourneyAtlasSea243",
+          20,
+          4
+        ],
+        "colisoes": 3,
+        "passos": 126,
+        "fronteiras": [
+          [
+            [
+              "JourneyAtlasSea243",
+              0,
+              4
+            ],
+            [
+              "JourneyAtlasSea237",
+              23,
+              12
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea237",
+              23,
+              12
+            ],
+            [
+              "JourneyAtlasSea243",
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea243",
+              31,
+              4
+            ],
+            [
+              "JourneyAtlasSea244",
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea244",
+              0,
+              4
+            ],
+            [
+              "JourneyAtlasSea243",
+              31,
+              4
+            ]
+          ]
+        ],
+        "bytes_flags_preservados": 872
+      },
+      "recife": {
+        "save_200": "2de9bd1c9202c323478beeebf650b1944dde1f2d9d4f338794d28a8eb3ad9f69",
+        "save_v12": "57408205010b329fd4ab9435b3d61c0e6b69054488a96d954a2811a958927b7d",
+        "arquivo": "Normal-recife-v12.sav",
+        "origem": [
+          "JourneyAtlasSea419",
+          4,
+          28
+        ],
+        "inicio_e_fim": [
+          "JourneyAtlasSea469",
+          4,
+          4
+        ],
+        "colisoes": 1,
+        "passos": 66,
+        "fronteiras": [
+          [
+            [
+              "JourneyAtlasSea469",
+              20,
+              0
+            ],
+            [
+              "JourneyAtlasSea465",
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea465",
+              20,
+              0
+            ],
+            [
+              "JourneyAtlasScene071",
+              1,
+              39
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasScene071",
+              1,
+              39
+            ],
+            [
+              "JourneyAtlasSea465",
+              20,
+              0
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea465",
+              20,
+              1
+            ],
+            [
+              "JourneyAtlasSea469",
+              20,
+              0
+            ]
+          ]
+        ],
+        "bytes_flags_preservados": 872
+      }
+    }
+  },
+  "Hard": {
+    "rom_sha256": "c2326a1d85ec7b32cb9f8753e23f46405cbe4e9fed4ae0f19ee88228f30381d9",
+    "geometria": 12,
+    "trechos": {
+      "paralela": {
+        "save_200": "9936c3a5caafe176097e13178d4f85104bccd95bea2168511da423affa256fc0",
+        "save_v12": "97bd59309e14c3a70dcd8940e21ccab30fbc27d96ab35a191b2001818a837a27",
+        "arquivo": "Hard-paralela-v12.sav",
+        "origem": [
+          "JourneyAtlasSea144",
+          12,
+          4
+        ],
+        "inicio_e_fim": [
+          "JourneyAtlasSea124",
+          12,
+          2
+        ],
+        "colisoes": 3,
+        "passos": 88,
+        "fronteiras": [
+          [
+            [
+              "JourneyAtlasSea124",
+              4,
+              4
+            ],
+            [
+              "JourneyAtlasSea144",
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea144",
+              4,
+              0
+            ],
+            [
+              "JourneyAtlasSea124",
+              4,
+              4
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea124",
+              28,
+              4
+            ],
+            [
+              "JourneyAtlasSea144",
+              28,
+              0
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea144",
+              28,
+              0
+            ],
+            [
+              "JourneyAtlasSea124",
+              28,
+              4
+            ]
+          ]
+        ],
+        "bytes_flags_preservados": 872
+      },
+      "largo": {
+        "save_200": "da7dba99cf25d5410aebcaf6337e6772bb9292feeaaeb40732081af6f3cfdbcd",
+        "save_v12": "3f4c9828a181cd6d4ff3eb52f6dc52c2e5e4d57c34d11e623846cd7aa7c0e698",
+        "arquivo": "Hard-largo-v12.sav",
+        "origem": [
+          "JourneyAtlasSea243",
+          20,
+          12
+        ],
+        "inicio_e_fim": [
+          "JourneyAtlasSea243",
+          20,
+          4
+        ],
+        "colisoes": 3,
+        "passos": 126,
+        "fronteiras": [
+          [
+            [
+              "JourneyAtlasSea243",
+              0,
+              4
+            ],
+            [
+              "JourneyAtlasSea237",
+              23,
+              12
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea237",
+              23,
+              12
+            ],
+            [
+              "JourneyAtlasSea243",
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea243",
+              31,
+              4
+            ],
+            [
+              "JourneyAtlasSea244",
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea244",
+              0,
+              4
+            ],
+            [
+              "JourneyAtlasSea243",
+              31,
+              4
+            ]
+          ]
+        ],
+        "bytes_flags_preservados": 872
+      },
+      "recife": {
+        "save_200": "e47dcd591770546fa22d7746d1b8b87d7e572d7f25eb098e4a271d58f606c36f",
+        "save_v12": "2d5cba5cbd13ec9be4a86fba1cbc1dc4040298adf901379476ba669ba17b670a",
+        "arquivo": "Hard-recife-v12.sav",
+        "origem": [
+          "JourneyAtlasSea419",
+          4,
+          28
+        ],
+        "inicio_e_fim": [
+          "JourneyAtlasSea469",
+          4,
+          4
+        ],
+        "colisoes": 1,
+        "passos": 66,
+        "fronteiras": [
+          [
+            [
+              "JourneyAtlasSea469",
+              20,
+              0
+            ],
+            [
+              "JourneyAtlasSea465",
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea465",
+              20,
+              0
+            ],
+            [
+              "JourneyAtlasScene071",
+              1,
+              39
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasScene071",
+              1,
+              39
+            ],
+            [
+              "JourneyAtlasSea465",
+              20,
+              0
+            ]
+          ],
+          [
+            [
+              "JourneyAtlasSea465",
+              20,
+              1
+            ],
+            [
+              "JourneyAtlasSea469",
+              20,
+              0
+            ]
+          ]
+        ],
+        "bytes_flags_preservados": 872
+      }
+    }
+  }
+}
