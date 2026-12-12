@@ -16,6 +16,12 @@ O save antigo não registra por que o item está ausente. O atendente oferece ou
 
 O jogo verifica as condições ao entrar no andar e ao falar com o atendente. Isso cobre quem salvou na frente dele. Se a bolsa continuar cheia, há um aviso e o jogador pode voltar depois. Nenhum item entra automaticamente ao carregar a partida.
 
+## Se a partida já passou pelo #191
+
+A [integração do #191](../../../mods/hoenn/gen1-4-birth-island/README.md) preservou o estado de quem já havia perdido o bilhete. Reabri o save da falha original nessa versão, falei com o atendente, salvei pelo menu e reiniciei. A bolsa continuou com zero Eon Tickets. Em seguida, apliquei o BPS incremental do #192 à ROM do #191. Ao abrir o mesmo save e conversar novamente, o jogador recebeu um bilhete. A quantidade permaneceu em um após salvar, reiniciar e repetir a conversa nas duas edições.
+
+[Teste de migração](migrar.py) · [Normal](migracao-Normal.json) e [2 saves](migracao-Normal.zip) · [Hard](migracao-Hard.json) e [2 saves](migracao-Hard.zip)
+
 ## Resultados no mGBA
 
 | Ensaio | Normal | Hard |
@@ -45,7 +51,7 @@ Os 17 balcões incluem 15 Centros Pokémon de Hoenn, a Liga de Ever Grande e a B
 | Normal | [Resultado](recuperacao-Normal.json) · [5 saves](recuperacao-Normal.zip) | [Resultado](viagens-Normal.json) · [7 saves](viagens-Normal.zip) |
 | Hard | [Resultado](recuperacao-Hard.json) · [5 saves](recuperacao-Hard.zip) | [Resultado](viagens-Hard.json) · [7 saves](viagens-Hard.zip) |
 
-Para conferir os hashes e os resultados gravados, rode `python3 Aqui/ia5-camaras-e-treino/bilhetes/conferir.py` na raiz. Os saves `perda` e `antes-1f` saíram do #188. Os demais saíram da candidata. Use cópias em uma pasta separada da sua partida.
+Para conferir os hashes e os resultados gravados, rode `python3 Aqui/ia5-camaras-e-treino/bilhetes/conferir.py` na raiz. Os saves `perda` e `antes-1f` saíram do #188. O save `apos-191` saiu da versão da IA 1. Os demais saíram da candidata do #192. Use cópias em uma pasta separada da sua partida.
 
 - [recuperar.py](recuperar.py) gera os saves antigos, a tentativa sem espaço, a recuperação e a chegada a Southern Island. Lê as referências ao atendente e os pares de escadas nos cabeçalhos da ROM.
 - [viagens.py](viagens.py) reabre o save recuperado do ZIP, confere o hash e registra os dois bilhetes juntos, as três escolhas iniciais em Lilycove, o embarque em Vermilion, o triângulo e o retorno. Os nomes `porto-2`, `porto-4` e `porto-6` indicam Southern Island, Birth Island e cancelamento.

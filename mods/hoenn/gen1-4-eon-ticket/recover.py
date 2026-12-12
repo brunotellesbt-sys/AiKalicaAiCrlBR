@@ -95,12 +95,16 @@ def build(edition, source):
 def package(edition, public, directory):
     if sha256(public).hexdigest() != V11[edition]["rom_sha256"]:
         raise ValueError("O BPS de recuperação precisa partir da v11")
-    target = build(edition, public)
+    current = with_prevention(edition, public)
+    target = recover(current)
     patch = bps(public, target)
-    if apply(patch, public) != target:
+    delta = bps(current, target)
+    if apply(patch, public) != target or apply(delta, current) != target:
         raise ValueError("O BPS não reproduz a candidata")
     (directory / f"{edition}-recuperacao.bps").write_bytes(patch)
+    (directory / f"{edition}-apos-191.bps").write_bytes(delta)
     return dict(
+        delta_sha256=sha256(delta).hexdigest(),
         parent_sha256=sha256(public).hexdigest(),
         birth_sha256=PARENT[edition]["target"],
         patch_sha256=sha256(patch).hexdigest(),

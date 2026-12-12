@@ -73,7 +73,15 @@ def check(edition, species):
             **{f"porto-{route[0]['opcao']}": route[0]["save"] for route in trips["lilycove"]},
         },
     )
-    print(f"{edition} · 12 saves, 17 balcões, 6 controles, Lilycove e Vermilion conferidos")
+    migration = json.loads((HERE / f"migracao-{edition}.json").read_bytes())
+    delta = PACK / f"{edition}-apos-191.bps"
+    assert sha256(delta.read_bytes()).hexdigest() == manifest["delta_sha256"]
+    assert migration["origem"] == birth["target"] and migration["candidata"] == trips["candidata"]
+    assert migration["perda"] == lost["falha"]["save_apos_falha"]
+    assert migration["apos-191"]["estado"] == lost["falha"]["nova_tentativa"]
+    assert migration["reposicao"]["estado"] == dict(pendente=0, autorizado=True, quantidade=1)
+    verify_archive(edition, "migracao", {k: migration[k]["save"] for k in ("apos-191", "reposicao")})
+    print(f"{edition} · 14 saves, 17 balcões, 6 controles, Lilycove e Vermilion conferidos")
 
 
 if __name__ == "__main__":

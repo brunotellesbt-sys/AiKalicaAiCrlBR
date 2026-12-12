@@ -1,6 +1,6 @@
 # IA 5 · Bilhetes, Southern Island e saves de Rusturf
 
-**Atualização após o #190.** A candidata mais recente inclui a reposição para saves antigos, a entrega do AuroraTicket em Mossdeep e os testes das duas ilhas com embarque em Hoenn e Kanto. [Recuperação, viagens e 24 saves](recuperacao.md)
+**Atualização após o #190.** A candidata mais recente inclui a reposição para saves antigos, a entrega do AuroraTicket em Mossdeep e os testes das duas ilhas com embarque em Hoenn e Kanto. [Recuperação, viagens e 28 saves](recuperacao.md)
 
 ## Registro do #189
 

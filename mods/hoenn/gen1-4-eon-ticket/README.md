@@ -1,8 +1,13 @@
 # Gen 1–4 · Recuperar o Eon Ticket em saves da v11
 
-Aplique **um único BPS** da tabela à [campanha v11 do #188](../gen1-4-campaign-v11/README.md). Ele já contém a prevenção do #189 e a [mudança de Birth Island do #190](../gen1-4-birth-island/README.md). A distribuição pública depende da integração da IA 1. [Manifesto com todos os hashes](recuperacao.json) · [Resultados e saves do mGBA](../../../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md)
+**Escolha um único BPS de acordo com a sua base.** Se a ROM já contém a [integração do #191](../gen1-4-birth-island/README.md), use o patch incremental de 176 bytes. Para a [campanha v11 do #188](../gen1-4-campaign-v11/README.md), use o cumulativo da segunda tabela, que incorpora os PRs #189 e #190. As duas opções produzem os mesmos bytes por edição. A distribuição pública depende da integração da IA 1. [Manifesto com todos os hashes](recuperacao.json) · [Resultados e saves do mGBA](../../../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md)
 
-| Edição | SHA-256 da entrada v11 | SHA-256 da saída |
+| Incremental | SHA-256 da entrada do #191 | Saída |
+| --- | --- | --- |
+| [Normal](Normal-apos-191.bps) | `a9f9812d95207714c2fc0573c3cde110db06e7c9b0c8df347c0c1dd5fa40106d` | `54ca28c8…` |
+| [Hard](Hard-apos-191.bps) | `9ff986b97d1f5c51f82acea5975b755fcba1192763e64525080f8aae0550a348` | `ef22c538…` |
+
+| Cumulativo | SHA-256 da entrada v11 | SHA-256 da saída |
 | --- | --- | --- |
 | [Normal](Normal-recuperacao.bps) | `23529bf3deba96c9da1dc1ab6fa661c519ef559836385fa8b7786f8a44d2afd3` | `54ca28c897e11b62724c665482c0795c1299ac417d6b6c01ece0d244cf1d8c66` |
 | [Hard](Hard-recuperacao.bps) | `68e4007bccc5d06e83fde5de9678879ae54e6b2818727bc3c427857bc3def314` | `ef22c538eb43d292d6fb3f35b4260c2a7f2debd43bc50813c89058979c689784` |
@@ -29,9 +34,18 @@ for ed in Normal Hard; do
 done
 ```
 
+Para repetir o salvamento intermediário do #191 e a reposição, defina `VERSAO191` como a pasta das ROMs resultantes da integração da IA 1. Use a biblioteca e o diretório temporário do comando anterior.
+
+```bash
+for ed in Normal Hard; do
+  rom="$VERSAO191/Pokemon-Journey-Gen1-4-$ed.gba"
+  python3 "$provas/migrar.py" "$ed" "$rom" "$tmp/mgba.so" "$tmp/migracao-$ed.json"
+done
+```
+
 ## Histórico do #189 · Prevenção da perda com a bolsa cheia
 
-Os BPS abaixo reproduzem apenas o ensaio inicial. Para a integração atual, use a primeira tabela.
+Os BPS abaixo reproduzem apenas o ensaio inicial. Para a integração atual, escolha a tabela correspondente à sua base no início desta página.
 
 Os patches originais usam a [campanha v11 do #188](../gen1-4-campaign-v11/README.md). [Resultados nas duas edições](../../../Aqui/ia5-camaras-e-treino/bilhetes/README.md) · [Manifesto completo](validation.json)
 
