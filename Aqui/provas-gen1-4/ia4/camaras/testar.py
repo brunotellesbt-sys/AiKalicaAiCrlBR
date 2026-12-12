@@ -138,6 +138,11 @@ def enter_and_approach(run, cart, row, start):
         if (start[0] + dx, start[1] + dy) == tuple(row["entrance"])
     )
     transfer(run, BUTTONS[direction], rid)
+    approach(run, cart, row)
+
+
+def approach(run, cart, row):
+    rid = cart.map_ids[cart.symbols[row["room"]]]
     x, y = row["position"]
     near = (x, y + 1)
     obstacles = occupied(cart, row["room"])
@@ -171,7 +176,10 @@ def go_out(run, cart, row):
         behavior = struct.unpack_from("<H", cart.rom, attrib)[0] & 255
         transfer(run, {0x62: 16, 0x63: 32, 0x64: 64, 0x65: 128}[behavior], pid)
     assert run.location() == pid and run.unlocked()
-    assert max(abs(a - b) for a, b in zip(run.position(), row["entrance"])) <= 1
+    assert (
+        max(abs(a - b) for a, b in zip(run.position(), row["entrance"], strict=True))
+        <= 1
+    )
     return run.position()
 
 
@@ -269,7 +277,7 @@ def main():
         tmp = Path(td)
         previous_rom = tmp / "anterior.gba"
         previous_rom.write_bytes(parent)
-        for row, other in zip(chamber_rows, reversed(chamber_rows)):
+        for row, other in zip(chamber_rows, reversed(chamber_rows), strict=True):
             new = dict(
                 row,
                 parent=other["parent"],

@@ -54,6 +54,8 @@ python "$base/ginasios/planta.py" /caminho/para/Pokemon-Journey-Gen1-4-Normal.gb
 
 A passagem lateral de Fiery Path leva à câmara de Heatran. Jirachi fica na Victory Road de Hoenn. Nas duas edições, os testes cobriram o bloqueio com sete insígnias de Hoenn, a captura com oito, a volta, a AREA e a retomada de saves da versão anterior. Os testes usaram a candidata composta sobre a campanha do #161 com os lotes incorporados até o #175. [Patches, capturas e resultados](../../../mods/hoenn/gen1-4-fiery-victory/README.md)
 
+Na campanha do #183, o vestíbulo e as salas de Cresselia, Darkrai e Shaymin receberam desenhos próprios. A correção de Continue também recupera a imagem das salas de Jirachi e Heatran em saves antigos. [Mapas das duas edições, capturas e testes de retorno](camaras/interiores/README.md)
+
 Há três saves antigos por edição para conferir a captura e a saída após atualizar a ROM. [Baterias de Cresselia, Darkrai e Shaymin](camaras/antes-de-lavender/README.md)
 
 A mudança de Darkrai e Cresselia para a costa de Lavender depende do desembarque da IA 3. A transferência de Shaymin para a entrada atual da Moon-Dream Cave acompanha essa mudança. [Esboço compartilhado](../../ESBOCO-CAPTURAS-GEN1-4.md)
