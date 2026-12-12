@@ -1,0 +1,28 @@
+{
+  "Normal": {
+    "input_sha256": "78bbb4086e707bc5c004c81baa0897680c7d0982b946304b0a2cd2d23fe49c8b",
+    "output_sha256": "cd7dc795830d361e252d19bea1939b1ba6ced345433476a40c8bc638a904f13f",
+    "patch": "Normal.bps",
+    "patch_sha256": "ad66427a2fd478f9a1e0f46acec1780b52259d8b677180cee7ed0653a58b0bb2",
+    "text_offset": "0x3f1a7b",
+    "text_capacity": 119,
+    "text_size": 105,
+    "title_pointers": {
+      "VictoryRoad_1F": "0x9e7fe0",
+      "FieryPath": "0x9e7a94"
+    }
+  },
+  "Hard": {
+    "input_sha256": "e079768bcdf996df6a6aea836b65b8a33312d4c245677456ad3bbf0dc02b5d29",
+    "output_sha256": "aa8a01e58da25ed559bb92b2d5fad993ea68b07cec613fde9850f697c89050e3",
+    "patch": "Hard.bps",
+    "patch_sha256": "00c2af02fee7057f0de4997bfcd2c34ac95f792e4a3407ce709089df3d3e5a3e",
+    "text_offset": "0x3f1a7b",
+    "text_capacity": 119,
+    "text_size": 105,
+    "title_pointers": {
+      "VictoryRoad_1F": "0x9e7fe0",
+      "FieryPath": "0x9e7a94"
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+[Da 17ª à 22ª insígnia nas duas edições](progressao-17-22/README.md) · [Pista de Eren e acesso a Wishstar](../../mods/hoenn/gen1-4-wishstar-clue/README.md)
+
 [Capítulo de Porygon e Arceus nas duas edições](../../mods/hoenn/porygon-prayer/README.md) · [Ritmo dos oito encontros e percurso dos pré-requisitos](ritmo-e-pre-requisitos.md) · [Crise de Kyogre, resgate, Norman e bloqueio de Matt](provas-percurso/crise/README.md)
 
 **Save atual da Gen 1–4 Normal.** O jogador está na Creation Cave com as 24 insígnias e os títulos de Kanto e Hoenn. Blastoise continua no nível 76. Dialga ocupa a sexta vaga da equipe. Palkia, Giratina e Arceus estão na primeira caixa do PC. [Continuar com Red e os quatro lendários](../ia5-protagonista/saves/normal-creation-arceus.sav) · [Bateria original da sessão](saves/normal-creation-arceus.sav)

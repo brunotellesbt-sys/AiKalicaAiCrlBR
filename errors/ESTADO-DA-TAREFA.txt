@@ -19,6 +19,10 @@ O mGBA completou os cinco concursos, as desistências nativas da arena do PWT e 
 
 Pedido do autor — “Continue”. A primeira chegada de Surf pela margem oeste terminava de volta ao mar após a despedida. A cena usava um passo para a esquerda na coluna zero. O reparo usa um giro no lugar nessa coluna. A chegada por terra conservou o passo original. O teste no mGBA abrange as duas edições, o SAVE e o Continue e as composições com a loja do #170 e os rivais do #174. A próxima rodada da IA 2 retoma os acessos de evento e o balanceamento da campanha. Evidências em Aqui/provas-ia2-gen1-4/acessos-dirigidos/. Hashes e patches em mods/hoenn/gen1-4-four-island/validation.json.
 
+12/12/2026 · IA 6 · Pistas da campanha Gen 1–4
+Pedido do autor — “continue”. A mudança física do #177 deixou os nomes dos acessos invertidos e a pista do resgate apontando para Fiery Path. O reparo para a campanha #183 passou nos testes de diálogo, entrada e retorno, Eren, guarda e Continue na Normal e na Hard. Saídas fbc4e38f873316d68529860c8876ae7ec7fc19bd8437a97df813572fa87cdf15 e d81926a3023671655a3ee0cdb2e036b01cad526a0ac226a3693ef92b0c24d482, respectivamente. Patches, hashes e provas em mods/hoenn/gen1-4-wishstar-clue/. A alternativa com os interiores #184 e a AREA #185 foi testada nas duas edições e tem hashes em interiores-area/validation.json.
+A série da 17ª à 22ª usou a base anterior ao reparo e quatro partidas preparadas. As 42 lutas com SAVE/Continue e 48 confrontos avulsos constam em Aqui/ia6-kanto/progressao-17-22/. O cálculo inclui reservas nocauteadas. A comparação posterior de mais 48 lutas confirmou o efeito nos quatro portos com seis integrantes e só Marshtomp apto. Provas em portos.json.gz no mesmo diretório. Medir grupos de níveis próximos nas campanhas desde o início com a IA 2 e repassar a composição final à IA 1.
+
 11/12/2026 · IA 6 · Circuito dos portos Gen 1–4
 IDs acima da tabela de treinadores causavam uma asserção na entrada do duelo.
 A candidata usa IDs válidos com um banco alternativo só durante a batalha.
