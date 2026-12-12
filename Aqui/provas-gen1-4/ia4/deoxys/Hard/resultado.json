@@ -1,0 +1,194 @@
+{
+  "edicao": "Hard",
+  "rom": {
+    "parent": "68e4007bccc5d06e83fde5de9678879ae54e6b2818727bc3c427857bc3def314",
+    "target": "9ff986b97d1f5c51f82acea5975b755fcba1192763e64525080f8aae0550a348",
+    "bps": "cd4ab44e4220ffed060693270355c12863c7f804759870fd25be4f9a09693f83"
+  },
+  "partida": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+  "migracao": {
+    "escada": {
+      "origem": "34635709ceb744e6f975f64d16336542bdb54c770705ea9fe58ae167e89d0837",
+      "mapa": [
+        24,
+        4
+      ],
+      "posicao": [
+        31,
+        16
+      ],
+      "deoxys": [],
+      "triangulo_disponivel": true
+    },
+    "camara": {
+      "origem": "c1748900a1ce99de0456704c2e4aae6774d96a404ddd3acc6d141003f918a387",
+      "mapa": [
+        98,
+        32
+      ],
+      "posicao": [
+        4,
+        23
+      ],
+      "deoxys": [],
+      "triangulo_disponivel": true
+    },
+    "rusturf": {
+      "origem": "cd773c099b5b537d85bbd8dc899af44a35c2c5bc4abef8b4c17b3a0482e12fa1",
+      "mapa": [
+        98,
+        32
+      ],
+      "posicao": [
+        4,
+        23
+      ],
+      "deoxys": [
+        {
+          "storage": "pc",
+          "slot": 2,
+          "species": 386,
+          "pid": "0x2f8c2e7b",
+          "checksum": "0x9b02"
+        }
+      ],
+      "triangulo_disponivel": false
+    },
+    "triangulo": {
+      "origem": "e8e64806d6be4798452b5bd5057c6406635c6eab22e82a15f5dcc012d20692a6",
+      "mapa": [
+        36,
+        56
+      ],
+      "posicao": [
+        15,
+        13
+      ],
+      "deoxys": [
+        {
+          "storage": "pc",
+          "slot": 2,
+          "species": 386,
+          "pid": "0x2f8c2e7b",
+          "checksum": "0x9b02"
+        }
+      ],
+      "triangulo_disponivel": false
+    },
+    "duplo": {
+      "origem": "fde1a790fd93b81d4d77012424096cd98205aa2eb850e64a16dd70e37d92e6d2",
+      "mapa": [
+        36,
+        56
+      ],
+      "posicao": [
+        15,
+        11
+      ],
+      "deoxys": [
+        {
+          "storage": "pc",
+          "slot": 2,
+          "species": 386,
+          "pid": "0x2f8c2e7b",
+          "checksum": "0x9b02"
+        },
+        {
+          "storage": "pc",
+          "slot": 3,
+          "species": 386,
+          "pid": "0xd76607bd",
+          "checksum": "0xa23e"
+        }
+      ],
+      "triangulo_disponivel": false
+    }
+  },
+  "antes_galactic": "08e184d8dfa0558789327da458a248285dfd86a3365ff5e06a542d2b7e6ad66d",
+  "magma": "73bac7ad4c283c046fafed631bcf54b73b6f0e8db47ddbfd6468c4bf59555da4",
+  "bilhete": {
+    "slots_preenchidos": 91,
+    "nova_tentativa": true,
+    "reparou_permissao": true
+  },
+  "hoenn": {
+    "bilhete_sha256": "f81e54a1e822cbe094470f0b93bf0c4e5b4e042fe8980f09d33824edd937e5be",
+    "viagem": {
+      "dex": 386,
+      "posicao_batalha": [
+        15,
+        11
+      ],
+      "save_sha256": "61ffc3d6fd8b6da580277e98b11ce1beb8b25ab47163797bfa819c9e179122c8",
+      "retorno": [
+        13,
+        10
+      ],
+      "posicao_final": [
+        8,
+        11
+      ]
+    },
+    "deoxys": [
+      {
+        "storage": "pc",
+        "slot": 2,
+        "species": 386,
+        "pid": "0x438dd98",
+        "checksum": "0x7f06"
+      }
+    ],
+    "area": [
+      198,
+      107
+    ]
+  },
+  "eon": {
+    "bolsa_cheia": true,
+    "aviso": true,
+    "save_apos_falha": "a4d49fb3a88a68dc924d7c8d9ab9438e514156d05b214e7d2826c02d9d2b4360",
+    "apos_continue": {
+      "pendente": 1,
+      "autorizado": false,
+      "quantidade": 0
+    },
+    "apos_entrega": {
+      "pendente": 0,
+      "autorizado": true,
+      "quantidade": 1
+    },
+    "save_apos_entrega": "9f9a0147d091271dd4967bca679dee9a9bf26fc1d6f29bf218d544066ceaa261",
+    "apos_repetir": {
+      "pendente": 0,
+      "autorizado": true,
+      "quantidade": 1
+    }
+  },
+  "kanto": {
+    "fuga_e_nova_tentativa": [
+      [
+        26,
+        58
+      ],
+      [
+        36,
+        56
+      ]
+    ],
+    "save_sha256": "72cbeb7b16d69c61bf57581fcfee506205589bc43119980183b4c11c9da107d1",
+    "deoxys": [
+      {
+        "storage": "pc",
+        "slot": 2,
+        "species": 386,
+        "pid": "0x7963fe46",
+        "checksum": "0x964a"
+      }
+    ]
+  },
+  "nocaute_hoenn": {
+    "script": "0x8389f63",
+    "flag_derrota": "0x1ac",
+    "reabriu": true
+  }
+}
