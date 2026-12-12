@@ -5,7 +5,7 @@ id	grupo	numero	mapa	caso	pasta	entrada	retorno	nota
 3	45	5	FuchsiaCity_PokemonCenter_1F_Frlg	SAVE	salas/003	FuchsiaCity_Frlg	FuchsiaCity_Frlg	—
 4	45	7	FuchsiaCity_WardensHouse_Frlg	SAVE	salas/004	FuchsiaCity_Frlg	FuchsiaCity_Frlg	—
 5	47	0	IndigoPlateau_PokemonCenter_1F_Frlg	SAVE	salas/005	IndigoPlateau_Exterior_Frlg	IndigoPlateau_Exterior_Frlg	—
-6	25	40	InsideOfTruck	dinâmico				Caminhão sem entrada fixa e com três saídas dinâmicas
+6	25	40	InsideOfTruck	abertura	abertura-e-portos.zip	NEW GAME	PalletTown_Frlg / LittlerootTown	Escolha de cidade no caminhão e chegada à casa em cada região
 7	84	2	JourneyLavenderWorkshop	reparo	torre/recovery/novo	LavenderTown_Frlg	LavenderTown_Frlg	BPS da oficina sobre #192. Ver também v11, eon e birth.
 8	79	0	JourneyFamilyBedroom01	quarto	casas/02	ViridianCity_House_Frlg	ViridianCity_House_Frlg	SAVE no quarto
 9	79	1	JourneyFamilyBedroom02	quarto	casas/03	PewterCity_House1_Frlg	PewterCity_House1_Frlg	SAVE no quarto
@@ -106,7 +106,7 @@ id	grupo	numero	mapa	caso	pasta	entrada	retorno	nota
 104	35	92	PokemonTower_5F_Frlg	SAVE	salas/104	PokemonTower_4F_Frlg	PokemonTower_4F_Frlg	—
 105	35	93	PokemonTower_6F_Frlg	SAVE	salas/105	PokemonTower_7F_Frlg	PokemonTower_7F_Frlg	—
 106	35	95	PowerPlant_Frlg	SAVE	salas/106	Route10_Frlg	Route10_Frlg	—
-107	17	0	Route104_MrBrineysHouse	substituído	porto	Route104	JourneyPetalburgHarbor	O destino da porta é o porto. Casa sem entrada fixa.
+107	17	0	Route104_MrBrineysHouse	substituído	porto	Route104	JourneyPetalburgHarbor	Entrada original substituída. Ver também abertura-e-portos.zip, pasta rota, para saída após Continue.
 108	17	1	Route104_PrettyPetalFlowerShop	SAVE	salas/108	Route104	Route104	—
 109	29	12	Route110_SeasideCyclingRoadNorthEntrance	SAVE	salas/109	Route110	Route110	—
 110	29	11	Route110_SeasideCyclingRoadSouthEntrance	SAVE	salas/110	Route110	Route110	—
