@@ -1,0 +1,255 @@
+{
+  "edition": "Hard",
+  "base_sha256": "ea7caf1eeabcb7c5a92b3845ca82c0f2955e165f8268c347ca9c593e93ce477e",
+  "private_sha256": "9de8961bb376ef0f615b7822b93c5abb536c10f6b53a037d1db4a00d853a83ee",
+  "terrain_checked": {
+    "JourneySanctuaryEclipse": 484,
+    "JourneyLegendRoom0488": 575,
+    "JourneyLegendRoom0491": 483,
+    "JourneyLegendRoom0492": 810
+  },
+  "paths": [
+    {
+      "captures": [
+        {
+          "dex": 488,
+          "steps_in_hall": 25,
+          "save_sha256": "1081f35c18ef75427ac58a77a9f076677a5e9e1eb61adc225a9a213221f52538",
+          "returned": [
+            4,
+            4
+          ]
+        },
+        {
+          "dex": 491,
+          "steps_in_hall": 25,
+          "save_sha256": "2f5f26abd32314973260f7277d502fdba4ef78d48f54d4968f157c4975cd3eee",
+          "returned": [
+            17,
+            16
+          ]
+        }
+      ],
+      "outside": [
+        34,
+        20
+      ],
+      "area_dex": 491,
+      "area": [
+        99,
+        32
+      ]
+    },
+    {
+      "captures": [
+        {
+          "dex": 491,
+          "steps_in_hall": 10,
+          "save_sha256": "fec1df64237a1123d751825de67f9743702f6676e55145f53b64a2e337c713cb",
+          "returned": [
+            17,
+            16
+          ]
+        },
+        {
+          "dex": 488,
+          "steps_in_hall": 25,
+          "save_sha256": "5bc9b0d11c94491efc27140a1d092ad34b00aeeebf687b9a723561f359d90eab",
+          "returned": [
+            4,
+            4
+          ]
+        }
+      ],
+      "outside": [
+        34,
+        20
+      ],
+      "area_dex": 488,
+      "area": [
+        99,
+        32
+      ]
+    },
+    {
+      "captures": [
+        {
+          "dex": 492,
+          "steps_in_hall": null,
+          "save_sha256": "67910131f2e9114b0411c768b1ae43975c6a38d7f134ca9bdf42d3050c41f286",
+          "returned": [
+            20,
+            18
+          ]
+        }
+      ],
+      "outside": [
+        20,
+        18
+      ],
+      "area_dex": 492,
+      "area": [
+        182,
+        72
+      ]
+    }
+  ],
+  "beach": {
+    "mountain": 81,
+    "connected_sand": 161,
+    "water": 342,
+    "origin": [
+      761,
+      241
+    ],
+    "size": [
+      53,
+      56
+    ],
+    "door": [
+      34,
+      19
+    ],
+    "corners": {
+      "noroeste": [
+        32,
+        11
+      ],
+      "nordeste": [
+        36,
+        11
+      ]
+    }
+  },
+  "surf_saves": {
+    "sea": "ceb65cba2a77d63878104f352bd42d5aa92c3b69927133b03c3c461b7bab8556",
+    "beach": "5190ee25172e1c9f40f8e83d3aa83d3e6190f438f3e0ce702e0e4e7f0989aab0",
+    "lap": {
+      "steps": 46,
+      "saves": {
+        "noroeste": "f6ce26a8b379d11f4d00b914e96c5989c2b31b09736bb824b138f5a3a42728c3",
+        "nordeste": "42eab2a358e75b3f20ef71e7905a6939316a00ecde0caaddacd35c0ff1f45aec"
+      }
+    },
+    "hall": "e4bf00fc6f681a0bd7ed31f951e5c09c93849839b63f37a510e4b05c8c2f811e"
+  },
+  "cerulean": {
+    "old_sha256": "832566de3b13a107564ed52f35968c1ad2624a720b1572e96384d81dc434a98f",
+    "restored_cells": 920,
+    "new_sha256": "ce05488364266234ab1d66c8e7ace377928905825d829558a0d2f880b4af592c",
+    "original_ladder": [
+      1,
+      7
+    ],
+    "second_floor": [
+      5,
+      6
+    ],
+    "tower": {
+      "landing": [
+        21,
+        9
+      ],
+      "step": [
+        21,
+        10
+      ],
+      "town": [
+        37,
+        4
+      ],
+      "continue_at": [
+        18,
+        7
+      ],
+      "reentry": [
+        11,
+        18
+      ]
+    }
+  },
+  "old_border": [
+    {
+      "x": 1,
+      "sha256": "8ef9801399674bff72bc8cc26367490128c9f9db67e105f43d51edf62c749330"
+    },
+    {
+      "x": 2,
+      "sha256": "2544aefdf5d076c6324c8111fbcea076ee0f459916b8f78e6f86c18d35774dfb"
+    },
+    {
+      "x": 3,
+      "sha256": "aaef9b8da7bd262be23be99e1cca821945e70d2b6434493d019ff1c63004f440"
+    },
+    {
+      "x": 4,
+      "sha256": "b76da5c6d6c8f361420a0244c3fd83d0ea16f3bd545603d2330a0b7328ebb45d"
+    },
+    {
+      "x": 5,
+      "sha256": "76eab3e40c80c43c8d0e174a19c023a2799939b157832c57340688b6b0d215cb"
+    },
+    {
+      "x": 6,
+      "sha256": "b839cab33df2e8f82cabbeb59f12f9e89133636e8317516652338dce23891820"
+    }
+  ],
+  "legacy": [
+    {
+      "dex": 488,
+      "save_sha256": "0bd366a46b1d8846601feb56eb1c0b0b3a7536fa2b69dcb10ddc7d0d816f4636",
+      "tiles_per_continue": 575,
+      "returned": [
+        4,
+        4
+      ],
+      "exterior": [
+        34,
+        20
+      ]
+    },
+    {
+      "dex": 491,
+      "save_sha256": "0bc569910ef7bb9bfda44977347e9ae96719ab291fd13d2f4d654a49c0f229db",
+      "tiles_per_continue": 483,
+      "returned": [
+        17,
+        16
+      ],
+      "exterior": [
+        34,
+        20
+      ]
+    },
+    {
+      "dex": 492,
+      "save_sha256": "578db869c34286337efa9b39ad82c8f386e9a4da15d099dbd3742ac7777381cc",
+      "tiles_per_continue": 810,
+      "returned": [
+        20,
+        18
+      ],
+      "exterior": [
+        20,
+        18
+      ]
+    }
+  ],
+  "locked": {
+    "488": {
+      "hoenn": 7,
+      "kanto": 8,
+      "resultado": "mensagem de bloqueio"
+    },
+    "491": {
+      "hoenn": 7,
+      "kanto": 8,
+      "resultado": "mensagem de bloqueio"
+    },
+    "492": {
+      "hoenn": 7,
+      "kanto": 8,
+      "resultado": "mensagem de bloqueio"
+    }
+  }
+}

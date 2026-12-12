@@ -10,6 +10,10 @@ Pedido do autor — “Continue”. A montagem de distribuição agora valida os
 
 Pedido literal do autor — “Continue”. A distribuição das duas Gen 1–4 autentica a montagem do #188 e aplica uma vez o BPS da mesma edição do #190. A prova de integração confirmou os três estados do Eon Ticket em saves anteriores e os quatro estágios das recompensas da Galactic. O cientista do Centro Espacial só entregou o AuroraTicket na etapa 7 e com os dois grupos de oito insígnias regionais. As duas ilhas respeitam a captura antiga de Rusturf. [Resultados e reprodução](../mods/hoenn/gen1-4-birth-island/README.md)
 
+## 12/12/2026 · IA 4 · Praia ao redor da Moon-Dream Cave
+
+Pedidos do autor — “Continue”, “Como isso passou pelos testes??? Olha a parte de fora dessa cave? As laterais. Tiles esquisitos sem areia de praia ali atrás”, “Parte nordeste e noroeste da foto” e “Dessa cave aqui.” A praia do piloto agora contorna toda a montanha. Os testes em cópias do #200 com o #202 (Normal `c4d99a11`, Hard `9de8961b`) cobrem os dois cantos após Continue, a volta de 46 passos, a ida e volta de Surf desde o porto, a entrada de Shaymin na ilha anterior, os dois encontros lunares nas duas ordens e os três marcadores. A repetição sobre a v12 do #205 também passou nas duas edições (`a7dee81d` e `1da32e67`). A cena 99.1 é provisória. A IA 3 ainda precisa registrar a costa no Atlas, a IA 5 conferir AREA após a integração e a IA 1 validar e publicar. [Antes e depois, mapa, hashes e provas](design/ia4-moon-dream-gen1-4.md)
+
 ## 12/12/2026 · IA 4 · Saída da torre e proposta de desembarque
 
 Pedido do autor — “Continue”. As duas composições temporárias do #195 com o #196 passaram pela saída da torre, pela nova entrada e pela revanche de Flannery. A terceira curva do #194 pode terminar na costa existente em (99, 32) do Atlas. O estudo propõe areia em (795, 263), porta em (795, 260) e volta em (795, 261). O desembarque precisa do mapa e da ligação da IA 3 antes de alterar o vestíbulo 83.5 e a AREA. [Análise nos dois níveis de zoom, percurso e provas](../Aqui/provas-gen1-4/ia4/lavender/README.md)
