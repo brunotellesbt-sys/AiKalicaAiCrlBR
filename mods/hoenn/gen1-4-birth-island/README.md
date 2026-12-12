@@ -31,4 +31,22 @@ for e in Normal Hard; do
 done
 ```
 
-O gerador valida a origem por SHA-256, confere o espaço reservado e reaplica cada BPS para comparar todos os bytes. A IA 1 integra a próxima distribuição. Este delta não altera o player nem as outras edições.
+O gerador valida a origem por SHA-256, confere o espaço reservado e reaplica cada BPS para comparar todos os bytes. O player aplica o BPS sobre o #188 durante a montagem do Pages. As outras edições mantêm seus arquivos.
+
+## Integração e compatibilidade de saves
+
+O #190 já incorpora o #189. A distribuição autentica o #188, aplica um único patch por edição e verifica os [hashes das provas](provas.json) antes de substituir os dois arquivos. Os resultados do mGBA estão separados por edição. [Normal](Normal-integracao.json) · [Hard](Hard-integracao.json) · [Jogar e Baixar](../versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)
+
+Em Oldale, uma distribuição pendente do Eon Ticket deixou de se perder quando o bolso está cheio. No teste, o jogador salvou ainda sem espaço, reabriu o jogo e tentou de novo. Ao liberar uma vaga, recebeu exatamente um bilhete. Uma bateria que já tinha o item manteve uma unidade. **Se a entrega já foi consumida na versão anterior sem o item, a correção não faz reposição automática.**
+
+No navio da Galactic, as etapas 4, 5 e 6 ainda têm recompensas pendentes. A prova iniciou uma cópia da partida dos 19 recrutas na etapa 4 e preencheu o bolso de itens. A cada vaga liberada, Cyrus entregou a recompensa seguinte. Depois de cada SAVE e Continue, o teste visitou o cientista em uma cópia. Com seis insígnias de Hoenn, oito de Kanto e oito extras, nenhuma etapa deu o AuroraTicket. Com oito de Hoenn, oito de Kanto e zero extras, somente a etapa 7 deu o bilhete. A mesma regra valeu na partida histórica com a Galactic concluída.
+
+O teste prepara a distribuição de Oldale, a capacidade dos bolsos, o início das recompensas, as posições e as insígnias em cópias temporárias. As conversas, as entregas e o salvamento ocorrem no jogo. Para repetir, use o bridge do mGBA da [prova de Deoxys](../../../Aqui/provas-gen1-4/ia4/deoxys/README.md) e as ROMs do #188.
+
+```sh
+for e in Normal Hard; do
+    python Aqui/integracao-ia1-pos-166/entrega_bilhetes.py "$e" \
+        "/tmp/campanha-v11/Pokemon-Journey-Gen1-4-$e.gba" \
+        /tmp/bridge.so "/tmp/$e-integracao.json"
+done
+```

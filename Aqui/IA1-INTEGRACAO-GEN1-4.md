@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 1 · Distribuição de Birth Island e dos bilhetes
+
+O [Pages do #188](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/48909799880) passou em Jogar e Baixar com os dois arquivos da geometria 11. Para a atualização, a IA 1 aplicou o #190 diretamente sobre esses arquivos. O patch já contém o #189. As saídas são Normal `a9f9812d` e Hard `9ff986b9`. Os saves continuam na geometria 11. [Montagem, provas e condições da entrega](../mods/hoenn/gen1-4-birth-island/README.md) · [Manifesto do site](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)
+
 ## 11/12/2026 · IA 1 · Distribuição com geometria 11
 
 A Normal `23529bf3` e a Hard `68e4007b` integram o resgate de Lavender do #180, a campanha do #183, os interiores do #184, a AREA do #185 e a pista de Eren do #187. O player usa o mapa atualizado somente nas duas Gen 1–4. A conferência pública deve comparar os hashes completos da distribuição antes de registrar o aceite do Pages. [BPS, manifesto, instruções para saves e provas por edição](../mods/hoenn/gen1-4-campaign-v11/README.md)
