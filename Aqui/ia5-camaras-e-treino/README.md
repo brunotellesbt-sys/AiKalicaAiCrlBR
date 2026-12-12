@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias e treino em Dewford
 
+**Após o #200.** A tela AREA da candidata mostra os 130 registros de Finneon e os 130 de Lumineon em cinco páginas por espécie. A leitura das 493 contagens e o ensaio de 18 fichas por edição preservaram os dados da campanha. [Navegação, pistas e compatibilidade com o #194](area/README.md)
+
 **Após o #190.** Quem perdeu o Eon Ticket na v11 pode pedir outra via ao atendente na candidata. As duas edições passaram pelos 17 balcões, pelo evento de Mossdeep e pelos embarques de Lilycove e Vermilion. [Como recuperar, testes e saves](bilhetes/recuperacao.md)
 
 **Após o #188.** A candidata da IA 5 mantém a entrega do Eon Ticket pendente com a bolsa cheia. Foram testados a escolha da notícia com a mãe, Latias e Latios nas duas ordens e a saída de quatro saves antigos de Rusturf. [Provas e pendências dos bilhetes](bilhetes/README.md)
