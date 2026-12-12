@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[2]
 PACKS = ROOT / 'mods/hoenn'
 DIRECTORY = PACKS / 'gen1-4-atlas-campaign'
 V11 = PACKS / 'gen1-4-campaign-v11'
+BIRTH = PACKS / 'gen1-4-birth-island'
+DEOXYS = ROOT / 'Aqui/provas-gen1-4/ia4/deoxys'
 
 
 def install_v11(parent, edition, installer):
@@ -54,6 +56,57 @@ def install_v11(parent, edition, installer):
     return result
 
 
+def install_birth_island(parent, edition, installer):
+    """The #190 delta includes Oldale. Applying #189 first would change the input."""
+    row = json.loads((BIRTH / 'manifest.json').read_bytes())[edition]
+    if hashlib.sha256(parent).hexdigest() != row['parent']:
+        raise ValueError(f'Unexpected #188 parent for {edition}')
+    patch = (BIRTH / f'Pokemon-Journey-Gen1-4-{edition}.bps').read_bytes()
+    if hashlib.sha256(patch).hexdigest() != row['bps']:
+        raise ValueError(f'Unexpected Birth Island BPS for {edition}')
+    result = installer['apply'](patch, parent)
+    if len(result) != len(parent) or hashlib.sha256(result).hexdigest() != row['target']:
+        raise ValueError(f'Unexpected Birth Island cartridge for {edition}')
+
+    hashes = json.loads((BIRTH / 'provas.json').read_bytes())[edition]
+    native = (DEOXYS / edition / 'resultado.json').read_bytes()
+    integration = (BIRTH / f'{edition}-integracao.json').read_bytes()
+    if (hashlib.sha256(native).hexdigest() != hashes['deoxys_sha256']
+            or hashlib.sha256(integration).hexdigest() != hashes['integracao_sha256']):
+        raise ValueError(f'Unexpected ticket evidence for {edition}')
+    game, tests = json.loads(native), json.loads(integration)
+    if (game['edicao'] != edition or game['rom'] != row or tests['origem'] != row['parent']
+            or tests['rom_sha256'] != row['target']):
+        raise ValueError(f'Wrong cartridge in ticket evidence for {edition}')
+
+    cases = game['migracao']
+    expected = {'escada': 0, 'camara': 0, 'rusturf': 1, 'triangulo': 1, 'duplo': 2}
+    if (set(cases) != set(expected)
+            or any(len(cases[k]['deoxys']) != count or cases[k]['triangulo_disponivel'] != (count == 0)
+                   for k, count in expected.items())
+            or game['hoenn']['area'] != [198, 107] or game['hoenn']['viagem']['dex'] != 386
+            or game['kanto']['fuga_e_nova_tentativa'] != [[26, 58], [36, 56]]
+            or not game['bilhete']['nova_tentativa'] or not game['bilhete']['reparou_permissao']
+            or not game['nocaute_hoenn']['reabriu']):
+        raise ValueError(f'Incomplete Birth Island checks for {edition}')
+
+    gifts = tests['oldale']
+    received = dict(pendente=0, autorizado=True, quantidade=1)
+    steps = tests['galactic']['19-recrutas']['etapas']
+    concluded = tests['galactic']['galactic-concluida']['etapas']
+    if (not game['eon']['aviso'] or game['eon']['apos_repetir'] != received
+            or gifts['pendente']['inicio'] != dict(pendente=1, autorizado=False, quantidade=0)
+            or not gifts['pendente']['bolso_cheio'] or gifts['pendente']['final'] != received
+            or gifts['recebido']['inicio'] != received or gifts['recebido']['final'] != received
+            or gifts['consumido_sem_item']['inicio'] != dict(pendente=0, autorizado=True, quantidade=0)
+            or gifts['consumido_sem_item']['final'] != gifts['consumido_sem_item']['inicio']
+            or [s['etapa'] for s in steps] != [4, 5, 6, 7] or [s['etapa'] for s in concluded] != [7]
+            or any(s['sem_duas_de_hoenn'] or s['insignias'] != [8, 8, 0]
+                   or s['aurora'] != int(s['etapa'] == 7) for s in steps + concluded)):
+        raise ValueError(f'Incomplete Galactic and Oldale checks for {edition}')
+    return result
+
+
 def stage(games, profiles):
     installer = run_path(str(PACKS / 'porygon-prayer/install.py'))
     manifest = json.loads((DIRECTORY / 'validation.json').read_bytes())['editions']
@@ -82,7 +135,8 @@ def stage(games, profiles):
                 or not native['matt']['corrigida']['gym_after_escape_hides_grunts']
                 or any(case['rom_sha256'] != row['rom_sha256'] for case in native['porygon'].values())):
             raise ValueError(f'Incomplete native validation for {edition}')
-        outputs[name] = install_v11(result, edition, installer)
+        campaign = install_v11(result, edition, installer)
+        outputs[name] = install_birth_island(campaign, edition, installer)
     profiles = profiles.copy()
     for name, rom in outputs.items():
         (games / name).write_bytes(rom)
