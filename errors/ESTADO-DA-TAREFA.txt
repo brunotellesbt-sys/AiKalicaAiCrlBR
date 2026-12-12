@@ -1,3 +1,7 @@
+12/12/2026 · IA 4 · Captura repetida de Deoxys
+
+Pedido do autor — “Resolva. Prefiro no local do evento. Continue”. A ilha 36.56 do #188 deixava capturar Deoxys após Rusturf. O teste anterior da ilha 26.58 não cobria o outro script. A correção verifica a captura na entrada e na interação, remove a escada e trata o objeto antigo no Continue. Os BPS em mods/hoenn/gen1-4-birth-island/ incorporam o #189 e geram a9f9812d e 9ff986b9. As provas de compatibilidade, viagem, pokédex e nova tentativa estão em Aqui/provas-gen1-4/ia4/deoxys/. A distribuição pública segue com a IA 1.
+
 12/12/2026 · IA 4 · Blocos antigos ao retomar salas com banco privado
 
 Pedido do autor — “Continue”. Nas duas Gen 1–4 do #183, abrir uma partida do #161 dentro da sala de Jirachi ou de Heatran restaurava 157 ou 156 blocos incompatíveis. Na primeira candidata do jardim de Shaymin o passo para cima em (11, 27) também ficava bloqueado. A rotina interiores-continue.s descarta a visão salva só nos quatro interiores renumerados e remove a névoa antiga na sala de Shaymin. Os testes de dois Continues, posição, captura e saída passaram no mGBA. Os hashes c939de9b e 513f0b24 estão em mods/hoenn/gen1-4-fiery-victory/interiores.json. Reprodução e provas em Aqui/provas-gen1-4/ia4/camaras/interiores/. Pendente a ligação marítima com a IA 3, seguida da mudança das portas e da AREA.

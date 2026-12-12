@@ -12,7 +12,7 @@ Na matriz histórica das câmaras individuais, há 35 entradas até o número 49
 
 | Caso | O que está registrado | Decisão proposta |
 | --- | --- | --- |
-| Deoxys | O evento de captura é em Birth Island. A matriz também registra uma sala individual com entrada em Rusturf Tunnel. O histórico consultado comprova a ligação da sala, mas não explica a escolha do túnel nem confirma duas capturas nas ROMs públicas. | Manter a captura pelo evento de Birth Island. Rusturf Tunnel tem espaço insuficiente para esse acesso. Conferir se a entrada antiga segue ativa e, se estiver, planejar sua desativação com saída segura para eventuais saves na sala. |
+| Deoxys | No #188, a versão de Kanto de Birth Island permitiu a segunda captura depois de Rusturf. | O autor escolheu o local do evento. A candidata da IA 4 mantém o enigma em Birth Island com uma captura por partida e conserva a saída da câmara antiga. [Testes das duas ilhas](provas-gen1-4/ia4/deoxys/README.md) |
 | Mewtwo e Mew | A Genesis Cave dá acesso a duas salas distintas de espécies relacionadas. Cerulean Cave é o local original de Mewtwo, e Faraway Island é o de Mew. | Conferir quais acessos estão ativos e se a captura em um local encerra o encontro alternativo. Preservar o papel de Cerulean Cave para Mewtwo. |
 | Shaymin | A sala de Shaymin aparece ligada ao primeiro andar de Cerulean Cave. Esse é o exemplo mais claro de uma entrada compartilhada com o complexo original de uma espécie sem vínculo direto. | Transferir Shaymin para o endereço da atual Moon-Dream Cave, levando o nome Gratitude Grotto e o interior temático de Shaymin. Conferir o acesso antigo em Cerulean Cave e atualizar a indicação AREA quando a mudança for implementada. |
 | Jirachi e Heatran | Jirachi tem sala própria ligada a Fiery Path. Heatran tem sala própria ligada a Victory Road de Hoenn. | Trocar os locais de captura. Heatran vai para Fiery Path e Jirachi para a Victory Road de Hoenn. Conferir a liberação de cada encontro na nova entrada. |
@@ -31,7 +31,7 @@ Na matriz histórica das câmaras individuais, há 35 entradas até o número 49
 
 | Item | Destino ou uso | O que falta |
 | --- | --- | --- |
-| AuroraTicket | Birth Island, para o encontro de Deoxys | Após a Galactic, os diálogos ensaiados em Mossdeep não concederam o item. Confirmar o fornecedor e a autorização. A viagem passou com ambos preparados. |
+| AuroraTicket | Birth Island, para o encontro de Deoxys | Na candidata da IA 4, o cientista no canto superior esquerdo do térreo do Centro Espacial de Mossdeep entrega o item e autoriza o embarque após a Galactic e os ginásios de Hoenn e Kanto. Levar também o S.S. Ticket a Lilycove. |
 | Old Sea Map | Faraway Island, para o encontro de Mew | A viagem passou com os requisitos preparados. Falta a entrega da marinheira no arco proposto de Giovanni. |
 | Eon Ticket | Southern Island | Oldale entregou o item com a distribuição preparada. A viagem e as duas cores passaram. O cartógrafo em Lilycove segue em revisão. |
 | Good Rod | Pesca inicial da margem | A entrega pelo pai é a mudança proposta. Conferir todas as aberturas e a recuperação no save antigo. |
