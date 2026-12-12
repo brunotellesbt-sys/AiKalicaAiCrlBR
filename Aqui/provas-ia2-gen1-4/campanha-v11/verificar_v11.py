@@ -10,7 +10,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from PIL import Image
-from seguir import CONTROLS, FIX, GYMS, HERE, PATCHED, ROMS, SEED, digest, previous
+from seguir import CONTROLS, GYMS, HERE, SEED, digest, manifest, previous
 
 sys.path.insert(0, str(HERE.parent / "campanha-portos"))
 from conferir import GATES, PAYLOAD, ROUTES, badges, check, check_flash, duel, sections
@@ -30,6 +30,10 @@ STORY = {
     "giovanni": 1102,
     "magma": 601,
     "matt": 30,
+    "escada": 116,
+    "trio": 588,
+    "dupla": 734,
+    "archie": 1548,
     "marowak": 0,
     **{f"torre-{i}": i for i in range(1123, 1126)},
     **{f"incursao-{i}": i for i in range(1478, 1497)},
@@ -45,6 +49,10 @@ FLAGS = {
     "magma": 0x6F,
     "roubo": 0x61,
     "matt": 0x70,
+    "escada": 0xBF,
+    "dupla": 0x35E,
+    "dive": 0x7B,
+    "archie": 0x81,
     "marowak": 0x1814,
     "resgate": 0x19F5,
 }
@@ -59,6 +67,11 @@ VARIABLES = {
     "wally": (0x4085, 6),
     "antiga": (0x4085, 6),
     "vencido": (0x4085, 7),
+    "escada": (0x409F, 1),
+    "trio": (0x409F, 2),
+    "dupla": (0x409F, 3),
+    "dive": (0x40C6, 2),
+    "archie": (0x40A2, 1),
 }
 
 
@@ -94,6 +107,12 @@ def schedule(order):
         "vinteum": ("g12" if order == "A" else "g11") + " r2",
         "silph": "silph",
         "kanto8": "g13 g15" if order == "A" else "g15 g13",
+        "revisita": "escada",
+        "centro": "trio",
+        "dupla": "dupla",
+        "casa": "dive",
+        "alianca": "archie",
+        "clima": "clima",
     }
 
 
@@ -126,12 +145,22 @@ def transition(raw, step, last):
     flags = []
     if name in FLAGS:
         flags.append(FLAGS[name])
-    if name in STORY and name != "marowak":
+    if name in STORY and name not in ("marowak", "dupla", "archie"):
         flags.append(0x500 + STORY[name])
     if name == "silph":
         flags.extend([0x1984, 0x1A2B])
     if name == "museu":
         flags.append(0x515)
+    if name == "trio":
+        flags.extend([0x500 + 589, 0x500 + 590])
+    if name == "dupla":
+        flags.append(0x75)
+    if name == "archie":
+        flags.append(0x3C7)
+        check(step["save"]["grupo_numero"] == [0, 43], name)
+    if name == "dive":
+        flags.append(0x12E)
+        check(not new[0x1E30 + 0x3C7 // 8] & 128, name)
     for flag in flags:
         offset = 0x1E30 + flag // 8
         mask = 1 << (flag % 8)
@@ -151,8 +180,14 @@ def combat(event, start):
     if name.startswith(("viajante-", "porto-", "reencontro-")):
         return duel(event, start)
     end = event["estado_final"]
-    check(event["estado_inicial"] == start and event["ataques"] and event["adversarios"], name)
-    check([m["nivel"] for m in event["equipe"]] == [p[2] for p in start["equipe"]], name)
+    if name == "archie":
+        check(event["oponente_b"] == 1549 and event["parceiro"] == 1624, name)
+    initial = start
+    if name == "dupla":
+        check(event["oponente_b"] == 514 and event["parceiro"] == 1623 and len(start["equipe"]) == 6, name)
+        initial = dict(start, equipe=start["equipe"][:3])
+    check(event["estado_inicial"] == initial and event["ataques"] and event["adversarios"], name)
+    check([m["nivel"] for m in event["equipe"]] == [p[2] for p in initial["equipe"]], name)
     check([p[:2] for p in start["equipe"]] == [p[:2] for p in end["equipe"]], name)
     expected = dict(start, equipe=end["equipe"])
     if name.startswith("lider-"):
@@ -175,7 +210,11 @@ def combat(event, start):
 def stages(order):
     result = schedule(order)
     result["repeticao"] = "wally"
+    result.update(pai="g4", visita="dive")
+    result.update({"invisivel": "dive", "casa-antes": "ausente", "casa-depois": "ausente"})
+    result.update(junta="g4", brawly="g1", flannery="g3")
     if order == "A":
+        result.update(lava="g3", petalburg="g4", steven="dive")
         result.update(primeira="wally", antiga="antiga", vencido="vencido")
     return result
 
@@ -191,8 +230,7 @@ def verify(read, ed, order, stage, expected, rows, counts):
         data["bateria"] == (source or seed.name) and data["bateria_sha256"] == digest(raw),
         path + " · origem",
     )
-    manifest = FIX if stage in PATCHED else ROMS
-    check(data["rom_sha256"] == manifest[ed]["rom_sha256"], path + " · ROM")
+    check(data["rom_sha256"] == manifest(stage)[ed]["rom_sha256"], path + " · ROM")
     slot = slots(raw)[1]
     steps = data["etapas"]
     buttons = data["controles"]
@@ -202,7 +240,12 @@ def verify(read, ed, order, stage, expected, rows, counts):
     if source:
         folder = source.split("/")[0]
         prior = json.loads(read(f"{order}/{folder}/resultado.json"))["etapas"]
-        check(prior[-1]["estado"] == start and prior[-2]["save"]["arquivo"] == source.split("/")[1], path)
+        (index,) = (
+            i for i, e in enumerate(prior) if e.get("save", {}).get("arquivo") == source.split("/")[1]
+        )
+        check(prior[index + 1]["estado"] == start, path)
+        if stage in schedule(order):
+            check(index == len(prior) - 2, path)
     elif stage == "inicio":
         check(
             start["insignias"] == [5, 64, 6] and start["portos"] == 0 and start["viajantes"] == 0x201, path
@@ -255,6 +298,21 @@ def verify(read, ed, order, stage, expected, rows, counts):
                 trainer = "20 + 21"
                 counts["vitórias"] += 1
                 final += 2
+            if name == "trio":
+                for t in (589, 590):
+                    check(
+                        steps[final]["treinador_seguinte"] == t
+                        and steps[final + 1]["tela"]["arquivo"] == f"trio-{t}.png",
+                        path,
+                    )
+                    final += 2
+                    counts["vitórias"] += 1
+                    trainer += f" + {t}"
+            if name == "archie":
+                trainer += " + 1549"
+            if name == "dupla":
+                trainer += " + 514"
+                check(steps[i - 1]["tela"]["arquivo"] == "selecao.png", path)
             if name == "marowak":
                 check(e["adversarios"][0]["especie"] == 105, path)
             check(steps[final]["tela"]["arquivo"] == name + "-fim.png", path + name)
@@ -262,16 +320,32 @@ def verify(read, ed, order, stage, expected, rows, counts):
             counts["vitórias" if won else "derrotas"] += 1
             outcome = "vitória" if won else "derrota"
             levels = " ".join(str(mon["nivel"]) for mon in e["equipe"])
-            rows.append(
-                f"{ed}\t{order}\t{stage}\t{badges(start)}\t{name}\t{trainer}\t{levels}\t{outcome}\n"
-            )
+            if stage in schedule(order):
+                rows.append(
+                    f"{ed}\t{order}\t{stage}\t{badges(start)}\t{name}\t{trainer}\t{levels}\t{outcome}\n"
+                )
             start = e["estado_final"]
             pending = name
         if "save" in e:
             save = e["save"]
             tag = save["map_id"]
             if pending is None:
-                check(tag in ("carta", "escolha", "roubo", "resgate", "wally", "antiga", "vencido"), path)
+                check(
+                    tag
+                    in (
+                        "carta",
+                        "escolha",
+                        "roubo",
+                        "resgate",
+                        "wally",
+                        "antiga",
+                        "vencido",
+                        "dive",
+                        "ausente",
+                        "clima",
+                    ),
+                    path,
+                )
                 observed.append(tag)
             elif pending.startswith("lider-"):
                 _, gym, attempt = pending.split("-")
@@ -286,13 +360,51 @@ def verify(read, ed, order, stage, expected, rows, counts):
                 and resumed["tela"]["xy"] == save["depois_continue"],
                 path + tag,
             )
+            prior_slot = slot
             slot = transition(read(path + save["arquivo"]), e, slot)
+            if stage in ("brawly", "flannery", "lava") or (
+                stage in ("devon", "eren") and tag.startswith("insignia-")
+            ):
+
+                def petalburg(entry):
+                    return struct.unpack_from("<H", block(entry[1]), 0x2198 + 2 * 0x85)[0]
+
+                check(petalburg(slot) == petalburg(prior_slot) + int(stage in ("devon", "eren")), path)
             pending = None
             counts["saves"] += 1
     check(
         observed == expected.split() and last == len(buttons) and not pending and "save" in steps[-2],
         f"{path} {observed}",
     )
+    if stage in ("invisivel", "casa", "visita", "steven", "casa-antes", "casa-depois"):
+        photos = [
+            (e["tela"]["arquivo"], e["steven"], e["oculto"], e["casa"]) for e in steps if "steven" in e
+        ]
+        if stage in ("casa-antes", "casa-depois"):
+            check(photos == [("ausente.png", [], True, 0 if stage == "casa-antes" else 2)], path)
+        else:
+            present = stage in ("casa", "visita", "steven")
+            check(
+                photos
+                == [
+                    ("conversa.png", [[3, 6]] if present else [], False, 1),
+                    ("retorno.png", [[6, 5]] if present else [], False, 2),
+                    ("dive-continue.png", [[6, 5]] if present else [], False, 2),
+                ],
+                path,
+            )
+    if stage == "clima":
+        check(
+            start["insignias"] == [191, 255, 255]
+            and steps[-1]["tela"]["grupo_numero"] == [0, 6]
+            and steps[-1]["tela"]["xy"] == [38, 10],
+            path,
+        )
+        check(
+            [e["tela"]["arquivo"] for e in steps if "tela" in e]
+            == ["partida.png", "guia-proxima.png", "pista-proxima.png", "clima-continue.png"],
+            path,
+        )
     if stage == "vinteum":
         check(
             start["insignias"] == [191, 95, 255]

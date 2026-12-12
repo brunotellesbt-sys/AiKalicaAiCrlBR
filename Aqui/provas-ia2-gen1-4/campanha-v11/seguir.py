@@ -56,6 +56,42 @@ CONTROLS = {
 PATCHED = {*CONTROLS, "norman", "rival", "torre", *AREAS, "vinte", "vinteum", "silph", "kanto8"}
 
 
+COMBINED = json.loads((MOD / "gen1-4-norman/completa/validation.json").read_bytes())
+TICKET = json.loads((MOD / "gen1-4-eon-ticket/recuperacao.json").read_bytes())
+WORKSHOP = json.loads((MOD / "gen1-4-norman/completa/oficina.json").read_bytes())
+JOINT = {
+    "casa-antes",
+    "casa",
+    "alianca",
+    "casa-depois",
+    "junta",
+    "revisita",
+    "centro",
+    "dupla",
+    "brawly",
+    "flannery",
+}
+
+
+GYM_BUILD = {
+    ed: {"rom_sha256": sha}
+    for ed, sha in json.loads((MOD / "gen1-4-norman/completa/lavaridge.json").read_bytes()).items()
+}
+REPLAY_196 = {"lava": "flannery", "petalburg": "pai", "steven": "visita"}
+
+
+def manifest(stage):
+    if stage in REPLAY_196:
+        return GYM_BUILD
+    if stage in ("pai", "visita", "clima"):
+        return WORKSHOP
+    if stage == "invisivel":
+        return TICKET
+    if stage in JOINT:
+        return COMBINED
+    return FIX if stage in PATCHED else ROMS
+
+
 class Journey(Campaign):
     def state(self):
         return dict(**super().state(), geometria=self.var(0x40DC))
@@ -82,6 +118,15 @@ class Journey(Campaign):
     def press(self, *args, **kwargs):
         super().press(*args, **kwargs)
         if (
+            getattr(self, "remaining", None)
+            and self.c.read32(MAIN) == BATTLE
+            and self.c.read32(0x030024FC) == BATTLE_MENU
+            and self.c.read16(0x0200081A) == self.remaining[0]
+        ):
+            trainer = self.remaining.pop(0)
+            self.steps.append({"treinador_seguinte": trainer, "entrada": len(self.inputs)})
+            self.capture(f"trio-{trainer}")
+        if (
             getattr(self, "in_museum", False)
             and self.c.read32(MAIN) == BATTLE
             and self.c.read32(0x030024FC) == BATTLE_MENU
@@ -92,10 +137,11 @@ class Journey(Campaign):
             self.capture("museu-segundo")
 
     def win(self, name, trainer, flags=()):
+        self.remaining = [589, 590] if trainer == 588 else []
         self.in_museum = trainer == 20
         result = self.fight(name)
         assert result["resultado"] == 1 and result["treinador"] == trainer, (name, result["treinador"])
-        assert not self.in_museum
+        assert not self.in_museum and not self.remaining
         for f in flags:
             assert self.flag(f), (name, hex(f))
         self.checkpoint(name)
@@ -116,11 +162,33 @@ class Journey(Campaign):
         self.chat()
 
     def capture(self, name):
+        if name in ("dupla-luta", "archie-luta"):
+            # O ID do treinador B fica desalinhado em gTrainerBattleParameter.
+            opponent = self.c.read8(0x02000829) | self.c.read8(0x0200082A) << 8
+            partner = self.c.read16(0x02000846)
+            assert (opponent, partner) == ((514, 1623) if name == "dupla-luta" else (1549, 1624)), (
+                opponent,
+                partner,
+            )
+            self.steps[-1].update(oponente_b=opponent, parceiro=partner)
         if name == "ginasio-4-aberto":
             # O controle de campo em Petalburg volta depois de mudar o ID.
             self.press(0, 180, 0)
             assert self.unlocked()
         super().capture(name)
+
+    def steven(self, tag, expected):
+        assert self.location() == (14, 7)
+        coords = []
+        for j in range(0x02001590, 0x02001590 + 36 * 16, 36):
+            if self.c.read8(j) & 1 and self.c.read8(j + 8) == 1:
+                assert self.c.read16(j + 4) == 134
+                coords.append([self.c.read16(j + 16) - 7, self.c.read16(j + 18) - 7])
+        assert coords == expected, (tag, coords, expected)
+        assert sum(n for item, n in CounterTest(self).slots(2) if item == 683) == 1
+        if tag != "reaberta":
+            self.capture(tag)
+        self.steps[-1].update(steven=coords, oculto=self.flag(0x3C7), casa=self.var(0x40C6))
 
     def leader(self, index, point, key=UP):
         self.heal()
@@ -136,6 +204,7 @@ class Journey(Campaign):
 
 
 def previous(stage, order):
+    stage = REPLAY_196.get(stage, stage)
     if stage in CONTROLS:
         return None
     first, last = ("lua", "devon") if order == "A" else ("devon", "lua")
@@ -161,10 +230,25 @@ def previous(stage, order):
         "vinteum": "vinte/reencontro-1.sav",
         "silph": "vinteum/reencontro-2.sav",
         "kanto8": "silph/silph.sav",
+        "pai": "submarino/matt.sav",
+        "visita": "dupla/dupla.sav",
+        "clima": "alianca/archie.sav",
+        "junta": "submarino/matt.sav",
+        "revisita": "kanto8/insignia-23.sav",
+        "centro": "revisita/escada.sav",
+        "dupla": "centro/trio.sav",
+        "casa-antes": "centro/trio.sav",
+        "casa": "dupla/dupla.sav",
+        "invisivel": "dupla/dupla.sav",
+        "alianca": "casa/dive.sav",
+        "casa-depois": "alianca/archie.sav",
+        "brawly": "devon/chimney.sav",
+        "flannery": "eren/viajante-2.sav",
     }[stage]
 
 
 def run(g, stage, order):
+    stage = REPLAY_196.get(stage, stage)
     if stage in CONTROLS:
         assert order == "A"
 
@@ -295,7 +379,7 @@ def run(g, stage, order):
         g.door(4, False)
         g.face((8, 1), (4, 3))
         tutorial(g)
-    elif stage == "norman":
+    elif stage in ("norman", "junta", "pai"):
         assert g.var(0x4057) == 3 and g.var(0x4085) == 10
         g.leader(4, (4, 3))
         assert g.var(0x4085) == 7
@@ -362,6 +446,79 @@ def run(g, stage, order):
         for index in (13, 15) if order == "A" else (15, 13):
             g.leader(index, (14, 12) if index == 13 else (2, 3))
 
+    elif stage == "revisita":
+        g.door(4, False)
+        assert g.var(0x4085) == 7 and g.flag(0xB61)
+        g.hint(6, "centro")
+        g.heal()
+        g.face((14, 9), (14, 2), LEFT)
+        g.win("escada", 116, [0xBF])
+    elif stage == "centro":
+        assert g.var(0x409F) == 1
+        g.walk(LEFT)
+        g.walk(UP)
+        assert g.location() == (14, 10)
+        g.capture("desafio")
+        g.win("trio", 588, [0x500 + 588, 0x500 + 589, 0x500 + 590])
+        assert g.var(0x409F) == 2
+
+    elif stage == "dupla":
+        g.heal()
+        g.face((14, 10), (2, 8), LEFT)
+        g.chat()
+        g.press(LEFT, 1, 18)
+        g.press(A, wait=126)
+        g.press(A, wait=220)
+        g.capture("pergunta")
+        g.press(A, wait=220)
+        for b in (A, A, DOWN, A, A, DOWN, A, A, A):
+            g.press(b, wait=60)
+        assert [g.c.read8(0x02036534 + i) for i in range(3)] == [1, 2, 3]
+        g.capture("selecao")
+        g.press(A, wait=60)
+        g.win("dupla", 734, [0x35E, 0x75])
+        assert g.var(0x409F) == 3
+    elif stage in ("casa-antes", "casa-depois"):
+        assert g.flag(0x3C7)
+        g.locate((0, 6), (19, 11))
+        g.walk(UP)
+        assert g.unlocked()
+        g.steven("ausente", [])
+        g.checkpoint("ausente")
+    elif stage in ("casa", "invisivel", "visita"):
+        g.hint(6, "fundo")
+        g.locate((0, 6), (19, 11))
+        g.walk(UP)
+        g.press(0, 230, 0)
+        assert not g.unlocked() and not g.flag(0x3C7) and g.var(0x40C6) == 1
+        visible = stage in ("casa", "visita")
+        g.steven("conversa", [[3, 6]] if visible else [])
+        g.chat()
+        assert g.var(0x40C6) == 2 and g.flag(0x7B)
+        g.steven("retorno", [[6, 5]] if visible else [])
+        g.checkpoint("dive")
+        g.steven("reaberta", [[6, 5]] if visible else [])
+    elif stage == "alianca":
+        g.heal()
+        g.locate((24, 36), (17, 43))
+        g.walk(UP)
+        g.capture("kyogre")
+        g.win("archie", 1548, [0x81, 0x3C7])
+        assert g.var(0x40A2) == 1 and g.location() == (0, 43)
+    elif stage == "clima":
+        assert g.flag(0x81) and g.flag(0x3C7)
+        g.hint(6, "proxima")
+        g.checkpoint("clima")
+    elif stage in ("brawly", "flannery"):
+        initial = g.var(0x4085)
+        if stage == "brawly":
+            g.leader(1, (4, 4))
+        else:
+            g.leader(3, (13, 10))
+        assert g.var(0x4085) == initial
+    else:
+        raise ValueError(stage)
+
 
 def tutorial(g):
     g.capture("conversa")
@@ -390,7 +547,7 @@ def main():
     p.add_argument("output", type=Path)
     a = p.parse_args()
     sha = digest(a.rom.read_bytes())
-    assert sha == (FIX if a.stage in PATCHED else ROMS)[a.edition]["rom_sha256"]
+    assert sha == manifest(a.stage)[a.edition]["rom_sha256"]
     c = ctypes.CDLL(str(a.bridge.resolve()))
     c.read32.restype = ctypes.c_uint32
     c.image.restype = ctypes.c_void_p
