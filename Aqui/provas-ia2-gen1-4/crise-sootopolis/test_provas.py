@@ -1,0 +1,84 @@
+"""Controles negativos em memória. As baterias originais permanecem intactas."""
+
+import json
+import unittest
+from zipfile import ZipFile
+
+import conferir_galactic
+import conferir_hall
+import conferir_resgate
+import conferir_retorno
+import conferir_seletiva
+from conferir_crise import ROOT, digest
+
+
+class ProofTest(unittest.TestCase):
+    def reject(self, stage, module, edit):
+        with ZipFile(ROOT / stage / "Hard.zip") as z:
+            data = json.loads(z.read("A/resultado.json"))
+            edit(data)
+
+            def read(name):
+                if name == "A/resultado.json":
+                    return json.dumps(data).encode()
+                return z.read(name)
+
+            with self.assertRaises(ValueError):
+                module.verify(read, "Hard", "A")
+
+    def test_escolta_fora_da_agua(self):
+        def edit(d):
+            next(e for e in d["etapas"] if e.get("tela", {}).get("arquivo") == "escolta-continue.png")[
+                "surf"
+            ] = False
+
+        self.reject("resgate", conferir_resgate, edit)
+
+    def test_seletiva_sem_final(self):
+        def edit(d):
+            next(e for e in d["etapas"] if "rodadas" in e)["rodadas"].pop()
+
+        self.reject("seletiva", conferir_seletiva, edit)
+
+    def test_parceiro_errado(self):
+        def edit(d):
+            next(e for e in d["etapas"] if "rodadas" in e)["rodadas"][0]["parceiro"] = 1626
+
+        self.reject("galactic", conferir_galactic, edit)
+
+    def test_continue_na_sala_da_cerimonia(self):
+        def edit(d):
+            d["etapas"][-1]["tela"]["grupo_numero"] = [16, 11]
+
+        self.reject("hall", conferir_hall, edit)
+
+    def test_bateria_de_outra_ordem(self):
+        with ZipFile(ROOT / "retorno/Hard.zip") as z:
+
+            def read(name):
+                return z.read("B/pos-jogo.sav" if name == "A/pos-jogo.sav" else name)
+
+            with self.assertRaises(ValueError):
+                conferir_retorno.verify(read, "Hard", "A")
+
+    def test_setor_anterior_modificado(self):
+        with ZipFile(ROOT / "retorno/Hard.zip") as z:
+            # Atualizar o hash do arquivo força a conferir os 15 setores anteriores.
+            raw = z.read("A/pos-jogo.sav")
+            values = [int.from_bytes(raw[i + 4092 : i + 4096], "little") for i in (0, 15 * 4096)]
+            pos = values.index(min(values)) * 15 * 4096 + 3000
+            raw = raw[:pos] + bytes([raw[pos] ^ 1]) + raw[pos + 1 :]
+            data = json.loads(z.read("A/resultado.json"))
+            next(e for e in data["etapas"] if "save" in e)["save"]["save_sha256"] = digest(raw)
+
+            def read(name):
+                if name == "A/resultado.json":
+                    return json.dumps(data).encode()
+                return raw if name == "A/pos-jogo.sav" else z.read(name)
+
+            with self.assertRaisesRegex(ValueError, "continuidade da v12"):
+                conferir_retorno.verify(read, "Hard", "A")
+
+
+if __name__ == "__main__":
+    unittest.main()

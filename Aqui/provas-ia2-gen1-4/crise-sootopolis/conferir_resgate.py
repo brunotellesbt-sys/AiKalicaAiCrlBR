@@ -31,20 +31,41 @@ STAGES = [
 ]
 
 
-def chain(read, edition, order, source, seed, expected, battles=(), verify_fight=combat):
+def chain(
+    read,
+    edition,
+    order,
+    source,
+    seed,
+    expected,
+    battles=(),
+    verify_fight=combat,
+    *,
+    build=GYM_BUILD,
+    validate=transition,
+):
     path = f"{order}/"
     data = json.loads(read(path + "resultado.json"))
     with ZipFile(source / (edition + ".zip")) as z:
         raw = z.read(path + seed)
         previous = json.loads(z.read(path + "resultado.json"))["etapas"]
     check((data["edicao"], data["ordem"]) == (edition, order), path)
-    check(data["rom_sha256"] == GYM_BUILD[edition]["rom_sha256"], path)
+    check(data["rom_sha256"] == build[edition]["rom_sha256"], path)
     check(data["bateria"] == path + seed and data["bateria_sha256"] == digest(raw), seed)
     slot = slots(raw)[1]
     last = next(s for s in previous if s.get("save", {}).get("arquivo") == seed)
     state = last["estado"]
     steps = data["etapas"]
-    check(steps[0]["estado"] == state and steps[0]["tela"]["xy"] == last["save"]["depois_continue"], seed)
+    origin = last["save"]["depois_continue"]
+    start_map = last["save"]["grupo_numero"]
+    if seed == "hall.sav":
+        state = dict(state, geometria=12)
+        origin = [6, 6]
+        start_map = [1, 1]
+    check(steps[0]["estado"] == state and steps[0]["tela"]["xy"] == origin, seed)
+    check(
+        steps[0]["tela"]["grupo_numero"] == start_map and steps[0]["tela"]["arquivo"] == "partida.png", seed
+    )
     keys = data["controles"]
     check(keys and all(0 <= k < 1024 and hold > 0 and wait >= 0 for k, hold, wait in keys), path)
     n = index = 0
@@ -78,10 +99,14 @@ def chain(read, edition, order, source, seed, expected, battles=(), verify_fight
         check(save["map_id"] == name and save["arquivo"] == name + ".sav", f)
         check(e["estado"] == resumed["estado"] == state, f)
         check(resumed["tela"]["arquivo"] == name + "-continue.png", f)
-        check(resumed["tela"]["grupo_numero"] == loc == save["grupo_numero"], f)
-        check(resumed["tela"]["xy"] == point == save["depois_continue"], f)
+        check(save["grupo_numero"] == loc and save["depois_continue"] == point, f)
+        # O registro automático fica na sala da cerimônia. Continue abre em casa.
+        if name == "hall":
+            check(e["automatico"], f)
+            loc, point = [1, 1], [6, 6]
+        check(resumed["tela"]["grupo_numero"] == loc and resumed["tela"]["xy"] == point, f)
         check(resumed["surf"] == (name == "escolta"), f)
-        slot = transition(read(f), e, slot)
+        slot = validate(read(f), e, slot)
         b = block(slot[1])
         for k, field, target in [(0xE5, "resgate", rescue), (0x9B, "titas", titans)]:
             check(

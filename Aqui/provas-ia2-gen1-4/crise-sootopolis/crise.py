@@ -1,4 +1,4 @@
-"""Executar a partir da raiz do repositório do PR 198 com a montagem publicada do PR 200."""
+"""Continua as baterias do PR 198 com as duas edições públicas do PR 200."""
 
 import argparse
 import ctypes
@@ -82,18 +82,20 @@ def campanha(g):
     g.capture("guia-fechado")
 
 
-def execute(play, folder, source, game=Journey):
+def execute(play, folder, source, game=Journey, *, build=GYM_BUILD, validate=transition):
     if not __debug__:
         raise RuntimeError("Execute sem -O")
-    p = argparse.ArgumentParser(description=__doc__)
+    p = argparse.ArgumentParser(description=play.__doc__)
     p.add_argument("edition", choices=["Normal", "Hard"])
     p.add_argument("order", choices=["A", "B"])
     p.add_argument("rom", type=Path)
     p.add_argument("bridge", type=Path)
     p.add_argument("output", type=Path)
     a = p.parse_args()
+    if isinstance(source, dict):
+        source = source[a.order]
     sha = digest(a.rom.read_bytes())
-    assert sha == GYM_BUILD[a.edition]["rom_sha256"]
+    assert sha == build[a.edition]["rom_sha256"]
     c = ctypes.CDLL(str(a.bridge.resolve()))
     c.read32.restype = ctypes.c_uint32
     c.image.restype = ctypes.c_void_p
@@ -123,7 +125,7 @@ def execute(play, folder, source, game=Journey):
             slot = slots(raw)[1]
             for e in g.steps:
                 if "save" in e:
-                    slot = transition((g.output / e["save"]["arquivo"]).read_bytes(), e, slot)
+                    slot = validate((g.output / e["save"]["arquivo"]).read_bytes(), e, slot)
         except Exception:
             g.photo("falha")
             g.write()
