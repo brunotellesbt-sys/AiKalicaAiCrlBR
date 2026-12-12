@@ -10,6 +10,8 @@ No #188, o atendente de Oldale consumia a distribuição do Eon Ticket mesmo qua
 
 Na campanha Gen 1–4 do #183, a AREA de Wailmer e Wailord ainda desenhava oito pontos sobre a água retirada de Lavender. A correção elimina seis registros e desloca dois até a faixa navegável de Scene021. [Antes e depois, encontros por Surf e provas no mGBA](../Aqui/ia5-camaras-e-treino/lavender/README.md)
 
+Na torre de Lavender, o teste antigo de entrada começava em um bloco inacessível. A volta da oficina deixava o jogador cercado em (21, 9). A escada direita ganhou passagem para o corredor, e o Continue recarrega a visão do primeiro andar para os saves antigos. [Reprodução a partir da rua e baterias antes e depois](../Aqui/ia6-kanto/interiores/README.md) · [Reparo e hashes das duas edições](../mods/hoenn/gen1-4-lavender-workshop/README.md)
+
 A troca de Red por Brendan alterava os rivais a partir do save do navio. O diagnóstico compara os dois slots da bateria, os endereços da preparação do resgate e o comportamento após Continue nas duas Gen 1–4. [Correção e baterias recuperadas](../Aqui/ia5-protagonista/README.md)
 
 A correção candidata da prisão Galactic restaura a paleta e preserva a abertura das três celas após Continue. O mesmo lote restaura o S.S. Tidal nos dois portos Gen 1–4. [Reprodução, saves e colisões](2026-12-02-galactic-celas-e-graficos.txt)

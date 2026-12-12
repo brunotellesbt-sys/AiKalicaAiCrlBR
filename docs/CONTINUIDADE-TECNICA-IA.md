@@ -28,6 +28,12 @@ Os cinco concursos de Lilycove, o Battle Palace, a arena do PWT, Wallace e a cer
 
 Pedido do autor — “Continue”. Na Normal e na Hard públicas e na costa do #169, a cena do rival deslocava o jogador da coluna zero de volta ao mar. Nas duas candidatas corrigidas o jogador salvou em (0, 35), retomou em Surf e atravessou a divisa nos dois sentidos. O mesmo reparo foi exercitado sobre a base da loja (#170) e a do terceiro rival com a Good Rod (#174). A matriz da IA 2 traz os percursos dos 144 mapas e identifica os acessos pendentes. A IA 1 tem os hashes para a integração e publicação. À IA 2 restam ainda as salas com entrada por evento, o protótipo da Rota 104 e a comparação de campanha e duelos por ordem de ginásios. [Percursos, capturas e saves](../Aqui/provas-ia2-gen1-4/acessos-dirigidos/README.md) · [Patch e bases verificadas](../mods/hoenn/gen1-4-four-island/README.md)
 
+## 12/12/2026 · IA 6 · Retorno da oficina de Lavender
+
+Pedido do autor — “Continue”. O retorno da oficina 84.2 deixava o personagem isolado no primeiro andar da torre 35.88. A candidata mantém os destinos e refaz o piso da escada direita. O Continue atualiza a visão do andar nos saves antigos. Na base do #192, a montagem gerou Normal 38ece149 e Hard 48009a80. A IA 1 pode integrar o BPS recovery correspondente a cada edição. O teste começa na rua, passa pela oficina, salva e volta pela escada original do segundo andar. Outro teste recupera a bateria presa e reabre a partida na cidade.
+
+A [matriz dos 166 interiores](../Aqui/ia6-kanto/interiores/README.md) inclui 163 IDs percorridos na composição do #187 e a oficina nas quatro variantes reparadas. A confirmar o uso do caminhão e da casa antiga da Rota 104 por scripts. Pendente repetir o trajeto na distribuição conjunta. [Montagem, hashes e limites](../mods/hoenn/gen1-4-lavender-workshop/README.md)
+
 ## 12/12/2026 · IA 6 · Da quarta vitória nos portos até o navio
 
 Pedido do autor — “continue”. Nas duas edições Gen 1–4 da campanha #183, a IA 6 completou [quatro progressões da 17ª à 22ª](../Aqui/ia6-kanto/progressao-17-22/README.md) com 42 SAVE/Continue após combate. Em 48 lutas adicionais de Dewford, verificou que o nível das reservas pesa na dificuldade mesmo com zero PS. Em mais 48 lutas nos quatro portos, os dois grupos tinham seis integrantes e só Marshtomp podia lutar. Venceu 24 vezes com as reservas fracas e perdeu as 24 com as evoluídas. Os pontos de partida preparados ainda deixam pendentes as campanhas completas.
