@@ -2,6 +2,8 @@
 
 **Primeira auditoria do [plano do #203](../../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).** As duas edições do [#205](../../../mods/hoenn/gen1-4-surf-v12/manifest.json) já distinguem os golpes físicos, especiais e de status da amostra. Verificamos as tabelas compiladas e isolamos três golpes de Água em combate. Este lote acrescenta testes e provas. As ROMs continuam com os mesmos hashes.
 
+Na rodada seguinte, a IA 5 [corrigiu o tutor de Two Island e validou os menus](menus/README.md) nas duas Gen 1–4 sobre o #210. Os 16 saves desse ensaio estão separados dos seis da primeira auditoria.
+
 ## Resultado em batalha
 
 O mGBA executou 15 turnos por edição. Os resultados abaixo foram iguais na Normal e na Hard. Em cada coluna, apenas o atributo indicado passou de 100 para 200. Ataque e Ataque Especial são de Swampert, Defesa e Defesa Especial são de Mewtwo.
@@ -62,7 +64,7 @@ Cada vetor no JSON traz os quatro IDs e depois os quatro valores de PP. O verifi
 ## O que ainda falta
 
 - Resolver a referência oficial de cada exceção e distinguir formas, transferências e acesso real a máquinas, tutores e creche.
-- Conferir os quatro golpes usados por equipes, selvagens e presentes, além de alvo, contato, efeitos e interações em batalha. Verificar a categoria exibida nos menus e o aprendizado e reaprendizado por controles.
+- Conferir os quatro golpes usados por equipes, selvagens e presentes, além de alvo, contato, efeitos e interações em batalha. Estender a verificação dos menus a outras espécies e métodos além dos já testados com Swampert.
 - Testar a campanha e os golpes de campo após qualquer ajuste. As outras três edições do plano não foram abertas nesta rodada.
 
 ## Reprodução
