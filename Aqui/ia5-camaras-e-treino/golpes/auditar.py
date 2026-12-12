@@ -1,4 +1,4 @@
-"""Compare the two #202 builds to the local design and a versioned Gen 9 snapshot."""
+"""Compare the two #205 builds to the local design and a versioned Gen 9 snapshot."""
 
 import argparse
 from collections import Counter
@@ -188,7 +188,7 @@ def main():
     catalog = json.loads(CATALOG.read_bytes())
     non = json.loads(NONLEVEL.read_bytes())["species"]
     reference = {m["key"]: (int(mid), m) for mid, m in ref["moves"].items()}
-    builds = json.loads((ROOT / "mods/hoenn/gen1-4-area-paginas/manifest.json").read_bytes())
+    builds = json.loads((ROOT / "mods/hoenn/gen1-4-surf-v12/manifest.json").read_bytes())
     result = dict(
         fonte=ref["provenance"]["commit"],
         snapshot=sha(args.snapshot),

@@ -1,5 +1,5 @@
 {
-  "rom": "58bd7994906296d2f5fb915f9d4d647cad3a6fbbbc1d901820e48dc46cf83251",
+  "rom": "49eeadd5be02cf277c85abad3bcb11dceed1e02e90b9acf8bc434fa755f787b4",
   "semente": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
   "Waterfall": {
     "golpe": 127,
@@ -25,7 +25,7 @@
     ],
     "controles": {
       "ataque": {
-        "dano": 79,
+        "dano": 76,
         "chuva": false,
         "pp": [
           15,
@@ -33,7 +33,7 @@
         ]
       },
       "defesa": {
-        "dano": 21,
+        "dano": 19,
         "chuva": false,
         "pp": [
           15,
@@ -41,7 +41,7 @@
         ]
       },
       "ataque_especial": {
-        "dano": 40,
+        "dano": 39,
         "chuva": false,
         "pp": [
           15,
@@ -49,7 +49,7 @@
         ]
       },
       "defesa_especial": {
-        "dano": 40,
+        "dano": 39,
         "chuva": false,
         "pp": [
           15,
@@ -57,7 +57,7 @@
         ]
       },
       "base": {
-        "dano": 40,
+        "dano": 39,
         "chuva": false,
         "pp": [
           15,
@@ -75,7 +75,7 @@
       9,
       15
     ],
-    "save": "ef58a502cf6477d36203bd88d9a125130ef17c1f19f0a96d8bda852e85fe2dc1"
+    "save": "fb2695b8143eff865155a8c4e7723aa5920a31074cf24e5bfddec7cf3cec3385"
   },
   "Rain Dance": {
     "golpe": 240,
@@ -151,7 +151,7 @@
       9,
       15
     ],
-    "save": "d15847868332b4f65bc258e290ed94e3e4322dcc76d4ced54d0ce5ed7e5cf15a"
+    "save": "e2bf6ac0cd1bf3f9e15923478159ad294ff6adbcb781a9c66f52350326bd48f7"
   },
   "Surf": {
     "golpe": 57,
@@ -177,7 +177,7 @@
     ],
     "controles": {
       "ataque": {
-        "dano": 37,
+        "dano": 40,
         "chuva": false,
         "pp": [
           9,
@@ -185,7 +185,7 @@
         ]
       },
       "defesa": {
-        "dano": 37,
+        "dano": 40,
         "chuva": false,
         "pp": [
           9,
@@ -193,7 +193,7 @@
         ]
       },
       "ataque_especial": {
-        "dano": 75,
+        "dano": 81,
         "chuva": false,
         "pp": [
           9,
@@ -201,7 +201,7 @@
         ]
       },
       "defesa_especial": {
-        "dano": 19,
+        "dano": 21,
         "chuva": false,
         "pp": [
           9,
@@ -209,7 +209,7 @@
         ]
       },
       "base": {
-        "dano": 37,
+        "dano": 40,
         "chuva": false,
         "pp": [
           9,
@@ -227,6 +227,6 @@
       7,
       15
     ],
-    "save": "9d4a5feb09fe23a73d514aa8063815d37929140eecd5b7ccd5e2c9b6335c50ea"
+    "save": "2cb8ebaabe38afa30b9dfbb00e938b7ad1e445f12d7da02697a645cf91c4eb04"
   }
 }

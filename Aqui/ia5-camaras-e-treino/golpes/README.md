@@ -1,6 +1,6 @@
 # Golpes de Scarlet e Violet nas duas Gen 1–4
 
-**Primeira auditoria do [plano do #203](../../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).** As duas candidatas do [#202](../../../mods/hoenn/gen1-4-area-paginas/manifest.json) já distinguem os golpes físicos, especiais e de status da amostra. Verificamos as tabelas compiladas e isolamos três golpes de Água em combate. Este lote acrescenta testes e provas. As ROMs continuam com os mesmos hashes.
+**Primeira auditoria do [plano do #203](../../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).** As duas edições do [#205](../../../mods/hoenn/gen1-4-surf-v12/manifest.json) já distinguem os golpes físicos, especiais e de status da amostra. Verificamos as tabelas compiladas e isolamos três golpes de Água em combate. Este lote acrescenta testes e provas. As ROMs continuam com os mesmos hashes.
 
 ## Resultado em batalha
 
@@ -8,8 +8,8 @@ O mGBA executou 15 turnos por edição. Os resultados abaixo foram iguais na Nor
 
 | Golpe | Categoria | Dano base | Ataque ×2 | Defesa ×2 | Ataque Esp. ×2 | Defesa Esp. ×2 | PP após Continue |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Waterfall | Físico | 40 | 79 | 21 | 40 | 40 | 15 → 13 |
-| Surf | Especial | 37 | 37 | 37 | 75 | 19 | 9 → 7 |
+| Waterfall | Físico | 39 | 76 | 19 | 39 | 39 | 15 → 13 |
+| Surf | Especial | 40 | 40 | 40 | 81 | 21 | 9 → 7 |
 | Rain Dance | Status | 0 | 0 | 0 | 0 | 0 | 5 → 3 |
 
 Rain Dance iniciou chuva nos cinco controles de cada edição. A IA 5 partiu dos [saves de 24 insígnias](../../provas-ia2-gen1-4/24-insignias) com texto FAST e avanço sem limite. Swampert já conhecia Surf. A rotina de edição de golpes do jogo colocou Waterfall e Rain Dance nos dois primeiros espaços da cópia de teste. A equipe chegou à batalha a partir da posição preparada na caverna. Mewtwo teve 300 HP, velocidade 15, Pressure e Confusion fixos. Os três golpes consumiram dois PP nas condições do teste.
@@ -48,7 +48,7 @@ Os outros 305 IDs permanecem separados. A fonte marca 227 como `Past`, 17 como `
 
 ## Reprodução
 
-Na raiz, `python3 Aqui/ia5-camaras-e-treino/golpes/conferir.py` verifica os arquivos com a biblioteca padrão, decifra a equipe dos seis saves e confere os PP. Para repetir o ensaio, use Python 3.10 ou superior com asserções, Pillow, Node.js, npm, compilador C e libmgba-dev. A execução arquivada usou mGBA 0.10.5. Defina `CAMPANHA202` com os arquivos `Normal.gba` e `Hard.gba` do #202.
+Na raiz, `python3 Aqui/ia5-camaras-e-treino/golpes/conferir.py` verifica os arquivos com a biblioteca padrão, decifra a equipe dos seis saves e confere os PP. Para repetir o ensaio, use Python 3.10 ou superior com asserções, Pillow, Node.js, npm, compilador C e libmgba-dev. A execução arquivada usou mGBA 0.10.5. Defina `CAMPANHA205` com os arquivos `Normal.gba` e `Hard.gba` do #205.
 
 ```bash
 set -eu
@@ -56,10 +56,10 @@ p=Aqui/ia5-camaras-e-treino/golpes
 tmp=$(mktemp -d)
 npm install --prefix "$tmp" --ignore-scripts --no-audit --no-fund @pkmn/dex@0.11.2
 NODE_PATH="$tmp/node_modules" node "$p/referencia.cjs" > "$tmp/sv.json"
-python3 "$p/auditar.py" "$tmp/sv.json" "$CAMPANHA202" "$tmp/saida"
+python3 "$p/auditar.py" "$tmp/sv.json" "$CAMPANHA205" "$tmp/saida"
 cmp "$p/auditoria.json" "$tmp/saida/auditoria.json"
 cc -O2 -fPIC -shared "$p/estado.c" -o "$tmp/estado.so" -lmgba
 for ed in Normal Hard; do
-    python3 "$p/batalha.py" "$tmp/estado.so" "$ed" "$CAMPANHA202/$ed.gba" "$tmp/saida"
+    python3 "$p/batalha.py" "$tmp/estado.so" "$ed" "$CAMPANHA205/$ed.gba" "$tmp/saida"
 done
 ```

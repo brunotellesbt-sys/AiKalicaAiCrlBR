@@ -134,7 +134,7 @@ def main():
     core.image.restype = ctypes.c_void_p
     core.state_size.restype = ctypes.c_size_t
     sha = sha256(args.rom.read_bytes()).hexdigest()
-    manifest = ROOT / "mods/hoenn/gen1-4-area-paginas/manifest.json"
+    manifest = ROOT / "mods/hoenn/gen1-4-surf-v12/manifest.json"
     assert json.loads(manifest.read_bytes())[ed]["rom_sha256"] == sha
     seed = ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{ed.lower()}-24-insignias.sav"
     folder = args.out / ed

@@ -38,7 +38,7 @@ def read(file):
 
 def verify():
     audit = json.loads((HERE / "auditoria.json").read_bytes())
-    base = json.loads((ROOT / "mods/hoenn/gen1-4-area-paginas/manifest.json").read_bytes())
+    base = json.loads((ROOT / "mods/hoenn/gen1-4-surf-v12/manifest.json").read_bytes())
     for name, digest in audit["entradas"].items():
         p = TOOLS / name if name == "catalog_metadata.json" else TOOLS / "data" / name
         assert sha256(p.read_bytes()).hexdigest() == digest
