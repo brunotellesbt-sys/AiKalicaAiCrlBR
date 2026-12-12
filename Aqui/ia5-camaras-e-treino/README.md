@@ -1,4 +1,14 @@
-# IA 5 · Câmaras lendárias e treino em Dewford
+# IA 5 · Câmaras lendárias, treino em Dewford e golpes
+
+## Golpes de Scarlet e Violet nas cinco ROMs
+
+**Atribuído à IA 5 em 12/12/2026. Implementação pendente.** A IA 5 responde pela atualização e pelos testes na Gen 1–4 Normal e Hard, na Gen 1–9 Normal e Hard e na edição TESTE. Seguir o [planejamento de golpes e os critérios de aceite](../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).
+
+1. Comparar a versão atual de Scarlet e Violet com os dados compilados de cada edição. Registrar diferenças por espécie, forma, método de aprendizado e equipe, incluindo os casos ausentes da referência.
+2. Atualizar os repertórios e a categoria de cada golpe. Na Gen 1–4, preservar o limite de espécies e permitir os golpes posteriores compatíveis. Conferir se a categoria exibida e os atributos usados no cálculo de dano seguem a regra de cada golpe.
+3. Testar cada golpe novo em batalha no emulador, incluindo efeitos, interações e condições de falha. Verificar aprendizado, PP e Continue com saves antigos. Entregar à IA 1 a matriz de resultados e as provas por edição, vinculadas aos hashes das ROMs testadas.
+
+## Câmaras, Pokédex e treino na Gen 1–4
 
 **Após o #200.** A tela AREA da candidata mostra os 130 registros de Finneon e os 130 de Lumineon em cinco páginas por espécie. A leitura das 493 contagens e o ensaio de 18 fichas por edição preservaram os dados da campanha. [Navegação, pistas e compatibilidade com o #194](area/README.md)
 
