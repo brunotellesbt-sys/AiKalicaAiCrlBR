@@ -1,0 +1,360 @@
+{
+  "public": "54ca28c897e11b62724c665482c0795c1299ac417d6b6c01ece0d244cf1d8c66",
+  "workshop": "38ece149205b761f977b6091eb2d6b8e368e9e9173254584f537348650d5792d",
+  "lavaridge": "5cf1116024e076704ddfa5450594262dad5ecdef65eca06eb0c6866df496bb84",
+  "combined": "cc5c5eb0fdd59b119f5a0b7cbba0d3d661c704d8af378d8f8afc86d47576a3ff",
+  "bytes": [
+    84,
+    91
+  ],
+  "edition": "Normal",
+  "proposal": {
+    "route": [
+      [
+        96,
+        37
+      ],
+      [
+        96,
+        36
+      ],
+      [
+        97,
+        36
+      ],
+      [
+        97,
+        35
+      ],
+      [
+        98,
+        35
+      ],
+      [
+        99,
+        35
+      ],
+      [
+        99,
+        34
+      ],
+      [
+        99,
+        33
+      ]
+    ],
+    "chart_samples": [
+      [
+        96,
+        36,
+        1,
+        17,
+        17
+      ],
+      [
+        97,
+        36,
+        1,
+        17,
+        17
+      ],
+      [
+        97,
+        35,
+        1,
+        17,
+        17
+      ],
+      [
+        98,
+        35,
+        1,
+        17,
+        17
+      ],
+      [
+        99,
+        35,
+        1,
+        17,
+        17
+      ],
+      [
+        99,
+        34,
+        1,
+        17,
+        17
+      ],
+      [
+        99,
+        33,
+        1,
+        17,
+        17
+      ],
+      [
+        99,
+        32,
+        3,
+        51,
+        51
+      ]
+    ],
+    "extra_water_cells": 336,
+    "margin_cells": 6,
+    "origin": [
+      761,
+      254
+    ],
+    "dimensions": [
+      46,
+      43
+    ],
+    "from_sea000": [
+      771,
+      296
+    ],
+    "last_surf": [
+      795,
+      264
+    ],
+    "water_steps_each_way": 56,
+    "first_dry": [
+      795,
+      263
+    ],
+    "door": [
+      795,
+      260
+    ],
+    "return_to": [
+      795,
+      261
+    ],
+    "hall": [
+      83,
+      5
+    ],
+    "current_warps": [
+      [
+        14,
+        19,
+        0,
+        0,
+        36,
+        92
+      ],
+      [
+        4,
+        4,
+        0,
+        0,
+        15,
+        97
+      ],
+      [
+        17,
+        16,
+        0,
+        0,
+        16,
+        97
+      ]
+    ]
+  },
+  "tower": {
+    "landing": [
+      21,
+      9
+    ],
+    "step": [
+      21,
+      10
+    ],
+    "town": [
+      37,
+      4
+    ],
+    "continue_at": [
+      18,
+      7
+    ],
+    "reentry": [
+      11,
+      18
+    ]
+  },
+  "rival": [
+    1304,
+    1305,
+    1306,
+    1307
+  ],
+  "gym": {
+    "wells": [
+      {
+        "controls": "ULLLLUUUUUUUUL",
+        "well": [
+          8,
+          9
+        ],
+        "map": [
+          4,
+          2
+        ],
+        "landing": [
+          8,
+          9
+        ]
+      },
+      {
+        "controls": "DDDDDDDLLDLLLLLL",
+        "well": [
+          0,
+          17
+        ],
+        "map": [
+          4,
+          1
+        ],
+        "landing": [
+          1,
+          17
+        ]
+      },
+      {
+        "controls": "ULUUUUUU",
+        "well": [
+          0,
+          10
+        ],
+        "map": [
+          4,
+          2
+        ],
+        "landing": [
+          0,
+          10
+        ]
+      },
+      {
+        "controls": "UUUU",
+        "well": [
+          0,
+          6
+        ],
+        "map": [
+          4,
+          1
+        ],
+        "landing": [
+          1,
+          6
+        ]
+      },
+      {
+        "controls": "UURU",
+        "well": [
+          2,
+          3
+        ],
+        "map": [
+          4,
+          2
+        ],
+        "landing": [
+          2,
+          3
+        ]
+      },
+      {
+        "controls": "RRRRU",
+        "well": [
+          7,
+          2
+        ],
+        "map": [
+          4,
+          1
+        ],
+        "landing": [
+          8,
+          2
+        ]
+      },
+      {
+        "controls": "RRDDDD",
+        "well": [
+          10,
+          6
+        ],
+        "map": [
+          4,
+          2
+        ],
+        "landing": [
+          10,
+          6
+        ]
+      },
+      {
+        "controls": "DDDDRRD",
+        "well": [
+          12,
+          12
+        ],
+        "map": [
+          4,
+          1
+        ],
+        "landing": [
+          13,
+          12
+        ]
+      }
+    ],
+    "save_continue": [
+      [
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      [
+        [
+          4,
+          1
+        ],
+        [
+          13,
+          10
+        ]
+      ],
+      [
+        [
+          0,
+          12
+        ],
+        [
+          5,
+          16
+        ]
+      ]
+    ],
+    "trainer_flag": 1548,
+    "badge": 2912,
+    "tm_flag": 168,
+    "tm": 631,
+    "after_continue": [
+      true,
+      true,
+      true,
+      1
+    ]
+  }
+}
