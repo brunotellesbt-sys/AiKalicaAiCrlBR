@@ -1,0 +1,1885 @@
+{
+  "edition": "Hard",
+  "rom_sha256": "aee76fed8cdddce8eed42fc4e708af730267fc398308801162e865c9533007a1",
+  "elf_sha256": "383047e57a3769f6fc2aa02c2153eea038c2a97a77bee2fe4d0951ce3356521f",
+  "marker_sha256": "16be7e1bf715017f98b336ef35c83ad2db6488c0cda9d782bd357809b937da86",
+  "tips": {
+    "23,97": {
+      "seed_sha256": "b5d77b5d6333fd2d066da64d29fac7cdd539f7bdab64abaf7cef80757eef5021",
+      "steps": [
+        [
+          "JourneyAtlasSea430",
+          20,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          21,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          22,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          23,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          24,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          25,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          26,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          27,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          29,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          30,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          29,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          3
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          2
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          1
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          2
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          3
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          5
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          6
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          5
+        ],
+        [
+          "JourneyAtlasSea430",
+          28,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          27,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          26,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          25,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          24,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          23,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          22,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          21,
+          4
+        ],
+        [
+          "JourneyAtlasSea430",
+          20,
+          4
+        ]
+      ],
+      "center": [
+        "JourneyAtlasSea430",
+        28,
+        4
+      ],
+      "blocked": {
+        "right": {
+          "at": [
+            "JourneyAtlasSea430",
+            30,
+            4
+          ],
+          "word": 5625,
+          "distance": 2
+        },
+        "up": {
+          "at": [
+            "JourneyAtlasSea430",
+            28,
+            1
+          ],
+          "word": 5625,
+          "distance": 3
+        },
+        "down": {
+          "at": [
+            "JourneyAtlasSea430",
+            28,
+            6
+          ],
+          "word": 5625,
+          "distance": 2
+        }
+      },
+      "frame_sha256": "1e7c9e27d106a9ccc5d6c24fac8cc823b2a5cc2f190d19720985539643ee59ca"
+    },
+    "57,101": {
+      "seed_sha256": "3183512bf3b692f379afbf113f1733a952c04fc84ba5d3c0b128d6ecbfc9e640",
+      "steps": [
+        [
+          "JourneyAtlasSea479",
+          4,
+          12
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          11
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          10
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          9
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          8
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          7
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          6
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          1,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          6,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          1
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          6
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          7
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          8
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          9
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          10
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          11
+        ],
+        [
+          "JourneyAtlasSea479",
+          4,
+          12
+        ]
+      ],
+      "center": [
+        "JourneyAtlasSea479",
+        4,
+        4
+      ],
+      "blocked": {
+        "left": {
+          "at": [
+            "JourneyAtlasSea479",
+            1,
+            4
+          ],
+          "word": 5625,
+          "distance": 3
+        },
+        "right": {
+          "at": [
+            "JourneyAtlasSea479",
+            6,
+            4
+          ],
+          "word": 5625,
+          "distance": 2
+        },
+        "up": {
+          "at": [
+            "JourneyAtlasSea479",
+            4,
+            1
+          ],
+          "word": 5625,
+          "distance": 3
+        }
+      },
+      "frame_sha256": "525a455dc99430fc9e5cca5c526978411c398d839d218d15727135a7d17e1814"
+    },
+    "91,98": {
+      "seed_sha256": "e52b0e2f11e199c4da12d8d4e1cd3cc65855f71cff2cc9f84a83614d19c16a05",
+      "steps": [
+        [
+          "JourneyAtlasSea448",
+          20,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          21,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          22,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          23,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          24,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          25,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          26,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          27,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          29,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          30,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          29,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          3
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          2
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          1
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          2
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          3
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          5
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          6
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          5
+        ],
+        [
+          "JourneyAtlasSea448",
+          28,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          27,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          26,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          25,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          24,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          23,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          22,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          21,
+          4
+        ],
+        [
+          "JourneyAtlasSea448",
+          20,
+          4
+        ]
+      ],
+      "center": [
+        "JourneyAtlasSea448",
+        28,
+        4
+      ],
+      "blocked": {
+        "right": {
+          "at": [
+            "JourneyAtlasSea448",
+            30,
+            4
+          ],
+          "word": 5625,
+          "distance": 2
+        },
+        "up": {
+          "at": [
+            "JourneyAtlasSea448",
+            28,
+            1
+          ],
+          "word": 5625,
+          "distance": 3
+        },
+        "down": {
+          "at": [
+            "JourneyAtlasSea448",
+            28,
+            6
+          ],
+          "word": 5625,
+          "distance": 2
+        }
+      },
+      "frame_sha256": "66ea83f9ea3b6034a9b390abca8d8e6b3fca75f2ff3b9c567e96b953cd352de7"
+    },
+    "96,99": {
+      "seed_sha256": "11fee9410c8572355409bf07a244413ef7f2cbd82340ea568513673cdead017f",
+      "steps": [
+        [
+          "JourneyAtlasSea455",
+          12,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          11,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          10,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          9,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          8,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          7,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          6,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          1,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          1
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          6
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea455",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          6,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          7,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          8,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          9,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          10,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          11,
+          4
+        ],
+        [
+          "JourneyAtlasSea455",
+          12,
+          4
+        ]
+      ],
+      "center": [
+        "JourneyAtlasSea455",
+        4,
+        4
+      ],
+      "blocked": {
+        "left": {
+          "at": [
+            "JourneyAtlasSea455",
+            1,
+            4
+          ],
+          "word": 5625,
+          "distance": 3
+        },
+        "up": {
+          "at": [
+            "JourneyAtlasSea455",
+            4,
+            1
+          ],
+          "word": 5625,
+          "distance": 3
+        },
+        "down": {
+          "at": [
+            "JourneyAtlasSea455",
+            4,
+            6
+          ],
+          "word": 5625,
+          "distance": 2
+        }
+      },
+      "frame_sha256": "18d56828fa7fc10e06bd27e798fc7c591e7678afaee39a41ee4b37e93c8ec6fb"
+    },
+    "114,85": {
+      "seed_sha256": "f45961bd046a1eb3ebeaad60adabc225b21671e1721ffcd1ae714ec3a7bc8dc7",
+      "steps": [
+        [
+          "JourneyAtlasSea323",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          6
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          7
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          8
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          9
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          10
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          11
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          3,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          2,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          1,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          2,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          3,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          5,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          6,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          5,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          13
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          14
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          13
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          12
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          11
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          10
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          9
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          8
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          7
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          6
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea323",
+          4,
+          4
+        ]
+      ],
+      "center": [
+        "JourneyAtlasSea323",
+        4,
+        12
+      ],
+      "blocked": {
+        "left": {
+          "at": [
+            "JourneyAtlasSea323",
+            1,
+            12
+          ],
+          "word": 5625,
+          "distance": 3
+        },
+        "right": {
+          "at": [
+            "JourneyAtlasSea323",
+            6,
+            12
+          ],
+          "word": 5625,
+          "distance": 2
+        },
+        "down": {
+          "at": [
+            "JourneyAtlasSea323",
+            4,
+            14
+          ],
+          "word": 5625,
+          "distance": 2
+        }
+      },
+      "frame_sha256": "5656a9075e43ca68069be8808da145d15318ba83a5c1639c879ebdd2ae54880e"
+    },
+    "141,39": {
+      "seed_sha256": "75bfaa94bb53a9df2fc26bc39abff5ea35b2fae47d71fb3af6ef8903a5ad44f8",
+      "steps": [
+        [
+          "JourneyAtlasSea014",
+          12,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          11,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          10,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          9,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          8,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          7,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          6,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          1,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          1
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          6
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea014",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          6,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          7,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          8,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          9,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          10,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          11,
+          4
+        ],
+        [
+          "JourneyAtlasSea014",
+          12,
+          4
+        ]
+      ],
+      "center": [
+        "JourneyAtlasSea014",
+        4,
+        4
+      ],
+      "blocked": {
+        "left": {
+          "at": [
+            "JourneyAtlasSea014",
+            1,
+            4
+          ],
+          "word": 5699,
+          "distance": 3
+        },
+        "up": {
+          "at": [
+            "JourneyAtlasSea014",
+            4,
+            1
+          ],
+          "word": 5699,
+          "distance": 3
+        },
+        "down": {
+          "at": [
+            "JourneyAtlasSea014",
+            4,
+            6
+          ],
+          "word": 5699,
+          "distance": 2
+        }
+      },
+      "frame_sha256": "60a29f78fb4252ab6aa09527ab5cb8ead8eab1eaa46fb9a01ad5b39834475625"
+    },
+    "157,69": {
+      "seed_sha256": "4e938dda19c1c9cd2c2fe06bc4dd345272d2829a2e67cb023acdac73e940e992",
+      "steps": [
+        [
+          "JourneyAtlasSea229",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          1
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          0
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          6
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          1,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          6,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          1
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea224",
+          4,
+          6
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          0
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          1
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea229",
+          4,
+          5
+        ]
+      ],
+      "center": [
+        "JourneyAtlasSea224",
+        4,
+        4
+      ],
+      "blocked": {
+        "left": {
+          "at": [
+            "JourneyAtlasSea224",
+            1,
+            4
+          ],
+          "word": 5699,
+          "distance": 3
+        },
+        "right": {
+          "at": [
+            "JourneyAtlasSea224",
+            6,
+            4
+          ],
+          "word": 5699,
+          "distance": 2
+        },
+        "up": {
+          "at": [
+            "JourneyAtlasSea224",
+            4,
+            1
+          ],
+          "word": 5699,
+          "distance": 3
+        }
+      },
+      "frame_sha256": "eeda46c5027591b622d1ec2b6c35c4820b3e34882a2fc2834cee4f52c487dfcc"
+    },
+    "168,106": {
+      "seed_sha256": "4a3c867fdbce4c449a0c4c6ee81c68f01d726a73d9a45748804ad0716c765ec0",
+      "steps": [
+        [
+          "JourneyAtlasSea491",
+          4,
+          12
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          13
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          14
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          15
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          16
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          17
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          18
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          19
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          3,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          2,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          1,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          2,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          3,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          5,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          6,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          5,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          21
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          22
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          21
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          20
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          19
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          18
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          17
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          16
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          15
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          14
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          13
+        ],
+        [
+          "JourneyAtlasSea491",
+          4,
+          12
+        ]
+      ],
+      "center": [
+        "JourneyAtlasSea491",
+        4,
+        20
+      ],
+      "blocked": {
+        "left": {
+          "at": [
+            "JourneyAtlasSea491",
+            1,
+            20
+          ],
+          "word": 5699,
+          "distance": 3
+        },
+        "right": {
+          "at": [
+            "JourneyAtlasSea491",
+            6,
+            20
+          ],
+          "word": 5699,
+          "distance": 2
+        },
+        "down": {
+          "at": [
+            "JourneyAtlasSea491",
+            4,
+            22
+          ],
+          "word": 5699,
+          "distance": 2
+        }
+      },
+      "frame_sha256": "8125360796735558487811fbf395347454823cc47db64050a56f6b0678cdf2e8"
+    },
+    "169,43": {
+      "seed_sha256": "5c37e0fc8df00f83a3750f65b8faff0ac93d735967ee25d84cfa604a0e5a4da2",
+      "steps": [
+        [
+          "JourneyAtlasSea025",
+          12,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          11,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          10,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          9,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          8,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          7,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          6,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          1,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          2,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          3,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          1
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          2
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          3
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          6
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          5
+        ],
+        [
+          "JourneyAtlasSea025",
+          4,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          5,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          6,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          7,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          8,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          9,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          10,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          11,
+          4
+        ],
+        [
+          "JourneyAtlasSea025",
+          12,
+          4
+        ]
+      ],
+      "center": [
+        "JourneyAtlasSea025",
+        4,
+        4
+      ],
+      "blocked": {
+        "left": {
+          "at": [
+            "JourneyAtlasSea025",
+            1,
+            4
+          ],
+          "word": 5699,
+          "distance": 3
+        },
+        "up": {
+          "at": [
+            "JourneyAtlasSea025",
+            4,
+            1
+          ],
+          "word": 5699,
+          "distance": 3
+        },
+        "down": {
+          "at": [
+            "JourneyAtlasSea025",
+            4,
+            6
+          ],
+          "word": 5699,
+          "distance": 2
+        }
+      },
+      "frame_sha256": "60a29f78fb4252ab6aa09527ab5cb8ead8eab1eaa46fb9a01ad5b39834475625"
+    }
+  },
+  "blocks": {
+    "JourneyAtlasSea014": {
+      "offset": 21511776,
+      "size": 384,
+      "sha256": "7603a2bbfb476c1b118f2c752087dd5192c6db878a2e5b21c3bc165c488b3165"
+    },
+    "JourneyAtlasSea025": {
+      "offset": 21517968,
+      "size": 384,
+      "sha256": "7603a2bbfb476c1b118f2c752087dd5192c6db878a2e5b21c3bc165c488b3165"
+    },
+    "JourneyAtlasSea224": {
+      "offset": 21682384,
+      "size": 112,
+      "sha256": "1853765fe06f1fc15c4d2bf3a0185232780482e4d962984c44ca06cea8c9fa39"
+    },
+    "JourneyAtlasSea229": {
+      "offset": 21685212,
+      "size": 680,
+      "sha256": "917622bc1c504fc9614c31d2d81070e8e2995724ce0174c1ba59cfbedd5eea18"
+    },
+    "JourneyAtlasSea323": {
+      "offset": 21759816,
+      "size": 512,
+      "sha256": "85985a2d4f9f3878acc5c7321777a3feccc40edef3204a402168b0d4a1dc3b6b"
+    },
+    "JourneyAtlasSea430": {
+      "offset": 21849624,
+      "size": 512,
+      "sha256": "1ce1bafefd25a14cce58b4963f329682e0732bac2733bcc9fefbc52d33158ae4"
+    },
+    "JourneyAtlasSea448": {
+      "offset": 21859180,
+      "size": 512,
+      "sha256": "1ce1bafefd25a14cce58b4963f329682e0732bac2733bcc9fefbc52d33158ae4"
+    },
+    "JourneyAtlasSea455": {
+      "offset": 21862640,
+      "size": 512,
+      "sha256": "415cf313ed11842285aec2d5c88d14e4a47277e3aac388d45fe88497faec897a"
+    },
+    "JourneyAtlasSea479": {
+      "offset": 21880168,
+      "size": 384,
+      "sha256": "957a1b2a831c3f3b6809dc449f381a1e6cf626475ff8aab10b85d09c22903c94"
+    },
+    "JourneyAtlasSea491": {
+      "offset": 21886576,
+      "size": 1536,
+      "sha256": "45c82091feb30b3af979cfadd40c8b4d12e77684c04f80c1a77141300afb498e"
+    },
+    "sWorldTiles": {
+      "offset": 10400128,
+      "size": 9344,
+      "sha256": "c434657bd4e496f3a91db34f36ab5aa7d883a9f4b097d79ad6474dacd7ac71c6"
+    },
+    "sWorldTilemap": {
+      "offset": 10398080,
+      "size": 2048,
+      "sha256": "f65edde3ee2d297e0ea2eb2054e7e8c130f8f703796df005719298dc47070a99"
+    },
+    "sWorldPalette": {
+      "offset": 9537632,
+      "size": 32,
+      "sha256": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a"
+    },
+    "sWorldDetailPixels": {
+      "offset": 10333264,
+      "size": 50176,
+      "sha256": "a95ec8151c1c2d04f630049b57bd652f436218c42b5ba6028638e661c2fbe897"
+    }
+  }
+}
