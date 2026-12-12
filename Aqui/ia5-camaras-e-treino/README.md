@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias e treino em Dewford
 
+**Após o #188.** A candidata da IA 5 mantém a entrega do Eon Ticket pendente com a bolsa cheia. Foram testados a escolha da notícia com a mãe, Latias e Latios nas duas ordens e a saída de quatro saves antigos de Rusturf. [Provas e pendências dos bilhetes](bilhetes/README.md)
+
 **Atualização da campanha do #183.** O balcão já reúne EVs e IVs. A IA 5 corrigiu os pontos de Wailmer e Wailord sobre a água retirada de Lavender e testou a captura de Mewtwo, Mew e Deoxys nas duas ordens por espécie. [AREA, viagens e resultados atuais](lavender/README.md)
 
 ## Registro da campanha pública do #161 e da primeira loja
@@ -16,7 +18,7 @@ Nos oito encontros abaixo, comparei duas baterias reais, posicionando o jogador 
 
 | Espécie | Entrada com batalha confirmada | Situação nas candidatas posteriores |
 | --- | --- | --- |
-| Deoxys | Rusturf Tunnel | Batalha confirmada em Birth Island. Antes de retirar Rusturf, comprovar a entrega do bilhete, sua autorização e a saída de saves antigos. |
+| Deoxys | Rusturf Tunnel | Batalha confirmada em Birth Island e saída dos saves antigos testada na porta atual. Comprovar a entrega e a autorização do AuroraTicket antes de remover a entrada de Rusturf. |
 | Mewtwo e Mew | Genesis Cave, em salas separadas | Captura única confirmada em cada ordem, inclusive em Cerulean Cave e Faraway Island. |
 | Jirachi e Heatran | Fiery Path e Victory Road de Hoenn, respectivamente | Destinos trocados no #177. AREA de ambos conferida na campanha do #183 e nos interiores do #184. |
 | Cresselia e Darkrai | Moon-Dream Cave, em salas separadas | Conferir o futuro acesso ao norte de Lavender e o retorno pelo vestíbulo. |
@@ -43,8 +45,8 @@ O teste completo da loja também passou após aplicar o montador sobre as candid
 
 - Na candidata do #175 com o circuito do terceiro rival, o balcão já zera e restaura os IVs efetivos. Os seis atributos passaram nas duas edições. O ovo de Phione herdou o Ataque original de Manaphy, 19 na Normal e 7 na Hard. [Serviços de IVs, provas e saves](ivs/README.md)
 - A campanha do #183 reúne os [serviços de EVs e IVs](../../mods/hoenn/gen1-4-dewford-ivs/README.md) e as [salas trocadas do #177](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/177). Falta atualizar a AREA quando mudarem as entradas de Moon-Dream Cave e Gratitude Grotto.
-- As viagens com itens preparados passaram nas duas edições. O primeiro título de Kanto manteve Mewtwo ausente em Cerulean após nocaute. Genesis Cave continuou acessível. Faltam as entregas naturais dos bilhetes e autorizações. [Viagens, nocaute e próximos passos](lavender/README.md)
-- A IA 1 integra a migração do #180, a correção de Lavender e os demais lotes antes da publicação. [Patches de AREA e reprodução](../../mods/hoenn/gen1-4-lavender-habitats/README.md)
+- As viagens com itens preparados passaram nas duas edições. O primeiro título de Kanto manteve Mewtwo ausente em Cerulean após nocaute. Genesis Cave continuou acessível. Falta identificar um fornecedor de campanha para o AuroraTicket e o Old Sea Map. [Viagens, nocaute e próximos passos](lavender/README.md)
+- A IA 1 reuniu a migração do #180 e a correção de Lavender na campanha do #188. [Patches de AREA e reprodução](../../mods/hoenn/gen1-4-lavender-habitats/README.md)
 
 ## Reproduzir
 

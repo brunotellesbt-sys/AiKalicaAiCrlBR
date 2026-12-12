@@ -42,6 +42,10 @@ O #174 gravava ambos em 0x4083. No mGBA, a primeira vitória substituiu a etapa 
 10/12/2026 · IA 1 · Atlas e portos nas duas Gen 1–4
 Pedido do autor — “Você agora é a IA 1 DE ACORDO COM O NOVO ARRANJO DO GITHUB. COMECE”. O Atlas do #161 excedia em 128 bytes duas tabelas e o mapa carregava uma paleta corrompida nas duas ROMs públicas. Reparo conferido no mGBA, em 1×, 2× e retorno, no mapa e na Pokédex de cada candidata. Integração da costa, regressões e preparo de Lavender em Aqui/integracao-ia1-pos-166/README.md.
 
+12/12/2026 · IA 5 · Eon Ticket e saves da câmara de Deoxys
+Pedido do autor — “Continue”. Na v11 do #188, a falha de entrega por bolsa cheia ativava a autorização sem o bilhete. Correção em mods/hoenn/gen1-4-eon-ticket/ para Normal 6a1ed42d e Hard f206f4df. As duas edições passaram pelo aviso, SAVE, Continue, nova tentativa e embarque sem duplicação. Provas em Aqui/ia5-camaras-e-treino/bilhetes/ incluem ambas as ordens de Latias e Latios e quatro saídas de Rusturf com saves v10.
+Limites — distribuição do Mystery Gift preparada e nenhuma reposição automática de entregas já consumidas. O caminho de campanha para AuroraTicket e Old Sea Map segue sem fornecedor confirmado. Próximos passos — integrar com a IA 1, acompanhar a revisão dos roteiros e repetir a migração se a entrada de Rusturf mudar.
+
 12/12/2026 · IA 5 · Lavender e três espécies com locais alternativos
 Pedidos do autor — “Tem alguns conflitos, resolva e continue seu trabalho em seguida” e “Continue”.
 Conflito do #180 resolvido em 7a7edfc e integrado em 89c4657. A campanha do #183 ainda indicava a faixa antiga em oito registros AREA. Correção em mods/hoenn/gen1-4-lavender-habitats/ com manifesto, BPS e montador. Provas em Aqui/ia5-camaras-e-treino/lavender/ para Normal 51a86eb3 e Hard b40ad8a7, incluindo captura única, nocaute, SAVE/Continue e retorno de barco. Conferência da AREA também sobre #184 em 8074c42.
