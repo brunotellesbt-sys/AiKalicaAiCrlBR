@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 
 from atlas_surf_background import HEADER, parsed, render
+from atlas_surf_ecology import DEX_ROW
 from atlas_surf_geometry import chunk_water
 from atlas_surf_overlay import OverlaySource
 from atlas_surf_route_borders import _neighbor, _runs
@@ -157,6 +158,79 @@ def migrate(source, spans):
     return text.replace('sLavenderRows', 'sCoastalRows').replace('sLavenderTargets', 'sCoastalTargets')
 
 
+def stage_area_pages(layer, source):
+    """Expose the 99th eligible location without allocating additional sprites."""
+    path = 'src/journey_world_dex.c'
+    text = source.read(path).decode()
+    hooks = Path(__file__).with_name('surf_pilots_area.inc').read_text()
+    task = 'static void Task_WorldDex(u8 id)'
+    members = '    u8 *zoomTiles;'
+    # The original two-tile caption clipped the second line. Use the same
+    # three tiles as the habitat hints overlay, ending at scanline 159.
+    text = once(text, '.tilemapTop=18,.width=28,.height=2', '.tilemapTop=17,.width=28,.height=3')
+    text = once(text, 'FONT_SMALL,0,8,0,0,sCaptionColors,0,origin',
+                'FONT_SMALL,0,10,0,0,sCaptionColors,0,origin')
+    text = once(text, members, members+'\n    u16 page, pages;')
+    text = once(text, task, hooks+'\n'+task)
+    begin = text.index('        if(JourneyWorldDexLocationCount(sWorldDex->species))')
+    end = text.index('        sWorldDex->caption=AddWindow', begin)
+    text = once(text, text[begin:end], '''        u32 count = JourneyWorldDexLocationCount(sWorldDex->species);
+        if (count)
+        {
+            LoadSpriteSheet(&sMarkerSheet);
+            LoadSpritePalette(&sMarkerPalette);
+            if (gJourneyBuildRules.maxNational == 493)
+                sWorldDex->pages = (count + ARRAY_COUNT(sWorldDex->sprites) - 1) / ARRAY_COUNT(sWorldDex->sprites);
+            WorldDexLoadPage(0);
+        }
+''')
+    display = '        ShowBg(3);SetGpuRegBits(REG_OFFSET_DISPCNT,DISPCNT_OBJ_ON);'
+    text = once(text, display, '        WorldDexPageCaption();\n'+display)
+    move = '        if(sWorldDex->zoom && sWorldDex->count && (JOY_NEW(DPAD_UP) || JOY_NEW(DPAD_DOWN)))'
+    text = once(text, move, '''        if (sWorldDex->pages > 1 && (JOY_NEW(DPAD_UP) || JOY_NEW(DPAD_DOWN)))
+        {
+            WorldDexMove(JOY_NEW(DPAD_UP));
+            return;
+        }
+''' + move)
+    layer.stage(path, text)
+
+
+def stage_area(layer, source, view, plan, removed):
+    """Keep both Gen 1–4 AREA markers on the surviving lane in the same habitat."""
+    name = 'JourneyAtlasSea465'
+    chunk, = [r for r in plan['chunks'] if r['name'] == name]
+    ox, oy = chunk['origin']
+    background = parsed(view)
+    water = {(x, y) for y in range(chunk['height']) for x in range(chunk['width'])
+             if (name, x, y) not in background and view.water(name, x, y)
+             and not view.word(name, x, y) & 0xc00}
+    pixel, = {((ox+x)//8, (oy+y)//8) for x, y in water}
+    if len(water) != 12 or pixel != (178, 99) or pixel not in set(map(tuple, plan['route_pixels'])):
+        raise ValueError('Unexpected surviving channel in Sea465')
+    path = 'src/data/journey_world_dex_locations.h'
+    header = source.read(path).decode()
+    entries = DEX_ROW.findall(header)
+    changed = []
+    for row in entries:
+        species, map_id, x, y, fixed, cap = row
+        if cap not in ('0', '4') or (int(x), int(y)) not in removed:
+            continue
+        if row[1:] != ('MAP_JOURNEYATLASSEA465', '176', '99', '0', '4'):
+            raise ValueError(('Unreviewed AREA entry', row))
+        if any(r[0] == species and r[2:4] == ('178', '99') and r[5] in ('0', '4') for r in entries):
+            raise ValueError(('Duplicate AREA marker', species))
+        old = '{' + ','.join(row) + '}'
+        new = '{' + ','.join((species, map_id, *map(str, pixel), fixed, cap)) + '}'
+        header = once(header, old, new)
+        changed.append(species)
+    if sorted(changed) != ['SPECIES_FINNEON', 'SPECIES_LUMINEON']:
+        raise ValueError(('Unexpected Sea465 markers', changed))
+    layer.stage(path, header)
+    stage_area_pages(layer, source)
+    return dict(map=name, species=changed, before=[176, 99], after=list(pixel), water=len(water))
+
+
 def stage(directory):
     source = Source(directory)
     layer = Layer(directory, LAYER, [*BEFORE_FRONTIER, FRONTIER, ATLAS, COAST, PARENT])
@@ -182,13 +256,14 @@ def stage(directory):
     layer.stage(HEADER, render(plan, source.identities)[0])
     view = OverlaySource(layer)
     spans, exits = check_exits(source, view, cut)
+    area = stage_area(layer, source, view, plan, removed)
     view.assert_unchanged()
     layer.stage('src/load_save.c', migrate(source, spans))
     path = 'include/constants/vars.h'
     layer.stage(path, once(source.read(path).decode(), CURRENT+'           11', CURRENT+'           12'))
     source.assert_unchanged()
     return layer.finish(parent=PARENT, geometry_version=12, art_sha256=hashes,
-                        boundaries=exits, intervals=len(spans), **metadata['route_pruning'])
+                        area=area, boundaries=exits, intervals=len(spans), **metadata['route_pruning'])
 
 
 if __name__ == '__main__':
