@@ -8,6 +8,8 @@ A troca de Red por Brendan alterava os rivais a partir do save do navio. O diagn
 
 A correção candidata da prisão Galactic restaura a paleta e preserva a abertura das três celas após Continue. O mesmo lote restaura o S.S. Tidal nos dois portos Gen 1–4. [Reprodução, saves e colisões](2026-12-02-galactic-celas-e-graficos.txt)
 
+Na campanha Gen 1–4 com as câmaras do #177, a pista de Eren ainda levava a Fiery Path e os títulos das cavernas continuavam trocados. [Pista corrigida, títulos e passagens conferidas no mGBA](../mods/hoenn/gen1-4-wishstar-clue/README.md)
+
 Com 20 insígnias, a Liga de Hoenn exige a vitória na qualificatória da Frontier, mas a primeira viagem indicada pelos portos depende do título da mesma Liga. [Reprodução em Gen 1–4 Normal e Hard](2026-12-02-frontier-qualifier-acesso.txt)
 
 O adversário do PWT andava na linha −1 e desaparecia durante o anúncio. As capturas reproduzem o erro nas cinco edições. O registro documenta a conversão de coordenadas, a remoção pela câmera e a sequência de entrada corrigida. [Arena do PWT](../mods/hoenn/pwt-arena-positions/README.md)
