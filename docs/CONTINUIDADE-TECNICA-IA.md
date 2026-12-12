@@ -1,6 +1,6 @@
-## 12/12/2026 · IA 5 · Recuperação do Eon Ticket em saves antigos
+## IA 1 · Publicação de Birth Island após o #190
 
-Pedido do autor — “Continue”. O #189 preveniu novas perdas com a bolsa cheia. Após integrar o #190 à branch, a IA 5 cobriu também a perda antiga. A candidata cumulativa sobre a v11 gera Normal 54ca28c8 e Hard ef22c538. O mGBA confirmou por edição 17 balcões, seis recusas, a entrega em Mossdeep, as duas ordens em Lilycove e a viagem de Vermilion até o triângulo de Birth Island com retorno. Os 24 saves incluem a falha na v11. O teste prepara a pendência externa e abrevia deslocamentos, inclusive a sala do Ruby e a cabine do capitão. O Old Sea Map aguarda definição do roteiro. Próximo passo da IA 1 é validar a composição antes de publicar as duas ROMs. [Provas e limites](../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md) · [Patches e hashes](../mods/hoenn/gen1-4-eon-ticket/recuperacao.json)
+Pedido literal do autor — “Continue”. A distribuição das duas Gen 1–4 autentica a montagem do #188 e aplica uma vez o BPS da mesma edição do #190. A prova de integração confirmou os três estados do Eon Ticket em saves anteriores e os quatro estágios das recompensas da Galactic. O cientista do Centro Espacial só entregou o AuroraTicket na etapa 7 e com os dois grupos de oito insígnias regionais. As duas ilhas respeitam a captura antiga de Rusturf. [Resultados e reprodução](../mods/hoenn/gen1-4-birth-island/README.md)
 
 ## 12/12/2026 · IA 4 · Deoxys em Birth Island
 
@@ -57,6 +57,10 @@ A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tam
 ## 10/12/2026 · IA 6 comprova o primeiro embarque nas duas aberturas
 
 Pedido do autor — “Continue”. Na Gen 1–4 Normal e Hard dos hashes públicos, a IA 6 caminhou de Pallet até o cais e desembarcou em Vermilion. De Littleroot, venceu o rival da Rota 103, voltou a Birch, acompanhou Wally e chegou por terra ao cais de Petalburg, com embarque para Slateport. Os quatro percursos terminaram com zero insígnias e usaram FAST e fast-forward. As baterias de Hoenn tinham atributos preparados, e o emulador suprimiu encontros aleatórios. A tabela das casas iniciais identificou nove com o papel de pai, de 31. Os outros 22 casos precisam de um ponto de encontro com o pai para a Good Rod. As travas nos marcos propostos, os novos duelos, as demais aberturas e a implementação da vara permanecem em aberto. [Capturas, controles, saves de partida e tabela familiar](../Aqui/ia6-kanto/aberturas-e-portos/README.md)
+
+## 12/12/2026 · IA 5 · Recuperação do Eon Ticket em saves antigos
+
+Pedido do autor — “Continue”. O #189 preveniu novas perdas com a bolsa cheia. O PR #192 preserva a integração do #191 e recupera a perda antiga no balcão. Há também um BPS incremental para quem já tem a versão do #191. A candidata cumulativa sobre a v11 gera Normal 54ca28c8 e Hard ef22c538. O mGBA confirmou por edição 17 balcões, seis recusas, a entrega em Mossdeep, as duas ordens em Lilycove e a viagem de Vermilion até o triângulo de Birth Island com retorno. Os 24 saves incluem a falha na v11. O teste prepara a pendência externa e abrevia deslocamentos, inclusive a sala do Ruby e a cabine do capitão. O Old Sea Map aguarda definição do roteiro. Próximo passo da IA 1 é validar a composição antes de publicar as duas ROMs. [Provas e limites](../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md) · [Patches e hashes](../mods/hoenn/gen1-4-eon-ticket/recuperacao.json)
 
 ## 12/12/2026 · IA 5 · Eon Ticket, Mossdeep e saves de Rusturf
 

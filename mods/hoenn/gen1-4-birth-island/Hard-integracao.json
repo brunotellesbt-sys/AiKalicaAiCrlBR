@@ -1,0 +1,146 @@
+{
+  "rom_sha256": "9ff986b97d1f5c51f82acea5975b755fcba1192763e64525080f8aae0550a348",
+  "origem": "68e4007bccc5d06e83fde5de9678879ae54e6b2818727bc3c427857bc3def314",
+  "oldale": {
+    "pendente": {
+      "save_188": "b1df799c98b8c4826c3262abc261b0f50dbe95a9e41718113caaaa6816618d45",
+      "inicio": {
+        "pendente": 1,
+        "autorizado": false,
+        "quantidade": 0
+      },
+      "bolso_cheio": "1abb9bd6350d6c0dfd98f9d62640fe3669e97ddebc28186235dc47d93d8d0cba",
+      "save_final": "ba5ab5baa13550b7804806c6f906cb0b5146a8fba5710eb1a195bbd0d946aacd",
+      "final": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 1
+      }
+    },
+    "recebido": {
+      "save_188": "315f4da47f519b93c7288d947eba20a309298113eb806222da6b2975fa9ecc92",
+      "inicio": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 1
+      },
+      "save_final": "736bcdafd528bf6c583fb54cca1afa2598405473b5fa97df124716f645ba5416",
+      "final": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 1
+      }
+    },
+    "consumido_sem_item": {
+      "save_188": "527bd3e6f1876be5e5b894be4e3440d128a822adaceb5d7bf09f20c62d68b0c6",
+      "inicio": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 0
+      },
+      "save_final": "01e94e629bf801ee3b3a820271861db959bc07956f8d77a141973cc6306c06e0",
+      "final": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 0
+      }
+    }
+  },
+  "galactic": {
+    "19-recrutas": {
+      "origem": "1bedceee9412fab3a50088415bff998a74da8fb13c6544ca41e5ba8accd27218",
+      "etapas": [
+        {
+          "etapa": 4,
+          "itens": [
+            0,
+            0,
+            0
+          ],
+          "cyrus": true,
+          "save": "bac4fde1f343b24ee49c7f7fc7f48416392ca5c79168fc1c69178b2627c1677b",
+          "sem_duas_de_hoenn": 0,
+          "insignias": [
+            8,
+            8,
+            0
+          ],
+          "aurora": 0
+        },
+        {
+          "etapa": 5,
+          "itens": [
+            1,
+            0,
+            0
+          ],
+          "cyrus": true,
+          "save": "f86615fedac0877bf71c1978845ac46e62681cbf4072467a11b8eae4940d72be",
+          "sem_duas_de_hoenn": 0,
+          "insignias": [
+            8,
+            8,
+            0
+          ],
+          "aurora": 0
+        },
+        {
+          "etapa": 6,
+          "itens": [
+            1,
+            1,
+            0
+          ],
+          "cyrus": true,
+          "save": "8f91165f6d65390ab11063d02e4b7543af7b4172c307bcc46521cf2745a53cae",
+          "sem_duas_de_hoenn": 0,
+          "insignias": [
+            8,
+            8,
+            0
+          ],
+          "aurora": 0
+        },
+        {
+          "etapa": 7,
+          "itens": [
+            1,
+            1,
+            1
+          ],
+          "cyrus": false,
+          "save": "7c73e5613e9c567a41169c6ac5b0145613d5ba4fdf6f041e110b81e810bc148c",
+          "sem_duas_de_hoenn": 0,
+          "insignias": [
+            8,
+            8,
+            0
+          ],
+          "aurora": 1
+        }
+      ]
+    },
+    "galactic-concluida": {
+      "origem": "7ef5227b01c587fea122a32cd8edf1e78654201bdef9fda4b627d6b8be91b305",
+      "etapas": [
+        {
+          "etapa": 7,
+          "itens": [
+            1,
+            1,
+            1
+          ],
+          "cyrus": false,
+          "save": "0ec8260d189f93bef192c2074a9eefe4b8f454adce9359cc3149696f10f7f1fa",
+          "sem_duas_de_hoenn": 0,
+          "insignias": [
+            8,
+            8,
+            0
+          ],
+          "aurora": 1
+        }
+      ]
+    }
+  }
+}
