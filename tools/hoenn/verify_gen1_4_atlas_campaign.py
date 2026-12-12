@@ -11,6 +11,10 @@ V11 = PACKS / 'gen1-4-campaign-v11'
 BIRTH = PACKS / 'gen1-4-birth-island'
 DEOXYS = ROOT / 'Aqui/provas-gen1-4/ia4/deoxys'
 EON = PACKS / 'gen1-4-eon-ticket'
+NORMAN = PACKS / 'gen1-4-norman/completa'
+WORKSHOP = PACKS / 'gen1-4-lavender-workshop'
+LAVARIDGE = PACKS / 'gen1-4-lavaridge'
+INTERIORS = ROOT / 'Aqui/integracao-ia1-pos-166/torre-e-ginasio.json'
 TICKETS = ROOT / 'Aqui/ia5-camaras-e-treino/bilhetes'
 
 
@@ -129,6 +133,58 @@ def install_ticket_recovery(campaign, birth, edition, installer):
     return result
 
 
+def changed_bytes(parent, target):
+    """Scan only differing pages of the two 32 MiB images byte by byte."""
+    changes = {}
+    for start in range(0, len(parent), 4096):
+        page = target[start:start + 4096]
+        if page != parent[start:start + 4096]:
+            for i, value in enumerate(page, start):
+                if value != parent[i]:
+                    changes[i] = value
+    return changes
+
+
+def install_interiors(parent, edition, installer):
+    """Apply all three patches independently to the same Eon recovery cartridge."""
+    tower = json.loads((WORKSHOP / 'validation.json').read_bytes())[edition]['recovery']
+    gym = json.loads((LAVARIDGE / 'manifest.json').read_bytes())[edition]
+    actors = json.loads((NORMAN / 'validation.json').read_bytes())[edition]
+    digest = hashlib.sha256(parent).hexdigest()
+    changes = {}
+    for path, base, checksum, target, count in (
+            (WORKSHOP / tower['patch'], tower['parent'], tower['bps'], tower['target'], 84),
+            (LAVARIDGE / f'{edition}-apos-192.bps', gym['parent'], gym['bps_192'], gym['target'], 91),
+            (NORMAN / f'{edition}-apos-192.bps', actors['base_delta_sha256'],
+             actors['delta_sha256'], actors['rom_sha256'], 30)):
+        patch = path.read_bytes()
+        if base != digest or hashlib.sha256(patch).hexdigest() != checksum:
+            raise ValueError(f'Unexpected base or patch for {path}')
+        separate = installer['apply'](patch, parent)
+        if len(separate) != len(parent) or hashlib.sha256(separate).hexdigest() != target:
+            raise ValueError(f'Unexpected build for {path}')
+        delta = changed_bytes(parent, separate)
+        if len(delta) != count or changes.keys() & delta.keys():
+            raise ValueError(f'Overlapping or unexpected changes for {path.name}')
+        changes.update(delta)
+    rom = bytearray(parent)
+    for offset, value in changes.items():
+        rom[offset] = value
+    proof = json.loads(INTERIORS.read_bytes())[edition]
+    route = proof['lavender']['route']
+    run = proof['lavaridge']
+    expected = json.loads((NORMAN / 'lavaridge.json').read_bytes())[edition]
+    if (hashlib.sha256(rom).hexdigest() != expected or proof['rom_sha256'] != expected
+            or route['old'] != [35, 88, 21, 9] or route['free'] != [35, 88, 21, 10]
+            or route['continue_inside'] != [84, 2, 8, 9] or route['back'] != route['old']
+            or route['second'] != [35, 89, 18, 10] or route['first'] != [35, 88, 18, 9]
+            or route['outside'] != [37, 4, 18, 7] or route['continue_outside'] != route['outside']
+            or len(run['wells']) != 8 or run['after_continue'] != [True, True, True, 1]
+            or run['save_continue'] != [[[4, 2], [3, 3]], [[4, 1], [13, 10]], [[0, 12], [5, 16]]]):
+        raise ValueError(f'Incomplete Lavender and Lavaridge replay for {edition}')
+    return bytes(rom)
+
+
 def stage(games, profiles):
     installer = run_path(str(PACKS / 'porygon-prayer/install.py'))
     manifest = json.loads((DIRECTORY / 'validation.json').read_bytes())['editions']
@@ -159,7 +215,8 @@ def stage(games, profiles):
             raise ValueError(f'Incomplete native validation for {edition}')
         campaign = install_v11(result, edition, installer)
         birth = install_birth_island(campaign, edition, installer)
-        outputs[name] = install_ticket_recovery(campaign, birth, edition, installer)
+        recovered = install_ticket_recovery(campaign, birth, edition, installer)
+        outputs[name] = install_interiors(recovered, edition, installer)
     profiles = profiles.copy()
     for name, rom in outputs.items():
         (games / name).write_bytes(rom)

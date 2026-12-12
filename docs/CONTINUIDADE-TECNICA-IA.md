@@ -1,3 +1,7 @@
+## IA 1 · Composição dos PRs #195, #196 e #198
+
+Pedido do autor — “Continue”. Em `tools/hoenn/verify_gen1_4_atlas_campaign.py`, a base do #193 produz três variantes em memória. A montagem confere as somas de entrada, dos BPS e das saídas, recusa endereços em comum e exige o SHA-256 e os percursos da ROM conjunta. O teste independente executou `mods/hoenn/gen1-4-norman/integrar.py` com `--lavaridge` a partir do #188. As duas vias produziram os mesmos 32 MiB em cada edição. [Reprodução e hashes](../Aqui/IA1-INTEGRACAO-GEN1-4.md)
+
 ## IA 1 · Reposição após o #191
 
 Pedido do autor — “Continue”. A montagem de distribuição agora valida os dois caminhos do #192. O incremental parte do #191 e o cumulativo do #188. Os resultados devem coincidir byte a byte. O verificador exige os 14 saves de cada edição, os 17 balcões, os seis controles de recusa e as viagens por Lilycove e Vermilion. A IA 1 repetiu no mGBA a migração da perda antiga com gravação intermediária no #191. [BPS e reprodução](../mods/hoenn/gen1-4-eon-ticket/README.md) · [Prova do navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)

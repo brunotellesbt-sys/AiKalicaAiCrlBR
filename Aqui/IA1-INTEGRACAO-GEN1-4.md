@@ -1,5 +1,29 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 1 · Lavender, Lavaridge, Norman e Steven
+
+Se uma partida antiga ficou presa na escada da oficina, guarde uma cópia do arquivo `.sav`. Abra a edição correspondente, escolha **Continue** e desça duas casas. O corredor à esquerda leva à porta da torre. Um estado instantâneo do emulador pode restaurar os blocos antigos. Em Lavaridge, a plataforma de Flannery ficou vermelha e os poços ganharam uma borda dourada.
+
+Em Petalburg, Norman deixa de repetir a demonstração de Wally após Matt. Em Mossdeep, Steven aparece durante a conversa em casa e continua visível após o retorno. [Testes da campanha](provas-ia2-gen1-4/campanha-v11/README.md)
+
+A base comum é a do #193, com a reposição do Eon Ticket. A montagem do site aplica o [#195](../mods/hoenn/gen1-4-lavender-workshop/README.md), o [#196](../mods/hoenn/gen1-4-lavaridge/README.md) e o [#198](../mods/hoenn/gen1-4-norman/README.md) em três cópias independentes. Confere a entrada, o BPS e o resultado de cada uma antes de reunir os 84 bytes da oficina, os 91 do ginásio e os 30 de Norman e Steven. Uma sobreposição interrompe a publicação. Os BPS individuais exigem a base original. A ROM distribuída já contém os três.
+
+| Edição | SHA-256 da combinação |
+| --- | --- |
+| Normal | `ed2b720299aa31672372124d2398118e998be7d5adbfdcc2353b9f83f5e1dd43` |
+| Hard | `ea7caf1eeabcb7c5a92b3845ca82c0f2955e165f8268c347ca9c593e93ce477e` |
+
+[Provas em mGBA](integracao-ia1-pos-166/torre-e-ginasio.json) · [Roteiro executável](integracao-ia1-pos-166/torre_e_ginasio.py)
+
+Para reproduzir os percursos nas duas edições com a ponte do mGBA, execute na raiz do repositório e compare o resultado.
+
+```sh
+python3 -B Aqui/integracao-ia1-pos-166/torre_e_ginasio.py /tmp/site/games /tmp/bridge.so /tmp/torre-e-ginasio.json
+cmp /tmp/torre-e-ginasio.json Aqui/integracao-ia1-pos-166/torre-e-ginasio.json
+```
+
+A partida presa do #187 sai do patamar, entra na oficina, salva e reabre, sobe e desce a escada original e volta à rua. O segundo Continue conserva a posição em Lavender. Em Lavaridge, uma cópia da partida de 24 insígnias passa pelos quatro combates do terceiro rival e recebe ajustes de revanche, texto rápido, posição inicial e combate. O teste percorre oito poços por controles, vence Flannery e confirma a insígnia e uma TM depois de salvar e reiniciar na rua. São ensaios de navegação e persistência. A geometria continua na v11. Os três pilotos de Surf do #194 seguem em avaliação separada.
+
 ## IA 1 · Reposição do Eon Ticket após o #191
 
 A distribuição aplica o patch incremental do #192 sobre o resultado do #191 e compara a ROM inteira com a aplicação do cumulativo sobre o #188. A Normal tem SHA-256 iniciado por `54ca28c8…` e a Hard em `ef22c538…`. Os testes do navegador cobrem Jogar e Baixar. [Manifesto das duas montagens](../mods/hoenn/gen1-4-eon-ticket/recuperacao.json) · [Condições, partidas antigas e viagens](ia5-camaras-e-treino/bilhetes/recuperacao.md)

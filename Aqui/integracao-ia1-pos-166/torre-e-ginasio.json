@@ -1,0 +1,484 @@
+{
+  "Normal": {
+    "rom_sha256": "ed2b720299aa31672372124d2398118e998be7d5adbfdcc2353b9f83f5e1dd43",
+    "lavender": {
+      "save_sha256": "3fd16ed5274035b1b2f591d94443bdfaaf9bb0b14a6403ef0e2944c85750a633",
+      "route": {
+        "old": [
+          35,
+          88,
+          21,
+          9
+        ],
+        "free": [
+          35,
+          88,
+          21,
+          10
+        ],
+        "workshop": [
+          84,
+          2,
+          8,
+          10
+        ],
+        "continue_inside": [
+          84,
+          2,
+          8,
+          9
+        ],
+        "back": [
+          35,
+          88,
+          21,
+          9
+        ],
+        "second": [
+          35,
+          89,
+          18,
+          10
+        ],
+        "first": [
+          35,
+          88,
+          18,
+          9
+        ],
+        "door": [
+          35,
+          88,
+          11,
+          18
+        ],
+        "outside": [
+          37,
+          4,
+          18,
+          7
+        ],
+        "continue_outside": [
+          37,
+          4,
+          18,
+          7
+        ]
+      }
+    },
+    "lavaridge": {
+      "save_sha256": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+      "trainers": [
+        1304,
+        1305,
+        1306,
+        1307
+      ],
+      "wells": [
+        {
+          "controls": "ULLLLUUUUUUUUL",
+          "well": [
+            8,
+            9
+          ],
+          "map": [
+            4,
+            2
+          ],
+          "landing": [
+            8,
+            9
+          ]
+        },
+        {
+          "controls": "DDDDDDDLLDLLLLLL",
+          "well": [
+            0,
+            17
+          ],
+          "map": [
+            4,
+            1
+          ],
+          "landing": [
+            1,
+            17
+          ]
+        },
+        {
+          "controls": "ULUUUUUU",
+          "well": [
+            0,
+            10
+          ],
+          "map": [
+            4,
+            2
+          ],
+          "landing": [
+            0,
+            10
+          ]
+        },
+        {
+          "controls": "UUUU",
+          "well": [
+            0,
+            6
+          ],
+          "map": [
+            4,
+            1
+          ],
+          "landing": [
+            1,
+            6
+          ]
+        },
+        {
+          "controls": "UURU",
+          "well": [
+            2,
+            3
+          ],
+          "map": [
+            4,
+            2
+          ],
+          "landing": [
+            2,
+            3
+          ]
+        },
+        {
+          "controls": "RRRRU",
+          "well": [
+            7,
+            2
+          ],
+          "map": [
+            4,
+            1
+          ],
+          "landing": [
+            8,
+            2
+          ]
+        },
+        {
+          "controls": "RRDDDD",
+          "well": [
+            10,
+            6
+          ],
+          "map": [
+            4,
+            2
+          ],
+          "landing": [
+            10,
+            6
+          ]
+        },
+        {
+          "controls": "DDDDRRD",
+          "well": [
+            12,
+            12
+          ],
+          "map": [
+            4,
+            1
+          ],
+          "landing": [
+            13,
+            12
+          ]
+        }
+      ],
+      "save_continue": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            13,
+            10
+          ]
+        ],
+        [
+          [
+            0,
+            12
+          ],
+          [
+            5,
+            16
+          ]
+        ]
+      ],
+      "trainer_flag": 1548,
+      "badge": 2912,
+      "tm_flag": 168,
+      "tm": 631,
+      "after_continue": [
+        true,
+        true,
+        true,
+        1
+      ]
+    }
+  },
+  "Hard": {
+    "rom_sha256": "ea7caf1eeabcb7c5a92b3845ca82c0f2955e165f8268c347ca9c593e93ce477e",
+    "lavender": {
+      "save_sha256": "8a1246fe2e296f2e591a48b387c484783d0211aa0b2da4bab97fffd6ba256499",
+      "route": {
+        "old": [
+          35,
+          88,
+          21,
+          9
+        ],
+        "free": [
+          35,
+          88,
+          21,
+          10
+        ],
+        "workshop": [
+          84,
+          2,
+          8,
+          10
+        ],
+        "continue_inside": [
+          84,
+          2,
+          8,
+          9
+        ],
+        "back": [
+          35,
+          88,
+          21,
+          9
+        ],
+        "second": [
+          35,
+          89,
+          18,
+          10
+        ],
+        "first": [
+          35,
+          88,
+          18,
+          9
+        ],
+        "door": [
+          35,
+          88,
+          11,
+          18
+        ],
+        "outside": [
+          37,
+          4,
+          18,
+          7
+        ],
+        "continue_outside": [
+          37,
+          4,
+          18,
+          7
+        ]
+      }
+    },
+    "lavaridge": {
+      "save_sha256": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+      "trainers": [
+        1304,
+        1305,
+        1306,
+        1307
+      ],
+      "wells": [
+        {
+          "controls": "ULLLLUUUUUUUUL",
+          "well": [
+            8,
+            9
+          ],
+          "map": [
+            4,
+            2
+          ],
+          "landing": [
+            8,
+            9
+          ]
+        },
+        {
+          "controls": "DDDDDDDLLDLLLLLL",
+          "well": [
+            0,
+            17
+          ],
+          "map": [
+            4,
+            1
+          ],
+          "landing": [
+            1,
+            17
+          ]
+        },
+        {
+          "controls": "ULUUUUUU",
+          "well": [
+            0,
+            10
+          ],
+          "map": [
+            4,
+            2
+          ],
+          "landing": [
+            0,
+            10
+          ]
+        },
+        {
+          "controls": "UUUU",
+          "well": [
+            0,
+            6
+          ],
+          "map": [
+            4,
+            1
+          ],
+          "landing": [
+            1,
+            6
+          ]
+        },
+        {
+          "controls": "UURU",
+          "well": [
+            2,
+            3
+          ],
+          "map": [
+            4,
+            2
+          ],
+          "landing": [
+            2,
+            3
+          ]
+        },
+        {
+          "controls": "RRRRU",
+          "well": [
+            7,
+            2
+          ],
+          "map": [
+            4,
+            1
+          ],
+          "landing": [
+            8,
+            2
+          ]
+        },
+        {
+          "controls": "RRDDDD",
+          "well": [
+            10,
+            6
+          ],
+          "map": [
+            4,
+            2
+          ],
+          "landing": [
+            10,
+            6
+          ]
+        },
+        {
+          "controls": "DDDDRRD",
+          "well": [
+            12,
+            12
+          ],
+          "map": [
+            4,
+            1
+          ],
+          "landing": [
+            13,
+            12
+          ]
+        }
+      ],
+      "save_continue": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            13,
+            10
+          ]
+        ],
+        [
+          [
+            0,
+            12
+          ],
+          [
+            5,
+            16
+          ]
+        ]
+      ],
+      "trainer_flag": 1548,
+      "badge": 2912,
+      "tm_flag": 168,
+      "tm": 631,
+      "after_continue": [
+        true,
+        true,
+        true,
+        1
+      ]
+    }
+  }
+}
