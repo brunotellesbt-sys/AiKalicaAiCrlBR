@@ -13,7 +13,7 @@ from PIL import Image
 
 from atlas_surf_geometry import rasterize
 from atlas_surf_truth import reference_blue_pixels
-from prepare_surf_pilots import PILOTS, TARGETS
+from prepare_surf_pilots import PILOTS, TARGETS, check_prepared_area
 from test_lavender_save_migration import latest_save_block, rows
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -47,7 +47,7 @@ class SurfPilots(unittest.TestCase):
 
     def test_native_identity_layouts_and_eight_compiled_maps(self):
         self.assertEqual(sha256(ARCHIVE.read_bytes()).hexdigest(),
-                         'bfe977772325dd3d31c04c21fc5d32db922a3c1d87758b156223ae63544ea8dc')
+                         '6d0919e6b037982a46e3660463e872d8332d18f891258805764f01e57ba24c85')
         layout = self.archive.read('antes.json')
         self.assertEqual(layout, self.archive.read('depois.json'))
         self.assertEqual(json.loads(layout)['connected_maps_checked'], 663)
@@ -129,30 +129,45 @@ class SurfPilots(unittest.TestCase):
                     self.assertEqual(list(struct.unpack_from('<hhBB', block)), expected[case]['xy']+expected[case]['map'])
                     self.assertEqual(struct.unpack_from('<H', block, 0x2198+2*0xdc)[0], 12)
 
+    def test_rejects_old_geometry_only_or_stale_paging_layer(self):
+        from unittest.mock import Mock
+        marker = json.loads(self.archive.read('Normal/v12-marker.json'))
+        source = Mock()
+        with self.assertRaisesRegex(ValueError, 'predates'):
+            check_prepared_area(source, dict(marker, prepared_sha256={}))
+        source.read.assert_not_called()
+        source.read.return_value = b'/* superseded source */'
+        with self.assertRaisesRegex(ValueError, 'Changed AREA'):
+            check_prepared_area(source, marker)
+
     def test_public_campaign_saves_migrate_once_and_preserve_flags(self):
         campaigns = json.loads((ROOT/'mods/hoenn/gen1-4-campaign-v11/validation.json').read_bytes())
+        birth = json.loads((ROOT/'mods/hoenn/gen1-4-birth-island/manifest.json').read_bytes())
         for ed, report in self.reports.items():
             self.assertEqual(report['campaign_sha256'], campaigns[ed]['rom_sha256'])
-            self.assertEqual(report['v12']['campaign'].keys(), TARGETS.keys())
-            for case, target in TARGETS.items():
-                for version in (11, 12):
-                    run = report['v12']['campaign'][case][f'v{version}']
-                    path = f'{ed}/campanha/{case}-v{version}'
-                    raw = self.archive.read(path+'.sav')
-                    self.assertEqual(sha256(raw).hexdigest(), run['save_sha256'])
-                    self.assertEqual(sha256(self.archive.read(path+'.png')).hexdigest(), run['frame_sha256'])
-                    block = latest_save_block(raw)
-                    name, x, y = run['at']
-                    self.assertEqual((name, x, y), tuple(report[f'v{version}']['cases'][case]['steps'][0]))
-                    self.assertEqual(struct.unpack_from('<hhBB', block), (x, y, *divmod(self.ids[name], 256)))
-                    self.assertEqual(struct.unpack_from('<H', block, 0x2198+2*0xdc)[0], version)
-                    self.assertEqual(run['word'], WATER[name.removeprefix('JourneyAtlas')])
-                    if version == 11:
-                        old = raw
-                    else:
-                        self.assertEqual((name, x, y), target)
-                        self.assertEqual(run['input_sha256'], sha256(old).hexdigest())
-                        self.assertEqual(block[0x1e30:0x2198], latest_save_block(old)[0x1e30:0x2198])
+            self.assertEqual(report['campaign_sha256'], birth[ed]['parent'])
+            self.assertEqual(report['birth_sha256'], birth[ed]['target'])
+            for key, folder in [('campaign', 'campanha'), ('birth', 'birth')]:
+                self.assertEqual(report['v12'][key].keys(), TARGETS.keys())
+                for case, target in TARGETS.items():
+                    for version in (11, 12):
+                        run = report['v12'][key][case][f'v{version}']
+                        path = f'{ed}/{folder}/{case}-v{version}'
+                        raw = self.archive.read(path+'.sav')
+                        self.assertEqual(sha256(raw).hexdigest(), run['save_sha256'])
+                        self.assertEqual(sha256(self.archive.read(path+'.png')).hexdigest(), run['frame_sha256'])
+                        block = latest_save_block(raw)
+                        name, x, y = run['at']
+                        self.assertEqual((name, x, y), tuple(report[f'v{version}']['cases'][case]['steps'][0]))
+                        self.assertEqual(struct.unpack_from('<hhBB', block), (x, y, *divmod(self.ids[name], 256)))
+                        self.assertEqual(struct.unpack_from('<H', block, 0x2198+2*0xdc)[0], version)
+                        self.assertEqual(run['word'], WATER[name.removeprefix('JourneyAtlas')])
+                        if version == 11:
+                            old = raw
+                        else:
+                            self.assertEqual((name, x, y), target)
+                            self.assertEqual(run['input_sha256'], sha256(old).hexdigest())
+                            self.assertEqual(block[0x1e30:0x2198], latest_save_block(old)[0x1e30:0x2198])
 
     def test_compiled_area_moves_only_two_entries_to_the_surfed_channel(self):
         for ed, report in self.reports.items():
@@ -329,6 +344,15 @@ class SurfPilots(unittest.TestCase):
                     self.assertEqual(self.world(block['at']), (center[0]+dx*d, center[1]+dy*d))
                     self.assertNotIn((center[0]+dx*(d+1), center[1]+dy*(d+1)), path)
                 self.assertEqual(sha256((folder/(pixel+'.png')).read_bytes()).hexdigest(), probe['frame_sha256'])
+
+    def test_menu_images_match_native_evidence(self):
+        for local, source in [
+                ('antes/atlas.png', 'Normal/paralela/v11-atlas-1x.png'),
+                ('depois/atlas.png', 'Normal/paralela/v12-atlas-1x.png'),
+                ('antes/area.png', 'Normal/area/v11/456-page1.png'),
+                ('depois/area.png', 'Normal/area/v12/456-1x.png'),
+                ('depois/area-2x.png', 'Hard/area/v12/457-2x.png')]:
+            self.assertEqual((HERE/'pilotos'/local).read_bytes(), self.archive.read(source))
 
     def test_gallery_is_the_same_field_position_as_the_native_capture(self):
         for version, place in [(11, 'antes'), (12, 'depois')]:

@@ -231,10 +231,21 @@ def stage_area(layer, source, view, plan, removed):
     return dict(map=name, species=changed, before=[176, 99], after=list(pixel), water=len(water))
 
 
+def check_prepared_area(source, marker):
+    # A private geometry-only pilot used the same layer name before AREA was audited.
+    required = {'src/journey_world_dex.c', 'src/data/journey_world_dex_locations.h'}
+    if not required.issubset(marker['prepared_sha256']) or marker.get('area', {}).get('after') != [178, 99]:
+        raise ValueError('Pilot predates the Sea465 AREA correction. Start from a fresh v11 copy.')
+    hooks = Path(__file__).with_name('surf_pilots_area.inc').read_bytes()
+    if hooks not in source.read('src/journey_world_dex.c'):
+        raise ValueError('Changed AREA paging. Start from a fresh v11 copy.')
+
+
 def stage(directory):
     source = Source(directory)
     layer = Layer(directory, LAYER, [*BEFORE_FRONTIER, FRONTIER, ATLAS, COAST, PARENT])
     if existing := layer.existing():
+        check_prepared_area(source, existing)
         return existing
     parent = source.js('.journey-' + PARENT)
     if parent['geometry_version'] != 11 or parent['parent'] != COAST:

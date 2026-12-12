@@ -4,6 +4,7 @@ import ctypes
 import json
 from hashlib import sha256
 from pathlib import Path
+from runpy import run_path
 import struct
 import sys
 import tempfile
@@ -25,6 +26,7 @@ from validate_atlas_approved_routes import capture_atlas
 from validate_atlas_route_pruning_native import bind_chart_and_blocks
 from validate_sevii_route_boundaries_source import elf_rom_bytes
 from lavender_campanha import Fields
+from verify_gen1_4_atlas_campaign import PACKS, install_birth_island
 
 # Movements start at a recorded battery. A zero requests an actual blocked step.
 START = {'paralela': ('JourneyAtlasSea144', 12, 4),
@@ -219,11 +221,9 @@ def legacy(core, table, folder, edition, baseline, output):
     return result
 
 
-def campaign_transfer(core, table, view, folder, edition, campaign, output):
-    """Move batteries actually written by #188 to the private v12 build."""
-    record = json.loads((ROOT/'mods/hoenn/gen1-4-campaign-v11/validation.json').read_bytes())
-    assert digest(campaign) == record[edition]['rom_sha256']
-    path = output/'campanha'
+def campaign_transfer(core, table, view, folder, edition, campaign, path, expected):
+    """Use the actual menu and Continue on each authenticated public v11 build."""
+    assert digest(campaign) == expected
     path.mkdir(exist_ok=True)
     result = {}
     for case, start in START.items():
@@ -293,7 +293,16 @@ def replay(before, after, public, campaign, library, edition, output):
                 row['cases'][case] = journey(core, table, view, folder, edition, case, version, output)
             if version == 12:
                 print(edition, 'campaign v11 -> v12', flush=True)
-                row['campaign'] = campaign_transfer(core, table, view, folder, edition, campaign, output)
+                releases = json.loads((PACKS/'gen1-4-birth-island/manifest.json').read_bytes())[edition]
+                row['campaign'] = campaign_transfer(core, table, view, folder, edition, campaign,
+                                                    output/'campanha', releases['parent'])
+                print(edition, 'Birth Island v11 -> v12', flush=True)
+                installer = run_path(str(PACKS/'porygon-prayer/install.py'))
+                birth = folder/'birth.gba'
+                birth.write_bytes(install_birth_island(campaign.read_bytes(), edition, installer))
+                report['birth_sha256'] = digest(birth)
+                row['birth'] = campaign_transfer(core, table, view, folder, edition, birth,
+                                                output/'birth', releases['target'])
                 print(edition, 'v10 -> v12', flush=True)
                 row['legacy'] = legacy(core, table, folder, edition, baseline, output)
             report[f'v{version}'] = row
