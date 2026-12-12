@@ -1,0 +1,40 @@
+{
+  "Normal": {
+    "183-campanha": {
+      "entrada": "a3578a3e09018082a15d49b6086866e7461f3ca1e519bb000c97fa4b0462787a",
+      "saida": "51a86eb39d2185afeccf419f2b64a1524f623f7b73a45049055bd1c39269b648",
+      "bps": "f5375147e047d6349c1f3762e46f19740c15b7ed670645e96aaff4150cddd61c"
+    },
+    "182-com-travas": {
+      "entrada": "8af5decf627fdaa9f4d4167bcf8543ebf80e8a6a63c4afe613baaaa1b66e3864",
+      "saida": "648923787cb0e922e77783ad504486ee59dd7c27537a3c83c7b4c0e920de91c4"
+    },
+    "178": {
+      "entrada": "fa9e57a995dd54e8c6c83cdf3ac0ac611888a56a1dd174afb1c409e1f2cb8084",
+      "saida": "76336683cef5df19f21d3ffbd5e2326e299bfd62291d4ee71ab81b23a90a3dd1"
+    },
+    "179-sobre-178": {
+      "entrada": "147ab125af964e1ef1143976ec5be660047106d97bbb16c9c403c989a7e9853a",
+      "saida": "daac2833ff4087e1a8134420217d59b844765b120aa3beec44543591970f8a26"
+    }
+  },
+  "Hard": {
+    "183-campanha": {
+      "entrada": "3f0c045031ef59f0c91ad4640c6923c644347aeb87952820e104067e21d26e51",
+      "saida": "b40ad8a7ec421ac94e24c31e31c2561a189dde801b351764c711897053c27b94",
+      "bps": "326ed4a1a25bb64c1f64c2ab1648dc41cbf5f9a4b5481673cf70f1a10c9db745"
+    },
+    "182-com-travas": {
+      "entrada": "f5d84855e7cd2ee43f7dae5f08546802ca20a4617f64dac59e34eb6fb71d9c50",
+      "saida": "0ac166e5d09a2e69aa8b5f989e0db3764c4b279224c277c7b62d59d169bca29f"
+    },
+    "178": {
+      "entrada": "9d73bfed91c9f3b05d19080354fbea376d331c3d30b89ebbc4837a3cb08844a7",
+      "saida": "151f18535c5f7f767fa6d02d51917e7d9e254d8534db58656d3a1b735474b624"
+    },
+    "179-sobre-178": {
+      "entrada": "8422fcb3d626900a416d2da8ff96db76756feb2c5ec86b266b6ed3b415b3763d",
+      "saida": "847800af8929320ebb50cbb02e22c14425f85379cbea34f10a4e6b175adbd6e6"
+    }
+  }
+}
