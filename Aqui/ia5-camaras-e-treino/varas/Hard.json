@@ -1,0 +1,195 @@
+{
+  "edicao": "Hard",
+  "parent_sha256": "77ed033199ce7841c1dc958e8a642b5de2396ea27f0e786092a0006c0e6d1aec",
+  "rom_sha256": "89e587cc3713f17cbf260bd7643abf732d1bc7c59270a4d4f059a14604d5549a",
+  "bps_sha256": "904c83f8d7cdc286da0139500e8bf2f8d99f910ecce89076f0b09a4d1099d58f",
+  "semente": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+  "dewford": "05c25e18e208681583facb8edbe72b14a6f03f29dc82a360ed11565406153af7",
+  "antes": [
+    {
+      "primeiro": "Dewford",
+      "segundo": "Vermilion",
+      "quantidade": 2,
+      "recibos": [
+        "Dewford",
+        "Vermilion"
+      ]
+    },
+    {
+      "primeiro": "Route118",
+      "segundo": "Fuchsia",
+      "quantidade": 1,
+      "recibos": [
+        "Route118"
+      ]
+    },
+    {
+      "primeiro": "Mossdeep",
+      "segundo": "Route12",
+      "quantidade": 2,
+      "recibos": [
+        "Mossdeep",
+        "Route12"
+      ]
+    },
+    {
+      "primeiro": "Vermilion",
+      "segundo": "Dewford",
+      "quantidade": 2,
+      "recibos": [
+        "Dewford",
+        "Vermilion"
+      ]
+    },
+    {
+      "primeiro": "Fuchsia",
+      "segundo": "Route118",
+      "quantidade": 1,
+      "recibos": [
+        "Fuchsia"
+      ]
+    },
+    {
+      "primeiro": "Route12",
+      "segundo": "Mossdeep",
+      "quantidade": 2,
+      "recibos": [
+        "Mossdeep",
+        "Route12"
+      ]
+    }
+  ],
+  "depois": [
+    {
+      "primeiro": "Dewford",
+      "segundo": "Vermilion",
+      "save": "c9ae14110af5ee6635c7be84cf7eead2329ec8c310ab1c1bc9820438795dbbd4",
+      "quantidade": 1,
+      "recibos": [
+        "Dewford"
+      ]
+    },
+    {
+      "primeiro": "Route118",
+      "segundo": "Fuchsia",
+      "save": "8b831e7ae79fa50a895c38cfa86b413bf582b2a97d22c64c97db484d88dea073",
+      "quantidade": 1,
+      "recibos": [
+        "Route118"
+      ]
+    },
+    {
+      "primeiro": "Mossdeep",
+      "segundo": "Route12",
+      "save": "2df44a3aabdfb7c9a3170d7c893100921a2ded2858ce93536ab7367d09259aa3",
+      "quantidade": 1,
+      "recibos": [
+        "Mossdeep"
+      ]
+    },
+    {
+      "primeiro": "Vermilion",
+      "segundo": "Dewford",
+      "save": "a0b914508c9518d621019c7dba87f3ff0a022ce96fe92a22daec397a34a26ee4",
+      "quantidade": 1,
+      "recibos": [
+        "Vermilion"
+      ]
+    },
+    {
+      "primeiro": "Fuchsia",
+      "segundo": "Route118",
+      "save": "7f72f31c038a3241695e0da78c673366df4e5c63363d790430c1f7c4619fa248",
+      "quantidade": 1,
+      "recibos": [
+        "Fuchsia"
+      ]
+    },
+    {
+      "primeiro": "Route12",
+      "segundo": "Mossdeep",
+      "save": "73e433c8cf50c7ee64a37d2a1554b836dfd5d788769a4d164a5de7adae4cc5e4",
+      "quantidade": 1,
+      "recibos": [
+        "Route12"
+      ]
+    }
+  ],
+  "legado": [
+    "pc",
+    "bolsa",
+    "duplicada",
+    "recibo"
+  ],
+  "pesca": [
+    {
+      "vara": 709,
+      "origem": "Dewford",
+      "fase": 0,
+      "margem": [
+        14,
+        11
+      ],
+      "lancamentos": 34,
+      "chances_base_25_50_75": [
+        3,
+        7,
+        11
+      ],
+      "especie": 298,
+      "area": [
+        [
+          28,
+          107
+        ]
+      ],
+      "save": "360e3e2583b5f68df0fba948958677d942a4252d278554639562ab87a464fe6e"
+    },
+    {
+      "vara": 710,
+      "origem": "Route118",
+      "fase": 2,
+      "margem": [
+        28,
+        9
+      ],
+      "lancamentos": 1,
+      "chances_base_25_50_75": [
+        25,
+        50,
+        75
+      ],
+      "especie": 91,
+      "area": [
+        [
+          66,
+          86
+        ]
+      ],
+      "save": "c6e8a22b82951a215e32fec6d45a241eec7352641c09c946ffc0cc23fe6eb76a"
+    },
+    {
+      "vara": 711,
+      "origem": "Route12",
+      "fase": 2,
+      "margem": [
+        9,
+        84
+      ],
+      "lancamentos": 1,
+      "chances_base_25_50_75": [
+        25,
+        50,
+        75
+      ],
+      "especie": 321,
+      "area": [
+        [
+          94,
+          39
+        ]
+      ],
+      "save": "65285dcde99c6e839bd19dcecc7b5ae3ecfd784845bb31dcd8a22ca06c907e72"
+    }
+  ]
+}
