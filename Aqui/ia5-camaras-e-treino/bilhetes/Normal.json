@@ -1,0 +1,282 @@
+{
+  "rom161": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+  "v11": "23529bf3deba96c9da1dc1ab6fa661c519ef559836385fa8b7786f8a44d2afd3",
+  "candidata": "6a1ed42d57ff00a18ef3a4f900df271115d7d07cf1d32cc34ac306e0ca87351e",
+  "campanha": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+  "campeao": "3cef9306ec1641aaebe087122e3cfb5fc351e5b9c6b5bda0e302fd4af277a4c8",
+  "diretos_v11": {
+    "Eon": {
+      "additem": [],
+      "giveitem": [
+        "0x3918ae"
+      ],
+      "setvar": [],
+      "checkitem": [
+        "0x2d7f82",
+        "0x39188d"
+      ],
+      "setflag": [
+        "0x3918ba"
+      ],
+      "checkflag": [
+        "0x2d7f79",
+        "0x2fdcb5",
+        "0x39189d"
+      ]
+    },
+    "Aurora": {
+      "additem": [],
+      "giveitem": [],
+      "setvar": [],
+      "checkitem": [
+        "0x2d7fb4",
+        "0x3409dd"
+      ],
+      "setflag": [],
+      "checkflag": [
+        "0x2d7fab",
+        "0x3409d4"
+      ]
+    },
+    "OldSeaMap": {
+      "additem": [],
+      "giveitem": [],
+      "setvar": [],
+      "checkitem": [
+        "0x2d7fe6"
+      ],
+      "setflag": [],
+      "checkflag": [
+        "0x2d7fdd"
+      ]
+    }
+  },
+  "rusturf": [
+    {
+      "capturado": false,
+      "save_v10": "21150b0d527a018e40af9a06c5c129f235eb607fc2e58e79224abaa54abe08f2",
+      "save_v11": "8f7a19964bf55ca4d4bc7252981bf3cd1a642d2b4675f4c7758ffe0995f6376b",
+      "retorno": [
+        0,
+        14
+      ],
+      "posicao": [
+        8,
+        2
+      ]
+    },
+    {
+      "capturado": true,
+      "save_v10": "8596313dcadf8068ee446180e28a790c1f765dcf4950141dc407894f1a9bb58d",
+      "save_v11": "507c32be38abda26a15473d0282e74c4c2dbc653fb5e4b2aed9c0b4f7c1f90a3",
+      "retorno": [
+        0,
+        14
+      ],
+      "posicao": [
+        8,
+        2
+      ]
+    }
+  ],
+  "mossdeep": {
+    "galactic": 7,
+    "dialogos": [
+      "1F/2",
+      "2F/1",
+      "2F/3"
+    ],
+    "saida": [
+      64,
+      16
+    ],
+    "aurora": 0,
+    "autorizado": false,
+    "save": "81c9f3a472d6cd1c464d07d2c90e6f4024fca1b5c4df493e1ae4dd9f67426588"
+  },
+  "v11_controles": [
+    {
+      "bolsa_cheia": true,
+      "aviso": false,
+      "save_apos_falha": "45c2b1083b2fa97f186dcf778e441e757aca171aaf2e2ede7890ba50037da6d7",
+      "apos_continue": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 0
+      },
+      "nova_tentativa": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 0
+      }
+    },
+    {
+      "bolsa_cheia": false,
+      "apos_entrega": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 1
+      },
+      "save_apos_entrega": "0a47193fe9f3c1ad4e9af4fe14a5130f9f5cd25c489ad9db7a478543bcbe7551",
+      "apos_repetir": {
+        "pendente": 0,
+        "autorizado": true,
+        "quantidade": 1
+      }
+    }
+  ],
+  "eon": [
+    {
+      "mae": {
+        "cor": 0,
+        "bolsa_cheia": false,
+        "apos_repetir": {
+          "SS": 1,
+          "Eon": 0,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "save": "316b80818c02cee0cac3f8a00cf83857e9fe93399cc1f85c6fc0011b9d72a401"
+      },
+      "entrega": {
+        "bolsa_cheia": true,
+        "aviso": true,
+        "save_apos_falha": "a3bab22d9a3ac67ce28e0d4967bb23d81f4c548a875dd4d2edee03bef36f46f9",
+        "apos_continue": {
+          "pendente": 1,
+          "autorizado": false,
+          "quantidade": 0
+        },
+        "apos_entrega": {
+          "pendente": 0,
+          "autorizado": true,
+          "quantidade": 1
+        },
+        "save_apos_entrega": "55d4f622e1bbb04dbf0a3f99758ce35a36a9cf0d943cbf21541aead8b9c010a0",
+        "apos_repetir": {
+          "pendente": 0,
+          "autorizado": true,
+          "quantidade": 1
+        }
+      },
+      "encontros": {
+        "primeiro": "ilha",
+        "save_bloqueio": "f8d157645bac2957bd8dabe1771d7bec69a5239ffac173f7e33cbd7bbf4ed102",
+        "segundo": "câmara vazia",
+        "dex": 381,
+        "save_captura": "88e27d1e6bd0449aab6265dfc276659c0f01e00665361794f6d221d389cf83e1",
+        "outra_batalha": 380
+      }
+    },
+    {
+      "mae": {
+        "cor": 1,
+        "bolsa_cheia": true,
+        "apos_repetir": {
+          "SS": 1,
+          "Eon": 0,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "save": "56aecc32192db749ba1619b964b45ffd2d7a9784ea80fb3810563f91dae5d893"
+      },
+      "entrega": {
+        "bolsa_cheia": true,
+        "aviso": true,
+        "save_apos_falha": "d3b1ce1834d0297dbf2a83ac661afe4c6271c72257921fd343c8e3627eabb1fe",
+        "apos_continue": {
+          "pendente": 1,
+          "autorizado": false,
+          "quantidade": 0
+        },
+        "apos_entrega": {
+          "pendente": 0,
+          "autorizado": true,
+          "quantidade": 1
+        },
+        "save_apos_entrega": "d0e9e14147cddcaa4fe96cb1dc09ad23ce46ddcd194ca356c32f59c2f5ff0b8c",
+        "apos_repetir": {
+          "pendente": 0,
+          "autorizado": true,
+          "quantidade": 1
+        }
+      },
+      "encontros": {
+        "primeiro": "ilha",
+        "save_bloqueio": "f07a18bb682d7bf73fbfff04fbc7ee61da46763cb284c408fb95454ff327e1f9",
+        "segundo": "câmara vazia",
+        "dex": 380,
+        "save_captura": "4e3ead2763a3d1f7c28b82f5fd3a47a2c536288515f34b24f60ddd37c986bde7",
+        "outra_batalha": 381
+      }
+    },
+    {
+      "mae": {
+        "cor": 0,
+        "bolsa_cheia": false,
+        "apos_repetir": {
+          "SS": 1,
+          "Eon": 0,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "save": "694cf39fb77bb64dedf39e3cd7afa9c03b888bebf096afb164e67572c6270207"
+      },
+      "entrega": {
+        "bolsa_cheia": false,
+        "apos_entrega": {
+          "pendente": 0,
+          "autorizado": true,
+          "quantidade": 1
+        },
+        "save_apos_entrega": "31c01948de3ffbe02ccb390dd1e46e18759afb7896b23c93f516c6e441a725b1",
+        "apos_repetir": {
+          "pendente": 0,
+          "autorizado": true,
+          "quantidade": 1
+        }
+      },
+      "encontros": {
+        "primeiro": "câmara",
+        "segundo": "recusa na ilha",
+        "dex": 381,
+        "save_captura": "b168a67941ce8936d375978b1c62503aa34df2cc36b1d43f9c23f74364533458",
+        "outra_batalha": 380
+      }
+    },
+    {
+      "mae": {
+        "cor": 1,
+        "bolsa_cheia": false,
+        "apos_repetir": {
+          "SS": 1,
+          "Eon": 0,
+          "Aurora": 0,
+          "OldSeaMap": 0
+        },
+        "save": "592cd9a772aaedc62b393a8d38418f9ced7af87c385a963ca5a42adf7be4138b"
+      },
+      "entrega": {
+        "bolsa_cheia": false,
+        "apos_entrega": {
+          "pendente": 0,
+          "autorizado": true,
+          "quantidade": 1
+        },
+        "save_apos_entrega": "6e5bbbf011fc5cd68c8074a0006914e2cb61f2d9c14c8b110026820aea524f82",
+        "apos_repetir": {
+          "pendente": 0,
+          "autorizado": true,
+          "quantidade": 1
+        }
+      },
+      "encontros": {
+        "primeiro": "câmara",
+        "segundo": "recusa na ilha",
+        "dex": 380,
+        "save_captura": "28414a4a86a135f69e6dee7de05dd1ee86c8039b0bb4a774df62bd2ef38a9cb1",
+        "outra_batalha": 381
+      }
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 Complemento ao [plano do PR #163](PLANO-SEIS-IAS-GEN1-4.md) para Normal e Hard. Este esboço trata dos locais onde o jogador pode capturar, das condições de acesso e dos itens que afetam a exploração.
 
+**Após o #188.** A campanha v11 já reúne a migração e as correções de AREA. O S.S. Ticket chegou pela mãe. A distribuição preparada de Oldale revelou a perda do Eon Ticket com bolsa cheia. A candidata da IA 5 corrige o problema, testa ambas as cores da notícia e confere os saves de Rusturf antes e depois de capturar Deoxys. [Bilhetes e testes de captura](ia5-camaras-e-treino/bilhetes/README.md)
+
 **Atualização da IA 5 na campanha do #183.** A captura em um dos dois locais de Mewtwo, Mew ou Deoxys encerrou o encontro alternativo nas duas ordens. O embarque em Lilycove e o retorno das duas ilhas passaram com os requisitos preparados. A entrega normal dos itens e da autorização de cada evento ainda precisa de prova. [Resultados por espécie, viagens e pontos da AREA](ia5-camaras-e-treino/lavender/README.md)
 
 ## O que o inventário mostra
@@ -29,9 +31,9 @@ Na matriz histórica das câmaras individuais, há 35 entradas até o número 49
 
 | Item | Destino ou uso | O que falta |
 | --- | --- | --- |
-| AuroraTicket | Birth Island, para o encontro de Deoxys | A entrega no observatório de Mossdeep está no roteiro. Confirmar fornecedor alcançável e embarque nas duas ROMs públicas. |
-| Old Sea Map | Faraway Island, para o encontro de Mew | A entrega pela marinheira está no roteiro. Confirmar o ponto de entrega e a viagem disponível na fase certa. |
-| Eon Ticket | Southern Island | A entrega pelo cartógrafo em Lilycove está no roteiro. Conferir a entrega e o embarque separadamente do S.S. Ticket. |
+| AuroraTicket | Birth Island, para o encontro de Deoxys | Após a Galactic, os diálogos ensaiados em Mossdeep não concederam o item. Confirmar o fornecedor e a autorização. A viagem passou com ambos preparados. |
+| Old Sea Map | Faraway Island, para o encontro de Mew | A viagem passou com os requisitos preparados. Falta a entrega da marinheira no arco proposto de Giovanni. |
+| Eon Ticket | Southern Island | Oldale entregou o item com a distribuição preparada. A viagem e as duas cores passaram. O cartógrafo em Lilycove segue em revisão. |
 | Good Rod | Pesca inicial da margem | A entrega pelo pai é a mudança proposta. Conferir todas as aberturas e a recuperação no save antigo. |
 
 A Gracidea já tem fornecedor documentado na oficina e serve para a forma de Shaymin. Upgrade e Dubious Disc têm fornecedores documentados em Mossdeep e Pewter. Adamant Crystal, Lustrous Globe e Griseous Core têm origem na Galactic. Esses casos pedem conferência de acesso e fase nas duas edições, sem uma proposta de criar itens. A gruta de Lavender ainda não tem recompensa opcional escolhida. Definir primeiro a condição das salas de Darkrai e Cresselia e usar um item existente se a praia precisar de recompensa.

@@ -37,7 +37,7 @@ def branch(var, value, condition, offset):
 def build(edition, source):
     if sha256(source).hexdigest() != PARENT[edition]["rom_sha256"]:
         raise ValueError("A entrada precisa ser a edição correspondente da campanha v11 do #188")
-    if source[START:END] != ORIGINAL or source[FULL:FULL + 10] != bytes.fromhex("0f00dfcf380809046c02"):
+    if source[START:END] != ORIGINAL or source[FULL : FULL + 10] != bytes.fromhex("0f00dfcf380809046c02"):
         raise ValueError("Script ou diálogo de bolsa cheia divergente")
     # The three jumps to TryWonderCardScript and the single jump to DistributeEonTicket
     # originate in this block. The seventeen map objects still point to START.
@@ -48,7 +48,7 @@ def build(edition, source):
     # Branching on the variable directly and falling through saves eleven bytes.
     fallback = source[FALLBACK:OFFER]
     dest = END - len(fallback)
-    offer = source[OFFER:RECEIPT].replace(pointer(FALLBACK),pointer(dest))
+    offer = source[OFFER:RECEIPT].replace(pointer(FALLBACK), pointer(dest))
     script = (
         branch(0x403F, 0, 1, dest)  # No distribution pending. Try the regular Wonder Card.
         + offer  # Preserve the ownership/authorization guards, message and Std_ObtainItem.
@@ -56,29 +56,33 @@ def build(edition, source):
         + source[RECEIPT:END]  # Set the permit and consume the pending gift on success.
         + fallback
     )
-    if len(script) != END-START:
+    if len(script) != END - START:
         raise ValueError("Tamanho do script divergente")
     return source[:START] + script + source[END:]
 
 
 def package(edition, source, directory):
-    result=build(edition,source)
-    patch=bps(source,result)
-    if apply(patch,source)!=result:
+    result = build(edition, source)
+    patch = bps(source, result)
+    if apply(patch, source) != result:
         raise ValueError("O BPS não reproduziu a candidata")
-    (directory/f"{edition}.bps").write_bytes(patch)
-    return dict(parent_sha256=sha256(source).hexdigest(),patch_sha256=sha256(patch).hexdigest(),rom_sha256=sha256(result).hexdigest())
+    (directory / f"{edition}.bps").write_bytes(patch)
+    return dict(
+        parent_sha256=sha256(source).hexdigest(),
+        patch_sha256=sha256(patch).hexdigest(),
+        rom_sha256=sha256(result).hexdigest(),
+    )
 
 
 if __name__ == "__main__":
-    p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("edition",choices=["Normal","Hard"])
-    p.add_argument("source",type=Path)
-    p.add_argument("output",type=Path)
-    args=p.parse_args()
-    result=build(args.edition,args.source.read_bytes())
-    expected=json.loads((HERE/"validation.json").read_text())[args.edition]["rom_sha256"]
-    if sha256(result).hexdigest()!=expected:
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("edition", choices=["Normal", "Hard"])
+    p.add_argument("source", type=Path)
+    p.add_argument("output", type=Path)
+    args = p.parse_args()
+    result = build(args.edition, args.source.read_bytes())
+    expected = json.loads((HERE / "validation.json").read_text())[args.edition]["rom_sha256"]
+    if sha256(result).hexdigest() != expected:
         raise ValueError("A saída diverge da candidata validada")
     with args.output.open("xb") as out:
         out.write(result)
