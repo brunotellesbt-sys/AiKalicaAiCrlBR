@@ -163,7 +163,7 @@ class Campaign(Game):
         self.chat()
         assert all(m["ps"] == m["maximo"] for m in roster(self.c))
 
-    def fight(self, name):
+    def fight(self, name, *, move_selector=choose):
         initial = self.state()
         report = {"duelo": name, "estado_inicial": initial, "equipe": roster(self.c), "ataques": []}
         self.steps.append(report)
@@ -183,7 +183,7 @@ class Campaign(Game):
                     )
                     self.capture(name + "-luta")
                 if handler == MOVES_MENU:
-                    slot = choose(self.c)
+                    slot = move_selector(self.c)
                     cursor = self.c.read8(0x02000364)
                     if slot % 2 != cursor % 2:
                         self.press(RIGHT if slot % 2 else LEFT, wait=9)

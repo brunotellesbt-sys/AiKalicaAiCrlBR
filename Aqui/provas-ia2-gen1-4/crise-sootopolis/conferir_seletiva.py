@@ -11,10 +11,13 @@ STAGES = [
 ]
 
 
-def battle(e, start):
+def battle(e, start, expected=1):
     name = e["duelo"]
     end = e["estado_final"]
-    check(e["estado_inicial"] == start and e["ataques"] and e["adversarios"] and e["resultado"] == 1, name)
+    check(
+        e["estado_inicial"] == start and e["ataques"] and e["adversarios"] and e["resultado"] == expected,
+        name,
+    )
     check([m["nivel"] for m in e["equipe"]] == [m[2] for m in start["equipe"]], name)
     check([m[:2] for m in end["equipe"]] == [m[:2] for m in start["equipe"]], name)
     check(end == dict(start, equipe=end["equipe"]), name)
