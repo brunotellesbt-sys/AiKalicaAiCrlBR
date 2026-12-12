@@ -31,7 +31,7 @@ STAGES = [
 ]
 
 
-def chain(read, edition, order, source, seed, expected, battles=()):
+def chain(read, edition, order, source, seed, expected, battles=(), verify_fight=combat):
     path = f"{order}/"
     data = json.loads(read(path + "resultado.json"))
     with ZipFile(source / (edition + ".zip")) as z:
@@ -67,7 +67,7 @@ def chain(read, edition, order, source, seed, expected, battles=()):
             check(name.endswith(".png") and name[:-4] not in screens, name)
             screens[name[:-4]] = e
         if "duelo" in e:
-            fought.append(combat(e, state))
+            fought.append(verify_fight(e, state))
             state = e["estado_final"]
         if "save" not in e:
             continue
