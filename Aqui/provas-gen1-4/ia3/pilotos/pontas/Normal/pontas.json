@@ -1,8 +1,8 @@
 {
   "edition": "Normal",
-  "rom_sha256": "61f048da7288417c61fb1a392393aabf3e3910cbe1765fe05faae09ebc454d7e",
-  "elf_sha256": "383047e57a3769f6fc2aa02c2153eea038c2a97a77bee2fe4d0951ce3356521f",
-  "marker_sha256": "16be7e1bf715017f98b336ef35c83ad2db6488c0cda9d782bd357809b937da86",
+  "rom_sha256": "79eecd8bcbc0216a82a636cb6c43613bd3a857c9264bc0a2c7b681e458e020f1",
+  "elf_sha256": "858bbb45784fd3919e473b5dac5c804273a86ff22b1824ef0ccb97524f87d522",
+  "marker_sha256": "94b0cae286f5a5ddba5384c242659c60f5f9556bf6bf9b3767f046bdb5fcb637",
   "tips": {
     "23,97": {
       "seed_sha256": "8bd10ef7b0caffb71a1a551910747d4505c3293464e5ed0b8963c23e30aa5ae6",
@@ -197,7 +197,7 @@
           "distance": 2
         }
       },
-      "frame_sha256": "1e7c9e27d106a9ccc5d6c24fac8cc823b2a5cc2f190d19720985539643ee59ca"
+      "frame_sha256": "8e6666ce8ae9fe71b38280efc4d0a647611551b5ac7825047a84038aafbf645a"
     },
     "57,101": {
       "seed_sha256": "f03ff54ca49802e65fe43cd4117a86bf2d4a6f529df63f3bffb80e5afe2a20a0",
@@ -402,7 +402,7 @@
           "distance": 3
         }
       },
-      "frame_sha256": "525a455dc99430fc9e5cca5c526978411c398d839d218d15727135a7d17e1814"
+      "frame_sha256": "0658854134bc283b821808809f0a3f8b47d4688b8a8d432e8275b7916607d1ad"
     },
     "91,98": {
       "seed_sha256": "17ef50af1a0ae317693aaf2c77f3c5a81de0d131e26d36dff4b511b5a3581cbd",
@@ -597,7 +597,7 @@
           "distance": 2
         }
       },
-      "frame_sha256": "66ea83f9ea3b6034a9b390abca8d8e6b3fca75f2ff3b9c567e96b953cd352de7"
+      "frame_sha256": "78649fbe67bcb91b7f0e672dbb9a654e95b2a216febaca77591299542f9c5a03"
     },
     "96,99": {
       "seed_sha256": "55a98a49727e302017c7d251ae7a72f28a1ea1ecc386da765c3fce6b3b489d85",
@@ -802,7 +802,7 @@
           "distance": 2
         }
       },
-      "frame_sha256": "18d56828fa7fc10e06bd27e798fc7c591e7678afaee39a41ee4b37e93c8ec6fb"
+      "frame_sha256": "89e09b65bfe7f0e71c2d78faffc3e04fcaaf8ce53cb62d39cc69d84c4f3aa7db"
     },
     "114,85": {
       "seed_sha256": "c90bd2de7e60e1b64c1499cde7f0392a0042fe4cfea674edae83d15071f1fc45",
@@ -997,7 +997,7 @@
           "distance": 2
         }
       },
-      "frame_sha256": "5656a9075e43ca68069be8808da145d15318ba83a5c1639c879ebdd2ae54880e"
+      "frame_sha256": "ab0dc784d136f71889ff22921994a91011985bb3710330b5a7707dbbb0be7f32"
     },
     "141,39": {
       "seed_sha256": "330c43753036822d4429b41fbc82762b2db3f87ab1288d60335964abb4733d7d",
@@ -1202,7 +1202,7 @@
           "distance": 2
         }
       },
-      "frame_sha256": "60a29f78fb4252ab6aa09527ab5cb8ead8eab1eaa46fb9a01ad5b39834475625"
+      "frame_sha256": "610ba85b695d17de96ed8d6ada094dd0fb7e06fd3e8965231d7d886c64eb53d8"
     },
     "157,69": {
       "seed_sha256": "9a54b911f7825edea5be5511b84a0de501049df9e99a21905f6eaf469b35d368",
@@ -1407,7 +1407,7 @@
           "distance": 3
         }
       },
-      "frame_sha256": "eeda46c5027591b622d1ec2b6c35c4820b3e34882a2fc2834cee4f52c487dfcc"
+      "frame_sha256": "1bec3b6b8d9d25e2744b615ea2be76d965a13417a18fb32d0ac12d9dce942c7c"
     },
     "168,106": {
       "seed_sha256": "5b2590e306c74393b3c65f0d50a6717a7e9bc41793f92c719b81b983281774c6",
@@ -1602,7 +1602,7 @@
           "distance": 2
         }
       },
-      "frame_sha256": "8125360796735558487811fbf395347454823cc47db64050a56f6b0678cdf2e8"
+      "frame_sha256": "bfc0c1593f5946e732691e297fe4d16ba04e6bcfbe8403f4d3c8b4a6a59bc80e"
     },
     "169,43": {
       "seed_sha256": "ec0b749b013604430cbc1ec28e161187b7c2b411971b2d0fb2e259ed62ba1fa9",
@@ -1807,77 +1807,77 @@
           "distance": 2
         }
       },
-      "frame_sha256": "60a29f78fb4252ab6aa09527ab5cb8ead8eab1eaa46fb9a01ad5b39834475625"
+      "frame_sha256": "610ba85b695d17de96ed8d6ada094dd0fb7e06fd3e8965231d7d886c64eb53d8"
     }
   },
   "blocks": {
     "JourneyAtlasSea014": {
-      "offset": 21511776,
+      "offset": 21512224,
       "size": 384,
       "sha256": "7603a2bbfb476c1b118f2c752087dd5192c6db878a2e5b21c3bc165c488b3165"
     },
     "JourneyAtlasSea025": {
-      "offset": 21517968,
+      "offset": 21518416,
       "size": 384,
       "sha256": "7603a2bbfb476c1b118f2c752087dd5192c6db878a2e5b21c3bc165c488b3165"
     },
     "JourneyAtlasSea224": {
-      "offset": 21682384,
+      "offset": 21682832,
       "size": 112,
       "sha256": "1853765fe06f1fc15c4d2bf3a0185232780482e4d962984c44ca06cea8c9fa39"
     },
     "JourneyAtlasSea229": {
-      "offset": 21685212,
+      "offset": 21685660,
       "size": 680,
       "sha256": "917622bc1c504fc9614c31d2d81070e8e2995724ce0174c1ba59cfbedd5eea18"
     },
     "JourneyAtlasSea323": {
-      "offset": 21759816,
+      "offset": 21760264,
       "size": 512,
       "sha256": "85985a2d4f9f3878acc5c7321777a3feccc40edef3204a402168b0d4a1dc3b6b"
     },
     "JourneyAtlasSea430": {
-      "offset": 21849624,
+      "offset": 21850072,
       "size": 512,
       "sha256": "1ce1bafefd25a14cce58b4963f329682e0732bac2733bcc9fefbc52d33158ae4"
     },
     "JourneyAtlasSea448": {
-      "offset": 21859180,
+      "offset": 21859628,
       "size": 512,
       "sha256": "1ce1bafefd25a14cce58b4963f329682e0732bac2733bcc9fefbc52d33158ae4"
     },
     "JourneyAtlasSea455": {
-      "offset": 21862640,
+      "offset": 21863088,
       "size": 512,
       "sha256": "415cf313ed11842285aec2d5c88d14e4a47277e3aac388d45fe88497faec897a"
     },
     "JourneyAtlasSea479": {
-      "offset": 21880168,
+      "offset": 21880616,
       "size": 384,
       "sha256": "957a1b2a831c3f3b6809dc449f381a1e6cf626475ff8aab10b85d09c22903c94"
     },
     "JourneyAtlasSea491": {
-      "offset": 21886576,
+      "offset": 21887024,
       "size": 1536,
       "sha256": "45c82091feb30b3af979cfadd40c8b4d12e77684c04f80c1a77141300afb498e"
     },
     "sWorldTiles": {
-      "offset": 10400128,
+      "offset": 10400576,
       "size": 9344,
       "sha256": "c434657bd4e496f3a91db34f36ab5aa7d883a9f4b097d79ad6474dacd7ac71c6"
     },
     "sWorldTilemap": {
-      "offset": 10398080,
+      "offset": 10398528,
       "size": 2048,
       "sha256": "f65edde3ee2d297e0ea2eb2054e7e8c130f8f703796df005719298dc47070a99"
     },
     "sWorldPalette": {
-      "offset": 9537632,
+      "offset": 9538080,
       "size": 32,
       "sha256": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a"
     },
     "sWorldDetailPixels": {
-      "offset": 10333264,
+      "offset": 10333712,
       "size": 50176,
       "sha256": "a95ec8151c1c2d04f630049b57bd652f436218c42b5ba6028638e661c2fbe897"
     }

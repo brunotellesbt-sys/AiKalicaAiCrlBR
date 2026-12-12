@@ -77,7 +77,7 @@ Os testes do repositório conferem as provas arquivadas. O relógio, as animaç�
 
 | Candidata privada v12 | SHA-256 |
 | --- | --- |
-| Normal | `61f048da7288417c61fb1a392393aabf3e3910cbe1765fe05faae09ebc454d7e` |
-| Hard | `aee76fed8cdddce8eed42fc4e708af730267fc398308801162e865c9533007a1` |
+| Normal | `79eecd8bcbc0216a82a636cb6c43613bd3a857c9264bc0a2c7b681e458e020f1` |
+| Hard | `68ad2887a7b4e3aaba9806b47dd563fd0d64b3c6ac50434ab82461ffdecd2510` |
 
 A IA 1 deve conciliar a nova tabela de migração, a versão de geometria e os mapas com a campanha e repetir as provas nos binários integrados. A curva de Surf para leste ao norte do porto de Lavender e o desembarque da Moon-Dream Cave continuam pendentes. Combinar a entrada com a IA 4 e conferir os encontros e a AREA com a IA 5. As salas internas do #184 usam as portas anteriores.

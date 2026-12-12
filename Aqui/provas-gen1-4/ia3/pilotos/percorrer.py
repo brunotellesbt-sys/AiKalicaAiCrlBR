@@ -15,7 +15,7 @@ from PIL import Image
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 sys.path[:0] = [str(HERE.parent/'lavender-v10'), str(ROOT/'Aqui/integracao-ia1-pos-166')]
-from gravar import GRID, Run, prepare
+from gravar import AVATAR, FIELD, GRID, Run, prepare
 from validar_migracao import digest, profile, symbols
 from test_native import BUTTONS
 from atlas_surf_source import CARDINAL, Source
@@ -219,6 +219,42 @@ def legacy(core, table, folder, edition, baseline, output):
     return result
 
 
+def campaign_transfer(core, table, view, folder, edition, campaign, output):
+    """Move batteries actually written by #188 to the private v12 build."""
+    record = json.loads((ROOT/'mods/hoenn/gen1-4-campaign-v11/validation.json').read_bytes())
+    assert digest(campaign) == record[edition]['rom_sha256']
+    path = output/'campanha'
+    path.mkdir(exist_ok=True)
+    result = {}
+    for case, start in START.items():
+        seed = folder/'seed.sav'
+        seed.write_bytes(prepare(edition, 'surf', *start))
+        result[case] = {}
+        for version, rom, callback, avatar, point in (
+                (11, campaign, FIELD, AVATAR, start),
+                (12, folder/'pokeemerald.gba', table['CB2_Overworld'][0] | 1,
+                 table['gPlayerAvatar'][0], TARGETS[case])):
+            name, x, y = point
+            saved = path/f'{case}-v{version}.sav'
+            shot = path/f'{case}-v{version}.png'
+            game = Run(core, rom, seed, folder, callback)
+            try:
+                for attempt in (1, 2):
+                    assert game.location() == divmod(view.identities[name], 256) and game.position() == (x, y)
+                    assert game.var(0x40dc) == version and game.unlocked() and core.read8(avatar) & 8
+                    word = grid_word(core, x, y)
+                    assert word >> 10 == 4
+                    if attempt == 1:
+                        game.save_continue(saved)
+                image(core).save(shot)
+                result[case][f'v{version}'] = dict(input_sha256=digest(seed), save_sha256=digest(saved),
+                    frame_sha256=digest(shot), at=point, word=word)
+                seed = saved
+            finally:
+                core.stop()
+    return result
+
+
 def replay(before, after, public, campaign, library, edition, output):
     output.mkdir(parents=True, exist_ok=True)
     core = ctypes.CDLL(str(library.resolve()))
@@ -256,6 +292,8 @@ def replay(before, after, public, campaign, library, edition, output):
                 print(edition, version, case, flush=True)
                 row['cases'][case] = journey(core, table, view, folder, edition, case, version, output)
             if version == 12:
+                print(edition, 'campaign v11 -> v12', flush=True)
+                row['campaign'] = campaign_transfer(core, table, view, folder, edition, campaign, output)
                 print(edition, 'v10 -> v12', flush=True)
                 row['legacy'] = legacy(core, table, folder, edition, baseline, output)
             report[f'v{version}'] = row

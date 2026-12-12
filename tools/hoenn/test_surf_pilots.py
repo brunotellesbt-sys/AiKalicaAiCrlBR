@@ -20,8 +20,8 @@ ROOT = Path(__file__).resolve().parents[2]
 HERE = ROOT/'Aqui/provas-gen1-4/ia3'
 ARCHIVE = HERE/'pilotos/provas.zip'
 ROM = {
-    'Normal': '61f048da7288417c61fb1a392393aabf3e3910cbe1765fe05faae09ebc454d7e',
-    'Hard': 'aee76fed8cdddce8eed42fc4e708af730267fc398308801162e865c9533007a1',
+    'Normal': '79eecd8bcbc0216a82a636cb6c43613bd3a857c9264bc0a2c7b681e458e020f1',
+    'Hard': '68ad2887a7b4e3aaba9806b47dd563fd0d64b3c6ac50434ab82461ffdecd2510',
 }
 WATER = {'Sea124': 0x1170, 'Sea144': 0x1170, 'Sea237': 0x112b, 'Sea243': 0x1170,
          'Sea244': 0x1170, 'Sea419': 0x112b, 'Sea465': 0x112b, 'Sea469': 0x112b, 'Scene071': 0x112b}
@@ -47,7 +47,7 @@ class SurfPilots(unittest.TestCase):
 
     def test_native_identity_layouts_and_eight_compiled_maps(self):
         self.assertEqual(sha256(ARCHIVE.read_bytes()).hexdigest(),
-                         'ae4afae001303496a8a1be813a8670c999bf18dbc9d520dc9d122f59dbfd2862')
+                         'bfe977772325dd3d31c04c21fc5d32db922a3c1d87758b156223ae63544ea8dc')
         layout = self.archive.read('antes.json')
         self.assertEqual(layout, self.archive.read('depois.json'))
         self.assertEqual(json.loads(layout)['connected_maps_checked'], 663)
@@ -128,6 +128,94 @@ class SurfPilots(unittest.TestCase):
                     self.assertEqual(block[0x1e30:0x2198], latest_save_block(before)[0x1e30:0x2198])
                     self.assertEqual(list(struct.unpack_from('<hhBB', block)), expected[case]['xy']+expected[case]['map'])
                     self.assertEqual(struct.unpack_from('<H', block, 0x2198+2*0xdc)[0], 12)
+
+    def test_public_campaign_saves_migrate_once_and_preserve_flags(self):
+        campaigns = json.loads((ROOT/'mods/hoenn/gen1-4-campaign-v11/validation.json').read_bytes())
+        for ed, report in self.reports.items():
+            self.assertEqual(report['campaign_sha256'], campaigns[ed]['rom_sha256'])
+            self.assertEqual(report['v12']['campaign'].keys(), TARGETS.keys())
+            for case, target in TARGETS.items():
+                for version in (11, 12):
+                    run = report['v12']['campaign'][case][f'v{version}']
+                    path = f'{ed}/campanha/{case}-v{version}'
+                    raw = self.archive.read(path+'.sav')
+                    self.assertEqual(sha256(raw).hexdigest(), run['save_sha256'])
+                    self.assertEqual(sha256(self.archive.read(path+'.png')).hexdigest(), run['frame_sha256'])
+                    block = latest_save_block(raw)
+                    name, x, y = run['at']
+                    self.assertEqual((name, x, y), tuple(report[f'v{version}']['cases'][case]['steps'][0]))
+                    self.assertEqual(struct.unpack_from('<hhBB', block), (x, y, *divmod(self.ids[name], 256)))
+                    self.assertEqual(struct.unpack_from('<H', block, 0x2198+2*0xdc)[0], version)
+                    self.assertEqual(run['word'], WATER[name.removeprefix('JourneyAtlas')])
+                    if version == 11:
+                        old = raw
+                    else:
+                        self.assertEqual((name, x, y), target)
+                        self.assertEqual(run['input_sha256'], sha256(old).hexdigest())
+                        self.assertEqual(block[0x1e30:0x2198], latest_save_block(old)[0x1e30:0x2198])
+
+    def test_compiled_area_moves_only_two_entries_to_the_surfed_channel(self):
+        for ed, report in self.reports.items():
+            data = [self.archive.read(f'{ed}/area/v{v}/locations.bin') for v in (11, 12)]
+            self.assertEqual([len(raw) for raw in data], [20312, 20312])
+            self.assertEqual([i for i, (a, b) in enumerate(zip(*data)) if a != b],
+                             [1847*8+4, 2156*8+4])
+            for raw, x in zip(data, (176, 178)):
+                records = [r for r in struct.iter_unpack('<HHBBBB', raw) if r[1] == 24417 and r[5] in (0, 4)]
+                self.assertEqual(records, [(s, 24417, x, 99, 0, 4) for s in (456, 457)])
+            path = report['v12']['cases']['recife']['steps']
+            crossed = {tuple(k//8 for k in self.world(p)) for p in path if p[0] == 'JourneyAtlasSea465'}
+            self.assertEqual(crossed, {(178, 99)})
+
+    def test_native_area_pages_focus_wrap_marker_pixels_and_one_page_control(self):
+        for ed, report in self.reports.items():
+            for v in (11, 12):
+                prefix = f'{ed}/area/v{v}/'
+                run = json.loads(self.archive.read(prefix+'area.json'))
+                self.assertEqual((run['edition'], run['version']), (ed, v))
+                for key in ('rom_sha256', 'elf_sha256'):
+                    self.assertEqual(run[key], report[f'v{v}'][key])
+                seed = ROOT/f'Aqui/provas-ia2-gen1-4/24-insignias/{ed.lower()}-24-insignias.sav'
+                self.assertEqual(run['seed_sha256'], sha256(seed.read_bytes()).hexdigest())
+                raw = self.archive.read(prefix+'locations.bin')
+                self.assertEqual(run['table_sha256'], sha256(raw).hexdigest())
+                self.assertEqual(set(run['cases']), {'456', '457', '320'})
+                for species, case in run['cases'].items():
+                    entries = [[x, y] for s, _, x, y, _, cap in struct.iter_unpack('<HHBBBB', raw)
+                               if s == int(species) and cap in (0, 4)]
+                    self.assertEqual(len(entries), 32 if species == '320' else 130)
+                    visible = entries if v == 12 else entries[:32]
+                    self.assertEqual(case['pages'], [visible[i:i+32] for i in range(0, len(visible), 32)])
+                    images = {}
+                    for name, frame in case['frames'].items():
+                        png = self.archive.read(prefix+name)
+                        self.assertEqual(frame['sha256'], sha256(png).hexdigest())
+                        images[name] = Image.open(BytesIO(png)).convert('RGB')
+                        self.assertEqual(images[name].size, (240, 160))
+                        if v == 12:
+                            # The original two-tile window clipped line two at the last scanline.
+                            self.assertTrue(images[name].crop((8, 140, 232, 147)).getbbox())
+                            self.assertTrue(images[name].crop((8, 150, 232, 157)).getbbox())
+                            self.assertIsNone(images[name].crop((8, 158, 232, 160)).getbbox())
+                    if len(visible) == 32:
+                        self.assertEqual(case['navigation'], [[0, 0, 0]]*2+[[0, i % 32, 1] for i in range(33)])
+                        self.assertEqual(set(images), {species+'-page1.png', species+'-zoom.png'})
+                        if species != '320':
+                            self.assertNotIn([176, 99], visible)
+                        continue
+                    self.assertEqual(case['navigation'], [[i, 0, 0] for i in (0, 1, 2, 3, 4, 0, 4, 3)] +
+                                     [[3, 0, 1], [2, 31, 1], [3, 0, 1], [3, 1, 1], [3, 2, 1]])
+                    self.assertEqual(case['pages'][3][2], [178, 99])
+                    self.assertNotIn([176, 99], visible)
+                    captions = {images[f'{species}-page{p}.png'].crop((8, 148, 232, 160)).tobytes()
+                                for p in range(1, 6)}
+                    self.assertEqual(len(captions), 5)
+                    for zoom, origin in ((1, [0, 0]), (2, [112, 56])):
+                        name = f'{species}-{zoom}x.png'
+                        center = (8+zoom*(178-origin[0]), 24+zoom*(99-origin[1]))
+                        self.assertEqual(case['frames'][name]['origin'], origin)
+                        self.assertEqual(case['frames'][name]['center'], list(center))
+                        self.assertEqual(images[name].getpixel(center), (255, 214, 33))
 
     def frame(self, ed, v, case, label):
         path = f'v{v}-{label}.png'
