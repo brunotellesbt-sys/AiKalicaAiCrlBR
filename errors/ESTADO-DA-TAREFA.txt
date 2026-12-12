@@ -28,6 +28,12 @@ O #174 gravava ambos em 0x4083. No mGBA, a primeira vitória substituiu a etapa 
 10/12/2026 · IA 1 · Atlas e portos nas duas Gen 1–4
 Pedido do autor — “Você agora é a IA 1 DE ACORDO COM O NOVO ARRANJO DO GITHUB. COMECE”. O Atlas do #161 excedia em 128 bytes duas tabelas e o mapa carregava uma paleta corrompida nas duas ROMs públicas. Reparo conferido no mGBA, em 1×, 2× e retorno, no mapa e na Pokédex de cada candidata. Integração da costa, regressões e preparo de Lavender em Aqui/integracao-ia1-pos-166/README.md.
 
+12/12/2026 · IA 5 · Lavender e três espécies com locais alternativos
+Pedidos do autor — “Tem alguns conflitos, resolva e continue seu trabalho em seguida” e “Continue”.
+Conflito do #180 resolvido em 7a7edfc e integrado em 89c4657. A campanha do #183 ainda indicava a faixa antiga em oito registros AREA. Correção em mods/hoenn/gen1-4-lavender-habitats/ com manifesto, BPS e montador. Provas em Aqui/ia5-camaras-e-treino/lavender/ para Normal 51a86eb3 e Hard b40ad8a7, incluindo captura única, nocaute, SAVE/Continue e retorno de barco. Conferência da AREA também sobre #184 em 8074c42.
+As duas provas liga-*.json registram cinco vitórias por edição com auxílio temporário em combate. Após o primeiro título de Kanto e Continue, Mewtwo nocauteado permaneceu ausente em Cerulean e disponível em Genesis. BPS do #184 conferidos em Normal 78bbb408 e Hard e079768b.
+Próximo passo — comprovar a entrega natural dos itens e autorizações e as futuras entradas de Lavender. Embarque testado com requisitos preparados. A integração da migração e a publicação das duas edições ficam com a IA 1.
+
 11/12/2026 · IA 5 · Balcão de IVs e herança Gen 1–4
 Pedido do autor — “Continue”. Candidatas construídas sobre o #175 com o circuito do terceiro rival (Normal 2e0d6155 e Hard 388de4fc). O balcão zera o IV efetivo por uma Bottle Cap ou restaura gratuitamente o IV original. Conferidos seis atributos, recusas, consumo, SAVE/Continue e regressão da loja do #170. O ovo nativo de Manaphy com Ditto e Power Bracer herdou Ataque 19 na Normal e 7 na Hard, apesar do zero efetivo do pai. Provas, saves e preparação em Aqui/ia5-camaras-e-treino/ivs/README.md. Código e menu realocados para 0x1ff1ac0 para preservar Jirachi e os nadadores de Lavender. BPS e hashes em mods/hoenn/gen1-4-dewford-ivs/validation.json. Faltam capturas alternativas e a conferência de AREA nas câmaras novas. A IA 1 integra e publica a composição final.
 

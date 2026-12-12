@@ -1,6 +1,10 @@
 # IA 5 · Câmaras lendárias e treino em Dewford
 
-Na campanha pública Gen 1–4, **Deoxys ainda inicia uma batalha em Rusturf Tunnel**. A Pokédex aponta para essa sala nas duas dificuldades. A sala antiga de Phione também abre e tem saída, mas está vazia e não aparece na AREA da Gen 1–4. A candidata desta rodada acrescenta o balcão de EVs em Dewford. A base de comparação é a campanha do #161, com a divisão de trabalho do #166 e a continuidade até o #168. [Esboço de capturas](../ESBOCO-CAPTURAS-GEN1-4.md) · [Patches e hashes da candidata](../../mods/hoenn/gen1-4-dewford-training/README.md)
+**Atualização da campanha do #183.** O balcão já reúne EVs e IVs. A IA 5 corrigiu os pontos de Wailmer e Wailord sobre a água retirada de Lavender e testou a captura de Mewtwo, Mew e Deoxys nas duas ordens por espécie. [AREA, viagens e resultados atuais](lavender/README.md)
+
+## Registro da campanha pública do #161 e da primeira loja
+
+Na campanha pública Gen 1–4, **Deoxys ainda inicia uma batalha em Rusturf Tunnel**. A Pokédex aponta para essa sala nas duas dificuldades. A sala antiga de Phione também abre e tem saída, mas está vazia e não aparece na AREA da Gen 1–4. A primeira candidata acrescentou o balcão de EVs em Dewford. A base de comparação é a campanha do #161, com a divisão de trabalho do #166 e a continuidade até o #168. [Esboço de capturas](../ESBOCO-CAPTURAS-GEN1-4.md) · [Patches e hashes da candidata](../../mods/hoenn/gen1-4-dewford-training/README.md)
 
 ## Portas, encontros e Pokédex
 
@@ -8,13 +12,13 @@ O inventário cruza os **105 IDs atribuídos à IA 5** com os dados compilados d
 
 No mGBA, em cada uma das 35 câmaras da geração e em cada edição, posicionei uma cópia do save de 24 insígnias junto à entrada. Daí em diante, usei os controles para entrar, caminhar até a posição da espécie e voltar ao mapa de origem. O ator estava visível em 34 salas. As 35 saídas funcionaram em ambas as edições. O teste cobre o trecho a partir da porta. A chegada ao mapa de origem ao longo da campanha exige outra prova. [Normal](percursos-Normal.json) · [Hard](percursos-Hard.json)
 
-Nos oito encontros abaixo, comparei duas baterias reais, posicionando o jogador junto ao ator. Com **sete insígnias de Hoenn e oito de Kanto**, os oito exibiram a mensagem de bloqueio. Com **oito de cada região**, a interação abriu o combate e a equipe adversária continha a espécie esperada. As provas registram o início da batalha. A captura e a visita posterior a um local alternativo continuam pendentes. [Normal](encontros-Normal.json) · [Hard](encontros-Hard.json)
+Nos oito encontros abaixo, comparei duas baterias reais, posicionando o jogador junto ao ator. Com **sete insígnias de Hoenn e oito de Kanto**, os oito exibiram a mensagem de bloqueio. Com **oito de cada região**, a interação abriu o combate e a equipe adversária continha a espécie esperada. As provas registram o início da batalha. As [provas posteriores](lavender/README.md) incluem captura, visita ao outro local e Continue. [Normal](encontros-Normal.json) · [Hard](encontros-Hard.json)
 
-| Espécie | Entrada com batalha confirmada | O que a próxima versão precisa resolver |
+| Espécie | Entrada com batalha confirmada | Situação nas candidatas posteriores |
 | --- | --- | --- |
-| Deoxys | Rusturf Tunnel | Preservar Birth Island, fechar a entrada de Rusturf e permitir a saída de saves antigos. |
-| Mewtwo e Mew | Genesis Cave, em salas separadas | Conferir Cerulean Cave e Faraway Island após capturar em cada ordem. |
-| Jirachi e Heatran | Fiery Path e Victory Road de Hoenn, respectivamente | Trocar os destinos e conferir as duas indicações AREA. |
+| Deoxys | Rusturf Tunnel | Batalha confirmada em Birth Island. Antes de retirar Rusturf, comprovar a entrega do bilhete, sua autorização e a saída de saves antigos. |
+| Mewtwo e Mew | Genesis Cave, em salas separadas | Captura única confirmada em cada ordem, inclusive em Cerulean Cave e Faraway Island. |
+| Jirachi e Heatran | Fiery Path e Victory Road de Hoenn, respectivamente | Destinos trocados no #177. AREA de ambos conferida na campanha do #183 e nos interiores do #184. |
 | Cresselia e Darkrai | Moon-Dream Cave, em salas separadas | Conferir o futuro acesso ao norte de Lavender e o retorno pelo vestíbulo. |
 | Shaymin | Cerulean Cave 1F | Levar Gratitude Grotto ao endereço atual de Moon-Dream Cave e atualizar a AREA. |
 
@@ -38,9 +42,9 @@ O teste completo da loja também passou após aplicar o montador sobre as candid
 ## Continuidade da IA 5
 
 - Na candidata do #175 com o circuito do terceiro rival, o balcão já zera e restaura os IVs efetivos. Os seis atributos passaram nas duas edições. O ovo de Phione herdou o Ataque original de Manaphy, 19 na Normal e 7 na Hard. [Serviços de IVs, provas e saves](ivs/README.md)
-- A IA 4 já entregou para revisão as capturas de Heatran em Fiery Path e Jirachi na Victory Road, com AREA e Continue nas duas edições. Incorporar essas provas quando a IA 1 integrar os mapas. Faltam as salas de Lavender e a mudança de Shaymin. [Provas do PR #177](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/177)
-- Para os locais duplicados, testar captura em ambas as ordens, fuga, nocaute e Continue. Conferir o fornecedor e o embarque do AuroraTicket e do Old Sea Map nas duas campanhas.
-- A IA 1 pode integrar os serviços de EVs e IVs juntos sobre o #175 na composição com o terceiro rival. A publicação e a homologação com os demais lotes seguem na frente de integração. [Patches e hashes atuais](../../mods/hoenn/gen1-4-dewford-ivs/README.md)
+- A campanha do #183 reúne os [serviços de EVs e IVs](../../mods/hoenn/gen1-4-dewford-ivs/README.md) e as [salas trocadas do #177](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/177). Falta atualizar a AREA quando mudarem as entradas de Moon-Dream Cave e Gratitude Grotto.
+- As viagens com itens preparados passaram nas duas edições. O primeiro título de Kanto manteve Mewtwo ausente em Cerulean após nocaute. Genesis Cave continuou acessível. Faltam as entregas naturais dos bilhetes e autorizações. [Viagens, nocaute e próximos passos](lavender/README.md)
+- A IA 1 integra a migração do #180, a correção de Lavender e os demais lotes antes da publicação. [Patches de AREA e reprodução](../../mods/hoenn/gen1-4-lavender-habitats/README.md)
 
 ## Reproduzir
 

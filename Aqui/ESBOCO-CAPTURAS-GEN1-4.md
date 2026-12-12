@@ -2,6 +2,8 @@
 
 Complemento ao [plano do PR #163](PLANO-SEIS-IAS-GEN1-4.md) para Normal e Hard. Este esboço trata dos locais onde o jogador pode capturar, das condições de acesso e dos itens que afetam a exploração.
 
+**Atualização da IA 5 na campanha do #183.** A captura em um dos dois locais de Mewtwo, Mew ou Deoxys encerrou o encontro alternativo nas duas ordens. O embarque em Lilycove e o retorno das duas ilhas passaram com os requisitos preparados. A entrega normal dos itens e da autorização de cada evento ainda precisa de prova. [Resultados por espécie, viagens e pontos da AREA](ia5-camaras-e-treino/lavender/README.md)
+
 ## O que o inventário mostra
 
 Na matriz histórica das câmaras individuais, há 35 entradas até o número 493 e 35 salas distintas. Uma dessas entradas é a sala antiga de Phione. O inventário Gen 1–4 posterior registra Phione exclusivamente por ovo de Manaphy com Ditto. O mapa que dá acesso à sala pode ser compartilhado por várias espécies. A matriz histórica indica essa ligação, e a tabela AREA indica o destino registrado. A atividade das portas e dos encontros precisa ser conferida nas duas ROMs públicas. [Matriz de câmaras](../docs/design/legendary-chambers-review/compiled-c-v8/rooms.json.gz) · [Inventário Gen 1–4](../mods/hoenn/phione-egg/ecologia/habitats-gen1-4.tsv)
