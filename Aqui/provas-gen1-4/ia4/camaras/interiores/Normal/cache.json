@@ -1,0 +1,65 @@
+{
+  "edition": "Normal",
+  "public_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+  "parent_sha256": "a3578a3e09018082a15d49b6086866e7461f3ca1e519bb000c97fa4b0462787a",
+  "rom_sha256": "c939de9b2007caed906e2594a22bff7447c45d2fd312ee30972712167111851d",
+  "cases": [
+    {
+      "room": "JourneySanctuaryEclipse",
+      "old_save_sha256": "d27d3c5ef980080cf8f4b6139a0a613ae4a3ba9c6cf10921acda7b6771184ee2",
+      "position": [
+        10,
+        10
+      ],
+      "different_tiles_before": 0,
+      "checked_tiles_per_continue": 484,
+      "different_tiles_after": 0,
+      "returned": [
+        20,
+        18
+      ],
+      "target": [
+        92,
+        36
+      ]
+    },
+    {
+      "room": "JourneyLegendRoom0385",
+      "old_save_sha256": "2125424e2839d88ddd800f220c40e73cb8f800c5aefc576e51527504922ebd2f",
+      "position": [
+        5,
+        6
+      ],
+      "different_tiles_before": 157,
+      "checked_tiles_per_continue": 728,
+      "different_tiles_after": 0,
+      "returned": [
+        38,
+        3
+      ],
+      "target": [
+        24,
+        43
+      ]
+    },
+    {
+      "room": "JourneyLegendRoom0485",
+      "old_save_sha256": "ec7a089d492adf52b53fdee0e8466313a60e6b81a8096519b23f16b342fcfaf6",
+      "position": [
+        5,
+        5
+      ],
+      "different_tiles_before": 156,
+      "checked_tiles_per_continue": 567,
+      "different_tiles_after": 0,
+      "returned": [
+        4,
+        7
+      ],
+      "target": [
+        24,
+        14
+      ]
+    }
+  ]
+}

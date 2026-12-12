@@ -1,0 +1,16 @@
+{
+  "Normal": {
+    "public_sha256": "bb152f6414d0deb4bf235e376fac3f9fc8fb898f62afd7869da724d011fe57da",
+    "campaign_sha256": "a3578a3e09018082a15d49b6086866e7461f3ca1e519bb000c97fa4b0462787a",
+    "rom_sha256": "c939de9b2007caed906e2594a22bff7447c45d2fd312ee30972712167111851d",
+    "patch": "Normal-interiores.bps",
+    "patch_sha256": "46bffca6591d1602492cbdac06833d8d700ac4a3ac6150126ba0044ba01705f2"
+  },
+  "Hard": {
+    "public_sha256": "b2b30bdf5003f66ac2a8b6cd7eb5090b600ebbfc6b479fd060c9a96fa54c9be5",
+    "campaign_sha256": "3f0c045031ef59f0c91ad4640c6923c644347aeb87952820e104067e21d26e51",
+    "rom_sha256": "513f0b240864c36b8cd939637399afaaf9809dcc6142d5d4751021530866748d",
+    "patch": "Hard-interiores.bps",
+    "patch_sha256": "beef5cb3939e8d365259c1e7fd6ea9071dea3569bacaf0669ce18e9f44b400c2"
+  }
+}
