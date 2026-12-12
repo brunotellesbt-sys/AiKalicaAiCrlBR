@@ -1,0 +1,232 @@
+{
+  "rom": "58bd7994906296d2f5fb915f9d4d647cad3a6fbbbc1d901820e48dc46cf83251",
+  "semente": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+  "Waterfall": {
+    "golpe": 127,
+    "original": [
+      89,
+      58,
+      57,
+      249,
+      0,
+      0,
+      9,
+      15
+    ],
+    "antes": [
+      127,
+      240,
+      57,
+      249,
+      15,
+      5,
+      9,
+      15
+    ],
+    "controles": {
+      "ataque": {
+        "dano": 79,
+        "chuva": false,
+        "pp": [
+          15,
+          13
+        ]
+      },
+      "defesa": {
+        "dano": 21,
+        "chuva": false,
+        "pp": [
+          15,
+          13
+        ]
+      },
+      "ataque_especial": {
+        "dano": 40,
+        "chuva": false,
+        "pp": [
+          15,
+          13
+        ]
+      },
+      "defesa_especial": {
+        "dano": 40,
+        "chuva": false,
+        "pp": [
+          15,
+          13
+        ]
+      },
+      "base": {
+        "dano": 40,
+        "chuva": false,
+        "pp": [
+          15,
+          13
+        ]
+      }
+    },
+    "apos_continue": [
+      127,
+      240,
+      57,
+      249,
+      13,
+      5,
+      9,
+      15
+    ],
+    "save": "ef58a502cf6477d36203bd88d9a125130ef17c1f19f0a96d8bda852e85fe2dc1"
+  },
+  "Rain Dance": {
+    "golpe": 240,
+    "original": [
+      89,
+      58,
+      57,
+      249,
+      0,
+      0,
+      9,
+      15
+    ],
+    "antes": [
+      127,
+      240,
+      57,
+      249,
+      15,
+      5,
+      9,
+      15
+    ],
+    "controles": {
+      "ataque": {
+        "dano": 0,
+        "chuva": true,
+        "pp": [
+          5,
+          3
+        ]
+      },
+      "defesa": {
+        "dano": 0,
+        "chuva": true,
+        "pp": [
+          5,
+          3
+        ]
+      },
+      "ataque_especial": {
+        "dano": 0,
+        "chuva": true,
+        "pp": [
+          5,
+          3
+        ]
+      },
+      "defesa_especial": {
+        "dano": 0,
+        "chuva": true,
+        "pp": [
+          5,
+          3
+        ]
+      },
+      "base": {
+        "dano": 0,
+        "chuva": true,
+        "pp": [
+          5,
+          3
+        ]
+      }
+    },
+    "apos_continue": [
+      127,
+      240,
+      57,
+      249,
+      15,
+      3,
+      9,
+      15
+    ],
+    "save": "d15847868332b4f65bc258e290ed94e3e4322dcc76d4ced54d0ce5ed7e5cf15a"
+  },
+  "Surf": {
+    "golpe": 57,
+    "original": [
+      89,
+      58,
+      57,
+      249,
+      0,
+      0,
+      9,
+      15
+    ],
+    "antes": [
+      127,
+      240,
+      57,
+      249,
+      15,
+      5,
+      9,
+      15
+    ],
+    "controles": {
+      "ataque": {
+        "dano": 37,
+        "chuva": false,
+        "pp": [
+          9,
+          7
+        ]
+      },
+      "defesa": {
+        "dano": 37,
+        "chuva": false,
+        "pp": [
+          9,
+          7
+        ]
+      },
+      "ataque_especial": {
+        "dano": 75,
+        "chuva": false,
+        "pp": [
+          9,
+          7
+        ]
+      },
+      "defesa_especial": {
+        "dano": 19,
+        "chuva": false,
+        "pp": [
+          9,
+          7
+        ]
+      },
+      "base": {
+        "dano": 37,
+        "chuva": false,
+        "pp": [
+          9,
+          7
+        ]
+      }
+    },
+    "apos_continue": [
+      127,
+      240,
+      57,
+      249,
+      15,
+      5,
+      7,
+      15
+    ],
+    "save": "9d4a5feb09fe23a73d514aa8063815d37929140eecd5b7ccd5e2c9b6335c50ea"
+  }
+}

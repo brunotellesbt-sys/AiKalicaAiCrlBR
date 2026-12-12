@@ -1,6 +1,6 @@
 # Planejamento de golpes e repertórios de Pokémon Scarlet e Violet
 
-**Status** — Solicitado pelo autor em 12/12/2026. Implementação pendente.
+**Em andamento desde 12/12/2026.** A IA 5 [comparou as duas Gen 1–4 do #202](ia5-camaras-e-treino/golpes/README.md) e mediu a divisão por golpe nos 30 turnos de controle. A auditoria das exceções e a implementação ainda estão pendentes.
 
 **Responsável pela implementação e pelos testes nas cinco ROMs** — [IA 5](ia5-camaras-e-treino/README.md). A IA 1 recebe as alterações validadas para integração e publicação.
 
