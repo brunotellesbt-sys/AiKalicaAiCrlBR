@@ -120,6 +120,10 @@ As duas candidatas integram a costa, Lavender, Dewford, a Good Rod, os duelos e 
 
 A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](../Aqui/integracao-ia1-pos-166/README.md)
 
+## 12/12/2026 · IA 5 · Reaprendizado de golpes em Two Island
+
+Pedido literal do autor — “Continue”. O #208 entrou na main com a auditoria e os testes de batalha. Na Normal do #210, o tutor de Two Island recusou Swampert depois da troca de Earthquake por Muddy Water. O seletor não preenche a variável consultada e a cobrança dependia da posição. A correção em mods/hoenn/gen1-4-reaprendizado/ gera as candidatas 9e9aae4d e 0b966493 a partir de 03ff6b09 e c2326a1d. A primeira prova na Normal recuperou Earthquake e preservou os cogumelos ao desistir. Falta reproduzir a matriz completa nas duas edições com SAVE e Continue. As exceções de repertório, as equipes e os efeitos do #203 seguem em aberto. Sem publicação.
+
 ## 12/12/2026 · IA 5 · Primeira auditoria de golpes após o #203
 
 Pedido literal do autor — “Continue”. O #204 entrou na main. O #205 ainda não contém a correção das varas. Para o #203, a IA 5 comparou as duas Gen 1–4 da v12 do #205, Normal 49eeadd5 e Hard 86ac1d6a, em `Aqui/ia5-camaras-e-treino/golpes/`. As 685 categorias conferem com @pkmn/dex 0.11.2. Os 30 turnos de Waterfall, Surf e Rain Dance e os seis saves confirmaram a divisão e o gasto de PP. O PR #208 também verifica as 493 espécies principais, com 2.465 criações e 5.075 ofertas por nível em cada edição. As rotinas internas passaram. A escolha de substituição no menu ainda precisa de prova. Strength mantém o tipo Pedra do projeto. Próximo passo — conferir as exceções da matriz com as fontes oficiais, equipes, aprendizado e efeitos. As três edições adicionais do #203 ficam fora do escopo atual desta sessão. Nenhuma ROM foi alterada neste lote.
