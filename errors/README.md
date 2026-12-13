@@ -6,6 +6,8 @@ Na primeira visita a Four Island pela divisa oeste, o passo para a esquerda na d
 
 Nas Gen 1–4, 27 amostras de recife trocavam de desenho na divisa e dois recortes de casco só apareciam ao chegar a Cinnabar ou Five Island. A balsa regular também confundia o título da região de partida com o de Hoenn. A reprodução inclui os estados de bilhete e de Scott e as capturas antes e depois do reparo. [Câmeras, barcos e embarque para a Frontier](../Aqui/provas-gen1-4/ia3/fechamento/README.md)
 
+Em Sea000, um Continue da v12 pode restaurar a borda antiga pelo cache de cenário. A [prova da praia ao norte de Lavender](../Aqui/provas-gen1-4/ia3/lua/README.md) registra o bloqueio da v12, a limpeza local na migração e o passo nos dois sentidos após novo Continue, em cada coluna. A validação é da fonte privada. Ao integrar com a revisão de Cave13, conferir que uma migração não consome a versão necessária à outra.
+
 Na campanha do #210, um save em 92.36 ainda exibia a montanha antiga depois de corrigir a praia. A rotina de Continue agora reconstrói a vista nas 18 ilhas. O teste confere os dois cantos, o terreno em memória e o desembarque. [Como reproduzir, imagens e correção](../docs/design/ia4-contorno-cavernas-gen1-4.md)
 
 Na praia de teste da Moon-Dream Cave, a porta funcionava mesmo com as duas quinas superiores da montanha em contato com o mar. O teste novo confere a areia nas diagonais, percorre a ilha a pé e retoma a partida nos dois cantos. Também compara as duas câmeras na divisa marítima em oito fases da água. [Defeito original, correção e provas privadas](../docs/design/ia4-moon-dream-gen1-4.md)
