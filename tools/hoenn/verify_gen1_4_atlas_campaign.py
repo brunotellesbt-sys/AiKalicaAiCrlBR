@@ -313,7 +313,9 @@ def stage(games, profiles):
         recovered = install_ticket_recovery(campaign, birth, edition, installer)
         interiors = install_interiors(recovered, edition, installer)
         surf = install_surf_v12(interiors, edition, installer)
-        outputs[name] = install_rods_and_homes(surf, edition, installer)
+        sevii = install_rods_and_homes(surf, edition, installer)
+        joint = run_path(str(PACKS / 'gen1-4-fachadas-tutor/check.py'))
+        outputs[name] = joint['install'](sevii, edition, installer['apply'])
     profiles = profiles.copy()
     for name, rom in outputs.items():
         (games / name).write_bytes(rom)

@@ -328,7 +328,9 @@ def main():
     parser.add_argument("original", type=Path)
     parser.add_argument("fixed", type=Path)
     parser.add_argument("out", type=Path)
+    parser.add_argument("--fachadas", action="store_true", help="Testar o tutor junto com o #213")
     args = parser.parse_args()
+    pack = PACK.parent / "gen1-4-fachadas-tutor" if args.fachadas else PACK
     core = ctypes.CDLL(str(args.lib.resolve()))
     core.image.restype = ctypes.c_void_p
     core.state_size.restype = ctypes.c_size_t
@@ -337,7 +339,7 @@ def main():
     folder.mkdir(exist_ok=True, parents=True)
     seed = ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{ed.lower()}-24-insignias.sav"
     original = tuple(json.loads((HERE.parent / f"{ed}.json").read_bytes())["Surf"]["original"])
-    manifest = json.loads((PACK / "manifest.json").read_bytes())[ed]
+    manifest = json.loads((pack / "manifest.json").read_bytes())[ed]
     assert sha256(args.original.read_bytes()).hexdigest() == manifest["parent_sha256"]
     assert sha256(args.fixed.read_bytes()).hexdigest() == manifest["rom_sha256"]
     report = dict(**manifest, semente=sha256(seed.read_bytes()).hexdigest(), controles={}, tutores={})

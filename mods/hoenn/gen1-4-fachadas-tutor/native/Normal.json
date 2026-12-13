@@ -1,0 +1,328 @@
+{
+  "parent_sha256": "03ff6b09761377b9cabb92402a733b8ec349f25430c85e170d7f44bf722ab29e",
+  "bps_sha256": "4fcf1fa7231a56f0af8f5fdfe1f3e6259def656b56eae5cd7a1d34a05f50f920",
+  "rom_sha256": "c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+  "semente": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+  "controles": {
+    "original": {
+      "bolsa": [
+        4,
+        0,
+        2,
+        0
+      ],
+      "slot": 0
+    },
+    "insuficiente": {
+      "bolsa": [
+        4,
+        0,
+        1,
+        0
+      ],
+      "slot": null
+    },
+    "sem-golpes": {
+      "bolsa": [
+        4,
+        0,
+        2,
+        0
+      ],
+      "slot": 1
+    },
+    "cancelar-1": {
+      "bolsa": [
+        4,
+        0,
+        2,
+        0
+      ],
+      "slot": 0
+    },
+    "cancelar-2": {
+      "bolsa": [
+        4,
+        0,
+        2,
+        0
+      ],
+      "slot": 1
+    }
+  },
+  "tutores": {
+    "fallarbor": {
+      "antes": [
+        4,
+        1,
+        0,
+        0
+      ],
+      "depois": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "golpes": [
+        89,
+        58,
+        57,
+        249,
+        10,
+        0,
+        9,
+        15
+      ],
+      "icones": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "surf": true,
+      "save": "87e9f5c97042d6d3b9d880f9384ceeb48cb3356ec84269a27f22a510eb4a56e3"
+    },
+    "pequenos": {
+      "antes": [
+        4,
+        0,
+        2,
+        0
+      ],
+      "depois": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "golpes": [
+        89,
+        58,
+        57,
+        249,
+        10,
+        0,
+        9,
+        15
+      ],
+      "icones": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "surf": true,
+      "save": "5ebb02ae0ed1b6347956815f6b0a94525a31c0d0b2398a00536a137bc43ce9b6"
+    },
+    "grande": {
+      "antes": [
+        4,
+        0,
+        0,
+        1
+      ],
+      "depois": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "golpes": [
+        89,
+        58,
+        57,
+        249,
+        10,
+        0,
+        9,
+        15
+      ],
+      "icones": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "surf": true,
+      "save": "ea3035c64c1357596f1a3aa843caa0962673eaafd3f94a5f761e549d94716986"
+    },
+    "escolher-pequenos": {
+      "antes": [
+        4,
+        0,
+        3,
+        2
+      ],
+      "depois": [
+        4,
+        0,
+        1,
+        2
+      ],
+      "golpes": [
+        89,
+        58,
+        57,
+        249,
+        10,
+        0,
+        9,
+        15
+      ],
+      "icones": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "surf": true,
+      "save": "37a84ef1d19ff758ad0119e4fda5c62e66260887e8066ebe9d1f1121c795c968"
+    },
+    "escolher-grande": {
+      "antes": [
+        4,
+        0,
+        3,
+        2
+      ],
+      "depois": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "golpes": [
+        89,
+        58,
+        57,
+        249,
+        10,
+        0,
+        9,
+        15
+      ],
+      "icones": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "surf": true,
+      "save": "ef944d8cb29bb896969e096d71996002279f2a2e53b4ee3f7625e1bdb6933dfa"
+    }
+  },
+  "antes": {
+    "inicio": [
+      89,
+      58,
+      57,
+      249,
+      0,
+      0,
+      9,
+      15
+    ],
+    "recusa": [
+      89,
+      58,
+      57,
+      249,
+      0,
+      0,
+      9,
+      15
+    ],
+    "aceitou": [
+      330,
+      58,
+      57,
+      249,
+      10,
+      0,
+      9,
+      15
+    ],
+    "icones": [
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "save": "983ded2f8d9c7dd36855d1e9d250b595ed1e53f551408be19ddb16bb37a71d48"
+  },
+  "depois": {
+    "inicio": [
+      89,
+      58,
+      57,
+      249,
+      0,
+      0,
+      9,
+      15
+    ],
+    "recusa": [
+      89,
+      58,
+      57,
+      249,
+      0,
+      0,
+      9,
+      15
+    ],
+    "aceitou": [
+      330,
+      58,
+      57,
+      249,
+      10,
+      0,
+      9,
+      15
+    ],
+    "icones": [
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "save": "5e89d58b3ec12128284b93aa1cada7a69430d238bb2a4e8385ed6a56a2029360"
+  },
+  "batalha": {
+    "inimigo": 33,
+    "nivel": 11,
+    "habilidade": 38,
+    "hp": [
+      37,
+      0
+    ],
+    "pp": [
+      10,
+      9
+    ],
+    "posicao": [
+      30,
+      14
+    ],
+    "golpes": [
+      89,
+      58,
+      57,
+      249,
+      9,
+      0,
+      9,
+      15
+    ],
+    "save": "8ca2a37c8ab01135452d45556a34a20cb0775aef276880061414512ea254adea"
+  }
+}

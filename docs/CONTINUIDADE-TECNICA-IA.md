@@ -1,3 +1,7 @@
+## IA 1 · Tutor de Two Island e praias das cavernas
+
+Pedido literal do autor — “continue”. O montador da Gen 1–4 confere as saídas dos PRs #212, #213 e #214 e reproduz a combinação nas duas ordens. A verificação da distribuição lê as 16 baterias de aprendizado, compara os percursos das 18 ilhas com os testes isolados do #213 e exige a tabela AREA do #210 sem alterações. A cena de teste 99.1 continua fora da montagem. [Código e ensaios](../mods/hoenn/gen1-4-fachadas-tutor/README.md)
+
 ## IA 1 · Pesca e portas sobre a v12
 
 Pedido literal do autor — “Continue”. A IA 1 portou os 212 bytes de eventos do #204 e aplicou a variante `both` do #206. A montagem do Pages confere o SHA-256 do resultado com a referência da IA 6. Ao desfazer apenas os eventos de pesca em memória, a imagem precisa coincidir com a correção isolada das casas aplicada ao #205. As baterias de pesca e de Surf usadas na publicação foram gravadas na versão conjunta. [Patches, hashes e reprodução](../mods/hoenn/gen1-4-varas-sevii/README.md)
