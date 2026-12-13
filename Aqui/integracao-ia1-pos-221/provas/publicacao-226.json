@@ -1,0 +1,39 @@
+{
+  "jogar": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/",
+  "manifesto": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json",
+  "publicacao": {
+    "pr": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/226",
+    "merge": "7ab06a54ddf338e3850d3e319b82444fd4ec9255",
+    "revisao_publicada": "7ab06a54ddf338e3850d3e319b82444fd4ec9255",
+    "pages": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028",
+    "teste_publico": "success",
+    "concluido_em": "2026-12-13T19:10:48-03:00"
+  },
+  "atlas": {
+    "path": "atlas-gen1-4.png?sha256=44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1",
+    "bytes": 14290,
+    "sha256": "44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1"
+  },
+  "edicoes": {
+    "Normal": {
+      "arquivo": "Pokemon-Journey-Gen1-4-Normal.gba",
+      "bytes": 33554432,
+      "sha256_publico": "51239ba9d2a9813686cf383d7f8a5b8c1b6883281c09fc375469d7c2c3d0bd96",
+      "sha256_jogar": "51239ba9d2a9813686cf383d7f8a5b8c1b6883281c09fc375469d7c2c3d0bd96",
+      "sha256_baixar": "51239ba9d2a9813686cf383d7f8a5b8c1b6883281c09fc375469d7c2c3d0bd96",
+      "sha256_roms": "51239ba9d2a9813686cf383d7f8a5b8c1b6883281c09fc375469d7c2c3d0bd96",
+      "sha256_base_221": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80",
+      "bps_sha256": "3763497dad0ae95297cfb9ba599eecae6c8db76640a70b33d6f06c9e8979d6ff"
+    },
+    "Hard": {
+      "arquivo": "Pokemon-Journey-Gen1-4-Hard.gba",
+      "bytes": 33554432,
+      "sha256_publico": "65899419baf21f06f01563afe3b7827114f9a3c18648e0cdd19067c249c127cd",
+      "sha256_jogar": "65899419baf21f06f01563afe3b7827114f9a3c18648e0cdd19067c249c127cd",
+      "sha256_baixar": "65899419baf21f06f01563afe3b7827114f9a3c18648e0cdd19067c249c127cd",
+      "sha256_roms": "65899419baf21f06f01563afe3b7827114f9a3c18648e0cdd19067c249c127cd",
+      "sha256_base_221": "f2491fe4bd586fbfc3baf24e38b7d2f18191189cc75ff714d74a7621dae83064",
+      "bps_sha256": "bb45e0de99c68bd5055612adbdf1fca82786565a1218f5cb5dd2d948c5b4ce3c"
+    }
+  }
+}

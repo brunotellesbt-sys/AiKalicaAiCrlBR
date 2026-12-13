@@ -1,5 +1,7 @@
 # Registro de erros
 
+**Gen 1–4 · Harden após o #226.** O BPS avulso do #223 exige a campanha do #221. Para manter a progressão dos rivais, use o [par completo](../roms/README.md) ou o [BPS refeito sobre o #226](../mods/hoenn/gen1-4-golpes-iniciais/rivais/). Nos [testes da IA 1](../Aqui/integracao-ia1-pos-221/README.md), 17 Metapod por edição receberam Harden e os oito saves de batalha e tutor passaram.
+
 **Testes históricos de PWT e Sootopolis após o #226.** [Três verificações do catálogo e uma do resgate](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170004926) liam o caminho gravado no manifesto de 172. Hoje esse caminho contém o download da campanha. Os quatro leitores passam pela [mesma função do Atlas](../tools/hoenn/verify_atlas_route_pruning.py) para localizar os arquivos originais. Os testes mantêm os hashes esperados.
 
 **#226 · ROMs antigas na pasta de downloads.** A verificação antiga exigia igualdade com a camada 172, enquanto o player aplicava os patches posteriores. A montagem agora compara o resultado de cada edição Gen 1–4 com a raiz de `roms/`. [Procedimento para todas as IAs](../roms/README.md#entrega-de-cada-pr).

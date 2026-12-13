@@ -319,7 +319,9 @@ def stage(games, profiles):
         halls = run_path(str(PACKS / 'gen1-4-escadas-ligas/check.py'))
         league = halls['install'](beaches, edition, installer['apply'])
         rivals = run_path(str(PACKS / 'gen1-4-rivais-golpes/montar_rivais.py'))
-        outputs[name] = rivals['install'](league, edition)
+        progression = rivals['install'](league, edition)
+        moves = run_path(str(PACKS / 'gen1-4-golpes-iniciais/iniciais.py'))
+        outputs[name] = moves['install'](progression, edition)
         if outputs[name] != (ROOT / 'roms' / name).read_bytes():
             raise ValueError(f'Atualize roms/{name} com a mesma montagem do player')
     profiles = profiles.copy()

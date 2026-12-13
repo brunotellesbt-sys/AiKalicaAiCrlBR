@@ -28,9 +28,10 @@ TEAM = (260, 149, 376, 121, 445, 6)
 SEED = 0x504
 
 
-def hashes(ed):
-    record = json.loads((PATCH / "manifest.json").read_bytes())[ed]
-    original = json.loads((PATCH.parent / "gen1-4-escadas-ligas/manifest.json").read_bytes())[ed]
+def hashes(ed, patch=PATCH):
+    parent = "gen1-4-rivais-golpes" if patch == PATCH / "rivais" else "gen1-4-escadas-ligas"
+    record = json.loads((patch / "manifest.json").read_bytes())[ed]
+    original = json.loads((PATCH.parent / parent / "manifest.json").read_bytes())[ed]
     assert record["parent_sha256"] == original["rom_sha256"]
     return dict(base=record["parent_sha256"], corrigida=record["rom_sha256"])
 
@@ -175,20 +176,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("lib", type=Path)
     parser.add_argument("ed", choices=EDITIONS)
-    parser.add_argument("base221", type=Path)
+    parser.add_argument("base", type=Path)
+    parser.add_argument("--rivais", action="store_true", help="Comparar com a base do #226")
     parser.add_argument("dest", type=Path)
     parser.add_argument("suite", choices=["criacao", "treinadores", "pwt"])
     args = parser.parse_args()
     ed = args.ed
     args.dest.mkdir(parents=True, exist_ok=True)
+    pack = PATCH / "rivais" if args.rivais else PATCH
     seed = seed_path(ed)
     name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
-    base = (args.base221 / name).read_bytes()
-    patch = (PATCH / f"{ed}.bps").read_bytes()
+    base = (args.base / name).read_bytes()
+    patch = (pack / f"{ed}.bps").read_bytes()
     assert apply(patch, base) == fix(base)
     c = ctypes.CDLL(str(args.lib.resolve()))
     c.image.restype = ctypes.c_void_p
-    log = dict(semente=digest(seed.read_bytes()), roms=hashes(ed))
+    log = dict(semente=digest(seed.read_bytes()), roms=hashes(ed, pack))
     for version, raw in zip(log["roms"], [base, fix(base)], strict=True):
         assert digest(raw) == log["roms"][version]
         with tempfile.TemporaryDirectory() as td:

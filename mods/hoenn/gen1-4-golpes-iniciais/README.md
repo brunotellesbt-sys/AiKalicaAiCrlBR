@@ -4,7 +4,35 @@ Um Metapod gerado diretamente podia começar sem golpes. O ajuste dá **Harden c
 
 **Para recuperar um Metapod já salvo sem golpes**, leve dois Tiny Mushrooms ao tutor de Two Island, selecione o Metapod e confirme Harden. Salve e reabra pelo menu Continue. O teste nas duas edições confirmou o pagamento e os 30 PP.
 
-## Candidatas para a IA 1
+## Atualização do par do #226
+
+Os [dois arquivos completos](../../../roms/README.md) já incluem a correção e a progressão dos rivais. Para atualizar cópias do #226, confira o [manifesto da integração](rivais/manifest.json). Se usar uma edição anterior, prefira o download completo.
+
+| Edição | Entrada do #226 | SHA-256 final |
+| --- | --- | --- |
+| [Normal](rivais/Normal.bps) | `51239ba9` | `37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e` |
+| [Hard](rivais/Hard.bps) | `65899419` | `1c5db7d2aff073953805429242929e3b35187baf1701dd89f97d702df206787a` |
+
+Defina `base226` como a pasta dos dois GBAs originais do #226. A função `install` usada pelo player recusa uma base incorreta e compara a saída inteira com a edição direta da rotina. [Resultados no emulador](../../../Aqui/integracao-ia1-pos-221/README.md)
+
+```bash
+set -eu
+m=mods/hoenn/gen1-4-golpes-iniciais
+d=$(mktemp -d)
+python3 -BS "$m/iniciais.py" --rivais "$base226" "$d"
+for file in Normal.bps Hard.bps manifest.json
+do
+    cmp "$d/$file" "$m/rivais/$file"
+done
+for ed in Normal Hard
+do
+    file=Pokemon-Journey-Gen1-4-$ed.gba
+    cmp "$d/$file" "roms/$file"
+done
+python3 tools/hoenn/gen1_4_downloads.py
+```
+
+## Histórico do #223 sobre o #221
 
 Aplique o BPS da edição correspondente em uma cópia do [#221](../gen1-4-escadas-ligas/README.md). Guarde o save original. O [manifesto](manifest.json) contém os hashes completos.
 
