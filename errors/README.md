@@ -2,6 +2,8 @@
 
 No #215, salvar diante de Lorelei e escolher Continue trocava a estreia pela revanche quando só Hoenn estava vencida. Com apenas o título de Kanto, ocorria o inverso. A correção recompõe a região ao carregar o mapa. [Reprodução com os mesmos saves, causa e BPS](../mods/hoenn/gen1-4-regiao-continue/README.md)
 
+No #221, crie Metapod diretamente ou gere a equipe de Charlie, registro absoluto 3170, com o jogador no nível 40. Os espaços 1 e 3 da equipe podiam vir sem golpe. O único registro de Metapod era Harden na evolução e o gerador descartava toda entrada de nível zero. A [correção](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aceita essa entrada na criação quando é a única da lista. Nas candidatas Normal 0d89b938 e Hard 9d591e7c, os níveis 1 a 100 iniciaram com 30 PP. Reabra um save antigo sem golpe e ensine Harden com dois Tiny Mushrooms em Two Island. [Provas do tutor, da batalha, dos treinadores e do PWT](../Aqui/ia5-camaras-e-treino/golpes/torneio/README.md).
+
 No #210, ao trocar Earthquake por Muddy Water e levar Swampert a Two Island com dois Tiny Mushrooms, o tutor recusava o Pokémon. O evento consultava uma variável que o seletor não preenchia e decidia a cobrança pela posição na equipe. A candidata lê os resultados da consulta e do ensino. O teste confirmou a troca paga e a desistência sem cobrança nas duas edições. [Causa e reprodução](../mods/hoenn/gen1-4-reaprendizado/README.md)
 
 Na primeira visita a Four Island pela divisa oeste, o passo para a esquerda na despedida do rival devolvia o jogador ao mar. O teste cobre a visita de Surf e a saída de uma casa nas candidatas Normal e Hard, com SAVE e Continue. [Reprodução, capturas e correção](../Aqui/provas-ia2-gen1-4/acessos-dirigidos/README.md)

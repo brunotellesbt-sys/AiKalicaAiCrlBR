@@ -6,6 +6,8 @@ Na rodada seguinte, a IA 5 [corrigiu o tutor de Two Island e validou os menus](m
 
 Na [revisão sobre o #215](formas/README.md), os testes das 208 formas alternativas complementam as 493 espécies principais desta página. A revisão inclui as exceções, a troca de aparelhos de Rotom, equipes geradas e sete turnos adicionais por edição.
 
+Na [rodada do #221](torneio/README.md), a IA 5 corrigiu Metapod sem golpes e testou a recuperação pelo tutor em saves antigos. O relatório cobre também as 5.220 equipes e os 61 adversários do PWT por edição.
+
 ## Resultado em batalha
 
 O mGBA executou 15 turnos por edição. Os resultados abaixo foram iguais na Normal e na Hard. Em cada coluna, apenas o atributo indicado passou de 100 para 200. Ataque e Ataque Especial são de Swampert, Defesa e Defesa Especial são de Mewtwo.
