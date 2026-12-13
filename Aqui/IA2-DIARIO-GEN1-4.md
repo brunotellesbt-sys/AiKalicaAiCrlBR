@@ -1,12 +1,16 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
-## 13/12/2026 · IA 2 · Campanha nas ROMs do #226
+## 13/12/2026 · IA 2 · Campanha e duelos nos pares do #226 e do #228
 
-Pedido literal — “Tem um novo alerta, continue”. Conferi o #225. Em cada PR, revisar os documentos afetados e conferir a main e os dois jogos em roms/. Quando o jogo mudar, entregar os dois arquivos na raiz de roms/, as somas, a montagem e as provas no mesmo PR. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 coincidem byte a byte com os downloads do Pages do #226.
+Pedido literal — “Tem um novo alerta, continue”. O alerta #225 vale para cada PR. Conferir a última main, os dois jogos em roms/ e os documentos afetados. Se o jogo mudar, entregar no mesmo PR ambos os GBAs na raiz de roms/, o SHA256SUMS, a montagem e as provas. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 do #226 coincidiram com o Pages. Após o #227 e a integração de Harden no #228, repeti o teste na main 6b8a9bc9. Os novos downloads também coincidiram byte a byte com a pasta, Normal 37d8fa0f e Hard 1c5db7d2.
 
-A IA 1 integrou o #219 no #221. As quatro partidas abriram a estreia ou a revanche correta de Lorelei. Após Porygon, o distribuidor não apareceu em Oldale e o porto só ofereceu Slateport e sair. O arquivo lilycove.sav preserva essa situação. Em cópias separadas preparei a distribuição do Eon Ticket e, depois de Southern Island, o mapa e a autorização de Faraway. As quatro partidas mantiveram Latios em A ou Latias em B e Mew no PC após voltar. O #227 preservou os dois GBAs.
+A IA 1 integrou o #219 no #221. Nas duas versões testadas, os quatro saves antigos abriram a estreia ou a revanche correta de Lorelei. Depois de Porygon o distribuidor de Oldale ficou ausente e Lilycove só ofereceu Slateport e sair. Em cópias separadas preparei a distribuição do Eon Ticket e, após a primeira viagem, o Old Sea Map e sua autorização. Os quatro retornos finais preservaram Latios em A ou Latias em B e Mew no PC. Cada versão tem 32 SAVs e 172 telas.
 
-[Viagens, controles e 32 saves](provas-ia2-gen1-4/crise-sootopolis/ilhas-226/README.md) · ilhas.py e conferir_ilhas.py · ZIPs de viagem Normal a178281c e Hard 875bb66c. As duas entregas pela história aguardam decisão sobre o cartógrafo e a marinheira. Quando estiverem disponíveis, repetir o percurso sem preparar os itens. Em niveis.py, o primeiro sorteio do #226 comparou os oito confrontos em ambas as edições com times gerados em memória. A suíte do #227 passou com 1.245 testes e 50 pulados. Próximo passo — conferir o par proposto pela IA 1 no #228, separar as versões e repetir a medição com mais sorteios.
+No #228, o controle venceu 8/24 na Normal e 4/24 na Hard. Dos 12 duelos adicionais com Surf, um mudou de resultado. O teste usou equipes geradas em memória. A suíte local passou com 1.246 testes e 50 pulados. Os 16 testes de controle das provas também passaram. Corrigi conferir_lorelei.py --integrada para ler os registros do #221 e impedir que a opção de empacotar substitua as provas do #219.
+
+[Viagens no #228](provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Histórico do #226](provas-ia2-gen1-4/crise-sootopolis/ilhas-226/README.md) · [Duelos, limites e reprodução](provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md) · [Planilha 28ea00f9](provas-ia2-gen1-4/crise-sootopolis/niveis-228/duelos.tsv)
+
+Próximos testes — repetir as rotas 106 e 112 e o convés com outro inicial, trocas e cura. Para validar a obtenção dos dois itens de viagem, usar os saves de balcao quando os roteiros do cartógrafo e da marinheira estiverem aprovados e implementados.
 
 ## 13/12/2026 · Dois títulos nas quatro campanhas
 

@@ -1,4 +1,4 @@
-"""Retoma as baterias da IA 2 nas ROMs de distribuição do #226."""
+"""Retoma as baterias da IA 2 nas ROMs de distribuição dos PRs #226 e #228."""
 
 import json
 import sys
@@ -17,6 +17,7 @@ sys.path.insert(0, str(MOD / "gen1-4-dewford-ivs"))
 from test_services import Services
 
 BUILD = json.loads((MOD / "gen1-4-rivais-golpes/manifest.json").read_bytes())
+HARDEN = json.loads((MOD / "gen1-4-golpes-iniciais/rivais/manifest.json").read_bytes())
 PENDING, EON, MAP = 0x403F, 0xBA9, 0xBCC
 SHOWN_EON, SHOWN_MAP = 0x1AE, 0x1B0
 PORT = (13, 10)
@@ -206,11 +207,28 @@ def voyage(g):
 
 
 CASES = {
-    "viagem": (voyage, "ilhas-226/balcao", "lilycove.sav"),
+    "viagem": (voyage, None, "lilycove.sav"),
     "lorelei": (partial(duel, mode="corrigida"), "lorelei-publica", "entrada.sav"),
     "balcao": (check_port, "criacao", "criacao.sav"),
 }
 
+
+def scenario():
+    version = 226
+    if "--harden" in sys.argv:
+        sys.argv.remove("--harden")
+        version = 228
+    case = sys.argv.pop(1)
+    return case, version
+
+
+def settings(case, version):
+    action, folder, seed = CASES[case]
+    if case == "viagem":
+        folder = f"ilhas-{version}/balcao"
+    return action, ROOT / folder, seed, HARDEN if version == 228 else BUILD
+
+
 if __name__ == "__main__":
-    action, folder, seed = CASES[sys.argv.pop(1)]
-    execute(action, ROOT / folder, seed, Islands, build=BUILD, validate=validate)
+    action, folder, seed, build = settings(*scenario())
+    execute(action, folder, seed, Islands, build=build, validate=validate)

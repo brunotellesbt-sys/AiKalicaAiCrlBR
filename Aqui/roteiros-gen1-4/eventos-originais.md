@@ -2,6 +2,8 @@
 
 Estes eventos são para Gen 1–4 Normal e Hard. A recompensa vem no desfecho do capítulo correspondente e precisa chegar ao jogador antes da viagem que a exige. As condições de captura e os indivíduos já obtidos continuam valendo, inclusive para quem usou um santuário antes da atualização. [Eventos de captura da base](../../mods/hoenn/POKEMON-LOCATIONS.md#capturas-especiais-originais)
 
+**Estado do jogo no #228.** Os quatro [saves da IA 2](../provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) chegaram ao porto depois das duas Ligas e de Porygon com o S.S. Ticket. O Eon Ticket e o Old Sea Map continuavam ausentes. O cartógrafo e a marinheira abaixo são propostas [em revisão](decisoes.md). Para testar as entregas, use as gravações de `balcao`, anteriores à preparação dos eventos.
+
 ## Latias e Latios
 
 Depois da Liga de Hoenn, a notícia vista com a mãe abre um episódio em Lilycove. Um cartógrafo tenta desenhar de memória a última viagem que fez com a esposa. Latias e Latios lhe mostram duas vistas da mesma enseada. O jogador alinha os desenhos e identifica Southern Island. O cartógrafo entrega o **Eon Ticket** que guardava daquela viagem.

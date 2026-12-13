@@ -2,6 +2,8 @@
 
 **Red conquistou Hoenn e Kanto nas quatro partidas.** Continue reabriu os registros do segundo Hall em casa. As baterias guardam as 24 insígnias, os dois títulos, a seletiva, os 18 recrutas derrotados, o desfecho da Galactic e suas três recompensas. As partidas partem do [retorno do primeiro Hall](README.md) do #211. São duas ordens regionais por edição, com origem comum e o mesmo protagonista.
 
+**Depois do epílogo** · [Balcão de Oldale, viagens assistidas e controle de Lorelei no #228](ilhas-228/README.md).
+
 ## Onde continuar
 
 Use uma cópia do SAV da sua edição. Cada ZIP tem as pastas `A` e `B`. O primeiro par de arquivos permite jogar o pós-jogo antes de usar o atalho das quatro Master Balls. O segundo reabre a partida no salão depois das capturas.
@@ -68,11 +70,14 @@ python3 conferir_segundo_hall.py
 python3 conferir_lorelei.py --porta
 python3 conferir_lorelei.py --publica
 python3 conferir_lorelei.py
+python3 conferir_lorelei.py --integrada
 python3 secoes.py
 python3 conferir_criacao.py
 python3 conferir_aurora.py
 python3 test_provas.py
 ```
+
+A opção `--integrada` usa os [registros do #221](../../../mods/hoenn/gen1-4-escadas-ligas/README.md) e preserva os ZIPs da candidata do #219. Para renovar os registros do #221, use o coletor daquele pacote.
 
 Para jogar novamente, use a [ponte de campo](../rodada-144/bridge_campo.c). Defina `BASE` como a ROM do #215, `ROM` como a candidata da mesma edição e `PONTE` como a biblioteca compilada. Exemplo para Hard A, com diretórios separados. O caminho de cada trecho começa no ZIP correspondente. Para renovar um ZIP, execute as quatro combinações da etapa e use `--empacotar DIRETORIO` no verificador correspondente antes de seguir.
 

@@ -1,8 +1,7 @@
-"""Valida as provas de campanha do #226 sem precisar abrir o emulador."""
+"""Valida as provas de campanha dos PRs #226 e #228 sem precisar abrir o emulador."""
 
 import json
 import struct
-import sys
 from functools import partial
 
 from conferir_criacao import (
@@ -17,7 +16,7 @@ from conferir_criacao import (
     story,
 )
 from conferir_lorelei import verify as lorelei
-from ilhas import BUILD, CASES, EON, MAP, ROOT, SHOWN_EON, SHOWN_MAP, validate
+from ilhas import EON, MAP, ROOT, SHOWN_EON, SHOWN_MAP, scenario, settings, validate
 
 COVERS = {
     "viagem": ["entrega", "batalha-381", "batalha-151", "destinos"],
@@ -60,12 +59,12 @@ def inventory(data, blue, stage):
     check(balls == [(1, 4), (2, 2)], "bolas")
 
 
-def verify(read, edition, order, *, case):
+def verify(read, edition, order, *, case, version=226):
     if not __debug__:
         raise RuntimeError("Execute sem -O")
-    _, folder, seed = CASES[case]
+    _, folder, seed, build = settings(case, version)
     if case == "lorelei":
-        return lorelei(read, edition, order, setting=("corrigida", ROOT / folder, seed, BUILD))
+        return lorelei(read, edition, order, setting=("corrigida", folder, seed, build))
 
     blue = order == "B"
     stages = STAGES[case]
@@ -79,10 +78,10 @@ def verify(read, edition, order, *, case):
         read,
         edition,
         order,
-        ROOT / folder,
+        folder,
         seed,
         [(*s, 4, 8) for s in stages],
-        build=BUILD,
+        build=build,
         validate=validate,
         after_event=update,
     )
@@ -134,5 +133,5 @@ def verify(read, edition, order, *, case):
 
 
 if __name__ == "__main__":
-    case = sys.argv.pop(1)
-    package(partial(verify, case=case), ROOT / "ilhas-226" / case, COVERS[case])
+    case, version = scenario()
+    package(partial(verify, case=case, version=version), ROOT / f"ilhas-{version}" / case, COVERS[case])

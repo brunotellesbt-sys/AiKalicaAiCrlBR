@@ -11,6 +11,7 @@ import conferir_duas_ligas
 import conferir_galactic
 import conferir_hall
 import conferir_ilhas
+import conferir_niveis
 import conferir_resgate
 import conferir_retorno
 import conferir_segundo_hall
@@ -46,6 +47,30 @@ class ProofTest(unittest.TestCase):
                     next(e for e in data["etapas"] if e.get(key) == old)[key] = new
 
                 self.reject("ilhas-226/" + case, conferir_ilhas, edit, case=case)
+
+    def test_pares_de_niveis(self):
+        with ZipFile(ROOT / "niveis-228/1551.zip") as z:
+            pair = [json.loads(z.read(ed + "/123/resultado.json")) for ed in ("Normal", "Hard")]
+        conferir_niveis.pair(pair)
+        original = pair[1]["equipe_sha256"]
+        pair[1]["equipe_sha256"] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "equipes diferentes"):
+            conferir_niveis.pair(pair)
+        pair[1]["equipe_sha256"] = original
+        next(e for e in pair[1]["etapas"] if "duelo" in e)["adversarios"][0]["nivel"] += 1
+        with self.assertRaisesRegex(ValueError, "sorteios diferentes"):
+            conferir_niveis.pair(pair)
+
+    def test_surf_sem_mudar_as_outras_condicoes(self):
+        def report(name):
+            with ZipFile(ROOT / f"niveis-228/{name}.zip") as z:
+                return json.loads(z.read("Normal/123/resultado.json"))
+
+        base, test = report("1557"), report("1557-surf")
+        conferir_niveis.surf_control(base, test)
+        next(e for e in test["etapas"] if "duelo" in e)["equipe"][0]["ps"] += 1
+        with self.assertRaisesRegex(ValueError, "controle de Surf"):
+            conferir_niveis.surf_control(base, test)
 
     def test_continue_em_kanto_sem_regiao(self):
         def edit(d):

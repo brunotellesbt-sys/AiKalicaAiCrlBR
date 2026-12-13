@@ -2,11 +2,12 @@
 
 import argparse
 import ctypes
+import struct
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
-from ilhas import BUILD, ROOT, Regional, Services
+from ilhas import HARDEN, ROOT, Regional, Services
 
 # isort: split
 from jornada import ACTIVE, FIELD, PARTY, digest, roster
@@ -53,6 +54,10 @@ def prepare(g, level):
     svc.native(0x081C7020)
     c.write8(0x020365C4, 0)
     for sid, n in team(level):
+        # Em Cerulean, as ações dos NPCs podem alterar o sorteio durante
+        # a limpeza da equipe. Reiniciar a sequência antes de cada criação.
+        if level == 10:
+            seed(c, 226 + sid)
         assert svc.native(0x0820EAA0, sid, n, 0) == 0
     c.write8(0x02036FD5, 1)
     party = roster(c)
@@ -62,11 +67,33 @@ def prepare(g, level):
     print("jogador", [(p["especie"], p["golpes"]) for p in party], flush=True)
 
 
+def surf(g):
+    # Controle isolado dos dois primeiros encontros. Só na RAM, no mesmo slot
+    # de Water Gun, com 15 PP e o checksum do registro recalculado.
+    c = g.c
+    start, key, data = Services(g).block(PARTY, 1)
+    old = sum(struct.unpack("<6H", data))
+    slot = struct.unpack_from("<4H", data).index(55)
+    assert data[8 + slot] == 25
+    struct.pack_into("<H", data, 2 * slot, 57)
+    data[8 + slot] = 15
+    checksum = c.read16(PARTY + 28) + sum(struct.unpack("<6H", data)) - old
+    c.write16(PARTY + 28, checksum & 65535)
+    for i, (word,) in enumerate(struct.iter_unpack("<I", data)):
+        c.write32(start + 4 * i, word ^ key)
+    assert Services(g).block(PARTY, 1)[2] == data
+    g.meta["antes_surf_sha256"] = g.meta["equipe_sha256"]
+    g.meta["equipe_sha256"] = digest(bytes(c.read8(PARTY + i) for i in range(600)))
+
+
 def pick(c):
     # Uma regra para as duas edições. Não insistir em Água contra Water Absorb,
     # em Normal contra Duskull nem em Protect quando há golpe direto disponível.
     moves = {c.read16(ACTIVE + 12 + 2 * i): i for i in range(4) if c.read8(ACTIVE + 37 + i)}
     target = c.read16(ACTIVE + 140)
+    # Aplicar a mesma prioridade da posição de Water Gun a Surf.
+    if 57 in moves:
+        moves[55] = moves[57]
     priorities = {
         123: (157, 88, 422, 16),
         176: (157, 88, 422),
@@ -127,7 +154,7 @@ class Trial(Regional):
         super().capture(name)
 
 
-def sample(c, rom, rom_sha, output, ed, idx, roll):
+def sample(c, rom, rom_sha, output, ed, idx, roll, with_surf):
     source, button, badges, bit, trainer, level = CASES[idx]
     raw = battery_bytes(source)
     with TemporaryDirectory() as tmp:
@@ -138,14 +165,20 @@ def sample(c, rom, rom_sha, output, ed, idx, roll):
             g.output = output / ed / str(trainer) / str(roll)
             g.output.mkdir(parents=True, exist_ok=True)
             g.inputs, g.steps = [], []
-            g.meta = dict(
-                edicao=ed, rom_sha256=rom_sha, bateria=source, bateria_sha256=digest(raw), semente=roll
-            )
+            g.meta = {
+                "edicao": ed,
+                "rom_sha256": rom_sha,
+                "bateria": source,
+                "bateria_sha256": digest(raw),
+                "semente": roll,
+            }
             g.fast_text()
             wins = g.var(0x40FF)
             g.capture("origem")
             assert g.badges() == badges and not wins & (1 << bit)
             prepare(g, level)
+            if with_surf:
+                surf(g)
             if bit == 7:
                 g.locate((37, 32), (23, 9))
             start = g.location()
@@ -160,6 +193,9 @@ def sample(c, rom, rom_sha, output, ed, idx, roll):
                     if not g.unlocked():
                         break
                     g.walk(DOWN)
+            if bit == 0:
+                # Nenhum movimento em Cerulean deve consumir o sorteio do rival.
+                seed(c, roll)
             report = g.fight("duelo", move_selector=pick)
             assert report["treinador"] == trainer and g.badges() == badges
             assert g.var(0x40FF) == (wins | (1 << bit) if report["resultado"] == 1 else wins)
@@ -178,7 +214,8 @@ def main():
         raise RuntimeError("Execute sem -O")
     p = argparse.ArgumentParser()
     p.add_argument("--roms", type=Path, default=ROOT.parents[2] / "roms")
-    p.add_argument("edition", choices=list(BUILD))
+    p.add_argument("--surf", action="store_true")
+    p.add_argument("edition", choices=list(HARDEN))
     p.add_argument("bridge", type=Path)
     p.add_argument("output", type=Path)
     p.add_argument("roll", type=int)
@@ -189,12 +226,15 @@ def main():
         name: sha
         for sha, name in (line.split() for line in (rom.parent / "SHA256SUMS").read_text().splitlines())
     }
-    assert digest(rom.read_bytes()) == published[rom.name]
+    assert digest(rom.read_bytes()) == published[rom.name] == HARDEN[args.edition]["rom_sha256"]
     c = ctypes.CDLL(str(args.bridge.resolve()))
     c.read32.restype = ctypes.c_uint32
     c.image.restype = ctypes.c_void_p
-    for idx in args.cases or range(len(CASES)):
-        sample(c, rom, published[rom.name], args.output, args.edition, idx, args.roll)
+    output = args.output / "surf" if args.surf else args.output
+    count = 2 if args.surf else len(CASES)
+    for idx in args.cases or range(count):
+        assert 0 <= idx < count
+        sample(c, rom, published[rom.name], output, args.edition, idx, args.roll, args.surf)
 
 
 if __name__ == "__main__":
