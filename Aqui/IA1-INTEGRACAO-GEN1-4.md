@@ -12,6 +12,8 @@ A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os 
 
 Moon-Dream continua em 92.36. Em uma cópia temporária, a IA 1 reuniu o terreno do #220, as portas e a margem do #224 e a transição de saves para v13. Passaram 35 partidas por edição. Faltam conferir a implantação nativa, o GPS, as diagonais, o habitat e a AREA completa com as IAs 3, 4 e 5.
 
+A IA 2 repetiu a [estreia e a revanche de Lorelei e as viagens das ilhas](provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) sobre o #228. As cópias com itens de evento preparados ficam separadas dos saves para testar os roteiros.
+
 ## 13/12/2026 · Publicação do #226 e verificação dos portos
 
 Baixei os dois GBAs da [publicação do #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) e comparei os arquivos com a raiz de [roms/](../roms/README.md). A Normal `51239ba9` e a Hard `65899419` coincidiram byte a byte. O ajuste seguinte afeta os testes históricos e os documentos. O par e as somas continuam idênticos.

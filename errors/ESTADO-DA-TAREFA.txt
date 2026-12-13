@@ -99,6 +99,18 @@ Em Sea465 a tabela da AREA ainda apontava para (176,99) e a tela limitava a sele
 11/12/2026 · IA 3 · Saves anteriores ao recorte de Lavender
 As 1.836 casas cortadas não cobriam duas enseadas de Scene016. A busca por saída incluiu os tiles secos e identificou mais 25 e 330 posições isoladas. A migração v11 recompilada inclui ambas e as três posições dos novos nadadores. As provas de campo distinguem a campanha pública #161, a candidata privada v11 e a conferência das coordenadas sobre o #169. A integração da campanha e a publicação seguem com a IA 1. Arquivos em Aqui/provas-gen1-4/ia3/lavender-v10/.
 
+13/12/2026 · IA 2 · Campanha e duelos nos pares do #226 e do #228
+
+Pedido literal — “Tem um novo alerta, continue”. O alerta #225 vale para cada PR. Conferir a última main, os dois jogos em roms/ e os documentos afetados. Se o jogo mudar, entregar no mesmo PR ambos os GBAs na raiz de roms/, o SHA256SUMS, a montagem e as provas. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 do #226 coincidiram com o Pages. Após o #227 e a integração de Harden no #228, repeti o teste na main 6b8a9bc9. Os novos downloads também coincidiram byte a byte com a pasta, Normal 37d8fa0f e Hard 1c5db7d2.
+
+A IA 1 integrou o #219 no #221. Nas duas versões testadas, os quatro saves antigos abriram a estreia ou a revanche correta de Lorelei. Depois de Porygon o distribuidor de Oldale ficou ausente e Lilycove só ofereceu Slateport e sair. Em cópias separadas preparei a distribuição do Eon Ticket e, após a primeira viagem, o Old Sea Map e sua autorização. Os quatro retornos finais preservaram Latios em A ou Latias em B e Mew no PC. Cada versão tem 32 SAVs e 172 telas.
+
+No #228, o controle venceu 8/24 na Normal e 4/24 na Hard. Dos 12 duelos adicionais com Surf, um mudou de resultado. O teste usou equipes geradas em memória. A suíte local passou com 1.246 testes e 50 pulados. Os 16 testes de controle das provas também passaram. Corrigi conferir_lorelei.py --integrada para ler os registros do #221 e impedir que a opção de empacotar substitua as provas do #219.
+
+Arquivos em Aqui/provas-ia2-gen1-4/crise-sootopolis. Conferir ilhas.py, conferir_ilhas.py, niveis.py, conferir_niveis.py e test_provas.py. Em ilhas-228/viagem, os ZIPs começam por f0c57e2f e 9ac6b309. Em niveis-228, duelos.tsv começa por 28ea00f9.
+
+Próximos testes — repetir as rotas 106 e 112 e o convés com outro inicial, trocas e cura. Para validar a obtenção dos dois itens de viagem, usar os saves de balcao quando os roteiros do cartógrafo e da marinheira estiverem aprovados e implementados.
+
 13/12/2026 · IA 2 · Continue em Kanto
 
 Pedido literal do autor — “Continue”. No #215 entrar pela porta de Lorelei com apenas o título de Hoenn exibia a luta 1164. Salvar na sala e reiniciar exibia 1470. A troca inversa ocorria com apenas o título de Kanto. O Continue carregava o cabeçalho sem restaurar isFrlg. A correção em mods/hoenn/gen1-4-regiao-continue recalcula a região com a mesma regra das portas. Na Normal b0da81dc e na Hard e0f73ed5, os mesmos quatro saves retomaram a luta correta. Provas em Aqui/provas-ia2-gen1-4/crise-sootopolis/DUAS-LIGAS.md.

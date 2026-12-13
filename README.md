@@ -6,6 +6,8 @@ Nas duas edições Gen 1–4, [a espuma acompanha os cantos norte de nove praias
 
 [Publicação do #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) conferida com os arquivos da época. [Provas da atualização seguinte](Aqui/integracao-ia1-pos-221/README.md). [Quatro portos e as travas da 18ª insígnia](Aqui/ia6-kanto/portos-226/README.md).
 
+[Pós-jogo nas duas edições](Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Duelos de Eren e Luffy com níveis próximos](Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
+
 ## Base de reconstrução e histórico
 
 As cinco edições da camada 172 incluem o reparo dos encontros terrestres nas
