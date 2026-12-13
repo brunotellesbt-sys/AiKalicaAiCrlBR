@@ -62,20 +62,33 @@ def survey(svc):
     return rows
 
 
-def campaign(svc, raw, indices=INDICES):
+def seed_trainer(c, idx):
+    # The four words written by SeedRng after 16 rounds of sfc32. Disable
+    # AdvanceRandom in the frame interrupt only. Random32 still rolls every
+    # level, personality and team choice normally inside the generator.
+    a, b, x = 0, 0, SEED + idx
+    for i in range(1, 17):
+        a, b, x = b ^ (b >> 9), (9 * x) & 0xFFFFFFFF, (((x << 21) | (x >> 11)) + a + b + i) & 0xFFFFFFFF
+    c.write8(0x02036FD5, 0)
+    for j, value in enumerate((a, b, x, 17)):
+        c.write32(0x03006C78 + 4 * j, value)
+
+
+def campaign(svc, raw):
     result = []
     tables = sources()
     decisions = {}
     for loc, level in ROUTES:
         context(svc, loc, 0, 1, level)
         rows = []
-        for idx in indices:
+        for idx in INDICES:
             off = BANK - 0x08000000 + idx * STRIDE
             label = raw[off + 34 : off + 48].split(b"\xff")[0]
             name = "".join(chr(65 + (v - 0xBB) % 26) if 0xBB <= v <= 0xEE else "-" for v in label)
             # Seed each input independently of other tests and boot timing.
-            svc.c.write32(0x03006C78, SEED + idx)
+            seed_trainer(svc.c, idx)
             count = generate(svc, idx, name)
+            svc.c.write8(0x02036FD5, 1)
             mons = [pokemon(svc, ENEMY + 100 * j) for j in range(count)]
             for sid, at, *slots in mons:
                 for move in set(slots[:4]) - {0} - legal(tables, sid, at):
