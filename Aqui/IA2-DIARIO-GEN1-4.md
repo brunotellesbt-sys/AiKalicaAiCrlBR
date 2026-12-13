@@ -6,7 +6,7 @@ Pedido literal — “Tem um novo alerta, continue”. Conferi o #225. Em cada P
 
 A IA 1 integrou o #219 no #221. As quatro partidas abriram a estreia ou a revanche correta de Lorelei. Após Porygon, o distribuidor não apareceu em Oldale e o porto só ofereceu Slateport e sair. O arquivo lilycove.sav preserva essa situação. Em cópias separadas preparei a distribuição do Eon Ticket e, depois de Southern Island, o mapa e a autorização de Faraway. As quatro partidas mantiveram Latios em A ou Latias em B e Mew no PC após voltar. O #227 preservou os dois GBAs.
 
-[Viagens, controles e 32 saves](provas-ia2-gen1-4/crise-sootopolis/ilhas-226/README.md) · ilhas.py e conferir_ilhas.py · ZIPs de viagem Normal a178281c e Hard 875bb66c. As duas entregas pela história aguardam decisão sobre o cartógrafo e a marinheira. Quando estiverem disponíveis, repetir o percurso sem preparar os itens. Próxima avaliação independente — comparar Normal e Hard com equipes de níveis próximos.
+[Viagens, controles e 32 saves](provas-ia2-gen1-4/crise-sootopolis/ilhas-226/README.md) · ilhas.py e conferir_ilhas.py · ZIPs de viagem Normal a178281c e Hard 875bb66c. As duas entregas pela história aguardam decisão sobre o cartógrafo e a marinheira. Quando estiverem disponíveis, repetir o percurso sem preparar os itens. Em niveis.py, o primeiro sorteio do #226 comparou os oito confrontos em ambas as edições com times gerados em memória. A suíte do #227 passou com 1.245 testes e 50 pulados. Próximo passo — conferir o par proposto pela IA 1 no #228, separar as versões e repetir a medição com mais sorteios.
 
 ## 13/12/2026 · Dois títulos nas quatro campanhas
 
