@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+[Quatro protagonistas, quatro ordens de portos e oito liberações da 18ª insígnia no #226](portos-226/README.md)
+
 [Progressão dos golpes nas duas regiões e nos portos](golpes-rivais/README.md) · [Patches Normal e Hard](../../mods/hoenn/gen1-4-rivais-golpes/README.md)
 
 [Os seis iniciais em 192 duelos, com e sem captura local](iniciais/README.md) · [Matriz por edição e adversário](iniciais/matriz.tsv)

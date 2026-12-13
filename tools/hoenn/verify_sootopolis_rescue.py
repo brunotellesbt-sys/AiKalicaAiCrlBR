@@ -6,7 +6,7 @@ import struct
 
 from package_review_rom import NAME as TEST_EDITION
 from prepare_sootopolis_rescue import LAYER
-from verify_atlas_route_pruning import DIRECTORY as ATLAS, ROOT, apply
+from verify_atlas_route_pruning import DIRECTORY as ATLAS, ROOT, apply, atlas_input
 from verify_pwt_complete_rosters import DIRECTORY as PWT
 from verify_pwt_official_review import checked
 from verify_versions import VARIANTS
@@ -37,7 +37,7 @@ def verify(directory=DIRECTORY, *, base_directory=None, output=None, consume=Non
         if base_directory is None:
             old = atlas[name]
             base = apply(checked(ATLAS / old['patch'], old['patch_sha256']),
-                         checked(ROOT / old['base'], old['base_sha256']))
+                         checked(atlas_input(old), old['base_sha256']))
             assert sha(base) == parent['base_sha256']
             base = apply(checked(PWT / (prefix + '-pwt-complete.bps'), parent['patch_sha256']), base)
         else:

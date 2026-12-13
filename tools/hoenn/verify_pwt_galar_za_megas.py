@@ -5,7 +5,7 @@ import json
 
 from prepare_pwt_galar_za_megas import LAYER, REFERENCE, load_review
 from pwt_catalog import eligible, load
-from verify_atlas_route_pruning import DIRECTORY as ATLAS, ROOT, apply
+from verify_atlas_route_pruning import DIRECTORY as ATLAS, ROOT, apply, atlas_input
 from verify_pwt_official_review import DIRECTORY as PREVIOUS, checked
 from verify_versions import VARIANTS
 
@@ -28,7 +28,7 @@ def verify(directory=DIRECTORY):
         cap = 4 if VARIANTS[name][0] == 493 else 9
         atlas = atlas_editions[name]
         base = apply(checked(ATLAS / atlas['patch'], atlas['patch_sha256']),
-                     checked(ROOT / atlas['base'], atlas['base_sha256']))
+                     checked(atlas_input(atlas), atlas['base_sha256']))
         assert hashlib.sha256(base).hexdigest() == atlas['rom_sha256'] == entry['base_sha256'], name
         prefix = name.removesuffix('.gba')
         raw = apply(checked(directory / (prefix + '-pwt-galar-za.bps'), entry['patch_sha256']), base)

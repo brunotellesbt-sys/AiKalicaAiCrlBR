@@ -4,7 +4,7 @@ import hashlib
 import json
 
 from prepare_pwt_official_parties import LAYER, OUTPUT, validate_review
-from verify_atlas_route_pruning import DIRECTORY as ATLAS, ROOT, apply
+from verify_atlas_route_pruning import DIRECTORY as ATLAS, ROOT, apply, atlas_input
 from verify_battle_interactions import verify_report as verify_interactions
 from verify_versions import VARIANTS
 
@@ -29,7 +29,7 @@ def verify(directory=DIRECTORY):
     assert report['editions'].keys() == set(VARIANTS)
     for name, edition in report['editions'].items():
         row = base_editions[name]
-        base = apply(checked(ATLAS / row['patch'], row['patch_sha256']), checked(ROOT / row['base'], row['base_sha256']))
+        base = apply(checked(ATLAS / row['patch'], row['patch_sha256']), checked(atlas_input(row), row['base_sha256']))
         assert hashlib.sha256(base).hexdigest() == row['rom_sha256'] == edition['base_sha256'], name
         prefix = name.removesuffix('.gba')
         patch = checked(directory / (prefix + '-pwt-review.bps'), edition['patch_sha256'])
