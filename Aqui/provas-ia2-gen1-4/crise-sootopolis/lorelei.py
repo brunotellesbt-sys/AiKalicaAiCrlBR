@@ -18,7 +18,11 @@ def scenario():
         if "--" + tag in sys.argv:
             sys.argv.remove("--" + tag)
             return tag, ROOT / "retorno", "pos-jogo.sav", PUBLIC
-    return "corrigida", ROOT / "lorelei-publica", "entrada.sav", BUILD
+    build = BUILD
+    if "--integrada" in sys.argv:
+        sys.argv.remove("--integrada")
+        build = json.loads((MOD / "gen1-4-escadas-ligas/manifest.json").read_bytes())
+    return "corrigida", ROOT / "lorelei-publica", "entrada.sav", build
 
 
 def duel(g, *, mode):

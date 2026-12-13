@@ -1,0 +1,24 @@
+{
+  "Normal": {
+    "parent_sha256": "c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+    "bps_sha256": "9b8aff116f054912e3751ed0b7bf85e5f3eefcdf15c3c33d200bf31dcf38b3da",
+    "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80",
+    "halls_sha256": "7bba130e1e2674dbbca65357cf32de8610fba3397a4fc8331ed8538d79527128",
+    "league_sha256": "b0da81dc5b44c8edb1b94f49baf4062ba15ff17b72142f27c3d6719f1bfa19fa",
+    "changed_bytes": {
+      "halls": 12642,
+      "continue": 42
+    }
+  },
+  "Hard": {
+    "parent_sha256": "80b6999de498499cd9950684e2e3262f68099e03749dd33f0265f4db1767ca21",
+    "bps_sha256": "219668082fbd5b13bdbbb742672fcb2be04b4d2a3177cd3f7f5eb6365592cea8",
+    "rom_sha256": "f2491fe4bd586fbfc3baf24e38b7d2f18191189cc75ff714d74a7621dae83064",
+    "halls_sha256": "301d165abc99cc02d489eae9b48dc2389d030944da7944dcfd4f3d6fccbbe2f1",
+    "league_sha256": "e0f73ed5eb15561958dcc87ebd23097d966fdb61b9c6e0e4c951beed86da23d0",
+    "changed_bytes": {
+      "halls": 12642,
+      "continue": 42
+    }
+  }
+}

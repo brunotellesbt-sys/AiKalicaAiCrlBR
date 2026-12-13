@@ -1,0 +1,4194 @@
+{
+  "maps": {
+    "edicao": "Normal",
+    "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80",
+    "retomadas": [
+      [
+        "campo/MAP_BATTLE_FRONTIER_BATTLE_DOME_LOBBY.sav",
+        58,
+        0
+      ],
+      [
+        "campo/MAP_BATTLE_FRONTIER_OUTSIDE_EAST.sav",
+        58,
+        0
+      ],
+      [
+        "campo/MAP_BATTLE_FRONTIER_OUTSIDE_WEST.sav",
+        58,
+        0
+      ],
+      [
+        "campo/MAP_BIRTH_ISLAND_EXTERIOR_FRLG.sav",
+        183,
+        1
+      ],
+      [
+        "campo/MAP_CELADON_CITY.sav",
+        94,
+        1
+      ],
+      [
+        "campo/MAP_CERULEAN_CITY.sav",
+        91,
+        1
+      ],
+      [
+        "campo/MAP_CINNABAR_ISLAND.sav",
+        96,
+        1
+      ],
+      [
+        "campo/MAP_DEWFORD_TOWN.sav",
+        2,
+        0
+      ],
+      [
+        "campo/MAP_EVER_GRANDE_CITY.sav",
+        15,
+        0
+      ],
+      [
+        "campo/MAP_FALLARBOR_TOWN.sav",
+        4,
+        0
+      ],
+      [
+        "campo/MAP_FIVE_ISLAND.sav",
+        147,
+        1
+      ],
+      [
+        "campo/MAP_FIVE_ISLAND_MEADOW.sav",
+        157,
+        1
+      ],
+      [
+        "campo/MAP_FIVE_ISLAND_RESORT_GORGEOUS.sav",
+        155,
+        1
+      ],
+      [
+        "campo/MAP_FORTREE_CITY.sav",
+        11,
+        0
+      ],
+      [
+        "campo/MAP_FUCHSIA_CITY.sav",
+        95,
+        1
+      ],
+      [
+        "campo/MAP_INDIGO_PLATEAU_EXTERIOR.sav",
+        97,
+        1
+      ],
+      [
+        "campo/MAP_JAGGED_PASS.sav",
+        76,
+        0
+      ],
+      [
+        "campo/MAP_JOURNEY_DEWFORD_PORT_ISLAND.sav",
+        22,
+        0
+      ],
+      [
+        "campo/MAP_LAVARIDGE_TOWN.sav",
+        3,
+        0
+      ],
+      [
+        "campo/MAP_LAVENDER_TOWN.sav",
+        92,
+        1
+      ],
+      [
+        "campo/MAP_LILYCOVE_CITY.sav",
+        12,
+        0
+      ],
+      [
+        "campo/MAP_LITTLEROOT_TOWN.sav",
+        0,
+        0
+      ],
+      [
+        "campo/MAP_MAUVILLE_CITY.sav",
+        9,
+        0
+      ],
+      [
+        "campo/MAP_MOSSDEEP_CITY.sav",
+        13,
+        0
+      ],
+      [
+        "campo/MAP_MT_CHIMNEY.sav",
+        56,
+        0
+      ],
+      [
+        "campo/MAP_MT_PYRE_EXTERIOR.sav",
+        65,
+        0
+      ],
+      [
+        "campo/MAP_NAVEL_ROCK_EXTERIOR_FRLG.sav",
+        170,
+        1
+      ],
+      [
+        "campo/MAP_OLDALE_TOWN.sav",
+        1,
+        0
+      ],
+      [
+        "campo/MAP_ONE_ISLAND.sav",
+        143,
+        1
+      ],
+      [
+        "campo/MAP_ONE_ISLAND_TREASURE_BEACH.sav",
+        151,
+        1
+      ],
+      [
+        "campo/MAP_PACIFIDLOG_TOWN.sav",
+        6,
+        0
+      ],
+      [
+        "campo/MAP_PALLET_TOWN.sav",
+        88,
+        1
+      ],
+      [
+        "campo/MAP_PETALBURG_CITY.sav",
+        7,
+        0
+      ],
+      [
+        "campo/MAP_PETALBURG_WOODS.sav",
+        59,
+        0
+      ],
+      [
+        "campo/MAP_PEWTER_CITY.sav",
+        90,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE1.sav",
+        101,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE10.sav",
+        110,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE101.sav",
+        16,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE102.sav",
+        17,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE103.sav",
+        18,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE104.sav",
+        19,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE106.sav",
+        21,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE107.sav",
+        22,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE109.sav",
+        24,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE11.sav",
+        111,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE110.sav",
+        25,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE111.sav",
+        26,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE112.sav",
+        27,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE113.sav",
+        28,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE114.sav",
+        29,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE115.sav",
+        30,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE116.sav",
+        31,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE117.sav",
+        32,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE118.sav",
+        33,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE119.sav",
+        34,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE12.sav",
+        112,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE120.sav",
+        35,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE121.sav",
+        36,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE122.sav",
+        37,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE123.sav",
+        38,
+        0
+      ],
+      [
+        "campo/MAP_ROUTE13.sav",
+        113,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE14.sav",
+        114,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE15.sav",
+        115,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE16.sav",
+        116,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE17.sav",
+        117,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE18.sav",
+        118,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE19.sav",
+        119,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE2.sav",
+        102,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE21_SOUTH.sav",
+        121,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE22.sav",
+        122,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE23.sav",
+        123,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE24.sav",
+        124,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE25.sav",
+        125,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE3.sav",
+        103,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE5.sav",
+        105,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE6.sav",
+        106,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE7.sav",
+        107,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE8.sav",
+        108,
+        1
+      ],
+      [
+        "campo/MAP_ROUTE9.sav",
+        109,
+        1
+      ],
+      [
+        "campo/MAP_RUSTBORO_CITY.sav",
+        10,
+        0
+      ],
+      [
+        "campo/MAP_SAFARI_ZONE_CENTER.sav",
+        136,
+        1
+      ],
+      [
+        "campo/MAP_SAFARI_ZONE_NORTH.sav",
+        57,
+        0
+      ],
+      [
+        "campo/MAP_SAFARI_ZONE_NORTHEAST.sav",
+        57,
+        0
+      ],
+      [
+        "campo/MAP_SAFARI_ZONE_NORTHWEST.sav",
+        57,
+        0
+      ],
+      [
+        "campo/MAP_SAFARI_ZONE_SOUTH.sav",
+        57,
+        0
+      ],
+      [
+        "campo/MAP_SAFARI_ZONE_SOUTHEAST.sav",
+        57,
+        0
+      ],
+      [
+        "campo/MAP_SAFARI_ZONE_SOUTHWEST.sav",
+        57,
+        0
+      ],
+      [
+        "campo/MAP_SAFFRON_CITY.sav",
+        98,
+        1
+      ],
+      [
+        "campo/MAP_SAFFRON_CITY_CONNECTION.sav",
+        98,
+        1
+      ],
+      [
+        "campo/MAP_SEVEN_ISLAND.sav",
+        148,
+        1
+      ],
+      [
+        "campo/MAP_SEVEN_ISLAND_SEVAULT_CANYON.sav",
+        165,
+        1
+      ],
+      [
+        "campo/MAP_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE.sav",
+        164,
+        1
+      ],
+      [
+        "campo/MAP_SEVEN_ISLAND_TANOBY_RUINS.sav",
+        166,
+        1
+      ],
+      [
+        "campo/MAP_SEVEN_ISLAND_TRAINER_TOWER.sav",
+        163,
+        1
+      ],
+      [
+        "campo/MAP_SIX_ISLAND.sav",
+        149,
+        1
+      ],
+      [
+        "campo/MAP_SIX_ISLAND_GREEN_PATH.sav",
+        160,
+        1
+      ],
+      [
+        "campo/MAP_SIX_ISLAND_RUIN_VALLEY.sav",
+        162,
+        1
+      ],
+      [
+        "campo/MAP_SIX_ISLAND_WATER_PATH.sav",
+        161,
+        1
+      ],
+      [
+        "campo/MAP_SKY_PILLAR_OUTSIDE.sav",
+        85,
+        0
+      ],
+      [
+        "campo/MAP_SKY_PILLAR_TOP.sav",
+        85,
+        0
+      ],
+      [
+        "campo/MAP_SLATEPORT_CITY.sav",
+        8,
+        0
+      ],
+      [
+        "campo/MAP_SOOTOPOLIS_CITY.sav",
+        14,
+        0
+      ],
+      [
+        "campo/MAP_SOUTHERN_ISLAND_EXTERIOR.sav",
+        73,
+        0
+      ],
+      [
+        "campo/MAP_SOUTHERN_ISLAND_INTERIOR.sav",
+        73,
+        0
+      ],
+      [
+        "campo/MAP_THREE_ISLAND.sav",
+        145,
+        1
+      ],
+      [
+        "campo/MAP_THREE_ISLAND_BOND_BRIDGE.sav",
+        153,
+        1
+      ],
+      [
+        "campo/MAP_TWO_ISLAND.sav",
+        144,
+        1
+      ],
+      [
+        "campo/MAP_TWO_ISLAND_CAPE_BRINK.sav",
+        152,
+        1
+      ],
+      [
+        "campo/MAP_VERDANTURF_TOWN.sav",
+        5,
+        0
+      ],
+      [
+        "campo/MAP_VERMILION_CITY.sav",
+        93,
+        1
+      ],
+      [
+        "campo/MAP_VIRIDIAN_CITY.sav",
+        89,
+        1
+      ],
+      [
+        "cruzado/MAP_LAVENDER_TOWN.sav",
+        92,
+        1
+      ],
+      [
+        "cruzado/MAP_ONE_ISLAND.sav",
+        143,
+        1
+      ],
+      [
+        "cruzado/MAP_ROUTE1.sav",
+        101,
+        1
+      ],
+      [
+        "cruzado/MAP_ROUTE116.sav",
+        31,
+        0
+      ],
+      [
+        "cruzado/MAP_SLATEPORT_CITY.sav",
+        8,
+        0
+      ],
+      [
+        "cruzado/MAP_VERMILION_CITY.sav",
+        93,
+        1
+      ]
+    ]
+  },
+  "lorelei": {
+    "A": {
+      "edicao": "Normal",
+      "ordem": "A",
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80",
+      "bateria": "A/entrada.sav",
+      "bateria_sha256": "5f51ce281b206f61cbff798b9e421e158315de025e96ca5975152f5d297a5f0e",
+      "etapas": [
+        {
+          "tela": {
+            "arquivo": "partida.png",
+            "grupo_numero": [
+              35,
+              75
+            ],
+            "xy": [
+              6,
+              7
+            ],
+            "entrada": 0
+          },
+          "estado": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "atores": {
+            "255": [
+              6,
+              7
+            ],
+            "1": [
+              6,
+              5
+            ]
+          },
+          "surf": false,
+          "resgate": 4,
+          "titas": 8,
+          "secao": 137,
+          "kanto": 1
+        },
+        {
+          "tela": {
+            "arquivo": "fala.png",
+            "grupo_numero": [
+              35,
+              75
+            ],
+            "xy": [
+              6,
+              6
+            ],
+            "entrada": 3
+          },
+          "estado": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "atores": {
+            "255": [
+              6,
+              6
+            ],
+            "1": [
+              6,
+              5
+            ]
+          },
+          "surf": false,
+          "resgate": 4,
+          "titas": 8,
+          "secao": 137,
+          "kanto": 1
+        },
+        {
+          "duelo": "lorelei",
+          "estado_inicial": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "equipe": [
+            {
+              "especie": 260,
+              "nivel": 38,
+              "ps": 132,
+              "maximo": 132,
+              "golpes": [
+                133,
+                58,
+                57,
+                249
+              ]
+            },
+            {
+              "especie": 46,
+              "nivel": 4,
+              "ps": 18,
+              "maximo": 18,
+              "golpes": [
+                10,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "especie": 316,
+              "nivel": 10,
+              "ps": 35,
+              "maximo": 35,
+              "golpes": [
+                1,
+                281,
+                139,
+                124
+              ]
+            },
+            {
+              "especie": 48,
+              "nivel": 6,
+              "ps": 24,
+              "maximo": 24,
+              "golpes": [
+                33,
+                50,
+                48,
+                0
+              ]
+            },
+            {
+              "especie": 23,
+              "nivel": 8,
+              "ps": 25,
+              "maximo": 25,
+              "golpes": [
+                35,
+                43,
+                40,
+                0
+              ]
+            },
+            {
+              "especie": 425,
+              "nivel": 9,
+              "ps": 36,
+              "maximo": 36,
+              "golpes": [
+                107,
+                310,
+                16,
+                116
+              ]
+            }
+          ],
+          "ataques": [
+            [
+              260,
+              86,
+              57
+            ],
+            [
+              260,
+              131,
+              249
+            ],
+            [
+              260,
+              238,
+              57
+            ],
+            [
+              260,
+              79,
+              57
+            ],
+            [
+              260,
+              90,
+              57
+            ]
+          ],
+          "treinador": 1164,
+          "adversarios": [
+            {
+              "especie": 86,
+              "nivel": 13,
+              "ps": 48,
+              "maximo": 48,
+              "golpes": [
+                401,
+                38,
+                529,
+                789
+              ]
+            },
+            {
+              "especie": 90,
+              "nivel": 11,
+              "ps": 27,
+              "maximo": 27,
+              "golpes": [
+                664,
+                333,
+                350,
+                420
+              ]
+            },
+            {
+              "especie": 79,
+              "nivel": 11,
+              "ps": 47,
+              "maximo": 47,
+              "golpes": [
+                94,
+                86,
+                401,
+                38
+              ]
+            },
+            {
+              "especie": 238,
+              "nivel": 9,
+              "ps": 32,
+              "maximo": 32,
+              "golpes": [
+                138,
+                58,
+                253,
+                94
+              ]
+            },
+            {
+              "especie": 131,
+              "nivel": 14,
+              "ps": 60,
+              "maximo": 60,
+              "golpes": [
+                573,
+                56,
+                842,
+                58
+              ]
+            }
+          ],
+          "resultado": 1,
+          "estado_final": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "apos": [
+            {
+              "especie": 260,
+              "nivel": 38,
+              "ps": 130,
+              "maximo": 132,
+              "golpes": [
+                133,
+                58,
+                57,
+                249
+              ]
+            },
+            {
+              "especie": 46,
+              "nivel": 4,
+              "ps": 18,
+              "maximo": 18,
+              "golpes": [
+                10,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "especie": 316,
+              "nivel": 10,
+              "ps": 35,
+              "maximo": 35,
+              "golpes": [
+                1,
+                281,
+                139,
+                124
+              ]
+            },
+            {
+              "especie": 48,
+              "nivel": 6,
+              "ps": 24,
+              "maximo": 24,
+              "golpes": [
+                33,
+                50,
+                48,
+                0
+              ]
+            },
+            {
+              "especie": 23,
+              "nivel": 8,
+              "ps": 25,
+              "maximo": 25,
+              "golpes": [
+                35,
+                43,
+                40,
+                0
+              ]
+            },
+            {
+              "especie": 425,
+              "nivel": 9,
+              "ps": 36,
+              "maximo": 36,
+              "golpes": [
+                107,
+                310,
+                16,
+                116
+              ]
+            }
+          ]
+        },
+        {
+          "tela": {
+            "arquivo": "lorelei-luta.png",
+            "grupo_numero": [
+              35,
+              75
+            ],
+            "xy": [
+              6,
+              6
+            ],
+            "entrada": 22
+          },
+          "estado": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "atores": {
+            "255": [
+              6,
+              6
+            ],
+            "1": [
+              6,
+              5
+            ]
+          },
+          "surf": false,
+          "resgate": 4,
+          "titas": 8,
+          "secao": 137,
+          "kanto": 1
+        },
+        {
+          "tela": {
+            "arquivo": "lorelei-fim.png",
+            "grupo_numero": [
+              35,
+              75
+            ],
+            "xy": [
+              6,
+              6
+            ],
+            "entrada": 115
+          },
+          "estado": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "atores": {
+            "255": [
+              6,
+              6
+            ],
+            "1": [
+              6,
+              5
+            ]
+          },
+          "surf": false,
+          "resgate": 4,
+          "titas": 8,
+          "secao": 137,
+          "kanto": 1
+        }
+      ],
+      "controles": [
+        [
+          64,
+          3,
+          25
+        ],
+        [
+          64,
+          1,
+          18
+        ],
+        [
+          1,
+          2,
+          115
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          128,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          16,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ]
+      ]
+    },
+    "B": {
+      "edicao": "Normal",
+      "ordem": "B",
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80",
+      "bateria": "B/entrada.sav",
+      "bateria_sha256": "ca08a742b30200f22d08d5ff588e18a9c3bf04108f632961f0112fdabde29049",
+      "etapas": [
+        {
+          "tela": {
+            "arquivo": "partida.png",
+            "grupo_numero": [
+              35,
+              75
+            ],
+            "xy": [
+              6,
+              7
+            ],
+            "entrada": 0
+          },
+          "estado": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "atores": {
+            "255": [
+              6,
+              7
+            ],
+            "1": [
+              6,
+              5
+            ]
+          },
+          "surf": false,
+          "resgate": 4,
+          "titas": 8,
+          "secao": 137,
+          "kanto": 1
+        },
+        {
+          "tela": {
+            "arquivo": "fala.png",
+            "grupo_numero": [
+              35,
+              75
+            ],
+            "xy": [
+              6,
+              6
+            ],
+            "entrada": 3
+          },
+          "estado": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "atores": {
+            "255": [
+              6,
+              6
+            ],
+            "1": [
+              6,
+              5
+            ]
+          },
+          "surf": false,
+          "resgate": 4,
+          "titas": 8,
+          "secao": 137,
+          "kanto": 1
+        },
+        {
+          "duelo": "lorelei",
+          "estado_inicial": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "equipe": [
+            {
+              "especie": 260,
+              "nivel": 38,
+              "ps": 133,
+              "maximo": 133,
+              "golpes": [
+                133,
+                58,
+                57,
+                249
+              ]
+            },
+            {
+              "especie": 46,
+              "nivel": 4,
+              "ps": 18,
+              "maximo": 18,
+              "golpes": [
+                10,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "especie": 316,
+              "nivel": 10,
+              "ps": 35,
+              "maximo": 35,
+              "golpes": [
+                1,
+                281,
+                139,
+                124
+              ]
+            },
+            {
+              "especie": 48,
+              "nivel": 6,
+              "ps": 24,
+              "maximo": 24,
+              "golpes": [
+                33,
+                50,
+                48,
+                0
+              ]
+            },
+            {
+              "especie": 23,
+              "nivel": 8,
+              "ps": 25,
+              "maximo": 25,
+              "golpes": [
+                35,
+                43,
+                40,
+                0
+              ]
+            },
+            {
+              "especie": 425,
+              "nivel": 9,
+              "ps": 36,
+              "maximo": 36,
+              "golpes": [
+                107,
+                310,
+                16,
+                116
+              ]
+            }
+          ],
+          "ataques": [
+            [
+              260,
+              86,
+              57
+            ],
+            [
+              260,
+              131,
+              249
+            ],
+            [
+              260,
+              238,
+              57
+            ],
+            [
+              260,
+              220,
+              57
+            ],
+            [
+              260,
+              90,
+              57
+            ]
+          ],
+          "treinador": 1470,
+          "adversarios": [
+            {
+              "especie": 86,
+              "nivel": 8,
+              "ps": 33,
+              "maximo": 33,
+              "golpes": [
+                401,
+                38,
+                529,
+                789
+              ]
+            },
+            {
+              "especie": 90,
+              "nivel": 11,
+              "ps": 27,
+              "maximo": 27,
+              "golpes": [
+                664,
+                333,
+                350,
+                420
+              ]
+            },
+            {
+              "especie": 220,
+              "nivel": 14,
+              "ps": 46,
+              "maximo": 46,
+              "golpes": [
+                89,
+                556,
+                38,
+                276
+              ]
+            },
+            {
+              "especie": 238,
+              "nivel": 14,
+              "ps": 45,
+              "maximo": 45,
+              "golpes": [
+                138,
+                58,
+                253,
+                94
+              ]
+            },
+            {
+              "especie": 131,
+              "nivel": 13,
+              "ps": 56,
+              "maximo": 56,
+              "golpes": [
+                573,
+                56,
+                842,
+                58
+              ]
+            }
+          ],
+          "resultado": 1,
+          "estado_final": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "apos": [
+            {
+              "especie": 260,
+              "nivel": 38,
+              "ps": 131,
+              "maximo": 133,
+              "golpes": [
+                133,
+                58,
+                57,
+                249
+              ]
+            },
+            {
+              "especie": 46,
+              "nivel": 4,
+              "ps": 18,
+              "maximo": 18,
+              "golpes": [
+                10,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "especie": 316,
+              "nivel": 10,
+              "ps": 35,
+              "maximo": 35,
+              "golpes": [
+                1,
+                281,
+                139,
+                124
+              ]
+            },
+            {
+              "especie": 48,
+              "nivel": 6,
+              "ps": 24,
+              "maximo": 24,
+              "golpes": [
+                33,
+                50,
+                48,
+                0
+              ]
+            },
+            {
+              "especie": 23,
+              "nivel": 8,
+              "ps": 25,
+              "maximo": 25,
+              "golpes": [
+                35,
+                43,
+                40,
+                0
+              ]
+            },
+            {
+              "especie": 425,
+              "nivel": 9,
+              "ps": 36,
+              "maximo": 36,
+              "golpes": [
+                107,
+                310,
+                16,
+                116
+              ]
+            }
+          ]
+        },
+        {
+          "tela": {
+            "arquivo": "lorelei-luta.png",
+            "grupo_numero": [
+              35,
+              75
+            ],
+            "xy": [
+              6,
+              6
+            ],
+            "entrada": 23
+          },
+          "estado": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "atores": {
+            "255": [
+              6,
+              6
+            ],
+            "1": [
+              6,
+              5
+            ]
+          },
+          "surf": false,
+          "resgate": 4,
+          "titas": 8,
+          "secao": 137,
+          "kanto": 1
+        },
+        {
+          "tela": {
+            "arquivo": "lorelei-fim.png",
+            "grupo_numero": [
+              35,
+              75
+            ],
+            "xy": [
+              6,
+              6
+            ],
+            "entrada": 118
+          },
+          "estado": {
+            "insignias": [
+              255,
+              255,
+              255
+            ],
+            "protagonista": 1,
+            "equipe": [
+              [
+                2555981050,
+                1896592681,
+                38
+              ],
+              [
+                919306380,
+                1896592681,
+                4
+              ],
+              [
+                3081547376,
+                1896592681,
+                10
+              ],
+              [
+                2224772051,
+                1896592681,
+                6
+              ],
+              [
+                1062552462,
+                1896592681,
+                8
+              ],
+              [
+                914303944,
+                1896592681,
+                9
+              ]
+            ],
+            "texto": 2,
+            "portos": 27983,
+            "viajantes": 13965,
+            "porygon": 0,
+            "reencontros": 28007,
+            "geometria": 12
+          },
+          "atores": {
+            "255": [
+              6,
+              6
+            ],
+            "1": [
+              6,
+              5
+            ]
+          },
+          "surf": false,
+          "resgate": 4,
+          "titas": 8,
+          "secao": 137,
+          "kanto": 1
+        }
+      ],
+      "controles": [
+        [
+          64,
+          3,
+          25
+        ],
+        [
+          64,
+          1,
+          18
+        ],
+        [
+          1,
+          2,
+          115
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          128,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          16,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          64,
+          2,
+          9
+        ],
+        [
+          32,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          26
+        ],
+        [
+          1,
+          2,
+          80
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ],
+        [
+          1,
+          2,
+          70
+        ]
+      ]
+    }
+  },
+  "routes": [
+    {
+      "room": [
+        83,
+        0
+      ],
+      "name": "JourneySanctuaryTempestades",
+      "old_sha256": "38ed880e243aca416b86787c16594423a49126f6905df086d5a22da29c86e79e",
+      "save_sha256": "44f3131ae6abd8be1bb6d31c35abdec31141267a395c7bfc2aedf6d55ee656fa",
+      "outside": [
+        90,
+        95
+      ],
+      "exit": [
+        20,
+        18
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            0
+          ],
+          "slot": 144,
+          "steps": 24,
+          "entry": [
+            14,
+            19
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            1
+          ],
+          "slot": 145,
+          "steps": 25,
+          "entry": [
+            10,
+            3
+          ],
+          "return": [
+            17,
+            16
+          ]
+        },
+        {
+          "room": [
+            97,
+            2
+          ],
+          "slot": 146,
+          "steps": 12,
+          "entry": [
+            10,
+            19
+          ],
+          "return": [
+            17,
+            4
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        1
+      ],
+      "name": "JourneySanctuaryAurora",
+      "old_sha256": "897f750bd197ebd1564ba057f23f7738962f782b6cc32b1c4c918cdcc7a2f3e7",
+      "save_sha256": "92e4b93c2e74734f04eb53181553380227176d279937326ea11ec5abac18fa6c",
+      "outside": [
+        90,
+        69
+      ],
+      "exit": [
+        21,
+        18
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            3
+          ],
+          "slot": 249,
+          "steps": 24,
+          "entry": [
+            18,
+            22
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            4
+          ],
+          "slot": 250,
+          "steps": 25,
+          "entry": [
+            7,
+            4
+          ],
+          "return": [
+            17,
+            16
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        2
+      ],
+      "name": "JourneySanctuaryVulcao",
+      "old_sha256": "0e9472fd4611d803c6667f009333bcfa0cd79f2c4213a962824f9b15da38b643",
+      "save_sha256": "b57e1bbc846315240fa40e60f5f8d5d306fb83bd003eea176393031da797b258",
+      "outside": [
+        90,
+        74
+      ],
+      "exit": [
+        18,
+        18
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            5
+          ],
+          "slot": 382,
+          "steps": 24,
+          "entry": [
+            20,
+            4
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            6
+          ],
+          "slot": 383,
+          "steps": 25,
+          "entry": [
+            5,
+            4
+          ],
+          "return": [
+            17,
+            16
+          ]
+        },
+        {
+          "room": [
+            97,
+            7
+          ],
+          "slot": 384,
+          "steps": 12,
+          "entry": [
+            16,
+            19
+          ],
+          "return": [
+            17,
+            4
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        3
+      ],
+      "name": "JourneySanctuaryTitans",
+      "old_sha256": "441dd3ac385b4ed547dcae1c45d06e1736d1ae03422b26644ee1b114bd9f11c4",
+      "save_sha256": "89d58729a1c6f35b2f188556d6137cc1b2bdd11cc1830603398d3f178f5fcb94",
+      "outside": [
+        90,
+        68
+      ],
+      "exit": [
+        20,
+        20
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            8
+          ],
+          "slot": 377,
+          "steps": 24,
+          "entry": [
+            12,
+            3
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            9
+          ],
+          "slot": 378,
+          "steps": 25,
+          "entry": [
+            10,
+            19
+          ],
+          "return": [
+            17,
+            16
+          ]
+        },
+        {
+          "room": [
+            97,
+            10
+          ],
+          "slot": 379,
+          "steps": 12,
+          "entry": [
+            18,
+            22
+          ],
+          "return": [
+            17,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            11
+          ],
+          "slot": 486,
+          "steps": 13,
+          "entry": [
+            7,
+            4
+          ],
+          "return": [
+            10,
+            10
+          ]
+        },
+        {
+          "room": [
+            97,
+            12
+          ],
+          "slot": 894,
+          "steps": 12,
+          "entry": [
+            20,
+            4
+          ],
+          "return": [
+            4,
+            16
+          ]
+        },
+        {
+          "room": [
+            97,
+            13
+          ],
+          "slot": 895,
+          "steps": 9,
+          "entry": [
+            5,
+            4
+          ],
+          "return": [
+            10,
+            19
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        4
+      ],
+      "name": "JourneySanctuaryFloresta",
+      "old_sha256": "1896f4274dad66c575e0b29549cb071afc8c2a3ad24b5cc554dafbbc135c80d5",
+      "save_sha256": "4267ba1fbb3842552cd3e5ff7560114877395f6e9de30070d69ca3dc78c0e700",
+      "outside": [
+        92,
+        35
+      ],
+      "exit": [
+        19,
+        18
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            14
+          ],
+          "slot": 251,
+          "steps": 24,
+          "entry": [
+            18,
+            19
+          ],
+          "return": [
+            4,
+            4
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        5
+      ],
+      "name": "JourneySanctuaryEclipse",
+      "old_sha256": "1fdccebd83c25241348e68502cb79726354e1f05cc0b83d348fbdda81edfd122",
+      "save_sha256": "84ff10abf3994762c820bfe7b1fac2b7265e24e6a967a5b2a0c20516e336e0e7",
+      "outside": [
+        92,
+        36
+      ],
+      "exit": [
+        20,
+        18
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            15
+          ],
+          "slot": 488,
+          "steps": 24,
+          "entry": [
+            14,
+            3
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            16
+          ],
+          "slot": 491,
+          "steps": 25,
+          "entry": [
+            10,
+            19
+          ],
+          "return": [
+            17,
+            16
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        6
+      ],
+      "name": "JourneySanctuaryDragoes",
+      "old_sha256": "dd332cf58c2a66b10c98b815218063c01564477b9ea9821d573f1093d42a92c2",
+      "save_sha256": "88c84f685174cd249d9a836f2ca3999d127532b92009a4d78c9e3186b2d19125",
+      "outside": [
+        93,
+        90
+      ],
+      "exit": [
+        19,
+        18
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            17
+          ],
+          "slot": 643,
+          "steps": 24,
+          "entry": [
+            18,
+            22
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            18
+          ],
+          "slot": 644,
+          "steps": 25,
+          "entry": [
+            7,
+            4
+          ],
+          "return": [
+            17,
+            16
+          ]
+        },
+        {
+          "room": [
+            97,
+            19
+          ],
+          "slot": 646,
+          "steps": 12,
+          "entry": [
+            20,
+            4
+          ],
+          "return": [
+            17,
+            4
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        7
+      ],
+      "name": "JourneySanctuaryEstrelas",
+      "old_sha256": "4b891ef767d8f277db5cf38d3392abcbdfcc5d538dc2d25f7856c1647df3d1ea",
+      "save_sha256": "0e419b8f0166c31bfb0bbf283d052c370ec9a73dc4d64301a065deddb3ae463e",
+      "outside": [
+        93,
+        87
+      ],
+      "exit": [
+        26,
+        18
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            20
+          ],
+          "slot": 380,
+          "steps": 24,
+          "entry": [
+            5,
+            4
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            21
+          ],
+          "slot": 381,
+          "steps": 25,
+          "entry": [
+            20,
+            19
+          ],
+          "return": [
+            17,
+            16
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        8
+      ],
+      "name": "JourneySanctuaryCristais",
+      "old_sha256": "9c98c150f1c268e4b965a95f80a03e54b43056787659441b0c21394cef0b1d91",
+      "save_sha256": "058f40e40d5ae02aac4a9734efe80318d2c4b2977812bfe945c61f3fb43b60c0",
+      "outside": [
+        92,
+        60
+      ],
+      "exit": [
+        20,
+        18
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            22
+          ],
+          "slot": 480,
+          "steps": 24,
+          "entry": [
+            16,
+            3
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            23
+          ],
+          "slot": 481,
+          "steps": 25,
+          "entry": [
+            10,
+            19
+          ],
+          "return": [
+            17,
+            16
+          ]
+        },
+        {
+          "room": [
+            97,
+            24
+          ],
+          "slot": 482,
+          "steps": 12,
+          "entry": [
+            18,
+            22
+          ],
+          "return": [
+            17,
+            4
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        9
+      ],
+      "name": "JourneySanctuaryMares",
+      "old_sha256": "a22245bc7cf00ae1a56ab85855b282795bbf9d85d3dd54c12046fbf95b4d9a79",
+      "save_sha256": "99b59acc99ca60cfc6674926b3bd23603228cd4b464bca1bb142ce002c234096",
+      "outside": [
+        83,
+        10
+      ],
+      "exit": [
+        38,
+        11
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            25
+          ],
+          "slot": 489,
+          "steps": 24,
+          "entry": [
+            7,
+            4
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            26
+          ],
+          "slot": 490,
+          "steps": 25,
+          "entry": [
+            20,
+            4
+          ],
+          "return": [
+            17,
+            16
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        11
+      ],
+      "name": "JourneySanctuaryOrigens",
+      "old_sha256": "644ef3fe1fd75e951f73837e8fac438f48a9aa0191a5b70cda380e538cf4f0db",
+      "save_sha256": "a976ba81604ea6e998b6fdeb54ac3e981e0a871283813ce9510e9c4e400d1fa0",
+      "outside": [
+        83,
+        12
+      ],
+      "exit": [
+        38,
+        11
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            27
+          ],
+          "slot": 483,
+          "steps": 24,
+          "entry": [
+            5,
+            4
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            28
+          ],
+          "slot": 484,
+          "steps": 25,
+          "entry": [
+            22,
+            19
+          ],
+          "return": [
+            17,
+            16
+          ]
+        },
+        {
+          "room": [
+            97,
+            29
+          ],
+          "slot": 487,
+          "steps": 12,
+          "entry": [
+            18,
+            3
+          ],
+          "return": [
+            17,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            30
+          ],
+          "slot": 493,
+          "steps": 13,
+          "entry": [
+            10,
+            19
+          ],
+          "return": [
+            10,
+            10
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        13
+      ],
+      "name": "JourneySanctuaryProfundezas",
+      "old_sha256": "dfe4e882fb839bcab082b51f87b8cf76a241413cf6c0db2e3084ce2bf638644f",
+      "save_sha256": "ef1a17704b39ab13bc80f4c9a950e77fb8058257059125a13bfb05fbb22a91f7",
+      "outside": [
+        83,
+        14
+      ],
+      "exit": [
+        38,
+        11
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            31
+          ],
+          "slot": 641,
+          "steps": 24,
+          "entry": [
+            18,
+            22
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            32
+          ],
+          "slot": 642,
+          "steps": 25,
+          "entry": [
+            7,
+            4
+          ],
+          "return": [
+            17,
+            16
+          ]
+        },
+        {
+          "room": [
+            97,
+            33
+          ],
+          "slot": 645,
+          "steps": 12,
+          "entry": [
+            20,
+            4
+          ],
+          "return": [
+            17,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            34
+          ],
+          "slot": 905,
+          "steps": 13,
+          "entry": [
+            5,
+            4
+          ],
+          "return": [
+            10,
+            10
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        15
+      ],
+      "name": "JourneySanctuaryDimensoes",
+      "old_sha256": "6b9c4b5acc3479ac6c42994485d26d4e5e86be812a42e895fdebbd878a74dc81",
+      "save_sha256": "03dc2f693d0696ae9229551ceccfe8c29250e3eeb7890d45fcfb58d845c11080",
+      "outside": [
+        83,
+        16
+      ],
+      "exit": [
+        30,
+        65
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            35
+          ],
+          "slot": 789,
+          "steps": 24,
+          "entry": [
+            14,
+            21
+          ],
+          "return": [
+            4,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            36
+          ],
+          "slot": 790,
+          "steps": 25,
+          "entry": [
+            10,
+            3
+          ],
+          "return": [
+            17,
+            16
+          ]
+        },
+        {
+          "room": [
+            97,
+            37
+          ],
+          "slot": 791,
+          "steps": 12,
+          "entry": [
+            10,
+            21
+          ],
+          "return": [
+            17,
+            4
+          ]
+        },
+        {
+          "room": [
+            97,
+            38
+          ],
+          "slot": 792,
+          "steps": 13,
+          "entry": [
+            18,
+            22
+          ],
+          "return": [
+            10,
+            10
+          ]
+        },
+        {
+          "room": [
+            97,
+            39
+          ],
+          "slot": 800,
+          "steps": 12,
+          "entry": [
+            7,
+            4
+          ],
+          "return": [
+            4,
+            16
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    },
+    {
+      "room": [
+        83,
+        17
+      ],
+      "name": "JourneySanctuaryAbismo",
+      "old_sha256": "4a12661a58f3a0b4cd0fcad15f3149b84130a1774f93ffbac39a318dd9cb4cf6",
+      "save_sha256": "8fc48671804f4a8133f145e9a3b47c341a78709129158e7e1dbcc5b53ef827b3",
+      "outside": [
+        83,
+        18
+      ],
+      "exit": [
+        30,
+        65
+      ],
+      "branches": [
+        {
+          "room": [
+            97,
+            40
+          ],
+          "slot": 793,
+          "steps": 24,
+          "entry": [
+            20,
+            4
+          ],
+          "return": [
+            4,
+            4
+          ]
+        }
+      ],
+      "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80"
+    }
+  ],
+  "panoramas": {
+    "0": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "1": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "2": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "3": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "4": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "5": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "6": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "7": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "8": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "9": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "11": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "13": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "15": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    },
+    "17": {
+      "tiles_checked": 484,
+      "unchanged_inner_pixels": 85504
+    }
+  },
+  "campaign": {
+    "edition": "Normal",
+    "rom_sha256": "a889b106f6fa9e1f5292a227dd89d2dc9e3eb84a0a963f90c5bed7c13c29df80",
+    "locked": {
+      "488": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "491": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      },
+      "492": {
+        "hoenn": 7,
+        "kanto": 8,
+        "resultado": "mensagem de bloqueio"
+      }
+    },
+    "legacy": [
+      {
+        "dex": 488,
+        "save_sha256": "a8657c58cd5970501aa0c0d0cf837e03e5e6600dbde7862023a3c71dde1a49fb",
+        "tiles_per_continue": 575,
+        "returned": [
+          4,
+          4
+        ],
+        "exterior": [
+          20,
+          18
+        ]
+      },
+      {
+        "dex": 491,
+        "save_sha256": "a08db93964ac53637967a10a9753c6a9600d26677f2301bf602292fa8d732572",
+        "tiles_per_continue": 483,
+        "returned": [
+          17,
+          16
+        ],
+        "exterior": [
+          20,
+          18
+        ]
+      },
+      {
+        "dex": 492,
+        "save_sha256": "95abe9e39b3ff159be2d04df4b564e2e082a5b2b589e73bd9858220643b7104e",
+        "tiles_per_continue": 810,
+        "returned": [
+          5,
+          6
+        ],
+        "exterior": [
+          5,
+          6
+        ]
+      }
+    ],
+    "paths": [
+      {
+        "captures": [
+          {
+            "dex": 488,
+            "steps_in_hall": 25,
+            "save_sha256": "6a246c2d99a87ae37be3374f0a4c7fcb487abe82189d1c7dc0094aca7a6b8bf5",
+            "returned": [
+              4,
+              4
+            ]
+          },
+          {
+            "dex": 491,
+            "steps_in_hall": 25,
+            "save_sha256": "30f71897c31d7010dd3946979cc651d3cefd85ff4610d08c17fcebdb9d935b89",
+            "returned": [
+              17,
+              16
+            ]
+          }
+        ],
+        "outside": [
+          20,
+          18
+        ],
+        "area_dex": 491,
+        "area": [
+          182,
+          72
+        ]
+      },
+      {
+        "captures": [
+          {
+            "dex": 491,
+            "steps_in_hall": 10,
+            "save_sha256": "daa747d056cdc2e7cfd3d3af17c771a29d3642b372037aa7b330af88dbafe267",
+            "returned": [
+              17,
+              16
+            ]
+          },
+          {
+            "dex": 488,
+            "steps_in_hall": 25,
+            "save_sha256": "097e0e7d2bfa95b116552750fa257c0cd2eaf6709bb6e5a8e6254c0bac4b7d28",
+            "returned": [
+              4,
+              4
+            ]
+          }
+        ],
+        "outside": [
+          20,
+          18
+        ],
+        "area_dex": 488,
+        "area": [
+          182,
+          72
+        ]
+      },
+      {
+        "captures": [
+          {
+            "dex": 492,
+            "steps_in_hall": null,
+            "save_sha256": "bd49cccca57905d00960e5d35f34c292d47d011f65b08e31c0928821d87437c3",
+            "returned": [
+              5,
+              6
+            ]
+          }
+        ],
+        "outside": [
+          5,
+          6
+        ],
+        "area_dex": 492,
+        "area": [
+          68,
+          14
+        ]
+      }
+    ]
+  }
+}
