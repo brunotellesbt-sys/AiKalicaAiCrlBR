@@ -77,6 +77,10 @@ O mGBA completou os cinco concursos, as desistências nativas da arena do PWT e 
 
 Pedido do autor — “Continue”. A primeira chegada de Surf pela margem oeste terminava de volta ao mar após a despedida. A cena usava um passo para a esquerda na coluna zero. O reparo usa um giro no lugar nessa coluna. A chegada por terra conservou o passo original. O teste no mGBA abrange as duas edições, o SAVE e o Continue e as composições com a loja do #170 e os rivais do #174. A próxima rodada da IA 2 retoma os acessos de evento e o balanceamento da campanha. Evidências em Aqui/provas-ia2-gen1-4/acessos-dirigidos/. Hashes e patches em mods/hoenn/gen1-4-four-island/validation.json.
 
+13/12/2026 · IA 6 · Primeiros encontros em Kanto e Hoenn
+
+Pedido do autor — “continue”. Branch ia6/primeiros-rivais-gen1-4, base 23535967. Em Aqui/ia6-kanto/primeiros-rivais ficam a matriz de 24 partidas, os registros de 48 vitórias assistidas com Continue, as 24 tentativas com o primeiro ataque e os seis novos desafios após derrota e Continue. Em mods/hoenn/gen1-4-pallet-welcome estão os BPS do #210, os hashes e a composição local com #212 e #213. A IA 1 integra a correção de texto. Próximo lote da IA 6 — contrastar os demais iniciais e uma captura local nas duas edições com a mesma progressão.
+
 12/12/2026 · IA 6 · Abertura e retorno às casas de Sevii
 
 Pedido do autor — “continue”. Concluídos os 24 inícios do #200, as provas da Good Rod com os quatro protagonistas e o reparo local de 80.8 a 80.14. Branch ia6/quatro-aberturas-gen1-4. Provas em Aqui/ia6-kanto/quatro-aberturas e BPS em mods/hoenn/gen1-4-sevii-homes. Normal cee06239 e Hard 081eba44 sobre o #200. Com os PRs #204 e #205, Normal 03ff6b09 e Hard c2326a1d. O verificador das baterias e o dos 14 bytes passaram. A IA 1 integra e confere a distribuição. Seguem abertas as respostas em Aqui/roteiros-gen1-4/decisoes.md, a entrada de 17.0 e as campanhas completas. Próximo teste da IA 6 — comparar os primeiros rivais dos quatro protagonistas com as baterias novas.
