@@ -1,0 +1,2162 @@
+{
+  "Normal": {
+    "patch": {
+      "parent_sha256": "c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+      "rom_sha256": "7bba130e1e2674dbbca65357cf32de8610fba3397a4fc8331ed8538d79527128",
+      "bps_sha256": "e5245ec354adce992bcdf9bd542bf5be2811c4a2d0d5989adee5bb53a6774288",
+      "bytes_changed": 12642
+    },
+    "salas": [
+      {
+        "room": [
+          83,
+          0
+        ],
+        "name": "JourneySanctuaryTempestades",
+        "old_sha256": "7001d8529fa23cc4c73de93ce5839fb5163cbf0a10594c0bd32c782a8f0a8d26",
+        "save_sha256": "83d0e2ed216a88e57abdb005743b7e8726361be51bbdcc397f89e8737de5b43d",
+        "outside": [
+          90,
+          95
+        ],
+        "exit": [
+          20,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              0
+            ],
+            "slot": 144,
+            "steps": 24,
+            "entry": [
+              14,
+              19
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              1
+            ],
+            "slot": 145,
+            "steps": 25,
+            "entry": [
+              10,
+              3
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              2
+            ],
+            "slot": 146,
+            "steps": 12,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              17,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          1
+        ],
+        "name": "JourneySanctuaryAurora",
+        "old_sha256": "5b52260b2459dafad390d87c2e01862b6ca936819477bc55b297b889a7511bc5",
+        "save_sha256": "1076eb92ea5e6dda8f8b19648597e1d221a936b6c4eb8311ee44a07088d32c36",
+        "outside": [
+          90,
+          69
+        ],
+        "exit": [
+          21,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              3
+            ],
+            "slot": 249,
+            "steps": 24,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              4
+            ],
+            "slot": 250,
+            "steps": 25,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          2
+        ],
+        "name": "JourneySanctuaryVulcao",
+        "old_sha256": "457441dabe02e11466474e2d12bc42e58d1e192fd4893a939e01fec4b180e836",
+        "save_sha256": "c9215d65aa6c7b5e80c4112682b5d22ba63e5d7cc277d5aa84cddd7305ee4989",
+        "outside": [
+          90,
+          74
+        ],
+        "exit": [
+          18,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              5
+            ],
+            "slot": 382,
+            "steps": 24,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              6
+            ],
+            "slot": 383,
+            "steps": 25,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              7
+            ],
+            "slot": 384,
+            "steps": 12,
+            "entry": [
+              16,
+              19
+            ],
+            "return": [
+              17,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          3
+        ],
+        "name": "JourneySanctuaryTitans",
+        "old_sha256": "107dd191156c5abd29d74de5aa4ba1221f9a24982d3aada21e170dbebdd58a0b",
+        "save_sha256": "bb82d69ee854c88849ec389da70fdad180d02f7c149a89fbe7e8c43830dcc79a",
+        "outside": [
+          90,
+          68
+        ],
+        "exit": [
+          20,
+          20
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              8
+            ],
+            "slot": 377,
+            "steps": 24,
+            "entry": [
+              12,
+              3
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              9
+            ],
+            "slot": 378,
+            "steps": 25,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              10
+            ],
+            "slot": 379,
+            "steps": 12,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              17,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              11
+            ],
+            "slot": 486,
+            "steps": 13,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              10,
+              10
+            ]
+          },
+          {
+            "room": [
+              97,
+              12
+            ],
+            "slot": 894,
+            "steps": 12,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              4,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              13
+            ],
+            "slot": 895,
+            "steps": 9,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              10,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          4
+        ],
+        "name": "JourneySanctuaryFloresta",
+        "old_sha256": "aa09526b5744eb1c69f14f7faaa0af33bf82de468ac10565e04b9f73b933a09d",
+        "save_sha256": "8fe68d98825b1c00660f9c08df348a8464c0fec33a195cc7a980e3aeb43d02d3",
+        "outside": [
+          92,
+          35
+        ],
+        "exit": [
+          19,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              14
+            ],
+            "slot": 251,
+            "steps": 24,
+            "entry": [
+              18,
+              19
+            ],
+            "return": [
+              4,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          5
+        ],
+        "name": "JourneySanctuaryEclipse",
+        "old_sha256": "7fc34afa6fdb5af52d4ef64675cb6a99568abc59bf4a42fbff5cce32e7b0376b",
+        "save_sha256": "7825c291a08da2b8bb624c3724ec87d0b6fd934b13492f35d7f80bb03783b6e5",
+        "outside": [
+          92,
+          36
+        ],
+        "exit": [
+          20,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              15
+            ],
+            "slot": 488,
+            "steps": 24,
+            "entry": [
+              14,
+              3
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              16
+            ],
+            "slot": 491,
+            "steps": 25,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          6
+        ],
+        "name": "JourneySanctuaryDragoes",
+        "old_sha256": "7ef69e470389373d1bdc9f99e248a29c17ef221344324b6e0ab58cc2cec517b6",
+        "save_sha256": "5d4f8393cd3dac322ca56fcd9ac3e322872f559c041ddf271599f8642441198d",
+        "outside": [
+          93,
+          90
+        ],
+        "exit": [
+          19,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              17
+            ],
+            "slot": 643,
+            "steps": 24,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              18
+            ],
+            "slot": 644,
+            "steps": 25,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              19
+            ],
+            "slot": 646,
+            "steps": 12,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              17,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          7
+        ],
+        "name": "JourneySanctuaryEstrelas",
+        "old_sha256": "025b5cee4dec3ccd3c53e4a3ce2def6f79ede934ceb452195a894a2ed2fe3cc9",
+        "save_sha256": "774f6167c7fccb31c81ce27c1c16fbcfafd7fd20d66e4dd1ab55decdd1ed9dec",
+        "outside": [
+          93,
+          87
+        ],
+        "exit": [
+          26,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              20
+            ],
+            "slot": 380,
+            "steps": 24,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              21
+            ],
+            "slot": 381,
+            "steps": 25,
+            "entry": [
+              20,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          8
+        ],
+        "name": "JourneySanctuaryCristais",
+        "old_sha256": "074941ecf8feae18c4560f5fe9c8595883a457e97491cca8a93fa812187db9bc",
+        "save_sha256": "0100dc4f530cd657fb795fc90ce6c919f15def437de522076a4bccfd246db772",
+        "outside": [
+          92,
+          60
+        ],
+        "exit": [
+          20,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              22
+            ],
+            "slot": 480,
+            "steps": 24,
+            "entry": [
+              16,
+              3
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              23
+            ],
+            "slot": 481,
+            "steps": 25,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              24
+            ],
+            "slot": 482,
+            "steps": 12,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              17,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          9
+        ],
+        "name": "JourneySanctuaryMares",
+        "old_sha256": "74a4680b29fa434f03704f63133da20b61d40af27aa389d268b0a4173a626c98",
+        "save_sha256": "8ebb7892a4459f3f2ca51f5cb830ab8d2e667cb79201a705ba2eac3087051446",
+        "outside": [
+          83,
+          10
+        ],
+        "exit": [
+          38,
+          11
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              25
+            ],
+            "slot": 489,
+            "steps": 24,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              26
+            ],
+            "slot": 490,
+            "steps": 25,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          11
+        ],
+        "name": "JourneySanctuaryOrigens",
+        "old_sha256": "22107dd9e757ef4567d1e527497604e64526b5fd27b88641a7f6cd1f729d064f",
+        "save_sha256": "3e7f4aa65cf0d8c0942bbfd8e39c00c3810be6902cb84b3641ab9c066a0dbccd",
+        "outside": [
+          83,
+          12
+        ],
+        "exit": [
+          38,
+          11
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              27
+            ],
+            "slot": 483,
+            "steps": 24,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              28
+            ],
+            "slot": 484,
+            "steps": 25,
+            "entry": [
+              22,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              29
+            ],
+            "slot": 487,
+            "steps": 12,
+            "entry": [
+              18,
+              3
+            ],
+            "return": [
+              17,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              30
+            ],
+            "slot": 493,
+            "steps": 13,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              10,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          13
+        ],
+        "name": "JourneySanctuaryProfundezas",
+        "old_sha256": "ded1e968e31151759e50947a48adef88c2b4a0fdff6ac7994867b398a1c566a4",
+        "save_sha256": "ff92ccb2b6d9fe1f02ad003c3e265834adc197671cdb80bf510098cade7a31b1",
+        "outside": [
+          83,
+          14
+        ],
+        "exit": [
+          38,
+          11
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              31
+            ],
+            "slot": 641,
+            "steps": 24,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              32
+            ],
+            "slot": 642,
+            "steps": 25,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              33
+            ],
+            "slot": 645,
+            "steps": 12,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              17,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              34
+            ],
+            "slot": 905,
+            "steps": 13,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              10,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          15
+        ],
+        "name": "JourneySanctuaryDimensoes",
+        "old_sha256": "8d3b61925510ebda23c02fc147094987ed3e4316480c5d66bdcd1761877004c3",
+        "save_sha256": "b72bf67d0549b83b5164386e744abb51297040e97939704bf8963c16eb87d737",
+        "outside": [
+          83,
+          16
+        ],
+        "exit": [
+          30,
+          65
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              35
+            ],
+            "slot": 789,
+            "steps": 24,
+            "entry": [
+              14,
+              21
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              36
+            ],
+            "slot": 790,
+            "steps": 25,
+            "entry": [
+              10,
+              3
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              37
+            ],
+            "slot": 791,
+            "steps": 12,
+            "entry": [
+              10,
+              21
+            ],
+            "return": [
+              17,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              38
+            ],
+            "slot": 792,
+            "steps": 13,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              10,
+              10
+            ]
+          },
+          {
+            "room": [
+              97,
+              39
+            ],
+            "slot": 800,
+            "steps": 12,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              4,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          17
+        ],
+        "name": "JourneySanctuaryAbismo",
+        "old_sha256": "d790a4de51e4abbd99a6e56bd6da159cf000ec31edd06b09c57095cef8f89128",
+        "save_sha256": "593b82b6f09d8703c702888d9dd81c1e408061877e8e217592e3ca175971213b",
+        "outside": [
+          83,
+          18
+        ],
+        "exit": [
+          30,
+          65
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              40
+            ],
+            "slot": 793,
+            "steps": 24,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "campanha": {
+      "edition": "Normal",
+      "rom_sha256": "7bba130e1e2674dbbca65357cf32de8610fba3397a4fc8331ed8538d79527128",
+      "locked": {
+        "488": {
+          "hoenn": 7,
+          "kanto": 8,
+          "resultado": "mensagem de bloqueio"
+        },
+        "491": {
+          "hoenn": 7,
+          "kanto": 8,
+          "resultado": "mensagem de bloqueio"
+        },
+        "492": {
+          "hoenn": 7,
+          "kanto": 8,
+          "resultado": "mensagem de bloqueio"
+        }
+      },
+      "legacy": [
+        {
+          "dex": 488,
+          "save_sha256": "a8657c58cd5970501aa0c0d0cf837e03e5e6600dbde7862023a3c71dde1a49fb",
+          "tiles_per_continue": 575,
+          "returned": [
+            4,
+            4
+          ],
+          "exterior": [
+            20,
+            18
+          ]
+        },
+        {
+          "dex": 491,
+          "save_sha256": "a08db93964ac53637967a10a9753c6a9600d26677f2301bf602292fa8d732572",
+          "tiles_per_continue": 483,
+          "returned": [
+            17,
+            16
+          ],
+          "exterior": [
+            20,
+            18
+          ]
+        },
+        {
+          "dex": 492,
+          "save_sha256": "95abe9e39b3ff159be2d04df4b564e2e082a5b2b589e73bd9858220643b7104e",
+          "tiles_per_continue": 810,
+          "returned": [
+            5,
+            6
+          ],
+          "exterior": [
+            5,
+            6
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "captures": [
+            {
+              "dex": 488,
+              "steps_in_hall": 25,
+              "save_sha256": "4daafc175af874531e5e6066be98c2aedfb9f16898e70d5d5248a0dbb0422059",
+              "returned": [
+                4,
+                4
+              ]
+            },
+            {
+              "dex": 491,
+              "steps_in_hall": 25,
+              "save_sha256": "a9e6a13afe4c7368fe8cb6d8db4061d1166613e0472638a8e1ba52f39e60228f",
+              "returned": [
+                17,
+                16
+              ]
+            }
+          ],
+          "outside": [
+            20,
+            18
+          ],
+          "area_dex": 491,
+          "area": [
+            182,
+            72
+          ]
+        },
+        {
+          "captures": [
+            {
+              "dex": 491,
+              "steps_in_hall": 10,
+              "save_sha256": "594d9061faf00fc1765bfdf88006e8581ea54ec1a177450ebca690b896a8621b",
+              "returned": [
+                17,
+                16
+              ]
+            },
+            {
+              "dex": 488,
+              "steps_in_hall": 25,
+              "save_sha256": "73ed8520967d2d5eddb50d33f52fae1065042eafe2841e76fd9e4995dff5ae09",
+              "returned": [
+                4,
+                4
+              ]
+            }
+          ],
+          "outside": [
+            20,
+            18
+          ],
+          "area_dex": 488,
+          "area": [
+            182,
+            72
+          ]
+        },
+        {
+          "captures": [
+            {
+              "dex": 492,
+              "steps_in_hall": null,
+              "save_sha256": "e264814c1ae88df0f1c722a9f136f026cd9213f1a81b298f302e0d5cd65816a7",
+              "returned": [
+                5,
+                6
+              ]
+            }
+          ],
+          "outside": [
+            5,
+            6
+          ],
+          "area_dex": 492,
+          "area": [
+            68,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  "Hard": {
+    "patch": {
+      "parent_sha256": "80b6999de498499cd9950684e2e3262f68099e03749dd33f0265f4db1767ca21",
+      "rom_sha256": "301d165abc99cc02d489eae9b48dc2389d030944da7944dcfd4f3d6fccbbe2f1",
+      "bps_sha256": "bed6f66bea707f4ec444c10349888fb3587493b39bffea836f14a76107d57ef1",
+      "bytes_changed": 12642
+    },
+    "salas": [
+      {
+        "room": [
+          83,
+          0
+        ],
+        "name": "JourneySanctuaryTempestades",
+        "old_sha256": "ea44109c0a12fb50546e9434b7a7e458932f10d2db6d9ba51672753b752a26f3",
+        "save_sha256": "0d99616032e4173952bf6f476496b1960003e7cb04613211730b375b6dcc5b2e",
+        "outside": [
+          90,
+          95
+        ],
+        "exit": [
+          20,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              0
+            ],
+            "slot": 144,
+            "steps": 24,
+            "entry": [
+              14,
+              19
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              1
+            ],
+            "slot": 145,
+            "steps": 25,
+            "entry": [
+              10,
+              3
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              2
+            ],
+            "slot": 146,
+            "steps": 12,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              17,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          1
+        ],
+        "name": "JourneySanctuaryAurora",
+        "old_sha256": "049987562386560eca98d3ee033f4c2bf176c512d548ff076d0cfc2196cd0599",
+        "save_sha256": "3faefe5e5be711c2422fad5ea36fed32cbe9d59cf7d2382daa8f292a0af8e63f",
+        "outside": [
+          90,
+          69
+        ],
+        "exit": [
+          21,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              3
+            ],
+            "slot": 249,
+            "steps": 24,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              4
+            ],
+            "slot": 250,
+            "steps": 25,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          2
+        ],
+        "name": "JourneySanctuaryVulcao",
+        "old_sha256": "31d7a52188f751c55ccfb4a2bd8d5807e19f14b02096151afa265211c606db59",
+        "save_sha256": "ba7cf8fc83e1c8a831c48fff8b07accf3f6825f83c508a7154b63c50baecadd7",
+        "outside": [
+          90,
+          74
+        ],
+        "exit": [
+          18,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              5
+            ],
+            "slot": 382,
+            "steps": 24,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              6
+            ],
+            "slot": 383,
+            "steps": 25,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              7
+            ],
+            "slot": 384,
+            "steps": 12,
+            "entry": [
+              16,
+              19
+            ],
+            "return": [
+              17,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          3
+        ],
+        "name": "JourneySanctuaryTitans",
+        "old_sha256": "5f2e14a6e26990722b4390569eba90cbd3e91f801f66e4d23491245376d8cfa0",
+        "save_sha256": "66bbc9586c1c8158170093e365454b26d58f0ea1fd5be98d312b33f9be24e365",
+        "outside": [
+          90,
+          68
+        ],
+        "exit": [
+          20,
+          20
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              8
+            ],
+            "slot": 377,
+            "steps": 24,
+            "entry": [
+              12,
+              3
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              9
+            ],
+            "slot": 378,
+            "steps": 25,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              10
+            ],
+            "slot": 379,
+            "steps": 12,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              17,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              11
+            ],
+            "slot": 486,
+            "steps": 13,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              10,
+              10
+            ]
+          },
+          {
+            "room": [
+              97,
+              12
+            ],
+            "slot": 894,
+            "steps": 12,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              4,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              13
+            ],
+            "slot": 895,
+            "steps": 9,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              10,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          4
+        ],
+        "name": "JourneySanctuaryFloresta",
+        "old_sha256": "6ae313a8b1dda911caacb6a84d3b72f4ba10c82698443e478edc36c42b7cf929",
+        "save_sha256": "31d916656532a3e0eff1363dbc25fce713e83793dd0eef7250060bb496dfc64c",
+        "outside": [
+          92,
+          35
+        ],
+        "exit": [
+          19,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              14
+            ],
+            "slot": 251,
+            "steps": 24,
+            "entry": [
+              18,
+              19
+            ],
+            "return": [
+              4,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          5
+        ],
+        "name": "JourneySanctuaryEclipse",
+        "old_sha256": "9e0153b5903a8e94bd95e12e5f2dea137736e61dbb987966c235a38cd42539ab",
+        "save_sha256": "05e1b067818fbf0e89ce9f4a7586fd9591b3e6207314da5cd8545b6614ad243b",
+        "outside": [
+          92,
+          36
+        ],
+        "exit": [
+          20,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              15
+            ],
+            "slot": 488,
+            "steps": 24,
+            "entry": [
+              14,
+              3
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              16
+            ],
+            "slot": 491,
+            "steps": 25,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          6
+        ],
+        "name": "JourneySanctuaryDragoes",
+        "old_sha256": "ef07711302e70f5e20ec728f6a3053956ab6e1820929b9aea0b4d13bf099be5a",
+        "save_sha256": "e447137d6c6dd16f3e56ff173132e45ff623da153a5a7b985fb9bdd4d5064219",
+        "outside": [
+          93,
+          90
+        ],
+        "exit": [
+          19,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              17
+            ],
+            "slot": 643,
+            "steps": 24,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              18
+            ],
+            "slot": 644,
+            "steps": 25,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              19
+            ],
+            "slot": 646,
+            "steps": 12,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              17,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          7
+        ],
+        "name": "JourneySanctuaryEstrelas",
+        "old_sha256": "68a91118f3a2e723f57b741ae7874210aa0b44de3c0b7286bcb3805eba1087ed",
+        "save_sha256": "5e0a00e8be386d9192dcba2343bbb67a59453685831c6e085372923033d6564a",
+        "outside": [
+          93,
+          87
+        ],
+        "exit": [
+          26,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              20
+            ],
+            "slot": 380,
+            "steps": 24,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              21
+            ],
+            "slot": 381,
+            "steps": 25,
+            "entry": [
+              20,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          8
+        ],
+        "name": "JourneySanctuaryCristais",
+        "old_sha256": "9ec714d36a5ec47a204e742697032eeca1939da617d68fdd1322b33aedef8cc7",
+        "save_sha256": "d1fe4fe2b132a35718061018bb47ee0920a28709db6ace135181ee6addc156e7",
+        "outside": [
+          92,
+          60
+        ],
+        "exit": [
+          20,
+          18
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              22
+            ],
+            "slot": 480,
+            "steps": 24,
+            "entry": [
+              16,
+              3
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              23
+            ],
+            "slot": 481,
+            "steps": 25,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              24
+            ],
+            "slot": 482,
+            "steps": 12,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              17,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          9
+        ],
+        "name": "JourneySanctuaryMares",
+        "old_sha256": "275905ef4f90d884fbfad7ccdfb4c8513d391787360c6c8a6255c67ac8c36dfe",
+        "save_sha256": "3d24cd13045d77af9a5af5c12da8fb13b72901734f969338e1498dc94f33143b",
+        "outside": [
+          83,
+          10
+        ],
+        "exit": [
+          38,
+          11
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              25
+            ],
+            "slot": 489,
+            "steps": 24,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              26
+            ],
+            "slot": 490,
+            "steps": 25,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          11
+        ],
+        "name": "JourneySanctuaryOrigens",
+        "old_sha256": "34edd5e76f3b3c7e2e379ff2f2c54cdb95931266814dab3d08d5d08df34e82de",
+        "save_sha256": "90137887a6b701fe090d862d518c0572e33b1f56c36bbcdc99506c0cee3d1819",
+        "outside": [
+          83,
+          12
+        ],
+        "exit": [
+          38,
+          11
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              27
+            ],
+            "slot": 483,
+            "steps": 24,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              28
+            ],
+            "slot": 484,
+            "steps": 25,
+            "entry": [
+              22,
+              19
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              29
+            ],
+            "slot": 487,
+            "steps": 12,
+            "entry": [
+              18,
+              3
+            ],
+            "return": [
+              17,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              30
+            ],
+            "slot": 493,
+            "steps": 13,
+            "entry": [
+              10,
+              19
+            ],
+            "return": [
+              10,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          13
+        ],
+        "name": "JourneySanctuaryProfundezas",
+        "old_sha256": "ac0eb276d17d9a907b9e1d51ebc972fc09b8b518cfbf9c80d4f2070e217e1ed9",
+        "save_sha256": "0999e60f2686228a7c496135bf490be6d75617b2a4ed1538a261faf3d24062c0",
+        "outside": [
+          83,
+          14
+        ],
+        "exit": [
+          38,
+          11
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              31
+            ],
+            "slot": 641,
+            "steps": 24,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              32
+            ],
+            "slot": 642,
+            "steps": 25,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              33
+            ],
+            "slot": 645,
+            "steps": 12,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              17,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              34
+            ],
+            "slot": 905,
+            "steps": 13,
+            "entry": [
+              5,
+              4
+            ],
+            "return": [
+              10,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          15
+        ],
+        "name": "JourneySanctuaryDimensoes",
+        "old_sha256": "beeaad4ac63764fb974911fef0797481c3911de513df58f1aa0d44a7ca53a41a",
+        "save_sha256": "dd16233f1c40ee48b5211d799b58937c8d6af016403b8da80cd1b84e974e5cd4",
+        "outside": [
+          83,
+          16
+        ],
+        "exit": [
+          30,
+          65
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              35
+            ],
+            "slot": 789,
+            "steps": 24,
+            "entry": [
+              14,
+              21
+            ],
+            "return": [
+              4,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              36
+            ],
+            "slot": 790,
+            "steps": 25,
+            "entry": [
+              10,
+              3
+            ],
+            "return": [
+              17,
+              16
+            ]
+          },
+          {
+            "room": [
+              97,
+              37
+            ],
+            "slot": 791,
+            "steps": 12,
+            "entry": [
+              10,
+              21
+            ],
+            "return": [
+              17,
+              4
+            ]
+          },
+          {
+            "room": [
+              97,
+              38
+            ],
+            "slot": 792,
+            "steps": 13,
+            "entry": [
+              18,
+              22
+            ],
+            "return": [
+              10,
+              10
+            ]
+          },
+          {
+            "room": [
+              97,
+              39
+            ],
+            "slot": 800,
+            "steps": 12,
+            "entry": [
+              7,
+              4
+            ],
+            "return": [
+              4,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "room": [
+          83,
+          17
+        ],
+        "name": "JourneySanctuaryAbismo",
+        "old_sha256": "c4eaf5fd8809522d288d62078df91bf4ca45ab1b655facd11d7e27a4b5ab87b4",
+        "save_sha256": "bbc00d3adea46ff618f2a69c1da7d71963c9473b70868bae09355b856b7cad47",
+        "outside": [
+          83,
+          18
+        ],
+        "exit": [
+          30,
+          65
+        ],
+        "branches": [
+          {
+            "room": [
+              97,
+              40
+            ],
+            "slot": 793,
+            "steps": 24,
+            "entry": [
+              20,
+              4
+            ],
+            "return": [
+              4,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "campanha": {
+      "edition": "Hard",
+      "rom_sha256": "301d165abc99cc02d489eae9b48dc2389d030944da7944dcfd4f3d6fccbbe2f1",
+      "locked": {
+        "488": {
+          "hoenn": 7,
+          "kanto": 8,
+          "resultado": "mensagem de bloqueio"
+        },
+        "491": {
+          "hoenn": 7,
+          "kanto": 8,
+          "resultado": "mensagem de bloqueio"
+        },
+        "492": {
+          "hoenn": 7,
+          "kanto": 8,
+          "resultado": "mensagem de bloqueio"
+        }
+      },
+      "legacy": [
+        {
+          "dex": 488,
+          "save_sha256": "0bd366a46b1d8846601feb56eb1c0b0b3a7536fa2b69dcb10ddc7d0d816f4636",
+          "tiles_per_continue": 575,
+          "returned": [
+            4,
+            4
+          ],
+          "exterior": [
+            20,
+            18
+          ]
+        },
+        {
+          "dex": 491,
+          "save_sha256": "0bc569910ef7bb9bfda44977347e9ae96719ab291fd13d2f4d654a49c0f229db",
+          "tiles_per_continue": 483,
+          "returned": [
+            17,
+            16
+          ],
+          "exterior": [
+            20,
+            18
+          ]
+        },
+        {
+          "dex": 492,
+          "save_sha256": "578db869c34286337efa9b39ad82c8f386e9a4da15d099dbd3742ac7777381cc",
+          "tiles_per_continue": 810,
+          "returned": [
+            5,
+            6
+          ],
+          "exterior": [
+            5,
+            6
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "captures": [
+            {
+              "dex": 488,
+              "steps_in_hall": 25,
+              "save_sha256": "100d1833f18a7002b7f39a2b09f99207508edb41e25b9d572074e677e61a5283",
+              "returned": [
+                4,
+                4
+              ]
+            },
+            {
+              "dex": 491,
+              "steps_in_hall": 25,
+              "save_sha256": "16a5c8ae2737f986bfe083339b54aad905958ae4297e94fee6359a445b045daa",
+              "returned": [
+                17,
+                16
+              ]
+            }
+          ],
+          "outside": [
+            20,
+            18
+          ],
+          "area_dex": 491,
+          "area": [
+            182,
+            72
+          ]
+        },
+        {
+          "captures": [
+            {
+              "dex": 491,
+              "steps_in_hall": 10,
+              "save_sha256": "337733efb825b2fa68d04a4caf6fe0962e633d5bde681dcc2c46339586d1cde7",
+              "returned": [
+                17,
+                16
+              ]
+            },
+            {
+              "dex": 488,
+              "steps_in_hall": 25,
+              "save_sha256": "17803518d2da19ba3c50389017fa48d4b4705dc8eb496d24b064e99b7d64a54c",
+              "returned": [
+                4,
+                4
+              ]
+            }
+          ],
+          "outside": [
+            20,
+            18
+          ],
+          "area_dex": 488,
+          "area": [
+            182,
+            72
+          ]
+        },
+        {
+          "captures": [
+            {
+              "dex": 492,
+              "steps_in_hall": null,
+              "save_sha256": "bee7fc28c2c65945e66e640f0afee4a9550ab0ab68ee25ec77bf2e538619de55",
+              "returned": [
+                5,
+                6
+              ]
+            }
+          ],
+          "outside": [
+            5,
+            6
+          ],
+          "area_dex": 492,
+          "area": [
+            68,
+            14
+          ]
+        }
+      ]
+    }
+  }
+}

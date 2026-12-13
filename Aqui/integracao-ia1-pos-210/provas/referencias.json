@@ -1,0 +1,408 @@
+{
+  "Normal": {
+    "publica": "c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+    "piloto": "f3c1842d22f15b5184c71774c6a1b72dfba19ecf84d96d70639993265314c290",
+    "arquivos": {
+      "Pallet.sav": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "Lua.sav": "bd8a49ad6650bd84504b25ea2e6e2746e46c77efe0b6de9795ff66d44253680b",
+      "Darkrai-161.sav": "a08db93964ac53637967a10a9753c6a9600d26677f2301bf602292fa8d732572",
+      "A-atual.sav": "e7adfd4d89155313c6c059c4030de97f33dc9122091f04d72d47667bc229e2be",
+      "B-atual.sav": "ee91c0507394b8b4cff697f3fdd32da5471999d778e4b4485ece833ceccadc5f"
+    },
+    "testes": {
+      "publica": {
+        "inicio": {
+          "inicial": 7,
+          "quantidades": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "antes": [
+          {
+            "dex": 488,
+            "passos": 25,
+            "resultado": "bloqueio"
+          },
+          {
+            "dex": 491,
+            "passos": 10,
+            "resultado": "bloqueio"
+          }
+        ],
+        "legado": {
+          "darkrai": {
+            "local": "PC",
+            "posicao": 2,
+            "dex": 491,
+            "sha256": "c49b75d0f43e343c1e47137cf5862e90b89055b65526a3f9dfbd5ab0791b66e9"
+          },
+          "exterior": [
+            92,
+            36,
+            20,
+            18
+          ]
+        },
+        "liga": {
+          "A": {
+            "titulo": "Hoenn",
+            "equipe": "39001bac1fa911b86ca891a89ad00057d93882c50b03a1b22cd068ce68d01ed2",
+            "insignias": [
+              8,
+              8,
+              8
+            ],
+            "itens": [
+              [
+                792,
+                1
+              ],
+              [
+                793,
+                1
+              ],
+              [
+                794,
+                1
+              ]
+            ],
+            "sala": {
+              "dex": 488,
+              "passos": 25,
+              "resultado": "batalha"
+            }
+          },
+          "B": {
+            "titulo": "Kanto",
+            "equipe": "02e065f5851939d9d25b9e7f209430b30d125bc25ecea4e6ac4bf1722f949662",
+            "insignias": [
+              8,
+              8,
+              8
+            ],
+            "itens": [
+              [
+                792,
+                1
+              ],
+              [
+                793,
+                1
+              ],
+              [
+                794,
+                1
+              ]
+            ],
+            "sala": {
+              "dex": 491,
+              "passos": 10,
+              "resultado": "batalha"
+            }
+          }
+        }
+      },
+      "piloto": {
+        "inicio": {
+          "inicial": 7,
+          "quantidades": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "antes": [
+          {
+            "dex": 488,
+            "passos": 25,
+            "resultado": "bloqueio"
+          },
+          {
+            "dex": 491,
+            "passos": 10,
+            "resultado": "bloqueio"
+          }
+        ],
+        "legado": {
+          "darkrai": {
+            "local": "PC",
+            "posicao": 2,
+            "dex": 491,
+            "sha256": "c49b75d0f43e343c1e47137cf5862e90b89055b65526a3f9dfbd5ab0791b66e9"
+          },
+          "exterior": [
+            99,
+            1,
+            34,
+            20
+          ]
+        },
+        "liga": {
+          "A": {
+            "titulo": "Hoenn",
+            "equipe": "39001bac1fa911b86ca891a89ad00057d93882c50b03a1b22cd068ce68d01ed2",
+            "insignias": [
+              8,
+              8,
+              8
+            ],
+            "itens": [
+              [
+                792,
+                1
+              ],
+              [
+                793,
+                1
+              ],
+              [
+                794,
+                1
+              ]
+            ],
+            "sala": {
+              "dex": 488,
+              "passos": 25,
+              "resultado": "batalha"
+            }
+          },
+          "B": {
+            "titulo": "Kanto",
+            "equipe": "02e065f5851939d9d25b9e7f209430b30d125bc25ecea4e6ac4bf1722f949662",
+            "insignias": [
+              8,
+              8,
+              8
+            ],
+            "itens": [
+              [
+                792,
+                1
+              ],
+              [
+                793,
+                1
+              ],
+              [
+                794,
+                1
+              ]
+            ],
+            "sala": {
+              "dex": 491,
+              "passos": 10,
+              "resultado": "batalha"
+            }
+          }
+        }
+      }
+    }
+  },
+  "Hard": {
+    "publica": "80b6999de498499cd9950684e2e3262f68099e03749dd33f0265f4db1767ca21",
+    "piloto": "dea4c9ae216101fd9be5bdca74eea7d221fc9ca62de360fa114e233894d24ac0",
+    "arquivos": {
+      "Pallet.sav": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "Lua.sav": "a9bb77ac38c0573255ea2704b1ef23ce6895613d8619178295776d07238b187d",
+      "Darkrai-161.sav": "0bc569910ef7bb9bfda44977347e9ae96719ab291fd13d2f4d654a49c0f229db",
+      "A-atual.sav": "25f8ce4374589fac59007e501764e50f0568bdb0e975781fa5553bba4e533467",
+      "B-atual.sav": "ae9395e3c08d20e0f8782ccc722d3cf94069c9e81669e78d4abd4b52ff31b24e"
+    },
+    "testes": {
+      "publica": {
+        "inicio": {
+          "inicial": 7,
+          "quantidades": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "antes": [
+          {
+            "dex": 488,
+            "passos": 25,
+            "resultado": "bloqueio"
+          },
+          {
+            "dex": 491,
+            "passos": 10,
+            "resultado": "bloqueio"
+          }
+        ],
+        "legado": {
+          "darkrai": {
+            "local": "PC",
+            "posicao": 2,
+            "dex": 491,
+            "sha256": "e11d135778af24efe7bb2929573aa807a2c2d9d12b1af1984e94ddedfeabb7da"
+          },
+          "exterior": [
+            92,
+            36,
+            20,
+            18
+          ]
+        },
+        "liga": {
+          "A": {
+            "titulo": "Hoenn",
+            "equipe": "5b8db43c51d49ad9e84787c1336967f69f01e7253bebbbe7beefc4860fc9d2f5",
+            "insignias": [
+              8,
+              8,
+              8
+            ],
+            "itens": [
+              [
+                792,
+                1
+              ],
+              [
+                793,
+                1
+              ],
+              [
+                794,
+                1
+              ]
+            ],
+            "sala": {
+              "dex": 488,
+              "passos": 25,
+              "resultado": "batalha"
+            }
+          },
+          "B": {
+            "titulo": "Kanto",
+            "equipe": "4614b8dc8ac7fae39674aae464d4f16c12592c7283ea367cc549949ccf86aece",
+            "insignias": [
+              8,
+              8,
+              8
+            ],
+            "itens": [
+              [
+                792,
+                1
+              ],
+              [
+                793,
+                1
+              ],
+              [
+                794,
+                1
+              ]
+            ],
+            "sala": {
+              "dex": 491,
+              "passos": 10,
+              "resultado": "batalha"
+            }
+          }
+        }
+      },
+      "piloto": {
+        "inicio": {
+          "inicial": 7,
+          "quantidades": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "antes": [
+          {
+            "dex": 488,
+            "passos": 25,
+            "resultado": "bloqueio"
+          },
+          {
+            "dex": 491,
+            "passos": 10,
+            "resultado": "bloqueio"
+          }
+        ],
+        "legado": {
+          "darkrai": {
+            "local": "PC",
+            "posicao": 2,
+            "dex": 491,
+            "sha256": "e11d135778af24efe7bb2929573aa807a2c2d9d12b1af1984e94ddedfeabb7da"
+          },
+          "exterior": [
+            99,
+            1,
+            34,
+            20
+          ]
+        },
+        "liga": {
+          "A": {
+            "titulo": "Hoenn",
+            "equipe": "5b8db43c51d49ad9e84787c1336967f69f01e7253bebbbe7beefc4860fc9d2f5",
+            "insignias": [
+              8,
+              8,
+              8
+            ],
+            "itens": [
+              [
+                792,
+                1
+              ],
+              [
+                793,
+                1
+              ],
+              [
+                794,
+                1
+              ]
+            ],
+            "sala": {
+              "dex": 488,
+              "passos": 25,
+              "resultado": "batalha"
+            }
+          },
+          "B": {
+            "titulo": "Kanto",
+            "equipe": "4614b8dc8ac7fae39674aae464d4f16c12592c7283ea367cc549949ccf86aece",
+            "insignias": [
+              8,
+              8,
+              8
+            ],
+            "itens": [
+              [
+                792,
+                1
+              ],
+              [
+                793,
+                1
+              ],
+              [
+                794,
+                1
+              ]
+            ],
+            "sala": {
+              "dex": 491,
+              "passos": 10,
+              "resultado": "batalha"
+            }
+          }
+        }
+      }
+    }
+  }
+}
