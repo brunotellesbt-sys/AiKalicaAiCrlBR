@@ -1,3 +1,11 @@
+## 13/12/2026 · Publicação do #226 e verificação dos portos
+
+Baixei os dois GBAs da [publicação do #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) e comparei os arquivos com a raiz de [roms/](../roms/README.md). A Normal `51239ba9` e a Hard `65899419` coincidiram byte a byte. O ajuste seguinte afeta os testes históricos e os documentos. O par e as somas continuam idênticos.
+
+A IA 6 verificou [oito sequências dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md), com 32 duelos, 32 retomadas, 32 revisitas e 40 testes de porta. Os quatro protagonistas chegaram à 18ª insígnia disponível nas duas dificuldades. Os testes usaram partidas preparadas com 17 insígnias. A viagem completa e derrotas nos portos dessa versão seguem fora da amostra.
+
+A [execução da main](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170004926) registrou quatro falhas ao reconstruir PWT e Sootopolis. Os leitores independentes voltaram a usar as entradas 172 de `mods/hoenn/versions/` por meio de `atlas_input`. As somas de entrada e saída e os manifestos históricos não mudaram. Para reproduzir, rode `python3 -m unittest discover -s tools/hoenn -p 'test_pwt_catalog.py'` e repita com `test_sootopolis_rescue.py`.
+
 ## #226 · ROMs e documentação em cada PR da Gen 1–4
 
 O [alerta às seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) vale para todos os PRs. Os arquivos da [raiz de roms/](../roms/README.md) agora recebem a montagem jogável. As entradas históricas ficam em `mods/hoenn/versions/`. A prova local do [navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) registra os mesmos hashes ao jogar e baixar a Normal `51239ba9` e a Hard `65899419`. Depois da publicação, compare as duas respostas do Pages com `roms/SHA256SUMS`. As experiências separadas do #223 e do #224 ficam fora deste par.

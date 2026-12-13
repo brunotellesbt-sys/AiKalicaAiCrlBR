@@ -15,6 +15,7 @@
 
 | Referência | Estado conferido |
 | --- | --- |
+| Testes após o #226 | [Publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) conferida com os dois GBAs de roms/. [Oito sequências dos portos](ia6-kanto/portos-226/README.md) com 32 duelos e retomadas. A prova começa com 17 insígnias. |
 | #226 · Golpes dos rivais | [ROMs desta revisão](../roms/README.md) sobre o #221. Normal `51239ba9` e Hard `65899419`. [Montagem e regras](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [Prova de Jogar e Baixar](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) |
 | Início do projeto das seis IAs | O PR #125, de 30/11, organizou a equipe sobre a base jogável do #124, repartiu 1.615 IDs, registrou os roteiros e mediu o avanço rápido. O plano original estimava 840 h de trabalho e mais 360 h condicionais para novos capítulos. [Plano original](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4037467729fa85b9c874db672a09b169393efe98/Aqui/PLANO-SEIS-IAS-GEN1-4.md) |
 | Distribuição da IA 1 com escadas e Continue regional | Normal `a889b106` e Hard `f2491fe4`. Reúne os vestíbulos do #216 e a Liga do #219 no #215. [Reprodução](../mods/hoenn/gen1-4-escadas-ligas/README.md) · [Provas](../docs/design/ia1-escadas-ligas.md) |

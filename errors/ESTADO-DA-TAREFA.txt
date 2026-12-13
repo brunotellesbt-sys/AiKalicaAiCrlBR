@@ -1,3 +1,7 @@
+13/12/2026 · IA 6 · Portos e correção dos validadores após o #226
+
+Na main 7ab06a54, quatro testes avulsos leram a campanha atual no lugar da base 172. Corrigi os três leitores de PWT e o de Sootopolis. Os quatro testes voltaram a passar localmente com as somas originais. Baixei Normal e Hard da publicação do #226 e conferi igualdade com roms/. Os arquivos e hashes ficam iguais porque esta entrega altera apenas testes, provas e documentação. As oito sequências em Aqui/ia6-kanto/portos-226 confirmam as quatro vitórias, retomadas e liberação da porta para a 18ª insígnia.
+
 13/12/2026 · #226 · Alerta permanente #225 para IA 1 a IA 6
 
 Pedido do autor — “EMITA UM ALERTA PRA TODAS AS IAS FAZEREM ISSO, SEMPRE ATUALIZAR AS ROMS E OS DOCS. TEM UMA PASTA ROMS. ALI.”

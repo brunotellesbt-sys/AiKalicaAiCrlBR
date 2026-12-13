@@ -13,6 +13,8 @@ Guarde uma cópia do save e abra pelo Continue antes da luta. Estes arquivos já
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 
+**Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os dois arquivos acima. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
+
 ## Entrega de cada PR
 
 > [!WARNING]
