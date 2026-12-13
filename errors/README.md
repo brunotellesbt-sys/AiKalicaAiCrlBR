@@ -22,6 +22,8 @@ Na campanha Gen 1–4 do #200, a tela AREA de Finneon e Lumineon repetia o prime
 
 Na campanha Gen 1–4 do #183, a AREA de Wailmer e Wailord ainda desenhava oito pontos sobre a água retirada de Lavender. A correção elimina seis registros e desloca dois até a faixa navegável de Scene021. [Antes e depois, encontros por Surf e provas no mGBA](../Aqui/ia5-camaras-e-treino/lavender/README.md)
 
+Ao entrar em Pallet pela Rota 1 após vencer na Rota 103, Oak dizia que o jogador precisava de um Pokémon. No laboratório, até os rivais de Hoenn o chamavam de avô. A apresentação corrigida passou com os quatro protagonistas, incluindo o segundo inicial, a batalha e o Continue. [Falas e provas nas duas edições](../Aqui/ia6-kanto/primeiros-rivais/README.md) · [Patches e teste com #212 e #213](../mods/hoenn/gen1-4-pallet-welcome/README.md)
+
 No #200, ao entrar em casa pela rua nas sete ilhas de Sevii e apertar para baixo, o jogador permanecia em (5, 8). A ponta do tapete permite andar. Só o centro em (4, 8) tem o comportamento de saída. A candidata da IA 6 inverte os pontos de chegada 0 e 1 das salas de família. O retorno direto funcionou nas sete ilhas nas duas edições. Quem salvou em (5, 8) pode sair com esquerda e baixo. [Antes, depois e Continue](../Aqui/ia6-kanto/quatro-aberturas/README.md) · [BPS por versão](../mods/hoenn/gen1-4-sevii-homes/README.md)
 
 A ausência de uma porta fixa na lista de mapas não prova que o interior está fora de uso. O caminhão 25.40 recebe o jogador pelo NEW GAME. Já as saídas de 17.0 e 76.30 funcionam após Continue, mas voltar pelas fachadas leva aos portos. [Controles das duas aberturas e verificação das casas](../Aqui/ia6-kanto/interiores/README.md)

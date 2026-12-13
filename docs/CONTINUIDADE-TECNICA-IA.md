@@ -1,3 +1,7 @@
+## IA 1 · Tutor de Two Island e praias das cavernas
+
+Pedido literal do autor — “continue”. O montador da Gen 1–4 confere as saídas dos PRs #212, #213 e #214 e reproduz a combinação nas duas ordens. A verificação da distribuição lê as 16 baterias de aprendizado, compara os percursos das 18 ilhas com os testes isolados do #213 e exige a tabela AREA do #210 sem alterações. A cena de teste 99.1 continua fora da montagem. [Código e ensaios](../mods/hoenn/gen1-4-fachadas-tutor/README.md)
+
 ## IA 1 · Pesca e portas sobre a v12
 
 Pedido literal do autor — “Continue”. A IA 1 portou os 212 bytes de eventos do #204 e aplicou a variante `both` do #206. A montagem do Pages confere o SHA-256 do resultado com a referência da IA 6. Ao desfazer apenas os eventos de pesca em memória, a imagem precisa coincidir com a correção isolada das casas aplicada ao #205. As baterias de pesca e de Surf usadas na publicação foram gravadas na versão conjunta. [Patches, hashes e reprodução](../mods/hoenn/gen1-4-varas-sevii/README.md)
@@ -85,6 +89,12 @@ Os cinco concursos de Lilycove, o Battle Palace, a arena do PWT, Wallace e a cer
 ## 11/12/2026 · IA 2 confirma a falha na primeira chegada a Four Island e entrega o reparo
 
 Pedido do autor — “Continue”. Na Normal e na Hard públicas e na costa do #169, a cena do rival deslocava o jogador da coluna zero de volta ao mar. Nas duas candidatas corrigidas o jogador salvou em (0, 35), retomou em Surf e atravessou a divisa nos dois sentidos. O mesmo reparo foi exercitado sobre a base da loja (#170) e a do terceiro rival com a Good Rod (#174). A matriz da IA 2 traz os percursos dos 144 mapas e identifica os acessos pendentes. A IA 1 tem os hashes para a integração e publicação. À IA 2 restam ainda as salas com entrada por evento, o protótipo da Rota 104 e a comparação de campanha e duelos por ordem de ginásios. [Percursos, capturas e saves](../Aqui/provas-ia2-gen1-4/acessos-dirigidos/README.md) · [Patch e bases verificadas](../mods/hoenn/gen1-4-four-island/README.md)
+
+## 13/12/2026 · IA 6 · Primeiros rivais e chegada a Pallet
+
+Pedido do autor — “continue”. Em `ia6/primeiros-rivais-gen1-4`, as [24 partidas da abertura](../Aqui/ia6-kanto/primeiros-rivais/README.md) seguiram pelas Rotas 22 e 103 nas duas ordens. A base é o #210. As 48 vitórias assistidas persistiram no Continue e as seis derrotas repetidas com Red permitiram um novo desafio após salvar. As 24 tentativas à parte com o inicial de planta e o primeiro golpe terminaram em derrota. Próximo passo da IA 6 com as IAs 2 e 5 — variar inicial, estratégia e captura antes de avaliar mudanças de dificuldade.
+
+A [candidata de Pallet](../mods/hoenn/gen1-4-pallet-welcome/README.md) corrige a apresentação de Oak para quem chega com um parceiro de Hoenn. As oito partidas passaram pela cena, entrega, Rota 22 e Continue. A composição de 13/12 sobre `23535967` reproduziu o percurso de Red nas duas edições com os PRs #212 e #213. Os três BPS de cada edição partem do #210. A IA 1 pode conferir os hashes em `validation.json` e `joint.json` antes de integrar.
 
 ## 12/12/2026 · IA 6 · Abertura e casas das sete ilhas
 

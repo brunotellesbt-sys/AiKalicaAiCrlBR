@@ -36,13 +36,15 @@ def battery(data, digest, position, expected, stock):
     assert [sum(q ^ key for i, q in bag if i == item) for item in (102, 152, 137, 138)] == stock
 
 
-def verify(ed, z):
-    result = json.loads((HERE / f"{ed}.json").read_bytes())
-    manifest = json.loads((PACK / "manifest.json").read_bytes())[ed]
+def verify(ed, z, *, combined=False):
+    pack = PACK.parent / "gen1-4-fachadas-tutor" if combined else PACK
+    reports = pack / "native" if combined else HERE
+    result = json.loads((reports / f"{ed}.json").read_bytes())
+    manifest = json.loads((pack / "manifest.json").read_bytes())[ed]
     assert all(result[key] == digest for key, digest in manifest.items())
     base = json.loads((PACK.parent / "gen1-4-varas-sevii/manifest.json").read_bytes())[ed]
     assert manifest["parent_sha256"] == base["rom_sha256"]
-    assert manifest["bps_sha256"] == sha256((PACK / f"{ed}.bps").read_bytes()).hexdigest()
+    assert manifest["bps_sha256"] == sha256((pack / f"{ed}.bps").read_bytes()).hexdigest()
     seed = ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{ed.lower()}-24-insignias.sav"
     assert result["semente"] == sha256(seed.read_bytes()).hexdigest()
     pp = 9 if ed == "Normal" else 8

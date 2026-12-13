@@ -1,3 +1,7 @@
+IA 1 · Reaprendizado e contorno das cavernas
+
+Pedido literal do autor — “continue”. Em Two Island o tutor recusava Swampert e usava a posição da equipe para cobrar. Nas ilhas, o Continue podia restaurar a antiga rocha sobre a areia. As cinco falas de Pallet do #214 preservam os nomes dinâmicos e reconhecem a chegada de quem já tem um Pokémon. A combinação com o #212 e o #213 passou nas duas dificuldades, incluindo a desistência sem cobrança, Earthquake em Rusturf, as 18 portas e os saves na água e em terra. Ver mods/hoenn/gen1-4-fachadas-tutor/README.md.
+
 IA 1 · Pesca e chegada em casa
 
 Pedido literal do autor — “Continue”. Na v12 do #205, os pescadores podiam entregar duas Old Rod ou duas Super Rod. As sete casas de família de Sevii deixavam o jogador na ponta do tapete. Com o #204 e o #206, cada ordem de visita manteve uma vara e cada porta permitiu a saída direta. Os percursos de Surf e as três capturas foram repetidos nas duas Gen 1–4. Ver mods/hoenn/gen1-4-varas-sevii/README.md.
@@ -80,6 +84,10 @@ O mGBA completou os cinco concursos, as desistências nativas da arena do PWT e 
 11/12/2026 · IA 2 · Cena do rival na chegada a Four Island
 
 Pedido do autor — “Continue”. A primeira chegada de Surf pela margem oeste terminava de volta ao mar após a despedida. A cena usava um passo para a esquerda na coluna zero. O reparo usa um giro no lugar nessa coluna. A chegada por terra conservou o passo original. O teste no mGBA abrange as duas edições, o SAVE e o Continue e as composições com a loja do #170 e os rivais do #174. A próxima rodada da IA 2 retoma os acessos de evento e o balanceamento da campanha. Evidências em Aqui/provas-ia2-gen1-4/acessos-dirigidos/. Hashes e patches em mods/hoenn/gen1-4-four-island/validation.json.
+
+13/12/2026 · IA 6 · Primeiros encontros em Kanto e Hoenn
+
+Pedido do autor — “continue”. Branch ia6/primeiros-rivais-gen1-4, base 23535967. Em Aqui/ia6-kanto/primeiros-rivais ficam a matriz de 24 partidas, os registros de 48 vitórias assistidas com Continue, as 24 tentativas com o primeiro ataque e os seis novos desafios após derrota e Continue. Em mods/hoenn/gen1-4-pallet-welcome estão os BPS do #210, os hashes e a composição local com #212 e #213. A IA 1 integra a correção de texto. Próximo lote da IA 6 — contrastar os demais iniciais e uma captura local nas duas edições com a mesma progressão.
 
 12/12/2026 · IA 6 · Abertura e retorno às casas de Sevii
 
