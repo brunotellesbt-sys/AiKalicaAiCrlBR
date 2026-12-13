@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+[Quatro marcos de insígnias, 16 derrotas e 28 vitórias no #228](portos-228/README.md) · [Conferência dos downloads](portos-228/publicacao-228.json)
+
 [Quatro protagonistas, quatro ordens de portos e oito liberações da 18ª insígnia no #226](portos-226/README.md)
 
 [Progressão dos golpes nas duas regiões e nos portos](golpes-rivais/README.md) · [Patches Normal e Hard](../../mods/hoenn/gen1-4-rivais-golpes/README.md)

@@ -180,13 +180,13 @@ def friendship(ed):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--base228", type=Path)
+    p.add_argument("--base232", type=Path)
     p.add_argument("--roms", type=Path)
     p.add_argument("--tabela", type=Path)
     a = p.parse_args()
-    ref = json.loads((MOD.parent / "gen1-4-golpes-iniciais/rivais/manifest.json").read_bytes())
-    if a.base228 and not a.roms:
-        p.error("--base228 exige --roms")
+    ref = json.loads((MOD.parent / "gen1-4-curvas-praia/manifest.json").read_bytes())
+    if a.base232 and not a.roms:
+        p.error("--base232 exige --roms")
     result = []
     for ed in EDITIONS:
         name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
@@ -196,8 +196,8 @@ def main():
         if a.roms:
             raw = (a.roms / name).read_bytes()
             assert digest(raw) == meta["rom_sha256"]
-            if a.base228:
-                assert install((a.base228 / name).read_bytes(), ed) == raw
+            if a.base232:
+                assert install((a.base232 / name).read_bytes(), ed) == raw
             db = decode_database(raw, LAYOUT)
         else:
             # Only the ordered positive levels used by the replacements are

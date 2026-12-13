@@ -1,6 +1,6 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
-**Gen 1–4 Normal e Hard · 13/12/2026.** A [revisão dos golpes manuais](golpes/manuais/README.md) aplica o [alerta #225](../../roms/README.md#entrega-de-cada-pr) ao par do #228. Inclui os downloads, a montagem e as provas da campanha e do PWT. O trabalho desta rodada se limita às duas Gen 1–4.
+**Gen 1–4 Normal e Hard · 13/12/2026.** A [revisão dos golpes manuais](golpes/manuais/README.md) aplica o [alerta #225](../../roms/README.md#entrega-de-cada-pr) ao par do #232. Inclui os downloads, a montagem e as provas da campanha e do PWT. O trabalho desta rodada se limita às duas Gen 1–4.
 
 ## Golpes de Scarlet e Violet nas cinco ROMs
 

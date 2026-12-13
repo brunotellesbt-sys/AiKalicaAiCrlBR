@@ -4,9 +4,13 @@
 
 Os [golpes dos treinadores](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) acompanham o nível sorteado na campanha. Para ver o ajuste, carregue o save antes do desafio. Lanturn de Dianne passa a usar Muddy Water e Owen tem os golpes de Nidorino e Nidorina corrigidos. O Wailmer de Lucas usa Whirlpool até aprender Astonish no nível 6.
 
+A areia contorna a parte de trás da Moon-Dream Cave em Five Island. Em outras nove ilhas, os degraus a noroeste e nordeste agora têm a borda de espuma completa. [Conferir as capturas no jogo](../Aqui/provas-gen1-4/ia4/curvas/README.md)
+
 Ao gerar um Metapod diretamente, ele recebe Harden com 30 PP. [Como recuperar o golpe em saves antigos](../mods/hoenn/gen1-4-golpes-iniciais/README.md)
 
 O [guia da pasta de ROMs](../roms/README.md) explica como verificar a versão. A [progressão dos golpes dos rivais](../mods/hoenn/gen1-4-rivais-golpes/README.md) já está nas duas ROMs da revisão. O [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) identifica a versão publicada.
+
+[Vitórias exigidas para a 7ª, 11ª, 15ª e 18ª insígnias](badge-story.md#ordem-dos-portos-e-a-18ª-insígnia) · [Derrotas, revanches e troca de porto no #228](../Aqui/ia6-kanto/portos-228/README.md)
 
 [Oito sequências dos portos na Gen 1–4](../Aqui/ia6-kanto/portos-226/README.md) · [Conferência da publicação do #226](../Aqui/IA1-INTEGRACAO-GEN1-4.md)
 

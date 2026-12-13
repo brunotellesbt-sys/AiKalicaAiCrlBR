@@ -6,7 +6,7 @@ Um Metapod gerado diretamente podia começar sem golpes. O ajuste dá **Harden c
 
 ## Etapa do #228 sobre o #226
 
-Esta etapa produz a entrada dos [golpes dos treinadores](../gen1-4-golpes-manuais/README.md). Para repetir a comparação histórica, defina `base228` conforme aquele guia.
+O #228 serve de entrada para as [curvas das praias](../gen1-4-curvas-praia/README.md) do #232. A etapa seguinte aplica os [golpes dos treinadores](../gen1-4-golpes-manuais/README.md). Para a comparação histórica, defina `base228` conforme o guia de montagem dos golpes.
 
 Os [dois arquivos completos](../../../roms/README.md) já incluem a correção e a progressão dos rivais. Para atualizar cópias do #226, confira o [manifesto da integração](rivais/manifest.json). Se usar uma edição anterior, prefira o download completo.
 

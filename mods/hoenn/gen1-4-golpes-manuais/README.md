@@ -1,11 +1,11 @@
 # Gen 1–4 · Golpes dos treinadores da campanha
 
-Os [downloads completos](../../../roms/README.md) incluem os rivais do #226, o Harden do #228 e esta alteração. Para jogar, guarde uma cópia do save e carregue pelo menu Continue antes da luta. A equipe é gerada no início do confronto.
+Os [downloads completos](../../../roms/README.md) incluem os rivais do #226, o Harden do #228, as curvas do #232 e esta alteração. Para jogar, guarde uma cópia do save e carregue pelo menu Continue antes da luta. A equipe é gerada no início do confronto.
 
-| BPS sobre o [#228](../gen1-4-golpes-iniciais/rivais/manifest.json) | Início do SHA-256 de entrada | SHA-256 de saída |
+| BPS sobre o [#232](../gen1-4-curvas-praia/manifest.json) | Início do SHA-256 de entrada | SHA-256 de saída |
 | --- | --- | --- |
-| [Normal](Normal.bps) | `37d8fa0f` | `e66d0fbe5da04606ad2cff63e8001475217f524fbf8940645205ce010388d9f2` |
-| [Hard](Hard.bps) | `1c5db7d2` | `27dfacc045b3e7ef2a8ab316b32c57d4ba36c4fdac788d3133bcc491b7b2b43c` |
+| [Normal](Normal.bps) | `fe1a2fa3` | `9b53fa7869d336122e574a641262db0b3d6614884aaf6310578f6a37db48b768` |
+| [Hard](Hard.bps) | `0d06695c` | `968917b6dadd417135b7852ec09c394e277ccf9d22815050f1bee765588b8226` |
 
 ## Como o jogo escolhe os golpes
 
@@ -19,20 +19,20 @@ O filtro ignora Smeargle, nível 100, equipes competitivas, registros fora do ba
 
 ## Montagem independente
 
-Na raiz do repositório com o histórico do #228, Python 3.11 ou posterior, GNU Arm Embedded GCC 14.2.1 (20241119) e arm-none-eabi-objcopy. A montagem do player usa o [manifesto](manifest.json) e os BPS, sem depender do compilador. Para recompilar e comparar em Bash, use uma pasta temporária.
+Na raiz do repositório com o histórico do #232, Python 3.11 ou posterior, GNU Arm Embedded GCC 14.2.1 (20241119) e arm-none-eabi-objcopy. A montagem do player usa o [manifesto](manifest.json) e os BPS, sem depender do compilador. Para recompilar e comparar em Bash, use uma pasta temporária.
 
 ```bash
 set -eu
 m=mods/hoenn/gen1-4-golpes-manuais
 d=$(mktemp -d)
-base228=$d/entrada
-mkdir "$base228"
+base232=$d/entrada
+mkdir "$base232"
 for ed in Normal Hard
 do
     nome=Pokemon-Journey-Gen1-4-$ed.gba
-    git show "6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593:roms/$nome" > "$base228/$nome"
+    git show "4aca5b6637331ff7e07ef29be1fd74815b31f6ef:roms/$nome" > "$base232/$nome"
 done
-python3 -S "$m/montar.py" "$base228" "$d/resultado"
+python3 -S "$m/montar.py" "$base232" "$d/resultado"
 cmp "$m/manifest.json" "$d/resultado/manifest.json"
 for ed in Normal Hard
 do
@@ -41,6 +41,17 @@ do
     cmp "$m/$ed.bps" "$d/resultado/$ed.bps"
 done
 python3 tools/hoenn/gen1_4_downloads.py
+```
+
+Para os ensaios históricos da IA 1 e da IA 2, extraia também o par anterior em outra pasta. Os BPS desta página usam somente `base232`.
+
+```bash
+base228=$(mktemp -d)
+for ed in Normal Hard
+do
+    nome=Pokemon-Journey-Gen1-4-$ed.gba
+    git show "6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593:roms/$nome" > "$base228/$nome"
+done
 ```
 
 [Montagem acumulada do player](../../../tools/hoenn/verify_gen1_4_atlas_campaign.py) · [Jogar e Baixar em navegador local](../versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) · [Entrega de cada PR](../../../roms/README.md#entrega-de-cada-pr)

@@ -1,6 +1,6 @@
 # Golpes dos treinadores da Gen 1–4 Normal e Hard
 
-**13/12/2026 · IA 5.** Nas [duas ROMs](../../../../roms/README.md), os treinadores comuns esperam o nível de aprendizado para usar golpes que só ficariam disponíveis mais tarde. A [montagem](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md) parte do [#228](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/228). Essa base já contém Harden e a progressão dos rivais. A proposta inicial ao fim da página registra a situação anterior.
+**13/12/2026 · IA 5.** Nas [duas ROMs](../../../../roms/README.md), os treinadores comuns esperam o nível de aprendizado para usar golpes que só ficariam disponíveis mais tarde. A [montagem](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md) parte do [#232](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/232). Essa base já contém Harden, a progressão dos rivais e as curvas da IA 4. A proposta inicial ao fim da página registra a situação anterior.
 
 ## O que mudou
 
@@ -11,9 +11,9 @@
 
 ## Resultados por edição
 
-O [ensaio no mGBA](ensaiar.py) usou cópias do [save da IA 2](../../../provas-ia2-gen1-4/24-insignias/) com 24 insígnias, texto FAST e execução sem limitador. Repetimos os mesmos sorteios com o #228 e com a ROM final. São 1.740 registros fora do PWT em três cenários com o jogador nos níveis 6, 40 e 100.
+O [ensaio no mGBA](ensaiar.py) usou cópias do [save da IA 2](../../../provas-ia2-gen1-4/24-insignias/) com 24 insígnias, texto FAST e execução sem limitador. Repetimos os mesmos sorteios com o #232 e com a ROM final. São 1.740 registros fora do PWT em três cenários com o jogador nos níveis 6, 40 e 100.
 
-| Medida | #228 | Com o ajuste |
+| Medida | #232 | Com o ajuste |
 | --- | ---: | ---: |
 | Equipes geradas | 5.220 | 5.220 |
 | Integrantes | 12.369 | 12.369 |
@@ -35,16 +35,18 @@ A [tabela de mudanças](mudancas.tsv) é idêntica entre as edições. Mudaram 2
 
 [O teste de amizade](amizade.py) lê a sexta integrante da equipe de Whitney no PWT. Lopunny tem nível 50, amizade zero e Frustration com 20 PP. Para medir dano, o teste prepara outra Lopunny no mesmo nível, fixa ataque e defesa em 100 e restaura o mesmo turno contra Mewtwo com Splash e Pressure. Cada uso consome dois PP. Esse controle isola o efeito da amizade. Acesso aos treinadores pelos mapas e vitórias contra Dianne, Owen ou Whitney não foram testados nesta rodada. Seguem pendentes selvagens, presentes, outros efeitos e a conferência das fontes oficiais.
 
+A integração preservou os portos do #231 e as nove ilhas do #232. Em cada edição, comparei as diferenças entre os arquivos do #228 e do #232 com as diferenças entre a [primeira montagem com Wailmer](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/5a6604a9dccfdc7393f134c21f57553191ca95dd/roms) e a entrega acumulada. As 54 posições alteradas pela IA 4, com seus valores de entrada e saída, coincidiram exatamente. Os dois testes das curvas passaram com os novos arquivos.
+
 O [navegador local](../../../../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) verificou Jogar e Baixar. Os dois arquivos da pasta de publicação local coincidiram byte a byte com a raiz de `roms/`. Após o merge, a IA 1 ainda precisa comparar a publicação do Pages.
 
 ## Como repetir
 
-Na raiz do repositório, o primeiro comando de teste usa Python 3.11 ou posterior e as provas versionadas. A segunda verificação também lê os GBAs. Para isso, defina `base228` conforme a [montagem](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md).
+Na raiz do repositório, o primeiro comando de teste usa Python 3.11 ou posterior e as provas versionadas. A segunda verificação também lê os GBAs. Para isso, defina `base232` conforme a [montagem](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md).
 
 ```bash
 p=Aqui/ia5-camaras-e-treino/golpes/manuais
 python3 -S "$p/conferir_manuais.py"
-python3 -S "$p/conferir_manuais.py" --roms roms --base228 "$base228"
+python3 -S "$p/conferir_manuais.py" --roms roms --base232 "$base232"
 python3 -m unittest discover -s tools/hoenn -p 'test_gen1_4_*moves.py' -v
 ```
 
@@ -58,7 +60,7 @@ for ed in Normal Hard
 do
     for suite in banco limites pwt
     do
-        python3 "$p/ensaiar.py" "$d/estado.so" "$ed" "$base228" "$d" "$suite"
+        python3 "$p/ensaiar.py" "$d/estado.so" "$ed" "$base232" "$d" "$suite"
         f=$suite-$ed.json.gz
         cmp <(gzip -dc "$p/$f") <(gzip -dc "$d/$f")
     done

@@ -4,14 +4,16 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `e66d0fbe` | Golpes conforme o nível, incluindo os ajustes de Dianne, Owen e Lucas. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `27dfacc0` | Mesmos ajustes na dificuldade Hard. Mantém Harden e os rivais, como a Normal. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `9b53fa78` | Golpes conforme o nível, incluindo Dianne, Owen e Lucas. Mantém a espuma nas nove ilhas, Harden e os rivais. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `968917b6` | Mesmas curvas de areia e ajustes de batalha na dificuldade Hard. |
 
-[Hashes completos](SHA256SUMS) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #228](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
+[Hashes completos](SHA256SUMS) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 
-Guarde uma cópia do save e abra pelo Continue antes da luta. O jogo escolhe os golpes ao montar a equipe. Um estado salvo no meio da batalha conserva os golpes antigos. Para atualizar pelo BPS, parta do #228. Quem tem o #226 precisa aplicar primeiro o BPS de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/). O download completo já inclui as duas etapas. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
+Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas e o dos golpes dos treinadores nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
+
+**Portos no #228.** Os [downloads do Pages](../Aqui/ia6-kanto/portos-228/publicacao-228.json) coincidiram byte a byte com as duas ROMs do #228, antes das curvas de areia. A rodada de [derrotas e revanches](../Aqui/ia6-kanto/portos-228/README.md) acrescenta provas, um verificador e guias. O #231 preservou os arquivos do #228.
 
 **Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os arquivos do #226, Normal `51239ba9` e Hard `65899419`. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
 

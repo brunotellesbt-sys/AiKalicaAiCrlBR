@@ -6,9 +6,13 @@
 > Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
 > [Procedimento e verificações](../roms/README.md#entrega-de-cada-pr)
 
-[IA 5 · Golpes pelo nível e equipes de Dianne e Owen](ia5-camaras-e-treino/golpes/manuais/README.md) · [Harden, rivais e 48 saves da IA 1](integracao-ia1-pos-221/README.md) · [Baixar as edições publicadas e conferir os hashes](../roms/README.md) · [Ajuste da IA 6 para os golpes dos rivais](ia6-kanto/golpes-rivais/README.md)
+[IA 5 · Golpes pelo nível e equipes de Dianne e Owen](ia5-camaras-e-treino/golpes/manuais/README.md)
 
-[IA 6 · Portos, bloqueios e retomadas do #226](ia6-kanto/portos-226/README.md) · [Conferência do Pages](IA1-INTEGRACAO-GEN1-4.md)
+[IA 4 · Noroeste e nordeste das cavernas](provas-gen1-4/ia4/curvas/README.md) · [Montagem sobre o #228](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Par jogável](../roms/README.md)
+
+[Harden, rivais e 48 saves da IA 1](integracao-ia1-pos-221/README.md) · [Baixar as edições publicadas e conferir os hashes](../roms/README.md) · [Ajuste da IA 6 para os golpes dos rivais](ia6-kanto/golpes-rivais/README.md)
+
+[IA 6 · Derrotas e troca de porto no #228](ia6-kanto/portos-228/README.md) · [Quatro protagonistas no #226](ia6-kanto/portos-226/README.md) · [Conferência do Pages](IA1-INTEGRACAO-GEN1-4.md)
 
 [IA 2 · Lorelei, Southern Island e Faraway Island](provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Comparação dos oito encontros](provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
 

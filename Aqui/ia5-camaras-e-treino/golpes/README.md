@@ -1,6 +1,6 @@
 # Golpes de Scarlet e Violet nas duas Gen 1–4
 
-**Depois do #228.** A [IA 5 corrigiu 381 ocorrências de golpes manuais](manuais/README.md) e testou Frustration com três valores de amizade. O ensaio cobre 5.220 equipes da campanha e 61 adversários do PWT por edição.
+**Depois do #232.** A [IA 5 corrigiu 381 ocorrências de golpes manuais](manuais/README.md) e testou Frustration com três valores de amizade. O ensaio cobre 5.220 equipes da campanha e 61 adversários do PWT por edição.
 
 A [integração da IA 1](../../integracao-ia1-pos-221/README.md) mantém a progressão dos rivais do #226 ao aplicar a correção de Metapod. [Arquivos jogáveis](../../../roms/README.md)
 

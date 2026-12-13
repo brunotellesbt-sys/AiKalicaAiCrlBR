@@ -1,4 +1,4 @@
-"""Adjust manual trainer moves after #228."""
+"""Adjust manual trainer moves after #232."""
 
 import argparse
 import json
@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2] / "tools/hoenn"))
 from build_gen1_4_good_rod import apply, bps, sha
 
-INITIAL = HERE.parent / "gen1-4-golpes-iniciais/rivais"
+SHORE = HERE.parent / "gen1-4-curvas-praia"
 HOOK = 0x873DC
 START = 0x4E7400
 SIZE = 0x400
@@ -92,14 +92,14 @@ def build(folder, out):
     out.mkdir(parents=True, exist_ok=True)
     if any(out.iterdir()):
         raise ValueError("Escolha uma pasta de saída vazia")
-    ref = json.loads((INITIAL / "manifest.json").read_bytes())
+    ref = json.loads((SHORE / "manifest.json").read_bytes())
     result = {}
     code = compile_code()
     for ed in ("Normal", "Hard"):
         name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
         source = (folder / name).read_bytes()
         if sha(source) != ref[ed]["rom_sha256"]:
-            raise ValueError(f"Use o arquivo de {ed} do #228")
+            raise ValueError(f"Use o arquivo de {ed} do #232")
         target = attach(source, code)
         patch = bps(source, target)
         if apply(patch, source) != target:

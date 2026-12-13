@@ -11,6 +11,8 @@ Um Metapod criado diretamente começa com Harden e 30 PP. Se um antigo estiver s
 
 As conferências públicas de [#221](provas/publicacao-221.json) e [#226](provas/publicacao-226.json) registram os bytes recebidos na época. Os endereços do Pages acompanham a última publicação. No #228, o montador recompôs o #226, aplicou o BPS e comparou toda a ROM com a mudança direta da rotina e com as [somas da época](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593/roms/SHA256SUMS). O #227 corrigiu os leitores de versões antigas. A prova local de Jogar e Baixar passou depois dessa integração.
 
+Após o merge do #228, a IA 6 [comparou os dois downloads públicos com as ROMs desta revisão](../ia6-kanto/portos-228/publicacao-228.json) e [testou as quatro travas dos portos](../ia6-kanto/portos-228/README.md).
+
 ## O que foi testado
 
 O mGBA 0.10.5 rodou sem limite de quadros e com texto FAST. Usamos cópias com posição inicial, equipe, itens ou sorteio preparados conforme o ensaio. Os números abaixo são por edição. Eles cobrem cenários específicos da campanha.
