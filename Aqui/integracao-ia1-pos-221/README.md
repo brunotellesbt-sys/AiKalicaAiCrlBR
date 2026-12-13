@@ -1,10 +1,10 @@
 # IA 1 · Metapod após os rivais e 48 saves da campanha
 
-[Baixar Normal ou Hard](../../roms/README.md) · [Montagem e BPS para o #226](../../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Resultados do navegador](../../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)
+[Baixar Normal ou Hard](../../roms/README.md) · [Montagem e BPS para o #226](../../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Navegador no #228](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)
 
 Um Metapod criado diretamente começa com Harden e 30 PP. Se um antigo estiver sem golpe, faça uma cópia do save e leve dois Tiny Mushrooms ao tutor de Two Island. O jogo preserva o que já estava no save.
 
-| Edição | Publicação do #221 | Publicação do #226 | Esta revisão | Saves de teste |
+| Edição | Publicação do #221 | Publicação do #226 | #228 | Saves de teste |
 | --- | --- | --- | --- | --- |
 | Normal | `a889b106` | `51239ba9` | `37d8fa0f` | [24 partidas](provas/Normal.zip) |
 | Hard | `f2491fe4` | `65899419` | `1c5db7d2` | [24 partidas](provas/Hard.zip) |

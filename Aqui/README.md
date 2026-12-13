@@ -6,6 +6,8 @@
 > Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
 > [Procedimento e verificações](../roms/README.md#entrega-de-cada-pr)
 
+**IA 3 · Gen 1–4 após o #228** · [Normal e Hard](../roms/README.md) · [Atlas da praia de Moon-Dream](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Travessia, capturas, AREA e 35 saves por edição](provas-gen1-4/ia3/campanha-lunar/README.md)
+
 [Harden, rivais e 48 saves da IA 1](integracao-ia1-pos-221/README.md) · [Baixar as edições publicadas e conferir os hashes](../roms/README.md) · [Ajuste da IA 6 para os golpes dos rivais](ia6-kanto/golpes-rivais/README.md)
 
 [IA 6 · Portos, bloqueios e retomadas do #226](ia6-kanto/portos-226/README.md) · [Conferência do Pages](IA1-INTEGRACAO-GEN1-4.md)

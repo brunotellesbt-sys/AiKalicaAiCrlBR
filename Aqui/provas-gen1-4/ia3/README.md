@@ -1,6 +1,8 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
-**13/12/2026** · [Curva ao norte de Lavender e praia de Moon-Dream](lua/README.md). A v13 privada acrescenta o mapa 96.6, fora da contagem histórica dos 944. Há travessias, saves e encontros Normal e Hard, com duas coordenadas da margem leste em revisão.
+**13/12/2026 · Campanha após o #228.** A [praia de Moon-Dream e a curva de Lavender](campanha-lunar/README.md) estão nas [duas ROMs da Gen 1–4](../../../roms/README.md), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). A revisão corrige a margem leste nos dois zooms e integra os destinos das cavernas. As seis colunas de Surf, 35 saves e as marcas de AREA foram testados por edição.
+
+O [ensaio privado do #220](lua/README.md) documenta a versão anterior da margem. O mapa 96.6 fica fora da contagem histórica dos 944.
 
 [Três pilotos de Surf e inventário de pontas](pilotos/README.md) · [Migração anterior de Lavender e portas marítimas](lavender-v10/README.md)
 

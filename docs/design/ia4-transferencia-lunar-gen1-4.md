@@ -1,5 +1,7 @@
 # De Lavender à Moon-Dream · IA 4 · 13/12/2026
 
+**Atualização após o #228.** A [montagem da campanha](../../mods/hoenn/gen1-4-lavender-lunar/README.md) incorpora a transferência e a margem nos dois zooms. Consulte os [resultados por edição](../../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md). A análise abaixo corresponde à preparação do #224.
+
 A [praia do #220](../../Aqui/provas-gen1-4/ia3/lua/README.md) tem uma porta que leva ao vestíbulo de Cresselia e Darkrai. O retorno provisório dessa prova ainda permitia entrar pela ilha antiga e sair em Lavender. A [transferência da IA 4](../../Aqui/provas-gen1-4/ia4/lavender/transferencia/README.md) fecha os dois circuitos e abre o jardim na antiga ilha. As decisões sobre localização preservam as salas e os eventos de captura.
 
 | Percurso | Entrada | Volta | AREA |

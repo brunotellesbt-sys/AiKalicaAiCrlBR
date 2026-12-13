@@ -2,7 +2,7 @@
 
 ## Distribuição da Gen 1–4
 
-O último passo do player aplica [Harden para Metapod](gen1-4-golpes-iniciais/README.md) após os rivais. O manifesto de `gen1-4-golpes-iniciais/rivais/` define a Normal `37d8fa0f` e a Hard `1c5db7d2`. A [migração lunar experimental](../../Aqui/integracao-ia1-pos-221/README.md) continua separada.
+O player aplica a [rota de Lavender e a praia de Moon-Dream](gen1-4-lavender-lunar/README.md) após [Harden e os rivais](gen1-4-golpes-iniciais/README.md). O [manifesto final](gen1-4-lavender-lunar/manifest.json) identifica a Normal `0cb748e0` e a Hard `c839aff7`. A montagem confere as duas ROMs com os [downloads](../../roms/README.md) e inclui o Atlas extraído delas. As [provas de Surf, salvamento e AREA](../../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) correspondem a esse par.
 
 ### Histórico do #226 e do #227
 

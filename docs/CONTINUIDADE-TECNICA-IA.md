@@ -1,3 +1,11 @@
+## IA 3 · 13/12/2026 · Lavender após o #228
+
+Pedido literal do autor — “Continue verifique o novo alerta”. Conferi o [alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) e atualizei [Normal `0cb748e0` e Hard `c839aff7`](../roms/README.md), as somas, o player e os guias. A [montagem](../mods/hoenn/gen1-4-lavender-lunar/README.md) parte de `6b8a9bc9`. O [manifesto](../mods/hoenn/gen1-4-lavender-lunar/manifest.json) registra as duas entradas, saídas e patches. Preserve a reserva de 40.524 bytes a partir de `0x4dc000` e os índices da praia 96.6.
+
+O [relatório de campo](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) liga o ZIP `fad63023` aos dois cartuchos. Em cada edição foram testadas seis travessias de ida e volta, 35 saves, os encontros, as marcas dos peixes, as portas e as capturas de Cresselia, Darkrai e Shaymin. A v13 renova o fundo do mar 90.0 ao retomar um save v12. As posições e os recursos preparados estão discriminados nas provas. Passaram 1.291 testes de Hoenn, 35 das quatro suítes complementares, 21 verificações de Surf e o navegador nas cinco edições.
+
+Ficam pendentes a comparação com a publicação efetiva do Pages e os percursos fora do trecho. A praia é adicional aos 944 mapas históricos. Retomar o [inventário da IA 3](../Aqui/provas-gen1-4/ia3/README.md) sem atribuir conclusão aos 348 restantes.
+
 ## IA 1 · 13/12/2026 · Metapod e rivais na Gen 1–4
 
 Pedidos do autor — “CONTINUE” e “EXISTE UM NOVO ALERTA, NÃO SEI SE VIU”. Aplicado o [alerta permanente #225](../roms/README.md#entrega-de-cada-pr). Conferi os downloads de #221 e #226 e integrei o #227 após os três checks. Sobre a main `bb858d94`, ajustei o #223 à base do #226. A [pasta de downloads](../roms/README.md), as somas e a montagem do player recebem Normal `37d8fa0f` e Hard `1c5db7d2`. Os arquivos da Gen 1–9, a TESTE e as bases 172 permanecem intactos.

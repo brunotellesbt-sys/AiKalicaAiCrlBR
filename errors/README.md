@@ -1,5 +1,7 @@
 # Registro de erros
 
+**Gen 1–4 · Saída norte de Lavender.** No #228, as seis colunas terminavam no recife. O ensaio da nova praia revelou também [51 casas de areia desenhadas como água em 1× e cinco em 2×](../docs/design/ia4-transferencia-lunar-gen1-4.md). A [montagem integrada](../mods/hoenn/gen1-4-lavender-lunar/README.md) registra 96.6, atualiza a margem e descarta uma única vez a imagem salva do recife no mapa 90.0 ao migrar da v12. Para repetir, retome os [saves do limite norte](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) e atravesse nos dois sentidos. Os demais mapas continuam com sua própria fila de revisão.
+
 **Gen 1–4 · Harden após o #226.** O BPS avulso do #223 exige a campanha do #221. Para manter a progressão dos rivais, use o [par completo](../roms/README.md) ou o [BPS refeito sobre o #226](../mods/hoenn/gen1-4-golpes-iniciais/rivais/). Nos [testes da IA 1](../Aqui/integracao-ia1-pos-221/README.md), 17 Metapod por edição receberam Harden e os oito saves de batalha e tutor passaram.
 
 **Testes históricos de PWT e Sootopolis após o #226.** [Três verificações do catálogo e uma do resgate](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170004926) liam o caminho gravado no manifesto de 172. Hoje esse caminho contém o download da campanha. Os quatro leitores passam pela [mesma função do Atlas](../tools/hoenn/verify_atlas_route_pruning.py) para localizar os arquivos originais. Os testes mantêm os hashes esperados.

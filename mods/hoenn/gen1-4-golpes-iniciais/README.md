@@ -4,7 +4,9 @@ Um Metapod gerado diretamente podia começar sem golpes. O ajuste dá **Harden c
 
 **Para recuperar um Metapod já salvo sem golpes**, leve dois Tiny Mushrooms ao tutor de Two Island, selecione o Metapod e confirme Harden. Salve e reabra pelo menu Continue. O teste nas duas edições confirmou o pagamento e os 30 PP.
 
-## Atualização do par do #226
+## Atualização do par do #226 para o #228
+
+A [etapa seguinte](../gen1-4-lavender-lunar/README.md) aplica a praia de Moon-Dream a estes resultados.
 
 Os [dois arquivos completos](../../../roms/README.md) já incluem a correção e a progressão dos rivais. Para atualizar cópias do #226, confira o [manifesto da integração](rivais/manifest.json). Se usar uma edição anterior, prefira o download completo.
 
@@ -27,7 +29,8 @@ done
 for ed in Normal Hard
 do
     file=Pokemon-Journey-Gen1-4-$ed.gba
-    cmp "$d/$file" "roms/$file"
+    git show "6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593:roms/$file" > "$d/base-$ed.gba"
+    cmp "$d/$file" "$d/base-$ed.gba"
 done
 python3 tools/hoenn/gen1_4_downloads.py
 ```

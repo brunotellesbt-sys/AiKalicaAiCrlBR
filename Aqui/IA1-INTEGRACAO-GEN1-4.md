@@ -1,10 +1,14 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-## IA 1 · Harden sobre os golpes dos rivais
+## IA 3 · Praia de Moon-Dream sobre o #228
 
-A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os leitores históricos do #227. A [montagem](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aplica o BPS novo apenas ao par `51239ba9` e `65899419`. A Normal `37d8fa0f` e a Hard `1c5db7d2` ficam na [raiz de roms/](../roms/README.md), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). O navegador e o montador local confirmaram o mesmo par. O relatório separa os [downloads anteriores](integracao-ia1-pos-221/provas/publicacao-226.json) das [provas desta revisão](integracao-ia1-pos-221/README.md).
+A [montagem das duas ROMs](../mods/hoenn/gen1-4-lavender-lunar/README.md) mantém a progressão dos rivais e Harden. A saída do porto de Lavender alcança 96.6 por Surf e a porta do vestíbulo 83.5 funciona nos dois sentidos. A ilha 92.36 leva à gruta de Shaymin. Os [testes no mGBA](provas-gen1-4/ia3/campanha-lunar/README.md) incluem a câmera, o GPS, as duas margens, o habitat, os marcadores de AREA e saves v12 e v13. [Normal `0cb748e0` e Hard `c839aff7`](../roms/README.md) passaram no navegador local. Após a publicação, comparar os dois downloads do Pages e o Atlas com os arquivos desta revisão.
 
-Moon-Dream continua em 92.36. Em uma cópia temporária, a IA 1 reuniu o terreno do #220, as portas e a margem do #224 e a transição de saves para v13. Passaram 35 partidas por edição. Faltam conferir a implantação nativa, o GPS, as diagonais, o habitat e a AREA completa com as IAs 3, 4 e 5.
+## #228 · IA 1 · Harden sobre os golpes dos rivais
+
+A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os leitores históricos do #227. A [montagem](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aplica o BPS novo apenas ao par `51239ba9` e `65899419`. A Normal `37d8fa0f` e a Hard `1c5db7d2` foram entregues no [#228](../mods/hoenn/gen1-4-golpes-iniciais/rivais/manifest.json), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). O navegador e o montador local confirmaram o mesmo par. O relatório separa os [downloads anteriores](integracao-ia1-pos-221/provas/publicacao-226.json) das [provas desta revisão](integracao-ia1-pos-221/README.md).
+
+No #228, Moon-Dream continuava em 92.36. Em uma cópia temporária, a IA 1 reuniu o terreno do #220, as portas e a margem do #224 e a transição de saves para v13. Passaram 35 partidas por edição. Naquele ensaio faltava conferir a implantação nativa, o GPS, as diagonais, o habitat e a AREA completa com as IAs 3, 4 e 5.
 
 ## 13/12/2026 · Publicação do #226 e verificação dos portos
 
