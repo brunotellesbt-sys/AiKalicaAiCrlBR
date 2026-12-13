@@ -54,6 +54,16 @@ Pedido do autor — “Resolva. Prefiro no local do evento. Continue”. A Gen 1
 
 Pedido do autor — “Continue”. A campanha Gen 1–4 do #183 recebeu o vestíbulo lunar, as salas de Cresselia e Darkrai e o jardim de Shaymin. A revisão do Continue corrigiu a visão de saves antigos em quatro mapas, incluindo Heatran e Jirachi. As duas ordens de captura, a volta, a AREA e os saves anteriores passaram nas duas edições. Há também uma revisão visual dos 16 ginásios originais sobre o #177. A chegada pela praia depende da definição do desembarque da IA 3. Depois vêm a troca das portas, a atualização da AREA com a IA 5 e a integração da IA 1 com a migração da costa. [Hashes e BPS](../mods/hoenn/gen1-4-fiery-victory/interiores.md) · [Percursos e imagens](../Aqui/provas-gen1-4/ia4/camaras/interiores/README.md) · [Ginásios](../Aqui/provas-gen1-4/ia4/ginasios/originais/README.md)
 
+## 13/12/2026 · IA 3 · Praia de Moon-Dream em fonte privada
+
+Pedido literal do autor — “Continue”. A [prova da curva de Lavender](../Aqui/provas-gen1-4/ia3/lua/README.md) fecha a parte externa da terceira opção em Gen 1–4 Normal e Hard. Partir da fonte v12 dos pilotos em uma cópia privada, aplicar `tools/hoenn/prepare_lunar_beach.py` e usar `retorno.py` apenas no ensaio de entrada e saída. O marcador da praia é `c351fd74edabfcef5020fd3784ac4e2a4345f553bf6762554db6137dcb637525`. A repetição da montagem produziu o mesmo marcador e o mesmo terreno do #207, agora no mapa registrado 96.6.
+
+As baterias vieram das duas ROMs do #210. O ensaio cobre as seis passagens, os dois recifes, a câmera central nas oito fases da água, a volta pelo porto, o Continue e as marcas de AREA em (99,35). Em ambas as dificuldades o mGBA encontrou Finneon com uma insígnia por banco e Lumineon com oito por banco. As provas estão em `lua/provas.zip` e `lua/encontros/`. A suíte portátil está em `tools/hoenn/test_lunar_beach.py`.
+
+Conferência após o #215 — Os 12 saves também passaram pelo Continue e SAVE na nova campanha antes da v13 privada. As 24 baterias adicionais de ida e retorno estão em Aqui/provas-gen1-4/ia3/lua/compatibilidade.zip. O banco de flags permaneceu igual.
+
+Faltam a decisão sobre 51 casas de areia a leste, a substituição do retorno de ensaio pela transferência de interiores da IA 4 e a revisão dos locais de eventos pela IA 5. A IA 1 deve verificar versões de save, espaço e regressões na composição definitiva. O linker da cópia privada usou 99,56% da ROM. Distribuição inalterada.
+
 ## 12/12/2026 · IA 3 testa três cortes de Surf sobre Lavender v11
 
 As candidatas privadas Gen 1–4 Normal e Hard passaram pelos três percursos e pelo Continue direto de v10 e v11 para v12. A camada altera oito mapas, os dois zooms e o resgate de 540 casas. O [relatório com as provas e a reprodução](../Aqui/provas-gen1-4/ia3/pilotos/README.md) registra também nove outras pontas visitadas no mGBA e preservadas nesta etapa. A próxima entrega de mapa é a curva a leste ao norte do porto de Lavender. Combinar o desembarque com a IA 4 e os encontros e a AREA com a IA 5.

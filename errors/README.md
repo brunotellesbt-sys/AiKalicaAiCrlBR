@@ -14,6 +14,8 @@ Na campanha do #210, um save em 92.36 ainda exibia a montanha antiga depois de c
 
 Na praia de teste da Moon-Dream Cave, a porta funcionava mesmo com as duas quinas superiores da montanha em contato com o mar. O teste novo confere a areia nas diagonais, percorre a ilha a pé e retoma a partida nos dois cantos. Também compara as duas câmeras na divisa marítima em oito fases da água. [Defeito original, correção e provas privadas](../docs/design/ia4-moon-dream-gen1-4.md)
 
+Em Sea000, um Continue da v12 pode restaurar a borda antiga pelo cache de cenário. A [prova da praia ao norte de Lavender](../Aqui/provas-gen1-4/ia3/lua/README.md) registra o bloqueio da v12, a limpeza local na migração e o passo nos dois sentidos após novo Continue, em cada coluna. A validação é da fonte privada. Ao integrar com a revisão de Cave13, conferir que uma migração não consome a versão necessária à outra.
+
 Em saves gravados após a perda do Eon Ticket no #188, a autorização já concedida impedia pedir o item de novo. A candidata posterior ao #190 verifica também a apresentação no porto, o progresso na ilha e a posse na bolsa ou no PC. A prova abre o save com falha e testa a reposição em 17 balcões nas duas edições. [Reprodução e controles](../Aqui/ia5-camaras-e-treino/bilhetes/recuperacao.md)
 
 Nas duas Gen 1–4, o retorno a Norman com 18 insígnias repetia a captura de Ralts. Após o Centro Espacial, Steven falava sem aparecer na casa. A candidata separa o progresso de Petalburg das outras vitórias e restaura o controle de presença de Steven pela missão. [Reprodução das duas falhas, correções e controles](../mods/hoenn/gen1-4-norman/README.md)
