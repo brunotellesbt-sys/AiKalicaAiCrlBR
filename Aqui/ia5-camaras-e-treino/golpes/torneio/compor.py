@@ -1,4 +1,4 @@
-"""Reproduce the unpublished #216 + #219 control on a copy of #215."""
+"""Reproduce the #221 via #216 and #219 on a copy of #215."""
 
 import argparse
 import json
