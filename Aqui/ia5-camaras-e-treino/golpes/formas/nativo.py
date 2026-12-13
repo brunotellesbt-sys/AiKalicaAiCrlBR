@@ -30,7 +30,10 @@ def digest(data):
 
 
 def expected_rom(ed):
-    return json.loads(JOINT.read_bytes())[ed]["target"]
+    compiled = json.loads(JOINT.read_bytes())[ed]["target"]
+    release = ROOT / "mods/hoenn/gen1-4-fachadas-tutor/manifest.json"
+    assert compiled == json.loads(release.read_bytes())[ed]["rom_sha256"]
+    return compiled
 
 
 def matrix():
