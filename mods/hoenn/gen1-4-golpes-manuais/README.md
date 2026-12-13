@@ -4,8 +4,8 @@ Os [downloads completos](../../../roms/README.md) incluem os rivais do #226, o H
 
 | BPS sobre o [#228](../gen1-4-golpes-iniciais/rivais/manifest.json) | Início do SHA-256 de entrada | SHA-256 de saída |
 | --- | --- | --- |
-| [Normal](Normal.bps) | `37d8fa0f` | `a47176bbfa69c801c6ad58ba1f1a5310c41101decbeed592796dd6cfb49af470` |
-| [Hard](Hard.bps) | `1c5db7d2` | `ec35a33126a5092e22783e76cabd676158202bbe684bdd8f5bc5f1e3a1e73233` |
+| [Normal](Normal.bps) | `37d8fa0f` | `e66d0fbe5da04606ad2cff63e8001475217f524fbf8940645205ce010388d9f2` |
+| [Hard](Hard.bps) | `1c5db7d2` | `27dfacc045b3e7ef2a8ab316b32c57d4ba36c4fdac788d3133bcc491b7b2b43c` |
 
 ## Como o jogo escolhe os golpes
 
@@ -13,7 +13,9 @@ Os [downloads completos](../../../roms/README.md) incluem os rivais do #226, o H
 
 A prioridade é a mesma categoria. Se faltar um ataque físico ou especial, o jogo prefere um ataque da outra categoria a um golpe de status. Em empate vence a última opção disponível na tabela compilada. O jogo reserva os golpes mantidos, evita repetição e elimina lacunas. Se faltarem alternativas, a lista fica mais curta.
 
-O filtro ignora Smeargle, nível 100, equipes competitivas, registros fora do banco da campanha e o intervalo do PWT. O ponteiro em `0x080873dc` leva ao código Thumb de 452 bytes em `0x084e7400`, dentro da reserva de 1 KiB após os rivais. O retorno pelo endereço `0x084e7001` preserva o seletor do #226. O instalador também confere os três conjuntos fixos de Dianne e Owen antes da troca. [Motivos, limites e testes](../../../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md)
+O Wailmer de Lucas é um caso especial. Se ainda não aprendeu Astonish e precisa substituir Water Gun, o motor verifica a compatibilidade com Whirlpool por máquina. Isso mantém um ataque disponível mesmo quando o repertório natural se resume a Splash e Growl.
+
+O filtro ignora Smeargle, nível 100, equipes competitivas, registros fora do banco da campanha e o intervalo do PWT. O ponteiro em `0x080873dc` leva ao código Thumb de 516 bytes em `0x084e7400`, dentro da reserva de 1 KiB após os rivais. O retorno pelo endereço `0x084e7001` preserva o seletor do #226. O instalador também confere os três conjuntos fixos de Dianne e Owen antes da troca. [Motivos, limites e testes](../../../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md)
 
 ## Montagem independente
 

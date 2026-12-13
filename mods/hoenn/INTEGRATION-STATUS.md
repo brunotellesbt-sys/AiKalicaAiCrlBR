@@ -2,7 +2,7 @@
 
 ## Distribuição da Gen 1–4
 
-O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). O [manifesto final](gen1-4-golpes-manuais/manifest.json) define Normal `a47176bb` e Hard `ec35a331`. A comparação byte a byte com `roms/` passou na montagem local. A [migração lunar experimental](../../Aqui/integracao-ia1-pos-221/README.md) continua separada.
+O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). O [manifesto final](gen1-4-golpes-manuais/manifest.json) define Normal `e66d0fbe` e Hard `27dfacc0`. A comparação byte a byte com `roms/` passou na montagem local. A [migração lunar experimental](../../Aqui/integracao-ia1-pos-221/README.md) continua separada.
 
 ### Histórico do #226 e do #227
 

@@ -2,7 +2,7 @@
 
 ## IA 5 · Golpes dos treinadores após o #228
 
-A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #228 antes do ajuste dos treinadores. A [pasta de downloads](../roms/README.md) contém Normal `a47176bb` e Hard `ec35a331`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A IA 1 ainda precisa conferir o Pages após a publicação.
+A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #228 antes do ajuste dos treinadores. A [pasta de downloads](../roms/README.md) contém Normal `e66d0fbe` e Hard `27dfacc0`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A IA 1 ainda precisa conferir o Pages após a publicação.
 
 ## Histórico do #228 · Harden sobre os golpes dos rivais
 

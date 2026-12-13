@@ -7,6 +7,7 @@
 - A dupla de Dianne (2320) mantém Claydol. Lanturn conserva Thunderbolt e troca Earthquake por Muddy Water, que tem fonte de máquina em Scarlet e Violet (`9M`) e atinge os adversários sem acertar o parceiro.
 - Owen (3055) tinha as listas de Nidorino e Nidorina invertidas. Nidorino volta a ter Leer e Horn Attack. Nidorina recebe Scratch e Bite. Ambos conservam Poison Sting e Double Kick quando disponíveis. A [referência para estas espécies](../formas/excecoes.tsv) é Sword e Shield. Horn Attack e Bite entram por nível no 36.
 - A escolha considera o nível do adversário, inclusive quando o jogo o reduz. Plusle e Minun da dupla Amy e Liv usam Quick Attack nos níveis 4 e 3 enquanto Spark está bloqueado. Na primeira tentativa, seis casos perderam a única opção de dano. A regra agora prioriza um ataque de outra categoria antes de recorrer a status.
+- Com outro sorteio (`0xB560` mais o registro), o Wailmer de Lucas (2536) podia ficar só com Splash no nível 1. Antes do nível 6, Wailmer não tem ataque natural disponível. O jogo usa Whirlpool, de potência 35 e permitido por máquina na [referência da geração 8](https://github.com/smogon/pokemon-showdown/blob/942cda71d14bf0618bd57991708a2e2734b6daba/data/learnsets.ts) e na ROM. Do 6 ao 11 usa Astonish. A partir do 12 mantém Water Gun. A lista original tinha Splash e Water Gun.
 
 ## Resultados por edição
 
@@ -28,7 +29,7 @@ A [tabela de mudanças](mudancas.tsv) é idêntica entre as edições. Mudaram 2
 | Prova extra | Resultado | Normal | Hard |
 | --- | --- | --- | --- |
 | Banco completo | Mesmas espécies e níveis com os mesmos sorteios | [dados](banco-Normal.json.gz) | [dados](banco-Hard.json.gz) |
-| Limites | 200 equipes de Dianne e Owen com o jogador do nível 1 ao 100, 16 rivais em quatro níveis sem diferença e 100 criações de Metapod com Harden | [dados](limites-Normal.json.gz) | [dados](limites-Hard.json.gz) |
+| Limites | 300 equipes de Dianne, Owen e Lucas com o jogador do nível 1 ao 100, mais 96 sorteios de Lucas cobrindo cada nível real do Wailmer de 1 a 12, 16 rivais em quatro níveis sem diferença e 100 criações de Metapod com Harden | [dados](limites-Normal.json.gz) | [dados](limites-Hard.json.gz) |
 | PWT | 366 integrantes e 1.464 espaços de golpe inalterados, incluindo os PP | [dados](pwt-Normal.json.gz) | [dados](pwt-Hard.json.gz) |
 | Frustration | Amizade 0, 128 e 255 resultou em 60, 30 e 1 de dano | [dados](amizade-Normal.json) | [dados](amizade-Hard.json) |
 

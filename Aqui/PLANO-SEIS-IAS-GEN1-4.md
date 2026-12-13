@@ -15,7 +15,7 @@
 
 | Referência | Estado conferido |
 | --- | --- |
-| IA 5 · Golpes após o #228 | [Normal `a47176bb` e Hard `ec35a331`](../roms/README.md). [381 de 766 ocorrências corrigidas](ia5-camaras-e-treino/golpes/manuais/README.md) e Frustration medido por amizade. Restam 385 ocorrências em 73 registros. Jogar e Baixar conferidos localmente. |
+| IA 5 · Golpes após o #228 | [Normal `e66d0fbe` e Hard `27dfacc0`](../roms/README.md). [381 de 766 ocorrências corrigidas](ia5-camaras-e-treino/golpes/manuais/README.md) e Frustration medido por amizade. A IA 5 também conferiu o Wailmer de Lucas nos níveis 1 a 12. Restam 385 ocorrências em 73 registros. Jogar e Baixar conferidos localmente. |
 | #228 · Harden sobre o #226 | [Normal `37d8fa0f` e Hard `1c5db7d2`](../mods/hoenn/gen1-4-golpes-iniciais/rivais/manifest.json). O #223 preserva os 628 casos dos rivais. [48 saves reabertos e ensaio separado da praia](integracao-ia1-pos-221/README.md). O #227 preserva as bases dos leitores históricos. |
 | Testes após o #226 | [Publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) conferida com os dois GBAs de roms/. [Oito sequências dos portos](ia6-kanto/portos-226/README.md) com 32 duelos e retomadas. A prova começa com 17 insígnias. |
 | #226 · Golpes dos rivais | [Par do #226](integracao-ia1-pos-221/provas/publicacao-226.json) sobre o #221. Normal `51239ba9` e Hard `65899419`. [Montagem e regras](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [Prova de Jogar e Baixar](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/7ab06a54ddf338e3850d3e319b82444fd4ec9255/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) |

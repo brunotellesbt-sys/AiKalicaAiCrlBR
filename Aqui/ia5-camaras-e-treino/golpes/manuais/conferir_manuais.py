@@ -45,6 +45,11 @@ def expected(idx, pos, old, db):
         if keep[i]:
             continue
 
+        if sid == 320 and m == 55 and at < 6:
+            assert 250 in legal(TABLES, sid, at) and 250 not in keep
+            keep[i] = 250
+            continue
+
         # max() retains the first tie, hence the reversed ROM order.
         def priority(move):
             return category(move) == category(m), category(move) != 2
@@ -146,6 +151,15 @@ def boundaries(ed, db):
             for pos, (x, y) in enumerate(zip(before, after, strict=True)):
                 known = compare(idx, pos, x, y, db)
                 assert set(known) <= legal(TABLES, y[0], y[1])
+    lucas = [row[2][0] for row in b["estrada"].values()]
+    assert len(b["lucas"]) == 96
+    for old, new in zip(a["lucas"], b["lucas"], strict=True):
+        assert old[:1] == [320] and old[2:6] == [150, 55, 0, 0]
+        compare(2536, 0, old, new, db)
+    lucas.extend(b["lucas"])
+    assert set(range(1, 13)) <= {mon[1] for mon in lucas}
+    for sid, level, *slots in lucas:
+        assert sid == 320 and slots[:4] == [150, 250 if level < 6 else 310 if level < 12 else 55, 0, 0]
     assert b["estrada"]["40"][0][1][:6] == [171, 40, 85, 330, 0, 0]
     assert b["estrada"]["40"][1][0][:6] == [33, 38, 30, 40, 24, 43]
     assert b["estrada"]["40"][1][1][:6] == [30, 37, 10, 40, 24, 44]
@@ -207,7 +221,8 @@ def main():
         boundaries(ed, db)
         friendship(ed)
         print(
-            ed, "5.220 equipes, 200 casos de Dianne e Owen, 64 de portos, 61 adversários do PWT e 3 turnos"
+            ed,
+            "5.220 equipes, 300 casos de Dianne, Owen e Lucas, 64 de portos, 61 adversários do PWT e 3 turnos",
         )
     text = "registro\tnome\tjogador\tposicao\tid_especie\tnivel\tantes1\tantes2\tantes3\tantes4\tdepois1\tdepois2\tdepois3\tdepois4\n"
     text += "".join("\t".join(map(str, r)) + "\n" for r in result)

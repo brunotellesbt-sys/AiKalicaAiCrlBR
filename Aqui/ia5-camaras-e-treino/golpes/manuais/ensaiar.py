@@ -12,6 +12,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "torneio"))
 from executar import (
     EDITIONS,
+    SEED,
     ROOT,
     ENEMY,
     seed_path,
@@ -30,12 +31,13 @@ sys.path.insert(0, str(MOD))
 from montar import install
 
 PORTS = tuple((1300 + i, ("RED", "LEAF", "BRENDAN", "MAY")[i // 4]) for i in range(16))
-ROAD = ((2320, "DIANNE"), (3055, "OWEN"))
+ROAD = ((2320, "DIANNE"), (3055, "OWEN"), (2536, "LUCAS"))
 STEPS = (5, 20, 40, 100)
 
 
-def sample(svc, idx, name):
-    seed_trainer(svc.c, idx)
+def sample(svc, idx, name, offset=0):
+    # Alternate seed reproduces the level 1 Wailmer in both editions.
+    seed_trainer(svc.c, idx + offset + (0xB560 - SEED if idx == 2536 else 0))
     count = generate(svc, idx, name)
     svc.c.write8(0x02036FD5, 1)
     return [pokemon(svc, ENEMY + 100 * i) for i in range(count)]
@@ -46,11 +48,20 @@ def limits(svc):
     for at in range(1, 101):
         context(svc, 0x0028, 0, 1, at)
         teams[at] = [sample(svc, *case) for case in ROAD]
+    # The opponent level can differ from the player's by a few levels.
+    # Cover each actual level on both sides of Astonish and Water Gun.
+    early = []
+    for at in range(1, 13):
+        context(svc, 0x0028, 0, 1, at)
+        for offset in range(1, 9):
+            early.append(sample(svc, 2536, "LUCAS", offset)[0])
     ports = {}
     for at in STEPS:
         context(svc, 0x2513, 0, 1, at)
         ports[at] = [sample(svc, *case) for case in PORTS]
-    return dict(estrada=teams, portos=ports, metapod=[create(svc, 11, l) for l in range(1, 101)])
+    return dict(
+        estrada=teams, lucas=early, portos=ports, metapod=[create(svc, 11, l) for l in range(1, 101)]
+    )
 
 
 def main():

@@ -4,8 +4,8 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `a47176bb` | Treinadores respeitam o nível dos golpes. Corrige as equipes de Dianne e Owen. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `ec35a331` | Mesmos ajustes na dificuldade Hard. Mantém Harden e os rivais, como a Normal. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `e66d0fbe` | Golpes conforme o nível, incluindo os ajustes de Dianne, Owen e Lucas. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `27dfacc0` | Mesmos ajustes na dificuldade Hard. Mantém Harden e os rivais, como a Normal. |
 
 [Hashes completos](SHA256SUMS) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #228](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 

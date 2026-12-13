@@ -56,6 +56,11 @@ static u16 replacement(u16 species, unsigned level, u16 original, const u16 *mov
             choice = p->move;
         }
     }
+    // Lucas's Wailmer only has Splash and Growl before Astonish at level 6.
+    // Whirlpool is a legal TM. Use it only while no natural attack is available.
+    if (best < 2 && species == 320 && original == 55 && !contains(moves, 250)
+        && LEGAL(species, 250, level))
+        return 250;
     return choice;
 }
 
