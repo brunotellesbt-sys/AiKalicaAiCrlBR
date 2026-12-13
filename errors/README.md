@@ -1,5 +1,7 @@
 # Registro de erros
 
+**Gen 1–4 · Falso bloqueio em Slateport e na escada de Oak.** A automação esperava o duelo durante a conversa de Scott e verificava a escada antes de tentar descer. Após concluir a cena e dar o segundo comando na escada, [as duas edições passaram](../Aqui/ia6-kanto/portos-228/README.md). Os testes usaram o jogo publicado no #228 sem alterações.
+
 **Gen 1–4 · Harden após o #226.** O BPS avulso do #223 exige a campanha do #221. Para manter a progressão dos rivais, use o [par completo](../roms/README.md) ou o [BPS refeito sobre o #226](../mods/hoenn/gen1-4-golpes-iniciais/rivais/). Nos [testes da IA 1](../Aqui/integracao-ia1-pos-221/README.md), 17 Metapod por edição receberam Harden e os oito saves de batalha e tutor passaram.
 
 **Testes históricos de PWT e Sootopolis após o #226.** [Três verificações do catálogo e uma do resgate](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170004926) liam o caminho gravado no manifesto de 172. Hoje esse caminho contém o download da campanha. Os quatro leitores passam pela [mesma função do Atlas](../tools/hoenn/verify_atlas_route_pruning.py) para localizar os arquivos originais. Os testes mantêm os hashes esperados.

@@ -6,6 +6,10 @@ A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os 
 
 Moon-Dream continua em 92.36. Em uma cópia temporária, a IA 1 reuniu o terreno do #220, as portas e a margem do #224 e a transição de saves para v13. Passaram 35 partidas por edição. Faltam conferir a implantação nativa, o GPS, as diagonais, o habitat e a AREA completa com as IAs 3, 4 e 5.
 
+## 13/12/2026 · Publicação do #228
+
+A IA 6 baixou a Normal e a Hard após a [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49172428775). Os [dois arquivos e o manifesto](ia6-kanto/portos-228/publicacao-228.json) coincidiram com a campanha de `6b8a9bc9`. Os [44 duelos com SAVE e Continue](ia6-kanto/portos-228/README.md) usam esse par sem patches adicionais.
+
 ## 13/12/2026 · Publicação do #226 e verificação dos portos
 
 Baixei os dois GBAs da [publicação do #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) e comparei os arquivos com a raiz de [roms/](../roms/README.md). A Normal `51239ba9` e a Hard `65899419` coincidiram byte a byte. O ajuste seguinte afeta os testes históricos e os documentos. O par e as somas continuam idênticos.

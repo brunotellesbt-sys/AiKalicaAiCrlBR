@@ -1,3 +1,9 @@
+## IA 6 · 13/12/2026 · Retomar os portos no #228
+
+Os [downloads públicos](../Aqui/ia6-kanto/portos-228/publicacao-228.json) coincidiram com a pasta de ROMs da main `6b8a9bc9`. Nos [saves da IA 2 com 6, 10, 14 e 17 insígnias](../Aqui/ia6-kanto/portos-228/README.md), Red perdeu com apenas Paras a 1 HP. As 16 derrotas preservaram as vitórias anteriores. O jogo curou a equipe em Dewford. Cada save permitiu repetir o duelo e, nos 12 casos com outra opção, vencer em outro porto. As entradas abriram após a vitória.
+
+Em Slateport, aguarde o fim da conversa de Scott antes de interagir com a rival. Em Pallet, avance até o topo da escada e tente descer. Para conferir os registros, execute `python3 -B Aqui/ia6-kanto/portos-228/conferir_revanche.py`. Para os testes de equilíbrio, use equipes de níveis próximos e preserve os deslocamentos entre os portos.
+
 ## IA 1 · 13/12/2026 · Metapod e rivais na Gen 1–4
 
 Pedidos do autor — “CONTINUE” e “EXISTE UM NOVO ALERTA, NÃO SEI SE VIU”. Aplicado o [alerta permanente #225](../roms/README.md#entrega-de-cada-pr). Conferi os downloads de #221 e #226 e integrei o #227 após os três checks. Sobre a main `bb858d94`, ajustei o #223 à base do #226. A [pasta de downloads](../roms/README.md), as somas e a montagem do player recebem Normal `37d8fa0f` e Hard `1c5db7d2`. Os arquivos da Gen 1–9, a TESTE e as bases 172 permanecem intactos.
