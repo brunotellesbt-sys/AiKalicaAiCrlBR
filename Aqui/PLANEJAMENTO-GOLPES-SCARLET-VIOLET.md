@@ -4,7 +4,7 @@
 
 **13/12/2026.** A [revisão de formas e equipes da Gen 1–4](ia5-camaras-e-treino/golpes/formas/README.md) cobre as 305 exceções, os 249 golpes fora da amostra direta e 208 formas alternativas. Por edição, a IA 5 conferiu 192 equipes e executou sete turnos de controle com três golpes históricos. Naquela etapa o PWT ficou para a rodada seguinte.
 
-**13/12/2026 · Após o #221.** A IA 5 [corrigiu a criação de Metapod e conferiu o PWT](ia5-camaras-e-treino/golpes/torneio/README.md). Por edição, testou 3.600 criações e 5.220 equipes. Os 17 Metapod antes sem golpes receberam Harden. Os 61 adversários do torneio conservaram os golpes e os PP. Faltam a [revisão de 144 registros de treinadores](ia5-camaras-e-treino/golpes/torneio/revisar.tsv), Frustration, os demais efeitos, selvagens, presentes e a referência oficial completa. As candidatas seguem com a IA 1 para integração.
+**13/12/2026 · Após o #221.** A IA 5 [corrigiu a criação de Metapod e conferiu o PWT](ia5-camaras-e-treino/golpes/torneio/README.md). Por edição, testou 3.600 criações e 5.220 equipes. Os 17 Metapod antes sem golpes receberam Harden. Os 61 adversários do torneio conservaram os golpes e os PP. Faltam a [revisão de 144 registros de treinadores](ia5-camaras-e-treino/golpes/torneio/revisar.tsv), Frustration, os demais efeitos, selvagens, presentes e a referência oficial completa. A IA 1 [integrou Harden após a progressão dos rivais](integracao-ia1-pos-221/README.md) e repetiu a prova nas duas edições.
 
 **Responsável pela implementação e pelos testes nas cinco ROMs** — [IA 5](ia5-camaras-e-treino/README.md). A IA 1 recebe as alterações validadas para integração e publicação.
 

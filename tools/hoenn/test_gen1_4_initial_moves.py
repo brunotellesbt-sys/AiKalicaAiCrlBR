@@ -10,6 +10,10 @@ CHECK = ROOT / "Aqui/ia5-camaras-e-treino/golpes/torneio/conferir_torneio.py"
 
 
 class InitialMovesTests(unittest.TestCase):
+    def test_merged_campaign_and_saved_games(self):
+        check = ROOT / "Aqui/integracao-ia1-pos-221/conferir.py"
+        subprocess.run([sys.executable, "-B", check], check=True, cwd=ROOT)
+
     def test_native_party_and_battery_evidence(self):
         subprocess.run([sys.executable, "-S", CHECK], check=True, cwd=ROOT)
 

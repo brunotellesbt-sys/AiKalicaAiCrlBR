@@ -4,16 +4,16 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `a47176bb` | Golpes pelo nível atual, Dianne, Owen e Metapod sobre o #226 |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `ec35a331` | Os mesmos ajustes com as regras de dificuldade Hard |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `a47176bb` | Treinadores respeitam o nível dos golpes. Corrige as equipes de Dianne e Owen. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `ec35a331` | Mesmos ajustes na dificuldade Hard. Mantém Harden e os rivais, como a Normal. |
 
-[Hashes completos](SHA256SUMS) · [Montagem e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Provas das duas edições](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
+[Hashes completos](SHA256SUMS) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #228](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 
-Guarde uma cópia do save e abra pelo Continue antes da luta. Estes arquivos já incluem o ajuste. O BPS avulso exige a edição correspondente do #226. Se um Metapod antigo ficou sem golpes, o tutor de Two Island ensina Harden com dois Tiny Mushrooms.
+Guarde uma cópia do save e abra pelo Continue antes da luta. O jogo escolhe os golpes ao montar a equipe. Um estado salvo no meio da batalha conserva os golpes antigos. Para atualizar pelo BPS, parta do #228. Quem tem o #226 precisa aplicar primeiro o BPS de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/). O download completo já inclui as duas etapas. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 
-**Histórico da publicação do #226 em 13/12.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os dois arquivos acima. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
+**Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os arquivos do #226, Normal `51239ba9` e Hard `65899419`. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
 
 ## Entrega de cada PR
 

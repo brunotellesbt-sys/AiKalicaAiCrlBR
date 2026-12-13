@@ -1,3 +1,9 @@
+## IA 1 · 13/12/2026 · Metapod e rivais na Gen 1–4
+
+Pedidos do autor — “CONTINUE” e “EXISTE UM NOVO ALERTA, NÃO SEI SE VIU”. Aplicado o [alerta permanente #225](../roms/README.md#entrega-de-cada-pr). Conferi os downloads de #221 e #226 e integrei o #227 após os três checks. Sobre a main `bb858d94`, ajustei o #223 à base do #226. A [pasta de downloads](../roms/README.md), as somas e a montagem do player recebem Normal `37d8fa0f` e Hard `1c5db7d2`. Os arquivos da Gen 1–9, a TESTE e as bases 172 permanecem intactos.
+
+[Reprodução e provas](../Aqui/integracao-ia1-pos-221/README.md). O mGBA reabriu 48 saves. Por edição, 17 casos de Metapod receberam Harden, 314 equipes dos rivais mantiveram os bytes e o PWT preservou os 61 adversários. Posições e itens preparados em cópias. Repetir a comparação pública após cada publicação. Para a praia, 70 partidas de teste passaram com a migração experimental para v13. Manter a entrada em 92.36 até validar o código nativo, o GPS, as diagonais, a ecologia e a AREA integral.
+
 ## 13/12/2026 · Publicação do #226 e verificação dos portos
 
 Baixei os dois GBAs da [publicação do #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) e comparei os arquivos com a raiz de [roms/](../roms/README.md). A Normal `51239ba9` e a Hard `65899419` coincidiram byte a byte. O ajuste seguinte afeta os testes históricos e os documentos. O par e as somas continuam idênticos.
@@ -8,7 +14,7 @@ A [execução da main](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/acti
 
 ## #226 · ROMs e documentação em cada PR da Gen 1–4
 
-O [alerta às seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) vale para todos os PRs. Os arquivos da [raiz de roms/](../roms/README.md) agora recebem a montagem jogável. As entradas históricas ficam em `mods/hoenn/versions/`. A prova local do [navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) registra os mesmos hashes ao jogar e baixar a Normal `51239ba9` e a Hard `65899419`. Depois da publicação, compare as duas respostas do Pages com `roms/SHA256SUMS`. As experiências separadas do #223 e do #224 ficam fora deste par.
+O [alerta às seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) vale para todos os PRs. Os arquivos da [raiz de roms/](../roms/README.md) agora recebem a montagem jogável. As entradas históricas ficam em `mods/hoenn/versions/`. A prova local do [navegador no #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/7ab06a54ddf338e3850d3e319b82444fd4ec9255/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) registra os mesmos hashes ao jogar e baixar a Normal `51239ba9` e a Hard `65899419`. Depois da publicação, compare as duas respostas do Pages com `roms/SHA256SUMS`. As experiências separadas do #223 e do #224 ficam fora deste par.
 
 ## IA 1 · Vestíbulos e Continue regional sobre o #215
 
@@ -196,7 +202,9 @@ A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tam
 
 ## 13/12/2026 · IA 5 · Golpes manuais e alerta #225
 
-Pedido literal do autor — “Tem um novo alerta  continue”. O #223 concluiu a correção de Metapod e o ensaio do PWT. O alerta #225 exige as duas Gen 1–4 em roms/, SHA256SUMS, montagem, documentação e provas. A base do #226 em 7ab06a54 tem Normal 51239ba9 e Hard 65899419. O ajuste dos rivais usa a chamada que atribui golpes. Preservar a progressão dessa etapa e integrar a criação do #223. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ está a proposta para Dianne, Owen e golpes de nível futuro. No primeiro teste seis integrantes de nível baixo perderam seu único ataque. A segunda versão em mods/hoenn/gen1-4-golpes-manuais/ prioriza a categoria original e depois os demais ataques. Normal a47176bb e Hard ec35a331. Próximo passo — verificar os sorteios, o PWT e a montagem do player após o #227. Sem merge ou publicação manual.
+Pedido literal do autor — “Tem um novo alerta  continue”. Apliquei o alerta #225 nas duas ROMs Gen 1–4, nas somas, no player e nos documentos. Durante o trabalho a IA 1 integrou Harden no #228. Refiz os BPS sobre essa main (6b8a9bc9) e repeti as comparações. Normal a47176bb e Hard ec35a331 coincidem com Jogar e Baixar no player local. A publicação pelo Pages depende do merge e de nova conferência pela IA 1.
+
+A IA 5 ajustou os golpes pelo nível e as equipes de Dianne e Owen. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ ficam as provas de 5.220 equipes por edição, 381 das 766 ocorrências resolvidas, 61 adversários do PWT preservados e Frustration medido em três valores de amizade. Os testes usam geração e turnos preparados no mGBA. Restam conferir 385 ocorrências em 73 registros com fontes históricas, pré-evoluções ou Sketch, encontros por percurso normal, selvagens, presentes e demais efeitos. Não alterar mapas ou as outras edições.
 
 ## 13/12/2026 · IA 5 · Treinadores e PWT da Gen 1–4
 

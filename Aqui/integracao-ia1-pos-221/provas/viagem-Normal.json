@@ -1,0 +1,268 @@
+{
+  "edition": "Normal",
+  "base_sha256": "37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e",
+  "private_sha256": "fb93fec2c67ebf7bc75ff93b0df0a54a7ca4c0c268d72b01eb06329a4addcefa",
+  "terrain_checked": {
+    "JourneySanctuaryEclipse": 484,
+    "JourneyLegendRoom0488": 575,
+    "JourneyLegendRoom0491": 483,
+    "JourneyLegendRoom0492": 810
+  },
+  "paths": [
+    {
+      "captures": [
+        {
+          "dex": 488,
+          "steps_in_hall": 25,
+          "save_sha256": "bddc4276466ab9234baabe7ac51445ab9a78a83df444d7847b9dde11a4ff332a",
+          "returned": [
+            4,
+            4
+          ]
+        },
+        {
+          "dex": 491,
+          "steps_in_hall": 25,
+          "save_sha256": "73ffa498b2023107c66955bb9362d0b068432c35cc8daa291cfde7fde17d83f6",
+          "returned": [
+            17,
+            16
+          ]
+        }
+      ],
+      "outside": [
+        34,
+        20
+      ],
+      "area_dex": 491,
+      "area": [
+        99,
+        32
+      ]
+    },
+    {
+      "captures": [
+        {
+          "dex": 491,
+          "steps_in_hall": 10,
+          "save_sha256": "89724376f2b8aad952b6ce217be82cb337ec090889cdf52c4bf38f4d470e8f93",
+          "returned": [
+            17,
+            16
+          ]
+        },
+        {
+          "dex": 488,
+          "steps_in_hall": 25,
+          "save_sha256": "bdbceed2afddc28dee1870fd0c9d54b76ec8e6e0d80eae40f3afe0ac353cc16d",
+          "returned": [
+            4,
+            4
+          ]
+        }
+      ],
+      "outside": [
+        34,
+        20
+      ],
+      "area_dex": 488,
+      "area": [
+        99,
+        32
+      ]
+    },
+    {
+      "captures": [
+        {
+          "dex": 492,
+          "steps_in_hall": null,
+          "save_sha256": "7b79c5880f411a5c5ef5b884f044dcf72879d86027655f6ccb8bacf9dae7847e",
+          "returned": [
+            20,
+            18
+          ]
+        }
+      ],
+      "outside": [
+        20,
+        18
+      ],
+      "area_dex": 492,
+      "area": [
+        182,
+        72
+      ]
+    }
+  ],
+  "beach": {
+    "mountain": 81,
+    "connected_sand": 161,
+    "water": 342,
+    "origin": [
+      761,
+      241
+    ],
+    "size": [
+      53,
+      56
+    ],
+    "door": [
+      34,
+      19
+    ],
+    "corners": {
+      "noroeste": [
+        32,
+        11
+      ],
+      "nordeste": [
+        36,
+        11
+      ]
+    }
+  },
+  "surf_saves": {
+    "sea": "f3f4df92bee6d2c8e1054356d466fd0912f64c9c80685e7aa02f38a3bdf1d11f",
+    "beach": "5c8448335c683c87fd7447b019677f5c02a7b83a5bf70ff00316d61c7b69b5e7",
+    "lap": {
+      "steps": 46,
+      "saves": {
+        "noroeste": "3d6b97b7ba9b98531c47a3c8fd30971c81980e8b2bb95b901376ea96c56ea80c",
+        "nordeste": "0cc6a8fed408d7b24f51243e5e031f8ceacab746c4b6e6b5440e4075ff6f428a"
+      }
+    },
+    "hall": "863a78866e4016a387732f187f0afd3d02aa5b9d52242da06e0a060118cc9310"
+  },
+  "cerulean": {
+    "old_sha256": "501d9b903bb0c45ef526b99ae026bb62a7b307ed93e6f5ae295d88bf7d8b0761",
+    "restored_cells": 920,
+    "new_sha256": "f2f2baaf11ab03a3461f01fa653f669cb2dee580d6fccd89fb8d32eb07a05fad",
+    "original_ladder": [
+      1,
+      7
+    ],
+    "second_floor": [
+      5,
+      6
+    ],
+    "tower": {
+      "landing": [
+        21,
+        9
+      ],
+      "step": [
+        21,
+        10
+      ],
+      "town": [
+        37,
+        4
+      ],
+      "continue_at": [
+        18,
+        7
+      ],
+      "reentry": [
+        11,
+        18
+      ]
+    }
+  },
+  "old_border": [
+    {
+      "x": 1,
+      "sha256": "9325b4eba4e31fa3eeba5bc04ce7c7f2b9739814d603094e4061593d20d2d767"
+    },
+    {
+      "x": 2,
+      "sha256": "a747d9319e72ec3895047a32e1226c7b9378a781b26c475643b9e7a2661247d9"
+    },
+    {
+      "x": 3,
+      "sha256": "c90c03fdeb31daaebfc8a95b07a58dd6847e53238d5bfd9445ae5b44369a79f6"
+    },
+    {
+      "x": 4,
+      "sha256": "a1955f99b4fa4068b1909055dc3101830abadc9b2d462188d32dcd3f65c8b4b8"
+    },
+    {
+      "x": 5,
+      "sha256": "9efc639d364c583dea7ba86d0363f54b2830ec33f84f0080fcc8ca221636ad2c"
+    },
+    {
+      "x": 6,
+      "sha256": "ef24f4ae9fa1ea7f1341576241cc4562d60e40afb7fa84b74f81d97c43fa2b1d"
+    }
+  ],
+  "legacy": [
+    {
+      "dex": 488,
+      "save_sha256": "a8657c58cd5970501aa0c0d0cf837e03e5e6600dbde7862023a3c71dde1a49fb",
+      "tiles_per_continue": 575,
+      "returned": [
+        4,
+        4
+      ],
+      "exterior": [
+        34,
+        20
+      ]
+    },
+    {
+      "dex": 491,
+      "save_sha256": "a08db93964ac53637967a10a9753c6a9600d26677f2301bf602292fa8d732572",
+      "tiles_per_continue": 483,
+      "returned": [
+        17,
+        16
+      ],
+      "exterior": [
+        34,
+        20
+      ]
+    },
+    {
+      "dex": 492,
+      "save_sha256": "95abe9e39b3ff159be2d04df4b564e2e082a5b2b589e73bd9858220643b7104e",
+      "tiles_per_continue": 810,
+      "returned": [
+        20,
+        18
+      ],
+      "exterior": [
+        20,
+        18
+      ]
+    }
+  ],
+  "locked": {
+    "488": {
+      "hoenn": 7,
+      "kanto": 8,
+      "resultado": "mensagem de bloqueio"
+    },
+    "491": {
+      "hoenn": 7,
+      "kanto": 8,
+      "resultado": "mensagem de bloqueio"
+    },
+    "492": {
+      "hoenn": 7,
+      "kanto": 8,
+      "resultado": "mensagem de bloqueio"
+    }
+  },
+  "cameras": {
+    "positions": 120,
+    "phases": {
+      "242e20da237aa44413a51a2df537770a969d6c776790f3c908cf76384812e813": "6bd7befd55ffbab2596ebc6057cbefacf1d7c77758e8bda06e9763a60a3671d3",
+      "1426a3c55fd83c48df8f99f11fbe5839ef0dc22048ed3f59987c3a0cef9c0dc8": "0e9c8a32f7ea60ea60ba06e6f9db2866d36b1d30af87ed80c61e3f21d06d4060",
+      "446b9663199d82261fb7119c87e30510d992531fde7d3ad8102c1a05e2c6b70c": "1150fa9c289d7ef8d82917f715e2dfbfc68c4df0fa8ac7b276c97d0fb091d80e",
+      "0ae1badbbb8a5e80643cbfdd8a9c01ec39c3fea0d611fb16b90a373f53939c8e": "4ab3b5a5ea0b1152f89eb516f47b379e1f5a49a22a920023ae4361f9fee1c9ef",
+      "170f38377dea9faaa6ab76201dd268e2eb7cee66606569b648e589ff362383d1": "9671ea3ed3ece2e513d5a78fa384013e26b3dd71036dd74348a0a8ac08534846",
+      "14ba2623e90453cb5416a385615442849fd3f0d0624b7a699f686fb349764598": "3b0ba4625c38a8f8f37c879ab7a038db993fa389003f630bfbbeacde3d952d0f",
+      "30dc20e64713c0678da24905d2b0e22f09b481c39854685fb7b52cb624bdd9ad": "a903006e6ac990d00770770fba41f5d7253e11e94653f7a84044fbfc5d4f9c67",
+      "bbd65f9a5b4aae60548f8a3c896e5ad461f46b494a1008bcb1651dc1eeb205b3": "b96e2ebee18890f5030761bce8ee92fb97ef53bcc794d4c13babb5a389a510d1"
+    }
+  }
+}

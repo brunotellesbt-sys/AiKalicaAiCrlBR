@@ -1,5 +1,7 @@
 # Golpes iniciais, treinadores e PWT da Gen 1–4
 
+Para a [campanha com rivais do #226](../../../integracao-ia1-pos-221/README.md), passe `--rivais` a executar.py, harden.py e conferir_torneio.py com as ROMs do #226 e uma pasta de saída separada. Sem essa opção, os comandos abaixo reproduzem a auditoria original. Os [registros novos](../../../integracao-ia1-pos-221/provas/campo/) têm 81 ocorrências de Mirror Move ante 75 no #221. Os números antes e depois de corrigir Metapod são iguais dentro de cada base.
+
 **A IA 5 corrigiu a criação de Metapod nas duas edições do [#221](../../../../mods/hoenn/gen1-4-escadas-ligas/README.md).** As [candidatas](../../../../mods/hoenn/gen1-4-golpes-iniciais/README.md) começam com Harden e 30 PP quando o jogo cria um Metapod diretamente. A distribuição cabe à IA 1.
 
 **Se o Metapod já está salvo sem golpes**, o tutor de Two Island ensina Harden em troca de dois Tiny Mushrooms. A correção preserva o save antigo. Testamos a recuperação pelo menu nas duas edições.

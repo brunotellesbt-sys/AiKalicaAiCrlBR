@@ -59,14 +59,14 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("lib", type=Path)
     p.add_argument("ed", choices=EDITIONS)
-    p.add_argument("base226", type=Path)
+    p.add_argument("base228", type=Path)
     p.add_argument("out", type=Path)
     p.add_argument("suite", choices=["banco", "limites", "pwt"])
     a = p.parse_args()
     ed = a.ed
     seed = seed_path(ed)
     name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
-    base = (a.base226 / name).read_bytes()
+    base = (a.base228 / name).read_bytes()
     actual = install(base, ed)
     a.out.mkdir(exist_ok=True, parents=True)
     c = ctypes.CDLL(str(a.lib.resolve()))

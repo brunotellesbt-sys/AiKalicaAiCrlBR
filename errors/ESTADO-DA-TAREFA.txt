@@ -1,3 +1,8 @@
+13/12/2026 · IA 1 · Correção de Metapod após os rivais
+
+Pedidos literais do autor — “CONTINUE” e “EXISTE UM NOVO ALERTA, NÃO SEI SE VIU”.
+O alerta permanente #225 exige atualizar as duas ROMs da raiz de roms/ e os documentos em cada mudança do jogo. A distribuição do #226 já confere com o Pages. O #227 passou nos três checks e entrou na main. O BPS original do #223 exigia o #221 e perderia a progressão se usássemos aquele par como entrega. Recriei o BPS sobre o #226 em mods/hoenn/gen1-4-golpes-iniciais/rivais/. Normal 37d8fa0f e Hard 1c5db7d2 coincidem com a montagem local e Jogar e Baixar. Ver Aqui/integracao-ia1-pos-221/README.md. Os 48 saves reabriram. Nos 70 testes privados com a praia, v12 passou a v13 e v13 se manteve. Antes de publicar essa praia ainda faltam a implantação nativa, GPS, diagonais e validação de habitats e AREA. Conferir os downloads públicos após o merge da correção de Metapod.
+
 13/12/2026 · IA 6 · Portos e correção dos validadores após o #226
 
 Na main 7ab06a54, quatro testes avulsos leram a campanha atual no lugar da base 172. Corrigi os três leitores de PWT e o de Sootopolis. Os quatro testes voltaram a passar localmente com as somas originais. Baixei Normal e Hard da publicação do #226 e conferi igualdade com roms/. Os arquivos e hashes ficam iguais porque esta entrega altera apenas testes, provas e documentação. As oito sequências em Aqui/ia6-kanto/portos-226 confirmam as quatro vitórias, retomadas e liberação da porta para a 18ª insígnia.
@@ -166,7 +171,9 @@ Pedido literal do autor — “continue”. Uma prova antiga podia reabrir a bat
 
 13/12/2026 · IA 5 · Golpes manuais e alerta #225
 
-Pedido literal do autor — “Tem um novo alerta  continue”. O #223 concluiu a correção de Metapod e o ensaio do PWT. O alerta #225 exige as duas Gen 1–4 em roms/, SHA256SUMS, montagem, documentação e provas. A base do #226 em 7ab06a54 tem Normal 51239ba9 e Hard 65899419. O ajuste dos rivais usa a chamada que atribui golpes. Preservar a progressão dessa etapa e integrar a criação do #223. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ está a proposta para Dianne, Owen e golpes de nível futuro. No primeiro teste seis integrantes de nível baixo perderam seu único ataque. A segunda versão em mods/hoenn/gen1-4-golpes-manuais/ prioriza a categoria original e depois os demais ataques. Normal a47176bb e Hard ec35a331. Próximo passo — verificar os sorteios, o PWT e a montagem do player após o #227. Sem merge ou publicação manual.
+Pedido literal do autor — “Tem um novo alerta  continue”. Apliquei o alerta #225 nas duas ROMs Gen 1–4, nas somas, no player e nos documentos. Durante o trabalho a IA 1 integrou Harden no #228. Refiz os BPS sobre essa main (6b8a9bc9) e repeti as comparações. Normal a47176bb e Hard ec35a331 coincidem com Jogar e Baixar no player local. A publicação pelo Pages depende do merge e de nova conferência pela IA 1.
+
+A IA 5 ajustou os golpes pelo nível e as equipes de Dianne e Owen. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ ficam as provas de 5.220 equipes por edição, 381 das 766 ocorrências resolvidas, 61 adversários do PWT preservados e Frustration medido em três valores de amizade. Os testes usam geração e turnos preparados no mGBA. Restam conferir 385 ocorrências em 73 registros com fontes históricas, pré-evoluções ou Sketch, encontros por percurso normal, selvagens, presentes e demais efeitos. Não alterar mapas ou as outras edições.
 
 13/12/2026 · IA 5 · Treinadores e PWT da Gen 1–4
 

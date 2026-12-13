@@ -1,9 +1,8 @@
-"""Apply the #223 creation fix and manual team adjustments after #226."""
+"""Adjust manual trainer moves after #228."""
 
 import argparse
 import json
 from pathlib import Path
-from runpy import run_path
 import shutil
 import struct
 import subprocess
@@ -14,8 +13,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2] / "tools/hoenn"))
 from build_gen1_4_good_rod import apply, bps, sha
 
-RIVALS = HERE.parent / "gen1-4-rivais-golpes"
-INITIAL = HERE.parent / "gen1-4-golpes-iniciais"
+INITIAL = HERE.parent / "gen1-4-golpes-iniciais/rivais"
 HOOK = 0x873DC
 START = 0x4E7400
 SIZE = 0x400
@@ -62,12 +60,11 @@ def attach(source, code):
         raise ValueError("Chamada dos rivais incompatível")
     if not 0 < len(code) <= SIZE or any(source[START : START + SIZE]):
         raise ValueError("Reserva após os rivais indisponível")
-    base = run_path(str(INITIAL / "iniciais.py"))["fix"](source)
-    buf = bytearray(base)
+    buf = bytearray(source)
     for trainer, pos, species, old, new in EDITS:
-        team = struct.unpack_from("<I", base, 0x4DBC78 + 52 * trainer + 8)[0] - 0x8000000
+        team = struct.unpack_from("<I", source, 0x4DBC78 + 52 * trainer + 8)[0] - 0x8000000
         at = team + 36 * pos + 12
-        if struct.unpack_from("<5H", base, at) != (*old, species):
+        if struct.unpack_from("<5H", source, at) != (*old, species):
             raise ValueError(f"Equipe inesperada em {trainer}/{pos}")
         struct.pack_into("<4H", buf, at, *new)
     struct.pack_into("<I", buf, HOOK, 0x08000001 + START)
@@ -95,14 +92,14 @@ def build(folder, out):
     out.mkdir(parents=True, exist_ok=True)
     if any(out.iterdir()):
         raise ValueError("Escolha uma pasta de saída vazia")
-    ref = json.loads((RIVALS / "manifest.json").read_bytes())
+    ref = json.loads((INITIAL / "manifest.json").read_bytes())
     result = {}
     code = compile_code()
     for ed in ("Normal", "Hard"):
         name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
         source = (folder / name).read_bytes()
         if sha(source) != ref[ed]["rom_sha256"]:
-            raise ValueError(f"Use o arquivo de {ed} do #226")
+            raise ValueError(f"Use o arquivo de {ed} do #228")
         target = attach(source, code)
         patch = bps(source, target)
         if apply(patch, source) != target:

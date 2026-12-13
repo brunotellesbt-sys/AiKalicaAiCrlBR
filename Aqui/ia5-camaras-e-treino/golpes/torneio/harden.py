@@ -79,19 +79,21 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("lib", type=Path)
     p.add_argument("ed", choices=EDITIONS)
-    p.add_argument("base221", type=Path)
+    p.add_argument("base", type=Path)
+    p.add_argument("--rivais", action="store_true", help="Comparar com a base do #226")
     p.add_argument("dest", type=Path)
     args = p.parse_args()
     c = ctypes.CDLL(str(args.lib.resolve()))
     c.image.restype = ctypes.c_void_p
     ed = args.ed
     args.dest.mkdir(exist_ok=True, parents=True)
+    pack = PATCH / "rivais" if args.rivais else PATCH
     seed = seed_path(ed)
-    log = dict(semente=digest(seed.read_bytes()), roms=hashes(ed))
+    log = dict(semente=digest(seed.read_bytes()), roms=hashes(ed, pack))
     name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
-    source = (args.base221 / name).read_bytes()
+    source = (args.base / name).read_bytes()
     assert digest(source) == log["roms"]["base"]
-    data = apply((PATCH / f"{ed}.bps").read_bytes(), source)
+    data = apply((pack / f"{ed}.bps").read_bytes(), source)
     assert digest(data) == log["roms"]["corrigida"]
     old = args.dest / f"antigo-{ed}.sav"
     with tempfile.TemporaryDirectory() as td:

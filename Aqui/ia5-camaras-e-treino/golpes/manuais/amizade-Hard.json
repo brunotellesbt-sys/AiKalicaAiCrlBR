@@ -1,0 +1,45 @@
+{
+  "rom": "ec35a33126a5092e22783e76cabd676158202bbe684bdd8f5bc5f1e3a1e73233",
+  "save": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+  "turnos": [
+    {
+      "amizade": 0,
+      "dano": 60,
+      "pp": [
+        20,
+        18
+      ]
+    },
+    {
+      "amizade": 128,
+      "dano": 30,
+      "pp": [
+        20,
+        18
+      ]
+    },
+    {
+      "amizade": 255,
+      "dano": 1,
+      "pp": [
+        20,
+        18
+      ]
+    }
+  ],
+  "whitney": {
+    "equipe": [
+      428,
+      50,
+      218,
+      370,
+      252,
+      369,
+      20,
+      5,
+      10,
+      20
+    ],
+    "amizade": 0
+  }
+}
