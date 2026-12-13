@@ -32,7 +32,9 @@ Na campanha Gen 1–4 do #200, a tela AREA de Finneon e Lumineon repetia o prime
 
 Na campanha Gen 1–4 do #183, a AREA de Wailmer e Wailord ainda desenhava oito pontos sobre a água retirada de Lavender. A correção elimina seis registros e desloca dois até a faixa navegável de Scene021. [Antes e depois, encontros por Surf e provas no mGBA](../Aqui/ia5-camaras-e-treino/lavender/README.md)
 
-Na abertura da Gen 1–4, o rival pode usar Brave Bird ou Overheat mesmo em níveis baixos. Nos testes do #215 e do #221, Red perdeu as 82 lutas em que pelo menos um adversário alcançou o nível do inicial ou o superou. A seleção competitiva admite golpes de ensino e de ovo. A proposta de testar uma seleção específica para a abertura ainda não foi aplicada. [Saves, controles e resultados das Rotas 22 e 103](../Aqui/ia6-kanto/iniciais/README.md)
+A [candidata da IA 6 sobre o #221](../mods/hoenn/gen1-4-rivais-golpes/README.md) corrige o repertório de abertura e aplica uma progressão aos rivais. Ao testar no mGBA, inicialize os dois geradores com a mesma semente e restaure a memória antes de cada caso. A execução contínua podia deixar bytes residuais na comparação de equipes. As [provas](../Aqui/ia6-kanto/golpes-rivais/README.md) preservam os 24 saves do #222 e comparam os atributos também na Hard.
+
+Na abertura da Gen 1–4 do #221, o rival pode usar Brave Bird ou Overheat mesmo em níveis baixos. Nos testes do #215 e do #221, Red perdeu as 82 lutas em que pelo menos um adversário alcançou o nível do inicial ou o superou. A seleção competitiva admite golpes de ensino e de ovo. Esse diagnóstico antecede o teste da candidata acima. [Saves, controles e resultados das Rotas 22 e 103](../Aqui/ia6-kanto/iniciais/README.md)
 
 Ao entrar em Pallet pela Rota 1 após vencer na Rota 103, Oak dizia que o jogador precisava de um Pokémon. No laboratório, até os rivais de Hoenn o chamavam de avô. A apresentação corrigida passou com os quatro protagonistas, incluindo o segundo inicial, a batalha e o Continue. [Falas e provas nas duas edições](../Aqui/ia6-kanto/primeiros-rivais/README.md) · [Patches e teste com #212 e #213](../mods/hoenn/gen1-4-pallet-welcome/README.md)
 

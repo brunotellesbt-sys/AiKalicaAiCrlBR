@@ -1,8 +1,14 @@
 # Progressão da campanha e atualizações costeiras
 
-Camada atual: **171 — generated-area-review**. A [revisão atual](../../docs/generated-area-review.md) liga o canal oeste de Treasure Beach à rota horizontal ao sul, sem redesenhar o mapa-múndi. Corrige cantos de encosta, rochas incompletas e limites visíveis dos portos, restaura o embarque de Six Island, fecha portais inativos em Horizonte e corrige duas emendas de câmera.
+## Distribuição da Gen 1–4
 
-As 12 provas atuais vinculam a auditoria de fonte e os percursos nativos à ROM final, mais abertura e regras das cinco edições. Há 35 mapas inteiros antes/depois, navegação física preservada em 389 mapas, sete retornos do Surf aos cais, ida/volta pelo canal novo, animação e Continue. A regressão costeira anterior também foi reexecutada; os demais relatórios históricos conservam seus hashes e escopos. Não representa quatro campanhas completas. A TESTE continua sem encontros e abordagem automática. O pacote do GitHub Pages usa os mesmos bytes e recebe a publicação após o merge em `main`.
+Consulte o [guia de downloads](../../roms/README.md) e o [histórico da IA 1](../../Aqui/IA1-INTEGRACAO-GEN1-4.md). Em 13/12, os dois arquivos publicados correspondiam ao #221. O [ajuste dos golpes dos rivais](gen1-4-rivais-golpes/README.md) aguarda integração.
+
+## Histórico das camadas
+
+**171 — generated-area-review**. A [revisão dessa camada](../../docs/generated-area-review.md) liga o canal oeste de Treasure Beach à rota horizontal ao sul, sem redesenhar o mapa-múndi. Corrige cantos de encosta, rochas incompletas e limites visíveis dos portos, restaura o embarque de Six Island, fecha portais inativos em Horizonte e corrige duas emendas de câmera.
+
+As 12 provas da camada 171 vinculam a auditoria de fonte e os percursos nativos à ROM final, mais abertura e regras das cinco edições. Há 35 mapas inteiros antes/depois, navegação física preservada em 389 mapas, sete retornos do Surf aos cais, ida/volta pelo canal novo, animação e Continue. A regressão costeira anterior também foi reexecutada; os demais relatórios históricos conservam seus hashes e escopos. Não representa quatro campanhas completas. A TESTE continua sem encontros e abordagem automática. O pacote do GitHub Pages usa os mesmos bytes e recebe a publicação após o merge em `main`.
 
 Histórico preservado: **164 — badge-story**. Consulte [competição da 18ª, rivais e Galactic na 22ª](../../docs/badge-story.md). A vitória na competição libera as duas Ligas com 18 insígnias; Galactic fica disponível com 22. O evento usa o estádio do PWT com controlador independente, dois grupos de três e final entre seus vencedores. Rivais seguem o personagem e a região inicial; Eren e Luffy recebem a escala dos demais rivais. O circuito de 24 ginásios e as geometrias costeiras são preservados.
 

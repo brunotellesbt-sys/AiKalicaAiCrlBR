@@ -1,15 +1,19 @@
 # Pokémon Journey — documentação do jogo
 
+[Baixar Gen 1–4 Normal](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba) · [Baixar Gen 1–4 Hard](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba) · [SHA-256 da publicação](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)
+
+O [guia da pasta de ROMs](../roms/README.md) explica como verificar a versão. A [progressão dos golpes dos rivais](../mods/hoenn/gen1-4-rivais-golpes/README.md) tem patches de teste para a Gen 1–4 e aguarda integração.
+
 [Continuidade técnica para desenvolvimento em outros ambientes](CONTINUIDADE-TECNICA-IA.md):
 pedidos completos, regras, estado verificável, provas e trabalho pendente.
 
-[Entrega atual: canal sul de One Island, portos e cavernas](generated-area-review.md). [Revisão anterior de objetos inteiros e continuidade costeira](coast-scenery-review.md). [Limites e acesso sul de One Island](sevii-route-boundaries.md). [Continuidade da campanha e câmeras costeiras](game-continuity-review.md). [Revisão de chegadas e florestas](arrival-coast-review.md). [Revisão anterior de encontros aquáticos](coastal-ecology.md). [Erros dos nove vídeos, soluções e prevenção em TXT](../errors/2026-10-28-videos-surf-tiles.txt). Mantém a [competição da 18ª insígnia, rivais e Galactic na 22ª](badge-story.md), os portos integrados, as [correções costeiras](coastal-closures.md) e os [24 ginásios](ginasios-extras-e-travessias.md). [Guia prático em TXT](AJUSTES-GBA.txt) · [Pasta local de tiles](../assets/tiles/README.md).
+[Histórico do canal sul de One Island, portos e cavernas](generated-area-review.md). [Revisão anterior de objetos inteiros e continuidade costeira](coast-scenery-review.md). [Limites e acesso sul de One Island](sevii-route-boundaries.md). [Continuidade da campanha e câmeras costeiras](game-continuity-review.md). [Revisão de chegadas e florestas](arrival-coast-review.md). [Revisão anterior de encontros aquáticos](coastal-ecology.md). [Erros dos nove vídeos, soluções e prevenção em TXT](../errors/2026-10-28-videos-surf-tiles.txt). Mantém a [competição da 18ª insígnia, rivais e Galactic na 22ª](badge-story.md), os portos integrados, as [correções costeiras](coastal-closures.md) e os [24 ginásios](ginasios-extras-e-travessias.md). [Guia prático em TXT](AJUSTES-GBA.txt) · [Pasta local de tiles](../assets/tiles/README.md).
 
 Kanto, Hoenn e Sevii formam um mundo conectado por rotas marítimas. O jogo e seus diálogos estão em inglês; este guia está em português.
 
 As quatro edições são Gen 1–4 Normal, Gen 1–4 Hard, Gen 1–9 Normal e Gen 1–9 Hard. As edições até a geração 4 permitem Megas e formas regionais das espécies com número nacional até 493, mas não suas evoluções de gerações posteriores.
 
-As quatro ROMs atuais ficam em [`roms/`](../roms/README.md), atualizadas pelo empacotamento. O pacote com guias está em [ZIP](../mods/hoenn/versions/Pokemon-Journey-Four-Editions.zip).
+As quatro bases da camada 172 ficam em [`roms/`](../roms/README.md). O pacote histórico com guias está em [ZIP](../mods/hoenn/versions/Pokemon-Journey-Four-Editions.zip).
 
 - [Casas e feira de Mega Stones de Ever Grande](ever-grande-market.md)
 - [Rio de Fallarbor: margens, praia e percurso](fallarbor-river.md)

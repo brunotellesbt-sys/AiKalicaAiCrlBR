@@ -1,5 +1,11 @@
 # Pokémon Journey — quatro edições GBA
 
+[Baixar Gen 1–4 Normal](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba) · [Baixar Gen 1–4 Hard](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba) · [SHA-256 da publicação](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)
+
+A tabela e o ZIP desta pasta documentam as bases da camada 172. O [guia de downloads](../../../roms/README.md) explica como o Pages monta a campanha a partir delas.
+
+## Histórico da camada 172
+
 As quatro edições normais e a TESTE usam os mapas e a Pokédex validados da
 camada 172. Nas normais, as sete ilhas com famílias terrestres agora têm
 encontros na areia e locais correspondentes na Pokédex.
@@ -33,7 +39,7 @@ terminal com capitão da rede mundial e submarino ampliado. Validado nas quatro 
 
 Escolha uma edição e mantenha um backup do save original. Saves anteriores à ampliação da Bag usam outro formato e exigem Nova Partida. A revisão171 anterior validou uma bateria 168 no cais de Treasure Beach: a posição acompanha a ampliação uma única vez, inclusive após salvar e continuar novamente. Essa prova não certifica todas as builds antigas. Todas as edições possuem Kanto, Hoenn, Sevii e o capítulo Galactic.
 
-No repositório, as quatro ROMs atuais também ficam em [`roms/`](../../../roms/README.md), com os mesmos hashes do [manifesto](versions.json).
+No repositório, as quatro ROMs de base também ficam em [`roms/`](../../../roms/README.md), com os mesmos hashes do [manifesto](versions.json).
 
 | Edição | Pokémon | IVs dos oponentes importantes |
 |---|---|---|
@@ -42,7 +48,7 @@ No repositório, as quatro ROMs atuais também ficam em [`roms/`](../../../roms/
 | [Gen 1–9 Normal](Pokemon-Journey-Gen1-9-Normal.gba) | Até #1025 | Aleatórios |
 | [Gen 1–9 Hard](Pokemon-Journey-Gen1-9-Hard.gba) | Até #1025 | 31 |
 
-[Baixar as quatro edições em ZIP](Pokemon-Journey-Four-Editions.zip). [SHA-256](SHA256SUMS). [Manifesto e evidências](versions.json).
+[Baixar as quatro bases em ZIP](Pokemon-Journey-Four-Editions.zip). [SHA-256](SHA256SUMS). [Manifesto e evidências](versions.json).
 
 O ZIP contém exatamente as quatro ROMs normais. A [TESTE atual é um download separado](../../../roms/rom-de-teste/LEIA-ME.md), também disponível no player. Dentro do ZIP, `TESTE-DOWNLOAD.md` informa seu link e SHA-256; os metadados, a lista de checksum e o save de bateria da TESTE acompanham o pacote. As provas e capturas atuais estão incluídas. Os relatórios históricos da171 continuam no histórico Git e em `mods/hoenn/atlas-surf-layout-validation/baseline`, com seus hashes originais. O ZIP não representa uma reprodução offline de todo o histórico.
 

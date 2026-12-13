@@ -1,5 +1,9 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+[Baixar as edições publicadas e conferir os hashes](../roms/README.md) · [Candidata da IA 6 para os golpes dos rivais](ia6-kanto/golpes-rivais/README.md)
+
+Em cada PR, revise os guias afetados pela mudança e identifique o que foi testado, integrado ou publicado. Ao mudar a distribuição, confira os dois downloads contra o manifesto do Pages e registre a versão em `roms/README.md`. Preserve os relatórios históricos com as versões em que foram executados.
+
 > [!IMPORTANT]
 > **Todas as seis IAs devem reler o plano atualizado antes de continuar.** A rodada após o PR #162 tem 60 h por IA e novos responsáveis pelos mapas. [Abrir o plano e localizar a sua tarefa](PLANO-SEIS-IAS-GEN1-4.md) · [Consultar a fila por ID](redistribuicao-mapas-gen1-4.tsv)
 
