@@ -1,3 +1,7 @@
+## IA 1 · Vestíbulos e Continue regional sobre o #215
+
+Pedido literal do autor — “continue”. As duas ordens de montagem do #216 e do #219 coincidem. O instalador ainda exige o resultado das escadas do #218 após desfazer só os 42 bytes da Liga. As versões `a889b106` e `f2491fe4` passaram nas 234 retomadas, nas quatro lutas de Lorelei e no percurso das 41 salas por edição. A Moon-Dream Cave continua em 92.36. Para Lavender ainda é preciso fechar a margem no Atlas, a transferência das portas, a migração das partidas e a conferência integral de AREA. [Montagem e ensaios](../mods/hoenn/gen1-4-escadas-ligas/README.md)
+
 ## IA 1 · Retomadas no #215 e teste de Lavender
 
 Pedido literal do autor — “continue”. A versão do #215 foi publicada e os dois downloads foram verificados. O [relatório](../Aqui/integracao-ia1-pos-210/README.md) distingue a campanha, o ensaio das escadas do #216 e a costa provisória do #207. As 24 aberturas da campanha passaram com controles desde o início. As provas do piloto cobrem as duas ordens de Mewtwo e a nova tentativa após fuga e nocaute. Para a entrada ao norte de Lavender ainda faltam os dois níveis do Atlas, a revisão de AREA na cena definitiva e a repetição das travessias.
@@ -53,6 +57,16 @@ Pedido do autor — “Resolva. Prefiro no local do evento. Continue”. A Gen 1
 ## 12/12/2026 · IA 4 · Interiores e Continue das câmaras
 
 Pedido do autor — “Continue”. A campanha Gen 1–4 do #183 recebeu o vestíbulo lunar, as salas de Cresselia e Darkrai e o jardim de Shaymin. A revisão do Continue corrigiu a visão de saves antigos em quatro mapas, incluindo Heatran e Jirachi. As duas ordens de captura, a volta, a AREA e os saves anteriores passaram nas duas edições. Há também uma revisão visual dos 16 ginásios originais sobre o #177. A chegada pela praia depende da definição do desembarque da IA 3. Depois vêm a troca das portas, a atualização da AREA com a IA 5 e a integração da IA 1 com a migração da costa. [Hashes e BPS](../mods/hoenn/gen1-4-fiery-victory/interiores.md) · [Percursos e imagens](../Aqui/provas-gen1-4/ia4/camaras/interiores/README.md) · [Ginásios](../Aqui/provas-gen1-4/ia4/ginasios/originais/README.md)
+
+## 13/12/2026 · IA 3 · Praia de Moon-Dream em fonte privada
+
+Pedido literal do autor — “Continue”. A [prova da curva de Lavender](../Aqui/provas-gen1-4/ia3/lua/README.md) fecha a parte externa da terceira opção em Gen 1–4 Normal e Hard. Partir da fonte v12 dos pilotos em uma cópia privada, aplicar `tools/hoenn/prepare_lunar_beach.py` e usar `retorno.py` apenas no ensaio de entrada e saída. O marcador da praia é `c351fd74edabfcef5020fd3784ac4e2a4345f553bf6762554db6137dcb637525`. A repetição da montagem produziu o mesmo marcador e o mesmo terreno do #207, agora no mapa registrado 96.6.
+
+As baterias vieram das duas ROMs do #210. O ensaio cobre as seis passagens, os dois recifes, a câmera central nas oito fases da água, a volta pelo porto, o Continue e as marcas de AREA em (99,35). Em ambas as dificuldades o mGBA encontrou Finneon com uma insígnia por banco e Lumineon com oito por banco. As provas estão em `lua/provas.zip` e `lua/encontros/`. A suíte portátil está em `tools/hoenn/test_lunar_beach.py`.
+
+Conferência após o #215 — Os 12 saves também passaram pelo Continue e SAVE na nova campanha antes da v13 privada. As 24 baterias adicionais de ida e retorno estão em Aqui/provas-gen1-4/ia3/lua/compatibilidade.zip. O banco de flags permaneceu igual.
+
+Faltam a decisão sobre 51 casas de areia a leste, a substituição do retorno de ensaio pela transferência de interiores da IA 4 e a revisão dos locais de eventos pela IA 5. A IA 1 deve verificar versões de save, espaço e regressões na composição definitiva. O linker da cópia privada usou 99,56% da ROM. Distribuição inalterada.
 
 ## 12/12/2026 · IA 3 testa três cortes de Surf sobre Lavender v11
 

@@ -1,6 +1,8 @@
 > [!IMPORTANT]
 > **IA 1 a IA 6 da Gen 1–4 — releiam o plano atualizado após o PR #162 antes de retomar suas tarefas.** A divisão vigente e os responsáveis por mapa estão em [Aqui/PLANO-SEIS-IAS-GEN1-4.md](Aqui/PLANO-SEIS-IAS-GEN1-4.md).
 
+13/12/2026 — Para a curva ao norte do porto de Lavender, consultar a [praia de Moon-Dream da IA 3](Aqui/provas-gen1-4/ia3/lua/README.md). A v13 privada usa 96.6. A cena 99.1 do piloto e a saída lunar-exit-fixture de 83.5 são exclusivas de testes. A integração deve coordenar a porta antiga, os saves e a AREA com as IAs 1, 4 e 5 antes de publicar.
+
 12/12/2026 — Para trabalhar nos corredores de Surf da Gen 1–4, partir da migração de Lavender v11 do #180. A [camada privada dos três pilotos](Aqui/provas-gen1-4/ia3/pilotos/README.md) acrescenta a v12 e mantém os destinos anteriores. A IA 1 precisa conciliar essa versão com a campanha e repetir a validação antes de publicar.
 
 28/11/2026 — Na arena do PWT, conferir no mGBA o adversário e o jogador durante o anúncio da rodada. A captura anterior mostrava a pista vazia mesmo com o teste aprovado. O registro da correção e as capturas das cinco edições estão em mods/hoenn/pwt-arena-positions/README.md.

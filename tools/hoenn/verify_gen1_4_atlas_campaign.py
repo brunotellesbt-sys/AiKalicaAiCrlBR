@@ -315,7 +315,9 @@ def stage(games, profiles):
         surf = install_surf_v12(interiors, edition, installer)
         sevii = install_rods_and_homes(surf, edition, installer)
         joint = run_path(str(PACKS / 'gen1-4-fachadas-tutor/check.py'))
-        outputs[name] = joint['install'](sevii, edition, installer['apply'])
+        beaches = joint['install'](sevii, edition, installer['apply'])
+        halls = run_path(str(PACKS / 'gen1-4-escadas-ligas/check.py'))
+        outputs[name] = halls['install'](beaches, edition, installer['apply'])
     profiles = profiles.copy()
     for name, rom in outputs.items():
         (games / name).write_bytes(rom)

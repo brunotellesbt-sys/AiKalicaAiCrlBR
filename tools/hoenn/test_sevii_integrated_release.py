@@ -67,7 +67,7 @@ class HistoricalEvidence(unittest.TestCase):
     def test_publisher_preserves_native_report_and_capture_bytes(self):
         source = BASELINE / 'dewford-beach-visibility.json'
         report = json.loads(source.read_bytes())
-        with tempfile.TemporaryDirectory(prefix='sevii-evidence-', dir='/tmp') as directory:
+        with tempfile.TemporaryDirectory(prefix='sevii-evidence-') as directory:
             destination = Path(directory) / 'dewford-beach-visibility.json'
             sha = copy_proof(source, destination)
             self.assertEqual(destination.read_bytes(), source.read_bytes())
@@ -80,7 +80,7 @@ class HistoricalEvidence(unittest.TestCase):
     def test_modified_png_fails_despite_unchanged_report(self):
         source = BASELINE / 'dewford-beach-visibility.json'
         report = json.loads(source.read_bytes())
-        with tempfile.TemporaryDirectory(prefix='sevii-corrupt-', dir='/tmp') as directory:
+        with tempfile.TemporaryDirectory(prefix='sevii-corrupt-') as directory:
             destination = Path(directory) / source.name
             copy_proof(source, destination)
             capture = destination.parent / report['captures'][0]['file']
@@ -90,7 +90,7 @@ class HistoricalEvidence(unittest.TestCase):
 
     def test_invalid_capture_does_not_replace_an_existing_report(self):
         original = BASELINE / 'dewford-beach-visibility.json'
-        with tempfile.TemporaryDirectory(prefix='sevii-publish-', dir='/tmp') as directory:
+        with tempfile.TemporaryDirectory(prefix='sevii-publish-') as directory:
             root = Path(directory)
             source, target = root / 'source/report.json', root / 'target/report.json'
             copy_proof(original, source)
@@ -105,7 +105,7 @@ class HistoricalEvidence(unittest.TestCase):
 
     def test_isolated_output_preserves_all_historical_proof_hashes(self):
         old = json.loads((BASELINE / 'versions.json').read_bytes())
-        with tempfile.TemporaryDirectory(prefix='sevii-history-', dir='/tmp') as directory:
+        with tempfile.TemporaryDirectory(prefix='sevii-history-') as directory:
             output = Path(directory)
             preserve_history(old, output)
             self.assertTrue((output / 'START-HERE.md').is_file())
@@ -119,7 +119,7 @@ class HistoricalEvidence(unittest.TestCase):
         self.assertIn('video', report)
         self.assertNotIn('video_file', report)
         verify_dewford(report, source.parent)
-        with tempfile.TemporaryDirectory(prefix='sevii-video-', dir='/tmp') as directory:
+        with tempfile.TemporaryDirectory(prefix='sevii-video-') as directory:
             destination = Path(directory) / source.name
             copy_proof(source, destination)
             self.assertEqual(source.read_bytes(), destination.read_bytes())
