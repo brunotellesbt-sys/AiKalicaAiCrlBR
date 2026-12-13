@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+[Primeiros rivais nas duas regiões, derrotas e retorno](primeiros-rivais/README.md) · [Chegada a Pallet com o inicial de Hoenn](../../mods/hoenn/gen1-4-pallet-welcome/README.md)
+
 [Quatro protagonistas em 24 partidas novas](quatro-aberturas/README.md) · [Correção da entrada das sete casas de Sevii](../../mods/hoenn/gen1-4-sevii-homes/README.md) · [Decisões dos roteiros](../roteiros-gen1-4/decisoes.md)
 
 [Acesso aos 166 interiores e recuperação de saves na oficina de Lavender](interiores/README.md) · [Patches da torre](../../mods/hoenn/gen1-4-lavender-workshop/README.md)
