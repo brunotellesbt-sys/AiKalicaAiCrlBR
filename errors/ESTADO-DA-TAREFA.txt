@@ -1,3 +1,7 @@
+IA 1 · Liga de Kanto e retorno pelas escadas
+
+Pedido literal do autor — “continue”. No #215, reiniciar na sala 35.75 consultava o título de Hoenn ao escolher a equipe de Lorelei. A rotina do #219 restaura a região no Continue. A composição com o #216 preserva as escadas após reabrir partidas antigas. Em ambas as dificuldades a equipe 1164 apareceu com o título de Hoenn e a 1470 com o de Kanto, como ao entrar pela porta. Ver docs/design/ia1-escadas-ligas.md. A ligação em teste ao norte de Lavender permanece fora dessa versão.
+
 IA 1 · Destino da Moon-Dream Cave e retomadas do #215
 
 Pedido literal do autor — “continue”. A rotina de ensaio da costa reconhecia a v12 mas recusava as duas campanhas posteriores. Em costa_teste.py, o teste agora verifica a cadeia de hashes do #205 ao #210 e ao #215 antes de montar a cena provisória. O save do #161 com Darkrai deve sair em 92.36 na versão pública e em 99.1 apenas no ensaio costeiro. O verificador também confere os 80 bytes do Pokémon na segunda posição do PC. A montagem de testes das 14 escadas mantém a saída em 92.36. Próximo passo para Lavender — repetir a auditoria de AREA e os testes após a integração da costa ao Atlas. Provas em Aqui/integracao-ia1-pos-210/README.md.

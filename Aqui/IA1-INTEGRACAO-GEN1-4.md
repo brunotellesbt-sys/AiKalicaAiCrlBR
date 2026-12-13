@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 1 · Escadas das cavernas e Continue na Liga de Kanto
+
+A campanha do #215 recebe os 14 vestíbulos do #216 e a correção regional do #219. A Normal começa por `a889b106` e a Hard por `f2491fe4`. A ligação ao norte de Lavender continua em teste separado. [Como atualizar](../mods/hoenn/gen1-4-escadas-ligas/README.md) · [Hashes](../mods/hoenn/gen1-4-escadas-ligas/manifest.json) · [Provas por edição](../docs/design/ia1-escadas-ligas.md)
+
 ## IA 1 · Publicação do #215 e partidas de referência
 
 A [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49138105086) manteve o Atlas e entregou a Normal `c12ace17` e a Hard `80b6999d`. Os arquivos públicos coincidem com os de Jogar e Baixar. [Relatório por edição](integracao-ia1-pos-210/provas/publicacao.json) · [24 partidas novas, retomadas, portas e encontros](integracao-ia1-pos-210/README.md)

@@ -1,3 +1,7 @@
+## IA 1 · Vestíbulos e Continue regional sobre o #215
+
+Pedido literal do autor — “continue”. As duas ordens de montagem do #216 e do #219 coincidem. O instalador ainda exige o resultado das escadas do #218 após desfazer só os 42 bytes da Liga. As versões `a889b106` e `f2491fe4` passaram nas 234 retomadas, nas quatro lutas de Lorelei e no percurso das 41 salas por edição. A Moon-Dream Cave continua em 92.36. Para Lavender ainda é preciso fechar a margem no Atlas, a transferência das portas, a migração das partidas e a conferência integral de AREA. [Montagem e ensaios](../mods/hoenn/gen1-4-escadas-ligas/README.md)
+
 ## IA 1 · Retomadas no #215 e teste de Lavender
 
 Pedido literal do autor — “continue”. A versão do #215 foi publicada e os dois downloads foram verificados. O [relatório](../Aqui/integracao-ia1-pos-210/README.md) distingue a campanha, o ensaio das escadas do #216 e a costa provisória do #207. As 24 aberturas da campanha passaram com controles desde o início. As provas do piloto cobrem as duas ordens de Mewtwo e a nova tentativa após fuga e nocaute. Para a entrada ao norte de Lavender ainda faltam os dois níveis do Atlas, a revisão de AREA na cena definitiva e a repetição das travessias.

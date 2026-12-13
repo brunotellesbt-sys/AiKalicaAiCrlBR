@@ -32,8 +32,14 @@ def section(rom, group, number):
     return rom[ptr(ptr(GROUPS + 4 * group) + 4 * number) + 20]
 
 
-def replay(edition, source, bridge):
-    data = candidate(source, edition)
+def replay(edition, source, bridge, *, integrated=False):
+    if integrated:
+        joint = json.loads((HERE.parent / "gen1-4-escadas-ligas/manifest.json").read_bytes())
+        if sha(source) != joint[edition]["rom_sha256"]:
+            raise ValueError("Versão integrada incorreta")
+        data = source
+    else:
+        data = candidate(source, edition)
     c = ctypes.CDLL(str(bridge.resolve()))
     c.read32.restype = ctypes.c_uint32
     rows = []
@@ -72,6 +78,7 @@ if __name__ == "__main__":
     parser.add_argument("edition", choices=["Normal", "Hard"])
     parser.add_argument("rom", type=Path)
     parser.add_argument("bridge", type=Path)
+    parser.add_argument("--integrada", action="store_true", help="Recebe a ROM final das escadas e Ligas")
     args = parser.parse_args()
-    report = replay(args.edition, args.rom.read_bytes(), args.bridge)
+    report = replay(args.edition, args.rom.read_bytes(), args.bridge, integrated=args.integrada)
     print(json.dumps(report, ensure_ascii=False))
