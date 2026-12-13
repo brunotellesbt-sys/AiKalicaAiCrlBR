@@ -1,0 +1,75 @@
+{
+  "rom": "c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+  "semente": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+  "turnos": {
+    "Signal Beam": [
+      {
+        "tipo_alvo": 1,
+        "hp": 300,
+        "dano": 24,
+        "pp": [
+          15,
+          13
+        ]
+      },
+      {
+        "tipo_alvo": 15,
+        "hp": 300,
+        "dano": 48,
+        "pp": [
+          15,
+          13
+        ]
+      }
+    ],
+    "Wring Out": [
+      {
+        "tipo_alvo": 1,
+        "hp": 300,
+        "dano": 38,
+        "pp": [
+          5,
+          3
+        ]
+      },
+      {
+        "tipo_alvo": 1,
+        "hp": 150,
+        "dano": 20,
+        "pp": [
+          5,
+          3
+        ]
+      },
+      {
+        "tipo_alvo": 1,
+        "hp": 75,
+        "dano": 10,
+        "pp": [
+          5,
+          3
+        ]
+      }
+    ],
+    "Synchronoise": [
+      {
+        "tipo_alvo": 1,
+        "hp": 300,
+        "dano": 0,
+        "pp": [
+          10,
+          8
+        ]
+      },
+      {
+        "tipo_alvo": 12,
+        "hp": 300,
+        "dano": 36,
+        "pp": [
+          10,
+          8
+        ]
+      }
+    ]
+  }
+}
