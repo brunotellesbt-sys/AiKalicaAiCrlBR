@@ -124,6 +124,10 @@ As duas candidatas integram a costa, Lavender, Dewford, a Good Rod, os duelos e 
 
 A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](../Aqui/integracao-ia1-pos-166/README.md)
 
+## 13/12/2026 · IA 5 · Formas e repertórios da Gen 1–4
+
+Pedido literal do autor — “Continue”. O #212 entrou na main. A IA 5 montou cópias de teste com o #212 e o #213 sobre o #210, sem sobreposição dos 17 e 1.883 bytes alterados. As imagens locais são Normal 14ebebb1 e Hard 84e444f7. Em Aqui/ia5-camaras-e-treino/golpes/formas/ estão o montador, as somas e o ensaio das formas. Falta executar a matriz nas duas imagens, conferir as exceções com os dados de origem e repetir a troca de aparelhos pelo menu. Integração da IA 1 pendente. Sem distribuição ou edição das outras três ROMs.
+
 ## 12/12/2026 · IA 5 · Reaprendizado de golpes em Two Island
 
 Pedido literal do autor — “Continue”. O #208 entrou na main com a auditoria e os testes de batalha. Na Normal do #210, o tutor de Two Island recusou Swampert depois da troca de Earthquake por Muddy Water. O seletor não preenche a variável consultada e a cobrança dependia da posição. A correção em mods/hoenn/gen1-4-reaprendizado/ gera as candidatas 9e9aae4d e 0b966493 a partir de 03ff6b09 e c2326a1d. Em ambas, o mGBA reproduziu o erro do #210. As candidatas passaram nos cinco pagamentos por edição, na desistência em duas posições, nos ícones, em Surf e na batalha após reabrir o save. Earthquake manteve 9 PP após SAVE e Continue. Ver Aqui/ia5-camaras-e-treino/golpes/menus/ (16 saves, ZIP 2047b0d5). Foram preparados os pontos de partida e as moedas dos tutores. A IA 1 precisa integrar as candidatas. Próximo passo da IA 5 — conferir os repertórios sem referência direta, as equipes e os efeitos do #203 nas duas Gen 1–4. As demais edições estão fora do escopo desta sessão. Sem publicação.
