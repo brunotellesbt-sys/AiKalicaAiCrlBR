@@ -8,6 +8,8 @@
 
 [Baixar as edições publicadas e conferir os hashes](../roms/README.md) · [Ajuste da IA 6 para os golpes dos rivais](ia6-kanto/golpes-rivais/README.md)
 
+[IA 6 · Portos, bloqueios e retomadas do #226](ia6-kanto/portos-226/README.md) · [Conferência do Pages](IA1-INTEGRACAO-GEN1-4.md)
+
 [Modelo de PR](../.github/pull_request_template.md) · [Integração e verificação das ROMs](IA1-INTEGRACAO-GEN1-4.md)
 
 > [!IMPORTANT]

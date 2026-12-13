@@ -11,7 +11,7 @@ from prepare_pwt_galar_za_megas import load_review as load_galar
 from prepare_pwt_official_parties import validate_review
 from pwt_catalog import eligible, load
 from review_pwt_official_parties import OUTPUT
-from verify_atlas_route_pruning import DIRECTORY as ATLAS, ROOT, apply
+from verify_atlas_route_pruning import DIRECTORY as ATLAS, ROOT, apply, atlas_input
 from verify_battle_interactions import verify_report as verify_interactions
 from verify_pwt_galar_za_megas import DIRECTORY as GALAR
 from verify_pwt_official_review import checked
@@ -54,7 +54,7 @@ def verify(directory=DIRECTORY, *, output=None, base_directory=None):
         baseline = atlas[name]
         if base_directory is None:
             raw = apply(checked(ATLAS / baseline['patch'], baseline['patch_sha256']),
-                        checked(ROOT / baseline['base'], baseline['base_sha256']))
+                        checked(atlas_input(baseline), baseline['base_sha256']))
         else:
             raw = (Path(base_directory) / name).read_bytes()
         assert sha(raw) == entry['base_sha256'] == baseline['rom_sha256'], name
