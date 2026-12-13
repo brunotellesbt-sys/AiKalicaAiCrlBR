@@ -67,7 +67,7 @@ def mount(run, side):
     assert run.c.read8(0x02001560) & 8
 
 
-def journey(run, tmp, out):
+def journey(run, tmp, out, beach=BEACH):
     # Only the starting point is placed. The Swampert in the campaign save
     # knows Surf. Approach Sea000 west of the existing swimmer's sightline.
     place(run, PORT, (4, 2))
@@ -86,26 +86,26 @@ def journey(run, tmp, out):
     at(run, SEA, (3, 0), True)
     screen(run.c).save(out / "divisa-sul.png")
     run.walk("up", 1)
-    at(run, BEACH, (10, 55), True)
+    at(run, beach, (10, 55), True)
     screen(run.c).save(out / "divisa-norte.png")
     saves = {}
     for i, (side, count) in enumerate(PATH):
         run.walk(side, count)
         if i == 2:
-            at(run, BEACH, (18, 42), True)
+            at(run, beach, (18, 42), True)
             saves["sea"] = run.save_continue(tmp / "sea.sav")
-            at(run, BEACH, (18, 42), True)
+            at(run, beach, (18, 42), True)
             screen(run.c).save(out / "curva.png")
-    at(run, BEACH, (34, 23), True)
+    at(run, beach, (34, 23), True)
     screen(run.c).save(out / "chegada.png")
     run.walk("up", 1)
-    at(run, BEACH, (34, 22))
+    at(run, beach, (34, 22))
     run.c.frames(85, 0)
     saves["beach"] = run.save_continue(tmp / "beach.sav")
-    at(run, BEACH, (34, 22))
+    at(run, beach, (34, 22))
     screen(run.c).save(out / "areia.png")
     run.walk("up", 2)
-    saves["lap"] = lap(run, tmp, out)
+    saves["lap"] = lap(run, tmp, out, beach=beach)
     transfer(run, 64, HALL)
     at(run, HALL, (14, 19))
     screen(run.c).save(out / "vestibulo.png")
@@ -133,15 +133,15 @@ def paddle(run, side, n):
             raise AssertionError(("no movement", side, start))
 
 
-def back(run, out):
-    at(run, BEACH, (34, 20))
+def back(run, out, beach=BEACH):
+    at(run, beach, (34, 20))
     screen(run.c).save(out / "saida.png")
     run.walk("down", 2)
     mount(run, "down")
-    at(run, BEACH, (34, 23), True)
+    at(run, beach, (34, 23), True)
     for side, count in reversed(PATH):
         run.walk(BACK[side], count)
-    at(run, BEACH, (10, 55), True)
+    at(run, beach, (10, 55), True)
     run.walk("down", 1)
     at(run, SEA, (3, 0), True)
     run.walk("left", 2)
@@ -156,7 +156,7 @@ def back(run, out):
     screen(run.c).save(out / "volta.png")
 
 
-def captures(run, cart, records, order, tmp, out):
+def captures(run, cart, records, order, tmp, out, beach=BEACH):
     result = []
     if order[0] == 492:
         place(run, ISLAND, (20, 18))
@@ -186,7 +186,7 @@ def captures(run, cart, records, order, tmp, out):
         )
     if dex != 492:
         outside = go_out(run, cart, MOON)
-        back(run, out)
+        back(run, out, beach=beach)
     else:
         outside = returned
         at(run, ISLAND, (20, 18))
@@ -196,7 +196,7 @@ def captures(run, cart, records, order, tmp, out):
     return {"captures": result, "outside": outside, "area_dex": dex, "area": marker}
 
 
-def old_rooms(core, rom, cart, records, ed, tmp):
+def old_rooms(core, rom, cart, records, ed, tmp, beach=BEACH):
     manifest = json.loads((OLD / (ed + ".json")).read_text())
     checked = []
     with ZipFile(OLD / (ed + ".zip")) as archive:
@@ -222,7 +222,7 @@ def old_rooms(core, rom, cart, records, ed, tmp):
                 if dex != 492:
                     assert returned == tuple(case["returned"])
                     outside = go_out(run, cart, MOON)
-                    at(run, BEACH, (34, 20))
+                    at(run, beach, (34, 20))
                 else:
                     outside = returned
                     at(run, ISLAND, (20, 18))
@@ -240,7 +240,7 @@ def old_rooms(core, rom, cart, records, ed, tmp):
     return checked
 
 
-def maps(data, parent):
+def maps(data, parent, beach=BEACH):
     records = {
         row["national_dex"]: row for row in rows() if row["national_dex"] in SAVE_FLAGS
     }
@@ -252,14 +252,14 @@ def maps(data, parent):
         signature = terrain_signature(cart, name)
         assert signature == terrain_signature(old, name)
         sizes[name] = len(signature)
-    addr = patch.BASE + patch.header(data, *BEACH)
+    addr = patch.BASE + patch.header(data, *beach)
     cart.symbols["beach"] = addr
-    cart.map_ids[addr] = BEACH
+    cart.map_ids[addr] = beach
     records[492].update(parent="exterior", entrance=(20, 17))
     return records, cart, sizes
 
 
-def border(core, parent, rom, high, tmp, out):
+def border(core, parent, rom, high, tmp, out, beach=BEACH):
     result = []
     save = tmp / "seam.sav"
     for x in range(1, 7):
@@ -270,7 +270,7 @@ def border(core, parent, rom, high, tmp, out):
         with play(core, rom, save, tmp) as run:
             at(run, SEA, (x, 0), True)
             paddle(run, "up", 1)
-            at(run, BEACH, (x + 7, 55), True)
+            at(run, beach, (x + 7, 55), True)
             if x == 3:
                 screen(run.c).save(out / "divisa-legado.png")
             paddle(run, "down", 1)
@@ -293,9 +293,9 @@ def main():
     exercise(args, out, parent, data)
 
 
-def exercise(args, out, parent, data):
+def exercise(args, out, parent, data, beach=BEACH):
     ed = args.edition
-    records, cart, sizes = maps(data, parent)
+    records, cart, sizes = maps(data, parent, beach=beach)
     core = ctypes.CDLL(str(args.bridge.resolve()))
     core.image.restype = ctypes.c_void_p
     folder = ROOT / "Aqui/provas-ia2-gen1-4/24-insignias"
@@ -312,9 +312,9 @@ def exercise(args, out, parent, data):
         tmp = Path(td)
         rom = tmp / (ed + ".gba")
         rom.write_bytes(data)
-        result["beach"] = negative_checks(data)
+        result["beach"] = negative_checks(data, beach=beach)
         with play(core, rom, high, tmp) as run:
-            panorama(run, out)
+            panorama(run, out, beach=beach)
         for order in [(488, 491), (491, 488), (492,)]:
             print(ed, "order", order, flush=True)
             with play(
@@ -322,9 +322,9 @@ def exercise(args, out, parent, data):
             ) as run:
                 try:
                     if order[0] == 488:
-                        result["surf_saves"] = journey(run, tmp, out)
+                        result["surf_saves"] = journey(run, tmp, out, beach=beach)
                     result["paths"].append(
-                        captures(run, cart, records, order, tmp, out)
+                        captures(run, cart, records, order, tmp, out, beach=beach)
                     )
                 except Exception:
                     screen(run.c).save(out / "error.png")
@@ -333,8 +333,10 @@ def exercise(args, out, parent, data):
         result["cerulean"] = old_entrances(
             core, args.rom.resolve(), rom, cart, ed, high, tmp, out, play
         )
-        result["old_border"] = border(core, args.rom.resolve(), rom, high, tmp, out)
-        result["legacy"] = old_rooms(core, rom, cart, records, ed, tmp)
+        result["old_border"] = border(
+            core, args.rom.resolve(), rom, high, tmp, out, beach=beach
+        )
+        result["legacy"] = old_rooms(core, rom, cart, records, ed, tmp, beach=beach)
         result["locked"] = {
             dex: check(core, cart, rom, low, tmp, row, False)
             for dex, row in records.items()

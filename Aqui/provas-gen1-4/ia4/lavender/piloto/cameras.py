@@ -66,7 +66,7 @@ def observe(run, data, shift, out, name):
     return blocks, phases
 
 
-def inspect(run, data, out):
+def inspect(run, data, out, beach=BEACH):
     place(run, SEA, (3, 0))
     at(run, SEA, (3, 0), True)
     seen = []
@@ -78,7 +78,7 @@ def inspect(run, data, out):
         if direction:
             paddle(run, direction, 1)
         if shift:
-            at(run, BEACH, (10, 55), True)
+            at(run, beach, (10, 55), True)
         else:
             at(run, SEA, (3, 0), True)
         seen.append(observe(run, data, shift, out, "camera-" + label))

@@ -14,8 +14,8 @@ from testar import place, screen
 CORNERS = {"noroeste": (32, 11), "nordeste": (36, 11)}
 
 
-def terrain(rom):
-    layout = patch.ptr(rom, patch.header(rom, *BEACH))
+def terrain(rom, beach=BEACH):
+    layout = patch.ptr(rom, patch.header(rom, *beach))
     w, h = struct.unpack_from("<II", rom, layout)
     assert SIZE == (w, h)
     start = patch.ptr(rom, layout + 12)
@@ -109,8 +109,8 @@ def audit(blocks):
     }
 
 
-def negative_checks(rom):
-    grid = terrain(rom)
+def negative_checks(rom, beach=BEACH):
+    grid = terrain(rom, beach=beach)
     stats = audit(grid)
     for x, y in CORNERS.values():
         for pos, wrong in [((x, y), 0x475), ((x, y - 1), 0x152B)]:
@@ -122,7 +122,7 @@ def negative_checks(rom):
     return stats
 
 
-def lap(run, tmp, out):
+def lap(run, tmp, out, beach=BEACH):
     # Start in front of the door. Only controller input until we return there.
     points = [
         ("left", 6, (28, 20), None),
@@ -145,7 +145,7 @@ def lap(run, tmp, out):
         run.walk(direction, n)
         if label in CORNERS:
             saved[label] = run.save_continue(tmp / (label + ".sav"))
-        assert (run.location(), run.position()) == (BEACH, pos)
+        assert (run.location(), run.position()) == (beach, pos)
         assert run.unlocked() and not run.c.read8(0x02001560) & 8
         if label:
             run.c.frames(90, 0)
@@ -156,7 +156,7 @@ def lap(run, tmp, out):
     return {"steps": sum(n for _, n, _, _ in points), "saves": saved}
 
 
-def panorama(run, out, *, full=False):
+def panorama(run, out, *, full=False, beach=BEACH):
     # 210 warp frames + 174 idle = three 128-frame tide cycles. Keep the
     # same phase across the seam between adjacent camera shots.
     # Assemble native frames without painting over any terrain. Each avatar is
@@ -168,10 +168,10 @@ def panorama(run, out, *, full=False):
         for x in range(left, left + width, 12):
             u, v = min(x + 6, SIZE[0] - 1), y + 4
             a = 112 + 16 * (x - u)
-            place(run, BEACH, (u, v))
+            place(run, beach, (u, v))
             run.c.frames(174, 0)
             frame = screen(run.c).crop((a, 8, a + 192, 136))
-            place(run, BEACH, (u - 3, v))
+            place(run, beach, (u - 3, v))
             run.c.frames(174, 0)
             frame.paste(screen(run.c).crop((152, 48, 184, 104)), (104 - a, 40))
             sheet.paste(frame, ((x - left) * 16, (y - top) * 16))

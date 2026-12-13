@@ -13,8 +13,8 @@ sys.path[:0] = [
     str(ROOT / "tools/hoenn"),
 ]
 from atlas_surf_geometry import rasterize
-from lunar_island import island as build_island
 from build_gen1_4_good_rod import apply
+from lunar_island import island as build_island
 from praia import DOOR, ROUTE, check
 
 header, ptr, put_ptr = patch.header, patch.ptr, patch.put_ptr
@@ -56,7 +56,7 @@ def candidate(data, edition):
     return relocate(fixture(merged), BEACH, 0, ENTRY)
 
 
-def fixture(data):
+def fixture(data, beach=BEACH):
     rom = bytearray(data)
     W, H = SIZE
     left, top = ORIGIN
@@ -78,7 +78,7 @@ def fixture(data):
     for (x, y), block in {**sand, **rock}.items():
         assert (x, y) not in sea
         grid[y * W + x] = block
-    # Extra layout ID lets a real Continue restore 99.1 without reusing an existing scene.
+    # Extra layout ID lets a real Continue restore the beach without reusing an existing scene.
     p = 0x4EF000
     assert not any(rom[p:0x4F3500])
 
@@ -123,7 +123,13 @@ def fixture(data):
         + struct.pack("<H", 1833)
         + rom[base + 20 : base + 28]
     )
-    assert ptr(rom, 0x1516C90 + 4 * 99) == 0x1516C8C
+    # Append to a copy of the original group, never overwrite the first
+    # map of the next group. Keep the legacy 99.1 pilot reproducible.
+    bank = 0x1516C90 + 4 * beach[0]
+    first = ptr(rom, bank)
+    end = first + 4 * beach[1]
+    if (first, end) != {BEACH: (0x1516C8C, 0x1516C90), (96, 6): (0x1516AD0, 0x1516AE8)}[beach]:
+        raise ValueError("Unexpected group before beach")
     old = ptr(rom, base + 12)
     assert rom[old] == 1 and struct.unpack_from("<IiBB", rom, ptr(rom, old + 4)) == (
         1,
@@ -131,9 +137,9 @@ def fixture(data):
         90,
         2,
     )
-    group = add(rom[0x1516C8C:0x1516C90] + address(h))
-    put_ptr(rom, 0x1516C90 + 4 * 99, group)
-    put_ptr(rom, base + 12, link([(1, 1, 90, 2), (2, -7, 99, 1)]))
+    group = add(rom[first:end] + address(h))
+    put_ptr(rom, bank, group)
+    put_ptr(rom, base + 12, link([(1, 1, 90, 2), (2, -7, *beach)]))
     # Draw only the water beyond Sea000. Never change the 0x3ff cells in
     # the active grid, the physical border API, or the shared graphics.
     primary = ptr(rom, l + 16)
