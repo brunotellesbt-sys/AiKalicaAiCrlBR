@@ -30,6 +30,10 @@ Pedido do autor — “Continue”. A montagem de distribuição agora valida os
 
 Pedido literal do autor — “Continue”. A distribuição das duas Gen 1–4 autentica a montagem do #188 e aplica uma vez o BPS da mesma edição do #190. A prova de integração confirmou os três estados do Eon Ticket em saves anteriores e os quatro estágios das recompensas da Galactic. O cientista do Centro Espacial só entregou o AuroraTicket na etapa 7 e com os dois grupos de oito insígnias regionais. As duas ilhas respeitam a captura antiga de Rusturf. [Resultados e reprodução](../mods/hoenn/gen1-4-birth-island/README.md)
 
+## 13/12/2026 · IA 4 · Transferência das portas para 96.6
+
+Pedido literal — “Continue”. A [prova sobre o #221](../Aqui/provas-gen1-4/ia4/lavender/transferencia/README.md) liga a saída da Moon-Dream à praia do #220, transfere a Gratitude para a ilha 92.36 e retira a escada extra de Cerulean. Normal `2c6da8fd` e Hard `96be9e3d` reabriram os 58 saves da IA 3, conservaram as capturas do #161 e mostraram a margem leste corrigida na AREA em ambos os zooms. O piloto 99.1 continua reproduzindo o #218. A [integração nativa](design/ia4-transferencia-lunar-gen1-4.md) requer GPS, ecologia e migração v13 com as IAs 3, 5 e 1 antes de publicação.
+
 ## 13/12/2026 · IA 4 · Escadas de saída
 
 Pedido literal — “Continue”. Nas candidatas Gen 1–4 Normal `f67d2218` e Hard `fa4d5a12`, a escada dos 14 vestíbulos ganhou contraste e a borda bloqueada deixou de parecer chão. A revisão inclui os exteriores do #213, 41 idas e voltas por edição e a comparação das 6.776 casas após Continue. Os BPS usam a base do #210. A costa do #207 continua em ensaio separado, pendente da geografia da IA 3. [Telas, limites e integração com os demais patches](design/ia4-vestibulos-gen1-4.md)

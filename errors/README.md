@@ -10,6 +10,8 @@ Na primeira visita a Four Island pela divisa oeste, o passo para a esquerda na d
 
 Nas Gen 1–4, 27 amostras de recife trocavam de desenho na divisa e dois recortes de casco só apareciam ao chegar a Cinnabar ou Five Island. A balsa regular também confundia o título da região de partida com o de Hoenn. A reprodução inclui os estados de bilhete e de Scott e as capturas antes e depois do reparo. [Câmeras, barcos e embarque para a Frontier](../Aqui/provas-gen1-4/ia3/fechamento/README.md)
 
+Na prova de 96.6 do #220, entrar pela ilha 92.36 ainda levava ao vestíbulo 83.5, cuja saída provisória voltava a Lavender. [A transferência de portas](../Aqui/provas-gen1-4/ia4/lavender/transferencia/README.md) exige as quatro portas originais e testa ida e volta após Continue. A antiga escada de Shaymin precisa sair também da visão salva de Cerulean. No Atlas, conferir a margem leste quando o marcador pisca, pois ele cobre as duas posições de areia que apareciam como mar. As duas edições passaram na cópia privada do #221. Repetir após a compilação integrada.
+
 Nos 14 vestíbulos do grupo 83, a saída funcionava mesmo com a textura de piso se repetindo além das pedras. A revisão inclui as bordas da câmera e o controle de 150 blocos antigos na retomada em 83.0. [Imagens e reprodução](../docs/design/ia4-vestibulos-gen1-4.md)
 
 Na campanha do #210, um save em 92.36 ainda exibia a montanha antiga depois de corrigir a praia. A rotina de Continue agora reconstrói a vista nas 18 ilhas. O teste confere os dois cantos, o terreno em memória e o desembarque. [Como reproduzir, imagens e correção](../docs/design/ia4-contorno-cavernas-gen1-4.md)
