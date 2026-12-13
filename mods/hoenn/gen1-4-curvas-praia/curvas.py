@@ -9,7 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-PARENT = HERE.parent / "gen1-4-rivais-golpes"
+PARENT = HERE.parent / "gen1-4-golpes-iniciais/rivais"
 sys.path.insert(0, str(HERE.parent / "gen1-4-fachadas"))
 from fachadas import FACES, WIDE, apply, beach, bps, caves, header, pointer, terrain
 
@@ -88,7 +88,7 @@ def main():
         name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
         source = (args.parent / name).read_bytes()
         if digest(source) != entries[ed]["rom_sha256"]:
-            raise ValueError(f"Expected #226 {ed}")
+            raise ValueError(f"Expected #228 {ed}")
         data = transform(source)
         patch = bps(source, data)
         assert apply(patch, source) == data

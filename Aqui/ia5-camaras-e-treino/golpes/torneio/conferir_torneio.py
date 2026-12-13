@@ -1,4 +1,4 @@
-"""Verify the evidence without an emulator, optionally checking the compiled presets on #221."""
+"""Verify the evidence without an emulator, optionally checking the compiled presets on #221 or #226."""
 
 import argparse
 from collections import Counter, defaultdict
@@ -39,12 +39,12 @@ NAMES = matrix()
 PAST = read_tsv("golpes.tsv")
 
 
-def read(folder, ed, suite):
+def read(folder, ed, suite, pack=PATCH):
     if suite == "harden":
         item = json.loads((folder / f"harden-{ed}.json").read_bytes())
     else:
         item = json.loads(gzip.decompress((folder / f"{suite}-{ed}.json.gz").read_bytes()))
-    assert item["roms"] == hashes(ed) and item["semente"] == digest(seed_path(ed).read_bytes())
+    assert item["roms"] == hashes(ed, pack) and item["semente"] == digest(seed_path(ed).read_bytes())
     return item
 
 
@@ -191,7 +191,9 @@ def main():
     p.add_argument("folder", type=Path, nargs="?", default=HERE)
     p.add_argument("--roms", type=Path)
     p.add_argument("--gerar", action="store_true")
+    p.add_argument("--rivais", action="store_true", help="Comparar com a base do #226")
     a = p.parse_args()
+    pack = PATCH / "rivais" if a.rivais else PATCH
     dest = a.folder
     archive = dest / "baterias.zip"
     if a.gerar:
@@ -205,18 +207,18 @@ def main():
     with ZipFile(archive) as z:
         assert len(z.namelist()) == 8
         for ed in EDITIONS:
-            patch = (PATCH / f"{ed}.bps").read_bytes()
-            row = json.loads((PATCH / "manifest.json").read_bytes())[ed]
+            patch = (pack / f"{ed}.bps").read_bytes()
+            row = json.loads((pack / "manifest.json").read_bytes())[ed]
             assert digest(patch) == row["bps_sha256"]
             rom = None
             if a.roms:
                 rom = (a.roms / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
                 assert digest(rom) == row["parent_sha256"]
                 assert apply(patch, rom) == fix(rom) and digest(fix(rom)) == row["rom_sha256"]
-            creation(read(dest, ed, "criacao"), ed, rom)
-            preset, past = campaign(read(dest, ed, "treinadores"), rom)
-            pwt, other = tournament(read(dest, ed, "pwt"))
-            battle(read(dest, ed, "harden"), z, ed)
+            creation(read(dest, ed, "criacao", pack), ed, rom)
+            preset, past = campaign(read(dest, ed, "treinadores", pack), rom)
+            pwt, other = tournament(read(dest, ed, "pwt", pack))
+            battle(read(dest, ed, "harden", pack), z, ed)
             historical = ["id\tnome\tgrupo\tbanco_treinadores\tpwt"]
             for m in sorted(past.keys() | other.keys()):
                 historical.append(f"{m}\t{PAST[m]['nome']}\t{PAST[m]['grupo']}\t{past[m]}\t{other[m]}")

@@ -4,16 +4,16 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `90b10dc5` | Contorno norte de nove praias sobre o #226 |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `4f4f4a1a` | Mesmas nove praias com a dificuldade Hard preservada |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `fe1a2fa3` | Espuma contínua nos cantos norte de nove ilhas. Inclui Harden do #228 e rivais do #226. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `0d06695c` | Mesmas curvas de areia e ajustes de batalha na dificuldade Hard. |
 
-[Hashes completos](SHA256SUMS) · [Ajuste das praias](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Regras dos rivais](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
+[Hashes completos](SHA256SUMS) · [Curvas de areia e BPS do #228 para esta revisão](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 
-Guarde uma cópia do save antes de abrir a nova versão pelo Continue. O [BPS do contorno](../mods/hoenn/gen1-4-curvas-praia/README.md) exige uma cópia do #226 da edição correta. As ROMs acima já incluem os golpes dos rivais.
+Guarde uma cópia do save e abra pelo Continue antes da luta. Estes arquivos já incluem o ajuste. Para atualizar o #226 em duas etapas, aplique primeiro o BPS da [pasta rivais](../mods/hoenn/gen1-4-golpes-iniciais/rivais/) e depois o das curvas, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 
-**Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com as versões da época, Normal `51239ba9` e Hard `65899419`. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
+**Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os arquivos do #226, Normal `51239ba9` e Hard `65899419`. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
 
 ## Entrega de cada PR
 
