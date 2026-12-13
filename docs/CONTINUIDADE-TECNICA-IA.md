@@ -1,3 +1,7 @@
+## IA 1 · Retomadas no #215 e teste de Lavender
+
+Pedido literal do autor — “continue”. A versão do #215 foi publicada e os dois downloads foram verificados. O [relatório](../Aqui/integracao-ia1-pos-210/README.md) distingue a campanha, o ensaio das escadas do #216 e a costa provisória do #207. As 24 aberturas da campanha passaram com controles desde o início. As provas do piloto cobrem as duas ordens de Mewtwo e a nova tentativa após fuga e nocaute. Para a entrada ao norte de Lavender ainda faltam os dois níveis do Atlas, a revisão de AREA na cena definitiva e a repetição das travessias.
+
 ## IA 1 · Tutor de Two Island e praias das cavernas
 
 Pedido literal do autor — “continue”. O montador da Gen 1–4 confere as saídas dos PRs #212, #213 e #214 e reproduz a combinação nas duas ordens. A verificação da distribuição lê as 16 baterias de aprendizado, compara os percursos das 18 ilhas com os testes isolados do #213 e exige a tabela AREA do #210 sem alterações. A cena de teste 99.1 continua fora da montagem. [Código e ensaios](../mods/hoenn/gen1-4-fachadas-tutor/README.md)

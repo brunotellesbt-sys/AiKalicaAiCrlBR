@@ -1,0 +1,71 @@
+{
+  "jogar": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/",
+  "manifesto": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json",
+  "publicacao": {
+    "pr": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/215",
+    "merge": "3a1fc032f051290d4dfae02b646752aa555da54e",
+    "revisao_publicada": "3a1fc032f051290d4dfae02b646752aa555da54e",
+    "pages": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49138105086",
+    "teste_publico": "success",
+    "concluido_em": "2026-12-13T14:09:55-03:00"
+  },
+  "base_210": {
+    "pr": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/210",
+    "merge": "7ff923b18de25bd145ec0741cd6f86d5c241455e",
+    "revisao_publicada": "bc6ffd79459d090d15faf447cb877d9d536b012c",
+    "pages": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49027060712",
+    "teste_publico": "success",
+    "concluido_em": "2026-12-12T18:19:41-03:00"
+  },
+  "atlas": {
+    "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/atlas-gen1-4.png?sha256=44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1",
+    "sha256": "44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1"
+  },
+  "metodo": "mGBA sem limite de quadros e texto FAST. Posições, itens e condições de campanha preparados em cópias de teste. Jogar e Baixar conferidos no navegador e downloads do Pages conferidos por SHA-256. As outras três edições foram preservadas. A Moon-Dream Cave continua em 92.36.",
+  "edicoes": {
+    "Normal": {
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba?sha256=c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+      "bytes": 33554432,
+      "sha256_publico": "c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+      "sha256_jogar": "c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+      "sha256_baixar": "c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+      "sha256_base_210": "03ff6b09761377b9cabb92402a733b8ec349f25430c85e170d7f44bf722ab29e",
+      "bps": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/3a1fc032f051290d4dfae02b646752aa555da54e/mods/hoenn/gen1-4-fachadas-tutor/Normal.bps",
+      "bps_sha256": "4fcf1fa7231a56f0af8f5fdfe1f3e6259def656b56eae5cd7a1d34a05f50f920",
+      "mudancas": {
+        "reaprendizado": 17,
+        "fachadas": 1883,
+        "pallet-welcome": 481
+      },
+      "earthquake_pp": [
+        10,
+        9
+      ],
+      "ilhas": 18,
+      "passos": 682,
+      "casas_por_retomada": 24916
+    },
+    "Hard": {
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba?sha256=80b6999de498499cd9950684e2e3262f68099e03749dd33f0265f4db1767ca21",
+      "bytes": 33554432,
+      "sha256_publico": "80b6999de498499cd9950684e2e3262f68099e03749dd33f0265f4db1767ca21",
+      "sha256_jogar": "80b6999de498499cd9950684e2e3262f68099e03749dd33f0265f4db1767ca21",
+      "sha256_baixar": "80b6999de498499cd9950684e2e3262f68099e03749dd33f0265f4db1767ca21",
+      "sha256_base_210": "c2326a1d85ec7b32cb9f8753e23f46405cbe4e9fed4ae0f19ee88228f30381d9",
+      "bps": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/3a1fc032f051290d4dfae02b646752aa555da54e/mods/hoenn/gen1-4-fachadas-tutor/Hard.bps",
+      "bps_sha256": "68a57e82b22efc79bb3ac6c3521a917005b45eb13dbf41fc4aa8ce382aff5778",
+      "mudancas": {
+        "reaprendizado": 17,
+        "fachadas": 1883,
+        "pallet-welcome": 481
+      },
+      "earthquake_pp": [
+        10,
+        9
+      ],
+      "ilhas": 18,
+      "passos": 682,
+      "casas_por_retomada": 24916
+    }
+  }
+}

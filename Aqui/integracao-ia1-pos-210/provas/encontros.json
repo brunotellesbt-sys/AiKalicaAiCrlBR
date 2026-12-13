@@ -1,0 +1,144 @@
+{
+  "Normal": {
+    "base_205": "49eeadd5be02cf277c85abad3bcb11dceed1e02e90b9acf8bc434fa755f787b4",
+    "base_210": "03ff6b09761377b9cabb92402a733b8ec349f25430c85e170d7f44bf722ab29e",
+    "campanha": "c12ace17eaf5450be306e3e3819e46dbc5ba1e6ea9e671435b654d1b683f3e77",
+    "piloto_205": "a7dee81d161c47657813290c22ddb461da2fc009029e98d457502f2294ed125b",
+    "piloto_atual": "f3c1842d22f15b5184c71774c6a1b72dfba19ecf84d96d70639993265314c290",
+    "bytes_piloto": 13552,
+    "bytes_campanha": 2607,
+    "bytes_area": [
+      9457952,
+      9457953,
+      9458112,
+      9458113,
+      9465344,
+      9465345
+    ],
+    "origem": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+    "mewtwo": [
+      {
+        "dex": 150,
+        "primeiro": "Genesis-Mewtwo",
+        "segundo": "Cerulean",
+        "resultado_batalha": 7,
+        "save_sha256": "dc5771c742ea868de225088895192f9d2785a09413a385d94374ce6f9f37deb2",
+        "segundo_apos_continue": "espécie já capturada"
+      },
+      {
+        "dex": 150,
+        "primeiro": "Cerulean",
+        "segundo": "Genesis-Mewtwo",
+        "resultado_batalha": 7,
+        "save_sha256": "d20ac07042b05ce8c2407bac0f6ec7903a878ad3f3d1f553483fa271cc76cbca",
+        "segundo_apos_continue": "ator ausente"
+      }
+    ],
+    "retorno": [
+      {
+        "dex": 488,
+        "saves": {
+          "fuga": "42285d3f9e3196934c6c7b2e7cafc64dce55718ca874f3c5d5323beb61d51e11",
+          "nocaute": "58aa7ab1aa18b234fdcfae178c280411ea8784e11fe65576f0bdd4647060883a",
+          "captura": "b19d4096f236ea714b639f161b107ec21eb76981a11248b6913aac767053fee3"
+        },
+        "reabriu_apos_fuga": true,
+        "reabriu_apos_nocaute": true,
+        "reabriu_apos_captura": false
+      },
+      {
+        "dex": 491,
+        "saves": {
+          "fuga": "d5a129be8fe4150d13e8cf67d9ede224ab7008b40997c5247f94f9a121338754",
+          "nocaute": "617179171d03abedf9e488ac6c0fc6351e15c3756c44ebbd982a6617a6bdb4f1",
+          "captura": "434ded8dc2760ed4afdafc277d6e8f40bfef7afa449577f3d4477703c54cfd92"
+        },
+        "reabriu_apos_fuga": true,
+        "reabriu_apos_nocaute": true,
+        "reabriu_apos_captura": false
+      },
+      {
+        "dex": 492,
+        "saves": {
+          "fuga": "a038b69d4b392146ffc3adc3399bb83a844a025ce58790d54d1ad9b691239f55",
+          "nocaute": "0c9b2bb93652e5c473c9c97524b19a2813f7ab522206b8b357acb9e38147439e",
+          "captura": "cc42cb3ffd7e64407f9996726917423883a0b1e0b1d894bb28f6a54bb782809e"
+        },
+        "reabriu_apos_fuga": true,
+        "reabriu_apos_nocaute": true,
+        "reabriu_apos_captura": false
+      }
+    ]
+  },
+  "Hard": {
+    "base_205": "86ac1d6aa82c932b6ceac3a3e47e03c0f461e4cd3db2a6fce505e066e0d75224",
+    "base_210": "c2326a1d85ec7b32cb9f8753e23f46405cbe4e9fed4ae0f19ee88228f30381d9",
+    "campanha": "80b6999de498499cd9950684e2e3262f68099e03749dd33f0265f4db1767ca21",
+    "piloto_205": "1da32e670297969d7286dedb6ec7743a8604b051ef601a588d4152e672fab75b",
+    "piloto_atual": "dea4c9ae216101fd9be5bdca74eea7d221fc9ca62de360fa114e233894d24ac0",
+    "bytes_piloto": 13552,
+    "bytes_campanha": 2607,
+    "bytes_area": [
+      9457952,
+      9457953,
+      9458112,
+      9458113,
+      9465344,
+      9465345
+    ],
+    "origem": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+    "mewtwo": [
+      {
+        "dex": 150,
+        "primeiro": "Genesis-Mewtwo",
+        "segundo": "Cerulean",
+        "resultado_batalha": 7,
+        "save_sha256": "90482c9ffd5babdcd7be1553ed5db1c45bfae8ceca0a7b61a5b3141ebc89bb93",
+        "segundo_apos_continue": "espécie já capturada"
+      },
+      {
+        "dex": 150,
+        "primeiro": "Cerulean",
+        "segundo": "Genesis-Mewtwo",
+        "resultado_batalha": 7,
+        "save_sha256": "3a0b4b8eceff99380fc55e96294d076a93bf096b4da9fbb63460ffd85c7baafb",
+        "segundo_apos_continue": "ator ausente"
+      }
+    ],
+    "retorno": [
+      {
+        "dex": 488,
+        "saves": {
+          "fuga": "fefb16a1368bbb99761ea0fc5a5944764505014936a88e9e855f3967aa2881d9",
+          "nocaute": "4f922a88d3911f964eba74f97f9b8c97d27dbc307235aeccb0ea29f4018e24ed",
+          "captura": "2a52dd2e97f31bc25ff69d62d2da0126d085778372ebc23ce35575706b4d2b8e"
+        },
+        "reabriu_apos_fuga": true,
+        "reabriu_apos_nocaute": true,
+        "reabriu_apos_captura": false
+      },
+      {
+        "dex": 491,
+        "saves": {
+          "fuga": "2fc9a6cdf8affede1b28f179459f6703fd0c9d31a11cf952cd081d77117382f4",
+          "nocaute": "b9d506b7407da9c372b0366f607c483eb5c4d62b900b2d7d0871e95b20f0690a",
+          "captura": "5ed2b928102a9235a8a1a25f773d484c7c8f4d33a040a41f8bb2388c302ec299"
+        },
+        "reabriu_apos_fuga": true,
+        "reabriu_apos_nocaute": true,
+        "reabriu_apos_captura": false
+      },
+      {
+        "dex": 492,
+        "saves": {
+          "fuga": "5f7e02d4e79143be206bafaa6ca7f77b7bb147e5a68d0347acaaf648b1669af1",
+          "nocaute": "195f3ede4a184ec218b967731a3ef44104857ec7e2412141edebd31388ddebfc",
+          "captura": "1354f8b428804bc2687c8ff91d6bb8f31cfcbd79a52ef110105b7de2d2950f46"
+        },
+        "reabriu_apos_fuga": true,
+        "reabriu_apos_nocaute": true,
+        "reabriu_apos_captura": false
+      }
+    ]
+  }
+}

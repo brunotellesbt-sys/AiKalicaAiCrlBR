@@ -34,7 +34,14 @@ SURF_V12 = {
 
 
 def candidate(data, edition):
-    if sha256(data).hexdigest() == SURF_V12[edition]:
+    # The published fishing and Sevii patch leaves the #205 coastline intact.
+    release = json.loads((MODS / "gen1-4-varas-sevii/manifest.json").read_bytes())[edition]
+    if release["parent_sha256"] != SURF_V12[edition]:
+        raise ValueError("Unexpected Surf parent for the Sevii campaign")
+    islands = json.loads((MODS / "gen1-4-fachadas-tutor/manifest.json").read_bytes())[edition]
+    if islands["parent_sha256"] != release["rom_sha256"]:
+        raise ValueError("Unexpected parent for the cave and tutor campaign")
+    if sha256(data).hexdigest() in (SURF_V12[edition], release["rom_sha256"], islands["rom_sha256"]):
         return relocate(fixture(data), BEACH, 0, ENTRY)
     # #202 is a BPS against #200, not a replacement for the existing AREA records.
     folder = MODS / "gen1-4-area-paginas"

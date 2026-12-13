@@ -1,5 +1,11 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 1 · Publicação do #215 e partidas de referência
+
+A [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49138105086) manteve o Atlas e entregou a Normal `c12ace17` e a Hard `80b6999d`. Os arquivos públicos coincidem com os de Jogar e Baixar. [Relatório por edição](integracao-ia1-pos-210/provas/publicacao.json) · [24 partidas novas, retomadas, portas e encontros](integracao-ia1-pos-210/README.md)
+
+A integração das escadas do #216 foi ensaiada sobre cópias do #215. A costa ao norte de Lavender usa uma cena provisória e continua separada de ambas.
+
 ## IA 1 · Tutor, praias e chegada a Pallet sobre o #210
 
 O [Pages da rodada anterior](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49027060712) entregou os arquivos do #210 na revisão do #211. A nova campanha inclui o tutor de Two Island do #212, as 18 praias do #213 e a recepção de Oak em Pallet do #214. As duas ordens de aplicação produzem a Normal `c12ace17` e a Hard `80b6999d`. [Montagem e reprodução](../mods/hoenn/gen1-4-fachadas-tutor/README.md) · [Partidas de teste do tutor](../mods/hoenn/gen1-4-fachadas-tutor/native/saves.zip)

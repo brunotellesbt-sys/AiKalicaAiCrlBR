@@ -35,7 +35,7 @@ Na matriz histórica das câmaras individuais, há 35 entradas até o número 49
 | Old Sea Map | Faraway Island, para o encontro de Mew | A viagem passou com os requisitos preparados. Falta a entrega da marinheira no arco proposto de Giovanni. |
 | Eon Ticket | Southern Island | Oldale entregou o item com a distribuição preparada. A viagem e as duas cores passaram. O cartógrafo em Lilycove segue em revisão. |
 | Good Rod | Pesca inicial da margem | A [entrega pelo pai](../mods/hoenn/gen1-4-good-rod/README.md) já foi testada nas aberturas e em save antigo. Rota 118 e Fuchsia também respeitam a posse da vara. |
-| Old Rod e Super Rod | Pesca da margem em Dewford e na Rota 12 | A [candidata após o #202](ia5-camaras-e-treino/varas/README.md) impede duplicações entre regiões. A IA 1 ainda precisa integrar a correção. |
+| Old Rod e Super Rod | Pesca da margem em Dewford e na Rota 12 | O [#210](../mods/hoenn/gen1-4-varas-sevii/README.md) integrou a correção de duplicações entre regiões nas duas edições. |
 
 A Gracidea já tem fornecedor documentado na oficina e serve para a forma de Shaymin. Upgrade e Dubious Disc têm fornecedores documentados em Mossdeep e Pewter. Adamant Crystal, Lustrous Globe e Griseous Core têm origem na Galactic. Esses casos pedem conferência de acesso e fase nas duas edições, sem uma proposta de criar itens. A gruta de Lavender ainda não tem recompensa opcional escolhida. Definir primeiro a condição das salas de Darkrai e Cresselia e usar um item existente se a praia precisar de recompensa.
 
@@ -79,6 +79,8 @@ Este complemento acrescenta seis entregas às 24 do #163. Com as duas entregas d
 | Revisão dos corredores de Surf existentes | IA 3 | Validar os três pilotos, revisar os demais trechos sinalizados pelo inventário e registrar os cortes e as rotas mantidas. Conferir os dois sentidos, câmera, Atlas e Continue nos trechos alterados. |
 
 Uma sugestão para a integração é guardar **três saves de referência por edição**. Um logo após receber o inicial, outro antes da primeira abertura das câmaras alteradas e um terceiro de uma versão anterior, com captura ou treino já registrado. A IA 1 pode usar essas partidas para verificar a entrega da vara, testar as portas antes e depois do desbloqueio e confirmar que Continue conserva capturas e atributos.
+
+A IA 1 guardou [os três saves de referência e duas partidas da Liga por edição](integracao-ia1-pos-210/README.md) na rodada do #215. As 24 partidas iniciadas do zero também passaram. O teste do norte de Lavender usa uma cópia separada da campanha.
 
 ## Prompts de execução
 
