@@ -1,5 +1,7 @@
 # Registro de erros
 
+**Gen 1–4 · Cantos noroeste e nordeste.** Na Cave00 do #228, observe as diagonais em (6, 12) e (24, 12). O teste anterior conferia a largura de areia e o acesso por terra. A peça lisa `0x3115` passava por ter a mesma colisão, mas interrompia a espuma. As [duas peças de canto](../mods/hoenn/gen1-4-curvas-praia/README.md) corrigem 54 posições em nove mapas. O [teste](../tools/hoenn/test_gen1_4_curvas.py) rejeita cantos lisos e invertidos nas 18 ilhas. As [provas no mGBA](../Aqui/provas-gen1-4/ia4/curvas/README.md) incluem a vista da Moon-Dream em 92.36, que já tinha areia em toda a volta.
+
 **Gen 1–4 · Falso bloqueio em Slateport e na escada de Oak.** A automação esperava o duelo durante a conversa de Scott e verificava a escada antes de tentar descer. Após concluir a cena e dar o segundo comando na escada, [as duas edições passaram](../Aqui/ia6-kanto/portos-228/README.md). Os testes usaram o jogo publicado no #228 sem alterações.
 
 **Gen 1–4 · Harden após o #226.** O BPS avulso do #223 exige a campanha do #221. Para manter a progressão dos rivais, use o [par completo](../roms/README.md) ou o [BPS refeito sobre o #226](../mods/hoenn/gen1-4-golpes-iniciais/rivais/). Nos [testes da IA 1](../Aqui/integracao-ia1-pos-221/README.md), 17 Metapod por edição receberam Harden e os oito saves de batalha e tutor passaram.

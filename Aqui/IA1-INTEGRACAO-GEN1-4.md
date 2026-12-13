@@ -1,8 +1,14 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 4 · Curvas de areia sobre o #228
+
+A [montagem](../mods/hoenn/gen1-4-curvas-praia/README.md) exige o par do #228 após Harden. O player local abriu a Normal `fe1a2fa3` e a Hard `0d06695c` e validou seus downloads. [Hashes desta revisão](../roms/SHA256SUMS) · [Relatório do navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) · [Provas de campo](provas-gen1-4/ia4/curvas/README.md)
+
+A IA 1 deve comparar a publicação após o merge com o par acumulado. A migração para Lavender permanece fora da montagem. Os resultados da campanha do #228 a seguir identificam aquela revisão.
+
 ## IA 1 · Harden sobre os golpes dos rivais
 
-A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os leitores históricos do #227. A [montagem](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aplica o BPS novo apenas ao par `51239ba9` e `65899419`. A Normal `37d8fa0f` e a Hard `1c5db7d2` ficam na [raiz de roms/](../roms/README.md), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). O navegador e o montador local confirmaram o mesmo par. O relatório separa os [downloads anteriores](integracao-ia1-pos-221/provas/publicacao-226.json) das [provas desta revisão](integracao-ia1-pos-221/README.md).
+A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os leitores históricos do #227. A [montagem](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aplica o BPS novo apenas ao par `51239ba9` e `65899419`. A Normal `37d8fa0f` e a Hard `1c5db7d2` foram entregues no #228 na [raiz de roms/](../roms/README.md), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). O navegador e o montador local confirmaram o mesmo par. O relatório separa os [downloads anteriores](integracao-ia1-pos-221/provas/publicacao-226.json) das [provas desta revisão](integracao-ia1-pos-221/README.md).
 
 Moon-Dream continua em 92.36. Em uma cópia temporária, a IA 1 reuniu o terreno do #220, as portas e a margem do #224 e a transição de saves para v13. Passaram 35 partidas por edição. Faltam conferir a implantação nativa, o GPS, as diagonais, o habitat e a AREA completa com as IAs 3, 4 e 5.
 

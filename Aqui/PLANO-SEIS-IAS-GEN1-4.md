@@ -15,6 +15,7 @@
 
 | Referência | Estado conferido |
 | --- | --- |
+| IA 4 · Curvas das praias sobre o #228 | [Normal `fe1a2fa3` e Hard `0d06695c`](../roms/README.md). [Nove ilhas ajustadas, 18 praias verificadas](provas-gen1-4/ia4/curvas/README.md). Moon-Dream segue em 92.36. A transferência para Lavender continua em teste separado. |
 | IA 6 · Portos após o #228 | [Par público conferido](ia6-kanto/portos-228/publicacao-228.json). Nas duas edições, [16 derrotas, 16 revanches e 12 vitórias em outro porto](ia6-kanto/portos-228/README.md) com os saves da IA 2. Faltam trajetos contínuos e equipes de níveis próximos. |
 | IA 1 · Harden sobre o #226 | [Normal `37d8fa0f` e Hard `1c5db7d2`](../roms/README.md). O #223 preserva os 628 casos dos rivais. [48 saves reabertos e ensaio separado da praia](integracao-ia1-pos-221/README.md). O #227 preserva as bases dos leitores históricos. |
 | Testes após o #226 | [Publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) conferida com os dois GBAs de roms/. [Oito sequências dos portos](ia6-kanto/portos-226/README.md) com 32 duelos e retomadas. A prova começa com 17 insígnias. |

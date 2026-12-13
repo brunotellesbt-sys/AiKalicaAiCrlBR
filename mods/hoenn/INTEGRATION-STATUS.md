@@ -2,7 +2,11 @@
 
 ## Distribuição da Gen 1–4
 
-O último passo do player aplica [Harden para Metapod](gen1-4-golpes-iniciais/README.md) após os rivais. O manifesto de `gen1-4-golpes-iniciais/rivais/` define a Normal `37d8fa0f` e a Hard `1c5db7d2`. A [migração lunar experimental](../../Aqui/integracao-ia1-pos-221/README.md) continua separada.
+A montagem da Gen 1–4 termina com as [curvas de areia](gen1-4-curvas-praia/README.md) sobre o #228. Os resultados são Normal `fe1a2fa3` e Hard `0d06695c`. O player compara cada arquivo com [roms/](../../roms/README.md) antes de servir o download.
+
+### #228 · Harden
+
+O #228 aplica [Harden para Metapod](gen1-4-golpes-iniciais/README.md) após os rivais. O manifesto de `gen1-4-golpes-iniciais/rivais/` define a Normal `37d8fa0f` e a Hard `1c5db7d2`. A [migração lunar experimental](../../Aqui/integracao-ia1-pos-221/README.md) continua separada.
 
 O teste de campanha da IA 2 preserva o par do #228. [Baterias abertas após os dois títulos](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Comparação de Normal e Hard](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
 

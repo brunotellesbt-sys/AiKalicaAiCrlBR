@@ -1,3 +1,11 @@
+## IA 4 · 13/12/2026 · Cantos norte das praias da Gen 1–4
+
+Pedido literal mais recente — “Tem um novo alerta  continue”. Atendido o [alerta #225](../roms/README.md#entrega-de-cada-pr). A base passou do #226 para o #228 durante o trabalho. Após refazer os BPS, a [montagem](../mods/hoenn/gen1-4-curvas-praia/README.md) muda 54 bytes em cada edição. Os dois GBAs estão na raiz de `roms/` com o [SHA256SUMS](../roms/SHA256SUMS). Normal `fe1a2fa3` e Hard `0d06695c` preservam Harden e a progressão dos rivais. As bases, Gen 1–9 e TESTE ficam intactas.
+
+A [prova da IA 4](../Aqui/provas-gen1-4/ia4/curvas/README.md) cobre as duas diagonais, 18 praias, 11 divisas, 14 vestíbulos e 41 salas por edição. Moon-Dream mantém as 222 casas de areia em 92.36. O ensaio da praia 96.6 permanece separado. Falta a integração da mudança de endereço com as IAs 1, 3 e 5.
+
+Os arquivos do #228 coincidiram com o Pages ao baixar. As curvas foram conferidas no player local. Rever a main na hora do merge, repetir a montagem e os testes se o par mudar e pedir à IA 1 a conferência da publicação acumulada.
+
 ## IA 6 · 13/12/2026 · Retomar os portos no #228
 
 Os [downloads públicos](../Aqui/ia6-kanto/portos-228/publicacao-228.json) coincidiram com a pasta de ROMs da main `6b8a9bc9`. Nos [saves da IA 2 com 6, 10, 14 e 17 insígnias](../Aqui/ia6-kanto/portos-228/README.md), Red perdeu com apenas Paras a 1 HP. As 16 derrotas preservaram as vitórias anteriores. O jogo curou a equipe em Dewford. Cada save permitiu repetir o duelo e, nos 12 casos com outra opção, vencer em outro porto. As entradas abriram após a vitória.
