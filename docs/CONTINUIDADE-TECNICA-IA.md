@@ -54,6 +54,10 @@ Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa d
 
 Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
 
+## 13/12/2026 · IA 2 · Continue em Kanto
+
+Pedido literal do autor — “Continue”. Ao retomar as quatro partidas do #211, confirmei na Normal 03ff6b09 e na Hard c2326a1d a revanche de Lorelei antes de vencer Kanto. O Continue restaurava o cabeçalho sem recalcular a região. A correção local em mods/hoenn/gen1-4-regiao-continue usa os intervalos da entrada por porta. Nas candidatas ba4a86d1 e 6395a58c, a ordem A voltou a enfrentar 1164 no lugar de 1470. Em Aqui/provas-ia2-gen1-4/crise-sootopolis, duas_ligas.py parte de retorno, com avanço rápido e deslocamentos assistidos. Continuar a segunda Liga, verificar a revanche legítima e arquivar as provas antes da integração pela IA 1.
+
 ## 12/12/2026 · IA 2 chega ao Hall da Fama e retoma na v12
 
 Pedido literal do autor — “Continue”. O commit `23fce4b6` conclui a sequência da crise até o primeiro título regional em cada uma das quatro partidas da Gen 1–4. O #200 recebeu as baterias do #198. O #205 recebeu os registros automáticos dos dois Halls. Os arquivos baixados do Pages coincidiram com as duas montagens. Na v12, Normal `49eeadd5` e Hard `86ac1d6a`, os saves em casa preservam o título de Hoenn em A ou de Kanto em B, a seletiva, as 24 insígnias e as três recompensas da Galactic.

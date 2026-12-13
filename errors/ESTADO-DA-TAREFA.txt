@@ -49,6 +49,10 @@ Em Sea465 a tabela da AREA ainda apontava para (176,99) e a tela limitava a sele
 11/12/2026 · IA 3 · Saves anteriores ao recorte de Lavender
 As 1.836 casas cortadas não cobriam duas enseadas de Scene016. A busca por saída incluiu os tiles secos e identificou mais 25 e 330 posições isoladas. A migração v11 recompilada inclui ambas e as três posições dos novos nadadores. As provas de campo distinguem a campanha pública #161, a candidata privada v11 e a conferência das coordenadas sobre o #169. A integração da campanha e a publicação seguem com a IA 1. Arquivos em Aqui/provas-gen1-4/ia3/lavender-v10/.
 
+13/12/2026 · IA 2 · Continue em Kanto
+
+Pedido literal do autor — “Continue”. Ao retomar as quatro partidas do #211, confirmei na Normal 03ff6b09 e na Hard c2326a1d a revanche de Lorelei antes de vencer Kanto. O Continue restaurava o cabeçalho sem recalcular a região. A correção local em mods/hoenn/gen1-4-regiao-continue usa os intervalos da entrada por porta. Nas candidatas ba4a86d1 e 6395a58c, a ordem A voltou a enfrentar 1164 no lugar de 1470. Em Aqui/provas-ia2-gen1-4/crise-sootopolis, duas_ligas.py parte de retorno, com avanço rápido e deslocamentos assistidos. Continuar a segunda Liga, verificar a revanche legítima e arquivar as provas antes da integração pela IA 1.
+
 12/12/2026 · IA 2 · Primeiro título nas quatro partidas
 
 Pedido literal do autor — “Continue”. Concluído em 23fce4b6 o percurso de 23 insígnias à primeira Liga de cada partida, com resgate, Titãs, seletiva e Galactic. Na primeira tentativa arquivada de Hoenn, o controle insistia em Surf contra Cacnea, Swampert chegava sem PS a Phoebe e a equipe perdia. O Continue após a derrota preservou a autorização e reiniciou a Elite. O seletor opcional de campanha-portos/jornada.py permitiu priorizar Ice Beam na revanche. O ajuste afeta o teste. Houve outras tentativas de diagnóstico fora dos totais.

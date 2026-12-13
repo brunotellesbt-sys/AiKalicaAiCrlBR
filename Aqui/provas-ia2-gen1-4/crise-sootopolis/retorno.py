@@ -14,18 +14,21 @@ from verificar_v11 import check_flash
 BUILD = json.loads((MOD / "gen1-4-surf-v12/manifest.json").read_bytes())
 
 
-def validate(raw, step, last):
+def validate(raw, step, last, *, previous_version=11, second_title=None):
     check_flash(raw, step)
     backup, active = slots(raw)
     check(backup == last and active[0] == last[0] + 1, "continuidade da v12")
     old = block(last[1])
     new = block(active[1])
-    for b, version in [(old, 11), (new, 12)]:
+    for b, version in [(old, previous_version), (new, 12)]:
         check(struct.unpack_from("<H", b, 0x2198 + 2 * 0xDC)[0] == version, "geometria")
         check(flags(b, 0x1050) and flags(b, 0x1051), "seletiva")
         check(struct.unpack_from("<H", b, 0x2198 + 2 * 0xFE)[0] == 7, "Galactic")
     for k in [0xB5A, 0x1AC2, *range(0x500 + 1570, 0x500 + 1589)]:
-        check(flags(old, k) == flags(new, k), hex(k))
+        if k == second_title:
+            check(not flags(old, k) and flags(new, k), "segundo título")
+        else:
+            check(flags(old, k) == flags(new, k), hex(k))
     for slot in (last, active):
         key = struct.unpack_from("<H", slot[1], 0xB4)[0]
         bag = struct.iter_unpack("<HH", block(slot[1])[0x560 : 0x560 + 4 * 620])

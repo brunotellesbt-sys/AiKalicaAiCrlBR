@@ -82,8 +82,9 @@ def recover(g):
         g.steps[-1].update(pocoes=[prev, prev - 1], ps=[hp, g.c.read16(PARTY + 86)])
 
 
-def hall(g):
-    hoenn = g.meta["ordem"] == "A"
+def hall(g, *, hoenn=None):
+    if hoenn is None:
+        hoenn = g.meta["ordem"] == "A"
     g.victory = 0xB5A if hoenn else 0x1AC2
     assert not g.flag(g.victory)
     recover(g)
