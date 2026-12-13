@@ -1,3 +1,8 @@
+13/12/2026 · #226 · Alerta permanente #225 para IA 1 a IA 6
+
+Pedido do autor — “EMITA UM ALERTA PRA TODAS AS IAS FAZEREM ISSO, SEMPRE ATUALIZAR AS ROMS E OS DOCS. TEM UMA PASTA ROMS. ALI.”
+O fluxo antigo exigia igualdade entre roms/ e a camada 172. Agora os testes conferem a base em mods/hoenn/versions/ e os downloads na raiz de roms/. A montagem local do player inclui a progressão dos rivais. Ver roms/README.md, AGENTS.md e o modelo de PR. Depois do merge, confirmar os hashes no Pages.
+
 IA 1 · Liga de Kanto e retorno pelas escadas
 
 Pedido literal do autor — “continue”. No #215, reiniciar na sala 35.75 consultava o título de Hoenn ao escolher a equipe de Lorelei. A rotina do #219 restaura a região no Continue. A composição com o #216 preserva as escadas após reabrir partidas antigas. Em ambas as dificuldades a equipe 1164 apareceu com o título de Hoenn e a 1470 com o de Kanto, como ao entrar pela porta. Ver docs/design/ia1-escadas-ligas.md. A ligação em teste ao norte de Lavender permanece fora dessa versão.
@@ -109,6 +114,12 @@ O mGBA completou os cinco concursos, as desistências nativas da arena do PWT e 
 11/12/2026 · IA 2 · Cena do rival na chegada a Four Island
 
 Pedido do autor — “Continue”. A primeira chegada de Surf pela margem oeste terminava de volta ao mar após a despedida. A cena usava um passo para a esquerda na coluna zero. O reparo usa um giro no lugar nessa coluna. A chegada por terra conservou o passo original. O teste no mGBA abrange as duas edições, o SAVE e o Continue e as composições com a loja do #170 e os rivais do #174. A próxima rodada da IA 2 retoma os acessos de evento e o balanceamento da campanha. Evidências em Aqui/provas-ia2-gen1-4/acessos-dirigidos/. Hashes e patches em mods/hoenn/gen1-4-four-island/validation.json.
+
+13/12/2026 · IA 6 · Golpes dos rivais e links dos downloads
+
+Pedido literal — “mas é isso msm o certo. o que tu sugeriu. faça. continue”. Branch ia6/progressao-golpes-gen1-4 sobre 6fe96857. Os BPS em mods/hoenn/gen1-4-rivais-golpes partem do #221 e produzem 51239ba9 e 65899419. Em Aqui/ia6-kanto/golpes-rivais, 48 tentativas com sorteios iguais por versão passaram de 38 para 48 com ataque do jogador e de 5 para 15 vitórias. Os 102 registros de controle por nível e edição não mudaram. A Normal continua com zero vitórias em 12 tentativas com o inicial sozinho. Faltam a conferência pública pela IA 1 e a campanha completa.
+
+Pergunta literal — “por que vocês não atualizam todas as documentações a cada pr? e outra coisa. Por que faz mais de 3 semanas que não há nenhuma atualização das roms? na pasta de roms?”. A comparação mostrou que os GBAs de 23/11 na raiz de roms eram as bases da camada 172 e o Pages entregava o #221. Os guias agora distinguem o download, os patches de teste e o histórico. Manter a base intacta para reproduzir o empacotamento.
 
 13/12/2026 · IA 6 · Dificuldade da abertura nas Rotas 22 e 103
 

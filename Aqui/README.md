@@ -1,5 +1,15 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+> [!WARNING]
+> **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
+> Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.
+> Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
+> [Procedimento e verificações](../roms/README.md#entrega-de-cada-pr)
+
+[Baixar as edições publicadas e conferir os hashes](../roms/README.md) · [Ajuste da IA 6 para os golpes dos rivais](ia6-kanto/golpes-rivais/README.md)
+
+[Modelo de PR](../.github/pull_request_template.md) · [Integração e verificação das ROMs](IA1-INTEGRACAO-GEN1-4.md)
+
 > [!IMPORTANT]
 > **Todas as seis IAs devem reler o plano atualizado antes de continuar.** A rodada após o PR #162 tem 60 h por IA e novos responsáveis pelos mapas. [Abrir o plano e localizar a sua tarefa](PLANO-SEIS-IAS-GEN1-4.md) · [Consultar a fila por ID](redistribuicao-mapas-gen1-4.tsv)
 

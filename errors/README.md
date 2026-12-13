@@ -1,5 +1,7 @@
 # Registro de erros
 
+**#226 · ROMs antigas na pasta de downloads.** A verificação antiga exigia igualdade com a camada 172, enquanto o player aplicava os patches posteriores. A montagem agora compara o resultado de cada edição Gen 1–4 com a raiz de `roms/`. [Procedimento para todas as IAs](../roms/README.md#entrega-de-cada-pr).
+
 No #215, salvar diante de Lorelei e escolher Continue trocava a estreia pela revanche quando só Hoenn estava vencida. Com apenas o título de Kanto, ocorria o inverso. A correção recompõe a região ao carregar o mapa. [Reprodução com os mesmos saves, causa e BPS](../mods/hoenn/gen1-4-regiao-continue/README.md)
 
 No #221, crie Metapod diretamente ou gere a equipe de Charlie, registro absoluto 3170, com o jogador no nível 40. Os espaços 1 e 3 da equipe podiam vir sem golpe. O único registro de Metapod era Harden na evolução e o gerador descartava toda entrada de nível zero. A [correção](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aceita essa entrada na criação quando é a única da lista. Nas candidatas Normal 0d89b938 e Hard 9d591e7c, os níveis 1 a 100 iniciaram com 30 PP. Reabra um save antigo sem golpe e ensine Harden com dois Tiny Mushrooms em Two Island. [Provas do tutor, da batalha, dos treinadores e do PWT](../Aqui/ia5-camaras-e-treino/golpes/torneio/README.md).
@@ -32,7 +34,9 @@ Na campanha Gen 1–4 do #200, a tela AREA de Finneon e Lumineon repetia o prime
 
 Na campanha Gen 1–4 do #183, a AREA de Wailmer e Wailord ainda desenhava oito pontos sobre a água retirada de Lavender. A correção elimina seis registros e desloca dois até a faixa navegável de Scene021. [Antes e depois, encontros por Surf e provas no mGBA](../Aqui/ia5-camaras-e-treino/lavender/README.md)
 
-Na abertura da Gen 1–4, o rival pode usar Brave Bird ou Overheat mesmo em níveis baixos. Nos testes do #215 e do #221, Red perdeu as 82 lutas em que pelo menos um adversário alcançou o nível do inicial ou o superou. A seleção competitiva admite golpes de ensino e de ovo. A proposta de testar uma seleção específica para a abertura ainda não foi aplicada. [Saves, controles e resultados das Rotas 22 e 103](../Aqui/ia6-kanto/iniciais/README.md)
+A [mudança da IA 6 sobre o #221](../mods/hoenn/gen1-4-rivais-golpes/README.md) corrige o repertório de abertura e aplica uma progressão aos rivais. Ao testar no mGBA, inicialize os dois geradores com a mesma semente e restaure a memória antes de cada caso. A execução contínua podia deixar bytes residuais na comparação de equipes. As [provas](../Aqui/ia6-kanto/golpes-rivais/README.md) preservam os 24 saves do #222 e comparam os atributos também na Hard.
+
+Na abertura da Gen 1–4 do #221, o rival pode usar Brave Bird ou Overheat mesmo em níveis baixos. Nos testes do #215 e do #221, Red perdeu as 82 lutas em que pelo menos um adversário alcançou o nível do inicial ou o superou. A seleção competitiva admite golpes de ensino e de ovo. Esse diagnóstico antecede o teste da candidata acima. [Saves, controles e resultados das Rotas 22 e 103](../Aqui/ia6-kanto/iniciais/README.md)
 
 Ao entrar em Pallet pela Rota 1 após vencer na Rota 103, Oak dizia que o jogador precisava de um Pokémon. No laboratório, até os rivais de Hoenn o chamavam de avô. A apresentação corrigida passou com os quatro protagonistas, incluindo o segundo inicial, a batalha e o Continue. [Falas e provas nas duas edições](../Aqui/ia6-kanto/primeiros-rivais/README.md) · [Patches e teste com #212 e #213](../mods/hoenn/gen1-4-pallet-welcome/README.md)
 

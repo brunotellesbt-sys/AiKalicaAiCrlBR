@@ -20,7 +20,7 @@ def sha(raw):
 
 def arena_rom(edition):
     stem = 'Pokemon-Journey-Gen1-4-' + edition
-    rom = (ROOT / 'roms' / (stem + '.gba')).read_bytes()
+    rom = (ROOT / 'mods/hoenn/versions' / (stem + '.gba')).read_bytes()
     for layer in PARENTS:
         patches = sorted((PACK.parent / layer).glob(stem + '*.bps'))
         if len(patches) != 1:

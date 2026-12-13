@@ -1,5 +1,11 @@
 # AiKalicaAiCrlBR
 
+[Gen 1–4 Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS) · [Guia de downloads](roms/README.md)
+
+A Gen 1–4 desta revisão inclui a [progressão de golpes dos rivais](mods/hoenn/gen1-4-rivais-golpes/README.md). A publicação do [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) exige que o par reconstruído coincida com a pasta [roms/](roms/). [Alerta para as seis IAs em cada PR](roms/README.md#entrega-de-cada-pr)
+
+## Base de reconstrução e histórico
+
 As cinco edições da camada 172 incluem o reparo dos encontros terrestres nas
 ilhas e dos locais da Pokédex. Os testes no mGBA cobrem as câmaras, as
 travessias, os portos e a migração dos saves. Há também provas de abertura
@@ -9,11 +15,11 @@ Pokémon Journey reúne Kanto, Hoenn e Sevii. O estojo tem três páginas de oit
 
 Na arena do PWT, o adversário entra pela pista direita para enfrentar o jogador. Os patches para as cinco edições e os resultados das copas estão no guia da arena. [Patches, capturas e resultados](mods/hoenn/pwt-arena-positions/README.md)
 
-- [Quatro edições GBA: Gen 1–4 / Gen 1–9, Normal / Hard](mods/hoenn/versions/START-HERE.md)
+- [Bases das quatro edições GBA](mods/hoenn/versions/START-HERE.md)
 - [Jogar e baixar as edições atualizadas](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/)
 - [Mapa-múndi atual](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/world-map.html)
 - [Gen 1–4 com o capítulo de Porygon e o Atlas atualizado](mods/hoenn/gen1-4-atlas-campaign/README.md) · [Ver os seis cortes de rotas](mods/hoenn/atlas-approved-routes/comparacao-ABE-HJK.png)
-- [Arquivos-base da camada 172](roms/README.md)
+- [Arquivos-base da camada 172](mods/hoenn/versions/)
 - [Documentação da história, encontros, itens e equipes dos ginásios](docs/README.md)
 - [Prisão Galactic com Dialga, Giratina e Palkia](docs/images/team-galactic-final-chamber.png)
 - [Estado da integração e limites da validação](mods/hoenn/INTEGRATION-STATUS.md)
