@@ -1,4 +1,4 @@
-"""Build both Gen 1–4 patches on #221 and verify their application."""
+"""Build both Gen 1–4 patches on #221 or #226 and verify their application."""
 
 import argparse
 import json
@@ -25,8 +25,22 @@ def fix(source):
     return source[:AT] + CODE + source[AT + len(CODE) :]
 
 
-def build(ed, folder, dest):
-    record = json.loads((HERE.parent / "gen1-4-escadas-ligas/manifest.json").read_bytes())[ed]
+def install(source, ed):
+    """Apply only the verified #226 delta, then compare the whole ROM with the routine edit."""
+    folder = HERE / "rivais"
+    entry = json.loads((folder / "manifest.json").read_bytes())[ed]
+    delta = (folder / f"{ed}.bps").read_bytes()
+    if sha(source) != entry["parent_sha256"] or sha(delta) != entry["bps_sha256"]:
+        raise ValueError(f"Campanha ou BPS incompatível para {ed}")
+    result = apply(delta, source)
+    if result != fix(source) or sha(result) != entry["rom_sha256"]:
+        raise ValueError(f"Alteração inesperada em {ed}")
+    return result
+
+
+def build(ed, folder, dest, rivals=False):
+    pack = "gen1-4-rivais-golpes" if rivals else "gen1-4-escadas-ligas"
+    record = json.loads((HERE.parent / pack / "manifest.json").read_bytes())[ed]
     name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
     source = (folder / name).read_bytes()
     if sha(source) != record["rom_sha256"]:
@@ -42,11 +56,12 @@ def build(ed, folder, dest):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("base221", type=Path)
+    p.add_argument("base", type=Path)
+    p.add_argument("--rivais", action="store_true", help="Usar o #226 em vez do #221")
     p.add_argument("out", type=Path)
     args = p.parse_args()
     args.out.mkdir(exist_ok=True, parents=True)
     if any(args.out.iterdir()):
         p.error("Use uma pasta vazia")
-    result = {ed: build(ed, args.base221, args.out) for ed in ("Normal", "Hard")}
+    result = {ed: build(ed, args.base, args.out, args.rivais) for ed in ("Normal", "Hard")}
     (args.out / "manifest.json").write_text(json.dumps(result, indent=2) + "\n")

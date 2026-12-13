@@ -1,5 +1,7 @@
 # Golpes de Scarlet e Violet nas duas Gen 1–4
 
+A [integração da IA 1](../../integracao-ia1-pos-221/README.md) mantém a progressão dos rivais do #226 ao aplicar a correção de Metapod. [Arquivos jogáveis](../../../roms/README.md)
+
 **Primeira auditoria do [plano do #203](../../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).** As duas edições do [#205](../../../mods/hoenn/gen1-4-surf-v12/manifest.json) já distinguem os golpes físicos, especiais e de status da amostra. Verificamos as tabelas compiladas e isolamos três golpes de Água em combate. Este lote acrescenta testes e provas. As ROMs continuam com os mesmos hashes.
 
 Na rodada seguinte, a IA 5 [corrigiu o tutor de Two Island e validou os menus](menus/README.md) nas duas Gen 1–4 sobre o #210. Os 16 saves desse ensaio estão separados dos seis da primeira auditoria.

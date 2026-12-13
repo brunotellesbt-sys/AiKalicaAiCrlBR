@@ -1,0 +1,370 @@
+{
+  "Normal": {
+    "parent": "37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e",
+    "trial": "fb93fec2c67ebf7bc75ff93b0df0a54a7ca4c0c268d72b01eb06329a4addcefa",
+    "grid": "32fa55ab62bae3fe128a44fc793ace182c1acf0d200deb0b719b7a91e745f4bb",
+    "cases": [
+      {
+        "x": 1,
+        "origin": "73aa0574f97114d1d84a7238cd61ad9aec0d5a0851db77ee3ff51e245faa94da",
+        "beach": "e2a6958d363d789467db2e7a3ee325136311b6c506d43d8d8b288acb4ae131eb"
+      },
+      {
+        "x": 2,
+        "origin": "36a5884bfa42bd901101b44851f7f9fd64eb1a0729ab22aa111fc927265f4e8a",
+        "beach": "29bf3e74c9b6b10af9273af7ac43d7b960c2c1b5f141fa07917a02e0354322a7"
+      },
+      {
+        "x": 3,
+        "origin": "e571d1f33b256b9376f24addc0061721acb44c9ee51331256ca192431d6ded80",
+        "beach": "18491410bb4779dd4e5d7e338b36f80be82a0809fdbb28dc604e7240d50879b7"
+      },
+      {
+        "x": 4,
+        "origin": "6dcbf01541d92db6c4e13924b1475e50a3f23d011e35b5330c6817d37c84f370",
+        "beach": "7e262521444b9ddc2d1872692b865501d8c19b2e70a89fb20b22fb1d2f6b3284"
+      },
+      {
+        "x": 5,
+        "origin": "76d04806e2a63ef14aec100fed5dca7d5de43941c85b04dc5a8a2370a611e9ae",
+        "beach": "611f011815d66f095b80045a6660270c31e1f22d721eb1ef5083581878338710"
+      },
+      {
+        "x": 6,
+        "origin": "fe7f6f780cfc7e21e5a60e8890dfb9476b1c4db06dcf73de0a6f721b75e17fe7",
+        "beach": "e9c826c33badd791953dbc451a7b444c7ad7c3647b3f2ccbc487163291ac28ce"
+      }
+    ],
+    "legacy": {
+      "praia": {
+        "origin": "04bae4a776c4e7110307e035a26211ea8b092f1290939b49856851da05fd1ac6",
+        "version": 13,
+        "save": "c47d606327ee01aba2a0a0b1b1cc6c9f098c293d4bfd50a6310365da133407ee"
+      },
+      "noroeste": {
+        "origin": "1d8cd7b79c82c275c05784ec87250347e5f1677349f2644b0b2d0ca9579116f5",
+        "version": 13,
+        "save": "08c00ac51418101318e8e96c26627de32a4f0c835e962d7abe4757eae1231509"
+      },
+      "nordeste": {
+        "origin": "6ae6fed77054185c1111fc508ae6ad5a43df0510e53a9a0ef7187f498287cb74",
+        "version": 13,
+        "save": "747bd1951a03125671611269d339f7d767942c1909106353282a787cda490320"
+      },
+      "saida": {
+        "origin": "fe400c60bc07a03f17b2e6f063a2c5e95a36da2d57c7cbbaaca260b9027007dc",
+        "version": 13,
+        "save": "249d26fb33dd256391ff61fc5c83845943d93c16643456fd319e1754ad861dea"
+      },
+      "curva": {
+        "origin": "45d859aefa3f9cfd2ba0e7537b060489eeeca4adc1762109691c8af49ba1a257",
+        "version": 13,
+        "save": "957593d8b065a42d17039daeea8fc0348ad18c2a606e7d74183751bf5bd5fea0"
+      },
+      "v12-1": {
+        "origin": "10d79a4a76f7288712ee2305fa70ddf33d6f4c43d6256870d5b2a58425b6e93c",
+        "version": 12,
+        "save": "26c5f6065820281284ac40a1d92a065f43e0eb0872263ad048080bc026daa262"
+      },
+      "v13-1": {
+        "origin": "8786c8bda821e9be2db3a6c6fb42ed8eee0adba061d0f969ff506c4caadf2eed",
+        "version": 13,
+        "save": "c471fe2c425094f979945afca1714fff4d39e391145bcfbaeb566107467fddde"
+      },
+      "215-1": {
+        "origin": "c79a2133a10f61fc5f52ce202fdb485808b7780379380315dcaaa82a56be24db",
+        "version": 12,
+        "save": "a6547f37afcd4e277b7a03b615dc12d7cf5266ee5a01d3e9e33e96eb84f1516c"
+      },
+      "praia-1": {
+        "origin": "805806a0c02575a1e147607bd0ee696a9cee717390e73a198f355efa05014f83",
+        "version": 13,
+        "save": "6d057c8b368b3210af3308392303c6010076d043c96b98ca4b151a7a73efa6a8"
+      },
+      "v12-2": {
+        "origin": "6d48a44246c967e19ba4a7713dcde182baae98539e23daa3fb63a0cb4abf44b9",
+        "version": 12,
+        "save": "2cf544707b7496b96017e1e950b54fb633a9271220ed0f7de8c8912d56d5cdc2"
+      },
+      "v13-2": {
+        "origin": "acd9af59e613cf7beac0c445c44cd23b37d4261c0eefb94531580ac255408ff3",
+        "version": 13,
+        "save": "095049ec80843300667aab4ff6b46be13c5752a1cf28e4c4e5c3b3da048dfb51"
+      },
+      "215-2": {
+        "origin": "f65d0106795e8e96f75a32c8d112dc60ca31b871dd9a47b6165a7c7d7674e8bb",
+        "version": 12,
+        "save": "37260e314a1a4fddde7b3daf7e7c0fa38a5caaddeb8d6634e7c60bbca836311a"
+      },
+      "praia-2": {
+        "origin": "ee731afc92398df084568c2319385f060f15e18bf50f494a0abbf8d7e3a26227",
+        "version": 13,
+        "save": "1bb8d4e28bbd13dd970052a12fb2bf119fd9e9582549387176cb0860bd7b99a1"
+      },
+      "v12-3": {
+        "origin": "a88557498fe3be888f66c1240b75821b3cb933c76e999301eb157d3aeda60d04",
+        "version": 12,
+        "save": "542d62f0a7338c4a3b25b3b1d5a0bf50b9d3165e072d86950656c18b31a7b207"
+      },
+      "v13-3": {
+        "origin": "a032547a260a8481a567bfc85ac05f94ac84a59041248f2946e8c85947dd53cc",
+        "version": 13,
+        "save": "2dd13b40708b2d998ca03908ce022c40058b3a85c03be00b2f71c43630d9af74"
+      },
+      "215-3": {
+        "origin": "7f3b604bde61af984e90e73a43e09ae36aebd1757d4e4c21255f4b8e357efdb4",
+        "version": 12,
+        "save": "a9b390a8d97f647b348588eeb466b52efbbe2bbdb00ddc83423cfd2555ee7aa8"
+      },
+      "praia-3": {
+        "origin": "04f7fcabe1d17b0341859ca277e665155e84cd04a7111864fffb01926c20830a",
+        "version": 13,
+        "save": "499a38f48278e362363384747022089efc52d59b9706f4a7f0db686d6eeb4b5c"
+      },
+      "v12-4": {
+        "origin": "7d7d70b08395febb65a9f2d2b66ff2184ddfc0ba88df3b0d32e2d6b236894c74",
+        "version": 12,
+        "save": "625146d39ecc78c643e28a3de898e02a8dcf134c31676568ccfceed7554b7a06"
+      },
+      "v13-4": {
+        "origin": "64ea6ef617379e27171864c9346e9fcddf40680fd585b1394e754d114287d7ed",
+        "version": 13,
+        "save": "989fdf32355b0560e350c8ece9f954aa04932955f5f9c188746f4d9c112e4439"
+      },
+      "215-4": {
+        "origin": "a6c3f4f9b62f8f01762ef59d83d8ed8f30fcdb547fc31278939d65eb4276d0c0",
+        "version": 12,
+        "save": "4033989916038ae62abca931da551b667fe5faf9ef0d4c3a42f7be61c41493f0"
+      },
+      "praia-4": {
+        "origin": "5196aeda823f7fdf2d5a9cb7b64bccd6ed039a0a28e0374dced8f69f96c22417",
+        "version": 13,
+        "save": "1f8f768af5684c0ac8a146cfa8ded8ccca27a29259b86fa7c4c792db1208afce"
+      },
+      "v12-5": {
+        "origin": "5defe268ce9746f16a69da232472d666b271c17a766d34dd394ad76140e43021",
+        "version": 12,
+        "save": "bb3c55a17f43ff26ce6e1c44d85bcd39f2ec331d2f3c7eeb014c10031d4905d7"
+      },
+      "v13-5": {
+        "origin": "c802df78823bcce01bbd5e818fa951ceed57c49a019cd3ce552ed5bac45c9127",
+        "version": 13,
+        "save": "5e4e41b4f8442e1110e5c5337685fbd41e7b00be2c504e48e6f941e5a7f3bfb6"
+      },
+      "215-5": {
+        "origin": "5471c3d7bf3019baaabe9c2081303d94c7b650d63e69a56fcfcdad043bf4a3a8",
+        "version": 12,
+        "save": "095b1c634587b2012d85ebc48d6163652c060ca9213c197a3fb1f2a335651bd5"
+      },
+      "praia-5": {
+        "origin": "9abd468a7159c147d37b24719a06308e50311e5b05fed419216789d1e0995621",
+        "version": 13,
+        "save": "2ab1b62c2683751106d2df742615adefdb32bdc8353c7a7733105d9fc7142bd3"
+      },
+      "v12-6": {
+        "origin": "fcfbdda7c5e4a7cf34370886954e9525749ca4539f0fe0d4d5ac59baa78beef4",
+        "version": 12,
+        "save": "5782f4558975cf7a33b3ae054453428484b3e3ed656b62d881517135acb0abf1"
+      },
+      "v13-6": {
+        "origin": "2a0aa0f736c2557f1d437c511e31e9760a944ff60897fe3b84b4fa9e712cff81",
+        "version": 13,
+        "save": "b623116a445793f3f5f12275952fe570803233fe75f9437a804ee16eabc75f24"
+      },
+      "215-6": {
+        "origin": "70c5903d77e2f4a1bb139f2d2545a9c4a724f11336c064e6d75da2ec3e565d7d",
+        "version": 12,
+        "save": "90ad1131e2ef50ceda729c354571b88abe0609879257e3e708e205f9bfde1044"
+      },
+      "praia-6": {
+        "origin": "29840123254262da8300815defd251e3a38d5a49fa197622ae29c22290df9082",
+        "version": 13,
+        "save": "1511a8e808210e99e1a7511cdcce5d8feb288932021d563aec6cd684c4851085"
+      }
+    }
+  },
+  "Hard": {
+    "parent": "1c5db7d2aff073953805429242929e3b35187baf1701dd89f97d702df206787a",
+    "trial": "ae03a4acf71093df1931be5e0c18f43e5ed81d6ce2efa452b3b65d24c9ac1272",
+    "grid": "32fa55ab62bae3fe128a44fc793ace182c1acf0d200deb0b719b7a91e745f4bb",
+    "cases": [
+      {
+        "x": 1,
+        "origin": "4106214e5995c678e0c805a8afad11cf13191006a40968ed1c3579f402796e8b",
+        "beach": "712e33e97ebe05e77be8e4084854cbdcaa94a69dacf1dd80cbe8ca35b55a07a7"
+      },
+      {
+        "x": 2,
+        "origin": "b4a48df68c7686d48166a1b8f867837324fc78a4ded8a5989279d0a20d661dfb",
+        "beach": "9c8b38853012f7d74aaf1e774ecec379fadbacf7eabee7688855d61204d6a52a"
+      },
+      {
+        "x": 3,
+        "origin": "1de07a85dc0d80f566f2f6f685136575fe934b149d7a64ca4c01c9a431d04e62",
+        "beach": "e2a715ab8c45de90fb97caa260159e7d693a4129cd8583515fc69050340fade6"
+      },
+      {
+        "x": 4,
+        "origin": "ec6283b3b7919d9c9fe1364684c2c96e74d748b58fdd66e082b97789c251af4f",
+        "beach": "173028c31f058ca6304a4a53e92048eb94c5a60adfb136f3fb7379c474f2b6bc"
+      },
+      {
+        "x": 5,
+        "origin": "82d657d004a9c22eb4866c2c8bb015a4ac7d5e171ca27d7f846a8c1298b46d69",
+        "beach": "ac2361a3f9900d83bfcbacb160ffdaa32fa5b332755f1ae3543b06fa8f85d310"
+      },
+      {
+        "x": 6,
+        "origin": "69b5727ed1e711c78178e0436573152bd115ad3542c147b0bc69198cf5a3f90a",
+        "beach": "736404e6798ba2db5bfc8350ba411b8be702b597e9d3f4c557170248ae0226cf"
+      }
+    ],
+    "legacy": {
+      "praia": {
+        "origin": "33ab4c3c9e20e8ae61cd40eb918fdb4cb654239182248cdd32e753953d17869c",
+        "version": 13,
+        "save": "31f3b187e96c67d5ca545d345fbc64f5d63d9e412699d1a4ac2b98c76bfe0a02"
+      },
+      "noroeste": {
+        "origin": "05880ea1fa0336bd18301a10fde4692aa7488e90f10d643acad52b421928a801",
+        "version": 13,
+        "save": "d44113f1e725389e2204fbeebd6fd8e05ac28cdf5aa750c8cb2adc7a85cbc301"
+      },
+      "nordeste": {
+        "origin": "ff03e76f60d1df351c531b2de97362a9d2b2461b89f29695c2f572b0e065ffd2",
+        "version": 13,
+        "save": "55b12a2d6a2e1c2025ed657e6e4a9a6f9308f5c6ccf3945b9e334331d2652d9a"
+      },
+      "saida": {
+        "origin": "84196fab4dde2d3ae5d6356649956a80aa643d3625681ca6006150c6abca5d90",
+        "version": 13,
+        "save": "88739b8b11b229eafaf70b6840a8e4f730464153f79377e0b26d23416a3a8ce2"
+      },
+      "curva": {
+        "origin": "2c1a4954687fbdb2553f4cb3fe98b4268254bf845d22ca20c6a13f2e6e8c3836",
+        "version": 13,
+        "save": "c997fa098d00696f4a30c1a235ea10b266d3579efa6adca02a07710688f8534e"
+      },
+      "v12-1": {
+        "origin": "0a7ce8f3b6a02666d0d810fedfd83ef90b23f072f961f9f50734b66a77fe53a6",
+        "version": 12,
+        "save": "b5f4003364e7882a40362407818c4dbb350ceaa49d294c1ae7ff97d771e12f5a"
+      },
+      "v13-1": {
+        "origin": "832086818001d62a2a108a7043366a498375fee2c73232083f5741d3e122fd37",
+        "version": 13,
+        "save": "364d4127431d0d5063186750e3e8905a8eaf18c3ac717d3efa5ec7e7a399bb98"
+      },
+      "215-1": {
+        "origin": "1fd7393ddf2c7510ae4eb65edbe079134adc812b67ca2b1d119278d4eeb607f9",
+        "version": 12,
+        "save": "444f49650a2ba2ebb0c212a9078f10dbffc6dd739db2f5b5a670060a7e68885e"
+      },
+      "praia-1": {
+        "origin": "0c998f9f551675ef13795e30b9ccae17b4575d2b45cab512a5105d6debd876a6",
+        "version": 13,
+        "save": "529c2fb7fc49b6ff0d466ceb6d5f021c0cdd50df81d1ca64bfc4dc89825b2876"
+      },
+      "v12-2": {
+        "origin": "9671833187a8dd9f16c3182b22a4868d57a773e6fd09876dfb89dcb5eb45ccfc",
+        "version": 12,
+        "save": "1bf8552f80230d34ccb527928409990c49c0b3e144b6feef399c5af6b6593ade"
+      },
+      "v13-2": {
+        "origin": "7bd50582b8d3f63ec6a156520d7a20148907b7693329e3b3f9093af631a5a7df",
+        "version": 13,
+        "save": "527fb7e88d380a26f0784a07aed81d26590294fb7b73cb20d13e352bd4972e9b"
+      },
+      "215-2": {
+        "origin": "5917d5dc4d72677d2defa4dcc088be2d1c452be730e7dd4295cd4352336055cd",
+        "version": 12,
+        "save": "5cf72c04301b48b084d9469a81f0d07dcc6e6a4e6b6c835f425a3351bde1cc30"
+      },
+      "praia-2": {
+        "origin": "b09883b2a45f75231313abf464d575eb0310fc5223b8540a6f06419c725a854a",
+        "version": 13,
+        "save": "347f7517233fa6bc4afc261e710a73b476b40b1b5c5d472c7f62f23c2799c5d1"
+      },
+      "v12-3": {
+        "origin": "ce43190183d0dcf0b476e7a5fcc8b2de78de8b60a502a50b789cf465b8681359",
+        "version": 12,
+        "save": "0793d10428922092ef72f97cfbe9ea51a9eaaa18c941cde091605b205e9a270e"
+      },
+      "v13-3": {
+        "origin": "69ca98f991aa50f32b07bf5b62cd8807bc2d48166c53ef43aa0f9c640d81100d",
+        "version": 13,
+        "save": "591cf6161584580560317ced29676dcf56340aa6df301407d0b8ad98318bcb4d"
+      },
+      "215-3": {
+        "origin": "00aad95cf341fe609a230caf95ed0d703cdc77ca0685cf164484bc937da2bbdf",
+        "version": 12,
+        "save": "9c5b00fb2ea3ca4244c20f364167147f056b1cfe6f2b5a03827342c663999afe"
+      },
+      "praia-3": {
+        "origin": "77174a766072d8deb999a8e02e180a05e9bed3957f5114d628c71dec43ef1b46",
+        "version": 13,
+        "save": "3e18d22bd7205da865f4379f3e615a12cb1fe8944ca24c2f16fc47d932a1deae"
+      },
+      "v12-4": {
+        "origin": "fde7da0bf5763071f503ee519683c6ed6222e206422b444af547322d5e8ad38b",
+        "version": 12,
+        "save": "87f569379d1d471130617bf2bd7ebf3ce72e5a5278946ea78411b544eb77898a"
+      },
+      "v13-4": {
+        "origin": "f244f15306d66306e300c46e3f598d6ce2b3480871ed98c086d18a94486cc392",
+        "version": 13,
+        "save": "f5d2f79827df0992f4f408e14e9944027857ef53e172516a9f3cc2b7be00f5a7"
+      },
+      "215-4": {
+        "origin": "3c0bd71cc8b8392542175f4eeeef1896d2974079d3f068d4172ed8a792ad9047",
+        "version": 12,
+        "save": "3dab1687abc4f58de02241dbe000b31b64fb5aabdde5f6f9724b5c96114bec9b"
+      },
+      "praia-4": {
+        "origin": "8cdeaa62f36bf9da05c3ccb28a91264000a485657595133fbaf86dcd341092d5",
+        "version": 13,
+        "save": "a046d574f5fbff0f1d77ca28c8a5602432174b1f80f640d0f041f3438383375c"
+      },
+      "v12-5": {
+        "origin": "6bb3bca5652ea14a5f0a85698e33c405d6bf1a864f312985a2842db0d5071773",
+        "version": 12,
+        "save": "8ecdf9890372f011315033693271cd1615321d22e11ca71c9ca6887c48d3c96d"
+      },
+      "v13-5": {
+        "origin": "1256ceb4fa7202aaed5d595ccdc13f700a9517ca57d2d8985e42e59d3f574bc7",
+        "version": 13,
+        "save": "a71c60a4698be2a14edda134bd4a81be40c315ac352de9d739ac1f820a4f36eb"
+      },
+      "215-5": {
+        "origin": "22ca1b07bb4d9443d42042eacf1d8e8ab2bd2f77cacb4e81980c3ad90f434db3",
+        "version": 12,
+        "save": "2f8fd05a8957f3fce47f85706a2c18435773df81d965b50031b27ae68705f42b"
+      },
+      "praia-5": {
+        "origin": "0e398100835c1014dc84745d212afbba0da7211345d8c45b2b8cb4f24347e427",
+        "version": 13,
+        "save": "a77fc6c1475bdca8c4c3c84df3ceab94cac1850172b39a9907887d01c440295e"
+      },
+      "v12-6": {
+        "origin": "f17330fc0be9ad74c25431ae59b070ef9521e57d9b7a6680ddb39571cc45b9c9",
+        "version": 12,
+        "save": "8340588c279e9a97981f12f3c72b8d26dadb7b8ae09aa3b2f5a633afec7acde0"
+      },
+      "v13-6": {
+        "origin": "7960ffd7bebfdc9b0bd2f98c9036f1830d72f34e57597c128eea6cc04fcac650",
+        "version": 13,
+        "save": "10374519e4f9290acf004ee161bfe77c44afff1c4ec11f17d48d1ff9c08835f1"
+      },
+      "215-6": {
+        "origin": "a8cf2f8d8aa9583c7dca34ccff9105ba8b27e3ddbffc4f8f171fa9c9441092cb",
+        "version": 12,
+        "save": "2e7efb5dca68b6f53052ab5c0ec918b5ad72a9e28be4944feb2033d92ff2d3de"
+      },
+      "praia-6": {
+        "origin": "3697874a158c77f6b5955d1d165a9105b85720f18900588af4afa35cdb784668",
+        "version": 13,
+        "save": "d64967f58f07dd505f1699b3340d363daff457d8c021dd3abae9ba8bd4f415cb"
+      }
+    }
+  }
+}

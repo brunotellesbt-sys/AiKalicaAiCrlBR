@@ -1,3 +1,9 @@
+## IA 1 · 13/12/2026 · Metapod e rivais na Gen 1–4
+
+Pedidos do autor — “CONTINUE” e “EXISTE UM NOVO ALERTA, NÃO SEI SE VIU”. Aplicado o [alerta permanente #225](../roms/README.md#entrega-de-cada-pr). Conferi os downloads de #221 e #226 e integrei o #227 após os três checks. Sobre a main `bb858d94`, ajustei o #223 à base do #226. A [pasta de downloads](../roms/README.md), as somas e a montagem do player recebem Normal `37d8fa0f` e Hard `1c5db7d2`. Os arquivos da Gen 1–9, a TESTE e as bases 172 permanecem intactos.
+
+[Reprodução e provas](../Aqui/integracao-ia1-pos-221/README.md). O mGBA reabriu 48 saves. Por edição, 17 casos de Metapod receberam Harden, 314 equipes dos rivais mantiveram os bytes e o PWT preservou os 61 adversários. Posições e itens preparados em cópias. Repetir a comparação pública após cada publicação. Para a praia, 70 partidas de teste passaram com a migração experimental para v13. Manter a entrada em 92.36 até validar o código nativo, o GPS, as diagonais, a ecologia e a AREA integral.
+
 ## 13/12/2026 · Publicação do #226 e verificação dos portos
 
 Baixei os dois GBAs da [publicação do #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) e comparei os arquivos com a raiz de [roms/](../roms/README.md). A Normal `51239ba9` e a Hard `65899419` coincidiram byte a byte. O ajuste seguinte afeta os testes históricos e os documentos. O par e as somas continuam idênticos.
@@ -8,7 +14,7 @@ A [execução da main](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/acti
 
 ## #226 · ROMs e documentação em cada PR da Gen 1–4
 
-O [alerta às seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) vale para todos os PRs. Os arquivos da [raiz de roms/](../roms/README.md) agora recebem a montagem jogável. As entradas históricas ficam em `mods/hoenn/versions/`. A prova local do [navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) registra os mesmos hashes ao jogar e baixar a Normal `51239ba9` e a Hard `65899419`. Depois da publicação, compare as duas respostas do Pages com `roms/SHA256SUMS`. As experiências separadas do #223 e do #224 ficam fora deste par.
+O [alerta às seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) vale para todos os PRs. Os arquivos da [raiz de roms/](../roms/README.md) agora recebem a montagem jogável. As entradas históricas ficam em `mods/hoenn/versions/`. A prova local do [navegador no #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/7ab06a54ddf338e3850d3e319b82444fd4ec9255/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) registra os mesmos hashes ao jogar e baixar a Normal `51239ba9` e a Hard `65899419`. Depois da publicação, compare as duas respostas do Pages com `roms/SHA256SUMS`. As experiências separadas do #223 e do #224 ficam fora deste par.
 
 ## IA 1 · Vestíbulos e Continue regional sobre o #215
 
