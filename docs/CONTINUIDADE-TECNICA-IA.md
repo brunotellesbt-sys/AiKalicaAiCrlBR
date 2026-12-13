@@ -186,6 +186,10 @@ As duas candidatas integram a costa, Lavender, Dewford, a Good Rod, os duelos e 
 
 A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](../Aqui/integracao-ia1-pos-166/README.md)
 
+## 13/12/2026 · IA 5 · Golpes manuais e alerta #225
+
+Pedido literal do autor — “Tem um novo alerta  continue”. O #223 concluiu a correção de Metapod e o ensaio do PWT. O alerta #225 exige as duas Gen 1–4 em roms/, SHA256SUMS, montagem, documentação e provas. A base do #226 em 7ab06a54 tem Normal 51239ba9 e Hard 65899419. O ajuste dos rivais usa a chamada que atribui golpes. Preservar a progressão dessa etapa e integrar a criação do #223. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ está a proposta para Dianne, Owen e golpes de nível futuro. Próximo passo — testar as duas edições acumuladas antes de entregar o PR. Sem merge ou publicação manual.
+
 ## 13/12/2026 · IA 5 · Treinadores e PWT da Gen 1–4
 
 Pedido literal do autor — “Continue”. O #217 fechou a rodada das formas e das equipes de líderes, Liga e história. O #221 integrou os #216 e #219 e confere com a composição local. Em mods/hoenn/gen1-4-golpes-iniciais/ a IA 5 corrigiu os quatro espaços vazios de Metapod. Normal a889b106 → 0d89b938 e Hard f2491fe4 → 9d591e7c. Em Aqui/ia5-camaras-e-treino/golpes/torneio/ há, por edição, 3.600 criações, 5.220 equipes com 17 casos corrigidos, os 61 adversários do PWT e quatro saves. ZIP 8d3f01f4. Harden subiu a Defesa e preservou o teto. Restaram 28 PP após SAVE e Continue. Um save antigo manteve o Metapod sem golpes até ensinarmos Harden em Two Island. Os testes de equipes prepararam os cenários em memória. Próximo passo do #203 — revisar as 766 ocorrências manuais em 144 registros, medir Frustration por amizade, conferir selvagens, presentes e os demais efeitos. Só as duas Gen 1–4. Integração e distribuição com a IA 1.
