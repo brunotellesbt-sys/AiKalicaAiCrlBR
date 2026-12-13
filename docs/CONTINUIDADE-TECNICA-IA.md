@@ -188,7 +188,7 @@ A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tam
 
 ## 13/12/2026 · IA 5 · Golpes manuais e alerta #225
 
-Pedido literal do autor — “Tem um novo alerta  continue”. O #223 concluiu a correção de Metapod e o ensaio do PWT. O alerta #225 exige as duas Gen 1–4 em roms/, SHA256SUMS, montagem, documentação e provas. A base do #226 em 7ab06a54 tem Normal 51239ba9 e Hard 65899419. O ajuste dos rivais usa a chamada que atribui golpes. Preservar a progressão dessa etapa e integrar a criação do #223. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ está a proposta para Dianne, Owen e golpes de nível futuro. Próximo passo — testar as duas edições acumuladas antes de entregar o PR. Sem merge ou publicação manual.
+Pedido literal do autor — “Tem um novo alerta  continue”. O #223 concluiu a correção de Metapod e o ensaio do PWT. O alerta #225 exige as duas Gen 1–4 em roms/, SHA256SUMS, montagem, documentação e provas. A base do #226 em 7ab06a54 tem Normal 51239ba9 e Hard 65899419. O ajuste dos rivais usa a chamada que atribui golpes. Preservar a progressão dessa etapa e integrar a criação do #223. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ está a proposta para Dianne, Owen e golpes de nível futuro. O montador em mods/hoenn/gen1-4-golpes-manuais/ gerou as primeiras candidatas 7f46a623 e 7daff338. O BPS reproduziu os dois arquivos. Próximo passo — testar os sorteios, o PWT e a entrega acumulada. Sem merge ou publicação manual.
 
 ## 13/12/2026 · IA 5 · Treinadores e PWT da Gen 1–4
 
