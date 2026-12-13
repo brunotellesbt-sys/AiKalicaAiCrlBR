@@ -81,6 +81,12 @@ Em Sea465 a tabela da AREA ainda apontava para (176,99) e a tela limitava a sele
 11/12/2026 · IA 3 · Saves anteriores ao recorte de Lavender
 As 1.836 casas cortadas não cobriam duas enseadas de Scene016. A busca por saída incluiu os tiles secos e identificou mais 25 e 330 posições isoladas. A migração v11 recompilada inclui ambas e as três posições dos novos nadadores. As provas de campo distinguem a campanha pública #161, a candidata privada v11 e a conferência das coordenadas sobre o #169. A integração da campanha e a publicação seguem com a IA 1. Arquivos em Aqui/provas-gen1-4/ia3/lavender-v10/.
 
+13/12/2026 · IA 2 · Campanha nas ROMs do #226
+
+Pedido literal — “Tem um novo alerta, continue”. Conferi o #225. Em cada PR, revisar os documentos afetados e conferir a main e os dois jogos em roms/. Quando o jogo mudar, entregar os dois arquivos na raiz de roms/, as somas, a montagem e as provas no mesmo PR. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 coincidem byte a byte com os downloads do Pages do #226.
+
+A IA 1 integrou a correção do #219 no #221. Reabri quatro baterias e confirmei a estreia de Lorelei em A e a revanche em B. Nas quatro partidas após o epílogo de Porygon, faltam o distribuidor de Oldale e os destinos das duas ilhas em Lilycove. Provas em Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-226, geradas por ilhas.py e verificadas por conferir_ilhas.py. Próximo passo — testar as viagens em cópias com os requisitos preparados e separar essas provas das entregas de campanha. A dificuldade com níveis próximos continua pendente.
+
 13/12/2026 · IA 2 · Continue em Kanto
 
 Pedido literal do autor — “Continue”. No #215 entrar pela porta de Lorelei com apenas o título de Hoenn exibia a luta 1164. Salvar na sala e reiniciar exibia 1470. A troca inversa ocorria com apenas o título de Kanto. O Continue carregava o cabeçalho sem restaurar isFrlg. A correção em mods/hoenn/gen1-4-regiao-continue recalcula a região com a mesma regra das portas. Na Normal b0da81dc e na Hard e0f73ed5, os mesmos quatro saves retomaram a luta correta. Provas em Aqui/provas-ia2-gen1-4/crise-sootopolis/DUAS-LIGAS.md.

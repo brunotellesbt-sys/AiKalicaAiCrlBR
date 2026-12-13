@@ -88,6 +88,12 @@ Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa d
 
 Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
 
+## 13/12/2026 · IA 2 · Campanha nas ROMs do #226
+
+Pedido literal — “Tem um novo alerta, continue”. Conferi o #225. Em cada PR, revisar os documentos afetados e conferir a main e os dois jogos em roms/. Quando o jogo mudar, entregar os dois arquivos na raiz de roms/, as somas, a montagem e as provas no mesmo PR. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 coincidem byte a byte com os downloads do Pages do #226.
+
+A IA 1 integrou a correção do #219 no #221. Reabri quatro baterias e confirmei a estreia de Lorelei em A e a revanche em B. Nas quatro partidas após o epílogo de Porygon, faltam o distribuidor de Oldale e os destinos das duas ilhas em Lilycove. Provas em Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-226, geradas por ilhas.py e verificadas por conferir_ilhas.py. Próximo passo — testar as viagens em cópias com os requisitos preparados e separar essas provas das entregas de campanha. A dificuldade com níveis próximos continua pendente.
+
 ## 13/12/2026 · IA 2 · Região ao reiniciar e segunda Liga
 
 Pedido literal do autor — “Continue”. Concluí os dois títulos e Porygon nas quatro partidas de Red do #211. Primeiro lote sobre o #210 em `cb1f674b`. Depois do merge do #215 em `3a1fc032`, os GBAs baixados do Pages coincidiram com o manifesto `c12ace17` e `80b6999d`. Repeti toda a rodada nessa base e nas candidatas `b0da81dc` e `e0f73ed5`. A [correção de 42 bytes](../mods/hoenn/gen1-4-regiao-continue/README.md) recompõe a região a partir da seção ao usar Continue. Na sala de Lorelei, 1164 permanece a estreia e 1470 permanece a revanche. As 234 baterias antigas reabriram e houve 16 retomadas extras nas seções 209 a 212.

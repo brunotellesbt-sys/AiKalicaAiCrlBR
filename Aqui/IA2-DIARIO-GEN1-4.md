@@ -1,5 +1,11 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 13/12/2026 · IA 2 · Campanha nas ROMs do #226
+
+Pedido literal — “Tem um novo alerta, continue”. Conferi o #225. Em cada PR, revisar os documentos afetados e conferir a main e os dois jogos em roms/. Quando o jogo mudar, entregar os dois arquivos na raiz de roms/, as somas, a montagem e as provas no mesmo PR. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 coincidem byte a byte com os downloads do Pages do #226.
+
+A IA 1 integrou a correção do #219 no #221. Reabri quatro baterias e confirmei a estreia de Lorelei em A e a revanche em B. Nas quatro partidas após o epílogo de Porygon, faltam o distribuidor de Oldale e os destinos das duas ilhas em Lilycove. Provas em Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-226, geradas por ilhas.py e verificadas por conferir_ilhas.py. Próximo passo — testar as viagens em cópias com os requisitos preparados e separar essas provas das entregas de campanha. A dificuldade com níveis próximos continua pendente.
+
 ## 13/12/2026 · Dois títulos nas quatro campanhas
 
 Na entrada de Lorelei, a primeira fala parecia a mesma. A terceira espécie revelava a diferença. Após reiniciar na sala, a edição publicada consultava o título de Hoenn para decidir a revanche de Kanto. A [correção para a IA 1](../mods/hoenn/gen1-4-regiao-continue/README.md) recupera a região do mapa. Repeti as lutas nas duas edições com os mesmos saves e reabri 234 baterias de campanhas antigas.
