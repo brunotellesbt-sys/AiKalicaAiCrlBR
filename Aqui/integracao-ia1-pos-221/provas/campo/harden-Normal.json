@@ -1,0 +1,60 @@
+{
+  "semente": "c1da15312cfd1f9bf399628236c2e1e740f22f7d8278a3a690015e46a8b4b6e6",
+  "roms": {
+    "base": "51239ba9d2a9813686cf383d7f8a5b8c1b6883281c09fc375469d7c2c3d0bd96",
+    "corrigida": "37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e"
+  },
+  "antigo": "2b833a060e56e2cbb710ea7f435dd21bc6bd5e4ac9606e5d4ab47856b7bd8765",
+  "retomado": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "evolucao": [
+    106,
+    0,
+    0,
+    0,
+    30,
+    0,
+    0,
+    0
+  ],
+  "inicio": "ce58e2c89219365b0cfe08122b3aed26501bac83425cb9154f3d5ef17aaf42f4",
+  "turnos": [
+    {
+      "defesa": [
+        6,
+        7
+      ],
+      "pp": [
+        30,
+        29
+      ]
+    },
+    {
+      "defesa": [
+        12,
+        12
+      ],
+      "pp": [
+        29,
+        28
+      ]
+    }
+  ],
+  "fim": "e16a09ae1b352afbde3c37cc902d2cd99be943aaf47e82c569b671d885291ece",
+  "tutor": {
+    "oferta": 106,
+    "cogumelos": [
+      2,
+      0
+    ],
+    "save": "d746ae60466f449ce1f6d099ed9466e21d744e3c9188152cff1e94069597c654"
+  }
+}

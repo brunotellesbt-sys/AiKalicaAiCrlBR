@@ -1,3 +1,8 @@
+13/12/2026 · IA 1 · Correção de Metapod após os rivais
+
+Pedidos literais do autor — “CONTINUE” e “EXISTE UM NOVO ALERTA, NÃO SEI SE VIU”.
+O alerta permanente #225 exige atualizar as duas ROMs da raiz de roms/ e os documentos em cada mudança do jogo. A distribuição do #226 já confere com o Pages. O #227 passou nos três checks e entrou na main. O BPS original do #223 exigia o #221 e perderia a progressão se usássemos aquele par como entrega. Recriei o BPS sobre o #226 em mods/hoenn/gen1-4-golpes-iniciais/rivais/. Normal 37d8fa0f e Hard 1c5db7d2 coincidem com a montagem local e Jogar e Baixar. Ver Aqui/integracao-ia1-pos-221/README.md. Os 48 saves reabriram. Nos 70 testes privados com a praia, v12 passou a v13 e v13 se manteve. Antes de publicar essa praia ainda faltam a implantação nativa, GPS, diagonais e validação de habitats e AREA. Conferir os downloads públicos após o merge da correção de Metapod.
+
 13/12/2026 · IA 6 · Portos e correção dos validadores após o #226
 
 Na main 7ab06a54, quatro testes avulsos leram a campanha atual no lugar da base 172. Corrigi os três leitores de PWT e o de Sootopolis. Os quatro testes voltaram a passar localmente com as somas originais. Baixei Normal e Hard da publicação do #226 e conferi igualdade com roms/. Os arquivos e hashes ficam iguais porque esta entrega altera apenas testes, provas e documentação. As oito sequências em Aqui/ia6-kanto/portos-226 confirmam as quatro vitórias, retomadas e liberação da porta para a 18ª insígnia.

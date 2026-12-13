@@ -4,16 +4,16 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `51239ba9` | Golpes dos rivais por etapa sobre o #221 |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `65899419` | Mesma progressão com a dificuldade Hard preservada |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `37d8fa0f` | Metapod começa com Harden. Mantém a progressão dos rivais do #226. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `1c5db7d2` | Mesma correção e progressão na dificuldade Hard. |
 
-[Hashes completos](SHA256SUMS) · [Regras e BPS](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
+[Hashes completos](SHA256SUMS) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 
-Guarde uma cópia do save e abra pelo Continue antes da luta. Estes arquivos já incluem o ajuste. O BPS avulso exige uma cópia do #221.
+Guarde uma cópia do save e abra pelo Continue antes da luta. Estes arquivos já incluem o ajuste. Para atualizar uma cópia do #226, use o BPS da [pasta rivais](../mods/hoenn/gen1-4-golpes-iniciais/rivais/). Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 
-**Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os dois arquivos acima. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
+**Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os arquivos do #226, Normal `51239ba9` e Hard `65899419`. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
 
 ## Entrega de cada PR
 
