@@ -4,22 +4,33 @@ import argparse
 import csv
 import ctypes
 import gzip
+from hashlib import sha256
 import json
 from pathlib import Path
 import sys
 import tempfile
 
-from montar import ROOT, HERE, EDITIONS, digest
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[3]
+EDITIONS = ("Normal", "Hard")
+JOINT = ROOT / "mods/hoenn/gen1-4-pallet-welcome/joint.json"
 
 sys.path.insert(0, str(HERE.parent))
-from aprender import check, CATALOG, LAYOUT, decode_database, FIELD, Run, Services
-from auditar_sv import DB, NONLEVEL, extract
+from auditar_sv import CATALOG, DB, NONLEVEL, LAYOUT, decode_database, extract
 
 # Five costumes and five appliances. Keep form moves out of TM and egg sources.
 COSTUMES = {1010: 309, 1011: 556, 1012: 577, 1013: 604, 1014: 560}
 APPLIANCES = {1064: 315, 1065: 56, 1066: 59, 1067: 403, 1068: 437}
 SIGNATURE = COSTUMES | APPLIANCES
 TEACH, EGG, BOSS = 0x081CA094, 0x08104250, 0x081732CC
+
+
+def digest(data):
+    return sha256(data).hexdigest()
+
+
+def expected_rom(ed):
+    return json.loads(JOINT.read_bytes())[ed]["target"]
 
 
 def matrix():
@@ -84,15 +95,17 @@ def validate(svc, tables):
 
 
 def main():
+    from aprender import check, FIELD, Run, Services
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("core", type=Path)
     parser.add_argument("edition", choices=EDITIONS)
     parser.add_argument("folder", type=Path)
     args = parser.parse_args()
     ed = args.edition
-    rom = args.folder / f"{ed}.gba"
+    rom = args.folder / f"Pokemon-Journey-Gen1-4-{ed}.gba"
     raw = rom.read_bytes()
-    assert digest(raw) == json.loads((HERE / "bases.json").read_bytes())[ed]["rom"]
+    assert digest(raw) == expected_rom(ed)
     db = decode_database(raw, LAYOUT)
     catalog = json.loads(CATALOG.read_bytes())
     tables, _ = extract(

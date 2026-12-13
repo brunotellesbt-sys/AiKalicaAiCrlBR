@@ -1,6 +1,8 @@
 # Planejamento de golpes e repertórios de Pokémon Scarlet e Violet
 
-**Em andamento desde 12/12/2026.** A IA 5 [comparou as duas Gen 1–4 do #205](ia5-camaras-e-treino/golpes/README.md) e mediu a divisão por golpe nos 30 turnos de controle. Na base do #210 corrigiu o [tutor de Two Island](ia5-camaras-e-treino/golpes/menus/README.md) e validou o aprendizado de Swampert, os ícones das três categorias, a cobrança, Surf e os PP em 16 saves. A integração dessas candidatas, as demais espécies, as equipes e os efeitos seguem em aberto.
+**Em andamento desde 12/12/2026.** A IA 5 [comparou as duas Gen 1–4 do #205](ia5-camaras-e-treino/golpes/README.md) e mediu a divisão por golpe nos 30 turnos de controle. Na base do #210 corrigiu o [tutor de Two Island](ia5-camaras-e-treino/golpes/menus/README.md) e validou o aprendizado de Swampert, os ícones das três categorias, a cobrança, Surf e os PP em 16 saves. O #215 integrou o tutor.
+
+**13/12/2026.** A [revisão de formas e equipes da Gen 1–4](ia5-camaras-e-treino/golpes/formas/README.md) cobre as 305 exceções, os 249 golpes fora da amostra direta e 208 formas alternativas. Por edição, a IA 5 conferiu 192 equipes e executou sete turnos de controle com três golpes históricos. A referência oficial completa, os outros métodos de obtenção, o PWT e os demais efeitos seguem em aberto.
 
 **Responsável pela implementação e pelos testes nas cinco ROMs** — [IA 5](ia5-camaras-e-treino/README.md). A IA 1 recebe as alterações validadas para integração e publicação.
 

@@ -4,6 +4,8 @@
 
 Na rodada seguinte, a IA 5 [corrigiu o tutor de Two Island e validou os menus](menus/README.md) nas duas Gen 1–4 sobre o #210. Os 16 saves desse ensaio estão separados dos seis da primeira auditoria.
 
+Na [revisão sobre o #215](formas/README.md), os testes das 208 formas alternativas complementam as 493 espécies principais desta página. A revisão inclui as exceções, a troca de aparelhos de Rotom, equipes geradas e sete turnos adicionais por edição.
+
 ## Resultado em batalha
 
 O mGBA executou 15 turnos por edição. Os resultados abaixo foram iguais na Normal e na Hard. Em cada coluna, apenas o atributo indicado passou de 100 para 200. Ataque e Ataque Especial são de Swampert, Defesa e Defesa Especial são de Mewtwo.
@@ -64,7 +66,7 @@ Cada vetor no JSON traz os quatro IDs e depois os quatro valores de PP. O verifi
 ## O que ainda falta
 
 - Resolver a referência oficial de cada exceção e distinguir formas, transferências e acesso real a máquinas, tutores e creche.
-- Conferir os quatro golpes usados por equipes, selvagens e presentes, além de alvo, contato, efeitos e interações em batalha. Estender a verificação dos menus a outras espécies e métodos além dos já testados com Swampert.
+- Ampliar a amostra de equipes para treinadores comuns e PWT. Conferir selvagens, presentes, alvos, contato, efeitos e interações em batalha. Estender a verificação dos menus além de Swampert e Rotom.
 - Testar a campanha e os golpes de campo após qualquer ajuste. As outras três edições do plano não foram abertas nesta rodada.
 
 ## Reprodução

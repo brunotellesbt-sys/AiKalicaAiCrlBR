@@ -7,12 +7,12 @@ from pathlib import Path
 import sys
 import tempfile
 
-from nativo import HERE, ROOT, EDITIONS, APPLIANCES, DB, Services, digest
+from nativo import expected_rom, HERE, ROOT, EDITIONS, APPLIANCES, DB, digest
 
 sys.path.insert(0, str(HERE.parent / "menus"))
 from testar_menus import A, B, DOWN, UP, PARTY, REPLACE, buttons, menu, play
 from aprender import MON
-from batalha import party
+from batalha import party, Services
 from test_counter import BAG
 
 CATALOG = 694
@@ -117,9 +117,9 @@ def main():
     parser.add_argument("folder", type=Path)
     args = parser.parse_args()
     ed = args.edition
-    rom = args.folder / f"{ed}.gba"
+    rom = args.folder / f"Pokemon-Journey-Gen1-4-{ed}.gba"
     sha = digest(rom.read_bytes())
-    assert sha == json.loads((HERE / "bases.json").read_bytes())[ed]["rom"]
+    assert sha == expected_rom(ed)
     seed = ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{ed.lower()}-24-insignias.sav"
     core = ctypes.CDLL(str(args.core.resolve()))
     core.image.restype = ctypes.c_void_p

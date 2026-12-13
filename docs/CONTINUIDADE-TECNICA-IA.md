@@ -132,7 +132,7 @@ A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tam
 
 ## 13/12/2026 · IA 5 · Formas e repertórios da Gen 1–4
 
-Pedido literal do autor — “Continue”. O #212 entrou na main. A IA 5 montou cópias de teste com o #212 e o #213 sobre o #210, sem sobreposição dos 17 e 1.883 bytes alterados. As imagens locais são Normal 14ebebb1 e Hard 84e444f7. Em Aqui/ia5-camaras-e-treino/golpes/formas/ estão o montador, as somas e o ensaio das formas. As 208 formas passaram na criação, aprendizado e evolução por rotinas internas. As consultas cobriram 1.865 pares por edição e a troca de aparelhos de Rotom pelo catálogo gerou 12 saves. Falta concluir a comparação histórica, conferir equipes e verificar o pacote. Integração da IA 1 pendente. Sem distribuição ou edição das outras três ROMs.
+Pedido literal do autor — “Continue”. O #215 integrou o tutor do #212, as fachadas do #213 e a chegada a Pallet do #214. A IA 5 conferiu as ROMs Normal c12ace17 e Hard 80b6999d. Em Aqui/ia5-camaras-e-treino/golpes/formas/ estão as 305 exceções, as diferenças de 23 formas, os 249 golpes históricos e os resultados por edição. Passaram 208 formas, 192 equipes com 926 integrantes, seis trocas de Rotom e sete turnos por edição. Os ensaios usaram equipes, itens e condições de combate preparados. ZIP 7dd979d6 e hashes.json 92def62e. Os repertórios ficaram intactos. Próximo passo da IA 5 — validar o gerador do PWT, aprofundar a conferência oficial das exceções e testar mais golpes e métodos de aquisição. As outras três edições permanecem fora do escopo atual. Sem publicação pela IA 5.
 
 ## 12/12/2026 · IA 5 · Reaprendizado de golpes em Two Island
 
