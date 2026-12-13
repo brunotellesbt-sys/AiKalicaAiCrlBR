@@ -4,6 +4,8 @@
 
 O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). O [manifesto final](gen1-4-golpes-manuais/manifest.json) define Normal `e66d0fbe` e Hard `27dfacc0`. A comparação byte a byte com `roms/` passou na montagem local. A [migração lunar experimental](../../Aqui/integracao-ia1-pos-221/README.md) continua separada.
 
+O teste de campanha da IA 2 preserva o par do #228. [Baterias abertas após os dois títulos](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Comparação de Normal e Hard](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
+
 ### Histórico do #226 e do #227
 
 Consulte o [guia de downloads](../../roms/README.md) e o [histórico da IA 1](../../Aqui/IA1-INTEGRACAO-GEN1-4.md). Em 13/12, os dois arquivos publicados correspondiam ao #221. O [ajuste dos golpes dos rivais](gen1-4-rivais-golpes/README.md) já integra a montagem do #226. O teste compara o par da raiz de `roms/` com o do player e os [hashes de Jogar e Baixar](versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json). Após o merge, os dois downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram com os GBAs de `roms/`. Os verificadores avulsos de PWT e Sootopolis usam a base histórica compartilhada e mantêm os hashes originais.

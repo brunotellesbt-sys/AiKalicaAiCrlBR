@@ -2,7 +2,7 @@
 
 **Na sala de Lorelei, salvar e escolher Continue podia trocar a luta de estreia pela revanche, ou fazer o contrário.** O jogador mantinha os títulos na bateria. O jogo consultava o título de Hoenn ao decidir qual equipe de Kanto usar.
 
-A correção da IA 2 destina-se às duas ROMs do [#215](../gen1-4-fachadas-tutor/README.md). A IA 1 cuida da distribuição. O [manifesto](manifest.json) fixa o SHA-256 de cada entrada, BPS e saída.
+A correção da IA 2 destina-se às duas ROMs do [#215](../gen1-4-fachadas-tutor/README.md). A IA 1 integrou o reparo no #221. A [repetição nas ROMs de distribuição](../../../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) confirma as duas equipes no #226 e no #228. Os arquivos abaixo reproduzem a etapa histórica. O [manifesto](manifest.json) fixa o SHA-256 de cada entrada, BPS e saída.
 
 | Edição | Base do #215 | BPS | Candidata |
 | --- | --- | --- | --- |

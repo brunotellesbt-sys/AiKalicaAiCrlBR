@@ -1,6 +1,6 @@
 ## 13/12/2026 · IA 5 · Golpes manuais e alerta #225
 
-Pedido literal do autor — “Tem um novo alerta  continue”. Apliquei o alerta #225 nas duas ROMs Gen 1–4, nas somas, no player e nos documentos. Durante o trabalho a IA 1 integrou Harden no #228. Refiz os BPS sobre essa main (6b8a9bc9) e repeti as comparações. Normal e66d0fbe e Hard 27dfacc0 coincidem com Jogar e Baixar no player local. A publicação pelo Pages depende do merge e de nova conferência pela IA 1.
+Pedido literal do autor — “Tem um novo alerta  continue”. Apliquei o alerta #225 nas duas ROMs Gen 1–4, nas somas, no player e nos documentos. Durante o trabalho a IA 1 integrou Harden no #228. Refiz os BPS sobre o #228 (6b8a9bc9) e repeti as comparações. Depois integrei o #229 (5d9b37fd), que preservou as duas ROMs. Os 16 testes da IA 2 e a conferência histórica dos 60 duelos passaram. Normal e66d0fbe e Hard 27dfacc0 coincidem com Jogar e Baixar no player local. A publicação pelo Pages depende do merge e de nova conferência pela IA 1.
 
 A IA 5 ajustou os golpes pelo nível e as equipes de Dianne e Owen. Outro sorteio revelou Wailmer de Lucas só com Splash. No PR #230, 96 sorteios extras por ROM confirmam Whirlpool nos níveis 1 a 5, Astonish nos níveis 6 a 11 e Water Gun no 12. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ ficam as provas de 5.220 equipes por edição, 381 das 766 ocorrências resolvidas, 61 adversários do PWT preservados e Frustration medido em três valores de amizade. Os testes usam geração e turnos preparados no mGBA. Restam conferir 385 ocorrências em 73 registros com fontes históricas, pré-evoluções ou Sketch, encontros por percurso normal, selvagens, presentes e demais efeitos. Não alterar mapas ou as outras edições.
 
@@ -107,6 +107,18 @@ Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa d
 ## 11/12/2026 · IA 3 entrega a migração de Lavender
 
 Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
+
+## 13/12/2026 · IA 2 · Campanha e duelos nos pares do #226 e do #228
+
+Pedido literal — “Tem um novo alerta, continue”. O alerta #225 vale para cada PR. Conferir a última main, os dois jogos em roms/ e os documentos afetados. Se o jogo mudar, entregar no mesmo PR ambos os GBAs na raiz de roms/, o SHA256SUMS, a montagem e as provas. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 do #226 coincidiram com o Pages. Após o #227 e a integração de Harden no #228, repeti o teste na main 6b8a9bc9. Os novos downloads também coincidiram byte a byte com a pasta, Normal 37d8fa0f e Hard 1c5db7d2.
+
+A IA 1 integrou o #219 no #221. Nas duas versões testadas, os quatro saves antigos abriram a estreia ou a revanche correta de Lorelei. Depois de Porygon o distribuidor de Oldale ficou ausente e Lilycove só ofereceu Slateport e sair. Em cópias separadas preparei a distribuição do Eon Ticket e, após a primeira viagem, o Old Sea Map e sua autorização. Os quatro retornos finais preservaram Latios em A ou Latias em B e Mew no PC. Cada versão tem 32 SAVs e 172 telas.
+
+No #228, o controle venceu 8/24 na Normal e 4/24 na Hard. Dos 12 duelos adicionais com Surf, um mudou de resultado. O teste usou equipes geradas em memória. A suíte local passou com 1.246 testes e 50 pulados. Os 16 testes de controle das provas também passaram. Corrigi conferir_lorelei.py --integrada para ler os registros do #221 e impedir que a opção de empacotar substitua as provas do #219.
+
+[Viagens no #228](../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Histórico do #226](../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-226/README.md) · [Duelos, limites e reprodução](../Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md) · [Planilha 28ea00f9](../Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/duelos.tsv)
+
+Próximos testes — repetir as rotas 106 e 112 e o convés com outro inicial, trocas e cura. Para validar a obtenção dos dois itens de viagem, usar os saves de balcao quando os roteiros do cartógrafo e da marinheira estiverem aprovados e implementados.
 
 ## 13/12/2026 · IA 2 · Região ao reiniciar e segunda Liga
 
