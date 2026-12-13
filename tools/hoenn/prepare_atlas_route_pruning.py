@@ -38,7 +38,7 @@ K_ISLAND = 'JourneyAtlasScene023'
 K_ISLAND_DRY_RESCUE = ('JourneyAtlasScene024', 12, 12)
 
 
-def edit_atlas(header, removed):
+def edit_atlas(header, removed, *, added=frozenset()):
     before = decode_atlas(header)
     if not removed <= before.blue_pixels:
         raise ValueError('Removed atlas pixels must all be original route ink')
@@ -46,7 +46,10 @@ def edit_atlas(header, removed):
     map_entries = list(array_values(header, 'sWorldTilemap'))
     detail = bytearray(array_values(header, 'sWorldDetailPixels'))
     patched_tiles = {}
-    for x, y in sorted(removed):
+    for x, y in sorted(removed | added):
+        if (x, y) in added and not (0 <= x < before.width and 0 <= y < before.height
+                                    and before.indices[y * before.width + x] == 1):
+            raise ValueError(('New route outside unmarked sea', x, y))
         index = (y // 8 + 3) * 32 + x // 8 + 1
         entry = map_entries[index]
         if entry >> 12:
@@ -57,13 +60,26 @@ def edit_atlas(header, removed):
         ly = 7 - y % 8 if entry & 0x800 else y % 8
         shift = 4 * (lx % 2)
         offset = ly * 4 + lx // 2
-        tile[offset] = tile[offset] & ~(15 << shift) | (1 << shift)
+        color = 2 if (x, y) in added else 1
+        tile[offset] = tile[offset] & ~(15 << shift) | (color << shift)
         for yy in (2 * y, 2 * y + 1):
             offset = yy * before.width + x
             value = detail[offset]
+            if (x, y) in added:
+                if value != 0x11:
+                    raise ValueError(('New route covers detail art', x, y))
+                detail[offset] = 0x22
+                continue
             low, high = value & 15, value >> 4
             detail[offset] = (1 if low == 2 else low) | ((1 if high == 2 else high) << 4)
 
+    # Reuse a unique tile for an extension. Keep historical cut-only builds
+    # byte-identical and never change pixels in a second (possibly flipped) copy.
+    if added:
+        for index in list(patched_tiles):
+            slot = map_entries[index] & 1023
+            if sum((entry & 1023) == slot for entry in map_entries) == 1:
+                tiles[slot * 32:(slot + 1) * 32] = patched_tiles.pop(index)
     tile_indices = {bytes(tiles[i:i + 32]): i // 32 for i in range(0, len(tiles), 32)}
     for index, tile in sorted(patched_tiles.items()):
         tile = bytes(tile)
@@ -82,6 +98,8 @@ def edit_atlas(header, removed):
     expected = list(before.indices)
     for x, y in removed:
         expected[y * before.width + x] = 1
+    for x, y in added:
+        expected[y * before.width + x] = 2
     if tuple(expected) != after.indices or after.palette != before.palette:
         raise ValueError('Atlas edit affected unselected art')
     return header, after.array_sha256
