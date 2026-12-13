@@ -2,13 +2,19 @@
 
 import json
 import unittest
+from copy import deepcopy
 from zipfile import ZipFile
 
+import conferir_aurora
+import conferir_criacao
+import conferir_duas_ligas
 import conferir_galactic
 import conferir_hall
 import conferir_resgate
 import conferir_retorno
+import conferir_segundo_hall
 import conferir_seletiva
+import secoes
 from conferir_crise import ROOT, digest
 
 
@@ -25,6 +31,72 @@ class ProofTest(unittest.TestCase):
 
             with self.assertRaises(ValueError):
                 module.verify(read, "Hard", "A")
+
+    def test_continue_em_kanto_sem_regiao(self):
+        def edit(d):
+            next(
+                e
+                for e in d["etapas"]
+                if e.get("tela", {}).get("arquivo") == "segunda-entrada-liga-continue.png"
+            )["kanto"] = 0
+
+        self.reject("segunda-liga", conferir_duas_ligas, edit)
+
+    def test_revanche_antes_de_vencer_kanto(self):
+        def edit(d):
+            next(e for e in d["etapas"] if e.get("duelo") == "segunda-elite-1")["treinador"] = 1470
+
+        self.reject("segunda-liga", conferir_duas_ligas, edit)
+
+    def test_secoes_especiais_de_kanto(self):
+        def edit(d):
+            next(e for e in d["etapas"] if e.get("tela", {}).get("arquivo") == "secao-210-continue.png")[
+                "kanto"
+            ] = 0
+
+        self.reject("secoes", secoes, edit)
+
+    def test_tv_repetida_apos_segundo_titulo(self):
+        with ZipFile(ROOT / "segundo-hall/Hard.zip") as z:
+            data = json.loads(z.read("A/resultado.json"))
+            steps = data["etapas"]
+            index = next(
+                i for i, e in enumerate(steps) if e.get("tela", {}).get("arquivo") == "revisita.png"
+            )
+            fake = deepcopy(steps[index])
+            fake["tela"]["arquivo"] = "cor.png"
+            steps.insert(index + 1, fake)
+
+            def read(name):
+                if name == "A/resultado.json":
+                    return json.dumps(data).encode()
+                return z.read("A/revisita.png" if name == "A/cor.png" else name)
+
+            with self.assertRaisesRegex(ValueError, "cor"):
+                conferir_segundo_hall.verify(read, "Hard", "A")
+
+    def test_triangulo_incorreto(self):
+        def edit(d):
+            for e in d["etapas"]:
+                if e.get("tela", {}).get("arquivo") == "triangulo-3.png":
+                    e["tela"]["xy"] = [19, 12]
+
+        self.reject("aurora", conferir_aurora, edit)
+
+    def test_especie_da_captura(self):
+        def edit(d):
+            next(e for e in d["etapas"] if e.get("especie") == 493)["especie"] = 483
+
+        self.reject("criacao", conferir_criacao, edit)
+
+    def test_pc_sem_arceus(self):
+        with ZipFile(ROOT / "criacao/Hard.zip") as z:
+            data = bytearray(conferir_criacao.slots(z.read("A/criacao.sav"))[1][1])
+            # Um registro vazio ainda tem checksum válido.
+            pos = 6 * 4096 + 4 + 80 * 4
+            data[pos : pos + 80] = bytes(80)
+            with self.assertRaisesRegex(ValueError, "PC"):
+                conferir_criacao.storage(data, 4, False)
 
     def test_escolta_fora_da_agua(self):
         def edit(d):

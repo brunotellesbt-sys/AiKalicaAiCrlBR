@@ -61,6 +61,12 @@ Em Sea465 a tabela da AREA ainda apontava para (176,99) e a tela limitava a sele
 11/12/2026 · IA 3 · Saves anteriores ao recorte de Lavender
 As 1.836 casas cortadas não cobriam duas enseadas de Scene016. A busca por saída incluiu os tiles secos e identificou mais 25 e 330 posições isoladas. A migração v11 recompilada inclui ambas e as três posições dos novos nadadores. As provas de campo distinguem a campanha pública #161, a candidata privada v11 e a conferência das coordenadas sobre o #169. A integração da campanha e a publicação seguem com a IA 1. Arquivos em Aqui/provas-gen1-4/ia3/lavender-v10/.
 
+13/12/2026 · IA 2 · Continue em Kanto
+
+Pedido literal do autor — “Continue”. No #215 entrar pela porta de Lorelei com apenas o título de Hoenn exibia a luta 1164. Salvar na sala e reiniciar exibia 1470. A troca inversa ocorria com apenas o título de Kanto. O Continue carregava o cabeçalho sem restaurar isFrlg. A correção em mods/hoenn/gen1-4-regiao-continue recalcula a região com a mesma regra das portas. Na Normal b0da81dc e na Hard e0f73ed5, os mesmos quatro saves retomaram a luta correta. Provas em Aqui/provas-ia2-gen1-4/crise-sootopolis/DUAS-LIGAS.md.
+
+Concluídos os dois títulos, a TV e Porygon antes e depois das quatro capturas. Em cópias separadas testei o AuroraTicket, o triângulo e a volta de Birth Island com Deoxys no PC. Usei uma Master Ball extra em cada ilha. As 104 gravações novas e as 234 antigas foram reabertas no mGBA. Os personagens são Red, com deslocamentos assistidos e quatro Master Balls adicionais na cópia de capturas. A suíte com fonte C8 opcional ainda recusa nove marcadores, reproduzidos na base 23535967. A IA 1 deve incorporar e publicar o reparo. Retomar da pasta segundo-hall para conferir Southern Island e Faraway Island no pós-jogo. A diferença de níveis na equipe deixa o balanceamento pendente.
+
 12/12/2026 · IA 2 · Primeiro título nas quatro partidas
 
 Pedido literal do autor — “Continue”. Concluído em 23fce4b6 o percurso de 23 insígnias à primeira Liga de cada partida, com resgate, Titãs, seletiva e Galactic. Na primeira tentativa arquivada de Hoenn, o controle insistia em Surf contra Cacnea, Swampert chegava sem PS a Phoebe e a equipe perdia. O Continue após a derrota preservou a autorização e reiniciou a Elite. O seletor opcional de campanha-portos/jornada.py permitiu priorizar Ice Beam na revanche. O ajuste afeta o teste. Houve outras tentativas de diagnóstico fora dos totais.

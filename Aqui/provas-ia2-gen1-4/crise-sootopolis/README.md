@@ -1,5 +1,7 @@
 # IA 2 · Da crise em Sootopolis ao Hall da Fama
 
+**Continuação de 13/12** · [Dois títulos, a escolha da TV e o pós-jogo de Porygon](DUAS-LIGAS.md)
+
 **As quatro partidas de Red chegaram ao Hall da Fama e reabriram na v12.** Em cada edição, A conquistou o título de Hoenn e B o de Kanto. São duas ordens diferentes de ginásios e portos, ambas derivadas da mesma gravação de cinco insígnias da [campanha anterior](../campanha-v11/README.md).
 
 Para continuar no pós-jogo, extraia `A/pos-jogo.sav` ou `B/pos-jogo.sav` do arquivo da sua edição. Cada gravação começa no quarto do jogador com 24 insígnias, o título daquela região, a seletiva vencida e a missão da Galactic concluída.
