@@ -108,7 +108,7 @@ class LunarBeach(unittest.TestCase):
             visited = set()
             while stack:
                 x, y = stack.pop()
-                if (x, y) in cells - visited:
+                if (x, y) in cells and (x, y) not in visited:
                     visited.add((x, y))
                     stack.extend([(x-1, y), (x+1, y), (x, y-1), (x, y+1)])
             self.assertEqual(visited, cells)
@@ -216,3 +216,37 @@ class LunarBeach(unittest.TestCase):
                     png = self.zip.read(prefix+name)
                     self.assertEqual(digest(png), case['frames'][name]['sha256'])
                     self.assertEqual(Image.open(BytesIO(png)).convert('RGB').getpixel(center), (255, 214, 33))
+
+    def test_native_wild_family_in_area_square_and_return_to_surf(self):
+        directory = HERE/'lua/encontros'
+        hashes = {'Normal': '32d641a597f9b58951054080301ec6febe4974e37bb6f0f25387596a3ef0fd85',
+                  'Hard': '2b7c53c58495ca4b90ed695dd827ee5e6a029e8427fef9c98493dca39331041c'}
+        for ed, run in self.runs.items():
+            raw = (directory/f'{ed}.json').read_bytes()
+            self.assertEqual(digest(raw), hashes[ed])
+            events = json.loads(raw)
+            self.assertEqual((events['edition'], events['rom'], events['elf']), (ed, run['rom'], run['elf']))
+            self.assertEqual(events['owner'], [76, 18])
+            self.assertEqual([c['opponent'] for c in events['cases']], [456, 457])
+            for event in events['cases']:
+                species = event['opponent']
+                early = species == 456
+                self.assertIs(event['placed'], early)
+                self.assertEqual(event['badges'], [1, 1] if early else [8, 8])
+                self.assertEqual((event['map'], event['flags'], event['outcome']), ([96, 6], 4, 4))
+                seed = (HERE.parents[1]/'provas-ia2-gen1-4'/f'Route106-Luffy1-{ed}-atalho.sav').read_bytes() \
+                    if early else self.zip.read(ed+'/curva.sav')
+                self.assertEqual(digest(seed), event['seed'])
+                steps = event['steps']
+                self.assertGreater(len(steps), event['initial_repel'])
+                self.assertEqual(steps[0], [34, 42])
+                self.assertEqual({((761+x)//8, (241+y)//8) for x, y in steps + [event['end']]}, {(99, 35)})
+                for (x, y), (xx, yy) in zip(steps, steps[1:]):
+                    self.assertEqual((x, xx, abs(yy-y)), (34, 34, 1))
+                dy = {'up': -1, 'down': 1}[event['last_input']]
+                self.assertIn(event['end'], [steps[-1], [34, steps[-1][1]+dy]])
+                for suffix in ('', '-surf'):
+                    name = f'{ed}-{species}{suffix}.png'
+                    png = (directory/name).read_bytes()
+                    self.assertEqual(digest(png), event['frames'][name])
+                    self.assertEqual(Image.open(BytesIO(png)).size, (240, 160))
