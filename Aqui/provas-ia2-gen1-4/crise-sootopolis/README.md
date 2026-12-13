@@ -1,6 +1,6 @@
 # IA 2 · Da crise em Sootopolis ao Hall da Fama
 
-**Continuação de 13/12** · [Dois títulos, a escolha da TV e o pós-jogo de Porygon](DUAS-LIGAS.md)
+**Continuação de 13/12** · [Dois títulos, a escolha da TV e o pós-jogo de Porygon](DUAS-LIGAS.md) · [Porto de Lilycove e ilhas](ilhas-228/README.md)
 
 **As quatro partidas de Red chegaram ao Hall da Fama e reabriram na v12.** Em cada edição, A conquistou o título de Hoenn e B o de Kanto. São duas ordens diferentes de ginásios e portos, ambas derivadas da mesma gravação de cinco insígnias da [campanha anterior](../campanha-v11/README.md).
 

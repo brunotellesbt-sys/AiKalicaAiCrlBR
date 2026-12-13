@@ -1,9 +1,11 @@
 """Compara os dois lados da troca de adversário após reiniciar em Kanto."""
 
+import sys
 from functools import partial
+from runpy import run_path
 
 from conferir_duas_ligas import ROOT, battle, chain, check, package, slots, story
-from lorelei import scenario, validate
+from lorelei import MOD, scenario, validate
 
 
 def verify(read, edition, order, *, setting):
@@ -43,5 +45,12 @@ def verify(read, edition, order, *, setting):
 
 
 if __name__ == "__main__":
+    if "--integrada" in sys.argv:
+        # O #221 guarda as batalhas nos JSONs da integração. Nunca regravar
+        # os ZIPs da candidata do #219 com o manifesto de outro par.
+        if sys.argv[1:] != ["--integrada"]:
+            raise SystemExit("Para gerar as provas integradas, use gen1-4-escadas-ligas/collect.py")
+        run_path(str(MOD / "gen1-4-escadas-ligas/check.py"), run_name="__main__")
+        raise SystemExit(0)
     setting = scenario()
     package(partial(verify, setting=setting), ROOT / ("lorelei-" + setting[0]), ["fala", "lorelei-luta"])

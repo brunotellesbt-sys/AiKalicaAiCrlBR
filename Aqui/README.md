@@ -10,6 +10,8 @@
 
 [IA 6 · Derrotas e troca de porto no #228](ia6-kanto/portos-228/README.md) · [Quatro protagonistas no #226](ia6-kanto/portos-226/README.md) · [Conferência do Pages](IA1-INTEGRACAO-GEN1-4.md)
 
+[IA 2 · Lorelei, Southern Island e Faraway Island](provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Comparação dos oito encontros](provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
+
 [Modelo de PR](../.github/pull_request_template.md) · [Integração e verificação das ROMs](IA1-INTEGRACAO-GEN1-4.md)
 
 > [!IMPORTANT]

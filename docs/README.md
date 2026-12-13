@@ -49,6 +49,8 @@ As quatro bases da camada 172 ficam em [mods/hoenn/versions](../mods/hoenn/versi
 - [Sala completa da prisão Galactic](images/team-galactic-final-room.png)
 - [Detalhe das três celas](images/team-galactic-final-chamber.png)
 
+Depois das duas Ligas, consulte [o que o S.S. Ticket libera em Lilycove](../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md). A prova separa os saves de campanha das cópias com eventos preparados.
+
 ## Começar e salvar
 
 Escolha a edição antes de iniciar o emulador. Escolha Hoenn, Kanto ou Sevii na abertura, depois Red, Leaf, Brendan ou May, e finalmente a cidade e confirme. A aparência e o sexo do protagonista são independentes da região inicial. Na escolha da cidade, B retorna à região e “No” retorna à lista de cidades. Kanto/Sevii usam Oak e Hoenn usa Birch.

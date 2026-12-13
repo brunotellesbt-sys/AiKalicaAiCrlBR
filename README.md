@@ -6,6 +6,8 @@ Nas duas edições Gen 1–4, [Metapod já começa com Harden](mods/hoenn/gen1-4
 
 [Downloads do #228 conferidos com a pasta de ROMs](Aqui/ia6-kanto/portos-228/publicacao-228.json) · [Harden e 48 saves](Aqui/integracao-ia1-pos-221/README.md) · [Como retomar os duelos dos portos depois de perder](Aqui/ia6-kanto/portos-228/README.md)
 
+[Pós-jogo nas duas edições](Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Duelos de Eren e Luffy com níveis próximos](Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
+
 ## Base de reconstrução e histórico
 
 As cinco edições da camada 172 incluem o reparo dos encontros terrestres nas

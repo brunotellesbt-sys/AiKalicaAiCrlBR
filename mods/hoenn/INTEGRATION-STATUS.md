@@ -4,6 +4,8 @@
 
 O último passo do player aplica [Harden para Metapod](gen1-4-golpes-iniciais/README.md) após os rivais. O manifesto de `gen1-4-golpes-iniciais/rivais/` define a Normal `37d8fa0f` e a Hard `1c5db7d2`. A [migração lunar experimental](../../Aqui/integracao-ia1-pos-221/README.md) continua separada.
 
+O teste de campanha da IA 2 preserva o par do #228. [Baterias abertas após os dois títulos](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Comparação de Normal e Hard](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
+
 No #228, a IA 6 comparou o [par público](../../Aqui/ia6-kanto/portos-228/publicacao-228.json) com a pasta de ROMs e testou [derrotas e revanches](../../Aqui/ia6-kanto/portos-228/README.md). A montagem permaneceu igual.
 
 ### Histórico do #226 e do #227
