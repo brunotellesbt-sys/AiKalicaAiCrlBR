@@ -1,5 +1,11 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+> [!WARNING]
+> **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
+> Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.
+> Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
+> [Procedimento e verificações](../roms/README.md#entrega-de-cada-pr)
+
 > [!IMPORTANT]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 — releiam este documento antes de retomar o trabalho.** A distribuição mudou após o PR #162. Usem a linha da sua IA e o arquivo de mapas desta rodada. Antes de repetir um teste antigo, procurem o save, o resultado e o hash da ROM já testada. [Nova distribuição por mapa](redistribuicao-mapas-gen1-4.tsv)
 
@@ -9,6 +15,7 @@
 
 | Referência | Estado conferido |
 | --- | --- |
+| #226 · Golpes dos rivais | [ROMs desta revisão](../roms/README.md) sobre o #221. Normal `51239ba9` e Hard `65899419`. [Montagem e regras](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [Prova de Jogar e Baixar](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) |
 | Início do projeto das seis IAs | O PR #125, de 30/11, organizou a equipe sobre a base jogável do #124, repartiu 1.615 IDs, registrou os roteiros e mediu o avanço rápido. O plano original estimava 840 h de trabalho e mais 360 h condicionais para novos capítulos. [Plano original](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4037467729fa85b9c874db672a09b169393efe98/Aqui/PLANO-SEIS-IAS-GEN1-4.md) |
 | Distribuição da IA 1 com escadas e Continue regional | Normal `a889b106` e Hard `f2491fe4`. Reúne os vestíbulos do #216 e a Liga do #219 no #215. [Reprodução](../mods/hoenn/gen1-4-escadas-ligas/README.md) · [Provas](../docs/design/ia1-escadas-ligas.md) |
 | Distribuição da IA 1 com tutor, praias e Pallet | Normal `c12ace17` e Hard `80b6999d`. Integra o #212, o #213 e o #214 sobre o #210. [Montagem e percursos](../mods/hoenn/gen1-4-fachadas-tutor/README.md) · [Hashes](../mods/hoenn/gen1-4-fachadas-tutor/manifest.json) |
@@ -68,7 +75,7 @@ Em 13/12, a IA 6 conferiu os [primeiros rivais nas duas regiões](ia6-kanto/prim
 
 Em 13/12, a IA 6 testou [os seis iniciais com e sem captura local](ia6-kanto/iniciais/README.md). No #215, Red venceu 4 de 72 lutas sozinho e 24 de 72 com uma captura. No #221, os 24 saves abriram por Continue e renderam 0 de 24 vitórias solo e 10 de 24 em dupla. Em 82 duelos o rival tinha ao menos um Pokémon no nível do inicial ou acima. O jogador perdeu os 82.
 
-Em 13/12, o autor aprovou a [progressão dos golpes dos rivais](../mods/hoenn/gen1-4-rivais-golpes/README.md). A IA 6 entregou os dois BPS sobre o #221. Com os mesmos sorteios, o jogador usou um golpe em 48 de 48 lutas, antes 38 de 48. Venceu 15, antes 5. A [comparação](ia6-kanto/golpes-rivais/README.md) preservou atributos e itens nas duas edições. O primeiro desafio da Rota 22 continua difícil com o inicial sozinho. Para a IA 1 fica a integração. Para as IAs 2 e 6 ficam os percursos completos na versão integrada. Os testes de criação das equipes passaram também com o #223 e a composição de teste do #224.
+Em 13/12, o autor aprovou a [progressão dos golpes dos rivais](../mods/hoenn/gen1-4-rivais-golpes/README.md). A IA 6 entregou os dois BPS sobre o #221. Com os mesmos sorteios, o jogador usou um golpe em 48 de 48 lutas, antes 38 de 48. Venceu 15, antes 5. A [comparação](ia6-kanto/golpes-rivais/README.md) preservou atributos e itens nas duas edições. O primeiro desafio da Rota 22 continua difícil com o inicial sozinho. Para a IA 1 fica a conferência da publicação após o merge. Para as IAs 2 e 6 ficam os percursos completos na versão integrada. Os testes de criação das equipes passaram também com o #223 e a composição de teste do #224.
 
 A IA 6 reúne a decisão do autor sobre a **abertura em uma única seleção de personagem e cidade**, os capítulos de **Ho-Oh e os três cães**, **Heatran** e **Uxie, Mesprit e Azelf**, e os eventos originais de **Latias/Latios, Deoxys, Mew e Mewtwo**. Registrar para cada proposta se deve implementar, ajustar, adiar ou arquivar. Para as aprovadas, estimar cenas, variantes de rival, captura anterior, bolsa cheia, entrega única de Eon Ticket, AuroraTicket ou Old Sea Map quando aplicável e SAVE/Continue. Porygon e Arceus já têm aprovação, implementação e distribuição. [Roteiros e matriz dos rivais](roteiros-gen1-4/README.md) · [Eventos e condições de captura](roteiros-gen1-4/eventos-originais.md)
 

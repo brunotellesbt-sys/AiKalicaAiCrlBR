@@ -39,7 +39,7 @@ terminal com capitão da rede mundial e submarino ampliado. Validado nas quatro 
 
 Escolha uma edição e mantenha um backup do save original. Saves anteriores à ampliação da Bag usam outro formato e exigem Nova Partida. A revisão171 anterior validou uma bateria 168 no cais de Treasure Beach: a posição acompanha a ampliação uma única vez, inclusive após salvar e continuar novamente. Essa prova não certifica todas as builds antigas. Todas as edições possuem Kanto, Hoenn, Sevii e o capítulo Galactic.
 
-No repositório, as quatro ROMs de base também ficam em [`roms/`](../../../roms/README.md), com os mesmos hashes do [manifesto](versions.json).
+As quatro bases permanecem nesta pasta com os hashes do [manifesto](versions.json). As versões jogáveis da Gen 1–4 ficam na raiz de [roms/](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/main/roms).
 
 | Edição | Pokémon | IVs dos oponentes importantes |
 |---|---|---|

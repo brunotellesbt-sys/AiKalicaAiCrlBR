@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## #226 · ROMs e documentação em cada PR da Gen 1–4
+
+O [alerta às seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) vale para todos os PRs. Os arquivos da [raiz de roms/](../roms/README.md) agora recebem a montagem jogável. As entradas históricas ficam em `mods/hoenn/versions/`. A prova local do [navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) registra os mesmos hashes ao jogar e baixar a Normal `51239ba9` e a Hard `65899419`. Depois da publicação, compare as duas respostas do Pages com `roms/SHA256SUMS`. As experiências separadas do #223 e do #224 ficam fora deste par.
+
 ## IA 1 · Escadas das cavernas e Continue na Liga de Kanto
 
 A campanha do #215 recebe os 14 vestíbulos do #216 e a correção regional do #219. A Normal começa por `a889b106` e a Hard por `f2491fe4`. A ligação ao norte de Lavender continua em teste separado. [Como atualizar](../mods/hoenn/gen1-4-escadas-ligas/README.md) · [Hashes](../mods/hoenn/gen1-4-escadas-ligas/manifest.json) · [Provas por edição](../docs/design/ia1-escadas-ligas.md)

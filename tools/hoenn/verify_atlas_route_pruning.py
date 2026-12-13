@@ -45,7 +45,12 @@ def verify(directory=DIRECTORY, base_root=ROOT, *, output=None):
         name = row['edition']
         expected_base = 'roms/rom-de-teste/' + name if name.endswith('-TESTE.gba') else 'roms/' + name
         assert row['base'] == expected_base
-        base = (base_root / expected_base).read_bytes()
+        # The original evidence records the 172 path. Its immutable copies live
+        # with the release manifest now that roms/ carries the playable pair.
+        source = base_root / expected_base
+        if name.startswith('Pokemon-Journey-Gen1-4-'):
+            source = base_root / 'mods/hoenn/versions' / name
+        base = source.read_bytes()
         assert sha(base) == row['base_sha256'], ('Select the matching published Atlas 172 base', name)
         patch_name = name.removesuffix('.gba') + '-atlas172-HJK.bps'
         assert row['patch'] == patch_name

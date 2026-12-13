@@ -1,8 +1,8 @@
 # Pokémon Journey — documentação do jogo
 
-[Baixar Gen 1–4 Normal](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba) · [Baixar Gen 1–4 Hard](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba) · [SHA-256 da publicação](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)
+[Gen 1–4 Normal](../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](../roms/SHA256SUMS) · [Guia de downloads](../roms/README.md)
 
-O [guia da pasta de ROMs](../roms/README.md) explica como verificar a versão. A [progressão dos golpes dos rivais](../mods/hoenn/gen1-4-rivais-golpes/README.md) tem patches de teste para a Gen 1–4 e aguarda integração.
+O [guia da pasta de ROMs](../roms/README.md) explica como verificar a versão. A [progressão dos golpes dos rivais](../mods/hoenn/gen1-4-rivais-golpes/README.md) já está nas duas ROMs da revisão. O [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) identifica a versão publicada.
 
 [Continuidade técnica para desenvolvimento em outros ambientes](CONTINUIDADE-TECNICA-IA.md):
 pedidos completos, regras, estado verificável, provas e trabalho pendente.
@@ -13,7 +13,7 @@ Kanto, Hoenn e Sevii formam um mundo conectado por rotas marítimas. O jogo e se
 
 As quatro edições são Gen 1–4 Normal, Gen 1–4 Hard, Gen 1–9 Normal e Gen 1–9 Hard. As edições até a geração 4 permitem Megas e formas regionais das espécies com número nacional até 493, mas não suas evoluções de gerações posteriores.
 
-As quatro bases da camada 172 ficam em [`roms/`](../roms/README.md). O pacote histórico com guias está em [ZIP](../mods/hoenn/versions/Pokemon-Journey-Four-Editions.zip).
+As quatro bases da camada 172 ficam em [mods/hoenn/versions](../mods/hoenn/versions/). O pacote histórico com guias está em [ZIP](../mods/hoenn/versions/Pokemon-Journey-Four-Editions.zip).
 
 - [Casas e feira de Mega Stones de Ever Grande](ever-grande-market.md)
 - [Rio de Fallarbor: margens, praia e percurso](fallarbor-river.md)

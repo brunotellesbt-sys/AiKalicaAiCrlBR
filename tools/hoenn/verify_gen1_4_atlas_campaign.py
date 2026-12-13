@@ -291,7 +291,7 @@ def stage(games, profiles):
         atlas = (games / name).read_bytes()
         if hashlib.sha256(atlas).hexdigest() != row['atlas_sha256'] or profiles[name]['rom_sha256'] != row['atlas_sha256']:
             raise ValueError(f'Unexpected staged Atlas for {edition}')
-        parent = installer['install']((ROOT / 'roms' / name).read_bytes(), integrated=True)
+        parent = installer['install']((PACKS / 'versions' / name).read_bytes(), integrated=True)
         if hashlib.sha256(parent).hexdigest() != row['joint_sha256']:
             raise ValueError(f'Unexpected campaign for {edition}')
         result = installer['checked_patch'](parent, DIRECTORY, edition, row)
@@ -317,7 +317,11 @@ def stage(games, profiles):
         joint = run_path(str(PACKS / 'gen1-4-fachadas-tutor/check.py'))
         beaches = joint['install'](sevii, edition, installer['apply'])
         halls = run_path(str(PACKS / 'gen1-4-escadas-ligas/check.py'))
-        outputs[name] = halls['install'](beaches, edition, installer['apply'])
+        league = halls['install'](beaches, edition, installer['apply'])
+        rivals = run_path(str(PACKS / 'gen1-4-rivais-golpes/montar_rivais.py'))
+        outputs[name] = rivals['install'](league, edition)
+        if outputs[name] != (ROOT / 'roms' / name).read_bytes():
+            raise ValueError(f'Atualize roms/{name} com a mesma montagem do player')
     profiles = profiles.copy()
     for name, rom in outputs.items():
         (games / name).write_bytes(rom)

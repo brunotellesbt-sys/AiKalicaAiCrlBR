@@ -49,6 +49,20 @@ def attach(source, code):
     return bytes(buf)
 
 
+def install(source, edition):
+    """Check the compiler-independent BPS and the exact two permitted ranges."""
+    record = json.loads((HERE / 'manifest.json').read_bytes())[edition]
+    delta = (HERE / f'{edition}.bps').read_bytes()
+    if sha(source) != record['parent_sha256'] or sha(delta) != record['bps_sha256']:
+        raise ValueError(f'Base ou patch incorreto para {edition}')
+    result = apply(delta, source)
+    code = result[AREA:AREA + record['code_size']]
+    if (sha(result) != record['rom_sha256'] or sha(code) != record['code_sha256']
+            or result != attach(source, code)):
+        raise ValueError(f'Alteração inesperada na ROM {edition}')
+    return result
+
+
 def build(folder, out):
     out.mkdir(exist_ok=True, parents=True)
     if any(out.iterdir()):

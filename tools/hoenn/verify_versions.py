@@ -58,10 +58,8 @@ def verify(directory,require_seal=True):
         assert differences==row['patched_byte_offsets']
         assert all(at<=i<at+4 or 0xA0<=i<0xAC or i==0xBD for i in differences)
     if directory.resolve()==(ROOT/'mods/hoenn/versions').resolve():
-        assert {p.name for p in (ROOT/'roms').glob('*.gba')}==set(VARIANTS), 'roms/ must contain exactly four current editions'
-        for row in info['variants']:
-            assert digest((ROOT/'roms'/row['file']).read_bytes())==row['sha256'], ('Outdated roms/ download',row['file'])
-        assert (ROOT/'roms/SHA256SUMS').read_bytes()==(directory/'SHA256SUMS').read_bytes()
+        from gen1_4_downloads import verify_downloads
+        verify_downloads(ROOT, info['variants'])
     if info.get('validation_scope')=='atlas-surf-layout':
         from verify_atlas_functional_release import verify_update
         verify_update(directory,info)

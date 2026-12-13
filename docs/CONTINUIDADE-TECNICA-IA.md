@@ -1,3 +1,7 @@
+## #226 · ROMs e documentação em cada PR da Gen 1–4
+
+O [alerta às seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) vale para todos os PRs. Os arquivos da [raiz de roms/](../roms/README.md) agora recebem a montagem jogável. As entradas históricas ficam em `mods/hoenn/versions/`. A prova local do [navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) registra os mesmos hashes ao jogar e baixar a Normal `51239ba9` e a Hard `65899419`. Depois da publicação, compare as duas respostas do Pages com `roms/SHA256SUMS`. As experiências separadas do #223 e do #224 ficam fora deste par.
+
 ## IA 1 · Vestíbulos e Continue regional sobre o #215
 
 Pedido literal do autor — “continue”. As duas ordens de montagem do #216 e do #219 coincidem. O instalador ainda exige o resultado das escadas do #218 após desfazer só os 42 bytes da Liga. As versões `a889b106` e `f2491fe4` passaram nas 234 retomadas, nas quatro lutas de Lorelei e no percurso das 41 salas por edição. A Moon-Dream Cave continua em 92.36. Para Lavender ainda é preciso fechar a margem no Atlas, a transferência das portas, a migração das partidas e a conferência integral de AREA. [Montagem e ensaios](../mods/hoenn/gen1-4-escadas-ligas/README.md)
@@ -124,9 +128,9 @@ Pedido do autor — “Continue”. Na Normal e na Hard públicas e na costa do 
 
 ## 13/12/2026 · IA 6 · Progressão aprovada dos golpes dos rivais
 
-Pedido do autor — “mas é isso msm o certo. o que tu sugeriu. faça. continue”. A [candidata](../mods/hoenn/gen1-4-rivais-golpes/README.md) sobre o #221 produz Normal `51239ba9` e Hard `65899419`. A montagem redireciona só a chamada em 0x080873D8 e usa 724 bytes a partir de 0x084E7000. O primeiro duelo de cada percurso usa os golpes naturais. As etapas seguintes admitem até 1, 2 e 3 golpes competitivos e depois o conjunto inteiro. As [provas da IA 6](../Aqui/ia6-kanto/golpes-rivais/README.md) comparam 96 duelos e 628 gerações contra o #221. A composição privada com #223 e #224 reproduziu as equipes. O controle da Hard preservou atributos e itens. A integração ao player segue com a IA 1.
+Pedido do autor — “mas é isso msm o certo. o que tu sugeriu. faça. continue”. A [candidata](../mods/hoenn/gen1-4-rivais-golpes/README.md) sobre o #221 produz Normal `51239ba9` e Hard `65899419`. A montagem redireciona só a chamada em 0x080873D8 e usa 724 bytes a partir de 0x084E7000. O primeiro duelo de cada percurso usa os golpes naturais. As etapas seguintes admitem até 1, 2 e 3 golpes competitivos e depois o conjunto inteiro. As [provas da IA 6](../Aqui/ia6-kanto/golpes-rivais/README.md) comparam 96 duelos e 628 gerações contra o #221. A composição privada com #223 e #224 reproduziu as equipes. O controle da Hard preservou atributos e itens. A IA 1 acompanha a publicação após o merge.
 
-Pergunta do autor — “por que vocês não atualizam todas as documentações a cada pr? e outra coisa. Por que faz mais de 3 semanas que não há nenhuma atualização das roms? na pasta de roms?”. Corrigidos os guias de entrada e os links de distribuição. Em 13/12, os dois GBAs baixados do Pages coincidiram com o #221. A [pasta de bases](../roms/README.md) mantém os arquivos de 23/11 usados na montagem. Na próxima integração, confira o manifesto publicado e os dois downloads antes de atualizar o registro.
+Pergunta do autor — “por que vocês não atualizam todas as documentações a cada pr? e outra coisa. Por que faz mais de 3 semanas que não há nenhuma atualização das roms? na pasta de roms?”. Corrigidos os guias de entrada e os links de distribuição. Em 13/12, os dois GBAs baixados do Pages coincidiram com o #221. A [pasta de bases](../mods/hoenn/versions/) mantém os arquivos de 23/11 usados na montagem. Na próxima integração, confira o manifesto publicado e os dois downloads antes de atualizar o registro.
 
 ## 13/12/2026 · IA 6 · Dificuldade com os seis iniciais
 

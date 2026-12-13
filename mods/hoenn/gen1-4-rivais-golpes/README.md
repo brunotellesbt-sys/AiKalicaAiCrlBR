@@ -1,15 +1,15 @@
 # Gen 1–4 · Progressão dos golpes dos rivais
 
-**Candidata para integração pela IA 1.** As duas edições começam com golpes de nível. A primeira luta da Rota 22, por exemplo, pode ter um Pidgey de nível 6 com Tackle e Sand Attack. Na campanha do #221 esse Pidgey usava Sky Attack, Double-Edge, Brave Bird e Roost.
+**Incluído nas [duas ROMs da revisão](../../../roms/README.md).** As duas edições começam com golpes de nível. A primeira luta da Rota 22, por exemplo, pode ter um Pidgey de nível 6 com Tackle e Sand Attack. Na campanha do #221 esse Pidgey usava Sky Attack, Double-Edge, Brave Bird e Roost.
 
-Aplique uma vez o BPS da edição correta em uma cópia do [#221](../gen1-4-escadas-ligas/manifest.json). Guarde o save original e entre por Continue. O ajuste vale ao montar a equipe. Um estado instantâneo já em batalha conserva o repertório antigo.
+Para reconstruir, aplique uma vez o BPS da edição correta em uma cópia do [#221](../gen1-4-escadas-ligas/manifest.json). Guarde o save original e entre por Continue. O ajuste vale ao montar a equipe. Um estado instantâneo já em batalha conserva o repertório antigo.
 
 | Patch | SHA-256 de entrada, início | SHA-256 do resultado |
 | --- | --- | --- |
 | [Normal](Normal.bps) | `a889b106` | `51239ba9d2a9813686cf383d7f8a5b8c1b6883281c09fc375469d7c2c3d0bd96` |
 | [Hard](Hard.bps) | `f2491fe4` | `65899419baf21f06f01563afe3b7827114f9a3c18648e0cdd19067c249c127cd` |
 
-[Hashes completos](manifest.json) · [Campanha publicada](../../../roms/README.md) · [96 duelos, controles e testes de equipes](../../../Aqui/ia6-kanto/golpes-rivais/README.md)
+[Hashes completos](manifest.json) · [ROMs desta revisão](../../../roms/README.md) · [96 duelos, controles e testes de equipes](../../../Aqui/ia6-kanto/golpes-rivais/README.md)
 
 ## Regra por encontro
 
