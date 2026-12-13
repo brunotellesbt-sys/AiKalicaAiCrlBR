@@ -8,6 +8,8 @@ Ao gerar um Metapod diretamente, ele recebe Harden com 30 PP. [Como recuperar o 
 
 O [guia da pasta de ROMs](../roms/README.md) explica como verificar a versão. A [progressão dos golpes dos rivais](../mods/hoenn/gen1-4-rivais-golpes/README.md) já está nas duas ROMs da revisão. O [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) identifica a versão publicada.
 
+[Vitórias exigidas para a 7ª, 11ª, 15ª e 18ª insígnias](badge-story.md#ordem-dos-portos-e-a-18ª-insígnia) · [Derrotas, revanches e troca de porto no #228](../Aqui/ia6-kanto/portos-228/README.md)
+
 [Oito sequências dos portos na Gen 1–4](../Aqui/ia6-kanto/portos-226/README.md) · [Conferência da publicação do #226](../Aqui/IA1-INTEGRACAO-GEN1-4.md)
 
 [Continuidade técnica para desenvolvimento em outros ambientes](CONTINUIDADE-TECNICA-IA.md):

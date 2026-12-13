@@ -63,7 +63,9 @@ Viridian e os personagens próprios do PWT não entram nessa substituição.
 
 ### Ordem dos portos e a 18ª insígnia
 
-Com 17 insígnias, complete Vermilion, Slateport, One Island e Lavender Port na ordem que preferir. Cada local conta uma vez. O rival avança de equipe após cada vitória. [Quatro ordens testadas com Red, Leaf, Brendan e May no #226](../Aqui/ia6-kanto/portos-226/README.md).
+Antes de disputar a **7ª, 11ª, 15ª e 18ª insígnias**, você precisa ter vencido o rival em **1, 2, 3 e 4 portos**, respectivamente. Escolha a ordem entre Vermilion, Slateport, One Island e Lavender Port. Cada porto conta uma vez e a equipe do rival avança a cada vitória. [Quatro ordens testadas com Red, Leaf, Brendan e May no #226](../Aqui/ia6-kanto/portos-226/README.md).
+
+Se perder, as vitórias anteriores continuam valendo. Volte ao mesmo porto ou escolha outro que ainda não venceu. A pista do ginásio é uma sugestão. Em Slateport, se Scott aparecer, termine a conversa e fale com o rival. [Saves e capturas dos quatro marcos no #228](../Aqui/ia6-kanto/portos-228/README.md).
 
 ### Golpes dos rivais na Gen 1–4
 

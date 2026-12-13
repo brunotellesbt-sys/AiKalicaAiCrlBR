@@ -20,7 +20,7 @@ Em oito partidas preparadas com 17 insígnias e nenhum porto vencido, o ginásio
 
 Usei as [ROMs do #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/7ab06a54ddf338e3850d3e319b82444fd4ec9255/roms) com avanço rápido e texto FAST. Preparei a origem, o protagonista, as insígnias e o registro vazio de portos sobre a [partida de referência](../../provas-ia2-gen1-4/pwt-gen1-equipe-regular/PWT-time-competitivo.sav). Os deslocamentos até a porta, os portos e o Centro Pokémon foram por reposicionamento. As conversas, batalhas, curas, gravações e retomadas usaram os controles. A equipe competitiva foi a mesma no início de cada sequência. Os combates não receberam bônus de atributos.
 
-Este teste cobre a ordem dos duelos, a persistência e a entrada para a 18ª insígnia. Ele não mede o equilíbrio com equipes iniciantes, as viagens completas, as 24 permutações de portos ou as outras 22 entradas. A amostra não teve derrotas. Repetir a primeira etapa com uma equipe de campanha e testar uma nova tentativa depois de perder continuam úteis.
+Este teste cobre a ordem dos duelos, a persistência e a entrada para a 18ª insígnia. Ele não mede o equilíbrio com equipes iniciantes, as viagens completas, as 24 permutações de portos ou as outras 22 entradas. A amostra não teve derrotas. A [rodada seguinte no #228](../portos-228/README.md) testou a primeira etapa com uma equipe de campanha e a retomada após perder nos quatro marcos.
 
 ## Como conferir
 
@@ -29,5 +29,5 @@ Este teste cobre a ordem dos duelos, a persistência e a entrada para a 18ª ins
 Cada ZIP reúne os quatro saves iniciais, os 16 saves de vitória, 12 de cura, capturas das portas, lutas e retomadas, além de `mgba.json` com as sequências de botões, os dados das equipes e os hashes dos saves. O verificador lê os setores do save, compara o estado anterior com o gravado e confere os golpes naturais nas ROMs. Para repetir com as mesmas ROMs após uma atualização, use `--roms` apontando para a pasta do #226.
 
 ```sh
-python3 -B Aqui/ia6-kanto/portos-226/conferir_portos.py
+python3 -B Aqui/ia6-kanto/portos-226/conferir_portos.py --roms /caminho/para/roms-do-226
 ```
