@@ -1,3 +1,9 @@
+## 13/12/2026 · IA 5 · Golpes manuais e alerta #225
+
+Pedido literal do autor — “Tem um novo alerta  continue”. Apliquei o alerta #225 nas duas ROMs Gen 1–4, nas somas, no player e nos documentos. Durante o trabalho a IA 1 integrou Harden no #228. Refiz os BPS sobre essa main (6b8a9bc9) e repeti as comparações. Normal a47176bb e Hard ec35a331 coincidem com Jogar e Baixar no player local. A publicação pelo Pages depende do merge e de nova conferência pela IA 1.
+
+A IA 5 ajustou os golpes pelo nível e as equipes de Dianne e Owen. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ ficam as provas de 5.220 equipes por edição, 381 das 766 ocorrências resolvidas, 61 adversários do PWT preservados e Frustration medido em três valores de amizade. Os testes usam geração e turnos preparados no mGBA. Restam conferir 385 ocorrências em 73 registros com fontes históricas, pré-evoluções ou Sketch, encontros por percurso normal, selvagens, presentes e demais efeitos. Não alterar mapas ou as outras edições.
+
 ## IA 1 · 13/12/2026 · Metapod e rivais na Gen 1–4
 
 Pedidos do autor — “CONTINUE” e “EXISTE UM NOVO ALERTA, NÃO SEI SE VIU”. Aplicado o [alerta permanente #225](../roms/README.md#entrega-de-cada-pr). Conferi os downloads de #221 e #226 e integrei o #227 após os três checks. Sobre a main `bb858d94`, ajustei o #223 à base do #226. A [pasta de downloads](../roms/README.md), as somas e a montagem do player recebem Normal `37d8fa0f` e Hard `1c5db7d2`. Os arquivos da Gen 1–9, a TESTE e as bases 172 permanecem intactos.
@@ -199,12 +205,6 @@ As duas candidatas integram a costa, Lavender, Dewford, a Good Rod, os duelos e 
 ## 10/12/2026 · IA 1 · Costa do #160 na campanha pública
 
 A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](../Aqui/integracao-ia1-pos-166/README.md)
-
-## 13/12/2026 · IA 5 · Golpes manuais e alerta #225
-
-Pedido literal do autor — “Tem um novo alerta  continue”. Apliquei o alerta #225 nas duas ROMs Gen 1–4, nas somas, no player e nos documentos. Durante o trabalho a IA 1 integrou Harden no #228. Refiz os BPS sobre essa main (6b8a9bc9) e repeti as comparações. Normal a47176bb e Hard ec35a331 coincidem com Jogar e Baixar no player local. A publicação pelo Pages depende do merge e de nova conferência pela IA 1.
-
-A IA 5 ajustou os golpes pelo nível e as equipes de Dianne e Owen. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ ficam as provas de 5.220 equipes por edição, 381 das 766 ocorrências resolvidas, 61 adversários do PWT preservados e Frustration medido em três valores de amizade. Os testes usam geração e turnos preparados no mGBA. Restam conferir 385 ocorrências em 73 registros com fontes históricas, pré-evoluções ou Sketch, encontros por percurso normal, selvagens, presentes e demais efeitos. Não alterar mapas ou as outras edições.
 
 ## 13/12/2026 · IA 5 · Treinadores e PWT da Gen 1–4
 

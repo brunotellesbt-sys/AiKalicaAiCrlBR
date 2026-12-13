@@ -1,8 +1,12 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-## IA 1 · Harden sobre os golpes dos rivais
+## IA 5 · Golpes dos treinadores após o #228
 
-A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os leitores históricos do #227. A [montagem](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aplica o BPS novo apenas ao par `51239ba9` e `65899419`. A Normal `37d8fa0f` e a Hard `1c5db7d2` ficam na [raiz de roms/](../roms/README.md), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). O navegador e o montador local confirmaram o mesmo par. O relatório separa os [downloads anteriores](integracao-ia1-pos-221/provas/publicacao-226.json) das [provas desta revisão](integracao-ia1-pos-221/README.md).
+A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #228 antes do ajuste dos treinadores. A [pasta de downloads](../roms/README.md) contém Normal `a47176bb` e Hard `ec35a331`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A IA 1 ainda precisa conferir o Pages após a publicação.
+
+## Histórico do #228 · Harden sobre os golpes dos rivais
+
+A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os leitores históricos do #227. A [montagem](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aplica o BPS novo apenas ao par `51239ba9` e `65899419`. A Normal `37d8fa0f` e a Hard `1c5db7d2` eram os [downloads do #228](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593/roms/README.md), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). O navegador e o montador local confirmaram o mesmo par. O relatório separa os [downloads anteriores](integracao-ia1-pos-221/provas/publicacao-226.json) das [provas desta revisão](integracao-ia1-pos-221/README.md).
 
 Moon-Dream continua em 92.36. Em uma cópia temporária, a IA 1 reuniu o terreno do #220, as portas e a margem do #224 e a transição de saves para v13. Passaram 35 partidas por edição. Faltam conferir a implantação nativa, o GPS, as diagonais, o habitat e a AREA completa com as IAs 3, 4 e 5.
 

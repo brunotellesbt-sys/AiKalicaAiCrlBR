@@ -1,5 +1,7 @@
 # Registro de erros
 
+**Gen 1–4 · Golpes antes do nível de aprendizado.** Na equipe 2391 com o jogador no nível 6, Plusle e Minun usavam Spark antes da hora. As listas manuais ignoravam o nível sorteado. A primeira substituição deixou seis casos da amostra só com status. A regra final prefere um ataque disponível ao trocar outro ataque. Os dois passaram a usar Quick Attack. A [regressão no mGBA](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) confere 12.369 integrantes por edição, a correção das listas de Dianne e Owen, a ordem e os PP. A [montagem](../mods/hoenn/gen1-4-golpes-manuais/README.md) parte do #228 para preservar os rivais e Harden.
+
 **Gen 1–4 · Harden após o #226.** O BPS avulso do #223 exige a campanha do #221. Para manter a progressão dos rivais, use o [par completo](../roms/README.md) ou o [BPS refeito sobre o #226](../mods/hoenn/gen1-4-golpes-iniciais/rivais/). Nos [testes da IA 1](../Aqui/integracao-ia1-pos-221/README.md), 17 Metapod por edição receberam Harden e os oito saves de batalha e tutor passaram.
 
 **Testes históricos de PWT e Sootopolis após o #226.** [Três verificações do catálogo e uma do resgate](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170004926) liam o caminho gravado no manifesto de 172. Hoje esse caminho contém o download da campanha. Os quatro leitores passam pela [mesma função do Atlas](../tools/hoenn/verify_atlas_route_pruning.py) para localizar os arquivos originais. Os testes mantêm os hashes esperados.

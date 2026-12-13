@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**Gen 1–4 Normal e Hard · 13/12/2026.** A [revisão dos golpes manuais](golpes/manuais/README.md) aplica o [alerta #225](../../roms/README.md#entrega-de-cada-pr) ao par do #228. Inclui os downloads, a montagem e as provas da campanha e do PWT. O trabalho desta rodada se limita às duas Gen 1–4.
+
 ## Golpes de Scarlet e Violet nas cinco ROMs
 
 **Em andamento desde 12/12/2026.** A [primeira auditoria nas duas Gen 1–4](golpes/README.md) cobre 685 golpes, 701 IDs de espécies e formas, três golpes em batalha e seis saves. A [correção do tutor de Two Island](golpes/menus/README.md) inclui 16 saves da prova de aprendizado, reaprendizado e retorno ao campo. O #215 integrou essa correção. A [revisão das formas e equipes](golpes/formas/README.md) acrescenta as 23 comparações de repertório, os saves de Rotom e três golpes históricos em batalha. A IA 5 responde pela atualização e pelos testes na Gen 1–4 Normal e Hard, na Gen 1–9 Normal e Hard e na edição TESTE. Seguir o [planejamento de golpes e os critérios de aceite](../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).

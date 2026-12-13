@@ -2,7 +2,7 @@
 
 ## Distribuição da Gen 1–4
 
-O último passo do player aplica [Harden para Metapod](gen1-4-golpes-iniciais/README.md) após os rivais. O manifesto de `gen1-4-golpes-iniciais/rivais/` define a Normal `37d8fa0f` e a Hard `1c5db7d2`. A [migração lunar experimental](../../Aqui/integracao-ia1-pos-221/README.md) continua separada.
+O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). O [manifesto final](gen1-4-golpes-manuais/manifest.json) define Normal `a47176bb` e Hard `ec35a331`. A comparação byte a byte com `roms/` passou na montagem local. A [migração lunar experimental](../../Aqui/integracao-ia1-pos-221/README.md) continua separada.
 
 ### Histórico do #226 e do #227
 

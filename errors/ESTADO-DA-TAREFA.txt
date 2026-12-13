@@ -1,3 +1,9 @@
+13/12/2026 · IA 5 · Golpes manuais e alerta #225
+
+Pedido literal do autor — “Tem um novo alerta  continue”. Apliquei o alerta #225 nas duas ROMs Gen 1–4, nas somas, no player e nos documentos. Durante o trabalho a IA 1 integrou Harden no #228. Refiz os BPS sobre essa main (6b8a9bc9) e repeti as comparações. Normal a47176bb e Hard ec35a331 coincidem com Jogar e Baixar no player local. A publicação pelo Pages depende do merge e de nova conferência pela IA 1.
+
+A IA 5 ajustou os golpes pelo nível e as equipes de Dianne e Owen. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ ficam as provas de 5.220 equipes por edição, 381 das 766 ocorrências resolvidas, 61 adversários do PWT preservados e Frustration medido em três valores de amizade. Os testes usam geração e turnos preparados no mGBA. Restam conferir 385 ocorrências em 73 registros com fontes históricas, pré-evoluções ou Sketch, encontros por percurso normal, selvagens, presentes e demais efeitos. Não alterar mapas ou as outras edições.
+
 13/12/2026 · IA 1 · Correção de Metapod após os rivais
 
 Pedidos literais do autor — “CONTINUE” e “EXISTE UM NOVO ALERTA, NÃO SEI SE VIU”.
@@ -168,12 +174,6 @@ Provas e hashes em mods/hoenn/gen1-4-third-rival/. As travas ficam para o próxi
 11/12/2026 · IA 1 · Geometria 11 e confirmação de SAVE
 
 Pedido literal do autor — “continue”. Uma prova antiga podia reabrir a bateria de geometria 9 sem confirmar a substituição no menu. A posição parecia correta porque o Continue repetia a migração. Agora a rotina confirma a gravação, lê a versão 11 no bloco exportado, verifica os 872 bytes de flags e reabre o arquivo. Cada edição passou em 15 casos da geometria 10 e três da 9. O leitor do bolso de bolas das provas de AREA também foi atualizado para a interface de testes do #184. As revisões finais de Wailmer e Wailord usam a tabela do #185, com 29 marcadores por espécie. Provas e hashes em mods/hoenn/gen1-4-campaign-v11/.
-
-13/12/2026 · IA 5 · Golpes manuais e alerta #225
-
-Pedido literal do autor — “Tem um novo alerta  continue”. Apliquei o alerta #225 nas duas ROMs Gen 1–4, nas somas, no player e nos documentos. Durante o trabalho a IA 1 integrou Harden no #228. Refiz os BPS sobre essa main (6b8a9bc9) e repeti as comparações. Normal a47176bb e Hard ec35a331 coincidem com Jogar e Baixar no player local. A publicação pelo Pages depende do merge e de nova conferência pela IA 1.
-
-A IA 5 ajustou os golpes pelo nível e as equipes de Dianne e Owen. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ ficam as provas de 5.220 equipes por edição, 381 das 766 ocorrências resolvidas, 61 adversários do PWT preservados e Frustration medido em três valores de amizade. Os testes usam geração e turnos preparados no mGBA. Restam conferir 385 ocorrências em 73 registros com fontes históricas, pré-evoluções ou Sketch, encontros por percurso normal, selvagens, presentes e demais efeitos. Não alterar mapas ou as outras edições.
 
 13/12/2026 · IA 5 · Treinadores e PWT da Gen 1–4
 

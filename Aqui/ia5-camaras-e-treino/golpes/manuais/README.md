@@ -1,6 +1,82 @@
-# Golpes manuais dos treinadores na Gen 1–4
+# Golpes dos treinadores da Gen 1–4 Normal e Hard
 
-## Proposta antes da alteração
+**13/12/2026 · IA 5.** Nas [duas ROMs](../../../../roms/README.md), os treinadores comuns esperam o nível de aprendizado para usar golpes que só ficariam disponíveis mais tarde. A [montagem](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md) parte do [#228](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/228). Essa base já contém Harden e a progressão dos rivais. A proposta inicial ao fim da página registra a situação anterior.
+
+## O que mudou
+
+- A dupla de Dianne (2320) mantém Claydol. Lanturn conserva Thunderbolt e troca Earthquake por Muddy Water, que tem fonte de máquina em Scarlet e Violet (`9M`) e atinge os adversários sem acertar o parceiro.
+- Owen (3055) tinha as listas de Nidorino e Nidorina invertidas. Nidorino volta a ter Leer e Horn Attack. Nidorina recebe Scratch e Bite. Ambos conservam Poison Sting e Double Kick quando disponíveis. A [referência para estas espécies](../formas/excecoes.tsv) é Sword e Shield. Horn Attack e Bite entram por nível no 36.
+- A escolha considera o nível do adversário, inclusive quando o jogo o reduz. Plusle e Minun da dupla Amy e Liv usam Quick Attack nos níveis 4 e 3 enquanto Spark está bloqueado. Na primeira tentativa, seis casos perderam a única opção de dano. A regra agora prioriza um ataque de outra categoria antes de recorrer a status.
+
+## Resultados por edição
+
+O [ensaio no mGBA](ensaiar.py) usou cópias do [save da IA 2](../../../provas-ia2-gen1-4/24-insignias/) com 24 insígnias, texto FAST e execução sem limitador. Repetimos os mesmos sorteios com o #228 e com a ROM final. São 1.740 registros fora do PWT em três cenários com o jogador nos níveis 6, 40 e 100.
+
+| Medida | #228 | Com o ajuste |
+| --- | ---: | ---: |
+| Equipes geradas | 5.220 | 5.220 |
+| Integrantes | 12.369 | 12.369 |
+| Ocorrências recusadas pela regra local de chefes | 766 | 385 |
+| Registros com ao menos uma recusa | 144 | 73 |
+| Metapod com Harden e 30 PP na amostra | 17 | 17 |
+| Adversários do PWT com as mesmas equipes | 61 | 61 |
+
+A [tabela de mudanças](mudancas.tsv) é idêntica entre as edições. Mudaram 234 integrantes em 119 registros. Em 63 casos faltavam opções distintas no nível sorteado e a lista ficou mais curta. Nenhum ficou sem golpe, ganhou duplicatas ou perdeu todos os ataques que causavam dano. O verificador compara espécie, nível, ordem e PP e reproduz cada escolha a partir das fontes de aprendizado e da [ordem na ROM](ordem.json).
+
+**381 de 766 ocorrências resolvidas (49,7% da amostra).** O [levantamento de origens](origens.tsv) agrupa as três observações de cada linha da [triagem do #223](../torneio/revisar.tsv). Uma combinação pode aparecer em mais de um cenário. Das 381, 371 eram de nível futuro e 10 pertenciam às listas de Dianne e Owen. As outras 385 continuam sinalizadas. Há 315 com fonte histórica na própria espécie, 10 com fonte numa pré-evolução e 60 de Smeargle com Sketch. A fonte explica a possibilidade de aprendizado, mas a compatibilidade com as regras da campanha ainda precisa de revisão. Esses conjuntos foram preservados.
+
+| Prova extra | Resultado | Normal | Hard |
+| --- | --- | --- | --- |
+| Banco completo | Mesmas espécies e níveis com os mesmos sorteios | [dados](banco-Normal.json.gz) | [dados](banco-Hard.json.gz) |
+| Limites | 200 equipes de Dianne e Owen com o jogador do nível 1 ao 100, 16 rivais em quatro níveis sem diferença e 100 criações de Metapod com Harden | [dados](limites-Normal.json.gz) | [dados](limites-Hard.json.gz) |
+| PWT | 366 integrantes e 1.464 espaços de golpe inalterados, incluindo os PP | [dados](pwt-Normal.json.gz) | [dados](pwt-Hard.json.gz) |
+| Frustration | Amizade 0, 128 e 255 resultou em 60, 30 e 1 de dano | [dados](amizade-Normal.json) | [dados](amizade-Hard.json) |
+
+[O teste de amizade](amizade.py) lê a sexta integrante da equipe de Whitney no PWT. Lopunny tem nível 50, amizade zero e Frustration com 20 PP. Para medir dano, o teste prepara outra Lopunny no mesmo nível, fixa ataque e defesa em 100 e restaura o mesmo turno contra Mewtwo com Splash e Pressure. Cada uso consome dois PP. Esse controle isola o efeito da amizade. Acesso aos treinadores pelos mapas e vitórias contra Dianne, Owen ou Whitney não foram testados nesta rodada. Seguem pendentes selvagens, presentes, outros efeitos e a conferência das fontes oficiais.
+
+O [navegador local](../../../../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) verificou Jogar e Baixar. Os dois arquivos da pasta de publicação local coincidiram byte a byte com a raiz de `roms/`. Após o merge, a IA 1 ainda precisa comparar a publicação do Pages.
+
+## Como repetir
+
+Na raiz do repositório, o primeiro comando de teste usa Python 3.11 ou posterior e as provas versionadas. A segunda verificação também lê os GBAs. Para isso, defina `base228` conforme a [montagem](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md).
+
+```bash
+p=Aqui/ia5-camaras-e-treino/golpes/manuais
+python3 -S "$p/conferir_manuais.py"
+python3 -S "$p/conferir_manuais.py" --roms roms --base228 "$base228"
+python3 -m unittest discover -s tools/hoenn -p 'test_gen1_4_*moves.py' -v
+```
+
+Para gerar novas provas em pasta separada, use Pillow, um compilador C e libmgba-dev. A sessão usou mGBA 0.10.5. Compare o conteúdo descompactado, pois o cabeçalho gzip depende do ambiente.
+
+```bash
+set -eu
+d=$(mktemp -d)
+cc -O2 -fPIC -shared "$p/../estado.c" -o "$d/estado.so" -lmgba
+for ed in Normal Hard
+do
+    for suite in banco limites pwt
+    do
+        python3 "$p/ensaiar.py" "$d/estado.so" "$ed" "$base228" "$d" "$suite"
+        f=$suite-$ed.json.gz
+        cmp <(gzip -dc "$p/$f") <(gzip -dc "$d/$f")
+    done
+done
+python3 "$p/amizade.py" "$d/estado.so" roms "$d"
+for ed in Normal Hard
+do
+    cmp "$p/amizade-$ed.json" "$d/amizade-$ed.json"
+done
+```
+
+Para refazer a tabela de origens, use Node.js 24 e a pasta `data` de [Pokémon Showdown no commit fixado](https://github.com/smogon/pokemon-showdown/tree/942cda71d14bf0618bd57991708a2e2734b6daba/data). O leitor confere o tamanho e o identificador Git de `learnsets.ts`, `pokedex.ts` e `moves.ts` antes de importá-los.
+
+```bash
+python3 -S "$p/origens.py" "$data" "$d/origens.tsv"
+cmp "$p/origens.tsv" "$d/origens.tsv"
+```
+
+## Proposta original antes do #228
 
 A [triagem do #223](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/223) encontrou 766 ocorrências em 144 registros. A base dos downloads do #226 preserva as equipes de Dianne e Owen e ainda precisa do ajuste de Metapod. O [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) exige as duas ROMs acumuladas, somas, documentação e provas no mesmo PR.
 

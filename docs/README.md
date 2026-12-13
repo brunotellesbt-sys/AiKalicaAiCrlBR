@@ -2,6 +2,8 @@
 
 [Gen 1–4 Normal](../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](../roms/SHA256SUMS) · [Guia de downloads](../roms/README.md)
 
+Os [golpes dos treinadores](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) acompanham o nível sorteado na campanha. Para ver o ajuste, carregue o save antes do desafio. Lanturn de Dianne passa a usar Muddy Water e Owen tem os golpes de Nidorino e Nidorina corrigidos.
+
 Ao gerar um Metapod diretamente, ele recebe Harden com 30 PP. [Como recuperar o golpe em saves antigos](../mods/hoenn/gen1-4-golpes-iniciais/README.md)
 
 O [guia da pasta de ROMs](../roms/README.md) explica como verificar a versão. A [progressão dos golpes dos rivais](../mods/hoenn/gen1-4-rivais-golpes/README.md) já está nas duas ROMs da revisão. O [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) identifica a versão publicada.
