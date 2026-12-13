@@ -1,5 +1,11 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 1 · Tutor, praias e chegada a Pallet sobre o #210
+
+O [Pages da rodada anterior](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49027060712) entregou os arquivos do #210 na revisão do #211. A nova campanha inclui o tutor de Two Island do #212, as 18 praias do #213 e a recepção de Oak em Pallet do #214. As duas ordens de aplicação produzem a Normal `c12ace17` e a Hard `80b6999d`. [Montagem e reprodução](../mods/hoenn/gen1-4-fachadas-tutor/README.md) · [Partidas de teste do tutor](../mods/hoenn/gen1-4-fachadas-tutor/native/saves.zip)
+
+Ao atualizar, guarde uma cópia do `.sav` e use **Continue**. A correção recupera o contorno da praia mesmo quando a bateria mantém uma pedra da versão anterior. A Moon-Dream Cave continua na ilha 92.36.
+
 ## IA 1 · Pesca e portas de Sevii na v12
 
 O [Pages do #205](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49025073425) entregou os dois GBAs e o Atlas da seção seguinte. A nova montagem junta as varas do #204 e as casas do #206 nessa base. Os resultados são `03ff6b09` na Normal e `c2326a1d` na Hard. [Patches e reprodução](../mods/hoenn/gen1-4-varas-sevii/README.md) · [18 saves de pesca](../mods/hoenn/gen1-4-varas-sevii/native/saves.zip) · [12 saves de Surf](../mods/hoenn/gen1-4-varas-sevii/native/surf.zip)
