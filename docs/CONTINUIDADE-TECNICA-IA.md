@@ -102,6 +102,18 @@ Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa d
 
 Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
 
+## 13/12/2026 · IA 2 · Campanha e duelos nos pares do #226 e do #228
+
+Pedido literal — “Tem um novo alerta, continue”. O alerta #225 vale para cada PR. Conferir a última main, os dois jogos em roms/ e os documentos afetados. Se o jogo mudar, entregar no mesmo PR ambos os GBAs na raiz de roms/, o SHA256SUMS, a montagem e as provas. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 do #226 coincidiram com o Pages. Após o #227 e a integração de Harden no #228, repeti o teste na main 6b8a9bc9. Os novos downloads também coincidiram byte a byte com a pasta, Normal 37d8fa0f e Hard 1c5db7d2.
+
+A IA 1 integrou o #219 no #221. Nas duas versões testadas, os quatro saves antigos abriram a estreia ou a revanche correta de Lorelei. Depois de Porygon o distribuidor de Oldale ficou ausente e Lilycove só ofereceu Slateport e sair. Em cópias separadas preparei a distribuição do Eon Ticket e, após a primeira viagem, o Old Sea Map e sua autorização. Os quatro retornos finais preservaram Latios em A ou Latias em B e Mew no PC. Cada versão tem 32 SAVs e 172 telas.
+
+No #228, o controle venceu 8/24 na Normal e 4/24 na Hard. Dos 12 duelos adicionais com Surf, um mudou de resultado. O teste usou equipes geradas em memória. A suíte local passou com 1.246 testes e 50 pulados. Os 16 testes de controle das provas também passaram. Corrigi conferir_lorelei.py --integrada para ler os registros do #221 e impedir que a opção de empacotar substitua as provas do #219.
+
+[Viagens no #228](../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Histórico do #226](../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-226/README.md) · [Duelos, limites e reprodução](../Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md) · [Planilha 28ea00f9](../Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/duelos.tsv)
+
+Próximos testes — repetir as rotas 106 e 112 e o convés com outro inicial, trocas e cura. Para validar a obtenção dos dois itens de viagem, usar os saves de balcao quando os roteiros do cartógrafo e da marinheira estiverem aprovados e implementados.
+
 ## 13/12/2026 · IA 2 · Região ao reiniciar e segunda Liga
 
 Pedido literal do autor — “Continue”. Concluí os dois títulos e Porygon nas quatro partidas de Red do #211. Primeiro lote sobre o #210 em `cb1f674b`. Depois do merge do #215 em `3a1fc032`, os GBAs baixados do Pages coincidiram com o manifesto `c12ace17` e `80b6999d`. Repeti toda a rodada nessa base e nas candidatas `b0da81dc` e `e0f73ed5`. A [correção de 42 bytes](../mods/hoenn/gen1-4-regiao-continue/README.md) recompõe a região a partir da seção ao usar Continue. Na sala de Lorelei, 1164 permanece a estreia e 1470 permanece a revanche. As 234 baterias antigas reabriram e houve 16 retomadas extras nas seções 209 a 212.
