@@ -44,6 +44,8 @@ Pedido do autor — “Continue”. Nas duas Gen 1–4 do #183, abrir uma partid
 
 13/12/2026 · IA 3 · Curva de Lavender e Continue na praia
 Pedido literal — “Continue”. A compilação privada v13 usa o mapa 96.6 e o vestíbulo 83.5 com retorno exclusivo de teste. A campanha v12 bloqueia o passo norte de Sea000 em todas as seis colunas. Limpar mapView somente nessa localização durante a atualização da v12. Conferidas 12 partidas da campanha com novo SAVE e Continue nas candidatas, as duas direções, a praia, AREA e as duas espécies em Surf. Ver Aqui/provas-gen1-4/ia3/lua/README.md e tools/hoenn/test_lunar_beach.py. SHA-256 do pacote de provas d230b172935e8e8bdd776262fde99d3e8a663d05db4383d9b58cfcf631691a06.
+Conferência após o #215 — Os 12 saves também passaram pelo Continue e SAVE na nova campanha antes da v13 privada. As 24 baterias adicionais de ida e retorno estão em Aqui/provas-gen1-4/ia3/lua/compatibilidade.zip. O banco de flags permaneceu igual.
+
 Pendente — a margem leste projeta areia em (100,31) e (100,32) do mar do Atlas. Não publicar o retorno de teste. Coordenar interiores e saves da antiga Cave13 com a IA 4, eventos e AREA com a IA 5 e integração com a IA 1.
 Ambiente — após recuperar a fonte privada em volume temporário, a cópia histórica de Sevii ainda usava /tmp sem espaço. Os cinco diretórios de teste usam agora tempfile com o volume configurado. Mantidas todas as comparações de hashes. Para repetir, reservar espaço para a cópia histórica em TMPDIR.
 

@@ -48,6 +48,8 @@ Pedido literal do autor — “Continue”. A [prova da curva de Lavender](../Aq
 
 As baterias vieram das duas ROMs do #210. O ensaio cobre as seis passagens, os dois recifes, a câmera central nas oito fases da água, a volta pelo porto, o Continue e as marcas de AREA em (99,35). Em ambas as dificuldades o mGBA encontrou Finneon com uma insígnia por banco e Lumineon com oito por banco. As provas estão em `lua/provas.zip` e `lua/encontros/`. A suíte portátil está em `tools/hoenn/test_lunar_beach.py`.
 
+Conferência após o #215 — Os 12 saves também passaram pelo Continue e SAVE na nova campanha antes da v13 privada. As 24 baterias adicionais de ida e retorno estão em Aqui/provas-gen1-4/ia3/lua/compatibilidade.zip. O banco de flags permaneceu igual.
+
 Faltam a decisão sobre 51 casas de areia a leste, a substituição do retorno de ensaio pela transferência de interiores da IA 4 e a revisão dos locais de eventos pela IA 5. A IA 1 deve verificar versões de save, espaço e regressões na composição definitiva. O linker da cópia privada usou 99,56% da ROM. Distribuição inalterada.
 
 ## 12/12/2026 · IA 3 testa três cortes de Surf sobre Lavender v11

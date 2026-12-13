@@ -1,6 +1,6 @@
 # IA 3 · De Lavender à praia de Moon-Dream
 
-**Gen 1–4 Normal e Hard, ensaio privado em 13/12/2026.** O caminho sai do porto, sobe por Sea000, vira para leste e termina em frente à caverna. A campanha do #210 ainda fecha a saída norte. As ROMs do site permanecem na v12.
+**Gen 1–4 Normal e Hard, ensaio privado em 13/12/2026.** O caminho sai do porto, sobe por Sea000, vira para leste e termina em frente à caverna. A saída norte permanece fechada na v12 das campanhas do #210 e do #215.
 
 | Na campanha, olhando para o norte | Durante a travessia na v13 | Atlas ampliado na curva |
 | --- | --- | --- |
@@ -43,6 +43,16 @@ A água herda o habitat de JourneyRoute12OuterSea (76.18). A tabela de AREA pres
 | Finneon | Lumineon |
 | --- | --- |
 | ![Encontro na Normal](encontros/Normal-456.png) | ![Encontro na Hard](encontros/Hard-457.png) |
+
+## Compatibilidade com a atualização do #215
+
+Depois da entrada do #215 na branch principal, repeti as seis travessias por edição com um Continue intermediário. Os 12 saves do #210 foram abertos na campanha do #215, que ainda bloqueia o passo ao norte. Salvei pelo menu, reiniciei no #215 e levei a bateria à v13 privada. Cada personagem atravessou, salvou na primeira linha de água da praia, reabriu a partida e voltou à coluna original. O banco de flags permaneceu igual nos três saves de cada percurso. A comparação cobre a troca de versão em Sea000. O teste não incorpora o tutor, as fachadas ou Pallet à compilação privada.
+
+O [arquivo adicional de 24 baterias](compatibilidade.zip) tem SHA-256 `ff8748fa4e07de0f8d40d95017705634210c258c2cdb653f9b7ebabe598e5ead`. Para conferir o material preservado, execute `python3 Aqui/provas-gen1-4/ia3/lua/compatibilidade.py`. Para repetir o ensaio, informe a fonte privada, a pasta dos jogos do #215, os perfis, a biblioteca e um ZIP de saída novo.
+
+```sh
+python3 "$d/compatibilidade.py" "$V13" "$GAMES215" "$ROMS161" "$BRIDGE" "$OUT/compatibilidade.zip"
+```
 
 ## Integração ainda necessária
 
