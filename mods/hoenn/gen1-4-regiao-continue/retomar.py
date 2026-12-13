@@ -1,4 +1,4 @@
-"""Reabre as 117 baterias por edição com os três reparos locais sobre o #210."""
+"""Reabre as 117 baterias por edição na candidata sobre o #215."""
 
 import argparse
 import ctypes
@@ -16,31 +16,13 @@ sys.path.insert(0, str(FIELD_TEST))
 from percorrer import FIELD, GROUPS, Field
 
 
-def compose(source, edition):
-    result = bytearray(source)
-    changes = {}
-    for folder in ("gen1-4-reaprendizado", "gen1-4-fachadas", HERE.name):
-        directory = HERE.parent / folder
-        meta = json.loads((directory / "manifest.json").read_bytes())[edition]
-        patch = (directory / f"{edition}.bps").read_bytes()
-        assert sha(source) == meta["parent_sha256"] and sha(patch) == meta["bps_sha256"]
-        target = apply(patch, source)
-        assert sha(target) == meta["rom_sha256"] and len(target) == len(source)
-        if folder == HERE.name:
-            expected_result = fix(bytes(result))
-        count = 0
-        for start in range(0, len(source), 4096):
-            if source[start : start + 4096] == target[start : start + 4096]:
-                continue
-            for i in range(start, start + 4096):
-                if source[i] != target[i]:
-                    assert source[i] == result[i], (folder, hex(i))
-                    result[i] = target[i]
-                    count += 1
-        if folder == HERE.name:
-            assert expected_result == result
-        changes[folder] = count
-    return bytes(result), changes
+def candidate(source, edition):
+    meta = json.loads((HERE / "manifest.json").read_bytes())[edition]
+    patch = (HERE / f"{edition}.bps").read_bytes()
+    assert sha(source) == meta["parent_sha256"] and sha(patch) == meta["bps_sha256"]
+    target = apply(patch, source)
+    assert sha(target) == meta["rom_sha256"] and target == fix(source)
+    return target
 
 
 def section(rom, group, number):
@@ -51,7 +33,7 @@ def section(rom, group, number):
 
 
 def replay(edition, source, bridge):
-    data, changes = compose(source, edition)
+    data = candidate(source, edition)
     c = ctypes.CDLL(str(bridge.resolve()))
     c.read32.restype = ctypes.c_uint32
     rows = []
@@ -80,7 +62,7 @@ def replay(edition, source, bridge):
             finally:
                 c.stop()
     assert len(rows) == 117
-    return {"edicao": edition, "rom_sha256": sha(data), "bytes_alterados": changes, "retomadas": rows}
+    return {"edicao": edition, "rom_sha256": sha(data), "retomadas": rows}
 
 
 if __name__ == "__main__":

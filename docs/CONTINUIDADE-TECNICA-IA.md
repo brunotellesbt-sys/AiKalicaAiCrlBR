@@ -58,9 +58,13 @@ Para integrar, a IA 1 deve conferir a versão de geometria da campanha, o mapa d
 
 Na Gen 1–4 Normal e Hard, a candidata de fonte do #162 recupera 1.836 posições cortadas, 355 casas de duas enseadas isoladas e três posições ocupadas por nadadores. Foram reabertas por edição 15 baterias v10 e três v9, com SAVE e segundo Continue. O percurso do corredor conservado fez 56 passos em cada sentido. A planilha dos 90 acessos identifica as portas percorridas e os três mapas reservados. A IA 1 tem a correspondência das coordenadas com as candidatas do #169 para a composição da campanha. [Relatórios, baterias e capturas](../Aqui/provas-gen1-4/ia3/lavender-v10/README.md)
 
-## 13/12/2026 · IA 2 · Continue em Kanto
+## 13/12/2026 · IA 2 · Região ao reiniciar e segunda Liga
 
-Pedido literal do autor — “Continue”. Ao retomar as quatro partidas do #211, confirmei na Normal 03ff6b09 e na Hard c2326a1d a revanche de Lorelei antes de vencer Kanto. O Continue restaurava o cabeçalho sem recalcular a região. A correção local em mods/hoenn/gen1-4-regiao-continue usa os intervalos da entrada por porta. Nas candidatas ba4a86d1 e 6395a58c, a ordem A voltou a enfrentar 1164 no lugar de 1470. Em Aqui/provas-ia2-gen1-4/crise-sootopolis, duas_ligas.py parte de retorno, com avanço rápido e deslocamentos assistidos. Continuar a segunda Liga, verificar a revanche legítima e arquivar as provas antes da integração pela IA 1.
+Pedido literal do autor — “Continue”. Concluí os dois títulos e Porygon nas quatro partidas de Red do #211. Primeiro lote sobre o #210 em `cb1f674b`. Depois do merge do #215 em `3a1fc032`, os GBAs baixados do Pages coincidiram com o manifesto `c12ace17` e `80b6999d`. Repeti toda a rodada nessa base e nas candidatas `b0da81dc` e `e0f73ed5`. A [correção de 42 bytes](../mods/hoenn/gen1-4-regiao-continue/README.md) recompõe a região a partir da seção ao usar Continue. Na sala de Lorelei, 1164 permanece a estreia e 1470 permanece a revanche. As 234 baterias antigas reabriram e houve 16 retomadas extras nas seções 209 a 212.
+
+[Partidas, scripts e reprodução](../Aqui/provas-ia2-gen1-4/crise-sootopolis/DUAS-LIGAS.md) em `Aqui/provas-ia2-gen1-4/crise-sootopolis`. São 92 gravações novas e 500 telas. As duas ordens conservam os títulos, o S.S. Ticket e a escolha da TV. O epílogo conserva o quarteto no PC. Usei avanço rápido, texto FAST, deslocamentos assistidos e quatro Master Balls extras por cópia no quarteto. A fonte histórica opcional C8 reproduz os mesmos dez erros de autenticação na referência `23535967`. A [lista dos nove marcadores](../mods/hoenn/phione-egg/ecologia/regressoes-c8.json) coincide.
+
+A IA 1 ainda precisa incorporar os BPS e validar o Pages. Para a IA 2, partir de `segundo-hall/{Normal,Hard}.zip` e `A/dois-titulos.sav` ou `B/dois-titulos.sav`. Conferir o encontro itinerante e os bilhetes das ilhas, depois a dificuldade com equipes de níveis próximos.
 
 ## 12/12/2026 · IA 2 chega ao Hall da Fama e retoma na v12
 

@@ -1,4 +1,4 @@
-"""Gera os dois BPS sobre as ROMs do #210 e verifica a aplicação de cada um."""
+"""Gera os dois BPS sobre as ROMs do #215 e verifica a aplicação de cada um."""
 
 import argparse
 import json
@@ -58,6 +58,6 @@ if __name__ == "__main__":
     if args.out.resolve() in (args.games.resolve(), HERE):
         parser.error("Use um diretório separado")
     args.out.mkdir(parents=True, exist_ok=True)
-    parent = json.loads((HERE.parent / "gen1-4-varas-sevii/manifest.json").read_bytes())
+    parent = json.loads((HERE.parent / "gen1-4-fachadas-tutor/manifest.json").read_bytes())
     report = {ed: build(ed, args.games, args.out, parent) for ed in ("Normal", "Hard")}
     (args.out / "manifest.json").write_text(json.dumps(report, indent=2) + "\n")

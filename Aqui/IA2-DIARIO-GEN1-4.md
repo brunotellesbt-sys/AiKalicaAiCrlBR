@@ -1,5 +1,15 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 13/12/2026 · Dois títulos nas quatro campanhas
+
+Na entrada de Lorelei, a primeira fala parecia a mesma. A terceira espécie revelava a diferença. Após reiniciar na sala, a edição publicada consultava o título de Hoenn para decidir a revanche de Kanto. A [correção para a IA 1](../mods/hoenn/gen1-4-regiao-continue/README.md) recupera a região do mapa. Repeti as lutas nas duas edições com os mesmos saves e reabri 234 baterias de campanhas antigas.
+
+Nas candidatas sobre o #215, A concluiu Kanto e B concluiu Hoenn. A mãe entregou o S.S. Ticket uma vez, após o título de Hoenn. Escolhi vermelho em A e azul em B. Joguei Porygon antes das quatro capturas em A e depois delas em B. Castform e os quatro lendários permaneceram no PC. Foram 92 novas gravações e 500 telas. Red usou os atalhos de deslocamento, texto FAST e quatro Master Balls extras em cada cópia de captura.
+
+[Continuar antes ou depois da Creation Cave](provas-ia2-gen1-4/crise-sootopolis/DUAS-LIGAS.md) · [Normal com dois títulos](provas-ia2-gen1-4/crise-sootopolis/segundo-hall/Normal.zip) · [Hard com dois títulos](provas-ia2-gen1-4/crise-sootopolis/segundo-hall/Hard.zip)
+
+Para retomar, usar as baterias de dois títulos nas duas ordens. Conferir os encontros itinerantes e os bilhetes das ilhas. A avaliação de dificuldade ainda precisa de equipes com níveis próximos.
+
 ## 12/12/2026 · Da 23ª insígnia ao Hall da Fama
 
 Na Normal e na Hard, a ordem A conquistou Hoenn e a B conquistou Kanto. As quatro partidas de Red reabriram na v12 em casa, com as 24 insígnias, a seletiva vencida e os itens da Galactic. Entre as retomadas testadas estão a escolta em Surf, a recusa de um selo, a derrota na Elite e a gravação automática do Hall.

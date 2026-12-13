@@ -4,7 +4,7 @@ import json
 import struct
 from runpy import run_path
 
-from conferir_duas_ligas import ROOT, chain, check, flags, package, slots, story
+from conferir_duas_ligas import ROOT, block, chain, check, flags, package, slots, story
 from criacao import BUILD, ROOMS, validate
 
 boxed_species = run_path(str(ROOT.parent / "creation-porygon/conferir.py"))["boxed_species"]
@@ -56,11 +56,13 @@ def verify(read, edition, order):
 
     def update(name, state):
         party = state["equipe"]
-        # A captura de Palkia deu um nível a Swampert nesta partida.
-        # validate_save confronta os seis níveis e identidades com o próprio SAV.
-        if name == "484" and blue and edition == "Normal":
-            check(party[0][2] == 38, "nível anterior a Palkia")
-            party = [[*party[0][:2], 39], *party[1:]]
+        # A captura pode dar experiência ao líder. Leia o nível no SAV.
+        # validate_save confronta também as identidades e os cinco reservas.
+        if name.isdigit():
+            active = slots(read(order + "/" + name + ".sav"))[1][1]
+            level = block(active)[0x238 + 84]
+            check(level - party[0][2] in (0, 1), "nível após a captura")
+            party = [[*party[0][:2], level], *party[1:]]
         return dict(state, porygon=quest[name], equipe=party)
 
     screens = chain(

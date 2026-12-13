@@ -10,7 +10,7 @@ from ligas import KANTO, advance, ice_beam
 # isort: split
 from seguir import UP, A
 
-PUBLIC = json.loads((MOD / "gen1-4-varas-sevii/manifest.json").read_bytes())
+PUBLIC = json.loads((MOD / "gen1-4-fachadas-tutor/manifest.json").read_bytes())
 
 
 def scenario():
