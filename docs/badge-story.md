@@ -61,6 +61,10 @@ Nome, sprite, retrato e fala usam a mesma identidade. Os times, os gatilhos e
 as flags dos encontros nativos são preservados. Wally, Blue como líder de
 Viridian e os personagens próprios do PWT não entram nessa substituição.
 
+### Ordem dos portos e a 18ª insígnia
+
+Com 17 insígnias, complete Vermilion, Slateport, One Island e Lavender Port na ordem que preferir. Cada local conta uma vez. O rival avança de equipe após cada vitória. [Quatro ordens testadas com Red, Leaf, Brendan e May no #226](../Aqui/ia6-kanto/portos-226/README.md).
+
 ### Golpes dos rivais na Gen 1–4
 
 A primeira luta de cada percurso usa o repertório natural do nível sorteado. Nas três etapas seguintes, cada Pokémon recebe até um, dois e três golpes competitivos. A partir da quinta etapa, o conjunto é completo. Nos portos, as vitórias anteriores determinam a equipe e a etapa, em qualquer ordem de visita. Os reencontros tardios mantêm o conjunto completo. A IA avançada e os atributos da Hard permanecem ativos desde o primeiro confronto. [Locais e limites por etapa](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [Saves e resultados](../Aqui/ia6-kanto/golpes-rivais/README.md)

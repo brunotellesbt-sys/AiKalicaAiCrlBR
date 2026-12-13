@@ -6,6 +6,7 @@ import tempfile
 import unittest
 
 from gen1_4_downloads import CURRENT, verify_downloads
+from verify_atlas_route_pruning import atlas_input
 
 
 class DownloadTests(unittest.TestCase):
@@ -38,6 +39,21 @@ class DownloadTests(unittest.TestCase):
         (self.roms / 'SHA256SUMS').write_text(''.join(live))
         (self.roms / 'README.md').write_text(''.join(guide))
         verify_downloads(self.root, self.variants)
+
+    def test_atlas_uses_the_sealed_pair_and_preserves_other_paths(self):
+        for row in self.variants:
+            name = row['file']
+            original = 'roms/' + name
+            expected = 'mods/hoenn/versions/' + name if 'Gen1-4-' in name else original
+            self.assertEqual(atlas_input(dict(edition=name, base=original), self.root),
+                             self.root / expected)
+        test = 'Pokemon-Journey-TESTE.gba'
+        review = 'roms/rom-de-teste/' + test
+        self.assertEqual(atlas_input(dict(edition=test, base=review), self.root), self.root / review)
+        with self.assertRaises(ValueError):
+            atlas_input(dict(edition=test, base='roms/' + test), self.root)
+        with self.assertRaises(ValueError):
+            atlas_input(dict(edition='../other.gba', base='roms/../other.gba'), self.root)
 
     def test_reject_stale_rom_even_if_checksums_are_rewritten(self):
         name = 'Pokemon-Journey-Gen1-4-Hard.gba'

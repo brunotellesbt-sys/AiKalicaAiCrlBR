@@ -19,6 +19,19 @@ def sha(raw):
     return hashlib.sha256(raw).hexdigest()
 
 
+def atlas_input(row, root=ROOT):
+    """Resolve the sealed 172 input recorded before roms/ became a live download."""
+    name = row['edition']
+    if name not in VARIANTS and name != 'Pokemon-Journey-TESTE.gba':
+        raise ValueError(f'Unknown Atlas edition: {name}')
+    original = 'roms/rom-de-teste/' + name if name.endswith('-TESTE.gba') else 'roms/' + name
+    if row['base'] != original:
+        raise ValueError(f'Unexpected historical path: {row["base"]}')
+    if name.startswith('Pokemon-Journey-Gen1-4-'):
+        return root / 'mods/hoenn/versions' / name
+    return root / original
+
+
 def verify(directory=DIRECTORY, base_root=ROOT, *, output=None):
     directory, base_root = Path(directory), Path(base_root)
     report = json.loads((directory / 'validation.json').read_bytes())
@@ -43,14 +56,7 @@ def verify(directory=DIRECTORY, base_root=ROOT, *, output=None):
     assert len(native['saves']) == 5 and {r['surfing'] for r in native['saves']} == {False, True}
     for row in rows:
         name = row['edition']
-        expected_base = 'roms/rom-de-teste/' + name if name.endswith('-TESTE.gba') else 'roms/' + name
-        assert row['base'] == expected_base
-        # The original evidence records the 172 path. Its immutable copies live
-        # with the release manifest now that roms/ carries the playable pair.
-        source = base_root / expected_base
-        if name.startswith('Pokemon-Journey-Gen1-4-'):
-            source = base_root / 'mods/hoenn/versions' / name
-        base = source.read_bytes()
+        base = atlas_input(row, base_root).read_bytes()
         assert sha(base) == row['base_sha256'], ('Select the matching published Atlas 172 base', name)
         patch_name = name.removesuffix('.gba') + '-atlas172-HJK.bps'
         assert row['patch'] == patch_name

@@ -1,5 +1,7 @@
 # Registro de erros
 
+**Testes históricos de PWT e Sootopolis após o #226.** [Três verificações do catálogo e uma do resgate](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170004926) liam o caminho gravado no manifesto de 172. Hoje esse caminho contém o download da campanha. Os quatro leitores passam pela [mesma função do Atlas](../tools/hoenn/verify_atlas_route_pruning.py) para localizar os arquivos originais. Os testes mantêm os hashes esperados.
+
 **#226 · ROMs antigas na pasta de downloads.** A verificação antiga exigia igualdade com a camada 172, enquanto o player aplicava os patches posteriores. A montagem agora compara o resultado de cada edição Gen 1–4 com a raiz de `roms/`. [Procedimento para todas as IAs](../roms/README.md#entrega-de-cada-pr).
 
 No #215, salvar diante de Lorelei e escolher Continue trocava a estreia pela revanche quando só Hoenn estava vencida. Com apenas o título de Kanto, ocorria o inverso. A correção recompõe a região ao carregar o mapa. [Reprodução com os mesmos saves, causa e BPS](../mods/hoenn/gen1-4-regiao-continue/README.md)
