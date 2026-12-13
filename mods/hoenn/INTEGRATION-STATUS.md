@@ -4,6 +4,8 @@
 
 O player aplica a [rota de Lavender e a praia de Moon-Dream](gen1-4-lavender-lunar/README.md) após [Harden e os rivais](gen1-4-golpes-iniciais/README.md). O [manifesto final](gen1-4-lavender-lunar/manifest.json) identifica a Normal `0cb748e0` e a Hard `c839aff7`. A montagem confere as duas ROMs com os [downloads](../../roms/README.md) e inclui o Atlas extraído delas. As [provas de Surf, salvamento e AREA](../../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) correspondem a esse par.
 
+O teste de campanha da IA 2 preserva o par do #228. [Baterias abertas após os dois títulos](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Comparação de Normal e Hard](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
+
 ### Histórico do #226 e do #227
 
 Consulte o [guia de downloads](../../roms/README.md) e o [histórico da IA 1](../../Aqui/IA1-INTEGRACAO-GEN1-4.md). Em 13/12, os dois arquivos publicados correspondiam ao #221. O [ajuste dos golpes dos rivais](gen1-4-rivais-golpes/README.md) já integra a montagem do #226. O teste compara o par da raiz de `roms/` com o do player e os [hashes de Jogar e Baixar](versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json). Após o merge, os dois downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram com os GBAs de `roms/`. Os verificadores avulsos de PWT e Sootopolis usam a base histórica compartilhada e mantêm os hashes originais.

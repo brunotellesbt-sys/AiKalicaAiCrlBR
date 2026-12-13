@@ -15,6 +15,8 @@ O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a úl
 
 **Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os arquivos do #226, Normal `51239ba9` e Hard `65899419`. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
 
+**Conferência de 13/12 após o merge do #228.** Os dois downloads do [Pages](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49172428775) coincidiram byte a byte com a Normal `37d8fa0f` e a Hard `1c5db7d2`. Para retomar após as Ligas, consulte as [gravações do #228](../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md). Use `balcao` para conferir o acesso de campanha. Em `viagem` os requisitos das ilhas foram preparados. A revisão da IA 2 só acrescenta testes e documentação, preservando os dois GBAs e suas somas.
+
 ## Entrega de cada PR
 
 > [!WARNING]
