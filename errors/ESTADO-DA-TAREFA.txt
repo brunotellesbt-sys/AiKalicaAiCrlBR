@@ -30,6 +30,10 @@ IA 1 · Integração dos bilhetes e de Birth Island
 
 Pedido literal do autor — “Continue”. A campanha #188 podia encerrar a distribuição do Eon Ticket sem o item e permitia duas capturas de Deoxys. A IA 1 integrou o BPS do #190 que já incorpora o #189. Nas duas edições, uma entrega pendente sobreviveu à bolsa cheia e ao SAVE. Quem já tinha o bilhete continuou com um. O save antigo em que a entrega já tinha sido consumida continuou sem o item. A prova da Galactic preserva cada recompensa obtida ao liberar uma vaga por vez e usa uma cópia do save para falar com o cientista. Relatórios e hashes em mods/hoenn/gen1-4-birth-island/.
 
+13/12/2026 · IA 4 · Retorno da Moon-Dream para 96.6
+
+Pedido literal — “Continue”. Último lote concluído em Aqui/provas-gen1-4/ia4/lavender/transferencia. As cópias privadas do #221 (Normal 2c6da8fd e Hard 96be9e3d após a transferência) conservaram as 161 casas de areia, as duas quinas e os 872 bytes de flags em cada uma das 58 retomadas do #220. As saídas ligam 83.5 a 96.6 e 98.44 a 92.36. Cerulean mantém as oito portas originais. Reproduzir com provas.py e conferir docs/design/ia4-transferencia-lunar-gen1-4.md. Pendente compor a camada nativa com a IA 1, validar a margem no Atlas de campo com a IA 3 e repetir habitats e AREA com a IA 5. Não publicar o ensaio binário.
+
 13/12/2026 · IA 4 · Piso aparente fora da caverna
 
 Pedido literal — “Continue”. Em 83.5, caminhar para a esquerda a partir da escada mostrava piso claro abaixo da parede. A peça repetida na borda também ocorria nos outros 13 vestíbulos. Duas cópias locais das definições corrigem a aparência. Ao trocar os índices, a retomada sem atualização em 83.0 trazia 150 blocos antigos. O controle e as baterias das duas edições estão em Aqui/provas-gen1-4/ia4/vestibulos. Os patches f67d2218 e fa4d5a12 incluem o #213 e usam como entrada o #210.
