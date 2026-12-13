@@ -22,6 +22,10 @@ Pedido do autor — “Continue”. A montagem de distribuição agora valida os
 
 Pedido literal do autor — “Continue”. A distribuição das duas Gen 1–4 autentica a montagem do #188 e aplica uma vez o BPS da mesma edição do #190. A prova de integração confirmou os três estados do Eon Ticket em saves anteriores e os quatro estágios das recompensas da Galactic. O cientista do Centro Espacial só entregou o AuroraTicket na etapa 7 e com os dois grupos de oito insígnias regionais. As duas ilhas respeitam a captura antiga de Rusturf. [Resultados e reprodução](../mods/hoenn/gen1-4-birth-island/README.md)
 
+## 13/12/2026 · IA 4 · Escadas de saída
+
+Pedido literal — “Continue”. Nas candidatas Gen 1–4 Normal `f67d2218` e Hard `fa4d5a12`, a escada dos 14 vestíbulos ganhou contraste e a borda bloqueada deixou de parecer chão. A revisão inclui os exteriores do #213, 41 idas e voltas por edição e a comparação das 6.776 casas após Continue. Os BPS usam a base do #210. A costa do #207 continua em ensaio separado, pendente da geografia da IA 3. [Telas, limites e integração com os demais patches](design/ia4-vestibulos-gen1-4.md)
+
 ## 12/12/2026 · IA 4 · Contorno das cavernas na campanha
 
 Pedido literal do autor — “Continue”, após “Parte nordeste e noroeste da foto” e “Dessa cave aqui.” A revisão da praia do #207 foi estendida às 18 ilhas do #210. Em 14 delas a rocha recuou para manter areia atrás e nos cantos. Nas outras quatro foram trocadas cinco peças externas por ilha. As candidatas Normal `d881a8d5` e Hard `73432616` preservam as portas, o mar e o Atlas. O teste cobre a volta completa, a entrada e a saída, o retorno ao Surf e a retomada de baterias. A composição privada com a costa de Lavender também passou nas duas edições. Permanecem com a IA 3 a costa definitiva, com a IA 5 a conferência de AREA e com a IA 1 a publicação. [Comparações, testes e BPS](design/ia4-contorno-cavernas-gen1-4.md)

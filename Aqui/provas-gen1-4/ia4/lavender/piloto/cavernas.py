@@ -44,10 +44,18 @@ def known_resume(rom):
         sys.path.insert(0, path)
     from fachadas import HOOK, STUB, call, caves, loader
 
-    return (
-        rom[HOOK : HOOK + 4] == call(STUB)
-        and rom[STUB : STUB + 128] == loader(caves()).ljust(128, b"\0")
-    )
+    if rom[HOOK : HOOK + 4] != call(STUB):
+        return False
+    block = rom[STUB : STUB + 128]
+    if block == loader(caves()).ljust(128, b"\0"):
+        return True
+    # The hall patch extends only the list of static rooms.
+    path = str(MODS / "gen1-4-vestibulos")
+    if path not in sys.path:
+        sys.path.insert(0, path)
+    from vestibulos import resume
+
+    return block == resume()
 
 
 def migrate(rom):
