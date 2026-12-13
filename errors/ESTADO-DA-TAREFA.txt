@@ -128,6 +128,10 @@ Provas e hashes em mods/hoenn/gen1-4-third-rival/. As travas ficam para o próxi
 
 Pedido literal do autor — “continue”. Uma prova antiga podia reabrir a bateria de geometria 9 sem confirmar a substituição no menu. A posição parecia correta porque o Continue repetia a migração. Agora a rotina confirma a gravação, lê a versão 11 no bloco exportado, verifica os 872 bytes de flags e reabre o arquivo. Cada edição passou em 15 casos da geometria 10 e três da 9. O leitor do bolso de bolas das provas de AREA também foi atualizado para a interface de testes do #184. As revisões finais de Wailmer e Wailord usam a tabela do #185, com 29 marcadores por espécie. Provas e hashes em mods/hoenn/gen1-4-campaign-v11/.
 
+13/12/2026 · IA 5 · Treinadores e PWT da Gen 1–4
+
+Pedido literal do autor — “Continue”. O #217 concluiu o lote das formas e das equipes de líderes, Liga e história. Em Aqui/ia5-camaras-e-treino/golpes/torneio/ a IA 5 reproduziu a composição local #215 + diferença #216 + #219, Normal a889b106 e Hard f2491fe4. A criação dos Metapod de Charlie na Normal produziu quatro espaços vazios. Proposta registrada antes da alteração. Próximo passo — corrigir a rotina de criação, verificar os treinadores comuns, os 61 adversários do PWT e os efeitos restantes do #203. Só as duas Gen 1–4, sem distribuição.
+
 13/12/2026 · IA 5 · Formas e repertórios da Gen 1–4
 
 Pedido literal do autor — “Continue”. O #215 integrou o tutor do #212, as fachadas do #213 e a chegada a Pallet do #214. A IA 5 conferiu as ROMs Normal c12ace17 e Hard 80b6999d. Em Aqui/ia5-camaras-e-treino/golpes/formas/ estão as 305 exceções, as diferenças de 23 formas, os 249 golpes históricos e os resultados por edição. Passaram 208 formas, 192 equipes com 926 integrantes, seis trocas de Rotom e sete turnos por edição. Os ensaios usaram equipes, itens e condições de combate preparados. ZIP 7dd979d6 e hashes.json 92def62e. Os repertórios ficaram intactos. Próximo passo da IA 5 — validar o gerador do PWT, aprofundar a conferência oficial das exceções e testar mais golpes e métodos de aquisição. As outras três edições permanecem fora do escopo atual. Sem publicação pela IA 5.

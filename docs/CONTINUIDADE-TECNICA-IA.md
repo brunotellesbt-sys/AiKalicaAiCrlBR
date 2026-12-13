@@ -152,6 +152,10 @@ As duas candidatas integram a costa, Lavender, Dewford, a Good Rod, os duelos e 
 
 A IA 1 incorporou o #160 ao #161 na Normal e na Hard e corrigiu a paleta e o tamanho dos gráficos do Atlas nas duas telas. A base inclui os registros da IA 6 nos #167 e #168. A preparação de Lavender identifica os 19 mapas e as posições antigas para a migração e a revisão de AREA. [Hashes, provas no mGBA e ordem de integração](../Aqui/integracao-ia1-pos-166/README.md)
 
+## 13/12/2026 · IA 5 · Treinadores e PWT da Gen 1–4
+
+Pedido literal do autor — “Continue”. O #217 concluiu o lote das formas e das equipes de líderes, Liga e história. Em Aqui/ia5-camaras-e-treino/golpes/torneio/ a IA 5 reproduziu a composição local #215 + diferença #216 + #219, Normal a889b106 e Hard f2491fe4. A criação dos Metapod de Charlie na Normal produziu quatro espaços vazios. Proposta registrada antes da alteração. Próximo passo — corrigir a rotina de criação, verificar os treinadores comuns, os 61 adversários do PWT e os efeitos restantes do #203. Só as duas Gen 1–4, sem distribuição.
+
 ## 13/12/2026 · IA 5 · Formas e repertórios da Gen 1–4
 
 Pedido literal do autor — “Continue”. O #215 integrou o tutor do #212, as fachadas do #213 e a chegada a Pallet do #214. A IA 5 conferiu as ROMs Normal c12ace17 e Hard 80b6999d. Em Aqui/ia5-camaras-e-treino/golpes/formas/ estão as 305 exceções, as diferenças de 23 formas, os 249 golpes históricos e os resultados por edição. Passaram 208 formas, 192 equipes com 926 integrantes, seis trocas de Rotom e sete turnos por edição. Os ensaios usaram equipes, itens e condições de combate preparados. ZIP 7dd979d6 e hashes.json 92def62e. Os repertórios ficaram intactos. Próximo passo da IA 5 — validar o gerador do PWT, aprofundar a conferência oficial das exceções e testar mais golpes e métodos de aquisição. As outras três edições permanecem fora do escopo atual. Sem publicação pela IA 5.
