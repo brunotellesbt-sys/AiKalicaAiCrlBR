@@ -14,6 +14,10 @@ Moon-Dream continua em 92.36. Em uma cópia temporária, a IA 1 reuniu o terreno
 
 A IA 2 repetiu a [estreia e a revanche de Lorelei e as viagens das ilhas](provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) sobre o #228. As cópias com itens de evento preparados ficam separadas dos saves para testar os roteiros.
 
+## 13/12/2026 · Publicação do #228
+
+A IA 6 baixou a Normal e a Hard após a [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49172428775). Os [dois arquivos e o manifesto](ia6-kanto/portos-228/publicacao-228.json) coincidiram com a campanha de `6b8a9bc9`. Os [44 duelos com SAVE e Continue](ia6-kanto/portos-228/README.md) usam esse par sem patches adicionais.
+
 ## 13/12/2026 · Publicação do #226 e verificação dos portos
 
 Baixei os dois GBAs da [publicação do #226](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) e comparei os arquivos com a raiz de [roms/](../roms/README.md). A Normal `51239ba9` e a Hard `65899419` coincidiram byte a byte. O ajuste seguinte afeta os testes históricos e os documentos. O par e as somas continuam idênticos.

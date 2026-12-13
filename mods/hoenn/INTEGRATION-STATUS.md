@@ -10,6 +10,8 @@ O #228 aplica [Harden para Metapod](gen1-4-golpes-iniciais/README.md) após os r
 
 O teste de campanha da IA 2 preserva o par do #228. [Baterias abertas após os dois títulos](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Comparação de Normal e Hard](../../Aqui/provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
 
+No #228, a IA 6 comparou o [par público](../../Aqui/ia6-kanto/portos-228/publicacao-228.json) com a pasta de ROMs e testou [derrotas e revanches](../../Aqui/ia6-kanto/portos-228/README.md). A montagem permaneceu igual.
+
 ### Histórico do #226 e do #227
 
 Consulte o [guia de downloads](../../roms/README.md) e o [histórico da IA 1](../../Aqui/IA1-INTEGRACAO-GEN1-4.md). Em 13/12, os dois arquivos publicados correspondiam ao #221. O [ajuste dos golpes dos rivais](gen1-4-rivais-golpes/README.md) já integra a montagem do #226. O teste compara o par da raiz de `roms/` com o do player e os [hashes de Jogar e Baixar](versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json). Após o merge, os dois downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram com os GBAs de `roms/`. Os verificadores avulsos de PWT e Sootopolis usam a base histórica compartilhada e mantêm os hashes originais.
