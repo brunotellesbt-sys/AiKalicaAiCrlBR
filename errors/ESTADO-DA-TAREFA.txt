@@ -18,6 +18,10 @@ IA 1 · Integração dos bilhetes e de Birth Island
 
 Pedido literal do autor — “Continue”. A campanha #188 podia encerrar a distribuição do Eon Ticket sem o item e permitia duas capturas de Deoxys. A IA 1 integrou o BPS do #190 que já incorpora o #189. Nas duas edições, uma entrega pendente sobreviveu à bolsa cheia e ao SAVE. Quem já tinha o bilhete continuou com um. O save antigo em que a entrega já tinha sido consumida continuou sem o item. A prova da Galactic preserva cada recompensa obtida ao liberar uma vaga por vez e usa uma cópia do save para falar com o cientista. Relatórios e hashes em mods/hoenn/gen1-4-birth-island/.
 
+13/12/2026 · IA 4 · Piso aparente fora da caverna
+
+Pedido literal — “Continue”. Em 83.5, caminhar para a esquerda a partir da escada mostrava piso claro abaixo da parede. A peça repetida na borda também ocorria nos outros 13 vestíbulos. Duas cópias locais das definições corrigem a aparência. Ao trocar os índices, a retomada sem atualização em 83.0 trazia 150 blocos antigos. O controle e as baterias das duas edições estão em Aqui/provas-gen1-4/ia4/vestibulos. Os patches f67d2218 e fa4d5a12 incluem o #213 e usam como entrada o #210.
+
 12/12/2026 · IA 4 · Vista antiga sobre a praia
 
 Pedido literal — “Continue”. Na campanha do #210 faltava areia atrás de 14 formações e as outras quatro exibiam pequenos quadrados à direita. Após mudar o terreno, uma bateria em 92.36 (24, 10) ainda recolocava a rocha 0499 sobre a areia em (20, 9). As candidatas d881a8d5 e 73432616 restauram a vista das 18 ilhas no Continue e preservam a rotina anterior. Conferir a grade inteira ao reabrir, a areia nas diagonais e as faces externas mesmo onde a volta a pé já funciona. Detalhes em docs/design/ia4-contorno-cavernas-gen1-4.md. A praia 99.1 continua em teste separado até a integração da costa.
