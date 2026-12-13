@@ -1,5 +1,7 @@
 # Golpes de Scarlet e Violet nas duas Gen 1–4
 
+**Depois do #232.** A [IA 5 corrigiu 381 ocorrências de golpes manuais](manuais/README.md) e testou Frustration com três valores de amizade. O ensaio cobre 5.220 equipes da campanha e 61 adversários do PWT por edição.
+
 A [integração da IA 1](../../integracao-ia1-pos-221/README.md) mantém a progressão dos rivais do #226 ao aplicar a correção de Metapod. [Arquivos jogáveis](../../../roms/README.md)
 
 **Primeira auditoria do [plano do #203](../../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).** As duas edições do [#205](../../../mods/hoenn/gen1-4-surf-v12/manifest.json) já distinguem os golpes físicos, especiais e de status da amostra. Verificamos as tabelas compiladas e isolamos três golpes de Água em combate. Este lote acrescenta testes e provas. As ROMs continuam com os mesmos hashes.
@@ -70,7 +72,7 @@ Cada vetor no JSON traz os quatro IDs e depois os quatro valores de PP. O verifi
 ## O que ainda falta
 
 - Resolver a referência oficial de cada exceção e distinguir formas, transferências e acesso real a máquinas, tutores e creche.
-- Ampliar a amostra de equipes para treinadores comuns e PWT. Conferir selvagens, presentes, alvos, contato, efeitos e interações em batalha. Estender a verificação dos menus além de Swampert e Rotom.
+- Revisar as 385 ocorrências preservadas em 73 registros e validar confrontos pelos caminhos normais. Conferir selvagens, presentes, alvos, contato, efeitos e interações em batalha. Estender a verificação dos menus além de Swampert e Rotom.
 - Testar a campanha e os golpes de campo após qualquer ajuste. As outras três edições do plano não foram abertas nesta rodada.
 
 ## Reprodução

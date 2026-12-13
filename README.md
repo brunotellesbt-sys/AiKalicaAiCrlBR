@@ -2,6 +2,8 @@
 
 [Gen 1–4 Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS) · [Guia de downloads](roms/README.md)
 
+Nas duas Gen 1–4, [os treinadores comuns esperam o nível de aprendizado](Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) para usar golpes que só aprenderiam mais tarde. Dianne e Owen receberam repertórios corrigidos. O Wailmer de Lucas conserva um ataque desde o nível 1.
+
 Nas duas edições Gen 1–4, [a espuma acompanha os cantos norte de nove praias](Aqui/provas-gen1-4/ia4/curvas/README.md). A Moon-Dream Cave continua em Five Island. O [Metapod já começa com Harden](mods/hoenn/gen1-4-golpes-iniciais/README.md). A correção preserva a [progressão de golpes dos rivais](mods/hoenn/gen1-4-rivais-golpes/README.md). A publicação do [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) exige que o par reconstruído coincida com a pasta [roms/](roms/). [Alerta para as seis IAs em cada PR](roms/README.md#entrega-de-cada-pr)
 
 [Downloads do #228 conferidos com a pasta de ROMs](Aqui/ia6-kanto/portos-228/publicacao-228.json) · [Harden e 48 saves](Aqui/integracao-ia1-pos-221/README.md) · [Como retomar os duelos dos portos depois de perder](Aqui/ia6-kanto/portos-228/README.md)

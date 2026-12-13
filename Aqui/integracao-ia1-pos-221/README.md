@@ -1,15 +1,15 @@
 # IA 1 · Metapod após os rivais e 48 saves da campanha
 
-[Baixar Normal ou Hard](../../roms/README.md) · [Montagem e BPS para o #226](../../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Resultados do navegador](../../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)
+[Baixar Normal ou Hard](../../roms/README.md) · [Montagem e BPS para o #226](../../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Resultados do navegador no #228](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)
 
 Um Metapod criado diretamente começa com Harden e 30 PP. Se um antigo estiver sem golpe, faça uma cópia do save e leve dois Tiny Mushrooms ao tutor de Two Island. O jogo preserva o que já estava no save.
 
-| Edição | Publicação do #221 | Publicação do #226 | Esta revisão | Saves de teste |
+| Edição | Publicação do #221 | Publicação do #226 | #228 | Saves de teste |
 | --- | --- | --- | --- | --- |
 | Normal | `a889b106` | `51239ba9` | `37d8fa0f` | [24 partidas](provas/Normal.zip) |
 | Hard | `f2491fe4` | `65899419` | `1c5db7d2` | [24 partidas](provas/Hard.zip) |
 
-As conferências públicas de [#221](provas/publicacao-221.json) e [#226](provas/publicacao-226.json) registram os bytes recebidos na época. Os endereços do Pages acompanham a última publicação. Para a revisão atual, o montador recompõe o #226, aplica o BPS novo e compara toda a ROM com a mudança direta da rotina e com a [pasta de downloads](../../roms/SHA256SUMS). O #227 corrigiu os leitores de versões antigas. A prova local de Jogar e Baixar passou depois dessa integração.
+As conferências públicas de [#221](provas/publicacao-221.json) e [#226](provas/publicacao-226.json) registram os bytes recebidos na época. Os endereços do Pages acompanham a última publicação. No #228, o montador recompôs o #226, aplicou o BPS e comparou toda a ROM com a mudança direta da rotina e com as [somas da época](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593/roms/SHA256SUMS). O #227 corrigiu os leitores de versões antigas. A prova local de Jogar e Baixar passou depois dessa integração.
 
 Após o merge do #228, a IA 6 [comparou os dois downloads públicos com as ROMs desta revisão](../ia6-kanto/portos-228/publicacao-228.json) e [testou as quatro travas dos portos](../ia6-kanto/portos-228/README.md).
 
@@ -39,13 +39,13 @@ Por edição, as seis partidas públicas passaram para 96.6, salvaram, reabriram
 
 ## Repetir na raiz do repositório
 
-Com Python 3.11 ou superior e Pillow, confira as provas sem emulador. Para incluir a reconstrução, defina `base226` como a pasta dos GBAs originais do #226, com os nomes de `roms/`.
+Com Python 3.11 ou superior e Pillow, confira as provas sem emulador. Para incluir a reconstrução, defina `base226` como a pasta dos GBAs originais do #226, com os nomes de `roms/`. Para `base228`, extraia os arquivos do #228 conforme o [guia da IA 5](../../mods/hoenn/gen1-4-golpes-manuais/README.md).
 
 ```bash
 set -eu
 q=Aqui/integracao-ia1-pos-221
 python3 -B "$q/conferir.py"
-python3 -B "$q/conferir.py" --base226 "$base226"
+python3 -B "$q/conferir.py" --base226 "$base226" --saida "$base228"
 python3 -B tools/hoenn/gen1_4_downloads.py
 ```
 
@@ -68,11 +68,11 @@ do
     python3 Aqui/ia6-kanto/golpes-rivais/gerar.py "$d/estado.so" roms "$ed" "$d/rivais-$ed.gz"
     gzip -dc "$d/rivais-$ed.gz" > "$d/dados"
     gzip -dc "$q/provas/campo/rivais-$ed.gz" | cmp - "$d/dados"
-    python3 "$q/retomar_ia1.py" roms "$d/campo.so" "$d" "$ed"
-    python3 "$q/viagem.py" roms "$d/campo.so" "$d" "$ed"
+    python3 "$q/retomar_ia1.py" "$base228" "$d/campo.so" "$d" "$ed"
+    python3 "$q/viagem.py" "$base228" "$d/campo.so" "$d" "$ed"
 done
 python3 -S "$p/conferir_torneio.py" "$d" --roms "$base226" --rivais --gerar
-python3 "$q/migracao.py" roms "$d/campo.so" "$d/sea.json"
+python3 "$q/migracao.py" "$base228" "$d/campo.so" "$d/sea.json"
 ```
 
 Para reconstruir a amostra histórica a partir do #221, aponte `base221` para os dois arquivos dessa versão e use o mesmo diretório temporário.

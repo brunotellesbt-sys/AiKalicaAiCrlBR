@@ -4,12 +4,12 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `fe1a2fa3` | Espuma contínua nos cantos norte de nove ilhas. Inclui Harden do #228 e rivais do #226. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `0d06695c` | Mesmas curvas de areia e ajustes de batalha na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `9b53fa78` | Golpes conforme o nível, incluindo Dianne, Owen e Lucas. Mantém a espuma nas nove ilhas, Harden e os rivais. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `968917b6` | Mesmas curvas de areia e ajustes de batalha na dificuldade Hard. |
 
-[Hashes completos](SHA256SUMS) · [Curvas de areia e BPS do #228 para esta revisão](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
+[Hashes completos](SHA256SUMS) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 
-Guarde uma cópia do save e abra pelo Continue antes da luta. Estes arquivos já incluem o ajuste. Para atualizar o #226 em duas etapas, aplique primeiro o BPS da [pasta rivais](../mods/hoenn/gen1-4-golpes-iniciais/rivais/) e depois o das curvas, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
+Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas e o dos golpes dos treinadores nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 

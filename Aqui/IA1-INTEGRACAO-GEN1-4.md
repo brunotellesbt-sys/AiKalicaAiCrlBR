@@ -1,8 +1,12 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-## IA 4 · Curvas de areia sobre o #228
+## IA 5 · Golpes dos treinadores após o #232
 
-A [montagem](../mods/hoenn/gen1-4-curvas-praia/README.md) exige o par do #228 após Harden. O player local abriu a Normal `fe1a2fa3` e a Hard `0d06695c` e validou seus downloads. [Hashes desta revisão](../roms/SHA256SUMS) · [Relatório do navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) · [Provas de campo](provas-gen1-4/ia4/curvas/README.md)
+A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #232 antes do ajuste dos treinadores. A [pasta de downloads](../roms/README.md) contém Normal `9b53fa78` e Hard `968917b6`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A IA 1 ainda precisa conferir o Pages após a publicação.
+
+## Histórico do #232 · IA 4 · Curvas de areia sobre o #228
+
+A [montagem](../mods/hoenn/gen1-4-curvas-praia/README.md) exige o par do #228 após Harden. O player local abriu a Normal `fe1a2fa3` e a Hard `0d06695c` e validou seus downloads. [Hashes do #232](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4aca5b6637331ff7e07ef29be1fd74815b31f6ef/roms/SHA256SUMS) · [Relatório do navegador](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4aca5b6637331ff7e07ef29be1fd74815b31f6ef/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) · [Provas de campo](provas-gen1-4/ia4/curvas/README.md)
 
 A IA 1 deve comparar a publicação após o merge com o par acumulado. A migração para Lavender permanece fora da montagem. Os resultados da campanha do #228 a seguir identificam aquela revisão.
 

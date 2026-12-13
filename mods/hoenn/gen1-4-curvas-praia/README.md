@@ -2,12 +2,14 @@
 
 A espuma da água agora acompanha os três degraus de cada curva noroeste e nordeste nas ilhas Cave00 a Cave07 e Cave14. As outras nove já usavam as peças de canto. A entrada da Moon-Dream continua em Five Island, com areia atrás da montanha.
 
-| Edição | SHA-256 do arquivo em roms/ nesta entrega |
+| Edição | SHA-256 no #232 |
 | --- | --- |
-| [Normal](../../../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `fe1a2fa3641aad8a27632594ff3a2e2fea229ef579995ac41dccecbe6289be32` |
-| [Hard](../../../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `0d06695c3bc52a4614373cc3bcd9c09432dc291cc2b6d25105efe45aa65480ef` |
+| [Normal](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4aca5b6637331ff7e07ef29be1fd74815b31f6ef/roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `fe1a2fa3641aad8a27632594ff3a2e2fea229ef579995ac41dccecbe6289be32` |
+| [Hard](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4aca5b6637331ff7e07ef29be1fd74815b31f6ef/roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `0d06695c3bc52a4614373cc3bcd9c09432dc291cc2b6d25105efe45aa65480ef` |
 
 ## Reproduzir a montagem
+
+Esta etapa fornece o par do #232 para os [golpes dos treinadores](../gen1-4-golpes-manuais/README.md). Defina `base232` conforme aquele guia para comparar com as ROMs da época.
 
 Use uma cópia da distribuição do #228, com os nomes dos arquivos mantidos. A pasta indicada por `BASE` deve conter as duas ROMs de entrada. Os [dois BPS](manifest.json) são específicos de cada edição. Quem baixar os jogos desta revisão já recebe a mudança.
 
@@ -20,7 +22,7 @@ cmp "$mod/manifest.json" "$out/manifest.json"
 for ed in Normal Hard; do
     cmp "$mod/$ed.bps" "$out/$ed.bps"
     nome=Pokemon-Journey-Gen1-4-$ed.gba
-    cmp "$out/$nome" "roms/$nome"
+    cmp "$out/$nome" "$base232/$nome"
 done
 python3 tools/hoenn/gen1_4_downloads.py
 python3 -m unittest discover -s tools/hoenn -p test_gen1_4_curvas.py -v

@@ -2,7 +2,11 @@
 
 ## Distribuição da Gen 1–4
 
-A montagem da Gen 1–4 termina com as [curvas de areia](gen1-4-curvas-praia/README.md) sobre o #228. Os resultados são Normal `fe1a2fa3` e Hard `0d06695c`. O player compara cada arquivo com [roms/](../../roms/README.md) antes de servir o download.
+O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228, as curvas do #232 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). O [manifesto final](gen1-4-golpes-manuais/manifest.json) define Normal `9b53fa78` e Hard `968917b6`. A comparação byte a byte com `roms/` passou na montagem local.
+
+### #232 · Curvas de areia
+
+A IA 4 aplicou as [curvas de areia](gen1-4-curvas-praia/README.md) sobre o #228. Os resultados dessa etapa foram Normal `fe1a2fa3` e Hard `0d06695c`. O player compara cada arquivo com [roms/](../../roms/README.md) antes de servir o download.
 
 ### #228 · Harden
 
