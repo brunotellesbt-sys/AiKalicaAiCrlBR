@@ -8,7 +8,7 @@ Nas candidatas sobre o #215, A concluiu Kanto e B concluiu Hoenn. A mãe entrego
 
 [Continuar antes ou depois da Creation Cave](provas-ia2-gen1-4/crise-sootopolis/DUAS-LIGAS.md) · [Normal com dois títulos](provas-ia2-gen1-4/crise-sootopolis/segundo-hall/Normal.zip) · [Hard com dois títulos](provas-ia2-gen1-4/crise-sootopolis/segundo-hall/Hard.zip)
 
-Para retomar, usar as baterias de dois títulos nas duas ordens. Conferir os encontros itinerantes e os bilhetes das ilhas. A avaliação de dificuldade ainda precisa de equipes com níveis próximos.
+Para retomar, usar as baterias de dois títulos nas duas ordens. Conferir as viagens com os bilhetes das ilhas e o vínculo entre a cor da TV e o encontro de Southern Island. A avaliação de dificuldade ainda precisa de equipes com níveis próximos.
 
 ## 12/12/2026 · Da 23ª insígnia ao Hall da Fama
 

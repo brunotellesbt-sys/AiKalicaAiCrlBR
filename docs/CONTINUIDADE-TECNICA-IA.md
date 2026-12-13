@@ -64,7 +64,9 @@ Pedido literal do autor — “Continue”. Concluí os dois títulos e Porygon 
 
 [Partidas, scripts e reprodução](../Aqui/provas-ia2-gen1-4/crise-sootopolis/DUAS-LIGAS.md) em `Aqui/provas-ia2-gen1-4/crise-sootopolis`. São 92 gravações novas e 500 telas. As duas ordens conservam os títulos, o S.S. Ticket e a escolha da TV. O epílogo conserva o quarteto no PC. Usei avanço rápido, texto FAST, deslocamentos assistidos e quatro Master Balls extras por cópia no quarteto. A fonte histórica opcional C8 reproduz os mesmos dez erros de autenticação na referência `23535967`. A [lista dos nove marcadores](../mods/hoenn/phione-egg/ecologia/regressoes-c8.json) coincide.
 
-A IA 1 ainda precisa incorporar os BPS e validar o Pages. Para a IA 2, partir de `segundo-hall/{Normal,Hard}.zip` e `A/dois-titulos.sav` ou `B/dois-titulos.sav`. Conferir o encontro itinerante e os bilhetes das ilhas, depois a dificuldade com equipes de níveis próximos.
+Depois da abertura do #219 em `ccdc8300`, a simulação local de integração com os PRs #216, #217 e #218 terminou sem conflito. Na revisão `fe1fb38c` do #216, isolei os 12.642 bytes que diferem do #213 em cada edição. Apliquei essa diferença sobre o #215 e o reparo deste PR nas duas ordens. Os resultados locais foram idênticos, Normal `a889b106` e Hard `f2491fe4`. As quatro lutas de controle de Lorelei e as quatro sequências de Porygon e do quarteto passaram também nessa composição. Os arquivos publicados como prova neste PR continuam identificados pelas candidatas do #219 sobre o #215.
+
+A IA 1 ainda precisa incorporar os BPS e validar o Pages. Para a IA 2, partir de `segundo-hall/{Normal,Hard}.zip` e `A/dois-titulos.sav` ou `B/dois-titulos.sav`. Conferir os bilhetes e os encontros de ilha. As rotas mantêm os encontros errantes desativados. Avaliar depois a dificuldade com equipes de níveis próximos.
 
 ## 12/12/2026 · IA 2 chega ao Hall da Fama e retoma na v12
 

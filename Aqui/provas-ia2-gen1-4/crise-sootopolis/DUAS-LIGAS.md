@@ -13,8 +13,8 @@ Use uma cópia do SAV da sua edição. Cada ZIP tem as pastas `A` e `B`. O prime
 
 | Partida | Primeiro título | Segundo título | TV | Ordem do pós-jogo |
 | --- | --- | --- | --- | --- |
-| A | Hoenn | Kanto | Vermelho, Latias | Porygon, depois as quatro capturas |
-| B | Kanto | Hoenn | Azul, Latios | Quatro capturas, depois Porygon |
+| A | Hoenn | Kanto | Vermelho | Porygon, depois as quatro capturas |
+| B | Kanto | Hoenn | Azul | Quatro capturas, depois Porygon |
 
 Os 92 SAVs e 500 PNGs desta rodada estão nos sete pares de ZIPs. Os prefixos SHA-256 abaixo identificam os pontos de retomada nas candidatas sobre o #215.
 
@@ -25,7 +25,7 @@ Os 92 SAVs e 500 PNGs desta rodada estão nos sete pares de ZIPs. Os prefixos SH
 
 ### Família e Ligas
 
-Depois de Hoenn, a mãe entrega um S.S. Ticket. A TV abre a escolha de cor. O professor Birch espera na saída e acompanha Red ao laboratório. Em B, antes de vencer Hoenn, a mãe oferece descanso e o professor permanece ausente. A visita repetida após SAVE e Continue preservou uma unidade do bilhete e a escolha da TV. O evento não se repetiu ao retornar com o segundo título em A. O S.S. Ticket é o item 727. O Eon Ticket é outro item. O teste verifica a seleção do Pokémon itinerante e a ativação do evento. O encontro em campo com ele ainda precisa ser jogado.
+Depois de Hoenn, a mãe entrega um S.S. Ticket. A TV abre a escolha de cor. O professor Birch espera na saída e acompanha Red ao laboratório. Em B, antes de vencer Hoenn, a mãe oferece descanso e o professor permanece ausente. A visita repetida após SAVE e Continue preservou uma unidade do bilhete e a escolha da TV. O evento não se repetiu ao retornar com o segundo título em A. O S.S. Ticket é o item 727. O Eon Ticket é outro item. O teste verifica a escolha da cor e a conclusão da cena. O [código da família](../../../tools/hoenn/prepare_family_postgame.py) mantém os encontros errantes desativados nas rotas. O [roteiro do cartógrafo](../../roteiros-gen1-4/eventos-originais.md#latias-e-latios) prevê reabri-los depois do capítulo e ainda depende de revisão. Na versão atual, os [testes da IA 5](../../ia5-camaras-e-treino/bilhetes/README.md#latias-e-latios) associam vermelho a Latios em Southern Island e azul a Latias na ilha.
 
 | Bilhete | Escolha de cor | Segundo Hall |
 | --- | --- | --- |
