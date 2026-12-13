@@ -2,6 +2,8 @@
 
 [Baixar Gen 1–4 Normal](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba) · [Baixar Gen 1–4 Hard](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba) · [SHA-256 da publicação](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)
 
+A revisão das curvas de areia inclui os ajustes de batalha do #228. Compare os hashes publicados com a [Normal e a Hard de roms/](../../../roms/README.md) para identificar a versão do player.
+
 A tabela e o ZIP desta pasta documentam as bases da camada 172. O [guia de downloads](../../../roms/README.md) explica como o Pages monta a campanha a partir delas.
 
 ## Histórico da camada 172

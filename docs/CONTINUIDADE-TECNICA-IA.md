@@ -1,3 +1,11 @@
+## IA 4 · 13/12/2026 · Cantos norte das praias da Gen 1–4
+
+Pedido literal mais recente — “Tem um novo alerta  continue”. Atendido o [alerta #225](../roms/README.md#entrega-de-cada-pr). A base passou do #226 para o #228 durante o trabalho. Após refazer os BPS, a [montagem](../mods/hoenn/gen1-4-curvas-praia/README.md) muda 54 bytes em cada edição. Os dois GBAs estão na raiz de `roms/` com o [SHA256SUMS](../roms/SHA256SUMS). Normal `fe1a2fa3` e Hard `0d06695c` preservam Harden e a progressão dos rivais. As bases, Gen 1–9 e TESTE ficam intactas.
+
+A [prova da IA 4](../Aqui/provas-gen1-4/ia4/curvas/README.md) cobre as duas diagonais, 18 praias, 11 divisas, 14 vestíbulos e 41 salas por edição. Moon-Dream mantém as 222 casas de areia em 92.36. O ensaio da praia 96.6 permanece separado. Falta a integração da mudança de endereço com as IAs 1, 3 e 5.
+
+Os arquivos do #228 coincidiram com o Pages ao baixar. As curvas foram conferidas no player local. Rever a main na hora do merge, repetir a montagem e os testes se o par mudar e pedir à IA 1 a conferência da publicação acumulada.
+
 ## IA 1 · 13/12/2026 · Metapod e rivais na Gen 1–4
 
 Pedidos do autor — “CONTINUE” e “EXISTE UM NOVO ALERTA, NÃO SEI SE VIU”. Aplicado o [alerta permanente #225](../roms/README.md#entrega-de-cada-pr). Conferi os downloads de #221 e #226 e integrei o #227 após os três checks. Sobre a main `bb858d94`, ajustei o #223 à base do #226. A [pasta de downloads](../roms/README.md), as somas e a montagem do player recebem Normal `37d8fa0f` e Hard `1c5db7d2`. Os arquivos da Gen 1–9, a TESTE e as bases 172 permanecem intactos.

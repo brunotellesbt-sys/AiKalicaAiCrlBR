@@ -1,5 +1,7 @@
 # Praias das 18 cavernas · Gen 1–4
 
+O material abaixo documenta o #213. Na revisão posterior ao #228, a IA 4 [completou as curvas e repetiu os percursos](../curvas/README.md). A entrada da Moon-Dream na campanha permanece em Five Island.
+
 [Normal](Normal.json) · [Hard](Hard.json) · [Telas, mapas inteiros e registros](provas.zip) · [BPS e hashes](../../../../mods/hoenn/gen1-4-fachadas/README.md)
 
 ## A foto da Moon-Dream Cave
