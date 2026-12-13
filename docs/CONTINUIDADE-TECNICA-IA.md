@@ -4,6 +4,8 @@ Pedido literal do autor — “Continue verifique o novo alerta”. Conferi o [a
 
 O [relatório de campo](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) liga o ZIP `fad63023` aos dois cartuchos. Em cada edição foram testadas seis travessias de ida e volta, 35 saves, os encontros, as marcas dos peixes, as portas e as capturas de Cresselia, Darkrai e Shaymin. A v13 renova o fundo do mar 90.0 ao retomar um save v12. As posições e os recursos preparados estão discriminados nas provas. Passaram 1.291 testes de Hoenn, 35 das quatro suítes complementares, 21 verificações de Surf e o navegador nas cinco edições.
 
+A atualização da main até o #229 (`5d9b37fd`) preservou os bytes das duas entradas do #228. Os 16 testes do acervo da IA 2 passaram separadamente. O pacote local do Pages reproduziu os dois GBAs e o Atlas `b906f347` byte a byte.
+
 Ficam pendentes a comparação com a publicação efetiva do Pages e os percursos fora do trecho. A praia é adicional aos 944 mapas históricos. Retomar o [inventário da IA 3](../Aqui/provas-gen1-4/ia3/README.md) sem atribuir conclusão aos 348 restantes.
 
 ## IA 1 · 13/12/2026 · Metapod e rivais na Gen 1–4
