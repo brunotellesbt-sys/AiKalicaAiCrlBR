@@ -13,7 +13,7 @@ Guarde uma cópia do save e abra pelo Continue antes da luta. Estes arquivos já
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 
-**Conferência de 13/12 após o merge do #228.** Os [downloads do Pages](../Aqui/ia6-kanto/portos-228/publicacao-228.json) coincidiram byte a byte com as duas ROMs da tabela. A rodada de [derrotas e revanches](../Aqui/ia6-kanto/portos-228/README.md) acrescenta provas, um verificador e guias. O jogo e os hashes permanecem os do #228.
+**Portos no #228.** Os [downloads do Pages](../Aqui/ia6-kanto/portos-228/publicacao-228.json) coincidiram byte a byte com as duas ROMs do #228, antes das curvas de areia. A rodada de [derrotas e revanches](../Aqui/ia6-kanto/portos-228/README.md) acrescenta provas, um verificador e guias. O #231 preservou os arquivos do #228.
 
 **Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os arquivos do #226, Normal `51239ba9` e Hard `65899419`. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
 
