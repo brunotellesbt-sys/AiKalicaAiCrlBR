@@ -4,7 +4,9 @@
 
 Pedido literal — “Tem um novo alerta, continue”. Conferi o #225. Em cada PR, revisar os documentos afetados e conferir a main e os dois jogos em roms/. Quando o jogo mudar, entregar os dois arquivos na raiz de roms/, as somas, a montagem e as provas no mesmo PR. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 coincidem byte a byte com os downloads do Pages do #226.
 
-A IA 1 integrou a correção do #219 no #221. Reabri quatro baterias e confirmei a estreia de Lorelei em A e a revanche em B. Nas quatro partidas após o epílogo de Porygon, faltam o distribuidor de Oldale e os destinos das duas ilhas em Lilycove. Provas em Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-226, geradas por ilhas.py e verificadas por conferir_ilhas.py. Próximo passo — testar as viagens em cópias com os requisitos preparados e separar essas provas das entregas de campanha. A dificuldade com níveis próximos continua pendente.
+A IA 1 integrou o #219 no #221. As quatro partidas abriram a estreia ou a revanche correta de Lorelei. Após Porygon, o distribuidor não apareceu em Oldale e o porto só ofereceu Slateport e sair. O arquivo lilycove.sav preserva essa situação. Em cópias separadas preparei a distribuição do Eon Ticket e, depois de Southern Island, o mapa e a autorização de Faraway. As quatro partidas mantiveram Latios em A ou Latias em B e Mew no PC após voltar. O #227 preservou os dois GBAs.
+
+[Viagens, controles e 32 saves](provas-ia2-gen1-4/crise-sootopolis/ilhas-226/README.md) · ilhas.py e conferir_ilhas.py · ZIPs de viagem Normal a178281c e Hard 875bb66c. As duas entregas pela história aguardam decisão sobre o cartógrafo e a marinheira. Quando estiverem disponíveis, repetir o percurso sem preparar os itens. Próxima avaliação independente — comparar Normal e Hard com equipes de níveis próximos.
 
 ## 13/12/2026 · Dois títulos nas quatro campanhas
 

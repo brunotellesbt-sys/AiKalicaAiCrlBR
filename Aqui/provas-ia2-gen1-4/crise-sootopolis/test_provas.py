@@ -10,6 +10,7 @@ import conferir_criacao
 import conferir_duas_ligas
 import conferir_galactic
 import conferir_hall
+import conferir_ilhas
 import conferir_resgate
 import conferir_retorno
 import conferir_segundo_hall
@@ -19,7 +20,7 @@ from conferir_crise import ROOT, digest
 
 
 class ProofTest(unittest.TestCase):
-    def reject(self, stage, module, edit):
+    def reject(self, stage, module, edit, **kwargs):
         with ZipFile(ROOT / stage / "Hard.zip") as z:
             data = json.loads(z.read("A/resultado.json"))
             edit(data)
@@ -30,7 +31,21 @@ class ProofTest(unittest.TestCase):
                 return z.read(name)
 
             with self.assertRaises(ValueError):
-                module.verify(read, "Hard", "A")
+                module.verify(read, "Hard", "A", **kwargs)
+
+    def test_viagens_do_pos_jogo(self):
+        for case, key, old, new in [
+            ("balcao", "destinos", [0, 6], [0, 2, 6]),
+            ("viagem", "destinos", [0, 2, 5, 6], [0, 2, 6]),
+            ("viagem", "especie", 381, 380),
+            ("viagem", "preparar", "distribuicao-eon", "sem-preparo"),
+            ("viagem", "master_balls_adicionadas", 1, 2),
+        ]:
+            with self.subTest(case=case, key=key):
+                def edit(data, key=key, old=old, new=new):
+                    next(e for e in data["etapas"] if e.get(key) == old)[key] = new
+
+                self.reject("ilhas-226/" + case, conferir_ilhas, edit, case=case)
 
     def test_continue_em_kanto_sem_regiao(self):
         def edit(d):

@@ -1,14 +1,16 @@
 """Retoma as baterias da IA 2 nas ROMs de distribuição do #226."""
 
-from functools import partial
 import json
 import sys
+from functools import partial
 
 from aurora import stock, talk
+from criacao import KEYS, supply, throw
 from duas_ligas import MOD, ROOT, Regional, execute, validate
 from lorelei import duel
 
 # isort: split
+from jornada import BATTLE, BATTLE_MENU, MAIN
 from seguir import DOWN, LEFT, RIGHT, UP, A
 
 sys.path.insert(0, str(MOD / "gen1-4-dewford-ivs"))
@@ -77,6 +79,13 @@ def check_port(g):
     talk(g, "vizinha", cancel=True)
     no_event(g)
     harbor(g)
+    menu = destinations(g)
+    assert menu == [0, 6]
+    g.checkpoint("lilycove")
+    no_event(g)
+
+
+def destinations(g):
     g.press(UP, 2, 22)
     g.press(A, wait=160)
     g.capture("bilheteria")
@@ -90,18 +99,114 @@ def check_port(g):
     g.press(0, 40, 0)
     menu = [g.c.read8(0x030018B8 + i) for i in range(7)]
     g.capture("destinos")
-    assert menu[: menu.index(255)] == [0, 6]
-    g.steps[-1]["destinos"] = menu[: menu.index(255)]
+    menu = menu[: menu.index(255)]
+    g.steps[-1]["destinos"] = menu
     for _ in range(20):
         if g.unlocked():
             break
         g.press(2, wait=90)
     assert g.unlocked() and g.location() == PORT
-    g.checkpoint("lilycove")
+    return menu
+
+
+# Percursos dos testes de bilhetes e Lavender da IA 5.
+SOUTH = "URRUUUUURRRRURRRRRUUUUUUULLLLLDLLLULUU"
+FAR = "URRUUUUUUUURUUURUUUUUULLDDDLDDDLDDDLLUUUULUUUUUUULUUURRRRRURUUULLLLLLUUUURRRRRRDRDRRRRRRUU"
+FOREST = "UUUUUUURRRRRRLLDRLL"
+
+
+def route(g, keys, reverse=False):
+    if reverse:
+        keys = keys[::-1].translate(str.maketrans("UDLR", "DURL"))
+    for key in keys:
+        g.step(KEYS[key])
+
+
+def catch(g, species, flag, direction):
+    c = g.c
+    assert not g.flag(flag)
+    g.press(direction, 2, 22)
+    g.press(A, wait=140)
+    g.capture(f"encontro-{species}")
+    for _ in range(110):
+        if c.read32(MAIN) == BATTLE and c.read32(0x030024FC) == BATTLE_MENU:
+            break
+        g.press(A, wait=42)
+    else:
+        raise AssertionError(("encontro", species))
+    throw(g, species, flag, 0)
+
+
+def boat(g, name, destination, point, face=UP):
+    talk(g, name, face=face)
+    g.press(0, 220, 0)
+    g.capture(name + "-chegada")
+    assert g.location() == destination and g.position() == point and g.unlocked()
+
+
+def voyage(g):
     no_event(g)
+    svc = Services(g)
+    # Somente a distribuição externa é preparada. O atendente faz a entrega.
+    g.steps.append({"preparar": "distribuicao-eon", "entrada": len(g.inputs)})
+    svc.native(0x0811E534, PENDING, 1)
+    assert g.var(PENDING) == 1 and not g.flag(EON) and stock(g) == [(727, 1)]
+    oldale(g, pending=True)
+    assert g.var(PENDING) == 0 and g.flag(EON) and stock(g) == [(727, 1), (728, 1)]
+    g.checkpoint("eon")
+    harbor(g)
+    boat(g, "southern", (26, 9), (13, 22))
+    assert g.flag(SHOWN_EON) and not g.flag(SHOWN_MAP)
+    supply(g, 1)
+    route(g, SOUTH)
+    assert g.position() == (15, 6)
+    g.press(UP, 12, 225)
+    assert g.location() == (26, 10)
+    route(g, "UUUUULU")
+    assert g.position() == (13, 12)
+    dex = 380 if g.meta["ordem"] == "B" else 381
+    catch(g, dex, 0x1C9, UP)
+    g.checkpoint("lati")
+    assert g.flag(0x1C9)
+    route(g, "UUUUULU", reverse=True)
+    g.press(DOWN, 12, 225)
+    g.capture("volta-sul")
+    assert g.location() == (26, 9)
+    route(g, SOUTH, reverse=True)
+    boat(g, "retorno-sul", PORT, (8, 11), DOWN)
+    g.checkpoint("porto")
+    assert not g.flag(MAP) and not g.flag(SHOWN_MAP)
+    # Não há entrega do arco da marinheira nestas partidas.
+    g.steps.append({"preparar": "old-sea-map-e-autorizacao", "entrada": len(g.inputs)})
+    assert svc.native(0x0816869C, 731, 1)
+    svc.native(0x0811E630, MAP)
+    assert stock(g) == [(727, 1), (728, 1), (731, 1)] and g.flag(MAP)
+    g.checkpoint("mapa")
+    boat(g, "faraway", (26, 56), (13, 38))
+    assert g.flag(SHOWN_MAP)
+    supply(g, 1)
+    route(g, FAR[:-1])
+    g.press(UP, 12, 225)
+    assert g.location() == (26, 57)
+    route(g, FOREST)
+    g.capture("esconderijo")
+    catch(g, 151, 0x1CA, DOWN)
+    g.checkpoint("mew")
+    assert g.flag(0x1CA) and g.flag(0x1C9)
+    route(g, FOREST, reverse=True)
+    g.press(DOWN, 12, 225)
+    assert g.location() == (26, 56)
+    route(g, FAR[:-1], reverse=True)
+    boat(g, "retorno-faraway", PORT, (8, 11), DOWN)
+    g.checkpoint("retorno")
+    assert g.flag(SHOWN_MAP) and g.flag(SHOWN_EON)
+    assert destinations(g) == [0, 2, 5, 6]
+    g.capture("cancelar")
+    assert stock(g) == [(727, 1), (728, 1), (731, 1)]
 
 
 CASES = {
+    "viagem": (voyage, "ilhas-226/balcao", "lilycove.sav"),
     "lorelei": (partial(duel, mode="corrigida"), "lorelei-publica", "entrada.sav"),
     "balcao": (check_port, "criacao", "criacao.sav"),
 }
