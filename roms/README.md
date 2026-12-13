@@ -4,12 +4,12 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `37d8fa0f` | Metapod começa com Harden. Mantém a progressão dos rivais do #226. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `1c5db7d2` | Mesma correção e progressão na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `0cb748e0` | Praia de Moon-Dream, saindo de Lavender, sobre o #228 |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `c839aff7` | Mesma travessia, com a dificuldade Hard preservada |
 
-[Hashes completos](SHA256SUMS) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
+[Hashes completos](SHA256SUMS) · [Mapa desta revisão](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Montagem e BPS](../mods/hoenn/gen1-4-lavender-lunar/README.md) · [Percursos no mGBA](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
 
-Guarde uma cópia do save e abra pelo Continue antes da luta. Estes arquivos já incluem o ajuste. Para atualizar uma cópia do #226, use o BPS da [pasta rivais](../mods/hoenn/gen1-4-golpes-iniciais/rivais/). Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
+Faça uma cópia do `.sav`, abra **Continue** e salve pelo menu. Do porto de Lavender siga para o norte e acompanhe a curva para leste. A praia leva a Cresselia e Darkrai. A entrada marítima antiga leva a Shaymin. As duas edições já incluem os golpes dos rivais e Harden. O BPS lunar avulso exige o arquivo da mesma edição do #228 (`37d8fa0f` ou `1c5db7d2`).
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 
