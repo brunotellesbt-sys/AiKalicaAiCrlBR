@@ -106,6 +106,12 @@ O mGBA completou os cinco concursos, as desistências nativas da arena do PWT e 
 
 Pedido do autor — “Continue”. A primeira chegada de Surf pela margem oeste terminava de volta ao mar após a despedida. A cena usava um passo para a esquerda na coluna zero. O reparo usa um giro no lugar nessa coluna. A chegada por terra conservou o passo original. O teste no mGBA abrange as duas edições, o SAVE e o Continue e as composições com a loja do #170 e os rivais do #174. A próxima rodada da IA 2 retoma os acessos de evento e o balanceamento da campanha. Evidências em Aqui/provas-ia2-gen1-4/acessos-dirigidos/. Hashes e patches em mods/hoenn/gen1-4-four-island/validation.json.
 
+13/12/2026 · IA 6 · Dificuldade da abertura nas Rotas 22 e 103
+
+Pedido literal do autor — “continue”. Branch ia6/iniciais-gen1-4 sobre b1126fd3. Em Aqui/ia6-kanto/iniciais/ ficam Normal.zip e Hard.zip com 24 saves, 12 capturas locais e os comandos e telas de 96 pares, além de matriz.tsv, SHA256SUMS e conferir.py. No #215 (c12ace17 e 80b6999d) houve 4 vitórias solo e 24 em dupla em 72 tentativas por grupo. No #221 (a889b106 e f2491fe4), os 24 saves abriram e houve 0 vitórias solo e 10 em dupla em 24 por grupo.
+
+Falta aferir uma variante restrita ao primeiro encontro, com níveis controlados e a avaliação das IAs 2 e 5. A série atual usa Red, duas escolhas de ataque e uma única captura por inicial e edição. Nove iniciais ganharam níveis ao capturar. Nenhuma mudança nas ROMs ou na distribuição.
+
 13/12/2026 · IA 6 · Primeiros encontros em Kanto e Hoenn
 
 Pedido do autor — “continue”. Branch ia6/primeiros-rivais-gen1-4, base 23535967. Em Aqui/ia6-kanto/primeiros-rivais ficam a matriz de 24 partidas, os registros de 48 vitórias assistidas com Continue, as 24 tentativas com o primeiro ataque e os seis novos desafios após derrota e Continue. Em mods/hoenn/gen1-4-pallet-welcome estão os BPS do #210, os hashes e a composição local com #212 e #213. A IA 1 integra a correção de texto. Próximo lote da IA 6 — contrastar os demais iniciais e uma captura local nas duas edições com a mesma progressão.

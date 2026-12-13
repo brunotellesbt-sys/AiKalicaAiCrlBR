@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+[Os seis iniciais em 192 duelos, com e sem captura local](iniciais/README.md) · [Matriz por edição e adversário](iniciais/matriz.tsv)
+
 [Primeiros rivais nas duas regiões, derrotas e retorno](primeiros-rivais/README.md) · [Chegada a Pallet com o inicial de Hoenn](../../mods/hoenn/gen1-4-pallet-welcome/README.md)
 
 [Quatro protagonistas em 24 partidas novas](quatro-aberturas/README.md) · [Correção da entrada das sete casas de Sevii](../../mods/hoenn/gen1-4-sevii-homes/README.md) · [Decisões dos roteiros](../roteiros-gen1-4/decisoes.md)
