@@ -43,6 +43,7 @@ def chain(
     *,
     build=GYM_BUILD,
     validate=transition,
+    after_event=None,
 ):
     path = f"{order}/"
     data = json.loads(read(path + "resultado.json"))
@@ -93,6 +94,8 @@ def chain(
         if "save" not in e:
             continue
         name, loc, point, rescue, titans = expected[n]
+        if after_event is not None:
+            state = after_event(name, state)
         save = e["save"]
         f = path + name + ".sav"
         resumed = steps[i + 1]

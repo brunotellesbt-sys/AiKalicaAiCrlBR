@@ -10,13 +10,9 @@ sys.path.insert(0, str(HERE.parents[2] / "tools/hoenn"))
 from build_gen1_4_good_rod import apply, bps, sha
 
 OFFSET = 0x1A7FF8
-OLD = bytes.fromhex(
-    "05240425614f3b681c575d5724042d04240c2d0c21002800ccf78cfd002804d15b4bad00eb58a400e058"
-)
+OLD = bytes.fromhex("05240425614f3b681c575d5724042d04240c2d0c21002800ccf78cfd002804d15b4bad00eb58a400e058")
 # Primeiros 42 bytes de .text em continue.s. O restante é alinhamento do linker.
-NEW = bytes.fromhex(
-    "624f3b6818795979fef764fb027d0021583a672a02d9793a032a00d80121014b197002e0d16700030000"
-)
+NEW = bytes.fromhex("624f3b6818795979fef764fb027d0021583a672a02d9793a032a00d80121014b197002e0d16700030000")
 
 
 def fix(source):
@@ -51,7 +47,7 @@ def build(edition, games, out, parent):
         raise ValueError(f"BPS incorreto para {edition}")
     (out / name).write_bytes(target)
     (out / f"{edition}.bps").write_bytes(patch)
-    return dict(parent_sha256=sha(source), bps_sha256=sha(patch), rom_sha256=sha(target))
+    return {"parent_sha256": sha(source), "bps_sha256": sha(patch), "rom_sha256": sha(target)}
 
 
 if __name__ == "__main__":
