@@ -25,6 +25,7 @@ MID = 'MAP_JOURNEYATLASMOONBEACH'
 ORIGIN, ENTRY = (761, 241), (34, 19)
 WIDTH, HEIGHT = 53, 56
 POINTS = {(96, 36), (97, 36), (97, 35), (98, 35), (99, 35), (99, 34), (99, 33)}
+V12_MARKER = '94b0cae286f5a5ddba5384c242659c60f5f9556bf6bf9b3767f046bdb5fcb637'
 PILOT = '32fa55ab62bae3fe128a44fc793ace182c1acf0d200deb0b719b7a91e745f4bb'
 
 
@@ -133,7 +134,11 @@ def migrate(text):
 def stage(directory):
     source = Source(directory)
     layer = Layer(directory, LAYER, PRIOR)
+    if sha256(source.read('.journey-' + PARENT)).hexdigest() != V12_MARKER:
+        raise ValueError('Unrecognized Surf v12 marker')
     if existing := layer.existing():
+        if (existing['parent'], existing['geometry_version'], existing['map']) != (PARENT, 13, [96, 6]):
+            raise ValueError('Unexpected Moon-Dream Beach marker')
         return existing
     parent = source.js('.journey-' + PARENT)
     if parent['geometry_version'] != 12 or parent['parent'] != SAVES:
