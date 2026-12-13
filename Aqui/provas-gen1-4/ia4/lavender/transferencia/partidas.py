@@ -49,7 +49,7 @@ def inputs(ed, proof, pairs):
                 yield f"praia-{x}", raw, BEACH, (x + 7, 55), 13
 
 
-def reopen(core, rom, cart, ed, tmp, out, proof, pairs):
+def reopen(core, rom, cart, ed, tmp, out, proof, pairs, *, target_version=None):
     report = {}
     for label, raw, room, xy, version in inputs(ed, proof, pairs):
         print(ed, label, flush=True)
@@ -66,7 +66,7 @@ def reopen(core, rom, cart, ed, tmp, out, proof, pairs):
                     digest = run.save_continue(save)
                     assert latest_save_block(save.read_bytes())[FLAGS] == old[FLAGS]
                 at(run, room, xy, surf)
-                assert run.var(0x40DC) == version
+                assert run.var(0x40DC) == (version if target_version is None else target_version)
                 layout = patch.ptr(cart.rom, patch.header(cart.rom, *room))
                 assert core.read32(0x02001AA0) == patch.BASE + layout
                 if room == BEACH:
@@ -105,6 +105,7 @@ def reopen(core, rom, cart, ed, tmp, out, proof, pairs):
                 "saved_sha256": digest,
                 "flags_sha256": sha256(old[FLAGS]).hexdigest(),
                 "version": version,
+                "after": run.var(0x40DC),
                 "room": room,
                 "position": xy,
                 "returned": [run.location(), run.position()],

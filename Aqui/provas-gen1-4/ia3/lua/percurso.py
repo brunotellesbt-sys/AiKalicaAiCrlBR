@@ -187,52 +187,57 @@ def replay(source, base, library, ed, out):
         report.update(rom=digest(rom), elf=digest(source/'pokeemerald.elf'),
                       template=digest(source/'pokeemerald.gba'), rules=rules,
                       blocks=bind_chart_and_blocks(Source(tmp), [CHANNEL, ISLAND], art))
-        for x in [3, 1, 2, 4, 5, 6]:
-            print(ed, 'coluna', x, flush=True)
-            seed = out/f'v12-{x}.sav'
-            assert digest(seed) == proof['cases'][x-1]['battery']
-            game = Run(core, rom, seed, tmp, table['CB2_Overworld'][0] | 1)
-            try:
-                point = (CHANNEL, x, 0)
-                origin = observe(game, table, view, point, True)
-                assert grid_word(core, x, -1) == 0x112b
-                game.save_continue(out/f'v13-{x}.sav')
-                assert origin == observe(game, table, view, point, True)
-                assert grid_word(core, x, -1) == 0x112b
-                if x == 3:
-                    cameras = report['cameras']
-                    cameras['sul'] = camera(game, table, out, 'sul')
-                    crossing(game, table, out, 'up')
-                else:
-                    game.walk('up', 1)
-                landing = (ISLAND, x+7, 55)
-                north = observe(game, table, view, landing, True)
-                if x in (1, 6):
-                    direction = 'left' if x == 1 else 'right'
-                    word = grid_word(core, x+7+CARDINAL[direction][0], 55)
-                    assert word == 0x1643, hex(word)
-                    game.press(BUTTONS[direction], 26, 36)
-                    assert north == observe(game, table, view, landing, True)
-                    image(core).save(out/f'recife-{direction}.png')
-                    report['bumps'].append([*north, direction, word])
-                if x == 3:
-                    cameras['norte'] = camera(game, table, out, 'norte')
-                    report['journey'] = journey(game, table, view, out)
-                    crossing(game, table, out, 'down')
-                else:
-                    game.walk('down', 1)
-                assert origin == observe(game, table, view, point, True)
-                if x == 3:
-                    cameras['retorno'] = camera(game, table, out, 'retorno')
-                    for key in ('words', 'phases'):
-                        assert cameras['sul'][key] == cameras['norte'][key] == cameras['retorno'][key]
-                    game.walk('down', 15)
-                    core.frames(45, 0)
-                    report['port'] = observe(game, table, view, ('JourneyRoute12Shipyard', 1, 1), True)
-                    image(core).save(out/'volta.png')
-                report['cases'].append([origin, north, origin])
-            finally:
-                core.stop()
+        round_trip(core, rom, tmp, table, view, proof, report, out)
+
+
+def round_trip(core, rom, tmp, table, view, proof, report, out):
+    ed = proof['edition']
+    for x in [3, 1, 2, 4, 5, 6]:
+        print(ed, 'coluna', x, flush=True)
+        seed = out/f'v12-{x}.sav'
+        assert digest(seed) == proof['cases'][x-1]['battery']
+        game = Run(core, rom, seed, tmp, table['CB2_Overworld'][0] | 1)
+        try:
+            point = (CHANNEL, x, 0)
+            origin = observe(game, table, view, point, True)
+            assert grid_word(core, x, -1) == 0x112b
+            game.save_continue(out/f'v13-{x}.sav')
+            assert origin == observe(game, table, view, point, True)
+            assert grid_word(core, x, -1) == 0x112b
+            if x == 3:
+                cameras = report['cameras']
+                cameras['sul'] = camera(game, table, out, 'sul')
+                crossing(game, table, out, 'up')
+            else:
+                game.walk('up', 1)
+            landing = (ISLAND, x+7, 55)
+            north = observe(game, table, view, landing, True)
+            if x in (1, 6):
+                direction = 'left' if x == 1 else 'right'
+                word = grid_word(core, x+7+CARDINAL[direction][0], 55)
+                assert word == 0x1643, hex(word)
+                game.press(BUTTONS[direction], 26, 36)
+                assert north == observe(game, table, view, landing, True)
+                image(core).save(out/f'recife-{direction}.png')
+                report['bumps'].append([*north, direction, word])
+            if x == 3:
+                cameras['norte'] = camera(game, table, out, 'norte')
+                report['journey'] = journey(game, table, view, out)
+                crossing(game, table, out, 'down')
+            else:
+                game.walk('down', 1)
+            assert origin == observe(game, table, view, point, True)
+            if x == 3:
+                cameras['retorno'] = camera(game, table, out, 'retorno')
+                for key in ('words', 'phases'):
+                    assert cameras['sul'][key] == cameras['norte'][key] == cameras['retorno'][key]
+                game.walk('down', 15)
+                core.frames(45, 0)
+                report['port'] = observe(game, table, view, ('JourneyRoute12Shipyard', 1, 1), True)
+                image(core).save(out/'volta.png')
+            report['cases'].append([origin, north, origin])
+        finally:
+            core.stop()
     report['files'] = {p.name: digest(p) for p in sorted(out.iterdir()) if p.is_file() and p.name != 'percurso.json'}
     (out/'percurso.json').write_text(json.dumps(report, indent=2)+'\n')
 

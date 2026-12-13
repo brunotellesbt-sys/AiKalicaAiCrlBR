@@ -90,12 +90,32 @@ def fixture(data, beach=BEACH):
         rom[start : start + len(blob)] = blob
         return start
 
+    layout, l = register_coast(rom, beach, add, struct.pack(f"<{W * H}H", *grid))
+    # Draw only the water beyond Sea000. Never change the 0x3ff cells in
+    # the active grid, the physical border API, or the shared graphics.
+    primary = ptr(rom, l + 16)
+    tiles = ptr(rom, primary + 12) + 16 * 0x12B
+    attr = struct.unpack_from("<H", rom, ptr(rom, primary + 16) + 2 * 0x12B)[0]
+    assert rom[0x135A44:0x135A54] == bytes.fromhex("01b40248844601bc6047c04679f5fe09")
+    source = (HERE / "diagonal.s").read_text()
+    source = source.replace("LANDING_LAYOUT", hex(patch.BASE + layout))
+    source = source.replace("WATER_TILES", hex(patch.BASE + tiles))
+    source = source.replace("WATER_LAYER", str((attr >> 12) & 3))
+    put_ptr(rom, 0x135A50, add(assemble(source)) | 1)
+    return rom
+
+
+def register_coast(rom, beach, add, blocks):
+    """Append one layout and its reciprocal edge without installing any pilot hooks."""
+    W, H = SIZE
+    assert len(blocks) == W * H * 2
+
     def address(off):
         return struct.pack("<I", off + 0x8000000)
 
     base = header(rom, 90, 0)
     l = ptr(rom, base)
-    t = add(struct.pack(f"<{W * H}H", *grid))
+    t = add(blocks)
     layout = add(
         struct.pack("<II", W, H)
         + rom[l + 8 : l + 12]
@@ -140,18 +160,7 @@ def fixture(data, beach=BEACH):
     group = add(rom[first:end] + address(h))
     put_ptr(rom, bank, group)
     put_ptr(rom, base + 12, link([(1, 1, 90, 2), (2, -7, *beach)]))
-    # Draw only the water beyond Sea000. Never change the 0x3ff cells in
-    # the active grid, the physical border API, or the shared graphics.
-    primary = ptr(rom, l + 16)
-    tiles = ptr(rom, primary + 12) + 16 * 0x12B
-    attr = struct.unpack_from("<H", rom, ptr(rom, primary + 16) + 2 * 0x12B)[0]
-    assert rom[0x135A44:0x135A54] == bytes.fromhex("01b40248844601bc6047c04679f5fe09")
-    source = (HERE / "diagonal.s").read_text()
-    source = source.replace("LANDING_LAYOUT", hex(patch.BASE + layout))
-    source = source.replace("WATER_TILES", hex(patch.BASE + tiles))
-    source = source.replace("WATER_LAYER", str((attr >> 12) & 3))
-    put_ptr(rom, 0x135A50, add(assemble(source)) | 1)
-    return rom
+    return layout, l
 
 
 def island(rom):

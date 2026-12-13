@@ -20,8 +20,7 @@ def bridge(path):
     return core
 
 
-def record(campaign, library, ed, folder):
-    manifest = ROOT/'mods/hoenn/gen1-4-varas-sevii/manifest.json'
+def record(campaign, library, ed, folder, manifest=ROOT/'mods/hoenn/gen1-4-varas-sevii/manifest.json'):
     expected = json.loads(manifest.read_bytes())[ed]['rom_sha256']
     assert digest(campaign) == expected
     folder.mkdir(parents=True, exist_ok=True)
