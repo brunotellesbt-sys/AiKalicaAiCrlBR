@@ -5,6 +5,7 @@ import unittest
 from copy import deepcopy
 from zipfile import ZipFile
 
+import conferir_aurora
 import conferir_criacao
 import conferir_duas_ligas
 import conferir_galactic
@@ -73,6 +74,14 @@ class ProofTest(unittest.TestCase):
 
             with self.assertRaisesRegex(ValueError, "cor"):
                 conferir_segundo_hall.verify(read, "Hard", "A")
+
+    def test_triangulo_incorreto(self):
+        def edit(d):
+            for e in d["etapas"]:
+                if e.get("tela", {}).get("arquivo") == "triangulo-3.png":
+                    e["tela"]["xy"] = [19, 12]
+
+        self.reject("aurora", conferir_aurora, edit)
 
     def test_especie_da_captura(self):
         def edit(d):

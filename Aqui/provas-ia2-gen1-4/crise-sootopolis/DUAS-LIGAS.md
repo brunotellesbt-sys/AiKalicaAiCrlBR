@@ -16,12 +16,22 @@ Use uma cópia do SAV da sua edição. Cada ZIP tem as pastas `A` e `B`. O prime
 | A | Hoenn | Kanto | Vermelho | Porygon, depois as quatro capturas |
 | B | Kanto | Hoenn | Azul | Quatro capturas, depois Porygon |
 
-Os 92 SAVs e 500 PNGs desta rodada estão nos sete pares de ZIPs. Os prefixos SHA-256 abaixo identificam os pontos de retomada nas candidatas sobre o #215.
+Os 104 SAVs e 604 PNGs desta rodada estão nos oito pares de ZIPs. Os prefixos SHA-256 abaixo identificam os pontos de retomada nas candidatas sobre o #215.
 
 | SAV | Normal A | Normal B | Hard A | Hard B |
 | --- | --- | --- | --- | --- |
 | Dois títulos | 614440b9b592 | 66392d12ed4f | 4871f78fd6a6 | 5b4de9ac9672 |
 | Criação | bcc31183c693 | b0933b0edf30 | f156e833e30c | 3ac1cdad1002 |
+
+### Birth Island
+
+Em uma cópia de cada partida de dois títulos, atravessei Mossdeep a pé a partir da frente do ginásio. Recusei o AuroraTicket, aceitei a segunda oferta e reabri o save. A nova conversa preservou um S.S. Ticket e um AuroraTicket. Depois de um atalho até a porta do porto em Lilycove, entrei no edifício e embarquei pelos controles. Na ilha, usei as onze posições do triângulo, capturei Deoxys com uma Master Ball acrescentada após o desembarque e salvei. Voltei de barco após reiniciar. A gravação em Lilycove manteve Castform e Deoxys no PC e os dois bilhetes na bolsa.
+
+[Normal](aurora/Normal.zip) · [Hard](aurora/Hard.zip). Em A ou B, extraia `aurora.sav` para jogar a viagem, `deoxys.sav` para retomar na ilha ou `lilycove.sav` para reabrir em frente ao porto. Esta sequência parte de `dois-titulos.sav`, separada do teste de Porygon. [Percurso de referência da IA 4](../../provas-gen1-4/ia4/deoxys/verificar.py) · [Sequência do triângulo](../../ia5-camaras-e-treino/lavender/provas.py)
+
+| Enigma | Combate | Depois da viagem |
+| --- | --- | --- |
+| ![Última posição do triângulo](aurora/triangulo-10.png) | ![Deoxys](aurora/batalha-386.png) | ![Retomada no porto](aurora/lilycove-continue.png) |
 
 ### Família e Ligas
 
@@ -49,7 +59,7 @@ Entrei em cada uma das quatro câmaras a pé, confirmei o encontro, usei a bola 
 
 As candidatas usam [o manifesto da correção sobre o #215](../../../mods/hoenn/gen1-4-regiao-continue/manifest.json). O primeiro ensaio, preservado no commit `cb1f674b`, utilizou a base do #210. O mGBA 0.10.5 rodou sem limitador e com texto FAST. Usei posicionamento assistido em viagens longas, inclusive para chegar ao Centro, às portarias e ao salão. Os saves anteriores já haviam usado Rare Candies e Master Balls. Para o quarteto, cada cópia recebeu quatro Master Balls no primeiro espaço livre sem remover as bolas anteriores. Não houve edição de títulos, vitórias, etapas da história ou capturas. A diferença de níveis entre Swampert e os cinco reservas ainda impede concluir o balanceamento de Normal e Hard.
 
-Na pasta deste documento, com Python e Pillow, execute os verificadores a seguir. Eles leem os SAVs de 128 KiB, conferem a bateria de origem, os 15 setores do registro anterior, o contador, os checksums, as telas e a sequência de controles. Os cenários de Lorelei e das seções especiais usam cópias à parte. Apenas `segunda-liga`, `segundo-hall` e `criacao` formam a continuação principal.
+Na pasta deste documento, com Python e Pillow, execute os verificadores a seguir. Eles leem os SAVs de 128 KiB, conferem a bateria de origem, os 15 setores do registro anterior, o contador, os checksums, as telas e a sequência de controles. Os cenários de Birth Island, de Lorelei e das seções especiais usam cópias à parte. Apenas `segunda-liga`, `segundo-hall` e `criacao` formam a continuação principal.
 
 ```sh
 set -eu
@@ -60,6 +70,7 @@ python3 conferir_lorelei.py --publica
 python3 conferir_lorelei.py
 python3 secoes.py
 python3 conferir_criacao.py
+python3 conferir_aurora.py
 python3 test_provas.py
 ```
 
@@ -75,4 +86,5 @@ python3 lorelei.py --publica Hard A "$BASE" "$PONTE" "$out/publica"
 python3 lorelei.py Hard A "$ROM" "$PONTE" "$out/corrigida"
 python3 secoes.py --jogar Hard A "$ROM" "$PONTE" "$out/secoes"
 python3 criacao.py Hard A "$ROM" "$PONTE" "$out/criacao"
+python3 aurora.py Hard A "$ROM" "$PONTE" "$out/aurora"
 ```

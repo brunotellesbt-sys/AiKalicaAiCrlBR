@@ -90,6 +90,13 @@ def capture(g, species, flag, face, left):
         g.press(A, wait=52)
     else:
         raise AssertionError(species)
+    throw(g, species, flag, left)
+    g.checkpoint(str(species))
+    assert "1" not in g.actors() and g.flag(flag)
+
+
+def throw(g, species, flag, left):
+    c = g.c
     assert c.read16(0x02000460) == species
     g.capture(f"batalha-{species}")
     g.steps[-1]["especie"] = c.read16(0x02000460)
@@ -122,19 +129,21 @@ def capture(g, species, flag, face, left):
         g.press(2, wait=120)
     assert g.unlocked() and c.read8(0x02000148) == 7 and g.flag(flag)
     assert balls(g) == [(1, 4), (2, 2)] + ([(4, left)] if left else [])
-    g.checkpoint(str(species))
-    assert "1" not in g.actors() and g.flag(flag)
 
 
-def quartet(g):
+def supply(g, amount):
     # Atalho de teste em cópia do save. Conservar as Poké Balls e Great Balls.
     assert balls(g) == [(1, 4), (2, 2)]
     c = g.c
     empty = c.read32(0x030052CC) + 0x1098
     assert c.read16(empty) == 0
     c.write16(empty, 4)
-    c.write16(empty + 2, c.read16(c.read32(0x030052D0) + 0xB4) ^ 4)
-    g.steps.append({"master_balls_adicionadas": 4, "entrada": len(g.inputs)})
+    c.write16(empty + 2, c.read16(c.read32(0x030052D0) + 0xB4) ^ amount)
+    g.steps.append({"master_balls_adicionadas": amount, "entrada": len(g.inputs)})
+
+
+def quartet(g):
+    supply(g, 4)
     g.locate(HALL, (13, 17))
     for i, (species, flag, approach, path, face) in enumerate(ROOMS):
         walk(g, approach)

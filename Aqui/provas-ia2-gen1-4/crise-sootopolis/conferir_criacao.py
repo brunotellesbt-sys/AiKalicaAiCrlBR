@@ -46,6 +46,15 @@ def storage(data, n, blue):
         check(flags(b, flag) == (i < n), f"captura {flag:#x}")
 
 
+def after_capture(raw, state):
+    # A captura pode dar experiência ao líder. Leia o nível no SAV.
+    # validate_save confronta também as identidades e os cinco reservas.
+    party = state["equipe"]
+    level = block(slots(raw)[1][1])[0x238 + 84]
+    check(level - party[0][2] in (0, 1), "nível após a captura")
+    return dict(state, equipe=[[*party[0][:2], level], *party[1:]])
+
+
 def verify(read, edition, order):
     if not __debug__:
         raise RuntimeError("Execute sem -O para verificar os registros do PC")
@@ -55,15 +64,10 @@ def verify(read, edition, order):
     quest.update({name: 0 if blue else 8 for name, *_ in QUARTET})
 
     def update(name, state):
-        party = state["equipe"]
-        # A captura pode dar experiência ao líder. Leia o nível no SAV.
-        # validate_save confronta também as identidades e os cinco reservas.
+        state = dict(state, porygon=quest[name])
         if name.isdigit():
-            active = slots(read(order + "/" + name + ".sav"))[1][1]
-            level = block(active)[0x238 + 84]
-            check(level - party[0][2] in (0, 1), "nível após a captura")
-            party = [[*party[0][:2], level], *party[1:]]
-        return dict(state, porygon=quest[name], equipe=party)
+            return after_capture(read(order + "/" + name + ".sav"), state)
+        return state
 
     screens = chain(
         read,
