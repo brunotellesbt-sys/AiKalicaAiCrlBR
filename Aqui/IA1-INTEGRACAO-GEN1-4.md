@@ -1,6 +1,10 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
 **Bloqueio de revisão · [#234, 16 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas, os três estados da Silph e o rival em um só local por etapa. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
+## IA 1 · Caso 13 do #234 sobre o #239
+
+O [par do #230](integracao-ia1-pos-228/provas/publicacao-230.json) continuou intacto após o #237 e o #239. A [montagem seguinte](../mods/hoenn/gen1-4-npc-117/README.md) corrige a ordem dos blocos compartilhados por 17 personagens. Normal `30315563` e Hard `1e27b76e` coincidem com Jogar e Baixar localmente. [Comparação, 12 mapas e retomadas dos saves do #230](alerta-visual-234/ia1/README.md). Conferir o Pages após o merge. Manter o bloqueio de Lavender e os outros casos do #234.
+
 ## IA 1 · Publicações do #232 e do #230
 
 Baixei os dois GBAs e o Atlas de cada publicação. A combinação das curvas e dos golpes deu a mesma saída nas duas ordens. O #230 manteve os 48 saves e os resultados das equipes. A [prova e os comandos](integracao-ia1-pos-228/README.md) separam a v12 do player da v13 experimental.
@@ -9,7 +13,7 @@ Na cópia de teste, o índice 96.6 funciona com a posição física do jogador, 
 
 ## IA 5 · Golpes dos treinadores após o #232
 
-A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #232 antes do ajuste dos treinadores. A [pasta de downloads](../roms/README.md) contém Normal `9b53fa78` e Hard `968917b6`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A [conferência do Pages](integracao-ia1-pos-228/provas/publicacao-230.json) passou após o merge.
+A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #232 antes do ajuste dos treinadores. O [par do #230](../mods/hoenn/gen1-4-golpes-manuais/manifest.json) contém Normal `9b53fa78` e Hard `968917b6`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A [conferência do Pages](integracao-ia1-pos-228/provas/publicacao-230.json) passou após o merge.
 
 ## Histórico do #232 · IA 4 · Curvas de areia sobre o #228
 
