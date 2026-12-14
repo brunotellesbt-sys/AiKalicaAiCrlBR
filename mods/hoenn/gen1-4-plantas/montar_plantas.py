@@ -11,13 +11,13 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-BASE = HERE.parent / "gen1-4-lavender-lunar"
+BASE = HERE.parent / "gen1-4-ocupacao-silph"
 sys.path[:0] = [str(HERE), str(HERE.parent / "gen1-4-fachadas")]
 from fachadas import HOOK, STUB, apply, bps, call, header, pointer
 from plantas import MATERIALS, SPECS, check, layout, leader
 
 ENTRY = 0x4E7800
-BANKS = {1: 0x4EF000, 3: 0x4F0000}
+BANKS = {1: 0x4F0000, 3: 0x4F1000}
 EDITIONS = ("Normal", "Hard")
 
 
