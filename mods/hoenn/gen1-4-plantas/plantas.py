@@ -11,7 +11,7 @@ SPECS = [
         "MORTY",
         41,
         53,
-        [(20, 52), (20, 34), (15, 34), (15, 27), (20, 27), (20, 4)],
+        [(20, 52), (20, 32), (13, 32), (13, 36), (7, 36), (7, 26), (20, 26), (20, 4)],
         [(20, 43, 10), (20, 38, 9), (20, 22, 9), (20, 12, 10)],
     ),
     (
@@ -30,13 +30,17 @@ SPECS = [
             (19, 54),
             (9, 54),
             (9, 39),
-            (29, 39),
-            (29, 22),
+            (22, 39),
+            (22, 47),
+            (29, 47),
+            (29, 34),
+            (34, 34),
+            (34, 22),
             (14, 22),
             (14, 3),
             (18, 3),
         ],
-        [(9, 47, 10), (18, 39, 7), (29, 30, 9), (14, 14, 10)],
+        [(9, 47, 10), (18, 39, 7), (34, 29, 10), (14, 14, 10)],
     ),
     (
         "BUGSY",
@@ -100,7 +104,9 @@ SPECS = [
             (25, 41),
             (25, 31),
             (21, 31),
-            (21, 26),
+            (21, 33),
+            (15, 33),
+            (15, 26),
             (25, 26),
             (25, 13),
             (11, 13),
@@ -220,10 +226,18 @@ def layout(index):
     if index == 0:
         # Central shrine with two equivalent stairways and four distinct thresholds.
         court(20, 48, 10, 3)
-        court(20, 30, 12, 5, 4)
-        rect(15, 26, 25, 35)
-        block(18, 29, 22, 32)
-        trail.update(steps([(20, 34), (25, 34), (25, 27), (20, 27)]))
+        # Two side crypts. Descend around the raised plinth before climbing again.
+        court(20, 26, 15, 2, 1)
+        rect(12, 31, 28, 33)
+        for left in (5, 31):
+            rect(left, 25, left + 4, 37)
+        rect(6, 35, 14, 37)
+        rect(26, 35, 34, 37)
+        rect(12, 32, 14, 36)
+        rect(26, 32, 28, 36)
+        trail.update(
+            steps([(20, 32), (27, 32), (27, 36), (33, 36), (33, 26), (20, 26)])
+        )
         court(20, 17, 9, 3)
         court(20, 6, 10, 3)
         for x, y in [
@@ -233,8 +247,8 @@ def layout(index):
             (25, 17),
             (15, 5),
             (25, 5),
-            (11, 30),
-            (29, 30),
+            (5, 30),
+            (35, 30),
         ]:
             stamp(x, y, [6])
     elif index == 1:
@@ -270,7 +284,12 @@ def layout(index):
     elif index == 2:
         # Three transverse metal galleries connected by narrow side lifts.
         rect(6, 51, 25, 57)
-        rect(6, 36, 32, 42)
+        rect(6, 36, 24, 42)
+        rect(20, 42, 24, 48)
+        rect(20, 45, 31, 49)
+        rect(27, 33, 31, 49)
+        rect(28, 32, 36, 36)
+        rect(30, 20, 36, 25)
         rect(13, 19, 32, 25)
         rect(11, 8, 17, 19)
         court(19, 6, 12, 3)
@@ -280,7 +299,9 @@ def layout(index):
             (6, 51),
             (14, 55),
             (6, 40),
-            (24, 36),
+            (21, 36),
+            (30, 46),
+            (27, 34),
             (20, 20),
             (30, 23),
             (9, 4),
@@ -288,7 +309,7 @@ def layout(index):
         ]:
             desk(x, y)
         block(12, 37, 14, 37)
-        block(21, 41, 24, 41)
+        block(12, 41, 14, 41)
     elif index == 3:
         # Nursery terraces climb east. Alternating tree groups mark the landings.
         court(27, 52, 12, 3)
@@ -385,7 +406,14 @@ def layout(index):
         # Three lab stations. The first two have parallel aisles around
         # double desks. The third extends west to the professor's benches.
         court(25, 44, 10, 4)
-        court(25, 28, 9, 4)
+        # The western reading room wraps two stacks. The east aisle is direct.
+        court(26, 28, 9, 4)
+        rect(13, 25, 21, 27)
+        rect(13, 26, 16, 34)
+        rect(14, 32, 22, 34)
+        rect(20, 30, 30, 32)
+        block(20, 28, 22, 29)
+        block(17, 30, 19, 31)
         rect(21, 9, 33, 17)
         rect(6, 10, 23, 16)
         rect(4, 3, 18, 13)

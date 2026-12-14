@@ -6,8 +6,8 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `7146327c` | Oito percursos novos e árvores completas. Mantém os 17 NPCs do #240, golpes e praias. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `e1ba9c5d` | Oito percursos novos e árvores completas. Mantém os 17 NPCs do #240, golpes e praias. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `b9845bac` | Oito percursos novos e árvores completas. Mantém os 17 NPCs do #240, golpes e praias. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `9dd7f68a` | Oito percursos novos e árvores completas. Mantém os 17 NPCs do #240, golpes e praias. |
 
 Saves da versão anterior feitos dentro de um ginásio extra abrem no saguão daquela mesma sala. As vitórias continuam valendo. Um novo SAVE grava sua posição normalmente.
 

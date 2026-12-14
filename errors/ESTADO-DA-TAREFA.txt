@@ -1,3 +1,11 @@
+14/12/2026 · IA 4 · #235 sobre o #240
+
+Pedido literal — “Continue seu trabalho e leia os avisos novos.”
+
+Revisados os avisos #225, #234, #235, #236 e #238. O caso 11 atingiu os oito interiores 87.0–7. O caso 01 foi conferido apenas na junção pela porta de Fallarbor. A IA 2 mantém o exterior. As missões de Saffron e os rivais ficam nas respectivas frentes. Preservar as bases 172, Gen 1–9 e TESTE.
+
+Partir de e5ccb19, com o gráfico dos 17 NPCs. A montagem dos ginásios gera Normal b9845bac e Hard 9dd7f68a. Conferir os dois arquivos em roms/, SHA256SUMS, a montagem do player e as provas em Aqui/provas-gen1-4/ia4/plantas-235/. Manter o teste de controle do piso e a comparação das oito plantas. Conferir a main novamente antes do merge. Só confirmar o Pages após publicação e comparação dos dois downloads.
+
 14/12/2026 · IA 1 · Gráfico compartilhado da Rota 10
 
 Pedido literal — “continue seu trabalho e veja os avisos novos.” Releitura dos alertas #225 e #234 e das tarefas #235, #236 e #238. O #239 entrou em d89b871c sem alterar os GBAs do #230. A IA 1 corrigiu a ordem dos 40 blocos de 16 × 8 do gráfico 0x117, caso 13. A Normal 30315563 e a Hard 1e27b76e coincidem com Jogar e Baixar no player local. Nenhuma alteração de terreno, NPC, posição ou campanha além da folha gráfica.

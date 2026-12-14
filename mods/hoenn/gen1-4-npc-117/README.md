@@ -1,5 +1,7 @@
 # Gráfico 0x117 · Caso 13 do alerta #234
 
+A saída da tabela abaixo é a entrada da [etapa dos ginásios](../gen1-4-plantas/README.md). A folha dos 17 NPCs permanece idêntica nessa etapa.
+
 A Normal e a Hard da [pasta de downloads](../../../roms/README.md) já incluem a correção. Guarde uma cópia do `.sav`, atualize o GBA e carregue pelo **Continue**. Para atualizar uma ROM do #230 por BPS, escolha a edição da mesma linha.
 
 | Edição | SHA-256 da entrada, início | SHA-256 da saída |

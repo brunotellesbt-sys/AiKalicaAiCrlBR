@@ -13,7 +13,7 @@ from montar_plantas import room
 
 # Walkable spots on old marked paths which are no longer floors.
 OLD = [
-    (8, 24),
+    (10, 39),
     (7, 24),
     (29, 16),
     (17, 30),

@@ -1,7 +1,7 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
 > [!CAUTION]
-> **Registro permanente dos 16 casos.** O [caso 13](ia1/README.md) passou nos testes locais das duas ROMs. Conferir a publicação antes de encerrar. Os demais seguem abertos. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
+> **Registro permanente dos 16 casos.** O [caso 13](ia1/README.md) passou nos testes locais das duas ROMs. O [caso 11](../provas-gen1-4/ia4/plantas-235/README.md) tem provas sobre o #240. Conferir a publicação antes de encerrar. Os demais seguem abertos. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
@@ -53,7 +53,7 @@ O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fec
 
 ### 11 · Ginásios extras
 
-O autor relata os mesmos formatos e curvas internas sob decorações diferentes. A captura confirma a falha visual de Bugsy. A comparação de percursos ainda precisa ser feita. A IA 4 deve apresentar lado a lado as oito plantas sem decoração, com paredes, espaço transitável, caminho da porta ao líder e abordagens dos quatro treinadores marcados. Cobrir Lavender, Lilycove, Ever Grande, Fallarbor, Slateport, Six Island, Three Island e o subsolo de Oak.
+O autor relatou curvas repetidas e a foto mostrou as copas cortadas e o chão turquesa. As [oito plantas comparadas sem decoração, as fotos e os testes](../provas-gen1-4/ia4/plantas-235/README.md) registram a mudança em 87.0–7 após o #240. O teste negativo rejeita os antigos fundos de Fallarbor e Lilycove, cortes na copa e objetos incompletos. A junção com a porta (14,22) de Fallarbor foi testada nos dois sentidos. O caso 01 continua aberto para a revisão externa.
 
 Refazer curvas, distribuição de espaços, decisões de caminho e aproximação ao líder onde se repetirem. Reprovar cópia espelhada ou simples troca de tema. Verificar leitura do tipo, bases compatíveis com o piso, objetos completos, alcance dos treinadores sem atravessar decoração, batalha, insígnia, saída e retomada. Ver o [roteiro de execução](../ESBOCO-CAPTURAS-GEN1-4.md#ia-4--ginásios-extras-e-detecção-dos-treinadores).
 

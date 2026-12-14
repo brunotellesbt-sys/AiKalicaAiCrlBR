@@ -6,8 +6,8 @@ Cada BPS parte da ROM da mesma edição do [#240](../gen1-4-npc-117/manifest.jso
 
 | Edição | Entrada | SHA-256 de saída |
 | --- | --- | --- |
-| [Normal](Normal.bps) | `30315563` | `7146327c7213d5e04f14becc19421137eced8709dfd0a627db2d1764c94d9978` |
-| [Hard](Hard.bps) | `1e27b76e` | `e1ba9c5d897a36b09c3c472e90bccee38b12a9e67e582db1eb749a1e1eba82ac` |
+| [Normal](Normal.bps) | `30315563` | `b9845bacf0fa378f3c66e62265c2cbb8d303762a71db8577b8d4dd05c19d6d17` |
+| [Hard](Hard.bps) | `1e27b76e` | `9dd7f68a5d05aeaf5a803e60a4bd2ca878e880a843c94033d812eae77a0dad4c` |
 
 ## Saves e alcance
 

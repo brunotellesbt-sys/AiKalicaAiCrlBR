@@ -47,7 +47,6 @@ def run_route(game, rom, i, out):
     turns = [game.position()] + path[1:]
     pending = list(range(1769 + 4 * i, 1773 + 4 * i))
     seen = []
-    points = []
     count = 0
     saved = None
     capture(game.c).save(out / f"{i}-dentro.png")
@@ -68,7 +67,6 @@ def run_route(game, rom, i, out):
             else:
                 count += move_to(game, target)
             u, v = target
-            points.append(target)
             if len(seen) == 2 and saved is None and target != gates[1][:2]:
                 saved = target
                 save = out / f"{i}-meio.sav"

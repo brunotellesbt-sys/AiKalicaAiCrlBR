@@ -22,6 +22,13 @@ def signature(path):
     return min(s, s.translate(str.maketrans("LR", "RL")))
 
 
+def distinct(paths):
+    # The old Oak and Candice mirrored each other. Karen also started with
+    # all of Whitney's turns. Stretching, reflecting or appending fails here.
+    codes = [signature(path) for path in paths]
+    return not any(b.startswith(a) for a, b in itertools.permutations(codes, 2))
+
+
 def check_garden(data, i):
     _, _, bank = room(data, i)
     raw = unpack(data, pointer(data, bank + 4))
@@ -97,7 +104,10 @@ class GymInteriors(unittest.TestCase):
                     check_room(data, i)
 
     def test_distinct_turns(self):
-        self.assertEqual(len({signature(p) for _, _, _, p, _ in SPECS}), 8)
+        self.assertTrue(distinct([r[3] for r in SPECS]))
+        reflected = [(7, 18), (7, 12), (3, 12), (3, 8), (1, 8), (1, 6)]
+        self.assertFalse(distinct([SPECS[3][3], reflected]))
+        self.assertFalse(distinct([SPECS[3][3], reflected + [(6, 6), (6, 2)]]))
         self.assertEqual(
             signature(SPECS[3][3]),
             signature([(7, 18), (7, 12), (3, 12), (3, 8), (1, 8), (1, 6)]),

@@ -1,6 +1,8 @@
 # Pokémon Journey — documentação do jogo
 
-**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. Os demais casos continuam pendentes.
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234.
+
+**[Ginásios extras · caso 11](../Aqui/provas-gen1-4/ia4/plantas-235/README.md).** A Normal `b9845bac` e a Hard `9dd7f68a` incluem oito trajetos diferentes, copas inteiras e o piso corrigido. Um save anterior feito dentro dessas salas retoma no saguão do mesmo ginásio. Acompanhe os demais casos no alerta.
 
 [Gen 1–4 Normal](../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](../roms/SHA256SUMS) · [Guia de downloads](../roms/README.md)
 

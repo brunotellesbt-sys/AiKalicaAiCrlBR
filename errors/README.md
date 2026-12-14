@@ -1,5 +1,7 @@
 # Registro de erros
 
+**14/12 · Caso 11 do #234 e #235.** Na versão anterior, entrar em Fallarbor, mapa 87.3, e ir a (22,52) revela copas cortadas e fundo turquesa em x 20–21 e 24–25. As provas de acesso não detectavam o defeito visual. [Comparação e reprodução](../Aqui/provas-gen1-4/ia4/plantas-235/README.md) · [Teste da composição, colisões e curvas](../tools/hoenn/test_gen1_4_plantas.py). Para verificar a migração, abra o SAVE antigo de (17,30), agora bloqueado, e confira a chegada em (27,54).
+
 **Correção do caso 13.** A ROM do #230 armazenava o gráfico 0x117 em linhas que misturavam poses diferentes. Os primeiros quadros eram transparentes. O [reparo e os controles](../Aqui/alerta-visual-234/ia1/README.md) reorganizam as 40 faixas, conferem a imagem na memória do emulador e preservam a posição dos NPCs.
 
 **Rota 10 · [controle do caso 13](../Aqui/alerta-visual-234/README.md#controle-negativo-do-caso-13).** O quadro de 16 × 32 dos NPCs 5 e 3 chega à memória de vídeo com apenas dez linhas contendo pixels. A verificação local rejeitou o mesmo quadro nas duas edições. Corrigir o gráfico compartilhado e revisar as 17 referências em 12 mapas.

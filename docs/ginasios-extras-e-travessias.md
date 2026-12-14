@@ -1,5 +1,7 @@
 # Circuito de 24 insígnias e revisão das travessias
 
+**Gen 1–4 após o #240.** Consulte as [plantas, abordagens, arenas e entradas atuais](../Aqui/provas-gen1-4/ia4/plantas-235/README.md). O primeiro Continue dentro de uma sala antiga leva ao saguão dela. A equipe e as vitórias são preservadas. As fotos abaixo registram a implantação anterior dos ginásios.
+
 O circuito mantém os 16 ginásios originais e acrescenta oito. A [camada 164](badge-story.md) muda a admissão das duas Ligas: são necessárias **18 insígnias e a vitória na competição da Battle Frontier**. Os 24 ginásios continuam disponíveis; o capítulo Galactic passa para a 22ª insígnia.
 
 | Local | Tipo | Líder |
