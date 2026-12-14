@@ -1,10 +1,10 @@
 # Pallet, Rota 115 e Water Path · Gen 1–4
 
-O [manifesto](manifest.json) identifica os arquivos do #245 em cada edição. A revisão #246 só acrescentou documentação e provas. Para obter as duas ROMs a partir dessa base, aplique [Normal.bps](Normal.bps) ou [Hard.bps](Hard.bps) à edição correspondente. O navegador monta a mesma sequência a partir das bases preservadas e compara os bytes com [roms/](../../../roms/README.md).
+O [manifesto](manifest.json) identifica os arquivos com os oito ginásios do #247, preservados no #249. A etapa recebe a Normal `661b62ff` e a Hard `fcd3dd70` e produz a Normal `1ee277ca` e a Hard `68ce77be`. Para obter as duas ROMs a partir dessa base, aplique [Normal.bps](Normal.bps) ou [Hard.bps](Hard.bps) à edição correspondente. O navegador monta a mesma sequência a partir das bases preservadas e compara os bytes com [roms/](../../../roms/README.md).
 
 ## Reproduzir
 
-Use Python 3.11 ou superior e GNU binutils para ARM (testado com 2.40). Na raiz, num checkout com o commit do #245, execute em Bash.
+Use Python 3.11 ou superior e GNU binutils para ARM (testado com 2.40 e 2.44). Na raiz, num checkout com o commit do #249, execute em Bash.
 
 ```bash
 set -eu
@@ -12,7 +12,7 @@ tmp=$(mktemp -d)
 mkdir "$tmp/base"
 for ed in Normal Hard; do
   name="Pokemon-Journey-Gen1-4-$ed.gba"
-  git show "7d8ae044:roms/$name" > "$tmp/base/$name"
+  git show "72baa5668efc0f188b04ceb8e85b0713f9ea87a7:roms/$name" > "$tmp/base/$name"
 done
 pack=mods/hoenn/gen1-4-pallet-rota115
 python3 "$pack/montar.py" "$tmp/base" "$tmp/par"

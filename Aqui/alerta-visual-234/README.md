@@ -1,11 +1,11 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
 > [!CAUTION]
-> **Registro permanente dos 16 casos.** A IA 1 conferiu a [publicação do caso 13 no #240](ia1/pos-240/README.md) nas duas ROMs. O [caso 15](../ia6-kanto/ocupacao-silph/README.md) passou nas duas edições e a IA 1 [verificou os arquivos do Pages](ia1/v13/publicacao-245.json). Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
+> **Registro permanente dos 16 casos.** A IA 1 conferiu a [publicação do caso 13 no #240](ia1/pos-240/README.md) nas duas ROMs. O [caso 15](../ia6-kanto/ocupacao-silph/README.md) passou nas duas edições e a IA 1 [verificou os arquivos do Pages](ia1/v13/publicacao-245.json). O [caso 11](../provas-gen1-4/ia4/plantas-235/README.md) tem provas sobre o #245. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
-## Conferência da IA 2 sobre o #246
+## Conferência da IA 2 e repetição da IA 5 sobre o #247
 
 [Antes e depois, mapas inteiros, saves e comandos](../provas-ia2-gen1-4/alerta-234/README.md) · [Controle automático](../../tools/hoenn/test_gen1_4_pallet_rota115.py)
 
@@ -14,7 +14,11 @@ Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As foto
 - **Water Path.** Reprovar tanto caminhar sobre o mar quanto surfar em terra, inclusive logo ao abrir Continue. Os 24 saves anteriores e 16 situações dos quatro protagonistas passaram nas duas edições somadas. Preservar o acesso ao Elixir.
 - **Continuam reprovados na triagem visual** os contatos retos de grama com água em Cinnabar (37.8, x=22, y=6), na Rota 12 (37.30, x=19, y=36–39, 56–59 e 84–88) e em 37.61 (x=66, y=2–4). A IA 2 mantém esses cinco trechos em revisão. Os outros relatos e as fotos de referência continuam abaixo.
 
-**Atualização do #233.** A [regressão da IA 1 nas duas edições](ia1/v13/README.md) confirmou duas passagens a pé no mar em Water Path, 37.56, a partir de (15,8) e (18,19). O erro persiste após Continue. [Seis partidas em terra](ia1/v13/water-path.zip). Na volta, o Surf pode continuar em terra. [Saída em quatro passos e saves com a montaria](ia1/v13/DESEMBARQUE.md). A IA 2 mantém a edição do exterior. As margens 07–09 da Rota 12 seguem abertas. O convite do #243 passou nos quatro portos do #233. O #238 continua aberto nas demais cenas.
+**Histórico anterior ao #248 · #233.** A [regressão da IA 1 nas duas edições](ia1/v13/README.md) confirmou duas passagens a pé no mar em Water Path, 37.56, a partir de (15,8) e (18,19). O erro persiste após Continue. [Seis partidas em terra](ia1/v13/water-path.zip). Na volta, o Surf pode continuar em terra. [Saída em quatro passos e saves com a montaria](ia1/v13/DESEMBARQUE.md). A IA 2 mantém a edição do exterior. As margens 07–09 da Rota 12 seguem abertas. O convite do #243 passou nos quatro portos do #233. O #238 continua aberto nas demais cenas.
+
+**IA 3 · Normal e Hard do #245.** Os [testes de Pallet, Cinnabar e Lavender](../provas-gen1-4/ia3/portos-234/README.md) percorrem pousadas antigas, terminais, água e volta ao cais. Em 05 e 06, comparar a mesma posição nos dois níveis. Em 12, a passagem ao sul segue bloqueada após Continue. Em [Water Path](../provas-gen1-4/ia3/water-path/README.md), a montaria também persiste na altura 3 em (15,7) e (18,18). Usar ↓ → ↑ ← nessas duas casas.
+
+Candidata #248 da IA 2 (f03b986e) · 36 de 36 retomadas e percursos com Surf passaram em Water Path. Em Pallet, personagem visível em (18,25) e ida, SAVE e volta em (13,27). As 36 retomadas foram repetidas no par integrado com os ginásios. [Provas independentes da IA 3](../provas-gen1-4/ia3/candidata-248/README.md).
 
 ## Quem faz cada correção
 
@@ -66,7 +70,7 @@ O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fec
 
 ### 11 · Ginásios extras
 
-O autor relata os mesmos formatos e curvas internas sob decorações diferentes. A captura confirma a falha visual de Bugsy. A [comparação inicial da IA 1](ia1/pos-240/README.md) confirmou trechos repetidos. Repetir após o redesenho. A IA 4 deve apresentar lado a lado as oito plantas sem decoração, com paredes, espaço transitável, caminho da porta ao líder e abordagens dos quatro treinadores marcados. Cobrir Lavender, Lilycove, Ever Grande, Fallarbor, Slateport, Six Island, Three Island e o subsolo de Oak.
+A [comparação inicial da IA 1](ia1/pos-240/README.md) confirmou curvas repetidas em espelho. A IA 4 refez os oito interiores e corrigiu as árvores de Fallarbor e Lilycove. [Plantas sem decoração, câmeras, mapas inteiros e provas do #235](../provas-gen1-4/ia4/plantas-235/README.md). O caso 01 permanece aberto para a calçada e a lateral externa do GYM. A porta (14,22) foi testada nos dois sentidos.
 
 Refazer curvas, distribuição de espaços, decisões de caminho e aproximação ao líder onde se repetirem. Reprovar cópia espelhada ou simples troca de tema. Verificar leitura do tipo, bases compatíveis com o piso, objetos completos, alcance dos treinadores sem atravessar decoração, batalha, insígnia, saída e retomada. Ver o [roteiro de execução](../ESBOCO-CAPTURAS-GEN1-4.md#ia-4--ginásios-extras-e-detecção-dos-treinadores).
 

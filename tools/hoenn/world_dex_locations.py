@@ -40,7 +40,8 @@ def compile_locations(source, headers):
         d = bysec[sec]
         panel = known.get(sec, 'hoenn' if indices[sec] < indices['MAPSEC_PALLET_TOWN'] else 'kanto')
         x, y, w, h = panels[panel]
-        sw, sh = Image.open(ROOT / 'web/atlas' / (panel + '.png')).size
+        with Image.open(ROOT / 'web/atlas' / (panel + '.png')) as image:
+            sw, sh = image.size
         return (max(4, min(219, round(x + (d['x'] + d['width'] / 2) * 8 * w / sw))),
                 max(4, min(107, round(y + (d['y'] + d['height'] / 2) * 8 * h / sh))))
 

@@ -280,6 +280,50 @@ def install_rods_and_homes(parent, edition, installer):
     return result
 
 
+def build_port_campaign(edition, row, installer, size):
+    """Rebuild the exact #243 cartridge used by the port recordings, before Moon-Dream."""
+    name = f'Pokemon-Journey-Gen1-4-{edition}.gba'
+    parent = installer['install']((PACKS / 'versions' / name).read_bytes(), integrated=True)
+    if hashlib.sha256(parent).hexdigest() != row['joint_sha256']:
+        raise ValueError(f'Unexpected campaign for {edition}')
+    result = installer['checked_patch'](parent, DIRECTORY, edition, row)
+    if len(result) != size:
+        raise ValueError(f'Unexpected cartridge size for {edition}')
+    evidence = (DIRECTORY / f'{edition}-native.json').read_bytes()
+    if hashlib.sha256(evidence).hexdigest() != row['native_sha256']:
+        raise ValueError(f'Unexpected native evidence for {edition}')
+    native = json.loads(evidence)
+    if (native['rom_sha256'] != row['rom_sha256'] or len(native['crossings']) != 8
+            or len(native['barriers']) != 9 or set(native['saves']) != {'A', 'B', 'E'}
+            or native['matt']['corrigida']['rom_sha256'] != row['rom_sha256']
+            or not native['matt']['corrigida']['gym_before_escape_keeps_grunts']
+            or not native['matt']['corrigida']['gym_after_escape_hides_grunts']
+            or any(case['rom_sha256'] != row['rom_sha256'] for case in native['porygon'].values())):
+        raise ValueError(f'Incomplete native validation for {edition}')
+    campaign = install_v11(result, edition, installer)
+    birth = install_birth_island(campaign, edition, installer)
+    recovered = install_ticket_recovery(campaign, birth, edition, installer)
+    interiors = install_interiors(recovered, edition, installer)
+    surf = install_surf_v12(interiors, edition, installer)
+    sevii = install_rods_and_homes(surf, edition, installer)
+    joint = run_path(str(PACKS / 'gen1-4-fachadas-tutor/check.py'))
+    beaches = joint['install'](sevii, edition, installer['apply'])
+    halls = run_path(str(PACKS / 'gen1-4-escadas-ligas/check.py'))
+    league = halls['install'](beaches, edition, installer['apply'])
+    rivals = run_path(str(PACKS / 'gen1-4-rivais-golpes/montar_rivais.py'))
+    progression = rivals['install'](league, edition)
+    moves = run_path(str(PACKS / 'gen1-4-golpes-iniciais/iniciais.py'))
+    initial = moves['install'](progression, edition)
+    shore = run_path(str(PACKS / 'gen1-4-curvas-praia/curvas.py'))
+    coast = shore['install'](initial, edition)
+    manual = run_path(str(PACKS / 'gen1-4-golpes-manuais/montar.py'))
+    trainers = manual['install'](coast, edition)
+    frames = run_path(str(PACKS / 'gen1-4-npc-117/quadros.py'))
+    npcs = frames['install'](trainers, edition)
+    ports = run_path(str(PACKS / 'gen1-4-chamada-portos/montar.py'))
+    return ports['install'](npcs, edition)
+
+
 def stage(games, profiles):
     installer = run_path(str(PACKS / 'porygon-prayer/install.py'))
     manifest = json.loads((DIRECTORY / 'validation.json').read_bytes())['editions']
@@ -291,51 +335,15 @@ def stage(games, profiles):
         atlas = (games / name).read_bytes()
         if hashlib.sha256(atlas).hexdigest() != row['atlas_sha256'] or profiles[name]['rom_sha256'] != row['atlas_sha256']:
             raise ValueError(f'Unexpected staged Atlas for {edition}')
-        parent = installer['install']((PACKS / 'versions' / name).read_bytes(), integrated=True)
-        if hashlib.sha256(parent).hexdigest() != row['joint_sha256']:
-            raise ValueError(f'Unexpected campaign for {edition}')
-        result = installer['checked_patch'](parent, DIRECTORY, edition, row)
-        if len(result) != len(atlas):
-            raise ValueError(f'Unexpected cartridge size for {edition}')
-        evidence = (DIRECTORY / f'{edition}-native.json').read_bytes()
-        if hashlib.sha256(evidence).hexdigest() != row['native_sha256']:
-            raise ValueError(f'Unexpected native evidence for {edition}')
-        native = json.loads(evidence)
-        if (native['rom_sha256'] != row['rom_sha256'] or len(native['crossings']) != 8
-                or len(native['barriers']) != 9 or set(native['saves']) != {'A', 'B', 'E'}
-                or native['matt']['corrigida']['rom_sha256'] != row['rom_sha256']
-                or not native['matt']['corrigida']['gym_before_escape_keeps_grunts']
-                or not native['matt']['corrigida']['gym_after_escape_hides_grunts']
-                or any(case['rom_sha256'] != row['rom_sha256'] for case in native['porygon'].values())):
-            raise ValueError(f'Incomplete native validation for {edition}')
-        campaign = install_v11(result, edition, installer)
-        birth = install_birth_island(campaign, edition, installer)
-        recovered = install_ticket_recovery(campaign, birth, edition, installer)
-        interiors = install_interiors(recovered, edition, installer)
-        surf = install_surf_v12(interiors, edition, installer)
-        sevii = install_rods_and_homes(surf, edition, installer)
-        joint = run_path(str(PACKS / 'gen1-4-fachadas-tutor/check.py'))
-        beaches = joint['install'](sevii, edition, installer['apply'])
-        halls = run_path(str(PACKS / 'gen1-4-escadas-ligas/check.py'))
-        league = halls['install'](beaches, edition, installer['apply'])
-        rivals = run_path(str(PACKS / 'gen1-4-rivais-golpes/montar_rivais.py'))
-        progression = rivals['install'](league, edition)
-        moves = run_path(str(PACKS / 'gen1-4-golpes-iniciais/iniciais.py'))
-        initial = moves['install'](progression, edition)
-        shore = run_path(str(PACKS / 'gen1-4-curvas-praia/curvas.py'))
-        coast = shore['install'](initial, edition)
-        manual = run_path(str(PACKS / 'gen1-4-golpes-manuais/montar.py'))
-        trainers = manual['install'](coast, edition)
-        frames = run_path(str(PACKS / 'gen1-4-npc-117/quadros.py'))
-        npcs = frames['install'](trainers, edition)
-        ports = run_path(str(PACKS / 'gen1-4-chamada-portos/montar.py'))
-        called = ports['install'](npcs, edition)
+        called = build_port_campaign(edition, row, installer, len(atlas))
         moon = run_path(str(PACKS / 'gen1-4-lavender-lunar/check.py'))
         lunar = moon['install'](called, edition, installer['apply'])
         silph = run_path(str(PACKS / 'gen1-4-ocupacao-silph/montar.py'))
-        campaign = silph['install'](lunar, edition)
+        occupied = silph['install'](lunar, edition)
+        plans = run_path(str(PACKS / 'gen1-4-plantas/montar_plantas.py'))
+        gyms = plans['install'](occupied, edition)
         coast_repairs = run_path(str(PACKS / 'gen1-4-pallet-rota115/montar.py'))
-        outputs[name] = coast_repairs['install'](campaign, edition)
+        outputs[name] = coast_repairs['install'](gyms, edition)
         if outputs[name] != (ROOT / 'roms' / name).read_bytes():
             raise ValueError(f'Atualize roms/{name} com a mesma montagem do player')
     profiles = profiles.copy()

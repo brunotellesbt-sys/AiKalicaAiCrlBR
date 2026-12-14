@@ -31,12 +31,13 @@ def compare(base, pack, output):
     for ed in ("Normal", "Hard"):
         name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
         old = (base / name).read_bytes()
-        coast = COAST["install"](old, ed)
+        coast = COAST["transform"](old, code)
         gyms = gym["transform"](old)
         assert sha256(gyms).hexdigest() == meta[ed]["rom_sha256"]
         a, b = set(diff(old, coast)), set(diff(old, gyms))
         assert a.isdisjoint(b)
-        both = COAST["transform"](gyms, code)
+        both = COAST["install"](gyms, ed)
+        assert both == COAST["transform"](gyms, code)
         assert both == gym["transform"](coast)
         assert set(diff(gyms, both)) == a
         assert set(diff(coast, both)) == b

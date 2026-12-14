@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Oito percursos novos](Aqui/provas-gen1-4/ia4/plantas-235/README.md).** Normal `1ee277ca` e Hard `68ce77be` preservam as árvores completas de Fallarbor e Lilycove. O primeiro Continue de um save antigo dentro de um ginásio extra leva ao saguão da mesma sala e mantém as vitórias.
+
 **Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. A presença do rival em outras cenas e os demais casos seguem em revisão.
 
 **[Pallet, Rota 115 e Water Path](Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama.
@@ -10,13 +12,15 @@ Em Saffron, a Equipe Rocket só ocupa a cidade a partir da sexta insígnia de Ka
 
 Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia de Moon-Dream. [Ver o Atlas](mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Conferir o caminho e as capturas no mGBA](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
 
+**Six Island nas versões anteriores.** Se o personagem continuar surfando na grama ou andando no mar após carregar uma partida, veja [como desembarcar em Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md).
+
 **Gen 1–4 · Publicação do #230.** A [conferência dos arquivos do player e de 48 saves](Aqui/integracao-ia1-pos-228/README.md) confirmou a Normal `9b53fa78` e a Hard `968917b6`. Para atualizar, guarde uma cópia do save e escolha **Continue**.
 
 [Onde encontrar as espécies nas duas Gen 1–4](Aqui/ia5-camaras-e-treino/habitats-234/README.md) · [Provas de campo das rotas e dos portos](docs/design/habitats-234/README.md)
 
 Nas duas Gen 1–4, [os treinadores comuns esperam o nível de aprendizado](Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) para usar golpes que só aprenderiam mais tarde. Dianne e Owen receberam repertórios corrigidos. O Wailmer de Lucas conserva um ataque desde o nível 1.
 
-Nas duas edições Gen 1–4, [a espuma acompanha os cantos norte de nove praias](Aqui/provas-gen1-4/ia4/curvas/README.md). A Moon-Dream Cave continua em Five Island. O [Metapod já começa com Harden](mods/hoenn/gen1-4-golpes-iniciais/README.md). A correção preserva a [progressão de golpes dos rivais](mods/hoenn/gen1-4-rivais-golpes/README.md). A publicação do [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) exige que o par reconstruído coincida com a pasta [roms/](roms/). [Alerta para as seis IAs em cada PR](roms/README.md#entrega-de-cada-pr)
+Nas duas edições Gen 1–4, [a espuma acompanha os cantos norte de nove praias](Aqui/provas-gen1-4/ia4/curvas/README.md). Na v13, a entrada de Moon-Dream fica ao norte do porto de Lavender. O [Metapod já começa com Harden](mods/hoenn/gen1-4-golpes-iniciais/README.md). A correção preserva a [progressão de golpes dos rivais](mods/hoenn/gen1-4-rivais-golpes/README.md). A publicação do [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) exige que o par reconstruído coincida com a pasta [roms/](roms/). [Alerta para as seis IAs em cada PR](roms/README.md#entrega-de-cada-pr)
 
 [Downloads do #228 conferidos com a pasta de ROMs](Aqui/ia6-kanto/portos-228/publicacao-228.json) · [Harden e 48 saves](Aqui/integracao-ia1-pos-221/README.md) · [Como retomar os duelos dos portos depois de perder](Aqui/ia6-kanto/portos-228/README.md)
 

@@ -1,0 +1,1268 @@
+{
+  "archive": "3057bbc7b669d369baa12c1f3484c94279a3190d07b05bdff80fbf7d06e4c5d7",
+  "editions": {
+    "Normal": {
+      "rom": "a44031003c1b99ca375ec176bd38ac5fcd0e7e2832439720a57e4123b5f9c662",
+      "cases": {
+        "pe-7/continue": {
+          "source": "d3b3e7c789f24f6b4177ecc9324b06476baee7c24b1f279d6c5992c4850011d5",
+          "expected_xy": [
+            17,
+            8
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              17,
+              8
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 1,
+            "height": 1,
+            "geometry": 13,
+            "frame": "2a065cc9e1b174bcc6c46b197418ed59aee48742d5f8372e992a374e766ae985"
+          },
+          "failure": "a pé no mar"
+        },
+        "pe-7/retorno": {
+          "source": "2398c9031647566afa35a07c911898376f242ee6b2113b4bf0aed51fc79da38a",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "d0c0835316a3004180a269f0f259e0ff903c53f60ecea4ab63461c6e4315fd9e"
+          },
+          "save": "0727a932e3cde6f5241e0578d0c9aa2eeddea5f6c1fdc9c630d7baceda84fe6c",
+          "after": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "d0c0835316a3004180a269f0f259e0ff903c53f60ecea4ab63461c6e4315fd9e"
+          }
+        },
+        "pe-9/continue": {
+          "source": "24ebd9b00a727cdf50eeff09db8b770ad335a4895b7063ce294509ec8088a369",
+          "expected_xy": [
+            17,
+            8
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              17,
+              8
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 1,
+            "height": 1,
+            "geometry": 13,
+            "frame": "a9406d8a8634a56cb7ccf0edac1da9dff88166bff9bd1a8483b077a184750c9a"
+          },
+          "failure": "a pé no mar"
+        },
+        "pe-9/retorno": {
+          "source": "d87d57ea0aa748b24a4badbd6e5d93056635644be8a14c67658971d3bbc83a69",
+          "expected_xy": [
+            15,
+            9
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              9
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "57e76b5a97922963427b1804b19590ad14059e1fee1a489fe8081b0c9c65b624"
+          },
+          "save": "729b25538e30b030abdb089c7c24e2b8b5ae4300d25c7e64a7187b32f33fb679",
+          "after": {
+            "xy": [
+              15,
+              9
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "c584d5732dc2c70ff63c79f9fc67a10475a82dbf6a1f9db5c1346c8f49103f19"
+          }
+        },
+        "pe-20/continue": {
+          "source": "4c6f27dd2f6c9eefcea23e5fae8ff3d2cbd0eb8f96e1bb7d2653ebc8dadd613b",
+          "expected_xy": [
+            20,
+            19
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              20,
+              19
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 1,
+            "height": 1,
+            "geometry": 13,
+            "frame": "82a3a0096f791a454bc507c2955fc11f1c9014915d93dc773a43e2a1d348daa4"
+          },
+          "failure": "a pé no mar"
+        },
+        "pe-20/retorno": {
+          "source": "fcdd8a91f7048b33cdeb2519f91b6ba1013e1bf3d6accaa9b27efca3eaf64ad6",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          },
+          "save": "0de8f50c4e75c9b09a346c8b9652fe25c7271dea4278ceb5d216ae871a48b0f8",
+          "after": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          }
+        },
+        "mar-8/continue": {
+          "source": "41223b00fdfd0c753a5e6d6f7b37d83138cb87fc023e705470d749b7c55ad018",
+          "expected_xy": [
+            17,
+            8
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              17,
+              8
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 8,
+            "height": 1,
+            "geometry": 13,
+            "frame": "82b35ebd959420535148c8ac64ad8328c921e18438b8e8edc8ba9fa978d21a0f"
+          },
+          "save": "209fac24dd5a0579e54fe0a238912b3103c0659cfe8019f173737bf6a4bff9f2",
+          "after": {
+            "xy": [
+              17,
+              8
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 8,
+            "height": 1,
+            "geometry": 13,
+            "frame": "82b35ebd959420535148c8ac64ad8328c921e18438b8e8edc8ba9fa978d21a0f"
+          }
+        },
+        "mar-8/retorno": {
+          "source": "adbe999f7adb5a19e56fd27d38f9fc1b776fc09625d96ca510894729d9aaf6c6",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          },
+          "save": "dbfeb87fac16ed23975148f3a87f68ac68b1acc8596b35124bcd7f8343c669ae",
+          "after": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          }
+        },
+        "mar-19/continue": {
+          "source": "197a7ec698fc2bf97bf9908b1e7f81bd475284a07034d0986a3bd9079823e8e8",
+          "expected_xy": [
+            20,
+            19
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              20,
+              19
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 8,
+            "height": 1,
+            "geometry": 13,
+            "frame": "5ee467081286e4caf355abd66ddbbfdf5bcbd628695940dddd80072eeb41ee74"
+          },
+          "save": "971f6e7149d8c6dc79d12169e63b8e30c24b60e5575cd1490b6a055b802d3d5b",
+          "after": {
+            "xy": [
+              20,
+              19
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 8,
+            "height": 1,
+            "geometry": 13,
+            "frame": "5ee467081286e4caf355abd66ddbbfdf5bcbd628695940dddd80072eeb41ee74"
+          }
+        },
+        "mar-19/retorno": {
+          "source": "3ba953b3d5165a4384c4bcf70767890219d658507fa79e8882997ec7d9158de0",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          },
+          "save": "31b035ede8e88070898a0c5f82e5a27c7327bb182c0c02538bfe317267f3eaf8",
+          "after": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          }
+        },
+        "terra-7/continue": {
+          "source": "0a3e3c9ce7f61fbb9982902548719fe7b10a706a7ab80d2d0d614581b2cdbb47",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 8,
+            "height": 3,
+            "geometry": 13,
+            "frame": "64bf4e526cad14010ea3ba3687139034274691b56db74a7f6d0159f24966c2c2"
+          },
+          "failure": "Surf em terra"
+        },
+        "terra-7/retorno": {
+          "source": "0a6e51f3dc2a44e8fd92a27beb3507c193063ef46a0f40a7d289baa5b4de81fb",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          },
+          "save": "6e4851e745806f713828ade2dec02a119a281d0dbf83b90537a4028d7bdee89f",
+          "after": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          }
+        },
+        "terra-9/continue": {
+          "source": "52455ecff6317825774325d2c4566d4f93e55bcaffb95d28f124a7fcee3eb233",
+          "expected_xy": [
+            15,
+            9
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              9
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 8,
+            "height": 4,
+            "geometry": 13,
+            "frame": "623414b53f5436f04737d3d67a1a0238524f5295a9856c4d557e5328537a1368"
+          },
+          "failure": "Surf em terra"
+        },
+        "terra-9/retorno": {
+          "source": "92b925b4663fa0ed17667e7e0a48d167562c159b47d049b27bb2fade78f095d7",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          },
+          "save": "a0adf926d6ccfa309924d00b46885ab21ef58c2db041643ec852ebd045ca04ec",
+          "after": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          }
+        },
+        "terra-18/continue": {
+          "source": "dc6ccb01cfa13cc3b4f95910768859a27784588d2ca42feb9e2fa24519aac00d",
+          "expected_xy": [
+            18,
+            18
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              18
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12596,
+            "mode": 8,
+            "height": 3,
+            "geometry": 13,
+            "frame": "09ff3575a49a9ea4f0b1eb125bb58c90baaa0e901bf3173942d9b866338a9abc"
+          },
+          "failure": "Surf em terra"
+        },
+        "terra-18/retorno": {
+          "source": "d75c23efa5360c21c05ca5249b61ee64286d6a1b633801832294e0a9b635c541",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          },
+          "save": "bb1f5815dbb08273b71b4c52d41e624821b7570a94c20864a2038bfe64bf2061",
+          "after": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          }
+        },
+        "terra-20/continue": {
+          "source": "3bd8bda71fc8e9c014391a46473414b5743324c5838f3c4f89075c4ae8788844",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 8,
+            "height": 4,
+            "geometry": 13,
+            "frame": "257702c533b8ac08b244ef718a50d8c4a186e9c01447d111750064fe4281028a"
+          },
+          "failure": "Surf em terra"
+        },
+        "terra-20/retorno": {
+          "source": "b84c1e72b1d4b130c201f80fd251055f30dd4b6c0b39b6dd54b34415697e33cc",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          },
+          "save": "1d31e92464a0530603259b0be3fcb9f9be59c1dbc7d403ab41ef1b0ab73ff9c1",
+          "after": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          }
+        }
+      }
+    },
+    "Hard": {
+      "rom": "834bf3cb5f6c75b206c6bf53c76b1ce4d3c9a9247bf56e902d9ca671ec63bece",
+      "cases": {
+        "pe-7/continue": {
+          "source": "94a9872b99c3257c967928bbf5d799b48b9a1b2198b5827e3dbc23a29e0bc778",
+          "expected_xy": [
+            17,
+            8
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              17,
+              8
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 1,
+            "height": 1,
+            "geometry": 13,
+            "frame": "2a065cc9e1b174bcc6c46b197418ed59aee48742d5f8372e992a374e766ae985"
+          },
+          "failure": "a pé no mar"
+        },
+        "pe-7/retorno": {
+          "source": "b18480a6e31ab38854ee10bafbec6bd4dbf3e278ee8edb0e076fe69015b1629f",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "d0c0835316a3004180a269f0f259e0ff903c53f60ecea4ab63461c6e4315fd9e"
+          },
+          "save": "fa52a563f91c61eca3e2c64bf6e9cf41c659e821eb4eb463e4f71c1c3a47e49e",
+          "after": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "d0c0835316a3004180a269f0f259e0ff903c53f60ecea4ab63461c6e4315fd9e"
+          }
+        },
+        "pe-9/continue": {
+          "source": "b8cd114c0d10f0dc0a8f702d481f421fbbd601f93d464fda80e1c501c8b17701",
+          "expected_xy": [
+            17,
+            8
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              17,
+              8
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 1,
+            "height": 1,
+            "geometry": 13,
+            "frame": "8a74da7727fb194372e8e85867e97f016a5657a3e18602ba755b4e2e68696e89"
+          },
+          "failure": "a pé no mar"
+        },
+        "pe-9/retorno": {
+          "source": "d5647f34c2c44cc85c0038ec9669088d302774e257b2561ccef9945017a1f1da",
+          "expected_xy": [
+            15,
+            9
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              9
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "c584d5732dc2c70ff63c79f9fc67a10475a82dbf6a1f9db5c1346c8f49103f19"
+          },
+          "save": "e729f28dbd0d4f46a8e7d9648dc5b71bed9700f41cc6b5b35be81201a68e8a86",
+          "after": {
+            "xy": [
+              15,
+              9
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "c584d5732dc2c70ff63c79f9fc67a10475a82dbf6a1f9db5c1346c8f49103f19"
+          }
+        },
+        "pe-20/continue": {
+          "source": "c3fd411f0ac4121dcaa76d24e81e4da6801d30931068dcb2ac47ed9695b01853",
+          "expected_xy": [
+            20,
+            19
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              20,
+              19
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 1,
+            "height": 1,
+            "geometry": 13,
+            "frame": "82a3a0096f791a454bc507c2955fc11f1c9014915d93dc773a43e2a1d348daa4"
+          },
+          "failure": "a pé no mar"
+        },
+        "pe-20/retorno": {
+          "source": "19b3ad117fe7d98c662d4dc1125ccc173929c24b257d0b519afee19573ed470b",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          },
+          "save": "cc9a7801ee999c6a7a1bf7a2d665d2238153aae705ed635accb04fd871b82a96",
+          "after": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          }
+        },
+        "mar-8/continue": {
+          "source": "e9b5a842ec46ca52ccf3ffec029be25698cb5c3c746e447a9cd1a71060ad4b94",
+          "expected_xy": [
+            17,
+            8
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              17,
+              8
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 8,
+            "height": 1,
+            "geometry": 13,
+            "frame": "82b35ebd959420535148c8ac64ad8328c921e18438b8e8edc8ba9fa978d21a0f"
+          },
+          "save": "b7ef41430e71af2a5e14e0f7001901903e0a98ca2c0ba5f51e9393c8dddc38b9",
+          "after": {
+            "xy": [
+              17,
+              8
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 8,
+            "height": 1,
+            "geometry": 13,
+            "frame": "82b35ebd959420535148c8ac64ad8328c921e18438b8e8edc8ba9fa978d21a0f"
+          }
+        },
+        "mar-8/retorno": {
+          "source": "768d58aa233b454bfe481948d0d8e9b20aed158c801fc45e2ac034e5834f7f89",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          },
+          "save": "5233e19ba4ec5f06610bbeb98cb463af555e67b342ced2290065c3e5e83333b7",
+          "after": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          }
+        },
+        "mar-19/continue": {
+          "source": "7db14ea7696bf9ab653adc5b120b707e4d60d5c2e0b879d4e8426ab3e7dd96e4",
+          "expected_xy": [
+            20,
+            19
+          ],
+          "expected_mode": 8,
+          "first": {
+            "xy": [
+              20,
+              19
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 8,
+            "height": 1,
+            "geometry": 13,
+            "frame": "5ee467081286e4caf355abd66ddbbfdf5bcbd628695940dddd80072eeb41ee74"
+          },
+          "save": "f3103ad94d3cf9cc27bfaba8052b3cf2548dfb8b23ddbe28105a9b62a0da4d7e",
+          "after": {
+            "xy": [
+              20,
+              19
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 4395,
+            "mode": 8,
+            "height": 1,
+            "geometry": 13,
+            "frame": "5ee467081286e4caf355abd66ddbbfdf5bcbd628695940dddd80072eeb41ee74"
+          }
+        },
+        "mar-19/retorno": {
+          "source": "8691c63ec17768e96477c09c0615a34eae96887f53614ae73fa9aa48f8c43d45",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          },
+          "save": "bd90b671312e44c50970754dae61c44ce354da2974720c8c39dd40e3bf624dcb",
+          "after": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          }
+        },
+        "terra-7/continue": {
+          "source": "6fb88c402e9d1414dd8e26a6eee681addb1587fcdedbe0692c729404ac1a95b8",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 8,
+            "height": 3,
+            "geometry": 13,
+            "frame": "64bf4e526cad14010ea3ba3687139034274691b56db74a7f6d0159f24966c2c2"
+          },
+          "failure": "Surf em terra"
+        },
+        "terra-7/retorno": {
+          "source": "de3c48afdd5cc13b87067f49016184dddade96aa416436b644d4ad5aae2ffaab",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          },
+          "save": "37929d261af852388bbf01b7dc0c0cbca25eca07819de68a52deef868e68b107",
+          "after": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          }
+        },
+        "terra-9/continue": {
+          "source": "67434872c4bab860e711de340de9b75e069c5e754e9df71fe1e6897009422c91",
+          "expected_xy": [
+            15,
+            9
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              9
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 8,
+            "height": 4,
+            "geometry": 13,
+            "frame": "623414b53f5436f04737d3d67a1a0238524f5295a9856c4d557e5328537a1368"
+          },
+          "failure": "Surf em terra"
+        },
+        "terra-9/retorno": {
+          "source": "821bd8d4c2dc5fbe23f5e974e4e66d6717d7cb15ba54170662e481650bee0748",
+          "expected_xy": [
+            15,
+            7
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          },
+          "save": "f11e8e0ab8e1c309ebe104b715090d3713e42d304de7f22f95135c539517c13e",
+          "after": {
+            "xy": [
+              15,
+              7
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12305,
+            "mode": 1,
+            "height": 3,
+            "geometry": 13,
+            "frame": "1fa536d8de0049e0c376a65ea7b4214ab7ba4abd5e193cd28368b0723d6f785b"
+          }
+        },
+        "terra-18/continue": {
+          "source": "a562fa4df4858326a888ee7ceebb6070f70187f9944909f62311099f1938e4f3",
+          "expected_xy": [
+            18,
+            18
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              18
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 12596,
+            "mode": 8,
+            "height": 3,
+            "geometry": 13,
+            "frame": "09ff3575a49a9ea4f0b1eb125bb58c90baaa0e901bf3173942d9b866338a9abc"
+          },
+          "failure": "Surf em terra"
+        },
+        "terra-18/retorno": {
+          "source": "ab0c90032ba00f2eec1063e3723dec44259a533f1b3b190eb0b0569bbc7a2fb2",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          },
+          "save": "ee8d69474c4e85bd229c740b85135f6e85131063d91f49c6b3a898cf728d27dc",
+          "after": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          }
+        },
+        "terra-20/continue": {
+          "source": "a85ddd9570d5194be8c9d62b3e8c2967b7e5b393e5b1072ace165d21e227cd09",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 8,
+            "height": 4,
+            "geometry": 13,
+            "frame": "257702c533b8ac08b244ef718a50d8c4a186e9c01447d111750064fe4281028a"
+          },
+          "failure": "Surf em terra"
+        },
+        "terra-20/retorno": {
+          "source": "ab9859b0189ef3d7c7a16eb6a736494a4befabf382bd4f4a18e3542e4ba1e32f",
+          "expected_xy": [
+            18,
+            20
+          ],
+          "expected_mode": 1,
+          "first": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          },
+          "save": "7ec8e7c806d5909293012098b8a003052028996c7769ac83cfda8e72b1a38711",
+          "after": {
+            "xy": [
+              18,
+              20
+            ],
+            "map": [
+              37,
+              56
+            ],
+            "unlocked": true,
+            "word": 16401,
+            "mode": 1,
+            "height": 4,
+            "geometry": 13,
+            "frame": "4e0eafc1754c4b3bf105b2e1520588f27762aa5ac78a374c20556259912da1d9"
+          }
+        }
+      }
+    }
+  },
+  "failures": 14
+}

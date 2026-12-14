@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2] / "tools/hoenn"))
 from build_gen1_4_good_rod import apply, bps, map_header, pointer, sha
 
-PARENT = HERE.parent / "gen1-4-ocupacao-silph"
+PARENT = HERE.parent / "gen1-4-plantas"
 
 
 def terrain(rom, group, number):
@@ -146,7 +146,7 @@ def build(folder, out):
         name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
         source = (folder / name).read_bytes()
         if sha(source) != ref[ed]["rom_sha256"]:
-            raise ValueError(f"Use o arquivo de {ed} do #245")
+            raise ValueError(f"Use o arquivo de {ed} do #247")
         target = transform(source, code)
         patch = bps(source, target)
         if apply(patch, source) != target:

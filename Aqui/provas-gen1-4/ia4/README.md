@@ -1,6 +1,6 @@
 # IA 4 · Ginásios, estojo e passagens da Gen 1–4
 
-**Urgente · [#235, caso 11 do alerta permanente](../../alerta-visual-234/README.md).** Começar pelo ginásio de Bugsy em Fallarbor. Completar as copas e harmonizar o piso. Comparar os oito extras sem decoração, mostrar os trajetos e redesenhar as curvas e os espaços repetidos. Só aprovar após caminhar da porta ao líder e voltar nas duas edições. Conferir quatro treinadores, tipo, recompensa e Continue.
+**14/12 · [Caso 11 e oito ginásios após o #245](plantas-235/README.md).** O teste anterior confirmava o acesso e a recompensa. Faltavam controles para a repetição das curvas e para a composição das árvores. A nova prova inclui ambos e os saves antigos. A revisão externa de Fallarbor continua com a IA 2. Manter #225 e #234 em cada entrega.
 
 ## 13/12 · Curvas das praias
 

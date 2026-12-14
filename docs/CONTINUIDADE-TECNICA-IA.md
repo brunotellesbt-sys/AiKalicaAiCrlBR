@@ -1,4 +1,13 @@
-## 14/12/2026 · IA 2 · Pallet, Rota 115 e Water Path
+## 14/12/2026 · IA 5 · Resolução do conflito do #248 após o #249
+
+Pedido literal — “Ainda tem conflito”. Depois do merge do #233, o PR aberto em conflito era o #248 da IA 2. A main 72baa566 já traz os oito ginásios do #247 e a conferência de costa do #249. Apliquei a alteração de campo depois dos ginásios. Os dois conjuntos alteram 833 e 20.500 bytes por edição, sem posição em comum. As duas ordens de montagem coincidem. Os BPS novos recebem exclusivamente o par do #247.
+
+A prova em Aqui/provas-ia2-gen1-4/alerta-234 usa cópias temporárias, texto FAST e mGBA sem limitador. As 36 baterias de Water Path do roteiro da IA 3 retomaram o modo de movimento correto antes do primeiro passo e depois de salvar e reiniciar. Conferir o Pages após o merge. Continuam em revisão as cinco margens de Cinnabar, Rota 12 e 37.61.
+
+    1ee277ca6cbd3a06e6ef13b537a0b5d6aaaf0e50ae163a4a644e2d7c6a366303  Pokemon-Journey-Gen1-4-Normal.gba
+    68ce77bed6f51a23fa4944fe7277f6a12cd699fa5ac36906c95416882db8a846  Pokemon-Journey-Gen1-4-Hard.gba
+
+## 14/12/2026 · IA 2 · Pallet, Rota 115 e Water Path · histórico de d6182fe8
 
 Pedido literal — “Continue”. Última main integrada em 728ea97d (#246), par do #245. A montagem mods/hoenn/gen1-4-pallet-rota115 parte do par com Saffron, Moon-Dream, chamada nos portos e o gráfico do #240. Substitui o ensaio a7be113a sobre o #237, que não deve ser aplicado na versão atual. Passagem e ponte de Pallet, duas meias pedras e duas saídas sem Surf receberam reparos. Nos saves do #244, o Continue reaplicava o erro da margem. A rotina em 0x4F2000 agora compara as coordenadas e o conteúdo antigo das peças na janela salva antes de atualizar. Os seis saves em terra e as três divisas de Water Path passaram nas duas edições. O #246 trouxe partidas antigas em modo incompatível. Em 37.56 o Continue agora confere a altura da célula central, o jogador e a pose restaurada. Passaram os 24 saves do #246 e os 16 ensaios adicionais com Red, Leaf, Brendan e May, somando as duas edições. As três capturas de controle passaram em ambas. Os downloads do player local coincidiram com roms/ e o Chromium abriu as cinco versões. A Gen 1–9 e a TESTE permanecem intactas.
 
@@ -10,12 +19,31 @@ Provas e comandos em Aqui/provas-ia2-gen1-4/alerta-234/README.md. Posições pre
 c41aee4d5a320fb11be4fbab75d5c5af5a61ea0e6027a89ce8f567daa18d16b1  Pokemon-Journey-Gen1-4-Normal.gba
 18e37fca5d45594dc091385b02e36a04120c04ecc855397eb426db6379c5b24a  Pokemon-Journey-Gen1-4-Hard.gba
 
+## 14/12/2026 · IA 4 · Oito interiores do #235 sobre o #245
+
+Pedido literal — “Continue”. Pedido anterior — “Continue seu trabalho e leia os avisos novos.”
+
+Revisados os avisos #225, #234, #235, #236 e #238. O caso 11 abrange 87.0–7. A IA 4 conferiu a junção com a porta externa de Fallarbor no caso 01. A IA 2 mantém a revisão exterior, inclusive os alertas de Water Path e da Rota 115. Preservados os 17 NPCs do #240, o rival do #243, a v13 lunar do #233 e a Silph do #245.
+
+Base 7d8ae044. A montagem em mods/hoenn/gen1-4-plantas/ gera Normal `661b62ff` e Hard `fcd3dd70` em roms/. Conferir SHA256SUMS, o player e as provas em Aqui/provas-gen1-4/ia4/plantas-235/. As árvores ficam em 0x4F0000 e 0x4F1000, fora das áreas usadas pela v13 e pela Silph. O Continue encaminha à rotina anterior. Manter os testes de piso, caminhos em espelho e saves legados. O #225 exige as duas ROMs e todos os guias afetados em cada entrega. Revalidar a main antes do merge e os downloads do Pages depois da publicação.
 
 ## 14/12/2026 · IA 1 · Silph publicada e desembarque em Water Path
 
 Pedido literal — “continue para o próximo pr”. Integração do #245 concluída. A IA 1 reproduziu a montagem sobre o #244 e conferiu Normal a4403100, Hard 834bf3cb e Atlas b906f347 no Pages. Nove fases da Silph e 12 entradas por edição, com derrota, vitória, retomada e aliança em Hoenn. As oito partidas dos portos passaram. Testes por trecho com posições preparadas.
 
 Pendente no #234 — Water Path, 37.56, mantém Surf sobre a grama em (15,9) e (18,20). Saída confirmada com ↑ → ↑ ← e Continue. As 24 baterias deram os mesmos percursos nos pares do #233 e #245. Esta entrega só acrescenta regressão e documentação. A IA 2 mantém a correção da margem e a revisão da rua de Saffron. Repetir a navegação e a leitura dos saves após o reparo. Rota 115, ginásios e cenas do rival continuam em aberto. [Instruções, testes e hashes](../Aqui/alerta-visual-234/ia1/v13/DESEMBARQUE.md).
+
+## 14/12/2026 · IA 3 · Water Path e os portos após a Silph
+
+Pedidos literais — “Continue seu trabalho e veja os avisos novos.” e “Continue”. Base 728ea97d (#246), Normal a4403100 e Hard 834bf3cb do #245. Sem alteração dos binários ou do Atlas. Os alertas #225 e #234 continuam ativos. A equipe da IA 2 mantém os exteriores.
+
+Em Water Path (37.56), 18 trajetos geraram 36 saves pelo menu. Na reabertura, 6 mantiveram o jogador a pé no mar e 8 mantiveram Surf na grama. Os 22 controles permitiram salvar outra vez e reiniciar. Rever as duas margens e a recuperação pontual. Preservar o item, os níveis e os encontros. Em Pallet e Cinnabar, as mesmas coordenadas permitem duas alturas legítimas. Seis saves antigos passaram pelas portas e 36 novas gravações cobrem os três portos. Seguem pendentes o acabamento em 05 e 06, o passo sul em 12, as demais margens e a ligação sob a cachoeira da Rota 114.
+
+O teste das baterias dos portos voltou a executar nas duas ROMs reconstruídas do #243. O leitor do Atlas fecha a imagem. O navegador local abriu as cinco edições. A montagem local do Pages preservou as duas Gen 1–4 e o Atlas b906f347. Na Gen 1–9, a montagem aplica camadas sobre as bases mantidas em roms/. Nenhuma publicação nesta rodada.
+
+Candidata #248 da IA 2 (f03b986e) · 36 de 36 retomadas e percursos com Surf passaram em Water Path. Em Pallet, personagem visível em (18,25) e ida, SAVE e volta em (13,27). Repetir no par integrado. [Provas independentes da IA 3](../Aqui/provas-gen1-4/ia3/candidata-248/README.md).
+
+[Saves e comandos de Water Path](../Aqui/provas-gen1-4/ia3/water-path/README.md) · [Portas e alturas](../Aqui/provas-gen1-4/ia3/portos-234/README.md)
 
 ## 14/12/2026 · IA 6 · Saffron e Silph na v13
 
