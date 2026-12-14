@@ -213,10 +213,10 @@ def island(g, x, y):
 
 
 def recover(g, x, y):
-    check(g, ISLAND, x + 2, y, False)
+    check(g, ISLAND, x + 2, y, True)
     photo(g, f"antigo-{x}-mar")
     move(g, LEFT, x + 1, y)
-    move(g, LEFT, x, y)
+    move(g, LEFT, x, y, surf=False)
     move(g, DOWN, x, y + 1)
     cold(g, f"antigo-{x}-terra")
 

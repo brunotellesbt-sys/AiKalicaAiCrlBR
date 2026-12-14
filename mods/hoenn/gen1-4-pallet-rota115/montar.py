@@ -58,8 +58,8 @@ def deck_attribute(rom):
 
 
 HOOK, PREVIOUS, START = 0x151292, 0x4EE400, 0x4F0000
-SIZE = 80
-CODE_SHA = "7ecb98fbb2ba7f7f17844c46d784ee239fdab5b38c74ccc599c7c4b2ce50bbea"
+SIZE = 208
+CODE_SHA = "b15fb8832fb735268eafcec10686a4c9621b663846a6f34312ac0a7d789e590e"
 
 
 def compile_code():
