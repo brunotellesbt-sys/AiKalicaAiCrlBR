@@ -1,5 +1,13 @@
 # Competição da 18ª insígnia, rivais e capítulo Galactic da 22ª
 
+## Silph e aliança em Hoenn · Gen 1–4
+
+A Equipe Rocket ocupa Saffron quando o jogador tem pelo menos seis insígnias **de Kanto**, concluiu Celadon e cumpriu as missões regionais, incluindo o resgate de Fuji. A ordem dos ginásios é livre. Se faltar uma missão, o próximo acesso à cidade depois de concluí-la já usa a fase correta.
+
+Antes disso, a recepção atende no saguão e o acesso aos demais andares é restrito. Durante a ocupação, o Cartão do 5º andar abre a porta do 11º. O rival do 7º fica disponível nessa fase. Sair ou perder para Giovanni mantém a crise. Vencê-lo devolve a cidade aos civis e preserva a conclusão exigida pela aliança em Hoenn. [Provas de campo](../Aqui/ia6-kanto/ocupacao-silph/README.md).
+
+## Ligas e rivais
+
 As duas Ligas reconhecem **18 insígnias e a vitória na competição da Battle
 Frontier**. O circuito continua com seus 24 ginásios; vencer a competição
 permite desafiar tanto Kanto quanto Hoenn sem esperar as 24 insígnias ou o

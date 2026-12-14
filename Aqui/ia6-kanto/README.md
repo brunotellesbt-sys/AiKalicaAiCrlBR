@@ -1,6 +1,8 @@
 # IA 6 · Diário da Normal em Kanto
 
-**14/12 · [Chamada do rival no cais](chamada-portos/README.md).** Caso 16 corrigido nos portos na Normal e na Hard após o #240. A próxima verificação trata das janelas das cenas nativas e da Silph com a IA 2. Abaixo está o relato do defeito anterior.
+**14/12 · [Saffron e Silph sobre a v13](ocupacao-silph/README.md).** Caso 15 testado em ambas as ordens, com saves do #233, perda e recuperação, vitória e aliança. O #238 continua na Torre e em Four Island. A revisão da rua e a conferência da publicação seguem com as IAs 2 e 1.
+
+**14/12 · [Chamada do rival no cais](chamada-portos/README.md).** Caso 16 corrigido nos portos na Normal e na Hard após o #240. O 7º andar recebeu o controle na etapa seguinte da IA 6. Abaixo está o relato do defeito anterior.
 
 **[Alerta permanente #238 · caso 16](../alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Com Leaf em Kanto, Brendan oferece o mesmo primeiro duelo nos quatro portos. A IA 6 deve garantir um único local ativo por personagem e etapa, inclusive entre cenas nativas e portos. Preservar a escolha da ordem, as quatro vitórias, a revanche e o Continue. Conferir os quatro protagonistas, as regiões de início e os saves antigos nas duas edições.
 

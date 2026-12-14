@@ -1,13 +1,15 @@
 # ROMs de Pokémon Journey
 
-**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. A presença do rival fora dos portos e os demais casos seguem em revisão.
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](../Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. A presença do rival em outras cenas e os demais casos seguem em revisão.
 
 ## Gen 1–4 desta revisão
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `599fed98` | Surf de Lavender a Moon-Dream, mantendo a chamada por balsa e os NPCs corrigidos. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `c2e5536f` | A mesma travessia e as mesmas correções na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `a4403100` | Saffron civil até a missão da Silph. Mantém Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `834bf3cb` | Mesma janela da Silph, com a dificuldade Hard. |
+
+**Saffron.** Use o Continue de uma cópia da bateria. Antes da missão, saves nos andares superiores mostram um aviso e voltam ao saguão. Com seis insígnias de Kanto, Celadon e as demais missões cumpridas, os Rockets permanecem até Giovanni perder. [BPS sobre o #233](../mods/hoenn/gen1-4-ocupacao-silph/README.md) · [Provas e compatibilidade](../Aqui/ia6-kanto/ocupacao-silph/README.md).
 
 **Praia de Moon-Dream.** Guarde uma cópia do save, escolha Continue e salve pelo menu. Saia de Lavender em Surf e contorne os recifes ao norte em direção a leste. A praia leva a Cresselia e Darkrai. A antiga entrada próxima de Five Island leva a Shaymin. As capturas exigem 24 insígnias.
 

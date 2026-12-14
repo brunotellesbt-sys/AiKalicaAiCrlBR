@@ -4,7 +4,7 @@
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
 > Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
 
-**IA 6 · [Chamada no cais após o #240](ia6-kanto/chamada-portos/README.md).** Caso 16 corrigido nos portos. A IA 6 continua com as cenas nativas e a Silph. A IA 2 cuida dos guardas da rua.
+**IA 6 · [Ocupação da Silph](ia6-kanto/ocupacao-silph/README.md).** O caso 15 passou na Normal e na Hard após o #233. IA 2 continua com a revisão da rua. O caso 16 recebeu a [chamada no cais](ia6-kanto/chamada-portos/README.md) e o limite da cena do 7º andar. Restam as demais cenas nativas.
 
 > [!WARNING]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**

@@ -2,6 +2,8 @@
 
 [Baixar Gen 1–4 Normal](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba) · [Baixar Gen 1–4 Hard](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba) · [SHA-256 da publicação](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)
 
+Na pasta [roms/](../../../roms/README.md), a [Silph](../gen1-4-ocupacao-silph/README.md) sucede a [praia de Moon-Dream](../gen1-4-lavender-lunar/README.md) do #233. O par local atual é Normal `a4403100` e Hard `834bf3cb`. Os arquivos desta pasta continuam como bases 172. Confira o manifesto do Pages antes de usar os links públicos.
+
 Depois do #240, a [chamada no porto](../gen1-4-chamada-portos/README.md) gera a Normal `efda855c` e a Hard `672aa61a`. Confira o manifesto servido pelo Pages após a publicação.
 
 O [gráfico 0x117](../gen1-4-npc-117/README.md) vem após o #230. O player local confirmou Jogar e Baixar para a Normal `30315563` e a Hard `1e27b76e`. O site acompanha a última publicação concluída.

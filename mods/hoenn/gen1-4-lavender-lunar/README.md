@@ -1,5 +1,7 @@
 # De Lavender à praia de Moon-Dream · Gen 1–4
 
+O par do #233 é a entrada da [etapa de Saffron](../gen1-4-ocupacao-silph/README.md). Os hashes deste documento identificam o resultado lunar intermediário.
+
 [Baixar Normal ou Hard](../../../roms/README.md) · [Provas do mGBA](../../../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) · [Hashes de entrada e saída](manifest.json)
 
 Saia do porto de Lavender usando Surf, siga para o norte e contorne o recife a leste. A porta na praia leva a Cresselia e Darkrai. A antiga entrada perto de Five Island dá acesso à gruta de Shaymin. As capturas exigem 24 insígnias. Em Cerulean, a escada volta a servir apenas à passagem original.

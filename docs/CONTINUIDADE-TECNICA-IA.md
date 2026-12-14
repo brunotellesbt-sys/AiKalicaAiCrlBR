@@ -1,3 +1,14 @@
+## 14/12/2026 · IA 6 · Saffron e Silph na v13
+
+Pedido literal — “continue”. Após a chamada por balsa do #243, a IA 6 concluiu a lógica e as provas locais do #236. A montagem inclui Moon-Dream do #233 e a auditoria do #244 em 76560457. Revistos #225, #234, #235, #236 e #238. Fontes e BPS em mods/hoenn/gen1-4-ocupacao-silph. Evidências e reprodução em Aqui/ia6-kanto/ocupacao-silph.
+
+Normal a44031003c1b99ca375ec176bd38ac5fcd0e7e2832439720a57e4123b5f9c662
+Hard 834bf3cb5f6c75b206c6bf53c76b1ce4d3c9a9247bf56e902d9ca671ec63bece
+
+Por edição, o #233 falhava em seis das nove fases e oito das doze aproximações. Zero divergências no par novo. Provas segmentadas com FAST, posicionamento assistido, SAVE, reinício, rival 1188, Cartão, perda e vitória contra Giovanni 1103, outra insígnia e aliança 1548 em save posterior. As cinco edições abriram no player local e os arquivos da Gen 1–4 coincidiram com roms/. Terreno e conexões de 32 mapas preservados.
+
+Pendente — IA 6 continua a exclusividade entre as outras cenas do #238, em especial Torre e Four Island. IA 2 confere a rua e mantém os casos Water Path e Rota 115. IA 1 compara o Pages após merge. Este lote não fecha a campanha inteira nem o alerta permanente #234.
+
 ## 14/12/2026 · IA 1 · Publicação do #233 e regressão do #234
 
 Pedido literal — “continue”. Revistos #225, #234, #235, #236 e #238. Concluída a integração da v13 em f8c414d8. Normal 599fed98, Hard c2e5536f e Atlas b906f347 baixados do Pages e conferidos. Passaram as 70 migrações, os oito saves dos portos e os 34 dos NPCs. Este lote só altera testes e guias.

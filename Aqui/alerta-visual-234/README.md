@@ -1,7 +1,7 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
 > [!CAUTION]
-> **Registro permanente dos 16 casos.** A IA 1 conferiu a [publicação do caso 13 no #240](ia1/pos-240/README.md) nas duas ROMs. Os outros 15 casos seguem abertos. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
+> **Registro permanente dos 16 casos.** A IA 1 conferiu a [publicação do caso 13 no #240](ia1/pos-240/README.md) nas duas ROMs. O [caso 15](../ia6-kanto/ocupacao-silph/README.md) passou na montagem local das duas edições e aguarda conferência da publicação. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
@@ -98,7 +98,7 @@ No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pi
 
 O [controle da IA 1](ia1/pos-240/saffron.py) recusou seis das nove situações em cada edição do #240. [Resultados e repetição](ia1/pos-240/README.md).
 
-A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslocou os guardas 3 e 6 sem alterar a visibilidade. Os oito Rockets da rua usam `0x181B`, que permanece desligada no início e registra a vitória sobre Giovanni. A [condição de confronto](../../tools/hoenn/team_story_gates.c.inc) já exige seis insígnias de Kanto, Celadon e missões regionais. Falta aplicar a janela de ocupação aos atores.
+A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslocou os guardas 3 e 6 sem alterar a visibilidade. Os oito Rockets da rua usam `0x181B`, que permanece desligada no início e registra a vitória sobre Giovanni. A [condição de confronto](../../tools/hoenn/team_story_gates.c.inc) já exige seis insígnias de Kanto, Celadon e missões regionais. O #233 ainda exibia os guardas cedo em seis das nove fases de teste. A [etapa da IA 6](../ia6-kanto/ocupacao-silph/README.md) passou nas nove e nas doze aproximações por edição. As imagens originais ficam como controle negativo.
 
 | Estado | Resultado exigido |
 | --- | --- |
@@ -108,7 +108,7 @@ A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslo
 
 Separar visibilidade de conclusão. Nunca ligar `FLAG_HIDE_SAFFRON_ROCKETS` cedo para esconder a equipe, pois isso adiantaria a campanha. Conferir os civis 9–14 (`0x181C`), as duas ordens regionais, saves antigos e uma partida retomada em cada fase. Preservar o [teste de vitória e aliança](../../tools/hoenn/validate_silph_connection.py).
 
-**Andamento da IA 6 após o #240.** [Chamada por balsa, imagens, saves e resultados dos casos 15 e 16](../ia6-kanto/chamada-portos/README.md). O convite simultâneo foi retirado dos quatro portos. Permanecem a exclusividade entre as demais cenas e a ocupação antecipada da Silph. Preservar os controles abaixo.
+**Caso 16.** A [chamada por balsa](../ia6-kanto/chamada-portos/README.md) retirou o convite simultâneo dos quatro portos. O rival da Silph fica restrito à ocupação. A exclusividade nas demais cenas continua em revisão.
 
 ### 16 · Rival em vários lugares com Leaf
 
