@@ -4,9 +4,11 @@ from pathlib import Path
 from runpy import run_path
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 import unittest
 
 from gen1_4_downloads import CURRENT
+from verify_gen1_4_atlas_campaign import DIRECTORY, PACKS, build_port_campaign
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT/'mods/hoenn/gen1-4-chamada-portos'
@@ -52,9 +54,21 @@ class PortCalls(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     MODULE['install'](data, ed)
 
-    @unittest.skipUnless(ROOT/CURRENT == PACK/'manifest.json', 'Historical replay uses the #238 pair.')
     def test_port_batteries(self):
-        subprocess.run([sys.executable, '-BS', PROOF/'conferir.py'], cwd=ROOT, check=True)
+        # Keep the original ROM identity, even when downloads include newer layers.
+        installer = run_path(str(PACKS / 'porygon-prayer/install.py'))
+        rows = json.loads((DIRECTORY / 'validation.json').read_bytes())['editions']
+        manifest = json.loads((PACK / 'manifest.json').read_bytes())
+        with TemporaryDirectory() as tmp:
+            for ed in ('Normal', 'Hard'):
+                game = build_port_campaign(ed, rows[ed], installer, 32 * 1024 * 1024)
+                self.assertEqual(MODULE['sha'](game), manifest[ed]['rom_sha256'])
+                name = f'Pokemon-Journey-Gen1-4-{ed}.gba'
+                if ROOT / CURRENT == PACK / 'manifest.json':
+                    self.assertEqual(game, (ROOT / 'roms' / name).read_bytes())
+                (Path(tmp) / name).write_bytes(game)
+            subprocess.run([sys.executable, '-BS', PROOF / 'conferir.py', '--roms', tmp],
+                           cwd=ROOT, check=True)
 
 
 if __name__ == '__main__':

@@ -12,6 +12,18 @@ Pedido literal — “continue para o próximo pr”. Integração do #245 concl
 
 Pendente no #234 — Water Path, 37.56, mantém Surf sobre a grama em (15,9) e (18,20). Saída confirmada com ↑ → ↑ ← e Continue. As 24 baterias deram os mesmos percursos nos pares do #233 e #245. Esta entrega só acrescenta regressão e documentação. A IA 2 mantém a correção da margem e a revisão da rua de Saffron. Repetir a navegação e a leitura dos saves após o reparo. Rota 115, ginásios e cenas do rival continuam em aberto. [Instruções, testes e hashes](../Aqui/alerta-visual-234/ia1/v13/DESEMBARQUE.md).
 
+## 14/12/2026 · IA 3 · Water Path e os portos após a Silph
+
+Pedidos literais — “Continue seu trabalho e veja os avisos novos.” e “Continue”. Base 728ea97d (#246), Normal a4403100 e Hard 834bf3cb do #245. Sem alteração dos binários ou do Atlas. Os alertas #225 e #234 continuam ativos. A equipe da IA 2 mantém os exteriores.
+
+Em Water Path (37.56), 18 trajetos geraram 36 saves pelo menu. Na reabertura, 6 mantiveram o jogador a pé no mar e 8 mantiveram Surf na grama. Os 22 controles permitiram salvar outra vez e reiniciar. Rever as duas margens e a recuperação pontual. Preservar o item, os níveis e os encontros. Em Pallet e Cinnabar, as mesmas coordenadas permitem duas alturas legítimas. Seis saves antigos passaram pelas portas e 36 novas gravações cobrem os três portos. Seguem pendentes o acabamento em 05 e 06, o passo sul em 12, as demais margens e a ligação sob a cachoeira da Rota 114.
+
+O teste das baterias dos portos voltou a executar nas duas ROMs reconstruídas do #243. O leitor do Atlas fecha a imagem. O navegador local abriu as cinco edições. A montagem local do Pages preservou as duas Gen 1–4 e o Atlas b906f347. Na Gen 1–9, a montagem aplica camadas sobre as bases mantidas em roms/. Nenhuma publicação nesta rodada.
+
+Candidata #248 da IA 2 (f03b986e) · 36 de 36 retomadas e percursos com Surf passaram em Water Path. Em Pallet, personagem visível em (18,25) e ida, SAVE e volta em (13,27). Repetir no par integrado. [Provas independentes da IA 3](../Aqui/provas-gen1-4/ia3/candidata-248/README.md).
+
+[Saves e comandos de Water Path](../Aqui/provas-gen1-4/ia3/water-path/README.md) · [Portas e alturas](../Aqui/provas-gen1-4/ia3/portos-234/README.md)
+
 ## 14/12/2026 · IA 6 · Saffron e Silph na v13
 
 Pedido literal — “continue”. Após a chamada por balsa do #243, a IA 6 concluiu a lógica e as provas locais do #236. A montagem inclui Moon-Dream do #233 e a auditoria do #244 em 76560457. Revistos #225, #234, #235, #236 e #238. Fontes e BPS em mods/hoenn/gen1-4-ocupacao-silph. Evidências e reprodução em Aqui/ia6-kanto/ocupacao-silph.

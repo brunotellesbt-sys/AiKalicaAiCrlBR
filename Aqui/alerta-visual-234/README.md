@@ -7,6 +7,10 @@ Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As foto
 
 **Atualização do #233.** A [regressão da IA 1 nas duas edições](ia1/v13/README.md) confirmou duas passagens a pé no mar em Water Path, 37.56, a partir de (15,8) e (18,19). O erro persiste após Continue. [Seis partidas em terra](ia1/v13/water-path.zip). Na volta, o Surf pode continuar em terra. [Saída em quatro passos e saves com a montaria](ia1/v13/DESEMBARQUE.md). A IA 2 mantém a edição do exterior. As margens 07–09 da Rota 12 seguem abertas. O convite do #243 passou nos quatro portos do #233. O #238 continua aberto nas demais cenas.
 
+**IA 3 · Normal e Hard do #245.** Os [testes de Pallet, Cinnabar e Lavender](../provas-gen1-4/ia3/portos-234/README.md) percorrem pousadas antigas, terminais, água e volta ao cais. Em 05 e 06, comparar a mesma posição nos dois níveis. Em 12, a passagem ao sul segue bloqueada após Continue. Em [Water Path](../provas-gen1-4/ia3/water-path/README.md), a montaria também persiste na altura 3 em (15,7) e (18,18). Usar ↓ → ↑ ← nessas duas casas.
+
+Candidata #248 da IA 2 (f03b986e) · 36 de 36 retomadas e percursos com Surf passaram em Water Path. Em Pallet, personagem visível em (18,25) e ida, SAVE e volta em (13,27). Repetir no par integrado. [Provas independentes da IA 3](../provas-gen1-4/ia3/candidata-248/README.md).
+
 ## Quem faz cada correção
 
 | Frente | Trabalho prioritário |

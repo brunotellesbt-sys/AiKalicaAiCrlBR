@@ -10,6 +10,8 @@ Em Saffron, a Equipe Rocket só ocupa a cidade a partir da sexta insígnia de Ka
 
 Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia de Moon-Dream. [Ver o Atlas](mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Conferir o caminho e as capturas no mGBA](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
 
+**Six Island.** Se o personagem continuar surfando na grama ou andando no mar após carregar uma partida, veja [como desembarcar em Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md).
+
 **Gen 1–4 · Publicação do #230.** A [conferência dos arquivos do player e de 48 saves](Aqui/integracao-ia1-pos-228/README.md) confirmou a Normal `9b53fa78` e a Hard `968917b6`. Para atualizar, guarde uma cópia do save e escolha **Continue**.
 
 [Onde encontrar as espécies nas duas Gen 1–4](Aqui/ia5-camaras-e-treino/habitats-234/README.md) · [Provas de campo das rotas e dos portos](docs/design/habitats-234/README.md)
