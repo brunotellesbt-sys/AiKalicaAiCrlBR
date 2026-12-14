@@ -1,19 +1,21 @@
 # ROMs de Pokémon Journey
 
-**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** Os 16 casos do alerta permanente #234 aguardam correção e verificação nas duas edições. A galeria documenta a versão do #230.
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** Esta revisão trata o caso 11 e os oito interiores do #235. Os outros casos do #234 continuam em acompanhamento. A galeria documenta a versão do #230.
 
 ## Gen 1–4 desta revisão
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `9b53fa78` | Golpes conforme o nível, incluindo Dianne, Owen e Lucas. Mantém a espuma nas nove ilhas, Harden e os rivais. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `968917b6` | Mesmas curvas de areia e ajustes de batalha na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `ca0832c8` | Oito novos percursos, árvores completas e piso corrigido. Inclui os golpes do #230. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `66ddf514` | Mesmas plantas e retomada de saves na dificuldade Hard. |
 
-[Hashes completos](SHA256SUMS) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
+Se você salvou dentro de um desses ginásios na versão anterior, o primeiro Continue coloca você no saguão da mesma sala. As vitórias continuam valendo. Um novo SAVE grava sua posição normalmente.
 
-**Pages do #230.** Os [dois downloads e o Atlas da publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49175357922) coincidiram com a montagem local. As [48 retomadas e os testes da IA 1](../Aqui/integracao-ia1-pos-228/README.md) preservam os GBAs e as somas acima. A ligação ao norte de Lavender está em teste separado. Na campanha, procure Moon-Dream em Five Island.
+[Plantas e testes](../Aqui/provas-gen1-4/ia4/plantas-235/README.md) · [BPS a partir do #230](../mods/hoenn/gen1-4-plantas/README.md) · [Hashes completos](SHA256SUMS) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 
-Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas e o dos golpes dos treinadores nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
+**Pages do #230.** Os [dois downloads e o Atlas da publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49175357922) coincidiram com a montagem local. As [48 retomadas e os testes da IA 1](../Aqui/integracao-ia1-pos-228/README.md) preservam os GBAs anteriores (`9b53fa78` e `968917b6`). A ligação ao norte de Lavender está em teste separado. Na campanha, procure Moon-Dream em Five Island.
+
+Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas, o dos golpes dos treinadores e o das plantas nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 

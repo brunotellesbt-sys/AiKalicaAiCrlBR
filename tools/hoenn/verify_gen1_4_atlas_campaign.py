@@ -325,7 +325,9 @@ def stage(games, profiles):
         shore = run_path(str(PACKS / 'gen1-4-curvas-praia/curvas.py'))
         coast = shore['install'](initial, edition)
         manual = run_path(str(PACKS / 'gen1-4-golpes-manuais/montar.py'))
-        outputs[name] = manual['install'](coast, edition)
+        trainers = manual['install'](coast, edition)
+        plans = run_path(str(PACKS / 'gen1-4-plantas/montar_plantas.py'))
+        outputs[name] = plans['install'](trainers, edition)
         if outputs[name] != (ROOT / 'roms' / name).read_bytes():
             raise ValueError(f'Atualize roms/{name} com a mesma montagem do player')
     profiles = profiles.copy()

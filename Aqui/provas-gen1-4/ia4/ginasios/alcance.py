@@ -25,12 +25,14 @@ from portas import Cart, DIRS
 FACING = {"LEFT": (-1, 0), "RIGHT": (1, 0), "UP": (0, -1), "DOWN": (0, 1)}
 
 
-def probe(run, cart, index, key):
+def probe(run, cart, index, key, *, students=None):
     room = (87, index)
     desc = cart.room(room)
     prepare_rematch(run, index)
     results = []
-    for j, student in enumerate(plan(key)["students"]):
+    if students is None:
+        students = plan(key)["students"]
+    for j, student in enumerate(students):
         x, y = student["position"]
         dx, dy = FACING[student["facing"]]
         distance = student["sight"]
