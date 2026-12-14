@@ -56,7 +56,7 @@ def candidate(data, edition):
     return relocate(fixture(merged), BEACH, 0, ENTRY)
 
 
-def fixture(data, beach=BEACH):
+def fixture(data, beach=BEACH, *, register=None):
     rom = bytearray(data)
     W, H = SIZE
     left, top = ORIGIN
@@ -140,6 +140,11 @@ def fixture(data, beach=BEACH):
     group = add(rom[first:end] + address(h))
     put_ptr(rom, bank, group)
     put_ptr(rom, base + 12, link([(1, 1, 90, 2), (2, -7, *beach)]))
+    if register is not None:
+        # Integrated rehearsal uses the native water table instead of the pilot draw hook.
+        assert beach == (96, 6)
+        register(rom)
+        return rom
     # Draw only the water beyond Sea000. Never change the 0x3ff cells in
     # the active grid, the physical border API, or the shared graphics.
     primary = ptr(rom, l + 16)

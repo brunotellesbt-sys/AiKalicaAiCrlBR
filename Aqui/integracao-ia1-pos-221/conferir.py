@@ -22,8 +22,8 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
-def check_saves(ed, build):
-    after = read(PROOF / f"retomadas-{ed}.json")
+def check_saves(ed, build, *, reports=PROOF):
+    after = read(reports / f"retomadas-{ed}.json")
     assert after["rom"] == build["rom_sha256"]
     history = read(PROOF / "titulos.json")[ed]
     with ZipFile(PROOF / f"{ed}.zip") as archive:
@@ -46,6 +46,10 @@ def check_saves(ed, build):
 def private(ed, published, saves):
     trip = read(PROOF / f"viagem-{ed}.json")
     sea = read(PROOF / "sea.json")[ed]
+    check_trip(ed, published, saves, trip, sea)
+
+
+def check_trip(ed, published, saves, trip, sea):
     assert trip["edition"] == ed and sea["grid"] == GRID_SHA
     assert sea["parent"] == trip["base_sha256"] == published
     assert sea["trial"] == trip["private_sha256"] != published

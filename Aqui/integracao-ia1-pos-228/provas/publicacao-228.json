@@ -1,0 +1,68 @@
+{
+  "jogar": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/",
+  "manifesto": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json",
+  "publicacao": {
+    "pr": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/228",
+    "merge": "6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593",
+    "revisao_publicada": "6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593",
+    "pages": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49172428775",
+    "teste_publico": "success",
+    "concluido_em": "2026-12-13T19:34:58-03:00"
+  },
+  "atlas": {
+    "path": "atlas-gen1-4.png?sha256=44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1",
+    "bytes": 14290,
+    "sha256": "44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1"
+  },
+  "edicoes": {
+    "Normal": {
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba?sha256=37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e",
+      "arquivo": "Pokemon-Journey-Gen1-4-Normal.gba",
+      "bytes": 33554432,
+      "sha256_publico": "37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e",
+      "sha256_jogar": "37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e",
+      "sha256_baixar": "37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e",
+      "sha256_roms": "37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e",
+      "sha256_base_226": "51239ba9d2a9813686cf383d7f8a5b8c1b6883281c09fc375469d7c2c3d0bd96",
+      "bps_sha256": "d2447f4abcc4b21e71b38ddc7e9a3a03ca0057238db96a5b2520570ada4cd867",
+      "mapas": 117,
+      "saves": 24,
+      "lorelei": {
+        "estreia": 1164,
+        "revanche": 1470
+      },
+      "criacao": 3600,
+      "equipes": 5220,
+      "metapod_corrigidos": 17,
+      "pwt": 61,
+      "rivais": 314
+    },
+    "Hard": {
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba?sha256=1c5db7d2aff073953805429242929e3b35187baf1701dd89f97d702df206787a",
+      "arquivo": "Pokemon-Journey-Gen1-4-Hard.gba",
+      "bytes": 33554432,
+      "sha256_publico": "1c5db7d2aff073953805429242929e3b35187baf1701dd89f97d702df206787a",
+      "sha256_jogar": "1c5db7d2aff073953805429242929e3b35187baf1701dd89f97d702df206787a",
+      "sha256_baixar": "1c5db7d2aff073953805429242929e3b35187baf1701dd89f97d702df206787a",
+      "sha256_roms": "1c5db7d2aff073953805429242929e3b35187baf1701dd89f97d702df206787a",
+      "sha256_base_226": "65899419baf21f06f01563afe3b7827114f9a3c18648e0cdd19067c249c127cd",
+      "bps_sha256": "360bb7a07b48526458118148802443ed447011b0c82a4cdb2f933159c437ecb4",
+      "mapas": 117,
+      "saves": 24,
+      "lorelei": {
+        "estreia": 1164,
+        "revanche": 1470
+      },
+      "criacao": 3600,
+      "equipes": 5220,
+      "metapod_corrigidos": 17,
+      "pwt": 61,
+      "rivais": 314
+    }
+  },
+  "metodo": "mGBA sem limite de quadros e texto FAST. Cópias com posições, equipes e itens preparados. A amostra cobre cenários da campanha. A praia 96.6 fica separada da distribuição pública v12.",
+  "pacotes": {
+    "Gen1-4-PR228-BPS.zip": "44a1022d5446cc1f16829e3fae5c022700220e499550d23e9c601bd88b236965",
+    "Gen1-4-PR228-saves.zip": "2791bbada487464a0e50905f53bc97b3a667763001cc407de912ea573d3a508b"
+  }
+}

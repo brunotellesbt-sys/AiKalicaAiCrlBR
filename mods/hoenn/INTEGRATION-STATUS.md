@@ -6,6 +6,8 @@
 
 O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228, as curvas do #232 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). O [manifesto final](gen1-4-golpes-manuais/manifest.json) define Normal `9b53fa78` e Hard `968917b6`. A comparação byte a byte com `roms/` passou na montagem local.
 
+A IA 1 [comparou as publicações do #232 e do #230](../../Aqui/integracao-ia1-pos-228/README.md) com as respectivas montagens e repetiu as equipes nas cópias privadas de 96.6. A campanha do #230 permanece na v12.
+
 ### #232 · Curvas de areia
 
 A IA 4 aplicou as [curvas de areia](gen1-4-curvas-praia/README.md) sobre o #228. Os resultados dessa etapa foram Normal `fe1a2fa3` e Hard `0d06695c`. O player compara cada arquivo com [roms/](../../roms/README.md) antes de servir o download.
