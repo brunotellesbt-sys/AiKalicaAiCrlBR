@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](Aqui/alerta-visual-234/README.md).** Os 16 casos do alerta permanente #234 aguardam correção e verificação nas duas edições. A galeria documenta a versão do #230.
+
 [Gen 1–4 Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS) · [Guia de downloads](roms/README.md)
 
 Nas duas Gen 1–4, [os treinadores comuns esperam o nível de aprendizado](Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) para usar golpes que só aprenderiam mais tarde. Dianne e Owen receberam repertórios corrigidos. O Wailmer de Lucas conserva um ataque desde o nível 1.

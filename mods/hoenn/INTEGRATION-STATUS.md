@@ -1,5 +1,7 @@
 # Progressão da campanha e atualizações costeiras
 
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../../Aqui/alerta-visual-234/README.md).** Os 16 casos do alerta permanente #234 aguardam correção e verificação nas duas edições. A galeria documenta a versão do #230.
+
 ## Distribuição da Gen 1–4
 
 O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228, as curvas do #232 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). O [manifesto final](gen1-4-golpes-manuais/manifest.json) define Normal `9b53fa78` e Hard `968917b6`. A comparação byte a byte com `roms/` passou na montagem local.

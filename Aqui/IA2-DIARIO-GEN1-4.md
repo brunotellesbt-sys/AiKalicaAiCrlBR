@@ -1,5 +1,11 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+**Rota 10 · [controle do caso 13](alerta-visual-234/README.md#controle-negativo-do-caso-13).** O quadro de 16 × 32 dos NPCs 5 e 3 chega à memória de vídeo com apenas dez linhas contendo pixels. A verificação local rejeitou o mesmo quadro nas duas edições. Corrigir o gráfico compartilhado e revisar as 17 referências em 12 mapas.
+
+## 14/12 · Correções prioritárias dos exteriores
+
+[Reprodução no mGBA e fila #234](alerta-visual-234/README.md). Confirmados no par do #230 o passo bloqueado em Pallet, a meia pedra da Rota 115, a saída fechada da Rota 114, as três margens na Rota 12, o NPC 5 da Rota 10 parcialmente oculto e a presença precoce dos Rockets. A IA 2 escreve nos exteriores, inclusive da Rota 12. Tratar 01–10 e 12–13 com as respectivas frentes. Em 14, remover somente os saltos que tornam o trajeto de mão única. Em 15, sincronizar a rua com a IA 6. Em 16, ajudei a reproduzir o primeiro convite de Brendan nos quatro portos com Leaf em Kanto. Conferir os exteriores com a IA 6 (#238). A preparação das cenas não comprova acesso normal nem correção.
+
 ## 13/12/2026 · IA 2 · Campanha e duelos nos pares do #226 e do #228
 
 Pedido literal — “Tem um novo alerta, continue”. O alerta #225 vale para cada PR. Conferir a última main, os dois jogos em roms/ e os documentos afetados. Se o jogo mudar, entregar no mesmo PR ambos os GBAs na raiz de roms/, o SHA256SUMS, a montagem e as provas. Este lote só acrescenta testes e documentação. A Normal 51239ba9 e a Hard 65899419 do #226 coincidiram com o Pages. Após o #227 e a integração de Harden no #228, repeti o teste na main 6b8a9bc9. Os novos downloads também coincidiram byte a byte com a pasta, Normal 37d8fa0f e Hard 1c5db7d2.

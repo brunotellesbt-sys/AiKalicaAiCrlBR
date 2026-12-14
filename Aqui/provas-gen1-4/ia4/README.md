@@ -1,5 +1,7 @@
 # IA 4 · Ginásios, estojo e passagens da Gen 1–4
 
+**Urgente · [#235, caso 11 do alerta permanente](../../alerta-visual-234/README.md).** Começar pelo ginásio de Bugsy em Fallarbor. Completar as copas e harmonizar o piso. Comparar os oito extras sem decoração, mostrar os trajetos e redesenhar as curvas e os espaços repetidos. Só aprovar após caminhar da porta ao líder e voltar nas duas edições. Conferir quatro treinadores, tipo, recompensa e Continue.
+
 ## 13/12 · Curvas das praias
 
 O [alerta #225](../../../roms/README.md#entrega-de-cada-pr) exige as duas ROMs na raiz de `roms/`, as somas e toda a documentação afetada no mesmo PR. Conferir a `main` antes de integrar. Se as ROMs mudarem, reconstruir sobre o novo par e repetir as provas. A [correção sobre o #228](../../../mods/hoenn/gen1-4-curvas-praia/README.md) completa os cantos de nove ilhas. [Percursos, panoramas e retomadas](curvas/README.md) · [Transferência experimental para Lavender](lavender/transferencia/README.md)
