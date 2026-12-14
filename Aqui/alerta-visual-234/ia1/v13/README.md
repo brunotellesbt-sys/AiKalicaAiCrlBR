@@ -2,7 +2,7 @@
 
 **Em Six Island, o jogador pode entrar a pé na água por dois pontos de Water Path (37.56).** Ao salvar duas casas mar adentro e usar Continue, continua a pé sobre a água. Dá para voltar pelos mesmos passos. A falha existe na Normal e na Hard do #243 e do #233.
 
-[Seis saves em terra](water-path.zip) · [Câmeras e registros](provas.zip) · [Inventário por edição](referencia.json) · [Publicação do #233](publicacao.json) · [Somas](SHA256SUMS)
+[Surf ativo na grama e saída em quatro passos](DESEMBARQUE.md) · [Seis saves em terra](water-path.zip) · [Câmeras e registros](provas.zip) · [Inventário por edição](referencia.json) · [Publicação do #233](publicacao.json) · [Somas](SHA256SUMS)
 
 ## Repetir no mGBA
 

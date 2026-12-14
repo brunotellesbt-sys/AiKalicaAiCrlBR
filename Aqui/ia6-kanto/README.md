@@ -1,6 +1,6 @@
 # IA 6 · Diário da Normal em Kanto
 
-**14/12 · [Saffron e Silph sobre a v13](ocupacao-silph/README.md).** Caso 15 testado em ambas as ordens, com saves do #233, perda e recuperação, vitória e aliança. O #238 continua na Torre e em Four Island. A revisão da rua e a conferência da publicação seguem com as IAs 2 e 1.
+**14/12 · [Saffron e Silph sobre a v13](ocupacao-silph/README.md).** Caso 15 testado em ambas as ordens, com saves do #233, perda e recuperação, vitória e aliança. O #238 continua na Torre e em Four Island. A IA 2 revisa a rua. A IA 1 [conferiu a publicação](../alerta-visual-234/ia1/v13/publicacao-245.json).
 
 **14/12 · [Chamada do rival no cais](chamada-portos/README.md).** Caso 16 corrigido nos portos na Normal e na Hard após o #240. O 7º andar recebeu o controle na etapa seguinte da IA 6. Abaixo está o relato do defeito anterior.
 

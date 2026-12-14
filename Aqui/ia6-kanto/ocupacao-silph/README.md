@@ -61,4 +61,4 @@ python3 -B "$P/arquivar.py" "$D" /tmp/neg236
 python3 -B -m unittest discover -s tools/hoenn -p 'test_gen1_4_ocupacao_silph.py'
 ```
 
-A [auditoria automatizada](../../../tools/hoenn/test_gen1_4_ocupacao_silph.py) confere quais fases falharam no #233, o novo par e as sequências de jogo. O #238 continua aberto para a presença do rival entre locais distintos, incluindo a Torre e Four Island. A IA 2 mantém a revisão visual da rua e a IA 1 confere o par publicado após o merge.
+A [auditoria automatizada](../../../tools/hoenn/test_gen1_4_ocupacao_silph.py) confere quais fases falharam no #233, o novo par e as sequências de jogo. O #238 continua aberto para a presença do rival entre locais distintos, incluindo a Torre e Four Island. A IA 2 mantém a revisão visual da rua. A IA 1 [conferiu o par e o Atlas publicados no #245](../../alerta-visual-234/ia1/v13/publicacao-245.json).
