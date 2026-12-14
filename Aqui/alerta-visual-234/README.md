@@ -1,7 +1,7 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
 > [!CAUTION]
-> **As 16 pendências estão abertas.** Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
+> **Registro permanente dos 16 casos.** O [caso 13](ia1/README.md) passou nos testes locais das duas ROMs. Conferir a publicação antes de encerrar. Os demais seguem abertos. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
@@ -65,7 +65,7 @@ Em Pallet, a peça `0x340F` em (13,27) tem colisão e faz parte do topo da árvo
 
 No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pixels apenas nas linhas 19–23 e 27–31, contando de zero. Os 256 bytes lidos na memória de vídeo (`0x06010280` nas amostras) coincidem com o quadro da ROM no offset `0x632554`. O [controle no mGBA](npc_rota10.py) localiza o objeto pela câmera e testa a assinatura do quadro exibido. Investigar o recorte e a ordem dos tiles na preparação do gráfico. Corrigir a origem compartilhada uma vez e testar todas as poses, a abordagem e a interação com as IAs responsáveis pelos mapas.
 
-**17 referências em 12 mapas por edição.** Os dois NPCs da Rota 10 foram observados em jogo. Os demais são consumidores identificados nas tabelas de objetos, com revisão visual pendente.
+**17 referências em 12 mapas por edição.** A IA 1 visitou todos os personagens no #230 e na montagem corrigida, repetiu as interações, gravou, reiniciou e reabriu cada bateria anterior. [Relatório, painel e ZIPs por edição](ia1/README.md). O teste reprovou o recorte anterior e confirmou os dois confrontos na Rota 10. O restante desta galeria preserva o diagnóstico original.
 
 | Grupo.mapa | Local | ID local e posição inicial |
 | --- | --- | --- |
@@ -128,20 +128,22 @@ A [montagem do circuito](../../tools/hoenn/build_gen1_4_third_rival.py) adiciona
 
 Base `be0aa393fb14dea6fbededd3822d65de3f6f2b91`. [Normal](Normal/registro.json) e [Hard](Hard/registro.json) guardam os hashes das ROMs, dos saves e dos quadros, mapas, posições, direção, duração dos comandos, estado de Surf, insígnias e flag da Silph. Até o caso 15, cada comando recebe mais 42 quadros sem botão. Em 16, cada sequência registra botão, duração e espera. O [script](capturar.py) usa FAST e avanço de quadros sem limitador. Prepara a posição inicial por mapa em cópias dos saves [de início](../integracao-ia1-pos-210/provas/saves.zip) e [de pós-jogo](../provas-ia2-gen1-4/crise-sootopolis/ilhas-228/balcao/). Isso reproduz defeitos locais. A campanha contínua e as correções ainda precisam de prova.
 
-Na raiz deste PR, usando as duas ROMs da base indicada, com Python 3, Pillow, compilador C e libmgba 0.10.5 com cabeçalhos, use uma pasta temporária para preservar o arquivo histórico.
+Defina `base230` como a pasta dos [GBAs do #230](../../mods/hoenn/gen1-4-npc-117/README.md). Na raiz deste PR, usando as duas ROMs da base indicada, com Python 3, Pillow, compilador C e libmgba 0.10.5 com cabeçalhos, use uma pasta temporária para preservar o arquivo histórico.
 
 ```sh
 cc -O2 -shared -fPIC Aqui/provas-ia2-gen1-4/rodada-144/bridge_campo.c -lmgba -o /tmp/campo234.so
-python3 Aqui/alerta-visual-234/capturar.py /tmp/campo234.so roms /tmp/revisao234
+python3 Aqui/alerta-visual-234/capturar.py /tmp/campo234.so "$base230" /tmp/revisao234
 ```
 
 O script espera os bloqueios históricos em 10 e 12 e o convite repetido em 16. Para validar uma correção, usar um novo teste com o destino e a volta esperados, mantendo os registros anteriores.
 
 ### Controle negativo do caso 13
 
-Usar a ponte acima. A primeira chamada exige reproduzir a falha nas duas edições antigas. A segunda **deve reprovar** essa mesma base e deve ser repetida nas ROMs corrigidas. Uma assinatura diferente ainda exige inspeção visual de todas as poses. Este controle é local e não cobre os demais casos.
+Usar a ponte acima. A primeira chamada exige reproduzir a falha nas duas edições antigas. A segunda **deve reprovar** essa mesma base e deve ser repetida nas ROMs corrigidas. O teste atualizado também rejeita um perfil desconhecido. Inspecionar as dez poses ao alterar os gráficos. Este controle é local e não cobre os demais casos.
 
 ```sh
-python3 Aqui/alerta-visual-234/npc_rota10.py /tmp/campo234.so roms --reproduzir
+python3 Aqui/alerta-visual-234/npc_rota10.py /tmp/campo234.so "$base230" --reproduzir
+# Controle negativo. Espera-se que este comando falhe na versão antiga.
+python3 Aqui/alerta-visual-234/npc_rota10.py /tmp/campo234.so "$base230"
 python3 Aqui/alerta-visual-234/npc_rota10.py /tmp/campo234.so roms
 ```

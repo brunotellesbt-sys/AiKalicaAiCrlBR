@@ -10,6 +10,8 @@
 > Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
 > [Procedimento e verificações](../roms/README.md#entrega-de-cada-pr)
 
+[IA 1 · Caso 13 do #234, comparação dos 17 NPCs e provas no mGBA](alerta-visual-234/ia1/README.md) · [BPS após o #230](../mods/hoenn/gen1-4-npc-117/README.md)
+
 [IA 5 · Golpes pelo nível e equipes de Dianne e Owen](ia5-camaras-e-treino/golpes/manuais/README.md)
 
 [IA 5 · Capturas nas duas edições, AREA e trechos que exigem nova prova após as obras do #234](ia5-camaras-e-treino/habitats-234/README.md)

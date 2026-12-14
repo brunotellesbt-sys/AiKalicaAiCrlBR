@@ -17,6 +17,8 @@ O Wailmer de Lucas é um caso especial. Se ainda não aprendeu Astonish e precis
 
 O filtro ignora Smeargle, nível 100, equipes competitivas, registros fora do banco da campanha e o intervalo do PWT. O ponteiro em `0x080873dc` leva ao código Thumb de 516 bytes em `0x084e7400`, dentro da reserva de 1 KiB após os rivais. O retorno pelo endereço `0x084e7001` preserva o seletor do #226. O instalador também confere os três conjuntos fixos de Dianne e Owen antes da troca. [Motivos, limites e testes](../../../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md)
 
+A [etapa seguinte](../gen1-4-npc-117/README.md) exige o resultado histórico desta página. As comparações abaixo usam o #230 antes da correção do gráfico.
+
 ## Montagem independente
 
 Na raiz do repositório com o histórico do #232, Python 3.11 ou posterior, GNU Arm Embedded GCC 14.2.1 (20241119) e arm-none-eabi-objcopy. A montagem do player usa o [manifesto](manifest.json) e os BPS, sem depender do compilador. Para recompilar e comparar em Bash, use uma pasta temporária.
@@ -37,7 +39,7 @@ cmp "$m/manifest.json" "$d/resultado/manifest.json"
 for ed in Normal Hard
 do
     nome=Pokemon-Journey-Gen1-4-$ed.gba
-    cmp "roms/$nome" "$d/resultado/$nome"
+    git show "be0aa393fb14dea6fbededd3822d65de3f6f2b91:roms/$nome" | cmp - "$d/resultado/$nome"
     cmp "$m/$ed.bps" "$d/resultado/$ed.bps"
 done
 python3 tools/hoenn/gen1_4_downloads.py
