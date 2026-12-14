@@ -8,6 +8,8 @@ Cada linha mostra o grupo, o mapa e o número local. Por edição, as colunas mo
 
 ![Comparação dos 17 NPCs na Normal e na Hard](comparacao.png)
 
+[Publicação confirmada no #240 e controles dos demais alertas](pos-240/README.md)
+
 ## Resultados de 14/12/2026
 
 | Provas | ROM corrigida | SHA-256 do ZIP |

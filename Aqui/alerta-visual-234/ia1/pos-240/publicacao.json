@@ -1,0 +1,53 @@
+{
+  "jogar": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/",
+  "manifesto": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json",
+  "publicacao": {
+    "pr": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/240",
+    "merge": "e5ccb195d8171a7affd5f68f6fe074065bbc7d67",
+    "revisao_publicada": "e5ccb195d8171a7affd5f68f6fe074065bbc7d67",
+    "pages": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49216551617",
+    "teste_publico": "success",
+    "concluido_em": "2026-12-14T02:08:04-03:00"
+  },
+  "atlas": {
+    "path": "atlas-gen1-4.png?sha256=44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1",
+    "bytes": 14290,
+    "sha256": "44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1"
+  },
+  "edicoes": {
+    "Normal": {
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba?sha256=303155631404731b2275df0308654c7da0e5627c9d758987b3dd1e551b89816e",
+      "arquivo": "Pokemon-Journey-Gen1-4-Normal.gba",
+      "bytes": 33554432,
+      "sha256_publico": "303155631404731b2275df0308654c7da0e5627c9d758987b3dd1e551b89816e",
+      "sha256_jogar": "303155631404731b2275df0308654c7da0e5627c9d758987b3dd1e551b89816e",
+      "sha256_baixar": "303155631404731b2275df0308654c7da0e5627c9d758987b3dd1e551b89816e",
+      "sha256_roms": "303155631404731b2275df0308654c7da0e5627c9d758987b3dd1e551b89816e",
+      "sha256_base_230": "9b53fa7869d336122e574a641262db0b3d6614884aaf6310578f6a37db48b768",
+      "bps_sha256": "40a421c0136ffe570581549329b936b909e1f6f1caa9b33794cdb0b4ca5a1ee9",
+      "mapas": 12,
+      "personagens": 17,
+      "saves_antigos": 17,
+      "provas_sha256": "efaa7cf2dda02e464ac04f55612d84c061d1b68b6cdd05ad8092e2f9e52e479a"
+    },
+    "Hard": {
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba?sha256=1e27b76eb2eb0bb5c3d7551f62c512a9c86fb144d8a9becc9c2c4c07353ebfe2",
+      "arquivo": "Pokemon-Journey-Gen1-4-Hard.gba",
+      "bytes": 33554432,
+      "sha256_publico": "1e27b76eb2eb0bb5c3d7551f62c512a9c86fb144d8a9becc9c2c4c07353ebfe2",
+      "sha256_jogar": "1e27b76eb2eb0bb5c3d7551f62c512a9c86fb144d8a9becc9c2c4c07353ebfe2",
+      "sha256_baixar": "1e27b76eb2eb0bb5c3d7551f62c512a9c86fb144d8a9becc9c2c4c07353ebfe2",
+      "sha256_roms": "1e27b76eb2eb0bb5c3d7551f62c512a9c86fb144d8a9becc9c2c4c07353ebfe2",
+      "sha256_base_230": "968917b6dadd417135b7852ec09c394e277ccf9d22815050f1bee765588b8226",
+      "bps_sha256": "b8c69c71e34dd7782cef5f130ed2a530c8b089e6e78d20ad86cb14446e6f833a",
+      "mapas": 12,
+      "personagens": 17,
+      "saves_antigos": 17,
+      "provas_sha256": "ad2ab88a73ba52dba085bf9442cd9d2ca3216b3579d4b4157b16c60276de7926"
+    }
+  },
+  "caso": 13,
+  "alerta": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234",
+  "provas": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/e5ccb195d8171a7affd5f68f6fe074065bbc7d67/Aqui/alerta-visual-234/ia1/",
+  "metodo": "Controle negativo do #230, restauração da ordem das dez poses, teste da VRAM no mGBA, texto FAST e avanço sem limitador. Em cópias posicionadas com flags de treinadores e Repel preparados, ida e volta com SAVE, reinício e Continue. Os testes de abordagem confirmaram o início dos duelos 925 e 926."
+}

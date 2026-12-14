@@ -3,7 +3,7 @@
 **Bloqueio de revisão · [#234, 16 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas, os três estados da Silph e o rival em um só local por etapa. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
 ## IA 1 · Caso 13 do #234 sobre o #239
 
-O [par do #230](integracao-ia1-pos-228/provas/publicacao-230.json) continuou intacto após o #237 e o #239. A [montagem seguinte](../mods/hoenn/gen1-4-npc-117/README.md) corrige a ordem dos blocos compartilhados por 17 personagens. Normal `30315563` e Hard `1e27b76e` coincidem com Jogar e Baixar localmente. [Comparação, 12 mapas e retomadas dos saves do #230](alerta-visual-234/ia1/README.md). Conferir o Pages após o merge. Manter o bloqueio de Lavender e os outros casos do #234.
+O [par do #230](integracao-ia1-pos-228/provas/publicacao-230.json) continuou intacto após o #237 e o #239. A [montagem seguinte](../mods/hoenn/gen1-4-npc-117/README.md) corrige a ordem dos blocos compartilhados por 17 personagens. Normal `30315563` e Hard `1e27b76e` coincidem com Jogar e Baixar localmente. [Comparação, 12 mapas e retomadas dos saves do #230](alerta-visual-234/ia1/README.md). [Pages do #240 conferido, com as provas de ginásios e Saffron](alerta-visual-234/ia1/pos-240/README.md). Manter o bloqueio de Lavender e os outros casos do #234.
 
 ## IA 1 · Publicações do #232 e do #230
 

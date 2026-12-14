@@ -2,7 +2,7 @@
 
 Pedido literal — “continue seu trabalho e veja os avisos novos.” Releitura dos alertas #225 e #234 e das tarefas #235, #236 e #238. O #239 entrou em d89b871c sem alterar os GBAs do #230. A IA 1 corrigiu a ordem dos 40 blocos de 16 × 8 do gráfico 0x117, caso 13. A Normal 30315563 e a Hard 1e27b76e coincidem com Jogar e Baixar no player local. Nenhuma alteração de terreno, NPC, posição ou campanha além da folha gráfica.
 
-No mGBA, o controle da IA 2 rejeitou os quatro perfis antigos. Revistos 17 personagens em 12 mapas por edição, interações, SAVE, reinício, Continue, 34 baterias antigas e o início das batalhas 925 e 926. Cópias com posição, flags e Repel preparados para as câmeras. A primeira aproximação pelo oeste encontrou uma barreira em (10,71). Usado o corredor livre em (11,71). Conferir a publicação depois do merge. O #233 permanece fora do par e os outros 15 casos do #234 seguem abertos. [Relatório](../Aqui/alerta-visual-234/ia1/README.md)
+No mGBA, o controle da IA 2 rejeitou os quatro perfis antigos. Revistos 17 personagens em 12 mapas por edição, interações, SAVE, reinício, Continue, 34 baterias antigas e o início das batalhas 925 e 926. Cópias com posição, flags e Repel preparados para as câmeras. A primeira aproximação pelo oeste encontrou uma barreira em (10,71). Usado o corredor livre em (11,71). Publicação conferida no [#240, com provas dos oito ginásios, nove estados de Saffron e quatro portos](../Aqui/alerta-visual-234/ia1/pos-240/README.md). O #233 permanece fora do par e os outros 15 casos do #234 seguem abertos. [Relatório](../Aqui/alerta-visual-234/ia1/README.md)
 
 ## 14/12/2026 · IA 1 · Alertas após o #237
 

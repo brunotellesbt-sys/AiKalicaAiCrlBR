@@ -4,7 +4,7 @@
 
 ## Revisão de 14/12 após o alerta #234
 
-O #237 mantém os arquivos do #230. Os testes anteriores cobrem a conexão ao norte de Lavender. A IA 1 mantém [os 16 casos em aberto](../alerta-visual-234/README.md), inclusive os acabamentos do porto nos casos 07–09 e a presença do rival no caso 16. Esses resultados não liberam a v13 do #233 nem comprovam o trajeto pedido para a Rota 114. O teste de controle da Rota 10 ainda acusa os dois NPCs cortados nas duas edições.
+O #237 mantém os arquivos do #230. Os testes anteriores cobrem a conexão ao norte de Lavender. Na revisão do #239 os 16 casos estavam em aberto. Após [confirmar o caso 13 no #240](../alerta-visual-234/ia1/pos-240/README.md), a IA 1 mantém [os outros 15 em aberto](../alerta-visual-234/README.md), inclusive os acabamentos do porto nos casos 07–09 e a presença do rival no caso 16. Esses resultados não liberam a v13 do #233 nem comprovam o trajeto pedido para a Rota 114. O teste de controle da Rota 10 ainda acusa os dois NPCs cortados nas duas edições.
 
 ## O que está no jogo
 
