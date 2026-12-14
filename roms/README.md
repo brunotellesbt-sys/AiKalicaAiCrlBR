@@ -1,19 +1,19 @@
 # ROMs de Pokémon Journey
 
-**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. Os demais casos continuam pendentes.
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. A presença do rival fora dos portos e os demais casos seguem em revisão.
 
 ## Gen 1–4 desta revisão
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `30315563` | Gráfico completo dos treinadores da Rota 10 e dos outros 15 NPCs. Mantém golpes e praias. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `1e27b76e` | Gráfico completo dos treinadores da Rota 10 e dos outros 15 NPCs. Mantém golpes e praias. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `efda855c` | Chame o rival pelo atendente da balsa. Mantém os 17 NPCs do #240, os golpes e as praias. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `672aa61a` | Mesma chamada na Hard, com o gráfico do #240, os golpes e as praias. |
 
-[Hashes completos](SHA256SUMS) · [BPS após o #230](../mods/hoenn/gen1-4-npc-117/README.md) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
+[Hashes completos](SHA256SUMS) · [BPS da chamada sobre o #240](../mods/hoenn/gen1-4-chamada-portos/README.md) · [BPS após o #230](../mods/hoenn/gen1-4-npc-117/README.md) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 
-**Pages do #230.** Os [dois downloads e o Atlas da publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49175357922) coincidiram com a montagem local. As [48 retomadas e os testes da IA 1](../Aqui/integracao-ia1-pos-228/README.md) preservam os GBAs e as somas acima. A ligação ao norte de Lavender está em teste separado. Na campanha, procure Moon-Dream em Five Island.
+**Pages do #230.** Os [dois downloads e o Atlas da publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49175357922) coincidiram com a montagem local. As [48 retomadas e os testes da IA 1](../Aqui/integracao-ia1-pos-228/README.md) documentam os arquivos daquela publicação. A ligação ao norte de Lavender está em teste separado. Na campanha, procure Moon-Dream em Five Island.
 
-Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas, o dos golpes dos treinadores e o do gráfico 0x117 nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
+Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas, o dos golpes dos treinadores, o do gráfico 0x117 e o da chamada nos portos nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 

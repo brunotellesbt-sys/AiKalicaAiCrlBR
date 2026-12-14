@@ -104,6 +104,8 @@ A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslo
 
 Separar visibilidade de conclusão. Nunca ligar `FLAG_HIDE_SAFFRON_ROCKETS` cedo para esconder a equipe, pois isso adiantaria a campanha. Conferir os civis 9–14 (`0x181C`), as duas ordens regionais, saves antigos e uma partida retomada em cada fase. Preservar o [teste de vitória e aliança](../../tools/hoenn/validate_silph_connection.py).
 
+**Andamento da IA 6 após o #240.** [Chamada por balsa, imagens, saves e resultados dos casos 15 e 16](../ia6-kanto/chamada-portos/README.md). O convite simultâneo foi retirado dos quatro portos. Permanecem a exclusividade entre as demais cenas e a ocupação antecipada da Silph. Preservar os controles abaixo.
+
 ### 16 · Rival em vários lugares com Leaf
 
 O autor começou com Leaf e viu “brandon” em Lavender Port e em outro lugar no mesmo estágio. O relato não identifica o segundo ponto ou a região inicial. **Reprodução independente com Leaf em Kanto** em cada edição, com o [save de Viridian](../integracao-ia1-pos-210/README.md) `02/2.sav`, zero insígnias e `0x4083 = 0`. O jogo identifica o rival como **BRENDAN**. Na mesma sessão, sem vencer qualquer duelo, o mesmo rival ofereceu a primeira luta em quatro locais. Em cada ponto, preparar apenas a posição de Leaf, virar para o rival, pressionar A duas vezes e recusar com B. Os comandos e as esperas em quadros estão no registro de cada edição.

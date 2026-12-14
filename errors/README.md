@@ -1,5 +1,7 @@
 # Registro de erros
 
+**Portos e Saffron · [provas da IA 6](../Aqui/ia6-kanto/chamada-portos/README.md).** O rival já não oferece o mesmo duelo em quatro lugares ao mesmo tempo. Fora dos portos, a Torre, a Silph e Four Island precisam de controle de acesso. Os guardas aparecem cedo em Saffron. Manter os alertas #236 e #238.
+
 **Correção do caso 13.** A ROM do #230 armazenava o gráfico 0x117 em linhas que misturavam poses diferentes. Os primeiros quadros eram transparentes. O [reparo e os controles](../Aqui/alerta-visual-234/ia1/README.md) reorganizam as 40 faixas, conferem a imagem na memória do emulador e preservam a posição dos NPCs.
 
 **Rota 10 · [controle do caso 13](../Aqui/alerta-visual-234/README.md#controle-negativo-do-caso-13).** O quadro de 16 × 32 dos NPCs 5 e 3 chega à memória de vídeo com apenas dez linhas contendo pixels. A verificação local rejeitou o mesmo quadro nas duas edições. Corrigir o gráfico compartilhado e revisar as 17 referências em 12 mapas.

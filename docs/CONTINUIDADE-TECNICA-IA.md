@@ -1,3 +1,14 @@
+## 14/12/2026 · IA 6 · Chamada por balsa após o #240
+
+Pedido literal — “continue seu trabalho e veja os avisos novos.” Revistos #225, #234, #235, #236 e #238. A IA 4 mantém os ginásios extras. Em cima da main e5ccb195, o caso 16 recebeu um atendente por porto e visita só após confirmação. O par preserva o gráfico da Rota 10 e a v12. As bases 172, a Gen 1–9 e a TESTE seguem intactas.
+
+Normal efda855c37a2b09c52efbdee3b2e1fd148923a93454ca3f5a541c1c71d5c1a02
+Hard 672aa61a6009828f30d94163f229296f19fb3a46bcdf6164272b302d1d758045
+
+A auditoria cobre as oito combinações de início por edição, quatro portos, saves antigos, derrota e revanche, mudança de local e entradas dos ginásios. Em aberto, controlar as janelas da Torre Pokémon, Silph e Four Island sem posicionamento assistido e coordenar a ocupação com a IA 2. Na rua, os guardas aparecem até com zero insígnias. Na transição 0x342CB1, o resgate 0x19F5 já tira o guarda 6 da porta com quatro insígnias de Kanto. Preservar a vitória sobre Giovanni separada da visibilidade. Conferir o Pages após publicar.
+
+[Resultados e limites](../Aqui/ia6-kanto/chamada-portos/README.md) · [Montagem](../mods/hoenn/gen1-4-chamada-portos/README.md)
+
 ## 14/12/2026 · IA 1 · Gráfico compartilhado da Rota 10
 
 Pedido literal — “continue seu trabalho e veja os avisos novos.” Releitura dos alertas #225 e #234 e das tarefas #235, #236 e #238. O #239 entrou em d89b871c sem alterar os GBAs do #230. A IA 1 corrigiu a ordem dos 40 blocos de 16 × 8 do gráfico 0x117, caso 13. A Normal 30315563 e a Hard 1e27b76e coincidem com Jogar e Baixar no player local. Nenhuma alteração de terreno, NPC, posição ou campanha além da folha gráfica.

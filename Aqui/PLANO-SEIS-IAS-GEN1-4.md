@@ -23,7 +23,8 @@
 
 | Referência | Estado conferido |
 | --- | --- |
-| IA 1 · Caso 13 após o #239 | [Normal `30315563` e Hard `1e27b76e`](../roms/README.md). [17 NPCs em 12 mapas, 34 retomadas antigas e duas abordagens por edição](alerta-visual-234/ia1/README.md). [Publicação do #240 confirmada, comparação dos ginásios e controle de Saffron](alerta-visual-234/ia1/pos-240/README.md). |
+| IA 6 · Caso 16 após o #240 | [Normal `efda855c` e Hard `672aa61a`](../roms/README.md). [Quatro portos, oito combinações de personagem e região, migração e revanches](ia6-kanto/chamada-portos/README.md). Próximos passos no #238 e #236 com a IA 2, incluindo os acessos da Torre, da Silph e de Four Island. |
+| IA 1 · Caso 13 após o #239 | [Normal `30315563` e Hard `1e27b76e`](../mods/hoenn/gen1-4-npc-117/manifest.json). [17 NPCs em 12 mapas, 34 retomadas antigas e duas abordagens por edição](alerta-visual-234/ia1/README.md). [Publicação do #240 confirmada, comparação dos ginásios e controle de Saffron](alerta-visual-234/ia1/pos-240/README.md). |
 | IA 1 · Publicação do #230 | [Downloads e Atlas conferidos, 48 retomadas e equipes](integracao-ia1-pos-228/README.md). A campanha continua na v12. Na v13 privada, passaram GPS, 533 mapas, AREA e encontros. Falta a montagem definitiva da costa. |
 | IA 5 · Golpes após o #232 | [Normal `9b53fa78` e Hard `968917b6`](../mods/hoenn/gen1-4-golpes-manuais/manifest.json). [381 de 766 ocorrências corrigidas](ia5-camaras-e-treino/golpes/manuais/README.md) e Frustration medido por amizade. A IA 5 também conferiu o Wailmer de Lucas nos níveis 1 a 12. Restam 385 ocorrências em 73 registros. Jogar e Baixar conferidos localmente. |
 | IA 4 · Curvas das praias sobre o #228 | [Normal `fe1a2fa3` e Hard `0d06695c`](../mods/hoenn/gen1-4-curvas-praia/manifest.json). [Nove ilhas ajustadas, 18 praias verificadas](provas-gen1-4/ia4/curvas/README.md). Moon-Dream segue em 92.36. A transferência para Lavender continua em teste separado. |

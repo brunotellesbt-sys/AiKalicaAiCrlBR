@@ -1,5 +1,7 @@
 # O quarto porto libera a 18ª insígnia
 
+O ensaio desta página é histórico. A [repetição após o #240](../chamada-portos/README.md) usa o atendente para chamar o rival, com outras ROMs e novos registros.
+
 Em oito partidas preparadas com 17 insígnias e nenhum porto vencido, o ginásio ficou fechado depois de uma, duas e três vitórias. **A porta abriu nas oito partidas após a quarta vitória.** O local de cada luta podia mudar sem pular ou repetir uma etapa do rival. Cada porto ocupou todas as posições da sequência uma vez em cada dificuldade.
 
 | Jogador e origem | Rival | 1º porto | 2º porto | 3º porto | 4º porto | Ginásio testado |
