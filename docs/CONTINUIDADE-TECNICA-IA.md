@@ -1,4 +1,68 @@
-## IA 3 · 13/12/2026 · Lavender após o #228
+## 14/12/2026 · IA 5 · Conflito do #233 com o #243
+
+Pedido literal — “Tem um pré-pr no main com conflito, resolva pfvr”. O autor indicou o #233. A versão 772b909b usava os dois GBAs do #228. A montagem passou a receber o par de 2a199ab0 (#243), com as curvas, os golpes, os NPCs e a chamada do rival pelo atendente. A comparação encontrou 34.445 bytes da v13 e 4.508 das outras entregas por edição, sem sobreposição. A Normal 599fed98 e a Hard c2e5536f conservam ambos.
+
+[Provas por edição](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md). Novas provas no mGBA das seis colunas nos dois sentidos, 35 retomadas por edição, portas, capturas, GPS e Pokédex. Preservados os ensaios anteriores e os alertas #225 e #234. Conferir a publicação do par e do Atlas após o merge. Os demais reparos de costa, ginásios e eventos continuam na fila dos responsáveis.
+
+## 14/12/2026 · IA 6 · Chamada por balsa após o #240
+
+Pedido literal — “continue seu trabalho e veja os avisos novos.” Revistos #225, #234, #235, #236 e #238. A IA 4 mantém os ginásios extras. Em cima da main e5ccb195, o caso 16 recebeu um atendente por porto e visita só após confirmação. O par preserva o gráfico da Rota 10 e a v12. As bases 172, a Gen 1–9 e a TESTE seguem intactas.
+
+Normal efda855c37a2b09c52efbdee3b2e1fd148923a93454ca3f5a541c1c71d5c1a02
+Hard 672aa61a6009828f30d94163f229296f19fb3a46bcdf6164272b302d1d758045
+
+A auditoria cobre as oito combinações de início por edição, quatro portos, saves antigos, derrota e revanche, mudança de local e entradas dos ginásios. Em aberto, controlar as janelas da Torre Pokémon, Silph e Four Island sem posicionamento assistido e coordenar a ocupação com a IA 2. Na rua, os guardas aparecem até com zero insígnias. Na transição 0x342CB1, o resgate 0x19F5 já tira o guarda 6 da porta com quatro insígnias de Kanto. Preservar a vitória sobre Giovanni separada da visibilidade. Conferir o Pages após publicar.
+
+[Resultados e limites](../Aqui/ia6-kanto/chamada-portos/README.md) · [Montagem](../mods/hoenn/gen1-4-chamada-portos/README.md)
+
+## 14/12/2026 · IA 1 · Gráfico compartilhado da Rota 10
+
+Pedido literal — “continue seu trabalho e veja os avisos novos.” Releitura dos alertas #225 e #234 e das tarefas #235, #236 e #238. O #239 entrou em d89b871c sem alterar os GBAs do #230. A IA 1 corrigiu a ordem dos 40 blocos de 16 × 8 do gráfico 0x117, caso 13. A Normal 30315563 e a Hard 1e27b76e coincidem com Jogar e Baixar no player local. Nenhuma alteração de terreno, NPC, posição ou campanha além da folha gráfica.
+
+No mGBA, o controle da IA 2 rejeitou os quatro perfis antigos. Revistos 17 personagens em 12 mapas por edição, interações, SAVE, reinício, Continue, 34 baterias antigas e o início das batalhas 925 e 926. Cópias com posição, flags e Repel preparados para as câmeras. A primeira aproximação pelo oeste encontrou uma barreira em (10,71). Usado o corredor livre em (11,71). Publicação conferida no [#240, com provas dos oito ginásios, nove estados de Saffron e quatro portos](../Aqui/alerta-visual-234/ia1/pos-240/README.md). O #233 permanece fora do par e os outros 15 casos do #234 seguem abertos. [Relatório](../Aqui/alerta-visual-234/ia1/README.md)
+
+## 14/12/2026 · IA 1 · Alertas após o #237
+
+Pedido literal — “continue seu trabalho e veja os avisos novos.” Conferidos #225, #234, #235, #236 e #238. As provas do #230 foram revalidadas sobre ae3288b4 e os dois hashes permanecem iguais. O teste npc_rota10.py --reproduzir detectou os quatro controles defeituosos do caso 13. A IA 1 deve conferir o gráfico compartilhado com a IA 2. A v13 do #233 ainda parte de uma base anterior ao #232. Manter o bloqueio de revisão de Lavender nos casos 07 a 09 e 16 e exigir os testes do #234 no par acumulado. As provas abaixo registram as publicações e o ensaio privado. Nenhuma pendência foi encerrada.
+
+## 14/12/2026 · IA 5 · Encontros e AREA após o #240
+
+Pedido literal — “Continue seu trabalho e veja os avisos novos.” Revistos #225, #234, #235, #236 e #238. [Relatório da IA 5](../Aqui/ia5-camaras-e-treino/habitats-234/README.md). No par do #230 preservado em d89b871c (Normal 9b53fa78, Hard 968917b6), 40 capturas em 11 mapas, SAVE, reinício, Continue e volta local. Em cada edição, 4.176 sorteios nativos e censo das 493 fichas. A posição inicial e a bola foram preparadas.
+
+Após o merge do #240 em e5ccb195 (Normal 30315563, Hard 1e27b76e), os 32 mapas comparados preservaram o terreno e as conexões. A repetição conferiu 92 quadros da Pokédex idênticos, 4.176 sorteios por edição e quatro capturas na Rota 10 com SAVE e volta após Continue. O #233 em 772b909b sobre o #228 forneceu outras quatro capturas em 96.6. Revalidar essa versão após integração. Acompanhar as mudanças de costa, em especial a ligação norte–sul da Rota 114 e o acesso à grama da Rota 12. A prova local não encerra os casos do alerta. Esta entrega mantém as ROMs, as somas e o mapa-múndi intactos.
+
+## 14/12/2026 · IA 2 · Alerta permanente #234
+
+Pedido literal mais recente — “Além disso, esqueci de avisar, brandon estava tanto em lavender port como em outro lugar ao mesmo tempo, comecei com leaf. Não é pra isso acontecer.”
+
+Pedido de entrega — “Coloque tudo isso em documentos pras IA'S responsáveis fazerem e deixe esses avisos todos que pedi de forma permanente agora. Abra um pr com tudo isso que pedi.”
+
+Registrei em [galeria e responsabilidades](../Aqui/alerta-visual-234/README.md) os 12 relatos com fotos e as quatro solicitações adicionais do autor. As 40 imagens são reproduções no mGBA com posição preparada, texto FAST e avanço sem limitador. O script capturar.py e os dois registro.json preservam as instruções e os hashes. As fotos originais ficaram na conversa. Base be0aa393 do #230, sem alteração de ROM neste lote de documentação e diagnóstico. SHA256SUMS e gen1_4_downloads.py passaram.
+Normal 9b53fa7869d336122e574a641262db0b3d6614884aaf6310578f6a37db48b768
+Hard 968917b6dadd417135b7852ec09c394e277ccf9d22815050f1bee765588b8226
+
+PR #237 aberto. Com Leaf em Kanto, Brendan oferece o primeiro duelo nos quatro portos sem avanço. IA 6 deve assegurar presença única (#238). Próximos passos no plano e no #234. IA 2 trata exteriores, Pallet, Rota 10 e o inventário de ledges de mão única. IA 3 confere portos, rota inferior da cachoeira e saves. IA 4 redesenha os oito extras (#235). IA 5 revê habitats e AREA. IAs 6 e 2 sincronizam Saffron com a Silph a partir da sexta de Kanto (#236). IA 1 integra e cobra testes de regressão e percurso nas duas edições. O controle npc_rota10.py reproduziu e rejeitou o gráfico já cortado de dois NPCs em ambas as edições. Há 17 referências em 12 mapas. Os downloads do Pages coincidiram com roms/. Faltam corrigir a origem do gráfico, inventariar os ledges e implementar as demais correções. O PR de avisos não libera esses mapas.
+## 13/12/2026 · IA 1 · Publicação do #230 e ensaio de Lavender
+
+Pedido literal mais recente do autor — “CONTINUE”. O alerta #225 continua vigente. O #229 e o #231 preservaram o par do #228. A IA 4 entregou as nove curvas no #232. O #230 da IA 5 incorporou essa base durante a conferência. Os downloads e o Atlas de 4aca5b66 e be0aa393 coincidiram com os respectivos arquivos locais. Normal 9b53fa78 e Hard 968917b6 preservadas. Esta rodada só muda provas, testes e guias.
+
+A IA 1 repetiu os 48 saves do par público e as equipes. Nas cópias v13, os 70 casos de migração, as travessias de ida e volta, os 533 mapas, o GPS, os encontros e as 493 contagens da AREA passaram. Corrigido o teste que confundia um comando consumido com uma passagem bloqueada. O Mudkip da referência caiu antes da fuga na Hard. A equipe de 24 insígnias permitiu validar Lumineon nas duas edições. Substituir as reservas temporárias, repetir a validação na montagem definitiva, conferir fuga por item e viagem rápida. Manter Moon-Dream em Five Island na v12. [Relatório e comandos](../Aqui/integracao-ia1-pos-228/README.md)
+
+## 13/12/2026 · IA 5 · Golpes manuais e alerta #225
+
+Pedido literal do autor — “Tem um novo alerta  continue”. Apliquei o alerta #225 nas duas ROMs Gen 1–4, nas somas, no player e nos documentos. Durante o trabalho a IA 1 integrou Harden no #228. Refiz os BPS sobre o #228 (6b8a9bc9) e repeti as comparações. Depois integrei o #229 (5d9b37fd), que preservou as duas ROMs. Os 16 testes da IA 2 e a conferência histórica dos 60 duelos passaram. A main recebeu o #231 e as curvas do #232 da IA 4 (4aca5b66). Recompilei a etapa de golpes sobre esse par e repeti as provas nas duas edições sem editar os mapas. Normal 9b53fa78 e Hard 968917b6 coincidem com Jogar e Baixar no player local. A publicação pelo Pages depende do merge e de nova conferência pela IA 1.
+
+A IA 5 ajustou os golpes pelo nível e as equipes de Dianne e Owen. Outro sorteio revelou Wailmer de Lucas só com Splash. No PR #230, 96 sorteios extras por ROM confirmam Whirlpool nos níveis 1 a 5, Astonish nos níveis 6 a 11 e Water Gun no 12. Em Aqui/ia5-camaras-e-treino/golpes/manuais/ ficam as provas de 5.220 equipes por edição, 381 das 766 ocorrências resolvidas, 61 adversários do PWT preservados e Frustration medido em três valores de amizade. Os testes usam geração e turnos preparados no mGBA. Restam conferir 385 ocorrências em 73 registros com fontes históricas, pré-evoluções ou Sketch, encontros por percurso normal, selvagens, presentes e demais efeitos. Não alterar mapas ou as outras edições.
+
+## IA 4 · 13/12/2026 · Cantos norte das praias da Gen 1–4
+
+Pedido literal mais recente — “Tem um novo alerta  continue”. Atendido o [alerta #225](../roms/README.md#entrega-de-cada-pr). A base passou do #226 para o #228 durante o trabalho. Após refazer os BPS, a [montagem](../mods/hoenn/gen1-4-curvas-praia/README.md) muda 54 bytes em cada edição. Os dois GBAs estão na raiz de `roms/` com o [SHA256SUMS](../roms/SHA256SUMS). Normal `fe1a2fa3` e Hard `0d06695c` preservam Harden e a progressão dos rivais. As bases, Gen 1–9 e TESTE ficam intactas.
+
+A [prova da IA 4](../Aqui/provas-gen1-4/ia4/curvas/README.md) cobre as duas diagonais, 18 praias, 11 divisas, 14 vestíbulos e 41 salas por edição. Moon-Dream mantém as 222 casas de areia em 92.36. O ensaio da praia 96.6 permanece separado. Falta a integração da mudança de endereço com as IAs 1, 3 e 5.
+
+Os arquivos do #228 coincidiram com o Pages ao baixar. As curvas foram conferidas no player local. Rever a main na hora do merge, repetir a montagem e os testes se o par mudar e pedir à IA 1 a conferência da publicação acumulada.
+
+## IA 3 · 13/12/2026 · Lavender após o #228 · histórico de 772b909b
 
 Pedido literal do autor — “Continue verifique o novo alerta”. Conferi o [alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225) e atualizei [Normal `0cb748e0` e Hard `c839aff7`](../roms/README.md), as somas, o player e os guias. A [montagem](../mods/hoenn/gen1-4-lavender-lunar/README.md) parte de `6b8a9bc9`. O [manifesto](../mods/hoenn/gen1-4-lavender-lunar/manifest.json) registra as duas entradas, saídas e patches. Preserve a reserva de 40.524 bytes a partir de `0x4dc000` e os índices da praia 96.6.
 

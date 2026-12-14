@@ -1,5 +1,11 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[Alerta permanente #234](../alerta-visual-234/README.md).** Cruzar cada mudança de costa ou acesso com as tabelas de encontros, habitat, família, geração e AREA nas duas edições. Priorizar a Rota 12, o caminho de Surf abaixo da cachoeira da Rota 114 e as margens dos portos. Conferir a captura no ponto indicado e o caminho de volta.
+
+**14/12/2026 · [Habitat e AREA no #234](habitats-234/README.md).** Verifiquei 20 capturas por edição do #230, incluindo a grama da Rota 12, a água sob a queda da Rota 114 e seis portos. Repeti as quatro capturas da Rota 10 após o #240. Outras quatro pertencem ao ensaio isolado do #233. Repetir os acessos após as obras.
+
+**Gen 1–4 Normal e Hard · 13/12/2026.** A [revisão dos golpes manuais](golpes/manuais/README.md) aplica o [alerta #225](../../roms/README.md#entrega-de-cada-pr) ao par do #232. Inclui os downloads, a montagem e as provas da campanha e do PWT. O trabalho desta rodada se limita às duas Gen 1–4.
+
 ## Golpes de Scarlet e Violet nas cinco ROMs
 
 **Em andamento desde 12/12/2026.** A [primeira auditoria nas duas Gen 1–4](golpes/README.md) cobre 685 golpes, 701 IDs de espécies e formas, três golpes em batalha e seis saves. A [correção do tutor de Two Island](golpes/menus/README.md) inclui 16 saves da prova de aprendizado, reaprendizado e retorno ao campo. O #215 integrou essa correção. A [revisão das formas e equipes](golpes/formas/README.md) acrescenta as 23 comparações de repertório, os saves de Rotom e três golpes históricos em batalha. A IA 5 responde pela atualização e pelos testes na Gen 1–4 Normal e Hard, na Gen 1–9 Normal e Hard e na edição TESTE. Seguir o [planejamento de golpes e os critérios de aceite](../PLANEJAMENTO-GOLPES-SCARLET-VIOLET.md).

@@ -1,8 +1,18 @@
 # Pokémon Journey — documentação do jogo
 
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. A presença do rival fora dos portos e os demais casos seguem em revisão.
+
 [Gen 1–4 Normal](../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](../roms/SHA256SUMS) · [Guia de downloads](../roms/README.md)
 
 **Cresselia, Darkrai e Shaymin na Gen 1–4.** Saia do porto de Lavender usando Surf, vá para o norte e vire a leste junto aos recifes. Desembarque na areia e entre na caverna para encontrar Cresselia e Darkrai. A entrada marítima perto de Five Island agora leva a Shaymin. Você precisa de 24 insígnias para as capturas. [Mapa](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Imagens do percurso](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
+
+[Resultados da publicação do #230 e dos saves](../Aqui/integracao-ia1-pos-228/README.md). Naquela versão, a entrada de Moon-Dream ainda ficava em Five Island. A [transferência para Lavender](design/ia4-transferencia-lunar-gen1-4.md) foi integrada na v13.
+
+Na Rota 12, Gardevoir apareceu na grama a oeste das passarelas. Na Rota 114, Lanturn apareceu abaixo da cachoeira. Consulte os [trechos por edição](../Aqui/ia5-camaras-e-treino/habitats-234/README.md) e os [quadros do mGBA](design/habitats-234/README.md).
+
+Os [golpes dos treinadores](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) acompanham o nível sorteado na campanha. Para ver o ajuste, carregue o save antes do desafio. Lanturn de Dianne passa a usar Muddy Water e Owen tem os golpes de Nidorino e Nidorina corrigidos. O Wailmer de Lucas usa Whirlpool até aprender Astonish no nível 6.
+
+A areia contorna a parte de trás da antiga entrada de Moon-Dream em Five Island, hoje usada por Shaymin. Em outras nove ilhas, os degraus a noroeste e nordeste agora têm a borda de espuma completa. [Conferir as capturas no jogo](../Aqui/provas-gen1-4/ia4/curvas/README.md)
 
 Ao gerar um Metapod diretamente, ele recebe Harden com 30 PP. [Como recuperar o golpe em saves antigos](../mods/hoenn/gen1-4-golpes-iniciais/README.md)
 

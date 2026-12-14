@@ -56,7 +56,7 @@ def run(parent, rom, library, ed, output):
     out = output / ed
     meta = json.loads((MODS / 'gen1-4-lavender-lunar/manifest.json').read_bytes())[ed]
     assert digest(rom) == meta['rom_sha256'] and digest(parent) == meta['parent_sha256']
-    record(parent, library, ed, out, MODS / 'gen1-4-golpes-iniciais/rivais/manifest.json')
+    record(parent, library, ed, out, MODS / 'gen1-4-chamada-portos/manifest.json')
     proof = json.loads((out / 'campanha.json').read_bytes())
     view = Campaign(rom)
     table = view.symbols()

@@ -36,7 +36,7 @@ Para cada uma das sementes 123, 456 e 789, comparei entre Normal e Hard o SHA-25
 
 A partir de `crise-sootopolis`, com Python e Pillow, execute `python3 conferir_niveis.py` e `(cd niveis-228 && sha256sum -c SHA256SUMS)`. Os dez ZIPs guardam as 180 telas, as equipes, as entradas e os resultados dos 60 duelos. O [teste negativo](../test_provas.py) rejeita diferenças no grupo, nos níveis adversários ou nos PS do controle de Surf.
 
-Para repetir no emulador, use os GBAs do #228 e uma cópia separada do repositório. A opção final substitui os arquivos de prova locais somente depois das comparações.
+Para repetir no emulador, defina `base228` com o caminho absoluto da pasta dos GBAs do #228, conforme o [guia de reconstrução](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md). Use uma cópia separada do repositório. A opção final substitui os arquivos de prova locais somente depois das comparações.
 
 ```sh
 set -eu
@@ -46,8 +46,8 @@ for ed in Normal Hard
 do
     for s in 123 456 789
     do
-        python3 niveis.py "$ed" "$out/campo.so" "$out" "$s"
-        python3 niveis.py --surf "$ed" "$out/campo.so" "$out" "$s"
+        python3 niveis.py --roms "$base228" "$ed" "$out/campo.so" "$out" "$s"
+        python3 niveis.py --roms "$base228" --surf "$ed" "$out/campo.so" "$out" "$s"
     done
 done
 python3 conferir_niveis.py --empacotar "$out"

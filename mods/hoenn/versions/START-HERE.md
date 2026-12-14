@@ -2,6 +2,12 @@
 
 [Baixar Gen 1–4 Normal](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba) · [Baixar Gen 1–4 Hard](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba) · [SHA-256 da publicação](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)
 
+Depois do #240, a [chamada no porto](../gen1-4-chamada-portos/README.md) gera a Normal `efda855c` e a Hard `672aa61a`. Confira o manifesto servido pelo Pages após a publicação.
+
+O [gráfico 0x117](../gen1-4-npc-117/README.md) vem após o #230. O player local confirmou Jogar e Baixar para a Normal `30315563` e a Hard `1e27b76e`. O site acompanha a última publicação concluída.
+
+O [#230 publicado](../../../Aqui/integracao-ia1-pos-228/README.md) ajusta os golpes após as curvas de areia do #232 e mantém Harden. Compare os hashes publicados com a [Normal e a Hard de roms/](../../../roms/README.md) para identificar a versão do player.
+
 A tabela e o ZIP desta pasta documentam as bases da camada 172. O [guia de downloads](../../../roms/README.md) explica como o Pages monta a campanha a partir delas.
 
 ## Histórico da camada 172

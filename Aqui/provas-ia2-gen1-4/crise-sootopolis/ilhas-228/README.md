@@ -22,7 +22,7 @@ Ao salvar e reabrir, `lati.sav` manteve Latios em A e Latias em B. `porto.sav` r
 
 ## Versões e reprodução
 
-Os resultados repetem os [12 testes do #226](../ilhas-226/README.md) no [par do #228](../../../../roms/README.md), com 32 gravações e 172 telas por versão. A etapa `viagem` lê a bateria produzida por `balcao` na mesma versão. Os controles de Lorelei e os pontos de partida do epílogo são os mesmos nos dois lotes. O [ensaio de dificuldade](../niveis-228/README.md) usa cópias independentes dos saves anteriores aos oito duelos.
+Os resultados repetem os [12 testes do #226](../ilhas-226/README.md) no [par do #228](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593/roms/README.md), com 32 gravações e 172 telas por versão. A etapa `viagem` lê a bateria produzida por `balcao` na mesma versão. Os controles de Lorelei e os pontos de partida do epílogo são os mesmos nos dois lotes. O [ensaio de dificuldade](../niveis-228/README.md) usa cópias independentes dos saves anteriores aos oito duelos.
 
 | Edição | SHA-256 do arquivo de jogo do #228 |
 | --- | --- |

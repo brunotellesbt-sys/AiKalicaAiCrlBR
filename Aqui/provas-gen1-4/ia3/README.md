@@ -1,8 +1,10 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
-**13/12/2026 · Campanha após o #228.** A [praia de Moon-Dream e a curva de Lavender](campanha-lunar/README.md) estão nas [duas ROMs da Gen 1–4](../../../roms/README.md), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). A revisão corrige a margem leste nos dois zooms e integra os destinos das cavernas. As seis colunas de Surf, 35 saves e as marcas de AREA foram testados por edição.
+**Urgente · [#234, casos 03–10 e 12](../../alerta-visual-234/README.md).** Coordenar com a IA 2 as divisas marítimas e a água abaixo da cachoeira da Rota 114, agora ligada por requisito a Cinnabar ao norte e à rota de Meteor Falls ao sul. Rever barcos, rampas, portas e retorno em Pallet, Cinnabar e Lavender, incluindo migração e Continue nos dois lados. A IA 2 edita o exterior da Rota 12. Compatibilizar com o #233. Em 16, verificar a presença única do rival no estaleiro de Lavender com a IA 6 (#238).
 
-O [ensaio privado do #220](lua/README.md) documenta a versão anterior da margem. O mapa 96.6 fica fora da contagem histórica dos 944.
+**14/12/2026 · Campanha após o #243.** A [praia de Moon-Dream e a curva de Lavender](campanha-lunar/README.md) estão nas [duas ROMs da Gen 1–4](../../../roms/README.md), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). A revisão corrige a margem leste nos dois zooms e integra os destinos das cavernas. As seis colunas de Surf, 35 saves e as marcas de AREA foram testados por edição.
+
+**13/12/2026** · [Curva ao norte de Lavender e praia de Moon-Dream](lua/README.md). A v13 privada acrescenta o mapa 96.6, fora da contagem histórica dos 944. Há travessias, saves e encontros Normal e Hard, com duas coordenadas da margem leste em revisão.
 
 [Três pilotos de Surf e inventário de pontas](pilotos/README.md) · [Migração anterior de Lavender e portas marítimas](lavender-v10/README.md)
 

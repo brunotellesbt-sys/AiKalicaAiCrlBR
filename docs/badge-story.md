@@ -63,6 +63,8 @@ Viridian e os personagens próprios do PWT não entram nessa substituição.
 
 ### Ordem dos portos e a 18ª insígnia
 
+Fale com o atendente da balsa para [chamar o rival ao porto escolhido](../Aqui/ia6-kanto/chamada-portos/README.md). Confirme a viagem e depois aceite o duelo. Se recusar, ele volta à balsa e você pode escolher outro cais.
+
 Antes de disputar a **7ª, 11ª, 15ª e 18ª insígnias**, você precisa ter vencido o rival em **1, 2, 3 e 4 portos**, respectivamente. Escolha a ordem entre Vermilion, Slateport, One Island e Lavender Port. Cada porto conta uma vez e a equipe do rival avança a cada vitória. [Quatro ordens testadas com Red, Leaf, Brendan e May no #226](../Aqui/ia6-kanto/portos-226/README.md).
 
 Se perder, as vitórias anteriores continuam valendo. Volte ao mesmo porto ou escolha outro que ainda não venceu. A pista do ginásio é uma sugestão. Em Slateport, se Scott aparecer, termine a conversa e fale com o rival. [Saves e capturas dos quatro marcos no #228](../Aqui/ia6-kanto/portos-228/README.md).

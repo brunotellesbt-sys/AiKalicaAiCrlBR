@@ -25,9 +25,9 @@ HOOK, BANK = 0x188D34, 0x4F3400
 GRID_SHA = TERRAIN_SHA
 
 
-def candidate(data, ed):
-    assert digest(data) == json.loads((CURRENT / "manifest.json").read_bytes())[ed]["rom_sha256"]
-    coast = fixture(data, BEACH)
+def candidate(data, ed, *, register=None, manifest=CURRENT / "manifest.json"):
+    assert digest(data) == json.loads(manifest.read_bytes())[ed]["rom_sha256"]
+    coast = fixture(data, BEACH, register=register)
     with ZipFile(LUA / "provas.zip") as archive:
         fixture_chart(coast, archive, ed)
     rom = bytearray(attach(coast))
@@ -49,10 +49,10 @@ def candidate(data, ed):
     return bytes(rom)
 
 
-def trial(core, games, ed, tmp, z):
+def trial(core, games, ed, tmp, z, *, build=candidate):
     base = games / f"Pokemon-Journey-Gen1-4-{ed}.gba"
     original = base.read_bytes()
-    result = candidate(original, ed)
+    result = build(original, ed)
     rom = tmp / "test.gba"
     rom.write_bytes(result)
     cases = []

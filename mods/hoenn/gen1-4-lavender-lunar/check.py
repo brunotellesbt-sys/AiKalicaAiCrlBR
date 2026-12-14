@@ -6,8 +6,8 @@ from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parent
 PROOF = HERE.parents[2] / 'Aqui/provas-gen1-4/ia3/campanha-lunar/provas.zip'
-MANIFEST_SHA = '41a77f56a24cc1cf1b396f18d0cc05d671aedfeaa4353a24437c6ec2d174b80f'
-PROOF_SHA = 'fad63023d4077818caf31ddc6475b86dba1fcd0d62016c0e9590514dfba6b639'
+MANIFEST_SHA = '89cbdbed5181c5005b6576e37407554a62e0fc2b62a87a2467187a6a1032ef6b'
+PROOF_SHA = 'f683495f6c9fe2204b20d3db72a08b5cf2d3c656cf26129e7f89e27a0b05d21d'
 
 
 def digest(data):

@@ -1,23 +1,33 @@
 # ROMs de Pokémon Journey
 
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. A presença do rival fora dos portos e os demais casos seguem em revisão.
+
 ## Gen 1–4 desta revisão
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `0cb748e0` | Praia de Moon-Dream, saindo de Lavender, sobre o #228 |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `c839aff7` | Mesma travessia, com a dificuldade Hard preservada |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `599fed98` | Surf de Lavender a Moon-Dream, mantendo a chamada por balsa e os NPCs corrigidos. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `c2e5536f` | A mesma travessia e as mesmas correções na dificuldade Hard. |
 
-[Hashes completos](SHA256SUMS) · [Mapa desta revisão](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Montagem e BPS](../mods/hoenn/gen1-4-lavender-lunar/README.md) · [Percursos no mGBA](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
+**Praia de Moon-Dream.** Guarde uma cópia do save, escolha Continue e salve pelo menu. Saia de Lavender em Surf e contorne os recifes ao norte em direção a leste. A praia leva a Cresselia e Darkrai. A antiga entrada próxima de Five Island leva a Shaymin. As capturas exigem 24 insígnias.
 
-Faça uma cópia do `.sav`, abra **Continue** e salve pelo menu. Do porto de Lavender siga para o norte e acompanhe a curva para leste. A praia leva a Cresselia e Darkrai. A entrada marítima antiga leva a Shaymin. As duas edições já incluem os golpes dos rivais e Harden. O BPS lunar avulso exige o arquivo da mesma edição do #228 (`37d8fa0f` ou `1c5db7d2`).
+[Atlas da v13](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Montagem sobre o #243](../mods/hoenn/gen1-4-lavender-lunar/README.md) · [Percursos no mGBA](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
+
+[Hashes completos](SHA256SUMS) · [BPS da chamada sobre o #240](../mods/hoenn/gen1-4-chamada-portos/README.md) · [BPS após o #230](../mods/hoenn/gen1-4-npc-117/README.md) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
+
+**Pages do #230.** Os [dois downloads e o Atlas da publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49175357922) coincidiram com a montagem local. As [48 retomadas e os testes da IA 1](../Aqui/integracao-ia1-pos-228/README.md) documentam os arquivos daquela publicação. A ligação ao norte de Lavender está em teste separado. Na campanha, procure Moon-Dream em Five Island.
+
+Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas, o dos golpes dos treinadores, o do gráfico 0x117 e o da chamada nos portos nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 
-**Conferência de 13/12 após o merge do #228.** Os [downloads do Pages](../Aqui/ia6-kanto/portos-228/publicacao-228.json) coincidiram byte a byte com as duas ROMs da tabela. A rodada de [derrotas e revanches](../Aqui/ia6-kanto/portos-228/README.md) acrescenta provas, um verificador e guias. O jogo e os hashes permanecem os do #228.
+**Portos no #228.** Os [downloads do Pages](../Aqui/ia6-kanto/portos-228/publicacao-228.json) coincidiram byte a byte com as duas ROMs do #228, antes das curvas de areia. A rodada de [derrotas e revanches](../Aqui/ia6-kanto/portos-228/README.md) acrescenta provas, um verificador e guias. O #231 preservou os arquivos do #228.
 
 **Conferência de 13/12 após o merge do #226.** Os downloads da [publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) coincidiram byte a byte com os arquivos do #226, Normal `51239ba9` e Hard `65899419`. Os [testes dos quatro portos](../Aqui/ia6-kanto/portos-226/README.md) e o reparo dos leitores históricos mantêm esses mesmos GBAs e hashes.
 
 **Conferência de 13/12 após o merge do #228.** Os dois downloads do [Pages](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49172428775) coincidiram byte a byte com a Normal `37d8fa0f` e a Hard `1c5db7d2`. Para retomar após as Ligas, consulte as [gravações do #228](../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md). Use `balcao` para conferir o acesso de campanha. Em `viagem` os requisitos das ilhas foram preparados. A revisão da IA 2 só acrescenta testes e documentação, preservando os dois GBAs e suas somas.
+
+Os [testes da IA 5 para o alerta #234](../Aqui/ia5-camaras-e-treino/habitats-234/README.md) usam cópias de trabalho do #230 e repetem a Rota 10 e a Pokédex no #240. As amostras de Moon-Dream do #233 ficam separadas. A entrega dos testes preserva os arquivos de jogo e as somas de distribuição.
 
 ## Entrega de cada PR
 

@@ -1,12 +1,43 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-## IA 3 · Praia de Moon-Dream sobre o #228
+**Bloqueio de revisão · [#234, 16 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas, os três estados da Silph e o rival em um só local por etapa. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
+## #233 · Moon-Dream sobre o #243
 
-A [montagem das duas ROMs](../mods/hoenn/gen1-4-lavender-lunar/README.md) mantém a progressão dos rivais e Harden. A saída do porto de Lavender alcança 96.6 por Surf e a porta do vestíbulo 83.5 funciona nos dois sentidos. A ilha 92.36 leva à gruta de Shaymin. Os [testes no mGBA](provas-gen1-4/ia3/campanha-lunar/README.md) incluem a câmera, o GPS, as duas margens, o habitat, os marcadores de AREA e saves v12 e v13. [Normal `0cb748e0` e Hard `c839aff7`](../roms/README.md) passaram no navegador local. Após a publicação, comparar os dois downloads do Pages e o Atlas com os arquivos desta revisão.
+A [montagem da IA 3](../mods/hoenn/gen1-4-lavender-lunar/README.md) recebe o par com a chamada por balsa e incorpora a ligação entre Lavender, 90.0 e a praia 96.6, com entrada para 83.5. O acesso de 92.36 leva a 98.44. A [prova no mGBA](provas-gen1-4/ia3/campanha-lunar/README.md) inclui o retorno ao porto, a migração v12–v13, as portas e a AREA. O ensaio de integração da IA 1 continua usando o registro nativo da água no piloto. A campanha usa a geometria definitiva da IA 3.
+
+Após a publicação, comparar a Normal `599fed98`, a Hard `c2e5536f` e o [Atlas v13](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) do Pages com a saída local. Manter as demais pendências do #234 com os responsáveis.
+
+## IA 6 · Portos sobre o #240
+
+[Montagem após o gráfico 0x117](../mods/hoenn/gen1-4-chamada-portos/README.md) e [provas](ia6-kanto/chamada-portos/README.md). O #243 preservou a v12 e o gráfico do #240. Normal `efda855c` e Hard `672aa61a` são as entradas da etapa lunar. Não liberar a Silph nem as demais cenas de rival com este resultado.
+
+## IA 1 · Caso 13 do #234 sobre o #239
+
+O [par do #230](integracao-ia1-pos-228/provas/publicacao-230.json) continuou intacto após o #237 e o #239. A [montagem seguinte](../mods/hoenn/gen1-4-npc-117/README.md) corrige a ordem dos blocos compartilhados por 17 personagens. Normal `30315563` e Hard `1e27b76e` coincidem com Jogar e Baixar localmente. [Comparação, 12 mapas e retomadas dos saves do #230](alerta-visual-234/ia1/README.md). [Pages do #240 conferido, com as provas de ginásios e Saffron](alerta-visual-234/ia1/pos-240/README.md). Manter o bloqueio de Lavender e os outros casos do #234.
+
+## IA 1 · Publicações do #232 e do #230
+
+Baixei os dois GBAs e o Atlas de cada publicação. A combinação das curvas e dos golpes deu a mesma saída nas duas ordens. O #230 manteve os 48 saves e os resultados das equipes. A [prova e os comandos](integracao-ia1-pos-228/README.md) separam a v12 do player da v13 experimental.
+
+Na cópia de teste, o índice 96.6 funciona com a posição física do jogador, o GPS, o habitat 76.18 e os dois níveis do Atlas. Conferimos os 533 mapas, a AREA, os encontros e 70 partidas com SAVE e Continue. Antes de liberar a costa, as IAs 1, 3 e 4 ainda precisam substituir as reservas de teste pela montagem definitiva. Repetir os ensaios no binário final com a IA 5 e incluir fuga por item e viagem rápida.
+
+## IA 5 · Ao integrar uma mudança de costa
+
+Usar a [regressão de habitats do #234](ia5-camaras-e-treino/habitats-234/README.md) nas duas saídas. Após o merge do #240 em e5ccb195, as células e conexões dos 32 mapas coincidiram com o #230. Os 92 quadros da AREA permaneceram iguais e as quatro capturas da Rota 10 passaram pelo Continue nas duas edições. Após o ensaio de 772b909b sobre o #228, a montagem do #233 sobre o #243 revalidou a curva de 96.6, o ponto 131 dos dois peixes e as posições de Cresselia, Darkrai e Shaymin. Manter os saves de cada versão identificados.
+
+## IA 5 · Golpes dos treinadores após o #232
+
+A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #232 antes do ajuste dos treinadores. O [par do #230](../mods/hoenn/gen1-4-golpes-manuais/manifest.json) contém Normal `9b53fa78` e Hard `968917b6`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A [conferência do Pages](integracao-ia1-pos-228/provas/publicacao-230.json) passou após o merge.
+
+## Histórico do #232 · IA 4 · Curvas de areia sobre o #228
+
+A [montagem](../mods/hoenn/gen1-4-curvas-praia/README.md) exige o par do #228 após Harden. O player local abriu a Normal `fe1a2fa3` e a Hard `0d06695c` e validou seus downloads. [Hashes do #232](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4aca5b6637331ff7e07ef29be1fd74815b31f6ef/roms/SHA256SUMS) · [Relatório do navegador](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4aca5b6637331ff7e07ef29be1fd74815b31f6ef/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) · [Provas de campo](provas-gen1-4/ia4/curvas/README.md)
+
+A IA 1 comparou os [arquivos públicos do #232](integracao-ia1-pos-228/provas/publicacao-232.json) antes da publicação do #230. A migração para Lavender permanece fora da montagem. Os resultados da campanha do #228 a seguir identificam aquela revisão.
 
 ## #228 · IA 1 · Harden sobre os golpes dos rivais
 
-A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os leitores históricos do #227. A [montagem](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aplica o BPS novo apenas ao par `51239ba9` e `65899419`. A Normal `37d8fa0f` e a Hard `1c5db7d2` foram entregues no [#228](../mods/hoenn/gen1-4-golpes-iniciais/rivais/manifest.json), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). O navegador e o montador local confirmaram o mesmo par. O relatório separa os [downloads anteriores](integracao-ia1-pos-221/provas/publicacao-226.json) das [provas desta revisão](integracao-ia1-pos-221/README.md).
+A campanha reúne o ajuste de criação do #223 e a progressão do #226, com os leitores históricos do #227. A [montagem](../mods/hoenn/gen1-4-golpes-iniciais/README.md) aplica o BPS novo apenas ao par `51239ba9` e `65899419`. A Normal `37d8fa0f` e a Hard `1c5db7d2` foram entregues no #228 na [raiz de roms/](../roms/README.md), conforme o [alerta #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225). O navegador e o montador local confirmaram o mesmo par. O relatório separa os [downloads anteriores](integracao-ia1-pos-221/provas/publicacao-226.json) das [provas desta revisão](integracao-ia1-pos-221/README.md).
 
 No #228, Moon-Dream continuava em 92.36. Em uma cópia temporária, a IA 1 reuniu o terreno do #220, as portas e a margem do #224 e a transição de saves para v13. Passaram 35 partidas por edição. Naquele ensaio faltava conferir a implantação nativa, o GPS, as diagonais, o habitat e a AREA completa com as IAs 3, 4 e 5.
 

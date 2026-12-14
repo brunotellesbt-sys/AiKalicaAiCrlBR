@@ -132,11 +132,11 @@ def build(parent, ed):
     if not __debug__:
         raise ValueError('Enable assertions')
     before = {
-        'Normal': '37d8fa0f6fb2332a310e9101e1d35cdb792cd4900231c3b8be101ade8be84e0e',
-        'Hard': '1c5db7d2aff073953805429242929e3b35187baf1701dd89f97d702df206787a',
+        'Normal': 'efda855c37a2b09c52efbdee3b2e1fd148923a93454ca3f5a541c1c71d5c1a02',
+        'Hard': '672aa61a6009828f30d94163f229296f19fb3a46bcdf6164272b302d1d758045',
     }
     if digest(parent) != before[ed]:
-        raise ValueError('Expected the campaign with Harden (#228)')
+        raise ValueError('Expected the campaign with port calls (#243)')
     rom = bytearray(parent)
     cursor = BASE
     # Bank zero is empty here. Protect the live port circuit and all 1903
@@ -195,7 +195,7 @@ def chart_png(data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('parents', type=Path, help='Folder containing Normal.gba and Hard.gba from #228')
+    parser.add_argument('parents', type=Path, help='Folder containing Normal.gba and Hard.gba from #243')
     parser.add_argument('output', type=Path)
     args = parser.parse_args()
     args.output.mkdir(exist_ok=True, parents=True)

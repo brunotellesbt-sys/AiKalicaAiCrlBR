@@ -46,7 +46,7 @@ O [ensaio no mGBA](executar.py) chama `CreateNPCTrainerPartyFromTrainer` sobre 1
 | Route 1, jogador no nível 40 | Greg, James, Robby, Cale e dois de cada um entre Charlie e Colton |
 | Route 1, jogador no nível 100 | Os mesmos oito do cenário de nível 40 |
 
-**Revisão pendente em 144 registros.** Dos 44.762 espaços ocupados na candidata, 766 têm golpes manuais que a regra de chefes recusa naquele nível. Conferimos os quatro golpes de cada caso na equipe compilada. Esses 766 casos já existiam antes do ajuste. Há 189 pares distintos de espécie e golpe e 556 consultas distintas ao motor quando se inclui o nível. A regra de chefes serve aqui para identificar casos que precisam de revisão. Um treinador comum pode ter um repertório próprio.
+**Triagem original em 144 registros.** A [rodada seguinte](../manuais/README.md) registra as correções e as 385 ocorrências restantes. Dos 44.762 espaços ocupados na candidata, 766 têm golpes manuais que a regra de chefes recusa naquele nível. Conferimos os quatro golpes de cada caso na equipe compilada. Esses 766 casos já existiam antes do ajuste. Há 189 pares distintos de espécie e golpe e 556 consultas distintas ao motor quando se inclui o nível. A regra de chefes serve aqui para identificar casos que precisam de revisão. Um treinador comum pode ter um repertório próprio.
 
 A [lista de revisão](revisar.tsv) agrupa as 766 ocorrências em 518 linhas por registro, posição, espécie e golpe. As três últimas colunas mostram o nível observado do adversário conforme o nível do jogador. O traço indica que aquele caso não foi sinalizado no cenário.
 
@@ -59,7 +59,7 @@ O catálogo tem 162 identidades. A seleção mundial aceitou 61. As copas das ge
 
 [Dezessete espaços](nivel-pwt.tsv) usam golpes aprendidos acima do nível 50. O PWT monta os adversários no nível 100 e só depois os ajusta para 50. Todos os 1.464 golpes passaram na consulta de nível 100. Por exemplo, o Regigigas de Eren aprende Crush Grip no nível 78. Remover esses golpes ao reduzir o nível alteraria a equipe do torneio.
 
-Dos [43 golpes fora da comparação direta com Scarlet e Violet](historicos.tsv) usados nos dois bancos, três apareceram no PWT. O #217 testou Signal Beam e Synchronoise em combate. Falta medir Frustration com diferentes valores de amizade.
+Dos [43 golpes fora da comparação direta com Scarlet e Violet](historicos.tsv) usados nos dois bancos, três apareceram no PWT. O #217 testou Signal Beam e Synchronoise em combate. A IA 5 [mediu Frustration com três valores de amizade](../manuais/README.md) após o #228.
 
 ### Limites
 

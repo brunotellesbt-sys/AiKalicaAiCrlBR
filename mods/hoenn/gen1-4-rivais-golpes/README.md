@@ -1,6 +1,6 @@
 # Gen 1–4 · Progressão dos golpes dos rivais
 
-A [distribuição atual](../../../roms/README.md) inclui também o [Harden de Metapod](../gen1-4-golpes-iniciais/README.md). Os BPS desta pasta reproduzem a etapa dos rivais sobre o #221. A IA 1 [comparou os 628 casos](../../../Aqui/integracao-ia1-pos-221/README.md) após a integração.
+A [distribuição atual](../../../roms/README.md) inclui também o [Harden de Metapod](../gen1-4-golpes-iniciais/README.md) e os [golpes dos treinadores](../gen1-4-golpes-manuais/README.md). Os BPS desta pasta reproduzem a etapa dos rivais sobre o #221. A IA 1 [comparou os 628 casos](../../../Aqui/integracao-ia1-pos-221/README.md) após a integração.
 
 **Incluído nas [duas ROMs da revisão](../../../roms/README.md).** As duas edições começam com golpes de nível. A primeira luta da Rota 22, por exemplo, pode ter um Pidgey de nível 6 com Tackle e Sand Attack. Na campanha do #221 esse Pidgey usava Sky Attack, Double-Edge, Brave Bird e Roost.
 

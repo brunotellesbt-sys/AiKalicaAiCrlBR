@@ -12,11 +12,11 @@ import cameras
 import teste
 
 
-def trip(args):
+def trip(args, *, build=candidate):
     ed = args.edition
     args.rom = args.games / f"Pokemon-Journey-Gen1-4-{ed}.gba"
     parent = args.rom.read_bytes()
-    data = candidate(parent, ed)
+    data = build(parent, ed)
     core = ctypes.CDLL(str(args.bridge.resolve()))
     core.image.restype = ctypes.c_void_p
     high = ROOT / "Aqui/provas-ia2-gen1-4/24-insignias" / f"{ed.lower()}-24-insignias.sav"

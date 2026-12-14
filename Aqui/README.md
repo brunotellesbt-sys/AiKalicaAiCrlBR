@@ -1,12 +1,26 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+> [!CAUTION]
+> **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
+> Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
+
+**IA 6 · [Chamada no cais após o #240](ia6-kanto/chamada-portos/README.md).** Caso 16 corrigido nos portos. A IA 6 continua com as cenas nativas e a Silph. A IA 2 cuida dos guardas da rua.
+
 > [!WARNING]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
 > Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.
 > Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
 > [Procedimento e verificações](../roms/README.md#entrega-de-cada-pr)
 
-**IA 3 · Gen 1–4 após o #228** · [Normal e Hard](../roms/README.md) · [Atlas da praia de Moon-Dream](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Travessia, capturas, AREA e 35 saves por edição](provas-gen1-4/ia3/campanha-lunar/README.md)
+**IA 3 · Gen 1–4 após o #243** · [Normal e Hard](../roms/README.md) · [Atlas da praia de Moon-Dream](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Travessia, capturas, AREA e 35 saves por edição](provas-gen1-4/ia3/campanha-lunar/README.md)
+
+[IA 1 · Caso 13 do #234, comparação dos 17 NPCs e provas no mGBA](alerta-visual-234/ia1/README.md) · [BPS após o #230](../mods/hoenn/gen1-4-npc-117/README.md)
+
+[IA 5 · Golpes pelo nível e equipes de Dianne e Owen](ia5-camaras-e-treino/golpes/manuais/README.md)
+
+[IA 5 · Capturas nas duas edições, AREA e trechos que exigem nova prova após as obras do #234](ia5-camaras-e-treino/habitats-234/README.md)
+
+[IA 4 · Noroeste e nordeste das cavernas](provas-gen1-4/ia4/curvas/README.md) · [Montagem sobre o #228](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Par jogável](../roms/README.md)
 
 [Harden, rivais e 48 saves da IA 1](integracao-ia1-pos-221/README.md) · [Baixar as edições publicadas e conferir os hashes](../roms/README.md) · [Ajuste da IA 6 para os golpes dos rivais](ia6-kanto/golpes-rivais/README.md)
 
@@ -15,6 +29,8 @@
 [IA 2 · Lorelei, Southern Island e Faraway Island](provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md) · [Comparação dos oito encontros](provas-ia2-gen1-4/crise-sootopolis/niveis-228/README.md)
 
 [Modelo de PR](../.github/pull_request_template.md) · [Integração e verificação das ROMs](IA1-INTEGRACAO-GEN1-4.md)
+
+[IA 1 · Pages do #230, 48 saves da campanha e ensaio privado de 96.6](integracao-ia1-pos-228/README.md) · [Como reproduzir](integracao-ia1-pos-228/README.md#reproduzir)
 
 > [!IMPORTANT]
 > **Todas as seis IAs devem reler o plano atualizado antes de continuar.** A rodada após o PR #162 tem 60 h por IA e novos responsáveis pelos mapas. [Abrir o plano e localizar a sua tarefa](PLANO-SEIS-IAS-GEN1-4.md) · [Consultar a fila por ID](redistribuicao-mapas-gen1-4.tsv)

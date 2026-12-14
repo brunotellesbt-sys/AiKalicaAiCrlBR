@@ -1,4 +1,4 @@
-"""Campaign checks on the #228-based cartridges, independent of any later downloads."""
+"""Campaign checks on the #243-based cartridges, independent of any later downloads."""
 from hashlib import sha256
 from io import BytesIO
 import json
@@ -29,8 +29,8 @@ class LunarCampaign(unittest.TestCase):
     def read(self, ed, name):
         return json.loads(self.z.read(f'{ed}/{name}.json'))
 
-    def test_patch_and_emulator_records_are_for_the_harden_pair(self):
-        base = json.loads((PACK.parent / 'gen1-4-golpes-iniciais/rivais/manifest.json').read_bytes())
+    def test_patch_and_emulator_records_are_for_the_port_call_pair(self):
+        base = json.loads((PACK.parent / 'gen1-4-chamada-portos/manifest.json').read_bytes())
         for ed in EDITIONS:
             row = CHECK['metadata'](ed)
             self.assertEqual(row['parent_sha256'], base[ed]['rom_sha256'])

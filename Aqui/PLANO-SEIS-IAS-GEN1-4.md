@@ -1,5 +1,11 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+> [!CAUTION]
+> **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
+> Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
+
+**Prioridade imediata de 14/12.** A IA 2 assume os exteriores 01–10, 12–13 e a auditoria de ledges 14. A IA 3 confere a costa, a ligação em Surf ao norte e ao sul sob a cachoeira, portos e saves. A IA 4 começa pelo ginásio de Fallarbor e redesenha os oito extras (#235). A IA 5 confere encontros e AREA. A IA 6 garante a presença única do rival em todos os mapas por etapa (#238) e coordena o evento da Silph com a IA 2 na rua de Saffron (#236). A IA 1 exige provas no par integrado. Reabrir trechos afetados mesmo se já contados em auditorias anteriores. Preservar a divisão de escrita da planilha.
+
 > [!WARNING]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
 > Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.
@@ -11,13 +17,20 @@
 
 **Balanço de 5 de dezembro de 2026.** Dos 24 resultados definidos no quadro abaixo, 3 já tinham prova na abertura do projeto e 19 têm prova até o PR #162. O índice passou de **12,5% para 79,2%**, um avanço de **66,7 pontos percentuais**. A próxima rodada reserva **60 horas por IA**, com as seis começando em paralelo.
 
+**IA 5 · 14/12 · [Encontros do #234](ia5-camaras-e-treino/habitats-234/README.md).** Concluídas as 40 capturas de referência em 11 mapas do #230 e quatro na Rota 10 do #240. Depois de cada mudança de costa, conferir o acesso desde o mapa vizinho, a captura, o retorno após Continue e a indicação na Pokédex. A Rota 114 ainda precisa da ligação norte–sul. As quatro capturas do #233 em 772b909b continuam vinculadas ao ensaio anterior. A nova prova do #233 usa o #243 como entrada.
+
 ## Qual versão usar
 
 | Referência | Estado conferido |
 | --- | --- |
-| IA 3 · Praia de Moon-Dream sobre o #228 | [Normal `0cb748e0` e Hard `c839aff7`](../roms/README.md). [Integração da 96.6](../mods/hoenn/gen1-4-lavender-lunar/README.md) e [provas por edição](provas-gen1-4/ia3/campanha-lunar/README.md). A nova praia é adicional aos 944 mapas marítimos. A IA 1 confere o Pages após a publicação. |
+| IA 3 · Praia de Moon-Dream sobre o #243 | [Normal `599fed98` e Hard `c2e5536f`](../roms/README.md). [Integração da 96.6](../mods/hoenn/gen1-4-lavender-lunar/README.md) e [provas por edição](provas-gen1-4/ia3/campanha-lunar/README.md). A nova praia é adicional aos 944 mapas marítimos. A IA 1 confere o Pages após a publicação. |
+| IA 6 · Caso 16 após o #240 | [Normal `efda855c` e Hard `672aa61a`](../mods/hoenn/gen1-4-chamada-portos/manifest.json). [Quatro portos, oito combinações de personagem e região, migração e revanches](ia6-kanto/chamada-portos/README.md). Próximos passos no #238 e #236 com a IA 2, incluindo os acessos da Torre, da Silph e de Four Island. |
+| IA 1 · Caso 13 após o #239 | [Normal `30315563` e Hard `1e27b76e`](../mods/hoenn/gen1-4-npc-117/manifest.json). [17 NPCs em 12 mapas, 34 retomadas antigas e duas abordagens por edição](alerta-visual-234/ia1/README.md). [Publicação do #240 confirmada, comparação dos ginásios e controle de Saffron](alerta-visual-234/ia1/pos-240/README.md). |
+| IA 1 · Publicação do #230 | [Downloads e Atlas conferidos, 48 retomadas e equipes](integracao-ia1-pos-228/README.md). A campanha do #230 continuava na v12. Na v13 privada, passaram GPS, 533 mapas, AREA e encontros. Falta a montagem definitiva da costa. |
+| IA 5 · Golpes após o #232 | [Normal `9b53fa78` e Hard `968917b6`](../mods/hoenn/gen1-4-golpes-manuais/manifest.json). [381 de 766 ocorrências corrigidas](ia5-camaras-e-treino/golpes/manuais/README.md) e Frustration medido por amizade. A IA 5 também conferiu o Wailmer de Lucas nos níveis 1 a 12. Restam 385 ocorrências em 73 registros. Jogar e Baixar conferidos localmente. |
+| IA 4 · Curvas das praias sobre o #228 | [Normal `fe1a2fa3` e Hard `0d06695c`](../mods/hoenn/gen1-4-curvas-praia/manifest.json). [Nove ilhas ajustadas, 18 praias verificadas](provas-gen1-4/ia4/curvas/README.md). Naquele par, Moon-Dream ainda ficava em 92.36. |
 | IA 6 · Portos após o #228 | [Par público conferido](ia6-kanto/portos-228/publicacao-228.json). Nas duas edições, [16 derrotas, 16 revanches e 12 vitórias em outro porto](ia6-kanto/portos-228/README.md) com os saves da IA 2. Faltam trajetos contínuos e equipes de níveis próximos. |
-| #228 · IA 1 · Harden sobre o #226 | [Normal `37d8fa0f` e Hard `1c5db7d2`](../mods/hoenn/gen1-4-golpes-iniciais/rivais/manifest.json). O #223 preserva os 628 casos dos rivais. [48 saves reabertos e ensaio separado da praia](integracao-ia1-pos-221/README.md). O #227 preserva as bases dos leitores históricos. |
+| IA 1 · Harden sobre o #226 | [Normal `37d8fa0f` e Hard `1c5db7d2`](../mods/hoenn/gen1-4-golpes-iniciais/rivais/manifest.json). O #223 preserva os 628 casos dos rivais. [48 saves reabertos e ensaio separado da praia](integracao-ia1-pos-221/README.md). O #227 preserva as bases dos leitores históricos. |
 | Testes após o #226 | [Publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49170005028) conferida com os dois GBAs de roms/. [Oito sequências dos portos](ia6-kanto/portos-226/README.md) com 32 duelos e retomadas. A prova começa com 17 insígnias. |
 | #226 · Golpes dos rivais | [Par do #226](integracao-ia1-pos-221/provas/publicacao-226.json) sobre o #221. Normal `51239ba9` e Hard `65899419`. [Montagem e regras](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [Prova de Jogar e Baixar](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/7ab06a54ddf338e3850d3e319b82444fd4ec9255/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) |
 | Início do projeto das seis IAs | O PR #125, de 30/11, organizou a equipe sobre a base jogável do #124, repartiu 1.615 IDs, registrou os roteiros e mediu o avanço rápido. O plano original estimava 840 h de trabalho e mais 360 h condicionais para novos capítulos. [Plano original](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4037467729fa85b9c874db672a09b169393efe98/Aqui/PLANO-SEIS-IAS-GEN1-4.md) |

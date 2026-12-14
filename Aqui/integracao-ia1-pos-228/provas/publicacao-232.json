@@ -1,0 +1,68 @@
+{
+  "manifest": {
+    "validated": true,
+    "validation_scope": "gen1-4-atlas-campaign",
+    "variants": [
+      {
+        "file": "Pokemon-Journey-Gen1-4-Normal.gba",
+        "bytes": 33554432,
+        "max_national": 493,
+        "perfect_trainer_ivs": false,
+        "sha256": "fe1a2fa3641aad8a27632594ff3a2e2fea229ef579995ac41dccecbe6289be32",
+        "atlas": {
+          "file": "atlas-gen1-4.png",
+          "sha256": "44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1"
+        }
+      },
+      {
+        "file": "Pokemon-Journey-Gen1-4-Hard.gba",
+        "bytes": 33554432,
+        "max_national": 493,
+        "perfect_trainer_ivs": true,
+        "sha256": "0d06695c3bc52a4614373cc3bcd9c09432dc291cc2b6d25105efe45aa65480ef",
+        "atlas": {
+          "file": "atlas-gen1-4.png",
+          "sha256": "44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1"
+        }
+      },
+      {
+        "file": "Pokemon-Journey-Gen1-9-Normal.gba",
+        "bytes": 33554432,
+        "max_national": 1025,
+        "perfect_trainer_ivs": false,
+        "sha256": "cc0825e070022445568080fea831f8b52f22b281ed33e2d3988dca87eed44c35"
+      },
+      {
+        "file": "Pokemon-Journey-Gen1-9-Hard.gba",
+        "bytes": 33554432,
+        "max_national": 1025,
+        "perfect_trainer_ivs": true,
+        "sha256": "2e144445b4f4cde3c6103d7aa0a7ac6feec067cca850c9723ff9d7f216b2f9b8"
+      }
+    ],
+    "atlas": {
+      "file": "atlas-atual.png",
+      "sha256": "b168f712c1a36f85da1eb1954c82bea6911af7fa0ad77ffa1faf7b592ffd3198"
+    }
+  },
+  "downloads": [
+    {
+      "path": "games/Pokemon-Journey-Gen1-4-Normal.gba?sha256=fe1a2fa3641aad8a27632594ff3a2e2fea229ef579995ac41dccecbe6289be32",
+      "bytes": 33554432,
+      "sha256": "fe1a2fa3641aad8a27632594ff3a2e2fea229ef579995ac41dccecbe6289be32"
+    },
+    {
+      "path": "games/Pokemon-Journey-Gen1-4-Hard.gba?sha256=0d06695c3bc52a4614373cc3bcd9c09432dc291cc2b6d25105efe45aa65480ef",
+      "bytes": 33554432,
+      "sha256": "0d06695c3bc52a4614373cc3bcd9c09432dc291cc2b6d25105efe45aa65480ef"
+    },
+    {
+      "path": "atlas-gen1-4.png?sha256=44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1",
+      "bytes": 14290,
+      "sha256": "44f8d5bee26005c0935b8c12c97ca606fe735dc6b2cdf03acc92bbfdbd5459d1"
+    }
+  ],
+  "commit": "4aca5b6637331ff7e07ef29be1fd74815b31f6ef",
+  "pages": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49174796576",
+  "site": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/"
+}

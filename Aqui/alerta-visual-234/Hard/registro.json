@@ -1,0 +1,688 @@
+{
+  "rom": "968917b6dadd417135b7852ec09c394e277ccf9d22815050f1bee765588b8226",
+  "cenas": [
+    {
+      "arquivo": "01.png",
+      "grupo_numero": [
+        0,
+        13
+      ],
+      "xy": [
+        17,
+        19
+      ],
+      "entrada": 1,
+      "inicio": [
+        17,
+        19
+      ],
+      "botoes": [
+        [
+          64,
+          1
+        ]
+      ],
+      "surf": false,
+      "sha256": "e1c68ad80f066a3f7310635c40283524ea9cffb6c8ffb8665aaf3acd7908dc6d",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "02.png",
+      "grupo_numero": [
+        0,
+        13
+      ],
+      "xy": [
+        2,
+        24
+      ],
+      "entrada": 3,
+      "inicio": [
+        2,
+        23
+      ],
+      "botoes": [
+        [
+          128,
+          12
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "surf": false,
+      "sha256": "4ac61353df5d1fb76e51ac0a2a308e0ddc5664f40e6724e164c516ff001c5535",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "03.png",
+      "grupo_numero": [
+        0,
+        30
+      ],
+      "xy": [
+        10,
+        40
+      ],
+      "entrada": 3,
+      "inicio": [
+        10,
+        40
+      ],
+      "botoes": [],
+      "surf": true,
+      "sha256": "8c91b14e1d4fc17689b976ea2cbb6cfa2b2f40a66916cf4a0b081378666c9068",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "04.png",
+      "grupo_numero": [
+        0,
+        19
+      ],
+      "xy": [
+        38,
+        15
+      ],
+      "entrada": 4,
+      "inicio": [
+        38,
+        15
+      ],
+      "botoes": [
+        [
+          32,
+          1
+        ]
+      ],
+      "surf": false,
+      "sha256": "b83c903e9a63c316bb85cc747496846e3de6fbe30268f8d2b481ba6c69bb8c5c",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "05.png",
+      "grupo_numero": [
+        37,
+        0
+      ],
+      "xy": [
+        18,
+        25
+      ],
+      "entrada": 6,
+      "inicio": [
+        17,
+        25
+      ],
+      "botoes": [
+        [
+          16,
+          12
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "surf": true,
+      "sha256": "514d35ae41ffd6adc71738a5caca06d410a04c7a5a4efeb34c45c1d048324582",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "06.png",
+      "grupo_numero": [
+        37,
+        8
+      ],
+      "xy": [
+        7,
+        15
+      ],
+      "entrada": 7,
+      "inicio": [
+        7,
+        15
+      ],
+      "botoes": [
+        [
+          64,
+          1
+        ]
+      ],
+      "surf": false,
+      "sha256": "c3e3d708f0c57eabde3cedb6af1a318356c1de1aa96a204a355e12e67f1fb6a1",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "07.png",
+      "grupo_numero": [
+        37,
+        30
+      ],
+      "xy": [
+        19,
+        36
+      ],
+      "entrada": 8,
+      "inicio": [
+        19,
+        36
+      ],
+      "botoes": [
+        [
+          32,
+          1
+        ]
+      ],
+      "surf": false,
+      "sha256": "bfa347abfc76b98b8f9d3d15e6677ebd006e5f196cbc58c99c2370a7b36c2d4f",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "08.png",
+      "grupo_numero": [
+        37,
+        30
+      ],
+      "xy": [
+        19,
+        57
+      ],
+      "entrada": 8,
+      "inicio": [
+        19,
+        57
+      ],
+      "botoes": [],
+      "surf": false,
+      "sha256": "b7828e94ecc1ea780a8cf784e948bb4f4e7155983fa45943e87449bff60a8461",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "09.png",
+      "grupo_numero": [
+        37,
+        30
+      ],
+      "xy": [
+        16,
+        86
+      ],
+      "entrada": 9,
+      "inicio": [
+        16,
+        86
+      ],
+      "botoes": [
+        [
+          32,
+          1
+        ]
+      ],
+      "surf": false,
+      "sha256": "9abcf4d3a2285555b67f689802a4f77d9ff13696e193ea88a7dcb4a6533ade87",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "10.png",
+      "grupo_numero": [
+        0,
+        29
+      ],
+      "xy": [
+        0,
+        16
+      ],
+      "entrada": 11,
+      "inicio": [
+        1,
+        16
+      ],
+      "botoes": [
+        [
+          32,
+          12
+        ],
+        [
+          32,
+          60
+        ]
+      ],
+      "surf": true,
+      "sha256": "db22f73f0bb576e40209d4518f5e184b5ba52be428bbba019d50ee1e043509d7",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "10-queda.png",
+      "grupo_numero": [
+        0,
+        29
+      ],
+      "xy": [
+        12,
+        13
+      ],
+      "entrada": 12,
+      "inicio": [
+        12,
+        13
+      ],
+      "botoes": [
+        [
+          64,
+          1
+        ]
+      ],
+      "surf": true,
+      "sha256": "1bf6bd352e7caee429e83119c0e287d60f93718cde77b120be97ac4b99dd96a1",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "11.png",
+      "grupo_numero": [
+        87,
+        3
+      ],
+      "xy": [
+        22,
+        52
+      ],
+      "entrada": 13,
+      "inicio": [
+        22,
+        52
+      ],
+      "botoes": [
+        [
+          64,
+          1
+        ]
+      ],
+      "surf": false,
+      "sha256": "49c2f4b76e07b9d121b0ba9c886e6b2267d5b10f226c6aed9ff2167dac436430",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "15-fim.png",
+      "grupo_numero": [
+        37,
+        10
+      ],
+      "xy": [
+        24,
+        16
+      ],
+      "entrada": 13,
+      "inicio": [
+        24,
+        16
+      ],
+      "botoes": [],
+      "surf": false,
+      "sha256": "76bfe4324c125d09e68a2cf2764688001dbc0fbb7e30de9ee447e734aa394148",
+      "save": "1658dbec9571fb6a381db1e812760621d92463307fd25618472bc4babfc831af",
+      "insignias": [
+        255,
+        255,
+        255
+      ],
+      "flag_181b": true
+    },
+    {
+      "arquivo": "12.png",
+      "grupo_numero": [
+        37,
+        0
+      ],
+      "xy": [
+        13,
+        26
+      ],
+      "entrada": 1,
+      "inicio": [
+        13,
+        26
+      ],
+      "botoes": [
+        [
+          128,
+          60
+        ]
+      ],
+      "surf": false,
+      "sha256": "49a571dc1cf51bafb6117815b17c51e505d7178e0c75a5817e642012a507becb",
+      "save": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "flag_181b": false
+    },
+    {
+      "arquivo": "13.png",
+      "grupo_numero": [
+        37,
+        28
+      ],
+      "xy": [
+        11,
+        43
+      ],
+      "entrada": 1,
+      "inicio": [
+        11,
+        43
+      ],
+      "botoes": [],
+      "surf": false,
+      "sha256": "771848d0cf048d7d493ed54d455e6e7ab60cb9dea03cf03e6965d8518b77ef11",
+      "save": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "flag_181b": false
+    },
+    {
+      "arquivo": "15.png",
+      "grupo_numero": [
+        37,
+        10
+      ],
+      "xy": [
+        24,
+        16
+      ],
+      "entrada": 1,
+      "inicio": [
+        24,
+        16
+      ],
+      "botoes": [],
+      "surf": false,
+      "sha256": "f4a965920387377827a91db053b37bea0e67ecbc1fa3af0c07ffbfbe1e836f27",
+      "save": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "flag_181b": false
+    },
+    {
+      "arquivo": "16-lavender.png",
+      "grupo_numero": [
+        76,
+        17
+      ],
+      "xy": [
+        12,
+        42
+      ],
+      "entrada": 3,
+      "save": "5847b69e9aee9cde07cce07aafa4494bf5d68eaead807daa0ce8dde1c3d62ddf",
+      "sha256": "38063710f9d9565561d9df71c1663173a3078e02207d8081d7bc174039e02ab3",
+      "inicio": [
+        12,
+        42
+      ],
+      "comandos": [
+        [
+          16,
+          1,
+          42
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          1,
+          2,
+          100
+        ]
+      ],
+      "recusa": [
+        2,
+        2,
+        100
+      ],
+      "protagonista": "Leaf",
+      "rival": "BRENDAN",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "var_4083": 0,
+      "surf": false,
+      "flag_181b": false
+    },
+    {
+      "arquivo": "16-vermilion.png",
+      "grupo_numero": [
+        37,
+        5
+      ],
+      "xy": [
+        23,
+        32
+      ],
+      "entrada": 7,
+      "save": "5847b69e9aee9cde07cce07aafa4494bf5d68eaead807daa0ce8dde1c3d62ddf",
+      "sha256": "7ae7564fa02ef3106aa81388635cf55a6a5396ce0712683f84979ac125fbbec9",
+      "inicio": [
+        23,
+        32
+      ],
+      "comandos": [
+        [
+          32,
+          1,
+          42
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          1,
+          2,
+          100
+        ]
+      ],
+      "recusa": [
+        2,
+        2,
+        100
+      ],
+      "protagonista": "Leaf",
+      "rival": "BRENDAN",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "var_4083": 0,
+      "surf": false,
+      "flag_181b": false
+    },
+    {
+      "arquivo": "16-one.png",
+      "grupo_numero": [
+        37,
+        46
+      ],
+      "xy": [
+        27,
+        6
+      ],
+      "entrada": 11,
+      "save": "5847b69e9aee9cde07cce07aafa4494bf5d68eaead807daa0ce8dde1c3d62ddf",
+      "sha256": "17482379b2e52ab9ce82a23b7dc04b131a3c4345c394222ca70a3deb1bea372b",
+      "inicio": [
+        27,
+        6
+      ],
+      "comandos": [
+        [
+          16,
+          1,
+          42
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          1,
+          2,
+          100
+        ]
+      ],
+      "recusa": [
+        2,
+        2,
+        100
+      ],
+      "protagonista": "Leaf",
+      "rival": "BRENDAN",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "var_4083": 0,
+      "surf": false,
+      "flag_181b": false
+    },
+    {
+      "arquivo": "16-slateport.png",
+      "grupo_numero": [
+        0,
+        1
+      ],
+      "xy": [
+        26,
+        15
+      ],
+      "entrada": 15,
+      "save": "5847b69e9aee9cde07cce07aafa4494bf5d68eaead807daa0ce8dde1c3d62ddf",
+      "sha256": "4446fb6dfaac0641e0f2b359ca8c240351d89d72da4562235fd1e7ff8b1ea432",
+      "inicio": [
+        26,
+        15
+      ],
+      "comandos": [
+        [
+          64,
+          1,
+          42
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          1,
+          2,
+          100
+        ]
+      ],
+      "recusa": [
+        2,
+        2,
+        100
+      ],
+      "protagonista": "Leaf",
+      "rival": "BRENDAN",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "var_4083": 0,
+      "surf": false,
+      "flag_181b": false
+    }
+  ]
+}
