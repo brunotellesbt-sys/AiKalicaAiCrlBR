@@ -151,6 +151,7 @@ def verify(a):
         before, after = (sha256(k).hexdigest() for k in (old, data))
         assert before == INFO[ed]["parent_sha256"] and after == INFO[ed]["rom_sha256"]
         folder = a.runs / ed
+        battery = sha256((folder / "circuito.sav").read_bytes()).hexdigest()
 
         def read(f, folder=folder):
             return json.loads((folder / f).read_text())
@@ -186,6 +187,7 @@ def verify(a):
                 continue
             run = read(f"percurso/{i}-route.json")
             sight = read(f"percurso/{i}-sight.json")
+            assert run["battery"] == sight["battery"] == battery
             assert run["rom_sha256"] == sight["rom_sha256"] == after
             assert run["leader"] == 1760 + i and run["reward_after_outside_continue"]
             assert [tuple(p) for p in run["path"][1:]] == route[1:]
@@ -219,6 +221,13 @@ def verify(a):
         return
     with zipfile.ZipFile(a.out / "provas.zip", "w") as z:
         for ed in EDITIONS:
+            start = f"{ed}/circuito.sav"
+            z.writestr(
+                zipfile.ZipInfo(start),
+                (a.runs / start).read_bytes(),
+                compress_type=zipfile.ZIP_DEFLATED,
+                compresslevel=9,
+            )
             for sub in [
                 "antes",
                 "depois235",

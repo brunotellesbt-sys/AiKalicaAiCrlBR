@@ -50,9 +50,15 @@ O [arquivo](provas.zip) separa Normal e Hard. Os números 0 a 7 seguem a tabela.
 
 O caso 01 do [alerta #234](../../../alerta-visual-234/README.md) inclui o exterior de Fallarbor. A entrada e a volta pela porta (14,22) estão cobertas. A calçada, as árvores externas e a passagem ao lado do MART continuam sob revisão da IA 2. Este teste não libera o restante do alerta.
 
+## Integração sobre a Silph
+
+[Comparação das ROMs e dos 32 mapas acompanhados pelo alerta](composicao.json). A conferência exige o par do #245, igualdade dos dados de habitats, conexões e gatilhos de encontro, diferenças no chão exatamente nos oito ginásios e igualdade dos trechos reservados à travessia lunar, aos portos e à Silph. A opção de terreno idêntico da IA 5 sinaliza 87.0 porque os interiores foram redesenhados.
+
+A [comparação do #242](../../../alerta-visual-234/ia1/pos-240/README.md) serviu de controle negativo. Removemos o comprimento dos trechos retos e comparamos cada sequência também em espelho. O teste rejeita caminhos iguais e qualquer percurso inteiro que se repita no início de outro. A mesma verificação é feita nos registros do emulador.
+
 ## Como repetir
 
-Primeiro [reconstrua o par](../../../../mods/hoenn/gen1-4-plantas/README.md#como-reconstruir). Use mGBA com a biblioteca de desenvolvimento, Pillow e a fonte DejaVu Sans. A partida de 24 insígnias completa os quatro duelos de rival pendentes antes dos testes. Em cópias independentes, a rotina reabre o ginásio testado, usa texto rápido e aumenta os atributos do jogador para acelerar as lutas. O mGBA executa sem limite de quadros. O objetivo é conferir movimentação, eventos e retomadas. Os resultados de combate não medem dificuldade.
+Primeiro [reconstrua o par](../../../../mods/hoenn/gen1-4-plantas/README.md#como-reconstruir). Use mGBA com a biblioteca de desenvolvimento, Pillow e a fonte DejaVu Sans. O arquivo inclui a bateria inicial de cada edição. Elas vieram da v13 do #233, após completar os quatro duelos de rival pendentes na partida de 24 insígnias. Para criar outra bateria, use a opção `--mode unlock` de `jogar.py`. Para repetir o ensaio com as mesmas partidas, extraia as baterias como indicado abaixo. As comparações usam o par do #245 e a nova montagem. Em cópias independentes, a rotina reabre o ginásio testado, usa texto rápido e aumenta os atributos do jogador para acelerar as lutas. O mGBA executa sem limite de quadros. O objetivo é conferir movimentação, eventos e retomadas. Os resultados de combate não medem dificuldade.
 
 ```bash
 gcc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/bridge.so
@@ -63,7 +69,8 @@ for ed in Normal Hard; do
   rom=/tmp/depois235/$name
   out=/tmp/ia4-235/$ed
   sav=$out/circuito.sav
-  python3 "$h/jogar.py" "$ed" "$base" /tmp/bridge.so "$out" --mode unlock
+  mkdir -p "$out"
+  unzip -p "$h/provas.zip" "$ed/circuito.sav" > "$sav"
   python3 "$h/vistas.py" "$ed" "$base" /tmp/bridge.so "$sav" "$out/antes" --outside
   python3 "$h/vistas.py" "$ed" "$rom" /tmp/bridge.so "$sav" "$out/depois235" --outside
   python3 "$h/legado.py" "$base" "$rom" /tmp/bridge.so "$sav" "$out/legado"
@@ -71,5 +78,6 @@ for ed in Normal Hard; do
   python3 "$h/jogar.py" "$ed" "$rom" /tmp/bridge.so "$out/percurso" --use "$sav"
   python3 "$h/alternativas.py" "$rom" /tmp/bridge.so "$out"
 done
+python3 "$h/composicao.py" /tmp/antes235 /tmp/depois235
 python3 "$h/provas.py" /tmp/antes235 /tmp/depois235 /tmp/ia4-235 --out /tmp/ia4-235/resultado
 ```

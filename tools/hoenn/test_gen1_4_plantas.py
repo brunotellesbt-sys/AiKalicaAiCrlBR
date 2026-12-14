@@ -1,10 +1,13 @@
 """Check the delivered gym grids, not only the patch checksum or map dimensions."""
 
 import itertools
+import json
 import struct
 import sys
 import unittest
+from hashlib import sha256
 from pathlib import Path
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "mods/hoenn/gen1-4-plantas"))
@@ -112,6 +115,51 @@ class GymInteriors(unittest.TestCase):
             signature(SPECS[3][3]),
             signature([(7, 18), (7, 12), (3, 12), (3, 8), (1, 8), (1, 6)]),
         )
+
+    def test_emulator_records(self):
+        proof = ROOT / "Aqui/provas-gen1-4/ia4/plantas-235"
+        builds = json.loads(
+            (ROOT / "mods/hoenn/gen1-4-plantas/manifest.json").read_bytes()
+        )
+        with ZipFile(proof / "provas.zip") as archive:
+            self.assertIsNone(archive.testzip())
+            for ed in EDITIONS:
+                sha = builds[ed]["rom_sha256"]
+                battery = sha256(archive.read(f"{ed}/circuito.sav")).hexdigest()
+                paths = []
+                for i, (_, width, height, path, gates) in enumerate(SPECS):
+                    root = f"{ed}/percurso/{i}"
+                    run = json.loads(archive.read(f"{root}-route.json"))
+                    test = json.loads(archive.read(f"{root}-sight.json"))
+                    self.assertEqual(
+                        (run["rom_sha256"], test["rom_sha256"]), (sha, sha)
+                    )
+                    self.assertEqual(
+                        (run["battery"], test["battery"]), (battery, battery)
+                    )
+                    self.assertEqual(run["room"], [87, i])
+                    self.assertTrue(run["reward_after_outside_continue"])
+                    self.assertEqual(run["leader"], 1760 + i)
+                    self.assertEqual([tuple(t) for t in run["path"]], path)
+                    self.assertEqual(run["steps"], run["back"] + 1)
+                    self.assertEqual(
+                        [tuple(t["trigger"]) for t in run["students"]],
+                        [g[:2] for g in gates],
+                    )
+                    self.assertEqual([t["distance"] for t in test["sight"]], [6] * 4)
+                    paths.append(run["path"])
+                    legacy = json.loads(archive.read(f"{ed}/legado/{i}.json"))
+                    self.assertEqual(legacy["old_sha256"], builds[ed]["parent_sha256"])
+                    self.assertEqual(legacy["sha256"], sha)
+                    self.assertEqual(legacy["landing"], [width // 2, height - 3])
+                    self.assertNotEqual(legacy["next"], legacy["landing"])
+                    for folder in ("antes", "depois235"):
+                        png = archive.read(f"{ed}/{folder}/{i}-mapa.png")
+                        self.assertEqual(
+                            struct.unpack_from(">II", png, 16),
+                            (16 * width, 16 * height),
+                        )
+                self.assertTrue(distinct(paths))
 
     def test_fail_on_case_11(self):
         data = bytearray((ROOT / "roms/Pokemon-Journey-Gen1-4-Normal.gba").read_bytes())
