@@ -28,7 +28,7 @@ Candidata #248 da IA 2 (f03b986e) · 36 de 36 retomadas e percursos com Surf pas
 | IA 2 | Editar os exteriores 01–10 e 12–13, conduzir a auditoria 14 e cuidar dos NPCs da rua em 15. Inclui os três trechos da Rota 12. |
 | IA 3 | Conferir o lado marítimo de 03–10 e 12, ligações e Atlas, os interiores dos portos, desembarque e migração de saves. Preservar a nova ligação do [PR #233](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/233). |
 | IA 4 | Começar pelo interior de Fallarbor em 11, redesenhar os oito ginásios extras e conferir a junção com a porta externa junto à IA 2. |
-| IA 5 | Revalidar habitats, encontros de terra e mar e indicações AREA afetadas por mudanças de água, margem, terreno ou acesso. [40 capturas no #230, quatro na Rota 10 após o #240 e quatro no ensaio do #233](../ia5-camaras-e-treino/habitats-234/README.md). Repetir a travessia completa após as obras. |
+| IA 5 | [Após o #248](../ia5-camaras-e-treino/habitats-234/COSTA-248.md), 12 capturas com ida e volta desde o vizinho, 11 fichas AREA e seis trilhas por edição. Revalidar os encontros afetados pelas próximas mudanças de terreno, margem ou acesso. [Histórico](../ia5-camaras-e-treino/habitats-234/README.md). |
 | IA 6 | Garantir a presença única do rival em 16. Coordenar o gatilho de Saffron com a IA 2, testar os andares da Silph, as falas, portas e a continuidade da campanha. |
 
 A [planilha de responsáveis](../redistribuicao-mapas-gen1-4.tsv) define quem grava cada mapa. Transferir a edição na planilha antes de trocar de responsável. Usar branches separadas. A IA 1 integra os trechos comuns.

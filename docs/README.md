@@ -14,6 +14,8 @@
 
 [Resultados da publicação do #230 e dos saves](../Aqui/integracao-ia1-pos-228/README.md). Naquela versão, a entrada de Moon-Dream ainda ficava em Five Island. A [transferência para Lavender](design/ia4-transferencia-lunar-gen1-4.md) foi integrada na v13.
 
+Em Water Path, saia de Six Island para alcançar a grama ou siga por Green Path para entrar no mar. O [guia das seis trilhas do #248](../Aqui/ia5-camaras-e-treino/habitats-234/COSTA-248.md) mostra também os encontros de Pallet e da Rota 115 e a volta pela mesma divisa.
+
 Na Rota 12, Gardevoir apareceu na grama a oeste das passarelas. Na Rota 114, Lanturn apareceu abaixo da cachoeira. Consulte os [trechos por edição](../Aqui/ia5-camaras-e-treino/habitats-234/README.md) e os [quadros do mGBA](design/habitats-234/README.md).
 
 Os [golpes dos treinadores](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) acompanham o nível sorteado na campanha. Para ver o ajuste, carregue o save antes do desafio. Lanturn de Dianne passa a usar Muddy Water e Owen tem os golpes de Nidorino e Nidorina corrigidos. O Wailmer de Lucas usa Whirlpool até aprender Astonish no nível 6.

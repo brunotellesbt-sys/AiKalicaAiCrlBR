@@ -8,8 +8,9 @@ from zipfile import ZipFile
 
 from habitats import HERE, ROOT, EDITIONS, TARGETS, summarize, validate, numbers, path_for
 from conferir_234 import BUNDLE, evidence, rolls, walk
-from trechos import LANES, PRIMARY
-from habitats import cells
+from trechos import COAST, LANES, PRIMARY
+from habitats import cells, digest
+from conferir_costa import ARCHIVE, MANIFEST, verify
 
 
 def compare(reference, actual):
@@ -76,6 +77,13 @@ def main():
     with ZipFile(HERE / BUNDLE) as z:
         base = json.loads(z.read("campanha.json"))
         negatives(z, base)
+    hashes = json.loads(MANIFEST.read_bytes())
+    coast_pair = all(
+        digest((a.candidatas / path_for(ed)).read_bytes()) == hashes[ed]["rom_sha256"]
+        for ed in EDITIONS
+    )
+    if coast_pair:
+        verify(ARCHIVE, a.candidatas)
     for ed in EDITIONS:
         raw = (a.candidatas / path_for(ed)).read_bytes()
         data = summarize(raw)
@@ -89,7 +97,12 @@ def main():
         for k, previous in base["mapas"].items():
             current = data["mapas"][k]
             if current != previous:
-                print(ed, numbers(int(k)), previous["nome"], "mudou. Repetir a prova no mGBA.")
+                status = (
+                    "mudou. Percurso do #248 conferido."
+                    if coast_pair and int(k) in COAST
+                    else "mudou. Repetir a prova no mGBA."
+                )
+                print(ed, numbers(int(k)), previous["nome"], status)
         print(
             ed,
             "famílias, habitats e pontos de referência conferidos. A revisão visual permanece separada.",

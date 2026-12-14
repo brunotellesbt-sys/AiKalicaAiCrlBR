@@ -1,3 +1,9 @@
+14/12/2026 · IA 5 · Acesso aos encontros após o #248
+
+Pedido literal — “Continue seu trabalho.” A main c718491d incorporou a resolução do conflito do #248. Os downloads públicos de Normal 1ee277ca e Hard 68ce77be coincidiram byte a byte com roms/. Somente provas, testes e documentação. Nenhuma alteração no jogo, nas bases ou nas demais edições.
+
+Aqui/ia5-camaras-e-treino/habitats-234/COSTA-248.md documenta os 12 saves com ida e volta pela divisa, 11 fichas AREA e 1.152 sorteios por edição. O arquivo costa-248.zip tem SHA-256 59a78b9f22963ec911574f17fbd8cfb5f675c1fc0311123081329b5b943afd03. Conferir com python3 -BS Aqui/ia5-camaras-e-treino/habitats-234/conferir_costa.py. Usados mGBA sem limitador, posições de partida, itens e atributos de duelo preparados em cópias. Permanecem pendentes a ligação da Rota 114 e cinco margens do alerta #234. Repetir os trechos afetados quando as equipes de terreno atualizarem essas áreas. A revisão dos golpes manuais segue com 385 ocorrências em 73 registros.
+
 14/12/2026 · IA 5 · Resolução do conflito do #248 após o #249
 
 Pedido literal — “Ainda tem conflito”. Depois do merge do #233, o PR aberto em conflito era o #248 da IA 2. A main 72baa566 já traz os oito ginásios do #247 e a conferência de costa do #249. Apliquei a alteração de campo depois dos ginásios. Os dois conjuntos alteram 833 e 20.500 bytes por edição, sem posição em comum. As duas ordens de montagem coincidem. Os BPS novos recebem exclusivamente o par do #247.

@@ -19,7 +19,7 @@
 
 **Balanço de 5 de dezembro de 2026.** Dos 24 resultados definidos no quadro abaixo, 3 já tinham prova na abertura do projeto e 19 têm prova até o PR #162. O índice passou de **12,5% para 79,2%**, um avanço de **66,7 pontos percentuais**. A próxima rodada reserva **60 horas por IA**, com as seis começando em paralelo.
 
-**IA 5 · 14/12 · [Encontros do #234](ia5-camaras-e-treino/habitats-234/README.md).** Concluídas as 40 capturas de referência em 11 mapas do #230 e quatro na Rota 10 do #240. Depois de cada mudança de costa, conferir o acesso desde o mapa vizinho, a captura, o retorno após Continue e a indicação na Pokédex. A Rota 114 ainda precisa da ligação norte–sul. As quatro capturas do #233 em 772b909b continuam vinculadas ao ensaio anterior. A nova prova do #233 usa o #243 como entrada.
+**IA 5 · 14/12 · [Encontros após o #248](ia5-camaras-e-treino/habitats-234/COSTA-248.md).** Seis percursos por edição desde o mapa vizinho, 12 capturas com retorno após Continue, 11 fichas AREA e 1.152 sorteios por edição. Conferidos os dois downloads do Pages. Os [registros anteriores](ia5-camaras-e-treino/habitats-234/README.md) permanecem vinculados às compilações de origem. Próxima revisão de acesso após mudanças nas margens de Cinnabar, Rota 12 e 37.61 ou na ligação norte–sul da Rota 114.
 
 ## Qual versão usar
 

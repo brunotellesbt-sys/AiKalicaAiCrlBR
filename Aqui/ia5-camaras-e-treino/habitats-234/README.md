@@ -1,5 +1,9 @@
 # IA 5 · Onde ainda é possível capturar após o alerta #234
 
+**#248 · [Seis caminhos desde os mapas vizinhos](COSTA-248.md).** A Normal e a Hard permitem capturar em Pallet, na Rota 115 e em Water Path e voltar pela mesma divisa após Continue. Os 12 Pokémon ficaram no PC. A AREA atual soma 977 registros, incluindo os dois de Moon-Dream. [Saves e trajetos completos](costa-248.zip).
+
+## Histórico do #230 e do #240
+
 **Gen 1–4 Normal e Hard · 14/12/2026.** Após a integração do #240, capturei Pidgeot e Wailord na Rota 10 nas duas edições e conferi as quatro baterias após Continue. A AREA manteve os 975 registros por edição.
 
 Na campanha do #230, o mGBA registrou **20 capturas por edição em 11 mapas**. Em cada trecho, o jogador salvou, reiniciou o jogo, escolheu Continue, alcançou o extremo leste e voltou ao início. Os 40 Pokémon apareceram no PC. As quatro capturas de Moon-Dream pertencem a uma experiência separada do #233.
@@ -33,7 +37,7 @@ Os 42 pares de espécie e mapa correspondem a 32 espécies distintas. A diferen�
 - **Rota 12.** As células (19,36), (19,57) e (16,86) têm blocos `0x3009`, `0x3011` e `0x3008`, sem encontro terrestre. Nos mesmos três valores de y, Surf funciona de x=20 a 23. A família de Ralts depende do retângulo x=8–11, y=112–118. Gardevoir apareceu em (9,114) nas duas edições. Manter uma entrada e uma saída para essa grama ao ajustar ilha, passarelas e casa.
 - **Rota 114.** A queda em (12,12) não dispara batalha. Lanturn apareceu em (11,13) nas duas edições, em (1,16) na Normal e (2,16) na Hard. A prova cobre x=9–12 em y=13 e x=0–7 em y=16. As únicas conexões registradas são oeste para 0.30 e leste para 0.13. Após a obra, testar a cachoeira, entrar e voltar pelos dois novos acessos com Surf, conferir os mapas vizinhos e repetir a prova terrestre em y=42.
 - **Rotas 115 e 104.** Manter as famílias de Pachirisu, Venonat e Gulpin em terra e a de Chinchou na água. A amostra de Surf da Rota 115 passa em y=40. O reparo das pedras em (7,42–43) e a emenda da Rota 104 em (38,15) precisam de inspeção própria.
-- **Pallet e Cinnabar.** As tábuas em (18,25) e (7,15) usam comportamento 113, sem encontro. Os trajetos testados ficam a oeste e ao sul delas, respectivamente. Em Pallet, (13,27) continua com colisão no bloco `0x340F`. A volta por água não libera esse passo a pé.
+- **Pallet e Cinnabar.** As tábuas em (18,25) e (7,15) usam comportamento 113, sem encontro. Os trajetos testados ficam a oeste e ao sul delas, respectivamente. No #230, (13,27) em Pallet tinha colisão no bloco `0x340F`. O [#248 liberou o passo a pé](../../provas-ia2-gen1-4/alerta-234/README.md).
 - **Vermilion.** A rotina terrestre aceita as famílias de Elekid e Spoink. Não existe grama de encontro no mapa. A AREA anuncia apenas Wailmer e Wailord. Se a obra criar grama, revisar o conjunto terrestre e a Pokédex juntos. A regressão recusa tanto a ativação sem revisão como um marcador terrestre inacessível.
 
 ### Limites por responsabilidade
@@ -42,7 +46,7 @@ Fallarbor 0.13 (01–02), Bugsy 87.3 (11) e Saffron 37.10 (15) não têm tabela 
 
 A revisão de plantas (#235), dos Rockets na Silph (#236), dos rivais por etapa (#238), dos obstáculos de sentido único (14) e da imagem dos NPCs (13) cabe às frentes indicadas no [alerta](../../alerta-visual-234/README.md). Este diagnóstico não encerra nenhum dos 16 casos. Quando mudar uma entrada, saída ou margem, repetir o caminho completo a partir do mapa vizinho, inclusive a volta após Continue, e anexar o mapa inteiro e o antes e depois nas duas edições.
 
-## Como a prova foi feita
+## Como a prova do #230 foi feita
 
 1. [Leitura da ROM](habitats.py) e [trechos](trechos.py). Conferir os mapas, as conexões, a colisão e o comportamento de cada bloco. Cruzar os grupos de terra, Surf e pesca com as famílias das três fases, o habitat e os marcadores. O inventário fica em `campanha.json` dentro do ZIP. Cada amostra guarda x, y, bloco, comportamento e gatilho. O identificador de mapa vale grupo × 256 + número.
 2. [Sorteios nativos](fases.py). No mGBA 0.10.5, preparar o identificador do mapa e simular 0, 6 e 12 insígnias em memória descartável. Em cada fase, fazer 48 sorteios por método disponível e verificar família permitida, geração de 1 a 4, habitat e aptidão aquática. Foram 4.176 sorteios por edição em 11 mapas e três controles sem encontros. A pesca foi verificada na rotina de seleção. A amostra não inclui o uso da vara em campo.
@@ -71,7 +75,7 @@ O censo dessa proposta soma 977 registros. Finneon e Lumineon chegam a 131 cada,
 
 As outras 36 capturas da campanha permanecem vinculadas ao #230. A [revisão visual dos 17 NPCs](../../alerta-visual-234/ia1/README.md) é da IA 1. Este ensaio local não confirma a publicação no Pages.
 
-## Como reproduzir
+## Como reproduzir as provas históricas
 
 Na raiz do repositório, use Python 3.11 ou superior, sem `-O`. A conferência do arquivo usa apenas a biblioteca padrão. A regressão lê as duas edições presentes em `roms/`. Para comparar dois pares com terreno idêntico, passe `--candidatas PASTA_NOVA --mesmo-terreno PASTA_ANTERIOR` à regressão.
 

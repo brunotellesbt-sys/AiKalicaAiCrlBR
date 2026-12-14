@@ -1,5 +1,17 @@
 # Gen 1–4 · Encontros nas margens do alerta #234
 
+## Provas da campanha do #248
+
+[Trajetos, posições locais e marcadores da Pokédex](../../../Aqui/ia5-camaras-e-treino/habitats-234/COSTA-248.md). Os quatro quadros vêm das partidas do #248. O teste confere os bytes de cada um com o arquivo de provas.
+
+| Normal · Continue na grama da Rota 115 | Hard · Continue em Surf em Water Path |
+| --- | --- |
+| ![Rota 115 após capturar Pachirisu](248-Normal-115-terra.png) | ![Retomada após capturar Lumineon](248-Hard-Water-norte.png) |
+| **Normal · Water Path na AREA de Lumineon** | **Hard · De volta à Rota 21 Norte** |
+| ![Registro 129 em destaque](248-Normal-AREA-457.png) | ![Regresso em Surf após a captura em Pallet](248-Hard-Pallet-volta.png) |
+
+## Histórico do #230
+
 Quatro quadros originais do mGBA, 240 × 160, extraídos do [arquivo de provas da IA 5](../../../Aqui/ia5-camaras-e-treino/habitats-234/provas.zip). Pertencem às duas edições do #230. Os nomes correspondem a `edição/campo/trecho-etapa.png` no arquivo. As coordenadas são locais e começam em zero.
 
 | Rota 12 · Normal | Rota 114 · Hard |
