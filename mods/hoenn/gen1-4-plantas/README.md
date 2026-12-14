@@ -2,12 +2,12 @@
 
 [ROMs prontas](../../../roms/README.md) · [Mapas e partidas no mGBA](../../../Aqui/provas-gen1-4/ia4/plantas-235/README.md) · [SHA-256 de entrada, BPS e saída](manifest.json)
 
-Cada BPS parte da ROM da mesma edição do [#230](../gen1-4-golpes-manuais/manifest.json), depois dos rivais, Harden, praias e golpes manuais. Os downloads desta revisão já incluem a mudança.
+Cada BPS parte da ROM da mesma edição do [#240](../gen1-4-npc-117/manifest.json), depois dos rivais, Harden, praias, golpes manuais e correção dos 17 NPCs. Os downloads desta revisão já incluem a mudança.
 
 | Edição | Entrada | SHA-256 de saída |
 | --- | --- | --- |
-| [Normal](Normal.bps) | `9b53fa78` | `ca0832c83e181b73dfa75cfc2f6d8986763127a3d8935eccf8edbf0adebfd7a7` |
-| [Hard](Hard.bps) | `968917b6` | `66ddf514b9e7627c6c5168e0d874d898ee277379b28f454250ec94d035625792` |
+| [Normal](Normal.bps) | `30315563` | `7146327c7213d5e04f14becc19421137eced8709dfd0a627db2d1764c94d9978` |
+| [Hard](Hard.bps) | `1e27b76e` | `e1ba9c5d897a36b09c3c472e90bccee38b12a9e67e582db1eb749a1e1eba82ac` |
 
 ## Saves e alcance
 
@@ -25,7 +25,7 @@ Na raiz do repositório com Python 3.12 e GNU binutils para ARM, use uma pasta v
 mkdir -p /tmp/antes235
 for ed in Normal Hard; do
   name=Pokemon-Journey-Gen1-4-$ed.gba
-  git show d89b871cfaf0f4f6264aaa39aaf9ba0346ad66e2:roms/$name > /tmp/antes235/$name
+  git show e5ccb195d8171a7affd5f68f6fe074065bbc7d67:roms/$name > /tmp/antes235/$name
 done
 python3 mods/hoenn/gen1-4-plantas/montar_plantas.py /tmp/antes235 /tmp/depois235
 for ed in Normal Hard; do

@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-BASE = HERE.parent / "gen1-4-golpes-manuais"
+BASE = HERE.parent / "gen1-4-npc-117"
 sys.path[:0] = [str(HERE), str(HERE.parent / "gen1-4-fachadas")]
 from fachadas import HOOK, STUB, apply, bps, call, header, pointer
 from plantas import MATERIALS, SPECS, check, layout, leader

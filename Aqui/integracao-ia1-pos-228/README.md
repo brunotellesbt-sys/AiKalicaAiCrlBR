@@ -47,12 +47,12 @@ A [proposta de mudança](../../docs/design/ia4-transferencia-lunar-gen1-4.md) le
 
 ## Reproduzir
 
-Na raiz, use Python 3.11 ou superior e Pillow. O primeiro comando confere os registros sem emulador. O segundo exige os GBAs do #230 em `roms/`, uma pasta `base228` com o [par do #228](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593/roms) e GNU Arm Embedded Binutils no PATH. Ele confere as duas ordens e reconstrói as cópias em memória. Use `--games` para indicar outra pasta quando a campanha avançar.
+Na raiz, use Python 3.11 ou superior e Pillow. O primeiro comando confere os registros sem emulador. O segundo exige a pasta [base230](../../mods/hoenn/gen1-4-npc-117/README.md) com os GBAs anteriores à correção do gráfico, uma pasta `base228` com o [par do #228](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593/roms) e GNU Arm Embedded Binutils no PATH. Ele confere as duas ordens e reconstrói as cópias em memória. Use `--games` para indicar outra pasta quando a campanha avançar.
 
 ```bash
 q=Aqui/integracao-ia1-pos-228
 python3 -B "$q/conferir_lunar.py"
-python3 -B "$q/conferir_lunar.py" --games roms --base228 "$base228"
+python3 -B "$q/conferir_lunar.py" --games "$base230" --base228 "$base228"
 ```
 
 Para repetir as sessões, instale também o compilador C e libmgba-dev 0.10.5. Escolha a pasta da revisão #230 em `games`. Os comandos gravam os relatórios em uma pasta temporária e descartam as ROMs de teste.
@@ -60,7 +60,7 @@ Para repetir as sessões, instale também o compilador C e libmgba-dev 0.10.5. E
 ```bash
 set -eu
 q=Aqui/integracao-ia1-pos-228
-games=roms
+games="$base230"
 out=$(mktemp -d)
 cc -O2 -shared -fPIC Aqui/provas-ia2-gen1-4/rodada-144/bridge_campo.c -lmgba -o "$out/campo.so"
 cc -O2 -shared -fPIC Aqui/ia5-camaras-e-treino/golpes/estado.c -lmgba -o "$out/estado.so"

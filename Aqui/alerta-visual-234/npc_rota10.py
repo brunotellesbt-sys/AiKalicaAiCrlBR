@@ -11,6 +11,7 @@ from capturar import FIELD, HERE, RIGHT, UP, Regional
 
 # É a assinatura dos pixels incompletos, independente do offset do gráfico na ROM.
 BROKEN = "0e2c7c246682089806eb6d5e42fb4b09dadc37c1f954491c509e06493b2da3c2"
+PROFILE = "e00cab55243f09507e0cee5dd9e303a41f0a4d019d8a1d2eb7cab4fdfc287c08"
 # ID local, posição do NPC, posição do jogador, direção
 CASES = ((5, (13, 44), (13, 45), UP), (3, (15, 70), (10, 72), RIGHT))
 
@@ -50,7 +51,9 @@ def check(core, rom, save, folder, edition):
             start = 0x06010000 + 32 * matches[0]
             frame = bytes(core.read8(start + i) for i in range(256))
             signature = hashlib.sha256(frame).hexdigest()
-            print(edition, number, hex(start), signature, "cortado" if signature == BROKEN else "revisar")
+            if signature not in (BROKEN, PROFILE):
+                raise ValueError(f"Perfil inesperado em {edition}, ator {number}: {signature}")
+            print(edition, number, hex(start), signature, "cortado" if signature == BROKEN else "perfil inteiro")
             results.append(signature == BROKEN)
     finally:
         core.stop()

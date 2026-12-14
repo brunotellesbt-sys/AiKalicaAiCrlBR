@@ -37,7 +37,7 @@ A [tabela de mudanças](mudancas.tsv) é idêntica entre as edições. Mudaram 2
 
 A integração preservou os portos do #231 e as nove ilhas do #232. Em cada edição, comparei as diferenças entre os arquivos do #228 e do #232 com as diferenças entre a [primeira montagem com Wailmer](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/5a6604a9dccfdc7393f134c21f57553191ca95dd/roms) e a entrega acumulada. As 54 posições alteradas pela IA 4, com seus valores de entrada e saída, coincidiram exatamente. Os dois testes das curvas passaram com os novos arquivos.
 
-O [navegador local](../../../../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) verificou Jogar e Baixar. Os dois arquivos da pasta de publicação local coincidiram byte a byte com a raiz de `roms/`. Após o merge, a IA 1 ainda precisa comparar a publicação do Pages.
+O [navegador local](../../../../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) verificou Jogar e Baixar. Os dois arquivos da pasta de publicação local coincidiram byte a byte com a raiz de `roms/`. A [conferência do #230](../../../integracao-ia1-pos-228/README.md) passou. Para esta comparação histórica use em `base230` a [pasta dos GBAs do #230](../../../../mods/hoenn/gen1-4-npc-117/README.md).
 
 ## Como repetir
 
@@ -46,7 +46,7 @@ Na raiz do repositório, o primeiro comando de teste usa Python 3.11 ou posterio
 ```bash
 p=Aqui/ia5-camaras-e-treino/golpes/manuais
 python3 -S "$p/conferir_manuais.py"
-python3 -S "$p/conferir_manuais.py" --roms roms --base232 "$base232"
+python3 -S "$p/conferir_manuais.py" --roms "$base230" --base232 "$base232"
 python3 -m unittest discover -s tools/hoenn -p 'test_gen1_4_*moves.py' -v
 ```
 
@@ -65,7 +65,7 @@ do
         cmp <(gzip -dc "$p/$f") <(gzip -dc "$d/$f")
     done
 done
-python3 "$p/amizade.py" "$d/estado.so" roms "$d"
+python3 "$p/amizade.py" "$d/estado.so" "$base230" "$d"
 for ed in Normal Hard
 do
     cmp "$p/amizade-$ed.json" "$d/amizade-$ed.json"

@@ -79,7 +79,9 @@ def main():
                     capture(core).save(a.out / f"{i}-porta.png")
                 shot(r, room, x, y - 1).save(a.out / f"{i}-entrada.png")
                 lx, ly = plan(name)["leader"]
-                shot(r, room, lx, ly + 2).save(a.out / f"{i}-arena.png")
+                ay = ly + 2 if cart.walkable(cart.room(room), lx, ly + 2) else ly - 2
+                assert cart.walkable(cart.room(room), lx, ay)
+                shot(r, room, lx, ay).save(a.out / f"{i}-arena.png")
                 full(r, room, w, h).save(a.out / f"{i}-mapa.png")
                 print(a.ed, i, name, flush=True)
         finally:
