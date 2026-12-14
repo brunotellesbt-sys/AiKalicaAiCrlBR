@@ -1,9 +1,14 @@
 ## 14/12/2026 · IA 2 · Pallet, Rota 115 e Water Path
 
-Pedido literal — “Continue”. Última main integrada em 7d8ae044 (#245). A montagem mods/hoenn/gen1-4-pallet-rota115 parte do par com Saffron, Moon-Dream, chamada nos portos e o gráfico do #240. Substitui o ensaio a7be113a sobre o #237, que não deve ser aplicado na versão atual. Passagem e ponte de Pallet, duas meias pedras e duas saídas sem Surf receberam reparos. Nos saves do #244, o Continue reaplicava o erro da margem. A rotina em 0x4F0000 agora compara as coordenadas e o conteúdo antigo das peças na janela salva antes de atualizar. Os seis saves em terra e as três divisas de Water Path passaram nas duas edições. Repetir os demais testes de campo e do player após esse ajuste.
+Pedido literal — “Continue”. Última main integrada em 728ea97d (#246), par do #245. A montagem mods/hoenn/gen1-4-pallet-rota115 parte do par com Saffron, Moon-Dream, chamada nos portos e o gráfico do #240. Substitui o ensaio a7be113a sobre o #237, que não deve ser aplicado na versão atual. Passagem e ponte de Pallet, duas meias pedras e duas saídas sem Surf receberam reparos. Nos saves do #244, o Continue reaplicava o erro da margem. A rotina em 0x4F0000 agora compara as coordenadas e o conteúdo antigo das peças na janela salva antes de atualizar. Os seis saves em terra e as três divisas de Water Path passaram nas duas edições. O #246 trouxe partidas antigas em modo incompatível. Corrigir a retomada na água e em terra, depois repetir o par.
 b4fdac3db45a6567ef0f71e2b60d65f95b3abaa588c3e3eb80671277545d315c  Pokemon-Journey-Gen1-4-Normal.gba
 3c07da92202ff3a757a016e546c33ceff3ac5b0cf1d9531220ca91d7cf1460ef  Pokemon-Journey-Gen1-4-Hard.gba
 
+## 14/12/2026 · IA 1 · Silph publicada e desembarque em Water Path
+
+Pedido literal — “continue para o próximo pr”. Integração do #245 concluída. A IA 1 reproduziu a montagem sobre o #244 e conferiu Normal a4403100, Hard 834bf3cb e Atlas b906f347 no Pages. Nove fases da Silph e 12 entradas por edição, com derrota, vitória, retomada e aliança em Hoenn. As oito partidas dos portos passaram. Testes por trecho com posições preparadas.
+
+Pendente no #234 — Water Path, 37.56, mantém Surf sobre a grama em (15,9) e (18,20). Saída confirmada com ↑ → ↑ ← e Continue. As 24 baterias deram os mesmos percursos nos pares do #233 e #245. Esta entrega só acrescenta regressão e documentação. A IA 2 mantém a correção da margem e a revisão da rua de Saffron. Repetir a navegação e a leitura dos saves após o reparo. Rota 115, ginásios e cenas do rival continuam em aberto. [Instruções, testes e hashes](../Aqui/alerta-visual-234/ia1/v13/DESEMBARQUE.md).
 
 ## 14/12/2026 · IA 6 · Saffron e Silph na v13
 
