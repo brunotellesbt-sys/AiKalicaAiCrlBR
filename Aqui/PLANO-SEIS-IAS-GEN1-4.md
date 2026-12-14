@@ -17,12 +17,14 @@
 
 **Balanço de 5 de dezembro de 2026.** Dos 24 resultados definidos no quadro abaixo, 3 já tinham prova na abertura do projeto e 19 têm prova até o PR #162. O índice passou de **12,5% para 79,2%**, um avanço de **66,7 pontos percentuais**. A próxima rodada reserva **60 horas por IA**, com as seis começando em paralelo.
 
+**IA 5 · 14/12 · [Encontros do #234](ia5-camaras-e-treino/habitats-234/README.md).** Concluídas as 40 capturas de referência em 11 mapas do #230 e quatro na Rota 10 do #240. Depois de cada mudança de costa, conferir o acesso desde o mapa vizinho, a captura, o retorno após Continue e a indicação na Pokédex. A Rota 114 ainda precisa da ligação norte–sul. As quatro capturas do #233 ficam separadas até a integração.
+
 ## Qual versão usar
 
 | Referência | Estado conferido |
 | --- | --- |
 | IA 4 · Caso 11 após o #240 | [Normal `b9845bac` e Hard `9dd7f68a`](../roms/README.md). [Oito percursos, 32 treinadores por edição, SAVE e retomada de salas antigas](provas-gen1-4/ia4/plantas-235/README.md). A porta de Fallarbor foi testada nos dois sentidos. A IA 2 mantém a revisão exterior do caso 01. |
-| IA 1 · Caso 13 após o #239 | [Normal `30315563` e Hard `1e27b76e`](../mods/hoenn/gen1-4-npc-117/manifest.json). [17 NPCs em 12 mapas, 34 retomadas antigas e duas abordagens por edição](alerta-visual-234/ia1/README.md). Conferir os hashes no Pages antes do aceite. |
+| IA 1 · Caso 13 após o #239 | [Normal `30315563` e Hard `1e27b76e`](../mods/hoenn/gen1-4-npc-117/manifest.json). [17 NPCs em 12 mapas, 34 retomadas antigas e duas abordagens por edição](alerta-visual-234/ia1/README.md). [Publicação do #240 confirmada, comparação dos ginásios e controle de Saffron](alerta-visual-234/ia1/pos-240/README.md). |
 | IA 1 · Publicação do #230 | [Downloads e Atlas conferidos, 48 retomadas e equipes](integracao-ia1-pos-228/README.md). A campanha continua na v12. Na v13 privada, passaram GPS, 533 mapas, AREA e encontros. Falta a montagem definitiva da costa. |
 | IA 5 · Golpes após o #232 | [Normal `9b53fa78` e Hard `968917b6`](../mods/hoenn/gen1-4-golpes-manuais/manifest.json). [381 de 766 ocorrências corrigidas](ia5-camaras-e-treino/golpes/manuais/README.md) e Frustration medido por amizade. A IA 5 também conferiu o Wailmer de Lucas nos níveis 1 a 12. Restam 385 ocorrências em 73 registros. Jogar e Baixar conferidos localmente. |
 | IA 4 · Curvas das praias sobre o #228 | [Normal `fe1a2fa3` e Hard `0d06695c`](../mods/hoenn/gen1-4-curvas-praia/manifest.json). [Nove ilhas ajustadas, 18 praias verificadas](provas-gen1-4/ia4/curvas/README.md). Moon-Dream segue em 92.36. A transferência para Lavender continua em teste separado. |

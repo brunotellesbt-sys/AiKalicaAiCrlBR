@@ -10,11 +10,17 @@ Partir de e5ccb19, com o gráfico dos 17 NPCs. A montagem dos ginásios gera Nor
 
 Pedido literal — “continue seu trabalho e veja os avisos novos.” Releitura dos alertas #225 e #234 e das tarefas #235, #236 e #238. O #239 entrou em d89b871c sem alterar os GBAs do #230. A IA 1 corrigiu a ordem dos 40 blocos de 16 × 8 do gráfico 0x117, caso 13. A Normal 30315563 e a Hard 1e27b76e coincidem com Jogar e Baixar no player local. Nenhuma alteração de terreno, NPC, posição ou campanha além da folha gráfica.
 
-No mGBA, o controle da IA 2 rejeitou os quatro perfis antigos. Revistos 17 personagens em 12 mapas por edição, interações, SAVE, reinício, Continue, 34 baterias antigas e o início das batalhas 925 e 926. Cópias com posição, flags e Repel preparados para as câmeras. A primeira aproximação pelo oeste encontrou uma barreira em (10,71). Usado o corredor livre em (11,71). Conferir a publicação depois do merge. O #233 permanece fora do par e os outros 15 casos do #234 seguem abertos. [Relatório](../Aqui/alerta-visual-234/ia1/README.md)
+No mGBA, o controle da IA 2 rejeitou os quatro perfis antigos. Revistos 17 personagens em 12 mapas por edição, interações, SAVE, reinício, Continue, 34 baterias antigas e o início das batalhas 925 e 926. Cópias com posição, flags e Repel preparados para as câmeras. A primeira aproximação pelo oeste encontrou uma barreira em (10,71). Usado o corredor livre em (11,71). Publicação conferida no [#240, com provas dos oito ginásios, nove estados de Saffron e quatro portos](../Aqui/alerta-visual-234/ia1/pos-240/README.md). O #233 permanece fora do par e os outros 15 casos do #234 seguem abertos. [Relatório](../Aqui/alerta-visual-234/ia1/README.md)
 
 ## 14/12/2026 · IA 1 · Alertas após o #237
 
 Pedido literal — “continue seu trabalho e veja os avisos novos.” Conferidos #225, #234, #235, #236 e #238. As provas do #230 foram revalidadas sobre ae3288b4 e os dois hashes permanecem iguais. O teste npc_rota10.py --reproduzir detectou os quatro controles defeituosos do caso 13. A IA 1 deve conferir o gráfico compartilhado com a IA 2. A v13 do #233 ainda parte de uma base anterior ao #232. Manter o bloqueio de revisão de Lavender nos casos 07 a 09 e 16 e exigir os testes do #234 no par acumulado. As provas abaixo registram as publicações e o ensaio privado. Nenhuma pendência foi encerrada.
+
+## 14/12/2026 · IA 5 · Encontros e AREA após o #240
+
+Pedido literal — “Continue seu trabalho e veja os avisos novos.” Revistos #225, #234, #235, #236 e #238. [Relatório da IA 5](../Aqui/ia5-camaras-e-treino/habitats-234/README.md). No par do #230 preservado em d89b871c (Normal 9b53fa78, Hard 968917b6), 40 capturas em 11 mapas, SAVE, reinício, Continue e volta local. Em cada edição, 4.176 sorteios nativos e censo das 493 fichas. A posição inicial e a bola foram preparadas.
+
+Após o merge do #240 em e5ccb195 (Normal 30315563, Hard 1e27b76e), os 32 mapas comparados preservaram o terreno e as conexões. A repetição conferiu 92 quadros da Pokédex idênticos, 4.176 sorteios por edição e quatro capturas na Rota 10 com SAVE e volta após Continue. O #233 em 772b909b sobre o #228 forneceu outras quatro capturas em 96.6. Revalidar essa versão após integração. Acompanhar as mudanças de costa, em especial a ligação norte–sul da Rota 114 e o acesso à grama da Rota 12. A prova local não encerra os casos do alerta. Esta entrega mantém as ROMs, as somas e o mapa-múndi intactos.
 
 ## 14/12/2026 · IA 2 · Alerta permanente #234
 

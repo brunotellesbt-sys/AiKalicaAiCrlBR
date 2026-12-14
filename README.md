@@ -8,6 +8,8 @@
 
 **Gen 1–4 · Publicação do #230.** A [conferência dos arquivos do player e de 48 saves](Aqui/integracao-ia1-pos-228/README.md) confirmou a Normal `9b53fa78` e a Hard `968917b6`. Para atualizar, guarde uma cópia do save e escolha **Continue**.
 
+[Onde encontrar as espécies nas duas Gen 1–4](Aqui/ia5-camaras-e-treino/habitats-234/README.md) · [Provas de campo das rotas e dos portos](docs/design/habitats-234/README.md)
+
 Nas duas Gen 1–4, [os treinadores comuns esperam o nível de aprendizado](Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) para usar golpes que só aprenderiam mais tarde. Dianne e Owen receberam repertórios corrigidos. O Wailmer de Lucas conserva um ataque desde o nível 1.
 
 Nas duas edições Gen 1–4, [a espuma acompanha os cantos norte de nove praias](Aqui/provas-gen1-4/ia4/curvas/README.md). A Moon-Dream Cave continua em Five Island. O [Metapod já começa com Harden](mods/hoenn/gen1-4-golpes-iniciais/README.md). A correção preserva a [progressão de golpes dos rivais](mods/hoenn/gen1-4-rivais-golpes/README.md). A publicação do [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) exige que o par reconstruído coincida com a pasta [roms/](roms/). [Alerta para as seis IAs em cada PR](roms/README.md#entrega-de-cada-pr)

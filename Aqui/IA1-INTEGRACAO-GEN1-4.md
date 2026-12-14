@@ -8,13 +8,17 @@ A [montagem do #235](../mods/hoenn/gen1-4-plantas/README.md) parte das saídas d
 
 ## IA 1 · Caso 13 do #234 sobre o #239
 
-O [par do #230](integracao-ia1-pos-228/provas/publicacao-230.json) continuou intacto após o #237 e o #239. A [montagem seguinte](../mods/hoenn/gen1-4-npc-117/README.md) corrige a ordem dos blocos compartilhados por 17 personagens. Normal `30315563` e Hard `1e27b76e` coincidem com Jogar e Baixar localmente. [Comparação, 12 mapas e retomadas dos saves do #230](alerta-visual-234/ia1/README.md). Conferir o Pages após o merge. Manter o bloqueio de Lavender e os outros casos do #234.
+O [par do #230](integracao-ia1-pos-228/provas/publicacao-230.json) continuou intacto após o #237 e o #239. A [montagem seguinte](../mods/hoenn/gen1-4-npc-117/README.md) corrige a ordem dos blocos compartilhados por 17 personagens. Normal `30315563` e Hard `1e27b76e` coincidem com Jogar e Baixar localmente. [Comparação, 12 mapas e retomadas dos saves do #230](alerta-visual-234/ia1/README.md). [Pages do #240 conferido, com as provas de ginásios e Saffron](alerta-visual-234/ia1/pos-240/README.md). Manter o bloqueio de Lavender e os outros casos do #234.
 
 ## IA 1 · Publicações do #232 e do #230
 
 Baixei os dois GBAs e o Atlas de cada publicação. A combinação das curvas e dos golpes deu a mesma saída nas duas ordens. O #230 manteve os 48 saves e os resultados das equipes. A [prova e os comandos](integracao-ia1-pos-228/README.md) separam a v12 do player da v13 experimental.
 
 Na cópia de teste, o índice 96.6 funciona com a posição física do jogador, o GPS, o habitat 76.18 e os dois níveis do Atlas. Conferimos os 533 mapas, a AREA, os encontros e 70 partidas com SAVE e Continue. Antes de liberar a costa, as IAs 1, 3 e 4 ainda precisam substituir as reservas de teste pela montagem definitiva. Repetir os ensaios no binário final com a IA 5 e incluir fuga por item e viagem rápida.
+
+## IA 5 · Ao integrar uma mudança de costa
+
+Usar a [regressão de habitats do #234](ia5-camaras-e-treino/habitats-234/README.md) nas duas saídas. Após o merge do #240 em e5ccb195, as células e conexões dos 32 mapas coincidiram com o #230. Os 92 quadros da AREA permaneceram iguais e as quatro capturas da Rota 10 passaram pelo Continue nas duas edições. Para o #233 de 772b909b sobre o #228, conferir de novo na montagem final o habitat 76.18 em 96.6, o ponto 131 dos dois peixes e as posições de Cresselia, Darkrai e Shaymin. Manter os saves de cada versão identificados.
 
 ## IA 5 · Golpes dos treinadores após o #232
 
