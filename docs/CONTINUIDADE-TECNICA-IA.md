@@ -1,3 +1,9 @@
+## 14/12/2026 · IA 1 · Silph publicada e desembarque em Water Path
+
+Pedido literal — “continue para o próximo pr”. Integração do #245 concluída. A IA 1 reproduziu a montagem sobre o #244 e conferiu Normal a4403100, Hard 834bf3cb e Atlas b906f347 no Pages. Nove fases da Silph e 12 entradas por edição, com derrota, vitória, retomada e aliança em Hoenn. As oito partidas dos portos passaram. Testes por trecho com posições preparadas.
+
+Pendente no #234 — Water Path, 37.56, mantém Surf sobre a grama em (15,9) e (18,20). Saída confirmada com ↑ → ↑ ← e Continue. As 24 baterias deram os mesmos percursos nos pares do #233 e #245. Esta entrega só acrescenta regressão e documentação. A IA 2 mantém a correção da margem e a revisão da rua de Saffron. Repetir a navegação e a leitura dos saves após o reparo. Rota 115, ginásios e cenas do rival continuam em aberto. [Instruções, testes e hashes](../Aqui/alerta-visual-234/ia1/v13/DESEMBARQUE.md).
+
 ## 14/12/2026 · IA 3 · Water Path e os portos após a Silph
 
 Pedidos literais — “Continue seu trabalho e veja os avisos novos.” e “Continue”. Base 728ea97d (#246), Normal a4403100 e Hard 834bf3cb do #245. Sem alteração dos binários ou do Atlas. Os alertas #225 e #234 continuam ativos. A equipe da IA 2 mantém os exteriores.
@@ -6,13 +12,9 @@ Em Water Path (37.56), 18 trajetos geraram 36 saves pelo menu. Na reabertura, 6 
 
 O teste das baterias dos portos voltou a executar nas duas ROMs reconstruídas do #243. O leitor do Atlas fecha a imagem. O navegador local abriu as cinco edições. A montagem local do Pages preservou as duas Gen 1–4 e o Atlas b906f347. Na Gen 1–9, a montagem aplica camadas sobre as bases mantidas em roms/. Nenhuma publicação nesta rodada.
 
+Candidata #248 da IA 2 (f03b986e) · 36 de 36 retomadas e percursos com Surf passaram em Water Path. Em Pallet, personagem visível em (18,25) e ida, SAVE e volta em (13,27). Repetir no par integrado. [Provas independentes da IA 3](../Aqui/provas-gen1-4/ia3/candidata-248/README.md).
+
 [Saves e comandos de Water Path](../Aqui/provas-gen1-4/ia3/water-path/README.md) · [Portas e alturas](../Aqui/provas-gen1-4/ia3/portos-234/README.md)
-
-## 14/12/2026 · IA 1 · Silph publicada e desembarque em Water Path
-
-Pedido literal — “continue para o próximo pr”. Integração do #245 concluída. A IA 1 reproduziu a montagem sobre o #244 e conferiu Normal a4403100, Hard 834bf3cb e Atlas b906f347 no Pages. Nove fases da Silph e 12 entradas por edição, com derrota, vitória, retomada e aliança em Hoenn. As oito partidas dos portos passaram. Testes por trecho com posições preparadas.
-
-Pendente no #234 — Water Path, 37.56, mantém Surf sobre a grama em (15,9) e (18,20). Saída confirmada com ↑ → ↑ ← e Continue. As 24 baterias deram os mesmos percursos nos pares do #233 e #245. Esta entrega só acrescenta regressão e documentação. A IA 2 mantém a correção da margem e a revisão da rua de Saffron. Repetir a navegação e a leitura dos saves após o reparo. Rota 115, ginásios e cenas do rival continuam em aberto. [Instruções, testes e hashes](../Aqui/alerta-visual-234/ia1/v13/DESEMBARQUE.md).
 
 ## 14/12/2026 · IA 6 · Saffron e Silph na v13
 

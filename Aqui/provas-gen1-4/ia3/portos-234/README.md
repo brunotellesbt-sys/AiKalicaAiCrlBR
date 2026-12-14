@@ -1,5 +1,7 @@
 # Portos de Pallet, Cinnabar e Lavender · Alerta #234
 
+**[Comparação com a candidata #248 da IA 2](../candidata-248/README.md).** As 36 partidas de Water Path passaram, o personagem ficou visível em Surf na ponte de Pallet e o passo sul permitiu salvar e voltar. Os resultados abaixo descrevem o #245.
+
 **As portas funcionaram nas duas edições. As pendências visuais de Pallet e Cinnabar continuam abertas.** A mesma casa recebe o jogador a pé na altura 3 e em Surf na altura 1. Um reparo que escolha o modo apenas pelas coordenadas pode colocar o jogador no nível errado.
 
 | Local após SAVE, reinício e Continue | A pé | Em Surf |

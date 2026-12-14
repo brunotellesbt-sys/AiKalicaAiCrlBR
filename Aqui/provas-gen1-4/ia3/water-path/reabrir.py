@@ -26,15 +26,15 @@ def observe(game, folder, name):
                 frame=digest(frame.read_bytes()))
 
 
-def validate(state, xy):
+def validate(state, xy, tiles):
     expected = 8 if xy in WATER else 1
     assert state['map'] == [37, 56] and state['xy'] == list(xy), 'posição'
     assert state['unlocked'], 'controle'
-    assert state['word'] == TILES[xy] and state['height'] == TILES[xy] >> 12, 'piso'
+    assert state['word'] == tiles[xy] and state['height'] == tiles[xy] >> 12, 'piso'
     assert state['mode'] == expected, 'a pé no mar' if expected == 8 else 'Surf em terra'
 
 
-def replay(core, rom, data, xy, dest):
+def replay(core, rom, data, xy, dest, tiles):
     dest.mkdir(parents=True)
     result = dict(source=digest(data), expected_xy=xy, expected_mode=8 if xy in WATER else 1)
     with TemporaryDirectory() as tmp:
@@ -44,11 +44,11 @@ def replay(core, rom, data, xy, dest):
         try:
             game = Run(core, rom, seed, seed.parent, FIELD)
             first = result['first'] = observe(game, dest, 'primeiro')
-            validate(first, xy)
+            validate(first, xy, tiles)
             saved = dest / 'novo.sav'
             result['save'] = game.save_continue(saved)
             after = result['after'] = observe(game, dest, 'segundo')
-            validate(after, xy)
+            validate(after, xy, tiles)
             assert first['geometry'] == after['geometry'], 'versão de geometria instável'
             backup, current = slots(saved.read_bytes())
             assert prior == backup, 'perda da cópia anterior'
@@ -67,12 +67,20 @@ def main():
     parser.add_argument('library', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--roms', type=Path, default=ROOT/'roms')
+    parser.add_argument('--margem-248', action='store_true',
+                        help='Exige o corredor seco de altura 3 nas duas casas inferiores.')
     args = parser.parse_args()
+    tiles = TILES.copy()
+    if args.margem_248:
+        # The height transition now sits one column inland, not on the shore.
+        tiles.update({(15, 9): 0x3011, (18, 20): 0x3011})
     core = bridge(args.library)
     core.read32.restype = ctypes.c_uint32
     assert digest(PROOFS.read_bytes()) == ARCHIVE_HASH
     report = dict(archive=ARCHIVE_HASH, editions={})
     args.output.mkdir(parents=True)
+    if args.margem_248:
+        report['shore'] = 248
     failures = 0
     with ZipFile(PROOFS) as z:
         for edition in EDITIONS:
@@ -84,7 +92,7 @@ def main():
                 for label, xy in (('continue', point), ('retorno', origin)):
                     key = f'{name}/{label}'
                     raw = z.read(f'{edition}/{key}.sav')
-                    row = replay(core, rom, raw, xy, args.output/edition/key)
+                    row = replay(core, rom, raw, xy, args.output/edition/key, tiles)
                     rows[key] = row
                     failures += int('failure' in row)
                     print(edition, key, row.get('failure', 'OK'), flush=True)

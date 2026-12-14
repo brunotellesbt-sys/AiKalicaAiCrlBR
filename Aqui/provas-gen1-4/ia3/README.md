@@ -1,8 +1,10 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
+**[Comparação com a candidata #248 da IA 2](candidata-248/README.md).** As 36 partidas de Water Path passaram, o personagem ficou visível em Surf na ponte de Pallet e o passo sul permitiu salvar e voltar. Os resultados abaixo descrevem o #245.
+
 **14/12/2026 · Após a Silph, #245.** [Water Path](water-path/README.md) reproduziu o problema nos dois sentidos e guardou 36 partidas de teste. [Pallet, Cinnabar e Lavender](portos-234/README.md) ganharam 36 novas gravações a partir de seis antigas. As portas e as rampas testadas permitem a volta. Os casos 05, 06 e 12 seguem abertos. A rodada mantém os 944 registros originais e não acrescenta mapas ao total de aprovados.
 
-**Verificação local em 14/12.** Passaram 1.311 testes de Hoenn sem pulos, 12 de rotas marítimas, 6 de CI, 6 de ROM hacks, 11 de Journey, 10 de regiões, 7 de Unova e 8 da triagem v13. O mGBA confirmou 21 travessias da suíte marítima. O Chromium abriu as cinco edições. Os downloads das duas Gen 1–4 corresponderam à montagem local do Pages. O teste separado de recuperação de Water Path reprovou 14 de 36 retomadas. A IA 3 não publicou ROMs nesta rodada.
+**Verificação local em 14/12.** Passaram 1.314 testes de Hoenn sem pulos, incluindo três sobre os registros do #248, 12 de rotas marítimas, 6 de CI, 6 de ROM hacks, 11 de Journey, 10 de regiões, 7 de Unova e 8 da triagem v13. O mGBA confirmou 21 travessias da suíte marítima. O Chromium abriu as cinco edições. Os downloads das duas Gen 1–4 corresponderam à montagem local do Pages. O teste separado de recuperação de Water Path reprovou 14 de 36 retomadas. A IA 3 não publicou ROMs nesta rodada.
 
 **Urgente · [#234, casos 03–10 e 12](../../alerta-visual-234/README.md).** Coordenar com a IA 2 as divisas marítimas e a água abaixo da cachoeira da Rota 114, agora ligada por requisito a Cinnabar ao norte e à rota de Meteor Falls ao sul. Rever barcos, rampas, portas e retorno em Pallet, Cinnabar e Lavender, incluindo migração e Continue nos dois lados. A IA 2 edita o exterior da Rota 12. Compatibilizar com o #233. Em 16, verificar a presença única do rival no estaleiro de Lavender com a IA 6 (#238).
 

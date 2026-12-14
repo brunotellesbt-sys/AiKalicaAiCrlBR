@@ -1,5 +1,7 @@
 # Water Path · Como recuperar a caminhada após Continue
 
+**[Comparação com a candidata #248 da IA 2](../candidata-248/README.md).** As 36 partidas de Water Path passaram, o personagem ficou visível em Surf na ponte de Pallet e o passo sul permitiu salvar e voltar. Os resultados abaixo descrevem o #245.
+
 **Em Six Island, confira onde o personagem está antes de salvar de novo.** Na Normal e na Hard do #245, ele pode ficar a pé no mar ou com a montaria na grama. Cada seta abaixo representa um passo. Se o primeiro toque só mudar a direção, toque outra vez.
 
 | Onde está o jogador no mapa 37.56 | Passos testados | Chegada a pé |

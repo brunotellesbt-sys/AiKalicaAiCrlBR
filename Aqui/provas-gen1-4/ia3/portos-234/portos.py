@@ -22,7 +22,7 @@ PORTS = {
 }
 
 
-def transit(rom, core, name, data, out):
+def transit(rom, core, name, data, out, pallet_248):
     lodge, start, coast, outside, terminal = PORTS[name]
     states, buttons, saves = [], [], {}
     out.mkdir(parents=True)
@@ -118,9 +118,15 @@ def transit(rom, core, name, data, out):
                 travel('desembarque', 'LURD', '8111')
                 cold('pe-tabua', coast, (18, 25))
                 travel('arvores', 'DLLLLL', '111111')
-                blocked('bloqueio')
-                cold('arvore', coast, (13, 26))
-                blocked('bloqueio-retorno')
+                if pallet_248:
+                    travel('passagem', 'D', '1')
+                    assert game.position() == (13, 27) and states[-1]['word'] == 0x3001
+                    cold('grama', coast, (13, 27))
+                    travel('retorno', 'U', '1')
+                else:
+                    blocked('bloqueio')
+                    cold('arvore', coast, (13, 26))
+                    blocked('bloqueio-retorno')
                 travel('regresso', 'RRRRRUU', '1111111')
             elif terminal == 47:
                 embark()
@@ -134,6 +140,12 @@ def transit(rom, core, name, data, out):
                 embark()
                 cold('surf', coast, (11, 46), 8)
                 travel('regresso', 'UUUUU', '11111')
+            if terminal in (41, 47):
+                tile = 'tabua' if terminal == 41 else 'apoio'
+                points = {s['label']: s for s in states}
+                wet, dry = (points[prefix+tile] for prefix in ('surf-', 'pe-'))
+                assert wet['xy'] == dry['xy'] and wet['word'] == dry['word']
+                assert (wet['elevation'], dry['elevation']) == (1, 3)
             assert game.position() == outside
             cold('fim', coast, outside)
         finally:
@@ -146,6 +158,8 @@ def main():
     parser.add_argument('library', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--roms', type=Path, default=ROOT/'roms')
+    parser.add_argument('--pallet-248', action='store_true',
+                        help='Testa em Pallet o novo passo sul, SAVE na grama e retorno.')
     args = parser.parse_args()
     core = bridge(args.library)
     core.read32.restype = ctypes.c_uint32
@@ -157,10 +171,12 @@ def main():
             rom = (args.roms/f'Pokemon-Journey-Gen1-4-{ed}.gba').resolve()
             rows = {}
             report = dict(rom=digest(rom.read_bytes()), edition=ed, ports=rows)
+            if args.pallet_248:
+                report['pallet'] = 248
             for name in PORTS:
                 data = z.read(f'{ed}/{name}.sav')
                 assert digest(data) == old['cases'][name]['save_sha256']
-                rows[name] = transit(rom, core, name, data, args.output/ed/name)
+                rows[name] = transit(rom, core, name, data, args.output/ed/name, args.pallet_248)
             assert report['rom'] == digest(rom.read_bytes())
             (args.output/ed/'registro.json').write_text(json.dumps(report, indent=2)+'\n')
 
