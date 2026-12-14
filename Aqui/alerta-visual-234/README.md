@@ -61,7 +61,26 @@ Refazer curvas, distribuição de espaços, decisões de caminho e aproximação
 
 Em Pallet, a peça `0x340F` em (13,27) tem colisão e faz parte do topo da árvore. Ajustar o desenho da fileira e a passagem para o corpo do jogador ficar visível. Testar uma casa para baixo, outra para cima, caminhada lateral e aproximação ao píer. Reprovar passagem através do tronco, novas metades ou recortes na cerca e nos demais mapas com a mesma montagem.
 
-Na Rota 10, o objeto 5 está em solo `0x30D9`, altura 3, logo abaixo da rocha. A causa da ocultação parcial ainda precisa ser isolada. Conferir quadro de animação, prioridade do sprite, efeito de campo, elevação e sobreposição da borda com a câmera parada e em movimento. Comparar com o objeto 3 do mesmo gráfico. Não apagar o NPC para esconder a falha. Validar a interação e a batalha quando aplicável.
+**O NPC da Rota 10 parece enterrado porque o próprio quadro gráfico já chega cortado à memória de vídeo.** No mGBA, os atores 5 em (13,44) e 3 perto de (15,70) têm o mesmo defeito em pisos diferentes nas duas ROMs. A primeira posição usa solo `0x30D9`, altura 3. O ator continua interativo. Deslocar o NPC ou trocar o piso deixa os pixels ausentes.
+
+No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pixels apenas nas linhas 19–23 e 27–31, contando de zero. Os 256 bytes lidos na memória de vídeo (`0x06010280` nas amostras) coincidem com o quadro da ROM no offset `0x632554`. O [controle no mGBA](npc_rota10.py) localiza o objeto pela câmera e testa a assinatura do quadro exibido. Investigar o recorte e a ordem dos tiles na preparação do gráfico. Corrigir a origem compartilhada uma vez e testar todas as poses, a abordagem e a interação com as IAs responsáveis pelos mapas.
+
+**17 referências em 12 mapas por edição.** Os dois NPCs da Rota 10 foram observados em jogo. Os demais são consumidores identificados nas tabelas de objetos, com revisão visual pendente.
+
+| Grupo.mapa | Local | ID local e posição inicial |
+| --- | --- | --- |
+| 37.28 | Rota 10 | 5 (13,44) e 3 (15,70) |
+| 37.13 | Two Island | 5 (27,6) |
+| 37.57 | Six Island, Ruin Valley | 6 (21,29) |
+| 35.40 | Victory Road de Kanto, 2F | 1 (7,4) |
+| 35.60 | Pokémon Mansion, 2F | 1 (5,23) |
+| 35.61 | Pokémon Mansion, 3F | 1 (7,13) |
+| 35.62 | Pokémon Mansion, B1F | 2 (20,25) |
+| 35.81 | Rock Tunnel, 1F | 7 (27,10) |
+| 35.82 | Rock Tunnel, B1F | 1 (2,6), 6 (23,23) e 8 (29,35) |
+| 44.9 | Celadon, condomínios, 3F | 3 (4,10) |
+| 46.0 | Ginásio de Cinnabar | 1 (25,11), 4 (16,11) e 6 (4,19) |
+| 46.3 | Laboratório de Cinnabar, sala de pesquisa | 1 (5,4) |
 
 ### 14 · Ledges que tornam o mapa de mão única
 
@@ -117,3 +136,12 @@ python3 Aqui/alerta-visual-234/capturar.py /tmp/campo234.so roms /tmp/revisao234
 ```
 
 O script espera os bloqueios históricos em 10 e 12 e o convite repetido em 16. Para validar uma correção, usar um novo teste com o destino e a volta esperados, mantendo os registros anteriores.
+
+### Controle negativo do caso 13
+
+Usar a ponte acima. A primeira chamada exige reproduzir a falha nas duas edições antigas. A segunda **deve reprovar** essa mesma base e deve ser repetida nas ROMs corrigidas. Uma assinatura diferente ainda exige inspeção visual de todas as poses. Este controle é local e não cobre os demais casos.
+
+```sh
+python3 Aqui/alerta-visual-234/npc_rota10.py /tmp/campo234.so roms --reproduzir
+python3 Aqui/alerta-visual-234/npc_rota10.py /tmp/campo234.so roms
+```
