@@ -1,7 +1,7 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
 > [!CAUTION]
-> **Registro permanente dos 16 casos.** O [caso 13](ia1/README.md) passou nos testes locais das duas ROMs. Conferir a publicação antes de encerrar. Os demais seguem abertos. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
+> **Registro permanente dos 16 casos.** A IA 1 conferiu a [publicação do caso 13 no #240](ia1/pos-240/README.md) nas duas ROMs. Os outros 15 casos seguem abertos. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
@@ -53,7 +53,7 @@ O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fec
 
 ### 11 · Ginásios extras
 
-O autor relata os mesmos formatos e curvas internas sob decorações diferentes. A captura confirma a falha visual de Bugsy. A comparação de percursos ainda precisa ser feita. A IA 4 deve apresentar lado a lado as oito plantas sem decoração, com paredes, espaço transitável, caminho da porta ao líder e abordagens dos quatro treinadores marcados. Cobrir Lavender, Lilycove, Ever Grande, Fallarbor, Slateport, Six Island, Three Island e o subsolo de Oak.
+O autor relata os mesmos formatos e curvas internas sob decorações diferentes. A captura confirma a falha visual de Bugsy. A [comparação inicial da IA 1](ia1/pos-240/README.md) confirmou trechos repetidos. Repetir após o redesenho. A IA 4 deve apresentar lado a lado as oito plantas sem decoração, com paredes, espaço transitável, caminho da porta ao líder e abordagens dos quatro treinadores marcados. Cobrir Lavender, Lilycove, Ever Grande, Fallarbor, Slateport, Six Island, Three Island e o subsolo de Oak.
 
 Refazer curvas, distribuição de espaços, decisões de caminho e aproximação ao líder onde se repetirem. Reprovar cópia espelhada ou simples troca de tema. Verificar leitura do tipo, bases compatíveis com o piso, objetos completos, alcance dos treinadores sem atravessar decoração, batalha, insígnia, saída e retomada. Ver o [roteiro de execução](../ESBOCO-CAPTURAS-GEN1-4.md#ia-4--ginásios-extras-e-detecção-dos-treinadores).
 
@@ -91,6 +91,8 @@ No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pi
 3. Substituir o mínimo necessário por terreno contínuo com altura, colisão e bordas corretas. Registrar mapa, coordenadas, sentidos antes/depois e um atalho preservado. Provar ambos os percursos pelos controles nas duas edições. A lista dos mapas efetivamente afetados ainda está em aberto.
 
 ### 15 · Janela de Saffron e Silph
+
+O [controle da IA 1](ia1/pos-240/saffron.py) recusou seis das nove situações em cada edição do #240. [Resultados e repetição](ia1/pos-240/README.md).
 
 A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslocou os guardas 3 e 6 sem alterar a visibilidade. Os oito Rockets da rua usam `0x181B`, que permanece desligada no início e registra a vitória sobre Giovanni. A [condição de confronto](../../tools/hoenn/team_story_gates.c.inc) já exige seis insígnias de Kanto, Celadon e missões regionais. Falta aplicar a janela de ocupação aos atores.
 
