@@ -10,10 +10,12 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `661b62ff` | Oito percursos novos e árvores completas. Mantém a Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `fcd3dd70` | Mesmas plantas e retomada de saves na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `1ee277ca` | Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `68ce77be` | Mesmas correções de campo na dificuldade Hard. |
 
-**Water Path em Six Island.** Nas duas Gen 1–4 acima, ainda é possível salvar com Surf na grama ou a pé sobre a água. O [guia de recuperação](../Aqui/provas-gen1-4/ia3/water-path/README.md) mostra a saída por posição. A rodada da IA 3 acrescentou testes e provas dos [três portos](../Aqui/provas-gen1-4/ia3/portos-234/README.md). Os dois GBAs e as somas continuam os do #245.
+**[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
+
+**Versões anteriores.** O [guia de recuperação de Water Path](../Aqui/provas-gen1-4/ia3/water-path/README.md) descreve a saída por posição no #245. O teste dos [três portos](../Aqui/provas-gen1-4/ia3/portos-234/README.md) verifica os dois níveis da ponte.
 
 **Saffron.** Use o Continue de uma cópia da bateria. Antes da missão, saves nos andares superiores mostram um aviso e voltam ao saguão. Com seis insígnias de Kanto, Celadon e as demais missões cumpridas, os Rockets permanecem até Giovanni perder. [BPS sobre o #233](../mods/hoenn/gen1-4-ocupacao-silph/README.md) · [Provas e compatibilidade](../Aqui/ia6-kanto/ocupacao-silph/README.md).
 

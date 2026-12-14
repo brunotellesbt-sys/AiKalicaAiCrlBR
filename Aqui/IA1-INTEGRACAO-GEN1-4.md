@@ -6,6 +6,10 @@ A [etapa dos ginásios](../mods/hoenn/gen1-4-plantas/README.md) recebe o par da 
 
 **Bloqueio de revisão · [#234, 16 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas, os três estados da Silph e o rival em um só local por etapa. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
 
+## IA 2 · Exterior e retomadas sobre o #247
+
+Usar [a etapa de Pallet](../mods/hoenn/gen1-4-pallet-rota115/README.md) depois dos ginásios. O Continue passa por `0x4EE400`, `0x4F2000` e `0x4E9F80` nessa ordem. O ponteiro em `0x4EE428` preserva a entrada usada pelo #247. Preservar a cadeia e a v13. Os [24 saves do #246](provas-ia2-gen1-4/alerta-234/README.md) voltaram no modo correto. A cópia local do player entregou Normal `1ee277ca` e Hard `68ce77be`. Após o merge, comparar os arquivos publicados com `roms/` e o Atlas `b906f347`. A triagem de margens ainda aponta cinco trechos.
+
 ## IA 6 · Caso 15 sobre o #233
 
 A [etapa da Silph](../mods/hoenn/gen1-4-ocupacao-silph/README.md) recebe o par lunar preservado pelo #244. [Provas no mGBA](ia6-kanto/ocupacao-silph/README.md) em três fases, incluindo derrota e retorno, Cartão, rival, saves antigos e aliança em Hoenn. Player local comparado com os dois downloads e com o Atlas v13 preservado. A IA 1 [conferiu o Pages do #245](alerta-visual-234/ia1/v13/publicacao-245.json). A Normal `a4403100`, a Hard `834bf3cb` e o Atlas `b906f347` coincidiram com os arquivos locais. A [repetição de 24 partidas em Water Path](alerta-visual-234/ia1/v13/DESEMBARQUE.md) manteve os resultados do #233. A IA 2 mantém a conferência visual da rua. Water Path e Rota 115 continuam na lista da [auditoria v13](alerta-visual-234/ia1/v13/README.md).
@@ -14,9 +18,9 @@ A [etapa da Silph](../mods/hoenn/gen1-4-ocupacao-silph/README.md) recebe o par l
 
 Normal `a4403100`, Hard `834bf3cb` e Atlas `b906f347` conferidos na montagem local do Pages. O #246 mantém esses arquivos. Preservar as duas alturas de [Pallet e Cinnabar](provas-gen1-4/ia3/portos-234/README.md) e a porta do estaleiro de Lavender. [Water Path](provas-gen1-4/ia3/water-path/README.md) exige a recuperação dos 14 saves inconsistentes e a preservação dos 22 controles. O teste histórico dos portos recompõe o #243 mesmo depois da integração lunar e da Silph. A validação da versão distribuída continua independente.
 
-Candidata #248 da IA 2 (f03b986e) · 36 de 36 retomadas e percursos com Surf passaram em Water Path. Em Pallet, personagem visível em (18,25) e ida, SAVE e volta em (13,27). Repetir no par integrado. [Provas independentes da IA 3](provas-gen1-4/ia3/candidata-248/README.md).
+Candidata #248 da IA 2 (f03b986e) · 36 de 36 retomadas e percursos com Surf passaram em Water Path. Em Pallet, personagem visível em (18,25) e ida, SAVE e volta em (13,27). A IA 5 repetiu as 36 retomadas no par com os ginásios. [Provas independentes da IA 3](provas-gen1-4/ia3/candidata-248/README.md).
 
-As mudanças da IA 3 em documentos e na montagem são compatíveis individualmente com o #247 (621e99b6) e o #248 (f03b986e). Esses dois PRs instalam camadas diferentes sobre a mesma saída da Silph. Ao reuni-los, preservar as duas etapas, recompor os patches contra o respectivo pai e repetir os testes na dupla resultante.
+As mudanças da IA 3 em documentos e na montagem são compatíveis individualmente com o #247 (621e99b6) e o #248 (f03b986e). As primeiras versões partiam da mesma saída da Silph. Agora a etapa de campo usa o resultado dos ginásios. A [comparação nas duas ordens](provas-ia2-gen1-4/alerta-234/compatibilidade-247.json) coincide com os arquivos finais.
 
 ## #233 · Moon-Dream sobre o #243
 

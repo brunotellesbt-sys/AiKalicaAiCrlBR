@@ -1,9 +1,9 @@
-"""Verify the independent replay of PR #248 without changing the released ROM pair."""
+"""Check the original #248 replay and the same routes after integrating #247."""
 import json
 import unittest
 from zipfile import ZipFile
 
-from water_path_saves import (ARCHIVE_HASH, CASES, FLAGS, PAYLOAD, PROOFS, WATER,
+from water_path_saves import (ARCHIVE_HASH, CASES, FLAGS, PAYLOAD, PROOFS, ROOT, WATER,
                               check_avatar, digest, slots)
 
 PAIR = {
@@ -14,18 +14,21 @@ EVIDENCE = PROOFS.parent.parent / 'candidata-248/provas.zip'
 
 
 class Candidate248(unittest.TestCase):
+    pair = PAIR
+    evidence = EVIDENCE
+    evidence_sha = 'beb4549e816af469ca3ba45da155512026e29680dfcd31a6af4b8bc211002158'
+
     @classmethod
     def setUpClass(cls):
-        cls.z = ZipFile(EVIDENCE)
+        cls.z = ZipFile(cls.evidence)
         cls.addClassCleanup(cls.z.close)
 
     def test_all_old_batteries_restore_the_right_mode_and_resave(self):
-        self.assertEqual(digest(EVIDENCE.read_bytes()),
-                         'beb4549e816af469ca3ba45da155512026e29680dfcd31a6af4b8bc211002158')
+        self.assertEqual(digest(self.evidence.read_bytes()), self.evidence_sha)
         report = json.loads(self.z.read('retomadas/resumo.json'))
         self.assertEqual((report['archive'], report['shore'], report['failures']), (ARCHIVE_HASH, 248, 0))
         with ZipFile(PROOFS) as old:
-            for ed, rom in PAIR.items():
+            for ed, rom in self.pair.items():
                 edition = report['editions'][ed]
                 self.assertEqual(edition['rom'], rom)
                 self.assertEqual(len(edition['cases']), 18)
@@ -54,7 +57,7 @@ class Candidate248(unittest.TestCase):
                         check_avatar(current[1][PAYLOAD:], xy, mode, word >> 12)
 
     def test_independent_walk_block_prompt_and_return(self):
-        for ed, rom in PAIR.items():
+        for ed, rom in self.pair.items():
             replay = json.loads(self.z.read(f'travessias/{ed}/registro.json'))
             self.assertEqual(replay['rom'], rom)
             for name, (start, point, _) in CASES.items():
@@ -82,7 +85,7 @@ class Candidate248(unittest.TestCase):
                                      (water, 8, 0x112a))
 
     def test_pallet_step_after_continue_and_three_port_returns(self):
-        for ed, rom in PAIR.items():
+        for ed, rom in self.pair.items():
             report = json.loads(self.z.read(f'portos/{ed}/registro.json'))
             self.assertEqual((report['rom'], report['pallet']), (rom, 248))
             for name, quay, xy in (('JourneyPalletTownPortLodge', [37, 0], [18, 24]),
@@ -105,3 +108,10 @@ class Candidate248(unittest.TestCase):
                     self.assertEqual(states['passagem-0']['xy'], [13, 27])
                     self.assertEqual((states['grama']['xy'], states['grama']['word']), ([13, 27], 0x3001))
                     self.assertEqual(states['retorno-0']['xy'], [13, 26])
+
+
+class Integrated248(Candidate248):
+    evidence = ROOT / 'Aqui/provas-ia2-gen1-4/alerta-234/retomadas-249.zip'
+    evidence_sha = '2238243768c2d79c2e1494e8632157d1bf459a6fa669077278ac0c6989ee0876'
+    manifest = ROOT / 'mods/hoenn/gen1-4-pallet-rota115/manifest.json'
+    pair = {ed: row['rom_sha256'] for ed, row in json.loads(manifest.read_bytes()).items()}
