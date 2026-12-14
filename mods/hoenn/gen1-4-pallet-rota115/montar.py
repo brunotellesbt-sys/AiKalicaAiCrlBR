@@ -4,6 +4,8 @@ import argparse
 import json
 from pathlib import Path
 import struct
+import subprocess
+from tempfile import TemporaryDirectory
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -55,7 +57,41 @@ def deck_attribute(rom):
     return attributes + (0x305 - 640) * 4
 
 
-def transform(source):
+HOOK, PREVIOUS, START = 0x151292, 0x4EE400, 0x4F0000
+SIZE = 80
+CODE_SHA = "7ecb98fbb2ba7f7f17844c46d784ee239fdab5b38c74ccc599c7c4b2ce50bbea"
+
+
+def compile_code():
+    with TemporaryDirectory() as tmp:
+        obj = Path(tmp) / "resume.o"
+        out = obj.with_suffix(".bin")
+        subprocess.run(["arm-none-eabi-as", "-o", obj, HERE / "continue.s"], check=True)
+        subprocess.run(
+            ["arm-none-eabi-objcopy", "-O", "binary", "-j", ".text", obj, out],
+            check=True,
+        )
+        return out.read_bytes()
+
+
+def call(at):
+    delta = at - HOOK - 4
+    if delta % 2 or not 0 < delta < 0x400000:
+        raise ValueError("Destino inválido para Continue")
+    return struct.pack("<HH", 0xF000 | (delta >> 12), 0xF800 | ((delta >> 1) & 2047))
+
+
+def cache_table():
+    records = []
+    for (group, number), x, y, old, new in edits():
+        records.append((group, number, x + 7, y + 7, old, new))
+        # O cache da Rota 21 Norte também pode conter as árvores de Pallet.
+        if (group, number) == (37, 0) and x < 24:
+            records.append((37, 39, x + 7, y - 30 + 7, old, new))
+    return b"".join(struct.pack("<4BHH", *row) for row in records) + bytes(2)
+
+
+def transform(source, code):
     buf = bytearray(source)
     for room, x, y, old, new in edits():
         width, height, start = terrain(source, *room)
@@ -70,6 +106,17 @@ def transform(source):
     if struct.unpack_from("<I", source, attribute)[0] != 0x71:
         raise ValueError("Ponte sul de Pallet inesperada")
     struct.pack_into("<I", buf, attribute, 0x20000071)
+    if (
+        len(code) != SIZE
+        or sha(code) != CODE_SHA
+        or source[HOOK : HOOK + 4] != call(PREVIOUS)
+    ):
+        raise ValueError("Continue incompatível")
+    payload = code + cache_table()
+    if len(payload) > 0x400 or any(source[START : START + len(payload)]):
+        raise ValueError("Espaço ocupado")
+    buf[HOOK : HOOK + 4] = call(START)
+    buf[START : START + len(payload)] = payload
     return bytes(buf)
 
 
@@ -79,7 +126,10 @@ def install(source, ed):
     if sha(source) != row["parent_sha256"] or sha(patch) != row["bps_sha256"]:
         raise ValueError(f"Base ou BPS incorreto em {ed}")
     target = apply(patch, source)
-    if sha(target) != row["rom_sha256"] or transform(source) != target:
+    if (
+        sha(target) != row["rom_sha256"]
+        or transform(source, target[START : START + SIZE]) != target
+    ):
         raise ValueError(f"Montagem divergente em {ed}")
     return target
 
@@ -90,12 +140,13 @@ def build(folder, out):
         raise ValueError("Escolha uma pasta de saída vazia")
     ref = json.loads((PARENT / "manifest.json").read_bytes())
     result = {}
+    code = compile_code()
     for ed in ("Normal", "Hard"):
         name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
         source = (folder / name).read_bytes()
         if sha(source) != ref[ed]["rom_sha256"]:
             raise ValueError(f"Use o arquivo de {ed} do #245")
-        target = transform(source)
+        target = transform(source, code)
         patch = bps(source, target)
         if apply(patch, source) != target:
             raise ValueError(f"BPS divergente em {ed}")

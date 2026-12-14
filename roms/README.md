@@ -6,8 +6,8 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `aca6b1bc` | Pallet, Rota 115 e Water Path. Mantém a missão da Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `c9d010aa` | Mesmas correções de campo na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `b4fdac3d` | Pallet, Rota 115 e Water Path. Mantém a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `3c07da92` | Mesmas correções de campo na dificuldade Hard. |
 
 **Saffron.** Use o Continue de uma cópia da bateria. Antes da missão, saves nos andares superiores mostram um aviso e voltam ao saguão. Com seis insígnias de Kanto, Celadon e as demais missões cumpridas, os Rockets permanecem até Giovanni perder. [BPS sobre o #233](../mods/hoenn/gen1-4-ocupacao-silph/README.md) · [Provas e compatibilidade](../Aqui/ia6-kanto/ocupacao-silph/README.md).
 
