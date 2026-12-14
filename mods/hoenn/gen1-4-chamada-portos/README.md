@@ -1,5 +1,7 @@
 # Gen 1–4 · Chamada do rival nos portos
 
+Os hashes abaixo são do #243. A campanha recebe em seguida a [praia de Moon-Dream](../gen1-4-lavender-lunar/README.md) e o [controle da Silph](../gen1-4-ocupacao-silph/README.md).
+
 [Normal e Hard prontas](../../../roms/README.md) · [Provas de jogo](../../../Aqui/ia6-kanto/chamada-portos/README.md) · [Manifesto](manifest.json)
 
 Aplique [Normal.bps](Normal.bps) ou [Hard.bps](Hard.bps) sobre a edição correspondente do [#240](../gen1-4-npc-117/manifest.json). O player monta essa etapa com `install` e compara os bytes com os arquivos de `roms/`. Guarde uma cópia do save e use Continue fora de batalha.

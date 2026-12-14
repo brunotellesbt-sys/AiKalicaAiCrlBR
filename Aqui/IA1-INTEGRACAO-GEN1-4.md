@@ -1,6 +1,11 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
 **Bloqueio de revisão · [#234, 16 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas, os três estados da Silph e o rival em um só local por etapa. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
+
+## IA 6 · Caso 15 sobre o #233
+
+A [etapa da Silph](../mods/hoenn/gen1-4-ocupacao-silph/README.md) recebe o par lunar preservado pelo #244. [Provas no mGBA](ia6-kanto/ocupacao-silph/README.md) em três fases, incluindo derrota e retorno, Cartão, rival, saves antigos e aliança em Hoenn. Player local comparado com os dois downloads e com o Atlas v13 preservado. Após o merge, comparar os arquivos do Pages com Normal `a4403100` e Hard `834bf3cb`. A IA 2 mantém a conferência visual da rua. Water Path e Rota 115 continuam na lista da [auditoria v13](alerta-visual-234/ia1/v13/README.md).
+
 ## #233 · Moon-Dream sobre o #243
 
 A [montagem da IA 3](../mods/hoenn/gen1-4-lavender-lunar/README.md) recebe o par com a chamada por balsa e incorpora a ligação entre Lavender, 90.0 e a praia 96.6, com entrada para 83.5. O acesso de 92.36 leva a 98.44. A [prova no mGBA](provas-gen1-4/ia3/campanha-lunar/README.md) inclui o retorno ao porto, a migração v12–v13, as portas e a AREA. O ensaio de integração da IA 1 continua usando o registro nativo da água no piloto. A campanha usa a geometria definitiva da IA 3.

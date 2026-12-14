@@ -43,6 +43,8 @@ A IA 1 integrou o [#233](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pu
 
 ## Comandos
 
+Para repetir a auditoria original, use a [revisão do #244](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/765604572fd8a7bf7ddda0ead4de49df75f917fc), que contém o par do #233. Os testes com `--v13` conferem esses hashes. Na [etapa seguinte da Silph](../../../ia6-kanto/ocupacao-silph/README.md), as duas ROMs mudam e os terrenos permanecem iguais.
+
 Na raiz da revisão, use Python 3.11 ou superior, Pillow, unzip, compilador C e libmgba 0.10.5 com cabeçalhos. O mGBA roda sem limitador e com texto FAST. A montagem do par está no [guia lunar](../../../../mods/hoenn/gen1-4-lavender-lunar/README.md). São ensaios por trecho com posições preparadas. O ZIP de provas inclui as câmeras originais sem edição e os registros em JSON, com `base-243/` para o teste anterior de Water Path.
 
 ```bash
