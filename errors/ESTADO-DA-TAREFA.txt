@@ -1,3 +1,9 @@
+14/12/2026 · IA 1 · Publicação do #233 e regressão do #234
+
+Pedido literal — “continue”. Revistos #225, #234, #235, #236 e #238. Concluída a integração da v13 em f8c414d8. Normal 599fed98, Hard c2e5536f e Atlas b906f347 baixados do Pages e conferidos. Passaram as 70 migrações, os oito saves dos portos e os 34 dos NPCs. Este lote só altera testes e guias.
+
+Pendente no #234 — em Water Path (37.56) duas saídas permitem andar sobre o mar e salvar sem Surf nas duas edições do #243 e do #233. Há outra pedra cortada em (1,47) na Rota 115. A IA 2 mantém os exteriores. Repetir os controles após cada correção e conferir encontros, retorno e a imagem das margens. Os testes usaram partidas preparadas e cobrem trechos da campanha. Ginásios, Saffron e as demais cenas do rival continuam com os responsáveis. Provas em Aqui/alerta-visual-234/ia1/v13/README.md e publicacao.json na mesma pasta.
+
 14/12/2026 · IA 5 · Conflito do #233 com o #243
 
 Pedido literal — “Tem um pré-pr no main com conflito, resolva pfvr”. O autor indicou o #233. A versão 772b909b usava os dois GBAs do #228. A montagem passou a receber o par de 2a199ab0 (#243), com as curvas, os golpes, os NPCs e a chamada do rival pelo atendente. A comparação encontrou 34.445 bytes da v13 e 4.508 das outras entregas por edição, sem sobreposição. A Normal 599fed98 e a Hard c2e5536f conservam ambos.
