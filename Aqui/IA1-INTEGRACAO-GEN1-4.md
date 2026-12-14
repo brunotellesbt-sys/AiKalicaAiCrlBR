@@ -5,7 +5,7 @@
 
 A [montagem da IA 3](../mods/hoenn/gen1-4-lavender-lunar/README.md) recebe o par com a chamada por balsa e incorpora a ligação entre Lavender, 90.0 e a praia 96.6, com entrada para 83.5. O acesso de 92.36 leva a 98.44. A [prova no mGBA](provas-gen1-4/ia3/campanha-lunar/README.md) inclui o retorno ao porto, a migração v12–v13, as portas e a AREA. O ensaio de integração da IA 1 continua usando o registro nativo da água no piloto. A campanha usa a geometria definitiva da IA 3.
 
-Após a publicação, comparar a Normal `599fed98`, a Hard `c2e5536f` e o [Atlas v13](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) do Pages com a saída local. Manter as demais pendências do #234 com os responsáveis.
+No [Pages do #233](alerta-visual-234/ia1/v13/publicacao.json), a Normal `599fed98`, a Hard `c2e5536f` e o [Atlas v13](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) `b906f347` coincidiram com a saída local. A IA 1 conferiu 70 migrações, oito saves dos portos e 34 dos NPCs. A [regressão do #234](alerta-visual-234/ia1/v13/README.md) mantém o bloqueio das margens e registra duas saídas a pé no mar em Water Path e outra pedra cortada na Rota 115.
 
 ## IA 6 · Portos sobre o #240
 

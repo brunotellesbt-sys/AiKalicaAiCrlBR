@@ -5,13 +5,15 @@
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
+**Atualização do #233.** A [regressão da IA 1 nas duas edições](ia1/v13/README.md) confirmou duas passagens a pé no mar em Water Path, 37.56, a partir de (15,8) e (18,19). O erro persiste após Continue. [Seis partidas em terra](ia1/v13/water-path.zip). A IA 2 mantém a edição do exterior. As margens 07–09 da Rota 12 seguem abertas. O convite do #243 passou nos quatro portos do #233. O #238 continua aberto nas demais cenas.
+
 ## Quem faz cada correção
 
 | Frente | Trabalho prioritário |
 | --- | --- |
 | IA 1 | Integrar o par sobre a última main, verificar o resultado nas duas ROMs, recusar o aceite sem provas e conferir Jogar e Baixar conforme [#225](../../roms/README.md#entrega-de-cada-pr). |
 | IA 2 | Editar os exteriores 01–10 e 12–13, conduzir a auditoria 14 e cuidar dos NPCs da rua em 15. Inclui os três trechos da Rota 12. |
-| IA 3 | Conferir o lado marítimo de 03–10 e 12, ligações e Atlas, os interiores dos portos, desembarque e migração de saves. Conciliar com o [PR #233](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/233). |
+| IA 3 | Conferir o lado marítimo de 03–10 e 12, ligações e Atlas, os interiores dos portos, desembarque e migração de saves. Preservar a nova ligação do [PR #233](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/233). |
 | IA 4 | Começar pelo interior de Fallarbor em 11, redesenhar os oito ginásios extras e conferir a junção com a porta externa junto à IA 2. |
 | IA 5 | Revalidar habitats, encontros de terra e mar e indicações AREA afetadas por mudanças de água, margem, terreno ou acesso. [40 capturas no #230, quatro na Rota 10 após o #240 e quatro no ensaio do #233](../ia5-camaras-e-treino/habitats-234/README.md). Repetir a travessia completa após as obras. |
 | IA 6 | Garantir a presença única do rival em 16. Coordenar o gatilho de Saffron com a IA 2, testar os andares da Silph, as falas, portas e a continuidade da campanha. |
@@ -44,6 +46,8 @@ O primeiro número identifica o grupo e o segundo identifica o mapa. As coordena
 ## Escopo das correções e testes que devem falhar antes do reparo
 
 ### 03 · Pedras de mais de um tile
+
+A [varredura dos 38 mapas com o banco ativo](ia1/v13/README.md) encontrou uma segunda pedra sem a metade de cima em (1,47) e (2,47). Surf passa por cima, mas (1,48) e (2,48) barram a descida. Repetir as duas aproximações e o Continue na Rota 115.
 
 Na Rota 115, sobraram as partes direitas `0x349` e `0x351` em (7,42) e (7,43). À esquerda há água `0x170` em vez de `0x348` e `0x350`. Comparar com as pedras completas iniciadas em (9,41) e (11,38). A verificação histórica de [outra família de pedras](../../tools/hoenn/atlas_surf_slateport_rocks.py) não garante a integridade desta. Identificar o banco ativo e testar o conjunto inteiro em cada ocorrência, incluindo divisas e partes removidas.
 
