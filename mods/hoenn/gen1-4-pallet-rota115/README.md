@@ -35,7 +35,7 @@ python3 tools/hoenn/test_gen1_4_pallet_rota115.py -v
 
 ## Continue e compatibilidade
 
-A chamada em `0x151292` passa por [continue.s](continue.s) em `0x4F0000` e segue para a cadeia anterior em `0x4EE400`. Reservar `[0x4F0000, 0x4F0400)` para este código e tabela. A montagem verifica o espaço usado, a chamada anterior, os bytes de entrada, a assinatura do código e o retorno exato do BPS.
+A saída da rotina de fachadas em `0x4EE400` passa por [continue.s](continue.s) em `0x4F2000` e segue para a rotina anterior em `0x4E9F80`. A alteração do ponteiro em `0x4EE428` preserva a entrada de Continue em `0x151292` e os bancos de gráficos dos ginásios em `0x4F0000` e `0x4F1000` do #247. Reservar `[0x4F2000, 0x4F2400)` para este código e tabela. A montagem verifica o espaço usado, a chamada anterior, os bytes de entrada, a assinatura do código e o retorno exato do BPS.
 
 A janela gravada tem 15 colunas e 14 linhas úteis. Cada registro compara mapa, coordenadas relativas à câmera e valor antigo. Uma partida atual não recebe a mesma substituição duas vezes. O par conserva a versão 13 e a posição do jogador. O cadastro inclui as três linhas de Pallet vistas da Rota 21 Norte.
 

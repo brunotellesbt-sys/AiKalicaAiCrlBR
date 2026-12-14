@@ -1,12 +1,14 @@
 ## 14/12/2026 · IA 2 · Pallet, Rota 115 e Water Path
 
-Pedido literal — “Continue”. Última main integrada em 728ea97d (#246), par do #245. A montagem mods/hoenn/gen1-4-pallet-rota115 parte do par com Saffron, Moon-Dream, chamada nos portos e o gráfico do #240. Substitui o ensaio a7be113a sobre o #237, que não deve ser aplicado na versão atual. Passagem e ponte de Pallet, duas meias pedras e duas saídas sem Surf receberam reparos. Nos saves do #244, o Continue reaplicava o erro da margem. A rotina em 0x4F0000 agora compara as coordenadas e o conteúdo antigo das peças na janela salva antes de atualizar. Os seis saves em terra e as três divisas de Water Path passaram nas duas edições. O #246 trouxe partidas antigas em modo incompatível. Em 37.56 o Continue agora confere a altura da célula central, o jogador e a pose restaurada. Passaram os 24 saves do #246 e os 16 ensaios adicionais com Red, Leaf, Brendan e May, somando as duas edições. As três capturas de controle passaram em ambas. Os downloads do player local coincidiram com roms/ e o Chromium abriu as cinco versões. A Gen 1–9 e a TESTE permanecem intactas.
+Pedido literal — “Continue”. Última main integrada em 728ea97d (#246), par do #245. A montagem mods/hoenn/gen1-4-pallet-rota115 parte do par com Saffron, Moon-Dream, chamada nos portos e o gráfico do #240. Substitui o ensaio a7be113a sobre o #237, que não deve ser aplicado na versão atual. Passagem e ponte de Pallet, duas meias pedras e duas saídas sem Surf receberam reparos. Nos saves do #244, o Continue reaplicava o erro da margem. A rotina em 0x4F2000 agora compara as coordenadas e o conteúdo antigo das peças na janela salva antes de atualizar. Os seis saves em terra e as três divisas de Water Path passaram nas duas edições. O #246 trouxe partidas antigas em modo incompatível. Em 37.56 o Continue agora confere a altura da célula central, o jogador e a pose restaurada. Passaram os 24 saves do #246 e os 16 ensaios adicionais com Red, Leaf, Brendan e May, somando as duas edições. As três capturas de controle passaram em ambas. Os downloads do player local coincidiram com roms/ e o Chromium abriu as cinco versões. A Gen 1–9 e a TESTE permanecem intactas.
+
+A primeira proposta do #248 ocupava o banco dos ginásios do #247. Substituir f03b986e pela revisão com o ponteiro em 0x4EE428. A montagem local com 621e99b6 do #247 deu zero bytes sobrepostos e a mesma soma em ambas as ordens. As duas propostas ainda entregam GBAs completos. Refazer o último BPS, o manifesto, as provas e o player sobre a primeira entrega integrada.
 
 Provas e comandos em Aqui/provas-ia2-gen1-4/alerta-234/README.md. Posições preparadas no mGBA com texto FAST e sem limitador. Falta comparar o Pages após o merge. A triagem global mantém cinco trechos de margem em Cinnabar, Rota 12 e 37.61. Seguem a ligação oeste de Fallarbor, os demais exteriores e os trajetos sem volta do caso 14. #235 e #238 continuam nas frentes próprias.
 
 
-d3824dfb658d2580fa896e433e0c93990c93056e5307f9f2fa9400e0e2da01e5  Pokemon-Journey-Gen1-4-Normal.gba
-fb28c8501f4d0aeb8e24a6c0112fdd2c292e9913701c695d32574f623b0f4683  Pokemon-Journey-Gen1-4-Hard.gba
+c41aee4d5a320fb11be4fbab75d5c5af5a61ea0e6027a89ce8f567daa18d16b1  Pokemon-Journey-Gen1-4-Normal.gba
+18e37fca5d45594dc091385b02e36a04120c04ecc855397eb426db6379c5b24a  Pokemon-Journey-Gen1-4-Hard.gba
 
 
 ## 14/12/2026 · IA 1 · Silph publicada e desembarque em Water Path

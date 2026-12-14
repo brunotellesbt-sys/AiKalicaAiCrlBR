@@ -57,9 +57,11 @@ def deck_attribute(rom):
     return attributes + (0x305 - 640) * 4
 
 
-HOOK, PREVIOUS, START = 0x151292, 0x4EE400, 0x4F0000
+# O #247 ocupa a entrada de Continue e os bancos 0x4F0000 e 0x4F1000.
+# Encadear pela saída da rotina de fachadas, que atende as duas versões.
+HOOK, PREVIOUS, START = 0x4EE428, 0x4E9F80, 0x4F2000
 SIZE = 208
-CODE_SHA = "b15fb8832fb735268eafcec10686a4c9621b663846a6f34312ac0a7d789e590e"
+CODE_SHA = "ba6d88e719d98dcd75fa432aab8361f4b780e6983b65dc5a2a0362a82c7d0caf"
 
 
 def compile_code():
@@ -74,11 +76,10 @@ def compile_code():
         return out.read_bytes()
 
 
-def call(at):
-    delta = at - HOOK - 4
-    if delta % 2 or not 0 < delta < 0x400000:
+def thumb_pointer(at):
+    if at % 2 or not 0 <= at < 0x2000000:
         raise ValueError("Destino inválido para Continue")
-    return struct.pack("<HH", 0xF000 | (delta >> 12), 0xF800 | ((delta >> 1) & 2047))
+    return struct.pack("<I", 0x08000001 + at)
 
 
 def cache_table():
@@ -109,13 +110,13 @@ def transform(source, code):
     if (
         len(code) != SIZE
         or sha(code) != CODE_SHA
-        or source[HOOK : HOOK + 4] != call(PREVIOUS)
+        or source[HOOK : HOOK + 4] != thumb_pointer(PREVIOUS)
     ):
         raise ValueError("Continue incompatível")
     payload = code + cache_table()
-    if len(payload) > 0x400 or any(source[START : START + len(payload)]):
+    if len(payload) > 0x400 or any(source[START : START + 0x400]):
         raise ValueError("Espaço ocupado")
-    buf[HOOK : HOOK + 4] = call(START)
+    buf[HOOK : HOOK + 4] = thumb_pointer(START)
     buf[START : START + len(payload)] = payload
     return bytes(buf)
 

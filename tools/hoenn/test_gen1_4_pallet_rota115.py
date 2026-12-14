@@ -59,6 +59,8 @@ class Coast(unittest.TestCase):
             self.assertEqual(
                 raw[start + M["SIZE"] : start + M["SIZE"] + len(table)], table
             )
+            hook = M["HOOK"]
+            self.assertEqual(raw[hook : hook + 4], M["thumb_pointer"](start))
             if ROOT / CURRENT != PACK / "manifest.json":
                 continue
             self.assertEqual(
@@ -68,9 +70,7 @@ class Coast(unittest.TestCase):
             for room, x, y, old, _ in M["edits"]():
                 struct.pack_into("<H", previous, at(raw, room, x, y), old)
             struct.pack_into("<I", previous, M["deck_attribute"](raw), 0x71)
-            hook = M["HOOK"]
-            self.assertEqual(raw[hook : hook + 4], M["call"](start))
-            previous[hook : hook + 4] = M["call"](M["PREVIOUS"])
+            previous[hook : hook + 4] = M["thumb_pointer"](M["PREVIOUS"])
             length = M["SIZE"] + len(table)
             previous[start : start + length] = bytes(length)
             self.assertEqual(digest(previous), row["parent_sha256"])
@@ -81,6 +81,23 @@ class Coast(unittest.TestCase):
             self.assertEqual(len(before["incompletas"]), 2)
             self.assertEqual(len(before["saidas_nivel_zero"]), 2)
             self.assertEqual(before["completas"], audit["completas"])
+
+            # O #247 usa o início da cadeia e dois bancos para os ginásios.
+            # A montagem de campo deve funcionar com essas regiões ocupadas.
+            for offset in (0x151292, 0x4F0000, 0x4F1000):
+                previous[offset] ^= 0xFF
+            code = raw[start : start + M["SIZE"]]
+            combined = bytearray(M["transform"](previous, code))
+            for offset in (0x151292, 0x4F0000, 0x4F1000):
+                combined[offset] ^= 0xFF
+            self.assertEqual(combined, raw)
+            previous[start + 0x3FF] = 1
+            with self.assertRaisesRegex(ValueError, "Espaço ocupado"):
+                M["transform"](previous, code)
+            previous[start + 0x3FF] = 0
+            previous[hook] ^= 1
+            with self.assertRaisesRegex(ValueError, "Continue incompatível"):
+                M["transform"](previous, code)
 
     def test_reject_regressions(self):
         buf = bytearray((ROOT / "roms/Pokemon-Journey-Gen1-4-Normal.gba").read_bytes())

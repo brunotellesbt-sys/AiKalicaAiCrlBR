@@ -68,3 +68,33 @@ python3 "$a/margens.py" roms "$lib" "$out/margens-final"
 python3 "$p/arquivar.py" "$out" "$out/galeria"
 python3 "$a/triagem.py" roms "$out"
 ```
+
+## Compatibilidade com os ginásios do #247
+
+O [comparativo binário](compatibilidade-247.json) usa o commit [621e99b6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/247/commits/621e99b6d8e782d1ed99eda9081950a545178f47) da IA 4 e a base do #245. Os ginásios alteram 20.500 bytes por edição. Os exteriores alteram 833. As duas listas de posições têm interseção vazia. A composição dos geradores nas duas ordens resultou em arquivos idênticos, um para cada edição.
+
+[Retomadas no mGBA com as duas mudanças](retomadas-247.zip). Por edição, nove partidas antigas de ginásio passaram pela mudança de planta e por um novo Continue. A prova inclui a posição (22,52) de Fallarbor. Também passaram as 12 baterias do #246 e oito cenários com os quatro protagonistas em Water Path. O teste combinado cobre essas retomadas. Os percursos completos dos ginásios estão no PR da IA 4.
+
+O código desta revisão usa a saída da rotina das fachadas. A IA 4 mantém a entrada do Continue e os bancos dos ginásios. Os arquivos de teste combinados ficam fora dos downloads. Quando um PR entrar na main, a outra entrega ainda precisará regenerar os BPS e as duas ROMs sobre a nova base. Os dois BPS originais têm o mesmo arquivo de entrada.
+
+Para repetir, use a variável `tmp` da montagem e um checkout que contenha o commit do #247. As ROMs combinadas são temporárias. A prova abaixo testa a migração dos ginásios da IA 4 e os dois modos de locomoção da IA 2 no mGBA.
+
+```bash
+set -eu
+work=$(mktemp -d)
+p=Aqui/provas-ia2-gen1-4/alerta-234
+h=Aqui/provas-gen1-4/ia4/plantas-235
+g=mods/hoenn/gen1-4-plantas
+git archive 621e99b6d8e782d1ed99eda9081950a545178f47 "$g" "$h" | tar -C "$work" -x
+ln -s "$PWD/mods/hoenn/gen1-4-fachadas" "$work/mods/hoenn/gen1-4-fachadas"
+python3 "$p/comparar_247.py" "$tmp/base" "$work/$g" "$work/dupla" > "$work/compatibilidade.json"
+cmp "$work/compatibilidade.json" "$p/compatibilidade-247.json"
+cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o "$work/gym.so"
+cc -O2 -shared -fPIC "$p/../rodada-144/bridge_campo.c" -lmgba -o "$work/campo.so"
+for ed in Normal Hard; do
+  name=Pokemon-Journey-Gen1-4-$ed.gba
+  unzip -p "$work/$h/provas.zip" "$ed/circuito.sav" > "$work/$ed.sav"
+  PYTHONPATH="$PWD/Aqui/provas-gen1-4/ia4/ginasios" python3 "$work/$h/legado.py" "$tmp/base/$name" "$work/dupla/$name" "$work/gym.so" "$work/$ed.sav" "$work/trial/$ed/ginasios"
+  python3 "$p/legado.py" "$work/campo.so" "$tmp/base" "$work/dupla" "$work/trial" "$ed"
+done
+```

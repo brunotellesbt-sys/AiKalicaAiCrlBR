@@ -108,7 +108,7 @@ change:
     strb r1, [r0, #4]
 resume:
     pop {r4-r7}
-    ldr r3, =0x084ee401
+    ldr r3, =0x084e9f81
     bx r3
 .ltorg
 .balign 4

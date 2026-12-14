@@ -4,7 +4,7 @@
 
 ## IA 2 · Exterior e retomadas sobre o #246
 
-Usar [a etapa de Pallet](../mods/hoenn/gen1-4-pallet-rota115/README.md) após a Silph. A chamada de Continue em `0x151292` passa por `0x4F0000` antes de `0x4EE400`. Preservar a cadeia e a v13. Os [24 saves do #246](provas-ia2-gen1-4/alerta-234/README.md) voltaram no modo correto. A cópia local do player entregou Normal `d3824dfb` e Hard `fb28c850`. Após o merge, comparar os arquivos publicados com `roms/` e o Atlas `b906f347`. A triagem de margens ainda aponta cinco trechos.
+Usar [a etapa de Pallet](../mods/hoenn/gen1-4-pallet-rota115/README.md) após a Silph. O Continue passa por `0x4EE400`, `0x4F2000` e `0x4E9F80` nessa ordem. O ponteiro em `0x4EE428` preserva a entrada usada pelo #247. Preservar a cadeia e a v13. Os [24 saves do #246](provas-ia2-gen1-4/alerta-234/README.md) voltaram no modo correto. A cópia local do player entregou Normal `c41aee4d` e Hard `18e37fca`. Após o merge, comparar os arquivos publicados com `roms/` e o Atlas `b906f347`. A triagem de margens ainda aponta cinco trechos.
 
 ## IA 6 · Caso 15 sobre o #233
 
