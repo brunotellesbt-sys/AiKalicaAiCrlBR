@@ -6,8 +6,12 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `efda855c` | Chame o rival pelo atendente da balsa. Mantém os 17 NPCs do #240, os golpes e as praias. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `672aa61a` | Mesma chamada na Hard, com o gráfico do #240, os golpes e as praias. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `599fed98` | Surf de Lavender a Moon-Dream, mantendo a chamada por balsa e os NPCs corrigidos. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `c2e5536f` | A mesma travessia e as mesmas correções na dificuldade Hard. |
+
+**Praia de Moon-Dream.** Guarde uma cópia do save, escolha Continue e salve pelo menu. Saia de Lavender em Surf e contorne os recifes ao norte em direção a leste. A praia leva a Cresselia e Darkrai. A antiga entrada próxima de Five Island leva a Shaymin. As capturas exigem 24 insígnias.
+
+[Atlas da v13](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Montagem sobre o #243](../mods/hoenn/gen1-4-lavender-lunar/README.md) · [Percursos no mGBA](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
 
 [Hashes completos](SHA256SUMS) · [BPS da chamada sobre o #240](../mods/hoenn/gen1-4-chamada-portos/README.md) · [BPS após o #230](../mods/hoenn/gen1-4-npc-117/README.md) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 

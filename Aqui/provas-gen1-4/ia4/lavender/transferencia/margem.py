@@ -91,8 +91,8 @@ def east(arrays, terrain):
     return result
 
 
-def fixture_chart(rom, archive, ed):
-    """Test data only. Keep the campaign table and every correction already in it."""
+def apply_chart(rom, archive, ed):
+    """Keep the campaign table and every correction already in it."""
     original, lunar = coast(archive)
     proposed = east(lunar, archive.read("praia.bin"))
     for key, addresses in ARRAYS.items():
@@ -102,7 +102,7 @@ def fixture_chart(rom, archive, ed):
             rom[span] = proposed[key]
 
     # The private v13 source predates the campaign's Deoxys and Jirachi moves.
-    # Copy just the two new fish records into unused campaign slots for the test.
+    # Copy just the two new fish records into unused campaign slots.
     private = list(patch.AREA.iter_unpack(archive.read(ed + "/area/locations.bin")))
     slots = list(patch.AREA.iter_unpack(rom[AREA]))
     blank = (0,) * 6
@@ -113,3 +113,6 @@ def fixture_chart(rom, archive, ed):
         slots[slots.index(blank)] = row
     rom[AREA] = b"".join(patch.AREA.pack(*row) for row in slots)
     return {name: sha256(raw).hexdigest() for name, raw in proposed.items()}
+
+
+fixture_chart = apply_chart  # Compatibility with the #224 rehearsal.

@@ -40,8 +40,14 @@ Na ordem B, com 14 insígnias, a conversa do Scott começou antes do terceiro du
 
 Cada ZIP contém os 22 saves de pós-batalha da edição, as capturas e o arquivo `mgba.json` com comandos, estados, dados de batalha e hashes. A letra identifica a ordem e o número identifica a linha da tabela. Para jogar a partir da derrota em Slateport do exemplo, faça backup do seu save e abra uma cópia de `B3/derrota.sav` no mGBA com a ROM correspondente. O Continue começa no Centro Pokémon.
 
-Na raiz do repositório, execute o verificador com Python 3.11 ou superior. Ele reconstrói o início com os saves da IA 2, confere os registros, os setores das baterias e os golpes nas ROMs. O comando não executa o emulador. Se a versão de `roms/` mudar, acrescente `--roms` e o caminho da pasta do #228.
+Na raiz do repositório, execute o verificador com Python 3.11 ou superior. Ele reconstrói o início com os saves da IA 2, confere os registros, os setores das baterias e os golpes nas ROMs. O comando não executa o emulador. Como a pasta de downloads já inclui Lavender, extraia os dois arquivos do #228 em uma pasta separada.
 
 ```sh
-python3 -B Aqui/ia6-kanto/portos-228/conferir_revanche.py
+set -eu
+base228=$(mktemp -d)
+for ed in Normal Hard; do
+  file=Pokemon-Journey-Gen1-4-$ed.gba
+  git show "6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593:roms/$file" > "$base228/$file"
+done
+python3 -B Aqui/ia6-kanto/portos-228/conferir_revanche.py --roms "$base228"
 ```

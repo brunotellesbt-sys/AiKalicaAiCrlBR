@@ -4,13 +4,13 @@
 
 ## Distribuição da Gen 1–4
 
-O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228, as curvas do #232 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). Sobre o [par do #230](gen1-4-golpes-manuais/manifest.json), o player reorganiza os blocos do gráfico 0x117. A [chamada por balsa](gen1-4-chamada-portos/README.md) usa o [par do #240](gen1-4-npc-117/manifest.json). O [manifesto final](gen1-4-chamada-portos/manifest.json) define Normal `efda855c` e Hard `672aa61a`. A comparação byte a byte com `roms/` passou na montagem local.
+O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228, as curvas do #232 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). Sobre o [par do #230](gen1-4-golpes-manuais/manifest.json), o player reorganiza os blocos do gráfico 0x117. A [chamada por balsa](gen1-4-chamada-portos/README.md) usa o [par do #240](gen1-4-npc-117/manifest.json). A [praia de Moon-Dream](gen1-4-lavender-lunar/README.md) usa o [par do #243](gen1-4-chamada-portos/manifest.json). O [manifesto final](gen1-4-lavender-lunar/manifest.json) define Normal `599fed98` e Hard `c2e5536f`. O Atlas do player acompanha a v13. A comparação byte a byte com `roms/` passou na montagem local.
 
 A IA 1 [comparou as publicações do #232 e do #230](../../Aqui/integracao-ia1-pos-228/README.md) com as respectivas montagens e repetiu as equipes nas cópias privadas de 96.6. A campanha do #230 permanece na v12.
 
 ### IA 5 · Encontros sob o alerta #234
 
-A [prova com o par do #230](../../Aqui/ia5-camaras-e-treino/habitats-234/README.md) cobre 11 mapas e 40 saves. As tabelas e os 32 terrenos comparados permaneceram iguais após a integração do #240. Nessa versão, a IA 5 repetiu a AREA e as quatro capturas da Rota 10 com retorno após Continue. Os dois pontos adicionais da AREA em 96.6 pertencem ao ensaio isolado do #233. Nenhuma etapa nova de montagem é necessária para estes testes.
+A [prova com o par do #230](../../Aqui/ia5-camaras-e-treino/habitats-234/README.md) cobre 11 mapas e 40 saves. As tabelas e os 32 terrenos comparados permaneceram iguais após a integração do #240. Nessa versão, a IA 5 repetiu a AREA e as quatro capturas da Rota 10 com retorno após Continue. A [prova no #243 com a v13](../../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) confirmou os dois registros adicionais da AREA em 96.6. Nenhuma etapa nova de montagem é necessária para estes testes.
 
 ### #232 · Curvas de areia
 

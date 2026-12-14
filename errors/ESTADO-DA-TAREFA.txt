@@ -1,3 +1,9 @@
+14/12/2026 · IA 5 · Conflito do #233 com o #243
+
+Pedido literal — “Tem um pré-pr no main com conflito, resolva pfvr”. O autor indicou o #233. A versão 772b909b usava os dois GBAs do #228. A montagem passou a receber o par de 2a199ab0 (#243), com as curvas, os golpes, os NPCs e a chamada do rival pelo atendente. A comparação encontrou 34.445 bytes da v13 e 4.508 das outras entregas por edição, sem sobreposição. A Normal 599fed98 e a Hard c2e5536f conservam ambos.
+
+Aqui/provas-gen1-4/ia3/campanha-lunar/README.md. Novas provas no mGBA das seis colunas nos dois sentidos, 35 retomadas por edição, portas, capturas, GPS e Pokédex. Preservados os ensaios anteriores e os alertas #225 e #234. Conferir a publicação do par e do Atlas após o merge. Os demais reparos de costa, ginásios e eventos continuam na fila dos responsáveis.
+
 14/12/2026 · IA 6 · Chamada por balsa após o #240
 
 Pedido literal — “continue seu trabalho e veja os avisos novos.” Revistos #225, #234, #235, #236 e #238. A IA 4 mantém os ginásios extras. Em cima da main e5ccb195, o caso 16 recebeu um atendente por porto e visita só após confirmação. O par preserva o gráfico da Rota 10 e a v12. As bases 172, a Gen 1–9 e a TESTE seguem intactas.
@@ -56,6 +62,11 @@ Normal fe1a2fa3641aad8a27632594ff3a2e2fea229ef579995ac41dccecbe6289be32
 Hard 0d06695c3bc52a4614373cc3bcd9c09432dc291cc2b6d25105efe45aa65480ef
 Montagem em mods/hoenn/gen1-4-curvas-praia. Provas em Aqui/provas-gen1-4/ia4/curvas/mgba.zip, SHA-256 38be266207f338184e420c21919214c50debc088dfa834d278060dd692da4725. Nas duas edições passaram 18 praias, 11 divisas, 14 vestíbulos, 41 salas, capturas, Continue e os downloads no player local.
 Pendente conferir novamente a main antes da integração e validar o Pages publicado com a IA 1. Reaplicar e testar o par se outra IA alterar os jogos. Moon-Dream segue em Five Island. Lavender 96.6 foi conferida em cópias temporárias e ainda depende da integração de migração, GPS, encontros e AREA.
+
+13/12/2026 · IA 3 · Integração de Lavender após o #228 · histórico de 772b909b
+
+Pedido literal do autor — “Continue verifique o novo alerta”.
+Concluído o atendimento ao #225 nesta frente. Sobre 6b8a9bc9, montei Normal 0cb748e0 e Hard c839aff7 em roms/, com SHA256SUMS, patches, mapa e manifesto em mods/hoenn/gen1-4-lavender-lunar/. A praia 96.6 liga o Surf de Lavender a Moon-Dream. A ilha antiga leva a Shaymin. Provas de câmera, AREA, capturas e 35 saves por edição em Aqui/provas-gen1-4/ia3/campanha-lunar/provas.zip (SHA-256 fad63023d4077818caf31ddc6475b86dba1fcd0d62016c0e9590514dfba6b639). Testes locais de Hoenn, sea_routes, ci, rom_hacks, journey e navegador aprovados. Os saves preparados não constituem campanha completa. Falta conferir a publicação após o merge e continuar os 348 mapas restantes da fila histórica da IA 3.
 
 13/12/2026 · IA 6 · Verificação dos portos após o #228
 
