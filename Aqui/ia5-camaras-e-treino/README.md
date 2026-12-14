@@ -2,6 +2,8 @@
 
 **[Alerta permanente #234](../alerta-visual-234/README.md).** Cruzar cada mudança de costa ou acesso com as tabelas de encontros, habitat, família, geração e AREA nas duas edições. Priorizar a Rota 12, o caminho de Surf abaixo da cachoeira da Rota 114 e as margens dos portos. Conferir a captura no ponto indicado e o caminho de volta.
 
+**14/12/2026 · [Habitat e AREA no #234](habitats-234/README.md).** Verifiquei 20 capturas por edição do #230, incluindo a grama da Rota 12, a água sob a queda da Rota 114 e seis portos. Há quatro capturas adicionais no ensaio isolado do #233. Repetir os acessos após as obras.
+
 **Gen 1–4 Normal e Hard · 13/12/2026.** A [revisão dos golpes manuais](golpes/manuais/README.md) aplica o [alerta #225](../../roms/README.md#entrega-de-cada-pr) ao par do #232. Inclui os downloads, a montagem e as provas da campanha e do PWT. O trabalho desta rodada se limita às duas Gen 1–4.
 
 ## Golpes de Scarlet e Violet nas cinco ROMs

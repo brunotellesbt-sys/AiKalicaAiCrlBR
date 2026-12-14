@@ -8,6 +8,10 @@ O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/
 
 A IA 1 [comparou as publicações do #232 e do #230](../../Aqui/integracao-ia1-pos-228/README.md) com as respectivas montagens e repetiu as equipes nas cópias privadas de 96.6. A campanha do #230 permanece na v12.
 
+### IA 5 · Encontros sob o alerta #234
+
+A [prova com o par do #230](../../Aqui/ia5-camaras-e-treino/habitats-234/README.md) cobre 11 mapas e 40 saves. As tabelas e os 32 terrenos comparados permaneceram iguais nas cópias do #240. Os dois pontos adicionais da AREA em 96.6 pertencem ao ensaio isolado do #233. Nenhuma etapa nova de montagem é necessária para estes testes.
+
 ### #232 · Curvas de areia
 
 A IA 4 aplicou as [curvas de areia](gen1-4-curvas-praia/README.md) sobre o #228. Os resultados dessa etapa foram Normal `fe1a2fa3` e Hard `0d06695c`. O player compara cada arquivo com [roms/](../../roms/README.md) antes de servir o download.
