@@ -1,0 +1,34 @@
+{
+  "Normal": {
+    "parent_sha256": "efda855c37a2b09c52efbdee3b2e1fd148923a93454ca3f5a541c1c71d5c1a02",
+    "rom_sha256": "599fed98fefaef5633b9e05ff1a92f03e337e64ece7716c9ef602ba16d36d322",
+    "reserve": [
+      5095424,
+      5135948
+    ],
+    "chart": {
+      "sWorldTiles": "4654b8eea4758e8eca8c0a82ce6a4868973a07a7c431929c081b713ad0aca7a5",
+      "sWorldTilemap": "f65edde3ee2d297e0ea2eb2054e7e8c130f8f703796df005719298dc47070a99",
+      "sWorldPalette": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+      "sWorldDetailPixels": "ffca411eed059aed7525e592aa98ae58a9215b0289efcade40aee8f862624106"
+    },
+    "area": "14d89b830aff3b12924729e976114e67e828d252254c3c03cff704cef2f4f5e9",
+    "bps_sha256": "42657bf3b321d2c03fdf383daa1264db29ddd4e30318811d435f638de4c2e24f"
+  },
+  "Hard": {
+    "parent_sha256": "672aa61a6009828f30d94163f229296f19fb3a46bcdf6164272b302d1d758045",
+    "rom_sha256": "c2e5536fa1a6b7def9f235beb3b881397f2f5384bb036ac6775bf5a5bbedadfc",
+    "reserve": [
+      5095424,
+      5135948
+    ],
+    "chart": {
+      "sWorldTiles": "4654b8eea4758e8eca8c0a82ce6a4868973a07a7c431929c081b713ad0aca7a5",
+      "sWorldTilemap": "f65edde3ee2d297e0ea2eb2054e7e8c130f8f703796df005719298dc47070a99",
+      "sWorldPalette": "da38567f7f701d0d76c5c53ef00407fc6eeb75632efdf6121590b9b2f7aca73a",
+      "sWorldDetailPixels": "ffca411eed059aed7525e592aa98ae58a9215b0289efcade40aee8f862624106"
+    },
+    "area": "14d89b830aff3b12924729e976114e67e828d252254c3c03cff704cef2f4f5e9",
+    "bps_sha256": "e414ef219d8a189e7dff02694d6f17457b1f88c6fdc86fae8a91eed3ff548815"
+  }
+}

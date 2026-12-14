@@ -1,8 +1,12 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+[IA 4 · Oito ginásios do #235 e caso 11 do #234](provas-gen1-4/ia4/plantas-235/README.md) · [Montagem após a Silph](../mods/hoenn/gen1-4-plantas/README.md)
+
 > [!CAUTION]
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
 > Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
+
+**IA 6 · [Ocupação da Silph](ia6-kanto/ocupacao-silph/README.md).** O caso 15 passou na Normal e na Hard após o #233. IA 2 continua com a revisão da rua. O caso 16 recebeu a [chamada no cais](ia6-kanto/chamada-portos/README.md) e o limite da cena do 7º andar. Restam as demais cenas nativas.
 
 > [!WARNING]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
@@ -10,7 +14,7 @@
 > Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
 > [Procedimento e verificações](../roms/README.md#entrega-de-cada-pr)
 
-[IA 4 · Caso 11 do #234 e os oito ginásios do #235](provas-gen1-4/ia4/plantas-235/README.md) · [Montagem após o #240](../mods/hoenn/gen1-4-plantas/README.md)
+**IA 3 · Gen 1–4 após o #243** · [Normal e Hard](../roms/README.md) · [Atlas da praia de Moon-Dream](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Travessia, capturas, AREA e 35 saves por edição](provas-gen1-4/ia3/campanha-lunar/README.md)
 
 [IA 1 · Caso 13 do #234, comparação dos 17 NPCs e provas no mGBA](alerta-visual-234/ia1/README.md) · [BPS após o #230](../mods/hoenn/gen1-4-npc-117/README.md)
 

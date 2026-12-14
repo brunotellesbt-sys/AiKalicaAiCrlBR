@@ -8,7 +8,7 @@ Cada linha mostra o grupo, o mapa e o número local. Por edição, as colunas mo
 
 ![Comparação dos 17 NPCs na Normal e na Hard](comparacao.png)
 
-[Publicação confirmada no #240 e controles dos demais alertas](pos-240/README.md)
+[Publicação confirmada no #240 e controles dos demais alertas](pos-240/README.md) · [Retomadas na v13, Water Path e Rota 115](v13/README.md)
 
 ## Resultados de 14/12/2026
 

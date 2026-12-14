@@ -1,10 +1,10 @@
 # Oito ginásios extras · Gen 1–4
 
-[Jogos e SHA-256](../../../../roms/README.md) · [Montagem a partir do #240](../../../../mods/hoenn/gen1-4-plantas/README.md) · [Provas completas no mGBA](provas.zip) · [Controle automatizado](../../../../tools/hoenn/test_gen1_4_plantas.py)
+[Jogos e SHA-256](../../../../roms/README.md) · [Montagem a partir do #245](../../../../mods/hoenn/gen1-4-plantas/README.md) · [Provas completas no mGBA](provas.zip) · [Controle automatizado](../../../../tools/hoenn/test_gen1_4_plantas.py)
 
 ## Caso 11 de Fallarbor
 
-Na versão do #240, o topo da cerca viva terminava em corte reto. As bases em x 20–21 e 24–25, y 51–52, carregavam quadrados de outra cor. Agora cada árvore tem copa fechada, chão da própria sala sob as folhas e espaço livre até a próxima dupla. Lilycove usava o mesmo tipo de recorte em outro banco. Em Three Island, havia ainda o começo de um segundo arco sob cada coluna.
+Na versão do #245, o topo da cerca viva terminava em corte reto. As bases em x 20–21 e 24–25, y 51–52, carregavam quadrados de outra cor. Agora cada árvore tem copa fechada, chão da própria sala sob as folhas e espaço livre até a próxima dupla. Lilycove usava o mesmo tipo de recorte em outro banco. Em Three Island, havia ainda o começo de um segundo arco sob cada coluna.
 
 ![Mesmo ponto em Fallarbor, incluindo a retomada nas duas edições](11.png)
 
@@ -17,7 +17,7 @@ O triângulo azul marca a porta. Os pontos numerados mostram onde o jogador é v
 <details>
 <summary>Comparar com as plantas da versão anterior</summary>
 
-![Oito plantas na revisão do #240](antigas.png)
+![Oito plantas na revisão do #245](antigas.png)
 
 </details>
 

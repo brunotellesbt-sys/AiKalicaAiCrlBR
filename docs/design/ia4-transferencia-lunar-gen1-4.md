@@ -1,6 +1,8 @@
 # De Lavender à Moon-Dream · IA 4 · 13/12/2026
 
-**Seguimento no #230.** A [IA 1 testou a transferência em cópias com índices nativos](../../Aqui/integracao-ia1-pos-228/README.md). Passaram as duas edições no GPS, nas diagonais, no habitat e na AREA. As reservas de teste mantêm a v13 fora da publicação.
+**Atualização após o #243.** A [montagem da campanha](../../mods/hoenn/gen1-4-lavender-lunar/README.md) incorpora a transferência e a margem nos dois zooms. Consulte os [resultados por edição](../../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md). A análise abaixo corresponde à preparação do #224. A comparação de 14/12 confirmou nas duas ROMs o mesmo panorama da praia 96.6 e a passagem pelas seis colunas da divisa de 90.0. As câmeras das duas margens e da volta coincidiram nas 120 posições e oito fases da água. As obras na Rota 12 e na Rota 114 pertencem ao [alerta #234](../../Aqui/alerta-visual-234/README.md) e continuam separadas.
+
+**Seguimento no #230.** A [IA 1 testou a transferência em cópias com índices nativos](../../Aqui/integracao-ia1-pos-228/README.md). Passaram as duas edições no GPS, nas diagonais, no habitat e na AREA. Aquele ensaio manteve a v13 fora da publicação do #230.
 
 A [praia do #220](../../Aqui/provas-gen1-4/ia3/lua/README.md) tem uma porta que leva ao vestíbulo de Cresselia e Darkrai. O retorno provisório dessa prova ainda permitia entrar pela ilha antiga e sair em Lavender. A [transferência da IA 4](../../Aqui/provas-gen1-4/ia4/lavender/transferencia/README.md) fecha os dois circuitos e abre o jardim na antiga ilha. As decisões sobre localização preservam as salas e os eventos de captura.
 

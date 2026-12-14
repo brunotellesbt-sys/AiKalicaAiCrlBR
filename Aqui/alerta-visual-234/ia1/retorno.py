@@ -57,10 +57,12 @@ def main():
         p.add_argument(key, type=Path)
     p.add_argument("ed", choices=("Normal", "Hard"))
     p.add_argument("--abordagens", action="store_true")
+    p.add_argument("--v13", action="store_true", help="Usar o par lunar do #233")
     a = p.parse_args()
     rom = a.games.resolve() / f"Pokemon-Journey-Gen1-4-{a.ed}.gba"
     raw = rom.read_bytes()
-    assert sha(raw) == json.loads((PACK / "manifest.json").read_bytes())[a.ed]["rom_sha256"]
+    pack = PACK.parent / "gen1-4-lavender-lunar" if a.v13 else PACK
+    assert sha(raw) == json.loads((pack / "manifest.json").read_bytes())[a.ed]["rom_sha256"]
     frames = [raw[i:i + 256] for i in range(START, END, 256)]
     core = ctypes.CDLL(str(a.bridge.resolve()))
     core.image.restype = ctypes.c_void_p

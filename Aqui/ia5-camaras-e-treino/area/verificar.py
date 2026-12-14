@@ -166,7 +166,7 @@ def visit(core, rom, seed, folder, n, records, phase, pics):
                     if n in FISH and phase != "antes" and sign == 1:
                         assert focus_visible(pos), (phase, n, index, pos)
                         visible += 1
-                        if index in (98, 129):
+                        if index in (98, 129) or (phase == "v13" and index == 130):
                             shot(f"zoom-{index + 1}")
                     if n in FISH and sign == 1 and index == 31:
                         assert points[index] == (203, 86)

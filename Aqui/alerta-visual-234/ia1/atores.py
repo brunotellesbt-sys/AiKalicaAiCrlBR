@@ -14,7 +14,8 @@ from PIL import Image
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-npc-117"
-sys.path[:0] = [str(PACK), str(HERE.parent)]
+sys.path[:0] = [str(HERE), str(PACK), str(HERE.parent)]
+from grupos import map_headers
 from quadros import START, END, GFX, sha
 from capturar import Regional, FIELD, UP, LEFT, RIGHT
 
@@ -27,23 +28,18 @@ def ptr(data, p):
 
 def inventory(raw):
     result = {}
-    table = 0x1516C90
-    starts = [ptr(raw, table + i * 4) for i in range(100)] + [table]
-    assert starts == sorted(starts)
-    for g, (first, end) in enumerate(zip(starts, starts[1:])):
-        for n in range((end - first) // 4):
-            header = ptr(raw, first + n * 4)
-            events = ptr(raw, header + 4)
-            if events < 0:
+    for g, n, header in map_headers(raw):
+        events = ptr(raw, header + 4)
+        if events < 0:
+            continue
+        for k in range(raw[events]):
+            p = ptr(raw, events + 4) + 24 * k
+            if struct.unpack_from("<H", raw, p + 1)[0] != GFX:
                 continue
-            for k in range(raw[events]):
-                p = ptr(raw, events + 4) + 24 * k
-                if struct.unpack_from("<H", raw, p + 1)[0] != GFX:
-                    continue
-                x, y = struct.unpack_from("<hh", raw, p + 4)
-                script = ptr(raw, p + 16)
-                trainer = struct.unpack_from("<H", raw, script + 3)[0] if raw[script] == 0x5C else 0
-                result[g, n, raw[p]] = (x, y, trainer, raw[p + 9], ptr(raw, header))
+            x, y = struct.unpack_from("<hh", raw, p + 4)
+            script = ptr(raw, p + 16)
+            trainer = struct.unpack_from("<H", raw, script + 3)[0] if raw[script] == 0x5C else 0
+            result[g, n, raw[p]] = (x, y, trainer, raw[p + 9], ptr(raw, header))
     assert len(result) == 17 and len({(g, n) for g, n, i in result}) == 12
     return result
 
@@ -229,12 +225,15 @@ def main():
     for name in ("roms", "lib", "out"):
         parser.add_argument(name, type=Path)
     parser.add_argument("edition", choices=("Normal", "Hard"))
-    parser.add_argument("--base", action="store_true")
+    version = parser.add_mutually_exclusive_group()
+    version.add_argument("--base", action="store_true")
+    version.add_argument("--v13", action="store_true", help="Usar o par lunar do #233")
     a = parser.parse_args()
     ed = a.edition
     rom = a.roms.resolve() / f"Pokemon-Journey-Gen1-4-{ed}.gba"
     raw = rom.read_bytes()
-    row = json.loads((PACK / "manifest.json").read_bytes())[ed]
+    pack = PACK.parent / "gen1-4-lavender-lunar" if a.v13 else PACK
+    row = json.loads((pack / "manifest.json").read_bytes())[ed]
     assert sha(raw) == row["parent_sha256" if a.base else "rom_sha256"]
     core = ctypes.CDLL(str(a.lib.resolve()))
     core.image.restype = ctypes.c_void_p

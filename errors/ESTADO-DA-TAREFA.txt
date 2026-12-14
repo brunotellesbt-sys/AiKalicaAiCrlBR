@@ -1,10 +1,44 @@
-14/12/2026 · IA 4 · #235 sobre o #240
+14/12/2026 · IA 4 · Oito interiores do #235 sobre o #245
 
-Pedido literal — “Continue seu trabalho e leia os avisos novos.”
+Pedido literal — “Continue”. Pedido anterior — “Continue seu trabalho e leia os avisos novos.”
 
-Revisados os avisos #225, #234, #235, #236 e #238. O caso 11 atingiu os oito interiores 87.0–7. O caso 01 foi conferido apenas na junção pela porta de Fallarbor. A IA 2 mantém o exterior. As missões de Saffron e os rivais ficam nas respectivas frentes. Preservar as bases 172, Gen 1–9 e TESTE.
+Revisados os avisos #225, #234, #235, #236 e #238. O caso 11 abrange 87.0–7. A IA 4 conferiu a junção com a porta externa de Fallarbor no caso 01. A IA 2 mantém a revisão exterior, inclusive os alertas de Water Path e da Rota 115. Preservados os 17 NPCs do #240, o rival do #243, a v13 lunar do #233 e a Silph do #245.
 
-Partir de e5ccb19, com o gráfico dos 17 NPCs. A montagem dos ginásios gera Normal b9845bac e Hard 9dd7f68a. Conferir os dois arquivos em roms/, SHA256SUMS, a montagem do player e as provas em Aqui/provas-gen1-4/ia4/plantas-235/. Manter o teste de controle do piso e a comparação das oito plantas. Conferir a main novamente antes do merge. Só confirmar o Pages após publicação e comparação dos dois downloads.
+Base 7d8ae044. A montagem em mods/hoenn/gen1-4-plantas/ gera Normal `661b62ff` e Hard `fcd3dd70` em roms/. Conferir SHA256SUMS, o player e as provas em Aqui/provas-gen1-4/ia4/plantas-235/. As árvores ficam em 0x4F0000 e 0x4F1000, fora das áreas usadas pela v13 e pela Silph. O Continue encaminha à rotina anterior. Manter os testes de piso, caminhos em espelho e saves legados. O #225 exige as duas ROMs e todos os guias afetados em cada entrega. Revalidar a main antes do merge e os downloads do Pages depois da publicação.
+
+14/12/2026 · IA 6 · Saffron e Silph na v13
+
+Pedido literal — “continue”. Após a chamada por balsa do #243, a IA 6 concluiu a lógica e as provas locais do #236. A montagem inclui Moon-Dream do #233 e a auditoria do #244 em 76560457. Revistos #225, #234, #235, #236 e #238. Fontes e BPS em mods/hoenn/gen1-4-ocupacao-silph. Evidências e reprodução em Aqui/ia6-kanto/ocupacao-silph.
+
+Normal a44031003c1b99ca375ec176bd38ac5fcd0e7e2832439720a57e4123b5f9c662
+Hard 834bf3cb5f6c75b206c6bf53c76b1ce4d3c9a9247bf56e902d9ca671ec63bece
+
+Por edição, o #233 falhava em seis das nove fases e oito das doze aproximações. Zero divergências no par novo. Provas segmentadas com FAST, posicionamento assistido, SAVE, reinício, rival 1188, Cartão, perda e vitória contra Giovanni 1103, outra insígnia e aliança 1548 em save posterior. As cinco edições abriram no player local e os arquivos da Gen 1–4 coincidiram com roms/. Terreno e conexões de 32 mapas preservados.
+
+Pendente — IA 6 continua a exclusividade entre as outras cenas do #238, em especial Torre e Four Island. IA 2 confere a rua e mantém os casos Water Path e Rota 115. IA 1 compara o Pages após merge. Este lote não fecha a campanha inteira nem o alerta permanente #234.
+
+14/12/2026 · IA 1 · Publicação do #233 e regressão do #234
+
+Pedido literal — “continue”. Revistos #225, #234, #235, #236 e #238. Concluída a integração da v13 em f8c414d8. Normal 599fed98, Hard c2e5536f e Atlas b906f347 baixados do Pages e conferidos. Passaram as 70 migrações, os oito saves dos portos e os 34 dos NPCs. Este lote só altera testes e guias.
+
+Pendente no #234 — em Water Path (37.56) duas saídas permitem andar sobre o mar e salvar sem Surf nas duas edições do #243 e do #233. Há outra pedra cortada em (1,47) na Rota 115. A IA 2 mantém os exteriores. Repetir os controles após cada correção e conferir encontros, retorno e a imagem das margens. Os testes usaram partidas preparadas e cobrem trechos da campanha. Ginásios, Saffron e as demais cenas do rival continuam com os responsáveis. Provas em Aqui/alerta-visual-234/ia1/v13/README.md e publicacao.json na mesma pasta.
+
+14/12/2026 · IA 5 · Conflito do #233 com o #243
+
+Pedido literal — “Tem um pré-pr no main com conflito, resolva pfvr”. O autor indicou o #233. A versão 772b909b usava os dois GBAs do #228. A montagem passou a receber o par de 2a199ab0 (#243), com as curvas, os golpes, os NPCs e a chamada do rival pelo atendente. A comparação encontrou 34.445 bytes da v13 e 4.508 das outras entregas por edição, sem sobreposição. A Normal 599fed98 e a Hard c2e5536f conservam ambos.
+
+Aqui/provas-gen1-4/ia3/campanha-lunar/README.md. Novas provas no mGBA das seis colunas nos dois sentidos, 35 retomadas por edição, portas, capturas, GPS e Pokédex. Preservados os ensaios anteriores e os alertas #225 e #234. Conferir a publicação do par e do Atlas após o merge. Os demais reparos de costa, ginásios e eventos continuam na fila dos responsáveis.
+
+14/12/2026 · IA 6 · Chamada por balsa após o #240
+
+Pedido literal — “continue seu trabalho e veja os avisos novos.” Revistos #225, #234, #235, #236 e #238. A IA 4 mantém os ginásios extras. Em cima da main e5ccb195, o caso 16 recebeu um atendente por porto e visita só após confirmação. O par preserva o gráfico da Rota 10 e a v12. As bases 172, a Gen 1–9 e a TESTE seguem intactas.
+
+Normal efda855c37a2b09c52efbdee3b2e1fd148923a93454ca3f5a541c1c71d5c1a02
+Hard 672aa61a6009828f30d94163f229296f19fb3a46bcdf6164272b302d1d758045
+
+A auditoria cobre as oito combinações de início por edição, quatro portos, saves antigos, derrota e revanche, mudança de local e entradas dos ginásios. Em aberto, controlar as janelas da Torre Pokémon, Silph e Four Island sem posicionamento assistido e coordenar a ocupação com a IA 2. Na rua, os guardas aparecem até com zero insígnias. Na transição 0x342CB1, o resgate 0x19F5 já tira o guarda 6 da porta com quatro insígnias de Kanto. Preservar a vitória sobre Giovanni separada da visibilidade. Conferir o Pages após publicar.
+
+Provas em Aqui/ia6-kanto/chamada-portos e montagem em mods/hoenn/gen1-4-chamada-portos.
 
 14/12/2026 · IA 1 · Gráfico compartilhado da Rota 10
 
@@ -53,6 +87,11 @@ Normal fe1a2fa3641aad8a27632594ff3a2e2fea229ef579995ac41dccecbe6289be32
 Hard 0d06695c3bc52a4614373cc3bcd9c09432dc291cc2b6d25105efe45aa65480ef
 Montagem em mods/hoenn/gen1-4-curvas-praia. Provas em Aqui/provas-gen1-4/ia4/curvas/mgba.zip, SHA-256 38be266207f338184e420c21919214c50debc088dfa834d278060dd692da4725. Nas duas edições passaram 18 praias, 11 divisas, 14 vestíbulos, 41 salas, capturas, Continue e os downloads no player local.
 Pendente conferir novamente a main antes da integração e validar o Pages publicado com a IA 1. Reaplicar e testar o par se outra IA alterar os jogos. Moon-Dream segue em Five Island. Lavender 96.6 foi conferida em cópias temporárias e ainda depende da integração de migração, GPS, encontros e AREA.
+
+13/12/2026 · IA 3 · Integração de Lavender após o #228 · histórico de 772b909b
+
+Pedido literal do autor — “Continue verifique o novo alerta”.
+Concluído o atendimento ao #225 nesta frente. Sobre 6b8a9bc9, montei Normal 0cb748e0 e Hard c839aff7 em roms/, com SHA256SUMS, patches, mapa e manifesto em mods/hoenn/gen1-4-lavender-lunar/. A praia 96.6 liga o Surf de Lavender a Moon-Dream. A ilha antiga leva a Shaymin. Provas de câmera, AREA, capturas e 35 saves por edição em Aqui/provas-gen1-4/ia3/campanha-lunar/provas.zip (SHA-256 fad63023d4077818caf31ddc6475b86dba1fcd0d62016c0e9590514dfba6b639). Testes locais de Hoenn, sea_routes, ci, rom_hacks, journey e navegador aprovados. Os saves preparados não constituem campanha completa. Falta conferir a publicação após o merge e continuar os 348 mapas restantes da fila histórica da IA 3.
 
 13/12/2026 · IA 6 · Verificação dos portos após o #228
 

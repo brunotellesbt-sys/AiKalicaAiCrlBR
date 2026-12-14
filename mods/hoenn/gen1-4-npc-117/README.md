@@ -1,6 +1,6 @@
 # Gráfico 0x117 · Caso 13 do alerta #234
 
-A saída da tabela abaixo é a entrada da [etapa dos ginásios](../gen1-4-plantas/README.md). A folha dos 17 NPCs permanece idêntica nessa etapa.
+A etapa seguinte, [chamada do rival](../gen1-4-chamada-portos/README.md), preserva os 2.560 bytes corrigidos no #240. As somas desta página identificam a entrada dessa etapa.
 
 A Normal e a Hard da [pasta de downloads](../../../roms/README.md) já incluem a correção. Guarde uma cópia do `.sav`, atualize o GBA e carregue pelo **Continue**. Para atualizar uma ROM do #230 por BPS, escolha a edição da mesma linha.
 

@@ -1,5 +1,13 @@
 # Competição da 18ª insígnia, rivais e capítulo Galactic da 22ª
 
+## Silph e aliança em Hoenn · Gen 1–4
+
+A Equipe Rocket ocupa Saffron quando o jogador tem pelo menos seis insígnias **de Kanto**, concluiu Celadon e cumpriu as missões regionais, incluindo o resgate de Fuji. A ordem dos ginásios é livre. Se faltar uma missão, o próximo acesso à cidade depois de concluí-la já usa a fase correta.
+
+Antes disso, a recepção atende no saguão e o acesso aos demais andares é restrito. Durante a ocupação, o Cartão do 5º andar abre a porta do 11º. O rival do 7º fica disponível nessa fase. Sair ou perder para Giovanni mantém a crise. Vencê-lo devolve a cidade aos civis e preserva a conclusão exigida pela aliança em Hoenn. [Provas de campo](../Aqui/ia6-kanto/ocupacao-silph/README.md).
+
+## Ligas e rivais
+
 As duas Ligas reconhecem **18 insígnias e a vitória na competição da Battle
 Frontier**. O circuito continua com seus 24 ginásios; vencer a competição
 permite desafiar tanto Kanto quanto Hoenn sem esperar as 24 insígnias ou o
@@ -62,6 +70,8 @@ as flags dos encontros nativos são preservados. Wally, Blue como líder de
 Viridian e os personagens próprios do PWT não entram nessa substituição.
 
 ### Ordem dos portos e a 18ª insígnia
+
+Fale com o atendente da balsa para [chamar o rival ao porto escolhido](../Aqui/ia6-kanto/chamada-portos/README.md). Confirme a viagem e depois aceite o duelo. Se recusar, ele volta à balsa e você pode escolher outro cais.
 
 Antes de disputar a **7ª, 11ª, 15ª e 18ª insígnias**, você precisa ter vencido o rival em **1, 2, 3 e 4 portos**, respectivamente. Escolha a ordem entre Vermilion, Slateport, One Island e Lavender Port. Cada porto conta uma vez e a equipe do rival avança a cada vitória. [Quatro ordens testadas com Red, Leaf, Brendan e May no #226](../Aqui/ia6-kanto/portos-226/README.md).
 

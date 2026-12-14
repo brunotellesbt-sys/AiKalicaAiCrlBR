@@ -1,9 +1,11 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
 > [!CAUTION]
-> **Registro permanente dos 16 casos.** A IA 1 conferiu a [publicação do caso 13 no #240](ia1/pos-240/README.md) nas duas ROMs. A [revisão do caso 11](../provas-gen1-4/ia4/plantas-235/README.md) aguarda integração e publicação. Manter abertos os casos sem comprovação nas duas edições. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
+> **Registro permanente dos 16 casos.** A IA 1 conferiu a [publicação do caso 13 no #240](ia1/pos-240/README.md) nas duas ROMs. O [caso 15](../ia6-kanto/ocupacao-silph/README.md) passou na montagem local das duas edições e aguarda conferência da publicação. O [caso 11](../provas-gen1-4/ia4/plantas-235/README.md) tem provas sobre o #245. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
+
+**Atualização do #233.** A [regressão da IA 1 nas duas edições](ia1/v13/README.md) confirmou duas passagens a pé no mar em Water Path, 37.56, a partir de (15,8) e (18,19). O erro persiste após Continue. [Seis partidas em terra](ia1/v13/water-path.zip). A IA 2 mantém a edição do exterior. As margens 07–09 da Rota 12 seguem abertas. O convite do #243 passou nos quatro portos do #233. O #238 continua aberto nas demais cenas.
 
 ## Quem faz cada correção
 
@@ -11,7 +13,7 @@ Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As foto
 | --- | --- |
 | IA 1 | Integrar o par sobre a última main, verificar o resultado nas duas ROMs, recusar o aceite sem provas e conferir Jogar e Baixar conforme [#225](../../roms/README.md#entrega-de-cada-pr). |
 | IA 2 | Editar os exteriores 01–10 e 12–13, conduzir a auditoria 14 e cuidar dos NPCs da rua em 15. Inclui os três trechos da Rota 12. |
-| IA 3 | Conferir o lado marítimo de 03–10 e 12, ligações e Atlas, os interiores dos portos, desembarque e migração de saves. Conciliar com o [PR #233](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/233). |
+| IA 3 | Conferir o lado marítimo de 03–10 e 12, ligações e Atlas, os interiores dos portos, desembarque e migração de saves. Preservar a nova ligação do [PR #233](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/233). |
 | IA 4 | Começar pelo interior de Fallarbor em 11, redesenhar os oito ginásios extras e conferir a junção com a porta externa junto à IA 2. |
 | IA 5 | Revalidar habitats, encontros de terra e mar e indicações AREA afetadas por mudanças de água, margem, terreno ou acesso. [40 capturas no #230, quatro na Rota 10 após o #240 e quatro no ensaio do #233](../ia5-camaras-e-treino/habitats-234/README.md). Repetir a travessia completa após as obras. |
 | IA 6 | Garantir a presença única do rival em 16. Coordenar o gatilho de Saffron com a IA 2, testar os andares da Silph, as falas, portas e a continuidade da campanha. |
@@ -45,6 +47,8 @@ O primeiro número identifica o grupo e o segundo identifica o mapa. As coordena
 
 ### 03 · Pedras de mais de um tile
 
+A [varredura dos 38 mapas com o banco ativo](ia1/v13/README.md) encontrou uma segunda pedra sem a metade de cima em (1,47) e (2,47). Surf passa por cima, mas (1,48) e (2,48) barram a descida. Repetir as duas aproximações e o Continue na Rota 115.
+
 Na Rota 115, sobraram as partes direitas `0x349` e `0x351` em (7,42) e (7,43). À esquerda há água `0x170` em vez de `0x348` e `0x350`. Comparar com as pedras completas iniciadas em (9,41) e (11,38). A verificação histórica de [outra família de pedras](../../tools/hoenn/atlas_surf_slateport_rocks.py) não garante a integridade desta. Identificar o banco ativo e testar o conjunto inteiro em cada ocorrência, incluindo divisas e partes removidas.
 
 ### 10 · Cachoeira e rota inferior de Surf
@@ -53,7 +57,7 @@ O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fec
 
 ### 11 · Ginásios extras
 
-O autor relatou curvas repetidas e a foto mostrou as copas cortadas e o chão turquesa. A [comparação inicial da IA 1](ia1/pos-240/README.md) identificou repetições mesmo com os eixos espelhados. As [oito plantas comparadas sem decoração, as fotos e os testes](../provas-gen1-4/ia4/plantas-235/README.md) registram a mudança em 87.0–7 após o #240. O teste negativo rejeita os antigos fundos de Fallarbor e Lilycove, cortes na copa e objetos incompletos. A junção com a porta (14,22) de Fallarbor foi testada nos dois sentidos. O caso 01 continua aberto para a revisão externa.
+A [comparação inicial da IA 1](ia1/pos-240/README.md) confirmou curvas repetidas em espelho. A IA 4 refez os oito interiores e corrigiu as árvores de Fallarbor e Lilycove. [Plantas sem decoração, câmeras, mapas inteiros e provas do #235](../provas-gen1-4/ia4/plantas-235/README.md). O caso 01 permanece aberto para a calçada e a lateral externa do GYM. A porta (14,22) foi testada nos dois sentidos.
 
 Refazer curvas, distribuição de espaços, decisões de caminho e aproximação ao líder onde se repetirem. Reprovar cópia espelhada ou simples troca de tema. Verificar leitura do tipo, bases compatíveis com o piso, objetos completos, alcance dos treinadores sem atravessar decoração, batalha, insígnia, saída e retomada. Ver o [roteiro de execução](../ESBOCO-CAPTURAS-GEN1-4.md#ia-4--ginásios-extras-e-detecção-dos-treinadores).
 
@@ -94,7 +98,7 @@ No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pi
 
 O [controle da IA 1](ia1/pos-240/saffron.py) recusou seis das nove situações em cada edição do #240. [Resultados e repetição](ia1/pos-240/README.md).
 
-A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslocou os guardas 3 e 6 sem alterar a visibilidade. Os oito Rockets da rua usam `0x181B`, que permanece desligada no início e registra a vitória sobre Giovanni. A [condição de confronto](../../tools/hoenn/team_story_gates.c.inc) já exige seis insígnias de Kanto, Celadon e missões regionais. Falta aplicar a janela de ocupação aos atores.
+A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslocou os guardas 3 e 6 sem alterar a visibilidade. Os oito Rockets da rua usam `0x181B`, que permanece desligada no início e registra a vitória sobre Giovanni. A [condição de confronto](../../tools/hoenn/team_story_gates.c.inc) já exige seis insígnias de Kanto, Celadon e missões regionais. O #233 ainda exibia os guardas cedo em seis das nove fases de teste. A [etapa da IA 6](../ia6-kanto/ocupacao-silph/README.md) passou nas nove e nas doze aproximações por edição. As imagens originais ficam como controle negativo.
 
 | Estado | Resultado exigido |
 | --- | --- |
@@ -103,6 +107,8 @@ A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslo
 | Giovanni derrotado | Retirar os Rockets de forma definitiva, devolver os civis e manter a aliança em Hoenn. Não repetir recompensas ou reativar a ocupação. |
 
 Separar visibilidade de conclusão. Nunca ligar `FLAG_HIDE_SAFFRON_ROCKETS` cedo para esconder a equipe, pois isso adiantaria a campanha. Conferir os civis 9–14 (`0x181C`), as duas ordens regionais, saves antigos e uma partida retomada em cada fase. Preservar o [teste de vitória e aliança](../../tools/hoenn/validate_silph_connection.py).
+
+**Caso 16.** A [chamada por balsa](../ia6-kanto/chamada-portos/README.md) retirou o convite simultâneo dos quatro portos. O rival da Silph fica restrito à ocupação. A exclusividade nas demais cenas continua em revisão.
 
 ### 16 · Rival em vários lugares com Leaf
 

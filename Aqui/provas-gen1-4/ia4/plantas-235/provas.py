@@ -48,7 +48,7 @@ def chart(data, old, out):
         draw,
         (36, 38),
         "Ginásios extras   /   "
-        + ("Antes    #240" if old else "Novos percursos    #235"),
+        + ("Antes    #245" if old else "Novos percursos    #235"),
         31,
     )
     for j, (s, color) in enumerate(
@@ -102,7 +102,7 @@ def sheets(folder, out):
     title(d, (30, 34), "Fallarbor   /   87.3     •     posição (22, 52)", 28)
     for j, (name, f) in enumerate(
         [
-            ("Antes   /   #240", "antes/11.png"),
+            ("Antes   /   #245", "antes/11.png"),
             ("Agora   /   #235", "depois235/11.png"),
             ("Após SAVE e Continue", "lados/foto11-continue.png"),
         ]

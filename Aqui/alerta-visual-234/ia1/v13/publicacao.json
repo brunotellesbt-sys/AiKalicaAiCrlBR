@@ -1,0 +1,170 @@
+{
+  "jogar": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/",
+  "publicacao": {
+    "pr": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/233",
+    "merge": "f8c414d87e9e59ec9efdd19c72f480046b3b9d7d",
+    "revisao_publicada": "f8c414d87e9e59ec9efdd19c72f480046b3b9d7d",
+    "pages": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49293983656",
+    "teste_publico": "success",
+    "concluido_em": "2026-12-14T10:16:17-03:00"
+  },
+  "edicoes": {
+    "Normal": {
+      "sha256": "599fed98fefaef5633b9e05ff1a92f03e337e64ece7716c9ef602ba16d36d322",
+      "arquivo": "Pokemon-Journey-Gen1-4-Normal.gba",
+      "bytes": 33554432,
+      "sha256_base_243": "efda855c37a2b09c52efbdee3b2e1fd148923a93454ca3f5a541c1c71d5c1a02",
+      "sha256_jogar": "599fed98fefaef5633b9e05ff1a92f03e337e64ece7716c9ef602ba16d36d322",
+      "sha256_baixar": "599fed98fefaef5633b9e05ff1a92f03e337e64ece7716c9ef602ba16d36d322",
+      "sha256_bps": "42657bf3b321d2c03fdf383daa1264db29ddd4e30318811d435f638de4c2e24f",
+      "migracoes": 35,
+      "portos_com_saves_do_243": 4,
+      "cenas_repetidas": 10,
+      "diferencas_de_orientacao": [
+        {
+          "cena": "07.png",
+          "retangulo": [
+            81,
+            8,
+            95,
+            20
+          ]
+        }
+      ],
+      "mapas_com_mesmas_celulas_e_conexoes": [
+        "0.1",
+        "0.13",
+        "0.19",
+        "0.29",
+        "0.30",
+        "35.40",
+        "35.60",
+        "35.61",
+        "35.62",
+        "35.81",
+        "35.82",
+        "37.0",
+        "37.5",
+        "37.8",
+        "37.10",
+        "37.13",
+        "37.28",
+        "37.30",
+        "37.46",
+        "37.57",
+        "44.9",
+        "46.0",
+        "46.3",
+        "76.17",
+        "87.0",
+        "87.1",
+        "87.2",
+        "87.3",
+        "87.4",
+        "87.5",
+        "87.6",
+        "87.7"
+      ],
+      "nova_conexao": [
+        [
+          2,
+          -7,
+          24582
+        ],
+        [
+          1,
+          7,
+          23040
+        ]
+      ],
+      "atlas": {
+        "file": "atlas-gen1-4.png",
+        "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+      },
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba?sha256=599fed98fefaef5633b9e05ff1a92f03e337e64ece7716c9ef602ba16d36d322",
+      "sha256_publico": "599fed98fefaef5633b9e05ff1a92f03e337e64ece7716c9ef602ba16d36d322"
+    },
+    "Hard": {
+      "sha256": "c2e5536fa1a6b7def9f235beb3b881397f2f5384bb036ac6775bf5a5bbedadfc",
+      "arquivo": "Pokemon-Journey-Gen1-4-Hard.gba",
+      "bytes": 33554432,
+      "sha256_base_243": "672aa61a6009828f30d94163f229296f19fb3a46bcdf6164272b302d1d758045",
+      "sha256_jogar": "c2e5536fa1a6b7def9f235beb3b881397f2f5384bb036ac6775bf5a5bbedadfc",
+      "sha256_baixar": "c2e5536fa1a6b7def9f235beb3b881397f2f5384bb036ac6775bf5a5bbedadfc",
+      "sha256_bps": "e414ef219d8a189e7dff02694d6f17457b1f88c6fdc86fae8a91eed3ff548815",
+      "migracoes": 35,
+      "portos_com_saves_do_243": 4,
+      "cenas_repetidas": 10,
+      "diferencas_de_orientacao": [
+        {
+          "cena": "08.png",
+          "retangulo": [
+            17,
+            104,
+            31,
+            116
+          ]
+        }
+      ],
+      "mapas_com_mesmas_celulas_e_conexoes": [
+        "0.1",
+        "0.13",
+        "0.19",
+        "0.29",
+        "0.30",
+        "35.40",
+        "35.60",
+        "35.61",
+        "35.62",
+        "35.81",
+        "35.82",
+        "37.0",
+        "37.5",
+        "37.8",
+        "37.10",
+        "37.13",
+        "37.28",
+        "37.30",
+        "37.46",
+        "37.57",
+        "44.9",
+        "46.0",
+        "46.3",
+        "76.17",
+        "87.0",
+        "87.1",
+        "87.2",
+        "87.3",
+        "87.4",
+        "87.5",
+        "87.6",
+        "87.7"
+      ],
+      "nova_conexao": [
+        [
+          2,
+          -7,
+          24582
+        ],
+        [
+          1,
+          7,
+          23040
+        ]
+      ],
+      "atlas": {
+        "file": "atlas-gen1-4.png",
+        "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+      },
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba?sha256=c2e5536fa1a6b7def9f235beb3b881397f2f5384bb036ac6775bf5a5bbedadfc",
+      "sha256_publico": "c2e5536fa1a6b7def9f235beb3b881397f2f5384bb036ac6775bf5a5bbedadfc"
+    }
+  },
+  "atlas": {
+    "path": "atlas-gen1-4.png?sha256=b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5",
+    "bytes": 14304,
+    "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+  },
+  "provas": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/f8c414d87e9e59ec9efdd19c72f480046b3b9d7d/Aqui/provas-gen1-4/ia3/campanha-lunar/",
+  "metodo": "mGBA sem limitador e com texto FAST. Saves e posições preparados, retomadas de 35 partidas por edição e oito saves adicionais do #243 nos portos. O par alterou a conexão 90.0–96.6. Os defeitos de acabamento da Rota 12 e os demais casos do #234 continuam abertos. As provas cobrem trechos da campanha."
+}

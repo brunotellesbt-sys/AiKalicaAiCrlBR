@@ -1,5 +1,7 @@
 # IA 6 · Derrota e revanche nos quatro portos
 
+O ensaio desta página é histórico. A [repetição após o #240](../chamada-portos/README.md) usa o atendente para chamar o rival, com outras ROMs e novos registros.
+
 **[Alerta permanente #238 · caso 16](../../alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Com Leaf em Kanto, Brendan oferece o mesmo primeiro duelo nos quatro portos. A IA 6 deve garantir um único local ativo por personagem e etapa, inclusive entre cenas nativas e portos. Preservar a escolha da ordem, as quatro vitórias, a revanche e o Continue. Conferir os quatro protagonistas, as regiões de início e os saves antigos nas duas edições.
 
 **Perder preservou as vitórias anteriores.** A entrada do ginásio continuou bloqueada nas 16 derrotas. Depois de salvar e voltar pelo Continue, foi possível vencer no mesmo porto em todos os casos. Nos 12 casos em que ainda havia outro porto disponível, também testei vencer nele a partir do mesmo save de derrota. Só o porto vencido recebeu crédito. O ginásio abriu nas 28 vitórias.
@@ -38,8 +40,14 @@ Na ordem B, com 14 insígnias, a conversa do Scott começou antes do terceiro du
 
 Cada ZIP contém os 22 saves de pós-batalha da edição, as capturas e o arquivo `mgba.json` com comandos, estados, dados de batalha e hashes. A letra identifica a ordem e o número identifica a linha da tabela. Para jogar a partir da derrota em Slateport do exemplo, faça backup do seu save e abra uma cópia de `B3/derrota.sav` no mGBA com a ROM correspondente. O Continue começa no Centro Pokémon.
 
-Na raiz do repositório, execute o verificador com Python 3.11 ou superior. Ele reconstrói o início com os saves da IA 2, confere os registros, os setores das baterias e os golpes nas ROMs. O comando não executa o emulador. Se a versão de `roms/` mudar, acrescente `--roms` e o caminho da pasta do #228.
+Na raiz do repositório, execute o verificador com Python 3.11 ou superior. Ele reconstrói o início com os saves da IA 2, confere os registros, os setores das baterias e os golpes nas ROMs. O comando não executa o emulador. Como a pasta de downloads já inclui Lavender, extraia os dois arquivos do #228 em uma pasta separada.
 
 ```sh
-python3 -B Aqui/ia6-kanto/portos-228/conferir_revanche.py
+set -eu
+base228=$(mktemp -d)
+for ed in Normal Hard; do
+  file=Pokemon-Journey-Gen1-4-$ed.gba
+  git show "6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593:roms/$file" > "$base228/$file"
+done
+python3 -B Aqui/ia6-kanto/portos-228/conferir_revanche.py --roms "$base228"
 ```

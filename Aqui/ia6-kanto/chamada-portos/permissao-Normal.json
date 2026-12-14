@@ -1,0 +1,440 @@
+{
+  "rom": "efda855c37a2b09c52efbdee3b2e1fd148923a93454ca3f5a541c1c71d5c1a02",
+  "coordenadas": [
+    24,
+    16
+  ],
+  "missoes": [
+    1478,
+    1479,
+    1480,
+    1481,
+    1482,
+    1483,
+    1484,
+    1485,
+    1486,
+    1487,
+    1488,
+    1489,
+    1490,
+    1491,
+    1492,
+    1493,
+    1494,
+    1495,
+    1496
+  ],
+  "fases": {
+    "zero": {
+      "antes": {
+        "kanto": 0,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          0,
+          0
+        ],
+        "celadon": false,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "apos_continue": {
+        "kanto": 0,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          0,
+          0
+        ],
+        "celadon": false,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "base": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "save": "b0084ed82a1ce8072f143a000ccfc0c2562418882877e670155c74473e25c5ad"
+    },
+    "seis-mistas": {
+      "antes": {
+        "kanto": 3,
+        "hoenn": 3,
+        "mascaras": [
+          7,
+          7,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "apos_continue": {
+        "kanto": 3,
+        "hoenn": 3,
+        "mascaras": [
+          7,
+          7,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "base": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "save": "bec098222a577fc1fcc4bcde4633fc759dbd14a5e109743980ee9c4503a15167"
+    },
+    "cinco-kanto": {
+      "antes": {
+        "kanto": 5,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          143,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "apos_continue": {
+        "kanto": 5,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          143,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "base": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "save": "58073e1011a6fb64bf85ae1f42c22211890e0bb09f2a7d171d3ee5aca32a624f"
+    },
+    "seis-sem-celadon": {
+      "antes": {
+        "kanto": 6,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          159,
+          0
+        ],
+        "celadon": false,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "apos_continue": {
+        "kanto": 6,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          159,
+          0
+        ],
+        "celadon": false,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "base": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "save": "e9528a2710c59a5448ba6eef9a56372f66b22ec86c3a8fe31ffc7c1265fdf4b9"
+    },
+    "seis-sem-missao": {
+      "antes": {
+        "kanto": 6,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          159,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "apos_continue": {
+        "kanto": 6,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          159,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "base": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "save": "2378fe195aa89eda6b9bc734710846513fe62a8d0a57fc7d4d1b6ef38e151ba7"
+    },
+    "seis-sem-fuji": {
+      "antes": {
+        "kanto": 6,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          159,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "apos_continue": {
+        "kanto": 6,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          159,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": false,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": false,
+        "coerente": false
+      },
+      "base": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "save": "265dbb0569a38d87e549fdf16f5e554dbf5279cb34e3cccfcf5df372eca8ab19"
+    },
+    "seis": {
+      "antes": {
+        "kanto": 6,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          159,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": true,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": true,
+        "coerente": true
+      },
+      "apos_continue": {
+        "kanto": 6,
+        "hoenn": 0,
+        "mascaras": [
+          0,
+          159,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": true,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": true,
+        "coerente": true
+      },
+      "base": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "save": "a2643e0c5f0510136fb3adcfb18334de6b0cd997b671164f9eadad9f0a9d35d2"
+    },
+    "seis-outra-ordem": {
+      "antes": {
+        "kanto": 6,
+        "hoenn": 8,
+        "mascaras": [
+          255,
+          246,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": true,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": true,
+        "coerente": true
+      },
+      "apos_continue": {
+        "kanto": 6,
+        "hoenn": 8,
+        "mascaras": [
+          255,
+          246,
+          0
+        ],
+        "celadon": true,
+        "silph_liberada": true,
+        "vitoria_181b": false,
+        "ocultar_civis_181c": true,
+        "rockets_na_camera": [
+          1,
+          2,
+          4
+        ],
+        "civis_na_camera": [],
+        "ocupacao_esperada": true,
+        "coerente": true
+      },
+      "base": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
+      "save": "f1b7822da148a8f7873ddb5f6ae3e73d239a7cce6639c925c6f96cdbd04db0e6"
+    },
+    "apos-vitoria": {
+      "antes": {
+        "kanto": 8,
+        "hoenn": 8,
+        "mascaras": [
+          255,
+          255,
+          255
+        ],
+        "celadon": true,
+        "silph_liberada": true,
+        "vitoria_181b": true,
+        "ocultar_civis_181c": false,
+        "rockets_na_camera": [],
+        "civis_na_camera": [
+          10
+        ],
+        "ocupacao_esperada": false,
+        "coerente": true
+      },
+      "apos_continue": {
+        "kanto": 8,
+        "hoenn": 8,
+        "mascaras": [
+          255,
+          255,
+          255
+        ],
+        "celadon": true,
+        "silph_liberada": true,
+        "vitoria_181b": true,
+        "ocultar_civis_181c": false,
+        "rockets_na_camera": [],
+        "civis_na_camera": [
+          10
+        ],
+        "ocupacao_esperada": false,
+        "coerente": true
+      },
+      "base": "5ad956938b038715a7fce04f02fff80825404e05aec472dae079d2588b151ab9",
+      "save": "06b173776c73efb0ee2b6b0008277d34b9e68d9524777ada2fdd3b224c63bf1b"
+    }
+  }
+}
