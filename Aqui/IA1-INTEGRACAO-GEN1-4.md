@@ -8,7 +8,7 @@ A [etapa dos ginásios](../mods/hoenn/gen1-4-plantas/README.md) recebe o par da 
 
 ## IA 6 · Caso 15 sobre o #233
 
-A [etapa da Silph](../mods/hoenn/gen1-4-ocupacao-silph/README.md) recebe o par lunar preservado pelo #244. [Provas no mGBA](ia6-kanto/ocupacao-silph/README.md) em três fases, incluindo derrota e retorno, Cartão, rival, saves antigos e aliança em Hoenn. Player local comparado com os dois downloads e com o Atlas v13 preservado. Após o merge, comparar os arquivos do Pages com Normal `a4403100` e Hard `834bf3cb`. A IA 2 mantém a conferência visual da rua. Water Path e Rota 115 continuam na lista da [auditoria v13](alerta-visual-234/ia1/v13/README.md).
+A [etapa da Silph](../mods/hoenn/gen1-4-ocupacao-silph/README.md) recebe o par lunar preservado pelo #244. [Provas no mGBA](ia6-kanto/ocupacao-silph/README.md) em três fases, incluindo derrota e retorno, Cartão, rival, saves antigos e aliança em Hoenn. Player local comparado com os dois downloads e com o Atlas v13 preservado. A IA 1 [conferiu o Pages do #245](alerta-visual-234/ia1/v13/publicacao-245.json). A Normal `a4403100`, a Hard `834bf3cb` e o Atlas `b906f347` coincidiram com os arquivos locais. A [repetição de 24 partidas em Water Path](alerta-visual-234/ia1/v13/DESEMBARQUE.md) manteve os resultados do #233. A IA 2 mantém a conferência visual da rua. Water Path e Rota 115 continuam na lista da [auditoria v13](alerta-visual-234/ia1/v13/README.md).
 
 ## #233 · Moon-Dream sobre o #243
 

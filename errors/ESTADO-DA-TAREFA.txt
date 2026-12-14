@@ -6,6 +6,12 @@ Revisados os avisos #225, #234, #235, #236 e #238. O caso 11 abrange 87.0–7. A
 
 Base 7d8ae044. A montagem em mods/hoenn/gen1-4-plantas/ gera Normal `661b62ff` e Hard `fcd3dd70` em roms/. Conferir SHA256SUMS, o player e as provas em Aqui/provas-gen1-4/ia4/plantas-235/. As árvores ficam em 0x4F0000 e 0x4F1000, fora das áreas usadas pela v13 e pela Silph. O Continue encaminha à rotina anterior. Manter os testes de piso, caminhos em espelho e saves legados. O #225 exige as duas ROMs e todos os guias afetados em cada entrega. Revalidar a main antes do merge e os downloads do Pages depois da publicação.
 
+14/12/2026 · IA 1 · Silph publicada e desembarque em Water Path
+
+Pedido literal — “continue para o próximo pr”. Integração do #245 concluída. A IA 1 reproduziu a montagem sobre o #244 e conferiu Normal a4403100, Hard 834bf3cb e Atlas b906f347 no Pages. Nove fases da Silph e 12 entradas por edição, com derrota, vitória, retomada e aliança em Hoenn. As oito partidas dos portos passaram. Testes por trecho com posições preparadas.
+
+Pendente no #234 — Water Path, 37.56, mantém Surf sobre a grama em (15,9) e (18,20). Saída confirmada com ↑ → ↑ ← e Continue. As 24 baterias deram os mesmos percursos nos pares do #233 e #245. Esta entrega só acrescenta regressão e documentação. A IA 2 mantém a correção da margem e a revisão da rua de Saffron. Repetir a navegação e a leitura dos saves após o reparo. Rota 115, ginásios e cenas do rival continuam em aberto. Provas em Aqui/alerta-visual-234/ia1/v13/DESEMBARQUE.md e publicacao-245.json na mesma pasta.
+
 14/12/2026 · IA 6 · Saffron e Silph na v13
 
 Pedido literal — “continue”. Após a chamada por balsa do #243, a IA 6 concluiu a lógica e as provas locais do #236. A montagem inclui Moon-Dream do #233 e a auditoria do #244 em 76560457. Revistos #225, #234, #235, #236 e #238. Fontes e BPS em mods/hoenn/gen1-4-ocupacao-silph. Evidências e reprodução em Aqui/ia6-kanto/ocupacao-silph.
