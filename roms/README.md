@@ -9,6 +9,8 @@
 | [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `a4403100` | Saffron civil até a missão da Silph. Mantém Moon-Dream e a chamada por balsa. |
 | [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `834bf3cb` | Mesma janela da Silph, com a dificuldade Hard. |
 
+**Water Path em Six Island.** Nas duas Gen 1–4 acima, ainda é possível salvar com Surf na grama ou a pé sobre a água. O [guia de recuperação](../Aqui/provas-gen1-4/ia3/water-path/README.md) mostra a saída por posição. A rodada da IA 3 acrescentou testes e provas dos [três portos](../Aqui/provas-gen1-4/ia3/portos-234/README.md). Os dois GBAs e as somas continuam os do #245.
+
 **Saffron.** Use o Continue de uma cópia da bateria. Antes da missão, saves nos andares superiores mostram um aviso e voltam ao saguão. Com seis insígnias de Kanto, Celadon e as demais missões cumpridas, os Rockets permanecem até Giovanni perder. [BPS sobre o #233](../mods/hoenn/gen1-4-ocupacao-silph/README.md) · [Provas e compatibilidade](../Aqui/ia6-kanto/ocupacao-silph/README.md).
 
 **Praia de Moon-Dream.** Guarde uma cópia do save, escolha Continue e salve pelo menu. Saia de Lavender em Surf e contorne os recifes ao norte em direção a leste. A praia leva a Cresselia e Darkrai. A antiga entrada próxima de Five Island leva a Shaymin. As capturas exigem 24 insígnias.

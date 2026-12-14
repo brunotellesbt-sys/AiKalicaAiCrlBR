@@ -6,6 +6,8 @@
 
 **Prioridade imediata de 14/12.** A IA 2 assume os exteriores 01–10, 12–13 e a auditoria de ledges 14. A IA 3 confere a costa, a ligação em Surf ao norte e ao sul sob a cachoeira, portos e saves. A IA 4 começa pelo ginásio de Fallarbor e redesenha os oito extras (#235). A IA 5 confere encontros e AREA. A IA 6 garante a presença única do rival em todos os mapas por etapa (#238) e coordena o evento da Silph com a IA 2 na rua de Saffron (#236). A IA 1 exige provas no par integrado. Reabrir trechos afetados mesmo se já contados em auditorias anteriores. Preservar a divisão de escrita da planilha.
 
+**14/12 · Entrega da IA 3 no #245.** [Portos, casos 05, 06 e 12](provas-gen1-4/ia3/portos-234/README.md) e [Water Path, mapa 37.56](provas-gen1-4/ia3/water-path/README.md) têm novas provas nas duas edições. A IA 2 mantém os exteriores. A IA 3 repete portas, Surf e saves após os ajustes. A IA 5 verifica a distribuição de espécies afetada. Os casos 03, 04 e 07–10 ainda precisam de travessias e revisão das margens.
+
 > [!WARNING]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
 > Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.

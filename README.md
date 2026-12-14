@@ -2,6 +2,8 @@
 
 **Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. A presença do rival em outras cenas e os demais casos seguem em revisão.
 
+**Six Island.** Se o personagem continuar surfando na grama ou andando no mar após carregar uma partida, veja [como desembarcar em Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md).
+
 [Gen 1–4 Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS) · [Guia de downloads](roms/README.md)
 
 Em Saffron, a Equipe Rocket só ocupa a cidade a partir da sexta insígnia de Kanto, com Celadon e as missões regionais concluídas. Os civis voltam após a vitória na Silph.
