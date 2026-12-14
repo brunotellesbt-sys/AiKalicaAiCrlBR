@@ -38,6 +38,15 @@ def edits():
         yield (37, 0), x, 29, 0x3426 + x % 2, middle
 
 
+def deck_attribute(rom):
+    # O banco de Pallet também serve a Rota 21 Norte. Somente a ponte
+    # (18,25) usa 0x305. Usar a camada do tablado 0x2DA sem trocar 0x71.
+    layout = pointer(rom, map_header(rom, 0x2500))
+    secondary = pointer(rom, layout + 20)
+    attributes = pointer(rom, secondary + 16)
+    return attributes + (0x305 - 640) * 4
+
+
 def transform(source):
     buf = bytearray(source)
     sheet = source[ART : ART + 2560]
@@ -64,6 +73,10 @@ def transform(source):
         ):
             raise ValueError((room, x, y, "terreno divergente"))
         struct.pack_into("<H", buf, at, new)
+    attribute = deck_attribute(source)
+    if struct.unpack_from("<I", source, attribute)[0] != 0x71:
+        raise ValueError("Ponte sul de Pallet inesperada")
+    struct.pack_into("<I", buf, attribute, 0x20000071)
     return bytes(buf)
 
 
