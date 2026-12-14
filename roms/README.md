@@ -6,8 +6,8 @@
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `829b33b4` | Passagem, ponte do porto e copas em Pallet, baía da Rota 115 e personagens da Rota 10. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `ece01557` | Mesmas correções, preservando a dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `13ccd643` | Passagem, ponte do porto e copas em Pallet, baía da Rota 115 e personagens da Rota 10. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `48c825e2` | Mesmas correções, preservando a dificuldade Hard. |
 
 [Hashes completos](SHA256SUMS) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 

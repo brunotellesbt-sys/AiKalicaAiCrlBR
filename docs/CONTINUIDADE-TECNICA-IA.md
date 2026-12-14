@@ -2,9 +2,9 @@
 
 Pedido literal — “Continue seu trabalho agora.”
 
-Base ae3288b4 com o alerta #234 do PR #237 integrado. Branch work/ia2-npc-rota10-gen1-4. Montagem com a camada da ponte de Pallet corrigida após o #230 com o gráfico de dez poses reorganizado, passagem a pé em (13,27), união das copas com a Rota 21 Norte e remoção de meia rocha em (7,42–43). Ensaios locais na Normal com SAVE e Continue. Falta repetir as provas na dupla final, conferir o cais e o jogador web e abrir PR. Manter os demais casos do #234 abertos.
-829b33b4af1593502889239abdc46752bbad45a53b4f060b384d8d97d7e0ab82  Pokemon-Journey-Gen1-4-Normal.gba
-ece015576ef24b14f6df0b94e211831c1cea60e9c1f96b814475e555a41f0fa2  Pokemon-Journey-Gen1-4-Hard.gba
+Base ae3288b4 com o alerta #234 do PR #237 integrado. Branch work/ia2-npc-rota10-gen1-4. Montagem com a camada da ponte de Pallet corrigida após o #230 com o gráfico de dez poses reorganizado, passagem a pé em (13,27), união das copas com a Rota 21 Norte e remoção dos fragmentos em (7,42–43) e (1–2,48). Ensaios locais na Normal com SAVE e Continue. Falta repetir as provas na dupla final, conferir o cais e o jogador web e abrir PR. Manter os demais casos do #234 abertos.
+13ccd6432fc8d26189fa5f19120fc252918b62184d4ea507551a2b2e9612f205  Pokemon-Journey-Gen1-4-Normal.gba
+48c825e2cc0ab907a781c78c3d4ecfae68924a93f0a839e080787c88a56cbf8d  Pokemon-Journey-Gen1-4-Hard.gba
 
 ## 14/12/2026 · IA 2 · Alerta permanente #234
 

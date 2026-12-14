@@ -27,6 +27,9 @@ def edits():
     # Água da baía. Não ocupar a coluna navegável x=6 com uma rocha nova.
     for y, old in [(42, 0x0749), (43, 0x0751)]:
         yield (0, 30), 7, y, old, 0x1170
+    # Fragmento horizontal ao sul, também visível no mGBA.
+    for x, old in [(1, 0x0750), (2, 0x0751)]:
+        yield (0, 30), x, 48, old, 0x1170
     # Retirar três árvores completas. Deixar o centro livre entre os canteiros.
     for x in range(12, 18):
         for y, top in enumerate((0x340E, 0x341E, 0x3426), 27):
