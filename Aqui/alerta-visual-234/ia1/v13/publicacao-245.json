@@ -1,0 +1,162 @@
+{
+  "jogar": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/",
+  "publicacao": {
+    "pr": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/245",
+    "merge": "7d8ae0441ee374efbdb4cc5c10c242b8b4f58ac5",
+    "revisao_publicada": "7d8ae0441ee374efbdb4cc5c10c242b8b4f58ac5",
+    "pages": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49299172716",
+    "teste_publico": "success",
+    "concluido_em": "2026-12-14T10:42:39-03:00"
+  },
+  "edicoes": {
+    "Normal": {
+      "arquivo": "Pokemon-Journey-Gen1-4-Normal.gba",
+      "sha256": "a44031003c1b99ca375ec176bd38ac5fcd0e7e2832439720a57e4123b5f9c662",
+      "sha256_233": "599fed98fefaef5633b9e05ff1a92f03e337e64ece7716c9ef602ba16d36d322",
+      "sha256_bps": "202576fa9477834bd20524f73a27f23fda75345161593abcf4e41adae6ffd758",
+      "sha256_jogar": "a44031003c1b99ca375ec176bd38ac5fcd0e7e2832439720a57e4123b5f9c662",
+      "sha256_baixar": "a44031003c1b99ca375ec176bd38ac5fcd0e7e2832439720a57e4123b5f9c662",
+      "atlas": {
+        "file": "atlas-gen1-4.png",
+        "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+      },
+      "scripts_alterados": [
+        [
+          35,
+          47
+        ],
+        [
+          35,
+          48
+        ],
+        [
+          35,
+          49
+        ],
+        [
+          35,
+          50
+        ],
+        [
+          35,
+          51
+        ],
+        [
+          35,
+          52
+        ],
+        [
+          35,
+          53
+        ],
+        [
+          35,
+          54
+        ],
+        [
+          35,
+          55
+        ],
+        [
+          35,
+          56
+        ],
+        [
+          35,
+          57
+        ],
+        [
+          35,
+          58
+        ],
+        [
+          37,
+          10
+        ]
+      ],
+      "cabecalhos": 2048,
+      "portos_retomados": 4,
+      "mapas_da_ia5": 32,
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba?sha256=a44031003c1b99ca375ec176bd38ac5fcd0e7e2832439720a57e4123b5f9c662",
+      "sha256_publico": "a44031003c1b99ca375ec176bd38ac5fcd0e7e2832439720a57e4123b5f9c662"
+    },
+    "Hard": {
+      "arquivo": "Pokemon-Journey-Gen1-4-Hard.gba",
+      "sha256": "834bf3cb5f6c75b206c6bf53c76b1ce4d3c9a9247bf56e902d9ca671ec63bece",
+      "sha256_233": "c2e5536fa1a6b7def9f235beb3b881397f2f5384bb036ac6775bf5a5bbedadfc",
+      "sha256_bps": "c1f8c0f02a6f66680e71a9a08202d8bfdc2c02299a1df9b2aa430fad70552772",
+      "sha256_jogar": "834bf3cb5f6c75b206c6bf53c76b1ce4d3c9a9247bf56e902d9ca671ec63bece",
+      "sha256_baixar": "834bf3cb5f6c75b206c6bf53c76b1ce4d3c9a9247bf56e902d9ca671ec63bece",
+      "atlas": {
+        "file": "atlas-gen1-4.png",
+        "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+      },
+      "scripts_alterados": [
+        [
+          35,
+          47
+        ],
+        [
+          35,
+          48
+        ],
+        [
+          35,
+          49
+        ],
+        [
+          35,
+          50
+        ],
+        [
+          35,
+          51
+        ],
+        [
+          35,
+          52
+        ],
+        [
+          35,
+          53
+        ],
+        [
+          35,
+          54
+        ],
+        [
+          35,
+          55
+        ],
+        [
+          35,
+          56
+        ],
+        [
+          35,
+          57
+        ],
+        [
+          35,
+          58
+        ],
+        [
+          37,
+          10
+        ]
+      ],
+      "cabecalhos": 2048,
+      "portos_retomados": 4,
+      "mapas_da_ia5": 32,
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba?sha256=834bf3cb5f6c75b206c6bf53c76b1ce4d3c9a9247bf56e902d9ca671ec63bece",
+      "sha256_publico": "834bf3cb5f6c75b206c6bf53c76b1ce4d3c9a9247bf56e902d9ca671ec63bece"
+    }
+  },
+  "atlas": {
+    "path": "atlas-gen1-4.png?sha256=b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5",
+    "bytes": 14304,
+    "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+  },
+  "provas": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/7d8ae0441ee374efbdb4cc5c10c242b8b4f58ac5/Aqui/ia6-kanto/ocupacao-silph/",
+  "metodo": "Ocupação de Saffron e Silph no mGBA com texto FAST, sem limitador. Posições e pré-requisitos preparados. Nove fases, doze entradas, travessia, civis, andares, Cartão, rival, abandono, derrota e vitória, aliança e oito retomadas nos portos do #243. Testes por trecho. Water Path, Rota 115, ginásios e as demais cenas do rival seguem em revisão."
+}
