@@ -1,10 +1,10 @@
 # Progressão da campanha e atualizações costeiras
 
-**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. Os demais casos continuam pendentes.
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. A presença do rival fora dos portos e os demais casos seguem em revisão.
 
 ## Distribuição da Gen 1–4
 
-O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228, as curvas do #232 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). Sobre o [par do #230](gen1-4-golpes-manuais/manifest.json), o player reorganiza os blocos do gráfico 0x117. O [manifesto final](gen1-4-npc-117/manifest.json) define Normal `30315563` e Hard `1e27b76e`. A comparação byte a byte com `roms/` passou na montagem local.
+O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228, as curvas do #232 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). Sobre o [par do #230](gen1-4-golpes-manuais/manifest.json), o player reorganiza os blocos do gráfico 0x117. A [chamada por balsa](gen1-4-chamada-portos/README.md) usa o [par do #240](gen1-4-npc-117/manifest.json). O [manifesto final](gen1-4-chamada-portos/manifest.json) define Normal `efda855c` e Hard `672aa61a`. A comparação byte a byte com `roms/` passou na montagem local.
 
 A IA 1 [comparou as publicações do #232 e do #230](../../Aqui/integracao-ia1-pos-228/README.md) com as respectivas montagens e repetiu as equipes nas cópias privadas de 96.6. A campanha do #230 permanece na v12.
 
