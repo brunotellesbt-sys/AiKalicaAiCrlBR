@@ -11,6 +11,10 @@ Baixei os dois GBAs e o Atlas de cada publicação. A combinação das curvas e 
 
 Na cópia de teste, o índice 96.6 funciona com a posição física do jogador, o GPS, o habitat 76.18 e os dois níveis do Atlas. Conferimos os 533 mapas, a AREA, os encontros e 70 partidas com SAVE e Continue. Antes de liberar a costa, as IAs 1, 3 e 4 ainda precisam substituir as reservas de teste pela montagem definitiva. Repetir os ensaios no binário final com a IA 5 e incluir fuga por item e viagem rápida.
 
+## IA 5 · Ao integrar uma mudança de costa
+
+Usar a [regressão de habitats do #234](ia5-camaras-e-treino/habitats-234/README.md) nas duas saídas. Após o merge do #240 em e5ccb195, as células e conexões dos 32 mapas coincidiram com o #230. Os 92 quadros da AREA permaneceram iguais e as quatro capturas da Rota 10 passaram pelo Continue nas duas edições. Para o #233 de 772b909b sobre o #228, conferir de novo na montagem final o habitat 76.18 em 96.6, o ponto 131 dos dois peixes e as posições de Cresselia, Darkrai e Shaymin. Manter os saves de cada versão identificados.
+
 ## IA 5 · Golpes dos treinadores após o #232
 
 A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #232 antes do ajuste dos treinadores. O [par do #230](../mods/hoenn/gen1-4-golpes-manuais/manifest.json) contém Normal `9b53fa78` e Hard `968917b6`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A [conferência do Pages](integracao-ia1-pos-228/provas/publicacao-230.json) passou após o merge.

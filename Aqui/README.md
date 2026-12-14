@@ -14,6 +14,8 @@
 
 [IA 5 · Golpes pelo nível e equipes de Dianne e Owen](ia5-camaras-e-treino/golpes/manuais/README.md)
 
+[IA 5 · Capturas nas duas edições, AREA e trechos que exigem nova prova após as obras do #234](ia5-camaras-e-treino/habitats-234/README.md)
+
 [IA 4 · Noroeste e nordeste das cavernas](provas-gen1-4/ia4/curvas/README.md) · [Montagem sobre o #228](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Par jogável](../roms/README.md)
 
 [Harden, rivais e 48 saves da IA 1](integracao-ia1-pos-221/README.md) · [Baixar as edições publicadas e conferir os hashes](../roms/README.md) · [Ajuste da IA 6 para os golpes dos rivais](ia6-kanto/golpes-rivais/README.md)
