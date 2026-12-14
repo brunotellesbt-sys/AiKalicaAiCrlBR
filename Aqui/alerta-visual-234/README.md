@@ -5,6 +5,15 @@
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
+## Conferência da IA 2 sobre o #246
+
+[Antes e depois, mapas inteiros, saves e comandos](../provas-ia2-gen1-4/alerta-234/README.md) · [Controle automático](../../tools/hoenn/test_gen1_4_pallet_rota115.py)
+
+- **03.** Na Rota 115, atravesse as duas linhas em (7,42–43) e a segunda abertura em (1–2,48). Reprovar fragmentos em qualquer dos 38 mapas do mesmo banco, inclusive nas divisas.
+- **05 e 12.** Em Pallet, a porta deve funcionar a pé, o personagem deve aparecer inteiro em Surf e o passo (13,26) → (13,27) deve ter volta. Olhar para a cerca dos dois lados da divisa com a Rota 21 Norte. Repetir o teste com a janela antiga salva.
+- **Water Path.** Reprovar tanto caminhar sobre o mar quanto surfar em terra, inclusive logo ao abrir Continue. Os 24 saves anteriores e 16 situações dos quatro protagonistas passaram nas duas edições somadas. Preservar o acesso ao Elixir.
+- **Continuam reprovados na triagem visual** os contatos retos de grama com água em Cinnabar (37.8, x=22, y=6), na Rota 12 (37.30, x=19, y=36–39, 56–59 e 84–88) e em 37.61 (x=66, y=2–4). A IA 2 mantém esses cinco trechos em revisão. Os outros relatos e as fotos de referência continuam abaixo.
+
 **Atualização do #233.** A [regressão da IA 1 nas duas edições](ia1/v13/README.md) confirmou duas passagens a pé no mar em Water Path, 37.56, a partir de (15,8) e (18,19). O erro persiste após Continue. [Seis partidas em terra](ia1/v13/water-path.zip). Na volta, o Surf pode continuar em terra. [Saída em quatro passos e saves com a montaria](ia1/v13/DESEMBARQUE.md). A IA 2 mantém a edição do exterior. As margens 07–09 da Rota 12 seguem abertas. O convite do #243 passou nos quatro portos do #233. O #238 continua aberto nas demais cenas.
 
 ## Quem faz cada correção

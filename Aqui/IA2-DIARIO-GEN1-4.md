@@ -1,6 +1,12 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
-**Rota 10 · [controle do caso 13](alerta-visual-234/README.md#controle-negativo-do-caso-13).** O quadro de 16 × 32 dos NPCs 5 e 3 chega à memória de vídeo com apenas dez linhas contendo pixels. A verificação local rejeitou o mesmo quadro nas duas edições. Corrigir o gráfico compartilhado e revisar as 17 referências em 12 mapas.
+## 14/12/2026 · Pallet, Rota 115 e Water Path
+
+[Galeria e testes nas duas edições](provas-ia2-gen1-4/alerta-234/README.md). Sobre o par do #245, 44 células mudaram. A ponte de Pallet conserva dois níveis e usa outra camada de desenho. O Continue recupera a janela salva nos três mapas e na Rota 21 Norte. A segunda rodada incorporou os 24 saves de Water Path publicados no #246. Também passaram os oito cenários por edição com os quatro protagonistas, os caminhos de volta e as três capturas de controle. O gráfico de NPC do #240 passou nos dois atores da Rota 10, sem reaplicar o ensaio antigo.
+
+A seguir, revisar as cinco margens assinaladas, o desenho dos portos e a ligação oeste de Fallarbor. Para o caso 14, testar ida e volta e retirar apenas ledges que deixam um sentido sem passagem alternativa. Continuam separadas a planta dos oito ginásios da IA 4 (#235) e as cenas do rival da IA 6 (#238).
+
+**Histórico anterior ao #240 · Rota 10 · [controle do caso 13](alerta-visual-234/README.md#controle-negativo-do-caso-13).** O quadro de 16 × 32 dos NPCs 5 e 3 chega à memória de vídeo com apenas dez linhas contendo pixels. A verificação local rejeitou o mesmo quadro nas duas edições. Corrigir o gráfico compartilhado e revisar as 17 referências em 12 mapas.
 
 ## 14/12 · Correções prioritárias dos exteriores
 

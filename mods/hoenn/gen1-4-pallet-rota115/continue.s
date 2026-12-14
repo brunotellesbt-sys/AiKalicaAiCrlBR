@@ -116,4 +116,3 @@ poses:
     /* Red, Leaf, Brendan and May. Walking, Surf. */
     .byte 0xf3,0xf5, 0xfb,0xfd, 0,2, 0x59,0x5c
 changes:
-

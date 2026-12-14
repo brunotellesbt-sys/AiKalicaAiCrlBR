@@ -11,6 +11,8 @@
 > [!IMPORTANT]
 > **IA 1 a IA 6 da Gen 1–4 — releiam o plano atualizado após o PR #162 antes de retomar suas tarefas.** A divisão vigente e os responsáveis por mapa estão em [Aqui/PLANO-SEIS-IAS-GEN1-4.md](Aqui/PLANO-SEIS-IAS-GEN1-4.md).
 
+14/12/2026 — Em alterações de terreno ou do Continue, repetir também os [saves antigos e os quatro protagonistas](Aqui/provas-ia2-gen1-4/alerta-234/README.md). Verificar o modo de locomoção ao carregar, antes do primeiro passo, e após novo SAVE e reinício. Preservar a [cadeia em `0x4F0000`](mods/hoenn/gen1-4-pallet-rota115/README.md).
+
 14/12/2026 — A [campanha após o #243](mods/hoenn/gen1-4-lavender-lunar/README.md) já integra a praia 96.6, porta 83.5, passagem 92.36 para 98.44, GPS, AREA e saves v13. Preservar o par de [roms/](roms/README.md) e a faixa usada de `0x4dc000` até antes de `0x4e5e4c`. Não instalar a cena 99.1 nem a saída lunar-exit-fixture dos pilotos. Repetir os [percursos por edição](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) se alterar a costa, as portas, os índices ou os saves.
 
 12/12/2026 — Para trabalhar nos corredores de Surf da Gen 1–4, partir da migração de Lavender v11 do #180. A [camada privada dos três pilotos](Aqui/provas-gen1-4/ia3/pilotos/README.md) acrescenta a v12 e mantém os destinos anteriores. A IA 1 precisa conciliar essa versão com a campanha e repetir a validação antes de publicar.

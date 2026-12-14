@@ -6,6 +6,8 @@
 
 **IA 6 · [Ocupação da Silph](ia6-kanto/ocupacao-silph/README.md).** O caso 15 passou na Normal e na Hard após o #233. IA 2 continua com a revisão da rua. O caso 16 recebeu a [chamada no cais](ia6-kanto/chamada-portos/README.md) e o limite da cena do 7º andar. Restam as demais cenas nativas.
 
+**[Pallet, Rota 115 e Water Path](provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. A IA 5 pode conferir as capturas de Pelipper, Lanturn e Pachirisu no diretório `habitats/` de cada edição dentro do ZIP.
+
 > [!WARNING]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
 > Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.
