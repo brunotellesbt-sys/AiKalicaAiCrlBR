@@ -1,4 +1,4 @@
-"""Reconcile the Gen 1–4 capture batteries, native rolls, AREA and both compiled builds."""
+"""Reconcile the Gen 1–4 capture batteries, native rolls, AREA and the three pinned builds."""
 
 import argparse
 import csv
@@ -110,15 +110,29 @@ def menu(data, log, lunar, read):
             image(read(f"dex/campanha-{dex}-pagina-{page}.png"))
         if dex in (456, 457):
             assert n == (131 if lunar else 130) and item["centros_conferidos"] == n
+            for index in (32, 99, 130):
+                image(read(f"dex/campanha-{dex}-zoom-{index}.png"))
 
 
-def check_ed(archive, ed, data, hashes, lunar):
+def check_ed(archive, ed, data, hashes, version):
+    lunar = version == "#233"
+    root = ("pos-240/" if version == "#240" else "") + ed + "/"
+    lanes = LUNAR if lunar else LANES
+    if version == "#240":
+        lanes = {name: LANES[name] for name in ("10-terra", "10-mar")}
     validate(data, lunar)
     expected = hashes[ed]["rom_sha256"]
     seed = (SEEDS / f"24-insignias/{ed.lower()}-24-insignias.sav").read_bytes()
-    prefix = f"{ed}/" + ("proposta/" if lunar else "")
+    prefix = root + ("proposta/" if lunar else "")
+
+    # The #240 menu frames are byte-identical to #230. Keep one copy plus the new hashes.
+    shared = json.loads(archive.read(root + "dex.json")) if version == "#240" else {}
 
     def read(name):
+        if version == "#240" and name.startswith("dex/"):
+            raw = archive.read(f"{ed}/{name}")
+            assert digest(raw) == shared.pop(name)
+            return raw
         return archive.read(prefix + name)
 
     log = json.loads(read("area.json"))
@@ -126,9 +140,10 @@ def check_ed(archive, ed, data, hashes, lunar):
     assert log["rom"] == phases["rom"] == expected and log["save"] == phases["save"] == digest(seed)
     rolls(data, phases, lunar)
     menu(data, log, lunar, read)
+    assert not shared
     rows = []
-    for name, lane in (LUNAR if lunar else LANES).items():
-        base = ed + ("/lua/" if lunar else "/campo/") + name
+    for name, lane in lanes.items():
+        base = root + ("lua/" if lunar else "campo/") + name
         row = json.loads(archive.read(base + ".json"))
         mid, wet, x, y, end = lane
         assert row["rom"] == expected and row["fase"] == (0 if name == "lua-inicio" else 2)
@@ -142,7 +157,7 @@ def check_ed(archive, ed, data, hashes, lunar):
         rows.append(
             [
                 ed,
-                "#233" if lunar else "#230",
+                version,
                 name,
                 numbers(mid),
                 "Surf" if wet else "terra",
@@ -159,7 +174,7 @@ def check_ed(archive, ed, data, hashes, lunar):
     return rows
 
 
-def evidence(folder, roms=None, lua=None):
+def evidence(folder, roms=None, lua=None, rota240=None):
     table = io.StringIO()
     writer = csv.writer(table, delimiter="\t", lineterminator="\n")
     writer.writerow(
@@ -182,20 +197,24 @@ def evidence(folder, roms=None, lua=None):
             [492, 25132, 182, 72, 1],
         ]
         assert other["mapas"]["24582"]["pontos"] == [[456, 24582, 99, 35, 0], [457, 24582, 99, 35, 0]]
-        for lunar, data, path, manifest in (
-            (False, base, roms, PACK / "manifest.json"),
-            (True, other, lua, HERE / "pr-233.json"),
+        for version, data, path, manifest in (
+            ("#230", base, roms, PACK / "manifest.json"),
+            ("#233", other, lua, HERE / "pr-233.json"),
+            ("#240", base, rota240, PACK.parent / "gen1-4-npc-117/manifest.json"),
         ):
             hashes = json.loads(manifest.read_bytes())
             for ed in EDITIONS:
                 if path:
                     raw = (path / path_for(ed)).read_bytes()
-                    assert digest(raw) == hashes[ed]["rom_sha256"] and summarize(raw, lunar) == data
-                writer.writerows(check_ed(z, ed, data, hashes, lunar))
+                    assert (
+                        digest(raw) == hashes[ed]["rom_sha256"]
+                        and summarize(raw, version == "#233") == data
+                    )
+                writer.writerows(check_ed(z, ed, data, hashes, version))
     return table.getvalue()
 
 
-def pack(src, output, roms, lua):
+def pack(src, output, roms, lua, rota240):
     assert src.is_dir() and roms and lua
     output.mkdir(exist_ok=True, parents=True)
     archive = output / BUNDLE
@@ -211,26 +230,36 @@ def pack(src, output, roms, lua):
             for file in sorted((src / ed).rglob("*")):
                 if file.is_file() and file.suffix in (".json", ".png", ".sav"):
                     z.write(file, file.relative_to(src))
+            newer = src / "pos-240" / ed
+            frames = {}
+            for file in sorted(newer.rglob("*")):
+                if file.is_file() and file.suffix in (".json", ".png", ".sav"):
+                    if file.parent.name == "dex" and file.suffix == ".png":
+                        frames[file.relative_to(newer).as_posix()] = digest(file.read_bytes())
+                    else:
+                        z.write(file, file.relative_to(src))
+            z.writestr(f"pos-240/{ed}/dex.json", json.dumps(frames, indent=2))
     (output / "SHA256SUMS").write_text(digest(archive.read_bytes()) + "  " + BUNDLE + "\n")
-    (output / "capturas.tsv").write_text(evidence(output, roms, lua))
+    (output / "capturas.tsv").write_text(evidence(output, roms, lua, rota240))
 
 
 def main():
     arg = argparse.ArgumentParser(description=__doc__)
     arg.add_argument("--roms", type=Path)
     arg.add_argument("--lua", type=Path)
+    arg.add_argument("--rota240", type=Path)
     arg.add_argument("--empacotar", type=Path, metavar="ORIGEM")
     arg.add_argument("--saida", type=Path)
     a = arg.parse_args()
     if a.empacotar:
-        if not (a.saida and a.roms and a.lua):
-            arg.error("Indique --saida, --roms e --lua")
-        pack(a.empacotar, a.saida, a.roms, a.lua)
+        if not (a.saida and a.roms and a.lua and a.rota240):
+            arg.error("Indique --saida, --roms, --lua e --rota240")
+        pack(a.empacotar, a.saida, a.roms, a.lua, a.rota240)
     else:
         folder = a.saida or HERE
-        assert evidence(folder, a.roms, a.lua) == (folder / "capturas.tsv").read_text()
+        assert evidence(folder, a.roms, a.lua, a.rota240) == (folder / "capturas.tsv").read_text()
     print(
-        "Normal e Hard · 40 capturas na campanha e 4 no ensaio separado do #233. Saves, fases, habitats e AREA conferidos."
+        "Normal e Hard · 40 capturas no #230, 4 no ensaio do #233 e 4 no #240. Saves, fases, habitats e AREA conferidos."
     )
 
 

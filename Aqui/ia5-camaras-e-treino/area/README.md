@@ -2,7 +2,7 @@
 
 **Na tela AREA, use cima e baixo para trocar de página.** Aperte **A** para ampliar. Com o zoom ligado, cima e baixo percorrem os marcadores individualmente, inclusive na passagem entre duas páginas. **B** fecha a tela.
 
-**[Revisão da IA 5 após o alerta #234](../habitats-234/README.md).** O #230 mantém 130 registros por peixe. O ponto 131 em (99,35) só foi testado na versão isolada de Moon-Dream do #233.
+**[Revisão da IA 5 após o alerta #234](../habitats-234/README.md).** O #230 e o #240 mantêm 130 registros por peixe. O ponto 131 em (99,35) só foi testado na versão isolada de Moon-Dream do #233.
 
 Na Gen 1–4 Normal e Hard do #200, a Pokédex reconhecia 130 registros para cada uma dessas espécies, mas só desenhava os primeiros 32. O zoom voltava ao início após o último ponto dessa lista. A candidata aproveita os mesmos 32 marcadores para mostrar cinco páginas por espécie. A página final tem dois pontos.
 

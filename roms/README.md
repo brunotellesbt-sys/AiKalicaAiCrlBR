@@ -23,7 +23,7 @@ O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a úl
 
 **Conferência de 13/12 após o merge do #228.** Os dois downloads do [Pages](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49172428775) coincidiram byte a byte com a Normal `37d8fa0f` e a Hard `1c5db7d2`. Para retomar após as Ligas, consulte as [gravações do #228](../Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/README.md). Use `balcao` para conferir o acesso de campanha. Em `viagem` os requisitos das ilhas foram preparados. A revisão da IA 2 só acrescenta testes e documentação, preservando os dois GBAs e suas somas.
 
-Os [testes da IA 5 para o alerta #234](../Aqui/ia5-camaras-e-treino/habitats-234/README.md) usam os downloads do #230 em cópias de trabalho. As amostras de Moon-Dream do #233 ficam separadas. A entrega dos testes preserva os arquivos de jogo e as somas de distribuição.
+Os [testes da IA 5 para o alerta #234](../Aqui/ia5-camaras-e-treino/habitats-234/README.md) usam cópias de trabalho do #230 e repetem a Rota 10 e a Pokédex no #240. As amostras de Moon-Dream do #233 ficam separadas. A entrega dos testes preserva os arquivos de jogo e as somas de distribuição.
 
 ## Entrega de cada PR
 

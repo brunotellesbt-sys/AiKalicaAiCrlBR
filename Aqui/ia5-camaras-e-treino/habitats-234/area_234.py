@@ -4,6 +4,7 @@ import argparse
 import ctypes
 from pathlib import Path
 import json
+import os
 import sys
 import tempfile
 
@@ -17,7 +18,7 @@ from trechos import TARGETS
 
 def game(ed):
     return (
-        ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba",
+        Path(os.environ.get("IA5_ROMS", ROOT / "roms")) / f"Pokemon-Journey-Gen1-4-{ed}.gba",
         ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{ed.lower()}-24-insignias.sav",
     )
 

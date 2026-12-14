@@ -1,12 +1,14 @@
 # IA 5 · Onde ainda é possível capturar após o alerta #234
 
-**Gen 1–4 Normal e Hard · 14/12/2026.** Na campanha do #230, o mGBA registrou **20 capturas por edição em 11 mapas**. Em cada trecho, o jogador salvou, reiniciou o jogo, escolheu Continue, alcançou o extremo leste e voltou ao início. Os 40 Pokémon apareceram no PC. As quatro capturas de Moon-Dream pertencem a uma experiência separada do #233.
+**Gen 1–4 Normal e Hard · 14/12/2026.** Após a integração do #240, capturei Pidgeot e Wailord na Rota 10 nas duas edições e conferi as quatro baterias após Continue. A AREA manteve os 975 registros por edição.
+
+Na campanha do #230, o mGBA registrou **20 capturas por edição em 11 mapas**. Em cada trecho, o jogador salvou, reiniciou o jogo, escolheu Continue, alcançou o extremo leste e voltou ao início. Os 40 Pokémon apareceram no PC. As quatro capturas de Moon-Dream pertencem a uma experiência separada do #233.
 
 **A Rota 114 continua sem a ligação pedida.** Há encontros na água abaixo da queda e junto à borda oeste. Para chegar pelo norte ou sair pelo sul, ainda falta uma conexão navegável. A grama da Rota 12 que permite capturar Gardevoir fica longe dos três recortes relatados. Preservar esse acesso ao redesenhar a costa.
 
 [Capturas, passos e hashes dos saves](capturas.tsv) · [Provas no mGBA](provas.zip) · [SHA-256 do arquivo](SHA256SUMS) · [Quatro quadros de campo](../../../docs/design/habitats-234/README.md) · [Casos 01 a 16](../../alerta-visual-234/README.md)
 
-## Pontos de controle da campanha
+## Pontos de controle da campanha do #230
 
 Cada linha resume as **duas** edições. Terra e água contam células candidatas, sem colisão e com o comportamento de encontro. Uma célula pode ficar isolada. A coluna AREA traz o marcador da região na Pokédex e quantas espécies o compartilham. As coordenadas de caminhada estão na [tabela por edição](capturas.tsv) e começam em zero.
 
@@ -46,7 +48,7 @@ A revisão de plantas (#235), dos Rockets na Silph (#236), dos rivais por etapa 
 2. [Sorteios nativos](fases.py). No mGBA 0.10.5, preparar o identificador do mapa e simular 0, 6 e 12 insígnias em memória descartável. Em cada fase, fazer 48 sorteios por método disponível e verificar família permitida, geração de 1 a 4, habitat e aptidão aquática. Foram 4.176 sorteios por edição em 11 mapas e três controles sem encontros. A pesca foi verificada na rotina de seleção. A amostra não inclui o uso da vara em campo.
 3. [Pokédex](area_234.py). Conferir as 493 contagens nativas, com 975 registros por edição. Phione, recebido por ovo, fica sem marcador. Abrir a AREA das 32 espécies, percorrer páginas e zoom, inclusive os 130 registros de cada peixe em cinco páginas. Várias espécies podem compartilhar uma posição.
 4. [Capturas](capturas.py). Partir de cópias dos [saves de 24 insígnias](../../provas-ia2-gen1-4/24-insignias/), preparar a posição inicial e uma Master Ball, usar texto FAST e executar o mGBA sem limitador. O deslocamento provoca o encontro. A espécie vem do jogo. Usar a bolsa, salvar pelo menu, encerrar o emulador e reabrir a bateria. Voltar sem teleporte. Para fugir de encontros extras na volta, elevar temporariamente a velocidade do Pokémon ativo em batalha. Isso ocorreu em `12-terra` nas duas edições e em `115-mar` na Hard. Estes trechos não atestam o desbloqueio normal de Surf nem a viagem desde outra cidade.
-5. [Validação dos saves](conferir_234.py). Conferir a posição, as somas dos setores usados, a Pokédex, o Pokémon decifrado na equipe ou no PC e cada passo registrado. O arquivo contém 44 baterias, 54 registros JSON e 394 quadros nativos. A pasta `campo` guarda a campanha, `lua` as capturas da experiência e `proposta` suas contagens e sorteios. Usar as baterias apenas em cópias de teste.
+5. [Validação dos saves](conferir_234.py). Conferir a posição, as somas dos setores usados, a Pokédex, o Pokémon decifrado na equipe ou no PC e cada passo registrado. No #240, a Hard também teve um encontro extra na volta de cada trecho da Rota 10, com o mesmo ajuste temporário para fugir. O arquivo contém 48 baterias, 64 registros JSON e 418 quadros nativos. A pasta `campo` guarda a campanha, `lua` as capturas da experiência e `proposta` suas contagens e sorteios. A pasta `pos-240` guarda a nova prova da Rota 10, as fases e a Pokédex. Usar as baterias apenas em cópias de teste.
 
 ## Versões isoladas
 
@@ -60,7 +62,14 @@ A revisão de plantas (#235), dos Rockets na Silph (#236), dos rivais por etapa 
 
 O censo dessa proposta soma 977 registros. Finneon e Lumineon chegam a 131 cada, com o novo ponto (99,35) na quinta página. As outras três fichas verificadas foram Cresselia e Darkrai, de (182,72) para (99,32), e Shaymin, de (68,14) para (182,72). Repetir na versão integrada antes de anunciar esses destinos aos jogadores.
 
-**Rota 10.** Apliquei os BPS do #240 sobre cópias do #230. Nas duas edições, o resumo de habitats, os encontros, os registros AREA, as células e as conexões dos 32 mapas coincidiram. É uma comparação de dados. As 40 capturas pertencem ao #230. A validação visual dos 17 NPCs está com a IA 1.
+**Rota 10 após a integração do #240.** Os arquivos de e5ccb195 coincidiram byte a byte com o resultado dos dois BPS sobre o #230. O resumo de habitats, os encontros, os registros AREA, as células e as conexões dos 32 mapas permaneceram iguais. Repeti os 4.176 sorteios, o censo das 493 fichas e a abertura das 32 espécies por edição. Os 92 quadros de páginas e zoom coincidiram byte a byte com os do #230. O arquivo `dex.json` de cada edição guarda os hashes da nova execução para dispensar as cópias idênticas.
+
+| Edição do #240 | Pidgeot · grama | Wailord · Surf | Após Continue |
+| --- | --- | --- | --- |
+| Normal | (13,7) | (20,46) | Ambos no PC. Volta até (7,7) e (17,46) |
+| Hard | (12,7) | (17,46) | Ambos no PC. Volta até (7,7) e (17,46) |
+
+As outras 36 capturas da campanha permanecem vinculadas ao #230. A [revisão visual dos 17 NPCs](../../alerta-visual-234/ia1/README.md) é da IA 1. Este ensaio local não confirma a publicação no Pages.
 
 ## Como reproduzir
 
@@ -76,24 +85,36 @@ python3 tools/hoenn/gen1_4_downloads.py
 
 Os dez controles negativos simulam perda de água ou grama, grama nova em Vermilion, deslocamento de marcador, ausência de Gallade, espécie 494, fase errada, retorno incompleto, bloqueio sob a queda e indicação terrestre indevida em Vermilion. A regressão avisa quando uma amostra ou ligação muda. Se a mudança for intencional, registrar outra prova na nova ROM e manter o arquivo histórico.
 
-Para repetir o ensaio completo, usar o par do #230 em uma cópia de trabalho de d89b871c com estes scripts. É preciso ter o commit do #228 no Git, GitHub CLI, Pillow, compilador C e libmgba-dev. Para uso offline, acrescentar `--bps PASTA` com os dois BPS de 772b909b a `reconstruir_233.py`. A comparação exata de hashes com `--roms` e `--lua` vale apenas para os pares da tabela.
+Para repetir o ensaio completo, usar o par do #240 em `roms/`. É preciso ter os commits do #228 e do #239 no Git, GitHub CLI, Pillow, compilador C e libmgba-dev. Para uso offline, acrescentar `--bps PASTA` com os dois BPS de 772b909b a `reconstruir_233.py`. A comparação exata de hashes com `--roms` (#230), `--lua` (#233) e `--rota240` (#240) vale apenas para os pares da tabela.
 
 ```bash
 set -e
 h=Aqui/ia5-camaras-e-treino/habitats-234
 base=$(mktemp -d)
 python3 -BS "$h/reconstruir_233.py" "$base/lua"
-python3 -BS "$h/conferir_234.py" --roms roms --lua "$base/lua"
+mkdir "$base/230"
+for ed in Normal Hard
+do
+  nome="Pokemon-Journey-Gen1-4-$ed.gba"
+  git show "d89b871c:roms/$nome" > "$base/230/$nome"
+done
+python3 -BS "$h/conferir_234.py" --roms "$base/230" --lua "$base/lua" --rota240 roms
+python3 -BS "$h/regressao.py" --mesmo-terreno "$base/230"
 cc -O2 -fPIC -shared "$h/../golpes/estado.c" -o "$base/estado.so" -lmgba
 for ed in Normal Hard
 do
   for script in area_234 fases capturas
   do
-    python3 -B "$h/$script.py" "$base/estado.so" "$ed" "$base/provas"
+    IA5_ROMS="$base/230" python3 -B "$h/$script.py" "$base/estado.so" "$ed" "$base/provas"
     python3 -B "$h/$script.py" "$base/estado.so" "$ed" "$base/provas" --lua "$base/lua"
   done
+  for script in area_234 fases
+  do
+    python3 -B "$h/$script.py" "$base/estado.so" "$ed" "$base/provas/pos-240"
+  done
+  python3 -B "$h/capturas.py" "$base/estado.so" "$ed" "$base/provas/pos-240" 10-terra 10-mar
 done
-python3 -BS "$h/conferir_234.py" --roms roms --lua "$base/lua" --empacotar "$base/provas" --saida "$base/pacote"
+python3 -BS "$h/conferir_234.py" --roms "$base/230" --lua "$base/lua" --rota240 roms --empacotar "$base/provas" --saida "$base/pacote"
 ```
 
 Um novo ensaio pode variar nos sorteios e no número de passos. O verificador exige o método, a fase, a família permitida, o registro no save e a volta em cada trecho. A [regra #225](../../../roms/README.md#entrega-de-cada-pr) mantém os GBAs e as somas de distribuição intactos nesta entrega de provas.

@@ -10,7 +10,7 @@ A IA 1 [comparou as publicações do #232 e do #230](../../Aqui/integracao-ia1-p
 
 ### IA 5 · Encontros sob o alerta #234
 
-A [prova com o par do #230](../../Aqui/ia5-camaras-e-treino/habitats-234/README.md) cobre 11 mapas e 40 saves. As tabelas e os 32 terrenos comparados permaneceram iguais nas cópias do #240. Os dois pontos adicionais da AREA em 96.6 pertencem ao ensaio isolado do #233. Nenhuma etapa nova de montagem é necessária para estes testes.
+A [prova com o par do #230](../../Aqui/ia5-camaras-e-treino/habitats-234/README.md) cobre 11 mapas e 40 saves. As tabelas e os 32 terrenos comparados permaneceram iguais após a integração do #240. Nessa versão, a IA 5 repetiu a AREA e as quatro capturas da Rota 10 com retorno após Continue. Os dois pontos adicionais da AREA em 96.6 pertencem ao ensaio isolado do #233. Nenhuma etapa nova de montagem é necessária para estes testes.
 
 ### #232 · Curvas de areia
 

@@ -13,7 +13,7 @@ Na cópia de teste, o índice 96.6 funciona com a posição física do jogador, 
 
 ## IA 5 · Ao integrar uma mudança de costa
 
-Usar a [regressão de habitats do #234](ia5-camaras-e-treino/habitats-234/README.md) nas duas saídas. Em cópias do #240 de bdcc4928, as células e conexões dos 32 mapas coincidiram com o #230. Para o #233 de 772b909b sobre o #228, conferir de novo na montagem final o habitat 76.18 em 96.6, o ponto 131 dos dois peixes e as posições de Cresselia, Darkrai e Shaymin. Manter os saves de cada versão identificados.
+Usar a [regressão de habitats do #234](ia5-camaras-e-treino/habitats-234/README.md) nas duas saídas. Após o merge do #240 em e5ccb195, as células e conexões dos 32 mapas coincidiram com o #230. Os 92 quadros da AREA permaneceram iguais e as quatro capturas da Rota 10 passaram pelo Continue nas duas edições. Para o #233 de 772b909b sobre o #228, conferir de novo na montagem final o habitat 76.18 em 96.6, o ponto 131 dos dois peixes e as posições de Cresselia, Darkrai e Shaymin. Manter os saves de cada versão identificados.
 
 ## IA 5 · Golpes dos treinadores após o #232
 
