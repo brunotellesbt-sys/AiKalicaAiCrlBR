@@ -6,6 +6,8 @@
 
 [Resultados da publicação do #230 e dos saves](../Aqui/integracao-ia1-pos-228/README.md). A campanha mantém Moon-Dream em Five Island. A [ligação por Surf a Lavender](design/ia4-transferencia-lunar-gen1-4.md) ainda é experimental.
 
+Na Rota 12, Gardevoir apareceu na grama a oeste das passarelas. Na Rota 114, Lanturn apareceu abaixo da cachoeira. Consulte os [trechos por edição](../Aqui/ia5-camaras-e-treino/habitats-234/README.md) e os [quadros do mGBA](design/habitats-234/README.md).
+
 Os [golpes dos treinadores](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) acompanham o nível sorteado na campanha. Para ver o ajuste, carregue o save antes do desafio. Lanturn de Dianne passa a usar Muddy Water e Owen tem os golpes de Nidorino e Nidorina corrigidos. O Wailmer de Lucas usa Whirlpool até aprender Astonish no nível 6.
 
 A areia contorna a parte de trás da Moon-Dream Cave em Five Island. Em outras nove ilhas, os degraus a noroeste e nordeste agora têm a borda de espuma completa. [Conferir as capturas no jogo](../Aqui/provas-gen1-4/ia4/curvas/README.md)

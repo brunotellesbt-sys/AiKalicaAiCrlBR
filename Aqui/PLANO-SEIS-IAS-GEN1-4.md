@@ -17,6 +17,8 @@
 
 **Balanço de 5 de dezembro de 2026.** Dos 24 resultados definidos no quadro abaixo, 3 já tinham prova na abertura do projeto e 19 têm prova até o PR #162. O índice passou de **12,5% para 79,2%**, um avanço de **66,7 pontos percentuais**. A próxima rodada reserva **60 horas por IA**, com as seis começando em paralelo.
 
+**IA 5 · 14/12 · [Encontros do #234](ia5-camaras-e-treino/habitats-234/README.md).** Concluídas as 40 capturas de referência em 11 mapas do #230 e quatro na Rota 10 do #240. Depois de cada mudança de costa, conferir o acesso desde o mapa vizinho, a captura, o retorno após Continue e a indicação na Pokédex. A Rota 114 ainda precisa da ligação norte–sul. As quatro capturas do #233 ficam separadas até a integração.
+
 ## Qual versão usar
 
 | Referência | Estado conferido |

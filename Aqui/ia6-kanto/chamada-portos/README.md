@@ -19,7 +19,7 @@ Na Normal e na Hard do #230 e do #240, o teste encontrou BRENDAN antes de autori
 | Hard · [One Island · 37.46 · 28,6](mapas/16-one.png) | ![Convite repetido](../../alerta-visual-234/Hard/16-one.png) | ![balcao](Hard/16-one-balcao.png) | ![visita](Hard/16-one-visita.png) | ![retorno](Hard/16-one-retorno.png) |
 | Hard · [Slateport · 0.1 · 26,14](mapas/16-slateport.png) | ![Convite repetido](../../alerta-visual-234/Hard/16-slateport.png) | ![balcao](Hard/16-slateport-balcao.png) | ![visita](Hard/16-slateport-visita.png) | ![retorno](Hard/16-slateport-retorno.png) |
 
-Os quatro mapas mostram o terreno completo, com blocos da ROM e gráficos e paletas carregados pelo mGBA. O quadro do emulador mostra os personagens. O terreno e as conexões são idênticos nas duas edições e ficaram fora da alteração. A margem de 37.30, vizinha ao cais 76.17, continua nos casos 07–09. As imagens não liberam essas pendências.
+Os quatro mapas mostram o terreno completo, com blocos da ROM e gráficos e paletas carregados pelo mGBA. O quadro do emulador mostra os personagens. O terreno e as conexões são idênticos nas duas edições e ficaram fora da alteração. A [regressão da IA 5 no #241](../../ia5-camaras-e-treino/habitats-234/regressao.py) com `--mesmo-terreno` conferiu 32 mapas por edição contra o #240, com dez controles negativos rejeitados. A margem de 37.30, vizinha ao cais 76.17, continua nos casos 07–09. As imagens não liberam essas pendências.
 
 ## Resultados por edição
 
