@@ -1,3 +1,11 @@
+## 14/12/2026 · IA 4 · Oito interiores do #235 sobre o #245
+
+Pedido literal — “Continue”. Pedido anterior — “Continue seu trabalho e leia os avisos novos.”
+
+Revisados os avisos #225, #234, #235, #236 e #238. O caso 11 abrange 87.0–7. A IA 4 conferiu a junção com a porta externa de Fallarbor no caso 01. A IA 2 mantém a revisão exterior, inclusive os alertas de Water Path e da Rota 115. Preservados os 17 NPCs do #240, o rival do #243, a v13 lunar do #233 e a Silph do #245.
+
+Base 7d8ae044. A montagem em mods/hoenn/gen1-4-plantas/ gera Normal `661b62ff` e Hard `fcd3dd70` em roms/. Conferir SHA256SUMS, o player e as provas em Aqui/provas-gen1-4/ia4/plantas-235/. As árvores ficam em 0x4F0000 e 0x4F1000, fora das áreas usadas pela v13 e pela Silph. O Continue encaminha à rotina anterior. Manter os testes de piso, caminhos em espelho e saves legados. O #225 exige as duas ROMs e todos os guias afetados em cada entrega. Revalidar a main antes do merge e os downloads do Pages depois da publicação.
+
 ## 14/12/2026 · IA 1 · Silph publicada e desembarque em Water Path
 
 Pedido literal — “continue para o próximo pr”. Integração do #245 concluída. A IA 1 reproduziu a montagem sobre o #244 e conferiu Normal a4403100, Hard 834bf3cb e Atlas b906f347 no Pages. Nove fases da Silph e 12 entradas por edição, com derrota, vitória, retomada e aliança em Hoenn. As oito partidas dos portos passaram. Testes por trecho com posições preparadas.

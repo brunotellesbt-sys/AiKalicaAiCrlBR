@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 4 · Caso 11 após o #245
+
+A [etapa dos ginásios](../mods/hoenn/gen1-4-plantas/README.md) recebe o par da Silph e gera Normal `661b62ff` e Hard `fcd3dd70`. Verificar as [provas do #235](provas-gen1-4/ia4/plantas-235/README.md) e comparar os dois downloads no Pages após a publicação. A revisão da rua de Fallarbor segue com a IA 2.
+
 **Bloqueio de revisão · [#234, 16 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas, os três estados da Silph e o rival em um só local por etapa. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
 
 ## IA 6 · Caso 15 sobre o #233

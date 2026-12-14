@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Oito percursos novos](Aqui/provas-gen1-4/ia4/plantas-235/README.md).** Normal `661b62ff` e Hard `fcd3dd70` trazem as árvores completas de Fallarbor e Lilycove. O primeiro Continue de um save antigo dentro de um ginásio extra leva ao saguão da mesma sala e mantém as vitórias.
+
 **Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. A presença do rival em outras cenas e os demais casos seguem em revisão.
 
 [Gen 1–4 Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS) · [Guia de downloads](roms/README.md)
@@ -14,7 +16,7 @@ Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia 
 
 Nas duas Gen 1–4, [os treinadores comuns esperam o nível de aprendizado](Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) para usar golpes que só aprenderiam mais tarde. Dianne e Owen receberam repertórios corrigidos. O Wailmer de Lucas conserva um ataque desde o nível 1.
 
-Nas duas edições Gen 1–4, [a espuma acompanha os cantos norte de nove praias](Aqui/provas-gen1-4/ia4/curvas/README.md). A Moon-Dream Cave continua em Five Island. O [Metapod já começa com Harden](mods/hoenn/gen1-4-golpes-iniciais/README.md). A correção preserva a [progressão de golpes dos rivais](mods/hoenn/gen1-4-rivais-golpes/README.md). A publicação do [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) exige que o par reconstruído coincida com a pasta [roms/](roms/). [Alerta para as seis IAs em cada PR](roms/README.md#entrega-de-cada-pr)
+Nas duas edições Gen 1–4, [a espuma acompanha os cantos norte de nove praias](Aqui/provas-gen1-4/ia4/curvas/README.md). Na v13, a entrada de Moon-Dream fica ao norte do porto de Lavender. O [Metapod já começa com Harden](mods/hoenn/gen1-4-golpes-iniciais/README.md). A correção preserva a [progressão de golpes dos rivais](mods/hoenn/gen1-4-rivais-golpes/README.md). A publicação do [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) exige que o par reconstruído coincida com a pasta [roms/](roms/). [Alerta para as seis IAs em cada PR](roms/README.md#entrega-de-cada-pr)
 
 [Downloads do #228 conferidos com a pasta de ROMs](Aqui/ia6-kanto/portos-228/publicacao-228.json) · [Harden e 48 saves](Aqui/integracao-ia1-pos-221/README.md) · [Como retomar os duelos dos portos depois de perder](Aqui/ia6-kanto/portos-228/README.md)
 

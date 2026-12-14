@@ -1,5 +1,7 @@
 # Lavaridge e revisão dos oito ginásios extras
 
+As posições e contagens abaixo são históricas. Para os ginásios atuais da Gen 1–4, consulte [plantas e provas a partir do #245](../../plantas-235/README.md).
+
 Provas no mGBA 0.10.5 com as candidatas Gen 1–4 [Normal `5cf11160` e Hard `b8483ae7`](../../../../../mods/hoenn/gen1-4-lavaridge/manifest.json). Cada JSON identifica a ROM. As plantas foram geradas a partir dos blocos e objetos de cada edição e dos percursos registrados. [Planta na Normal](Normal/plantas.png) · [Planta na Hard](Hard/plantas.png)
 
 ## Lavaridge

@@ -333,7 +333,9 @@ def stage(games, profiles):
         moon = run_path(str(PACKS / 'gen1-4-lavender-lunar/check.py'))
         lunar = moon['install'](called, edition, installer['apply'])
         silph = run_path(str(PACKS / 'gen1-4-ocupacao-silph/montar.py'))
-        outputs[name] = silph['install'](lunar, edition)
+        occupied = silph['install'](lunar, edition)
+        plans = run_path(str(PACKS / 'gen1-4-plantas/montar_plantas.py'))
+        outputs[name] = plans['install'](occupied, edition)
         if outputs[name] != (ROOT / 'roms' / name).read_bytes():
             raise ValueError(f'Atualize roms/{name} com a mesma montagem do player')
     profiles = profiles.copy()

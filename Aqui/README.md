@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+[IA 4 · Oito ginásios do #235 e caso 11 do #234](provas-gen1-4/ia4/plantas-235/README.md) · [Montagem após a Silph](../mods/hoenn/gen1-4-plantas/README.md)
+
 > [!CAUTION]
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
 > Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
