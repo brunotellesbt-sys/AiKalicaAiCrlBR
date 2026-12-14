@@ -1,3 +1,9 @@
+## 14/12/2026 · IA 2 · Pallet, Rota 115 e Water Path
+
+Pedido literal — “Continue”. Última main integrada em 7d8ae044 (#245). A montagem mods/hoenn/gen1-4-pallet-rota115 parte do par com Saffron, Moon-Dream, chamada nos portos e o gráfico do #240. Substitui o ensaio a7be113a sobre o #237, que não deve ser aplicado na versão atual. Passagem e ponte de Pallet, duas meias pedras e duas saídas sem Surf receberam reparos. Os primeiros ensaios reproduziram os defeitos e a coleta do Elixir. Falta concluir os percursos, as imagens e a montagem web no par final. Próximos exteriores no alerta #234.
+aca6b1bc939086268cf6444d858c4dc0d195610f7530cd7c8166b4071c9cd8eb  Pokemon-Journey-Gen1-4-Normal.gba
+c9d010aa13452b99f8ecbd29b7528f9e2788bc29ae88334129b6074bc4b21ae3  Pokemon-Journey-Gen1-4-Hard.gba
+
 ## 14/12/2026 · IA 6 · Saffron e Silph na v13
 
 Pedido literal — “continue”. Após a chamada por balsa do #243, a IA 6 concluiu a lógica e as provas locais do #236. A montagem inclui Moon-Dream do #233 e a auditoria do #244 em 76560457. Revistos #225, #234, #235, #236 e #238. Fontes e BPS em mods/hoenn/gen1-4-ocupacao-silph. Evidências e reprodução em Aqui/ia6-kanto/ocupacao-silph.
