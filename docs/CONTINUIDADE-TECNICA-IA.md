@@ -1,12 +1,14 @@
 ## 14/12/2026 · IA 2 · Alerta permanente #234
 
-Pedido literal mais recente — “Coloque tudo isso em documentos pras IA'S responsáveis fazerem e deixe esses avisos todos que pedi de forma permanente agora. Abra um pr com tudo isso que pedi.”
+Pedido literal mais recente — “Além disso, esqueci de avisar, brandon estava tanto em lavender port como em outro lugar ao mesmo tempo, comecei com leaf. Não é pra isso acontecer.”
 
-Registrei em [galeria e responsabilidades](../Aqui/alerta-visual-234/README.md) os 12 relatos com fotos e as três solicitações adicionais do autor. As 32 imagens são reproduções no mGBA com posição preparada, texto FAST e avanço sem limitador. O script capturar.py e os dois registro.json preservam as instruções e os hashes. As fotos originais ficaram na conversa. Base be0aa393 do #230, sem alteração de ROM neste lote de documentação e diagnóstico. SHA256SUMS e gen1_4_downloads.py passaram.
+Pedido de entrega — “Coloque tudo isso em documentos pras IA'S responsáveis fazerem e deixe esses avisos todos que pedi de forma permanente agora. Abra um pr com tudo isso que pedi.”
+
+Registrei em [galeria e responsabilidades](../Aqui/alerta-visual-234/README.md) os 12 relatos com fotos e as quatro solicitações adicionais do autor. As 40 imagens são reproduções no mGBA com posição preparada, texto FAST e avanço sem limitador. O script capturar.py e os dois registro.json preservam as instruções e os hashes. As fotos originais ficaram na conversa. Base be0aa393 do #230, sem alteração de ROM neste lote de documentação e diagnóstico. SHA256SUMS e gen1_4_downloads.py passaram.
 Normal 9b53fa7869d336122e574a641262db0b3d6614884aaf6310578f6a37db48b768
 Hard 968917b6dadd417135b7852ec09c394e277ccf9d22815050f1bee765588b8226
 
-Próximo passo das frentes no plano e no #234. IA 2 trata exteriores, Pallet, Rota 10 e o inventário de ledges de mão única. IA 3 confere portos, rota inferior da cachoeira e saves. IA 4 redesenha os oito extras (#235). IA 5 revê habitats e AREA. IAs 6 e 2 sincronizam Saffron com a Silph a partir da sexta de Kanto (#236). IA 1 integra e cobra testes de regressão e percurso nas duas edições. A causa visual do NPC, a lista de ledges e todas as correções de jogo permanecem abertas. O PR de avisos não libera esses mapas.
+PR #237 aberto. Com Leaf em Kanto, Brendan oferece o primeiro duelo nos quatro portos sem avanço. IA 6 deve assegurar presença única (#238). Próximos passos no plano e no #234. IA 2 trata exteriores, Pallet, Rota 10 e o inventário de ledges de mão única. IA 3 confere portos, rota inferior da cachoeira e saves. IA 4 redesenha os oito extras (#235). IA 5 revê habitats e AREA. IAs 6 e 2 sincronizam Saffron com a Silph a partir da sexta de Kanto (#236). IA 1 integra e cobra testes de regressão e percurso nas duas edições. A causa visual do NPC, a lista de ledges e todas as correções de jogo permanecem abertas. O PR de avisos não libera esses mapas.
 
 ## 13/12/2026 · IA 5 · Golpes manuais e alerta #225
 

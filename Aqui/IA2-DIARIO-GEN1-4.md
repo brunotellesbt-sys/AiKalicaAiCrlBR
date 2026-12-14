@@ -2,7 +2,7 @@
 
 ## 14/12 · Correções prioritárias dos exteriores
 
-[Reprodução no mGBA e fila #234](alerta-visual-234/README.md). Confirmados no par do #230 o passo bloqueado em Pallet, a meia pedra da Rota 115, a saída fechada da Rota 114, as três margens na Rota 12, o NPC 5 da Rota 10 parcialmente oculto e a presença precoce dos Rockets. A IA 2 escreve nos exteriores, inclusive da Rota 12. Tratar 01–10 e 12–13 com as respectivas frentes. Em 14, remover somente os saltos que tornam o trajeto de mão única. Em 15, sincronizar a rua com a IA 6. A preparação das cenas não comprova acesso normal nem correção.
+[Reprodução no mGBA e fila #234](alerta-visual-234/README.md). Confirmados no par do #230 o passo bloqueado em Pallet, a meia pedra da Rota 115, a saída fechada da Rota 114, as três margens na Rota 12, o NPC 5 da Rota 10 parcialmente oculto e a presença precoce dos Rockets. A IA 2 escreve nos exteriores, inclusive da Rota 12. Tratar 01–10 e 12–13 com as respectivas frentes. Em 14, remover somente os saltos que tornam o trajeto de mão única. Em 15, sincronizar a rua com a IA 6. Em 16, ajudei a reproduzir o primeiro convite de Brendan nos quatro portos com Leaf em Kanto. Conferir os exteriores com a IA 6 (#238). A preparação das cenas não comprova acesso normal nem correção.
 
 ## 13/12/2026 · IA 2 · Campanha e duelos nos pares do #226 e do #228
 

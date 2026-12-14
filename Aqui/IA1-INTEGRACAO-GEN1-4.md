@@ -1,6 +1,6 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-**Bloqueio de revisão · [#234, 15 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas e os três estados da Silph. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
+**Bloqueio de revisão · [#234, 16 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas, os três estados da Silph e o rival em um só local por etapa. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
 
 ## IA 5 · Golpes dos treinadores após o #232
 

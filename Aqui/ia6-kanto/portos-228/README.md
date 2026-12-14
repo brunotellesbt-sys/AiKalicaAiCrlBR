@@ -1,5 +1,7 @@
 # IA 6 · Derrota e revanche nos quatro portos
 
+**[Alerta permanente #238 · caso 16](../../alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Com Leaf em Kanto, Brendan oferece o mesmo primeiro duelo nos quatro portos. A IA 6 deve garantir um único local ativo por personagem e etapa, inclusive entre cenas nativas e portos. Preservar a escolha da ordem, as quatro vitórias, a revanche e o Continue. Conferir os quatro protagonistas, as regiões de início e os saves antigos nas duas edições.
+
 **Perder preservou as vitórias anteriores.** A entrada do ginásio continuou bloqueada nas 16 derrotas. Depois de salvar e voltar pelo Continue, foi possível vencer no mesmo porto em todos os casos. Nos 12 casos em que ainda havia outro porto disponível, também testei vencer nele a partir do mesmo save de derrota. Só o porto vencido recebeu crédito. O ginásio abriu nas 28 vitórias.
 
 ## Qual é o próximo duelo?

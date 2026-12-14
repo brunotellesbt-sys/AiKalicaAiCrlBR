@@ -1,6 +1,6 @@
 # Registro de erros
 
-**Gen 1–4 · [15 casos abertos e 32 capturas no mGBA](../Aqui/alerta-visual-234/README.md).** Um trajeto transitável pode continuar visualmente quebrado. A Rota 115 conserva meia pedra de outra família. Em Pallet a copa bloqueia (13,27), e em Saffron a condição que esconde os guardas também registra a vitória. Reproduzir os casos #234–236 antes de editar. Manter a base de comparação e acrescentar a solução e as provas do par final em cada correção.
+**Gen 1–4 · [16 casos abertos e 40 capturas no mGBA](../Aqui/alerta-visual-234/README.md).** Um trajeto transitável pode continuar visualmente quebrado. A Rota 115 conserva meia pedra de outra família. Em Pallet a copa bloqueia (13,27), e em Saffron a condição que esconde os guardas também registra a vitória. Com Leaf em Kanto o ator do circuito oferece o mesmo duelo em quatro portos. Reproduzir os casos #234–236 e #238 antes de editar. Manter a base de comparação e acrescentar a solução e as provas do par final em cada correção.
 
 **Gen 1–4 · Wailmer só com Splash.** Com o jogador no nível 1 e a semente `0xB560 + 2536`, o filtro tirava Water Gun do Wailmer de Lucas e não havia ataque natural para substituí-lo. A correção consulta a permissão de Whirlpool por máquina antes do nível 6. Os [96 sorteios adicionais por ROM](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) cobrem os níveis reais de 1 a 12, incluindo a entrada de Astonish no 6 e de Water Gun no 12.
 

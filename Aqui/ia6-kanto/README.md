@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+**[Alerta permanente #238 · caso 16](../alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Com Leaf em Kanto, Brendan oferece o mesmo primeiro duelo nos quatro portos. A IA 6 deve garantir um único local ativo por personagem e etapa, inclusive entre cenas nativas e portos. Preservar a escolha da ordem, as quatro vitórias, a revanche e o Continue. Conferir os quatro protagonistas, as regiões de início e os saves antigos nas duas edições.
+
 **[Saffron · #236, caso 15](../alerta-visual-234/README.md).** A IA 6 coordena a Silph com a IA 2, responsável pela rua. Restringir a ocupação ao intervalo entre a liberação de Giovanni (a partir da 6ª insígnia de Kanto com Celadon e missões regionais completas) e a vitória. Antes e depois, manter a cidade civil, com passagem livre e diálogos coerentes. Preservar a aliança em Hoenn. Testar saves antigos, derrota, abandono e retomada nas duas edições. A implementação está pendente.
 
 [Quatro marcos de insígnias, 16 derrotas e 28 vitórias no #228](portos-228/README.md) · [Conferência dos downloads](portos-228/publicacao-228.json)

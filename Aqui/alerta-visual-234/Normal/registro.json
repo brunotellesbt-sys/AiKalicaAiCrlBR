@@ -475,13 +475,213 @@
       ],
       "botoes": [],
       "surf": false,
-      "sha256": "b769dc46efd6360539eeadc487365142adb555f2b329e8f3a02c24614f63c3f4",
+      "sha256": "66efa54e453d37e71a4f87083c3275b4fc9fc1c6abe982d365fb2bbb59ae2ce2",
       "save": "4fce38c1a9fcd54925885945023a243fac9550299de27bf3666077022640cc30",
       "insignias": [
         0,
         0,
         0
       ],
+      "flag_181b": false
+    },
+    {
+      "arquivo": "16-lavender.png",
+      "grupo_numero": [
+        76,
+        17
+      ],
+      "xy": [
+        12,
+        42
+      ],
+      "entrada": 3,
+      "save": "5847b69e9aee9cde07cce07aafa4494bf5d68eaead807daa0ce8dde1c3d62ddf",
+      "sha256": "38063710f9d9565561d9df71c1663173a3078e02207d8081d7bc174039e02ab3",
+      "inicio": [
+        12,
+        42
+      ],
+      "comandos": [
+        [
+          16,
+          1,
+          42
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          1,
+          2,
+          100
+        ]
+      ],
+      "recusa": [
+        2,
+        2,
+        100
+      ],
+      "protagonista": "Leaf",
+      "rival": "BRENDAN",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "var_4083": 0,
+      "surf": false,
+      "flag_181b": false
+    },
+    {
+      "arquivo": "16-vermilion.png",
+      "grupo_numero": [
+        37,
+        5
+      ],
+      "xy": [
+        23,
+        32
+      ],
+      "entrada": 7,
+      "save": "5847b69e9aee9cde07cce07aafa4494bf5d68eaead807daa0ce8dde1c3d62ddf",
+      "sha256": "7ae7564fa02ef3106aa81388635cf55a6a5396ce0712683f84979ac125fbbec9",
+      "inicio": [
+        23,
+        32
+      ],
+      "comandos": [
+        [
+          32,
+          1,
+          42
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          1,
+          2,
+          100
+        ]
+      ],
+      "recusa": [
+        2,
+        2,
+        100
+      ],
+      "protagonista": "Leaf",
+      "rival": "BRENDAN",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "var_4083": 0,
+      "surf": false,
+      "flag_181b": false
+    },
+    {
+      "arquivo": "16-one.png",
+      "grupo_numero": [
+        37,
+        46
+      ],
+      "xy": [
+        27,
+        6
+      ],
+      "entrada": 11,
+      "save": "5847b69e9aee9cde07cce07aafa4494bf5d68eaead807daa0ce8dde1c3d62ddf",
+      "sha256": "17482379b2e52ab9ce82a23b7dc04b131a3c4345c394222ca70a3deb1bea372b",
+      "inicio": [
+        27,
+        6
+      ],
+      "comandos": [
+        [
+          16,
+          1,
+          42
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          1,
+          2,
+          100
+        ]
+      ],
+      "recusa": [
+        2,
+        2,
+        100
+      ],
+      "protagonista": "Leaf",
+      "rival": "BRENDAN",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "var_4083": 0,
+      "surf": false,
+      "flag_181b": false
+    },
+    {
+      "arquivo": "16-slateport.png",
+      "grupo_numero": [
+        0,
+        1
+      ],
+      "xy": [
+        26,
+        15
+      ],
+      "entrada": 15,
+      "save": "5847b69e9aee9cde07cce07aafa4494bf5d68eaead807daa0ce8dde1c3d62ddf",
+      "sha256": "147809e9a64ec5a49dee8b9aab0d32ebb6d2fa044b7572f71c6fc0e3ecf9595d",
+      "inicio": [
+        26,
+        15
+      ],
+      "comandos": [
+        [
+          64,
+          1,
+          42
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          1,
+          2,
+          100
+        ]
+      ],
+      "recusa": [
+        2,
+        2,
+        100
+      ],
+      "protagonista": "Leaf",
+      "rival": "BRENDAN",
+      "insignias": [
+        0,
+        0,
+        0
+      ],
+      "var_4083": 0,
+      "surf": false,
       "flag_181b": false
     }
   ]

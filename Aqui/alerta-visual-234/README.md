@@ -1,9 +1,9 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
 > [!CAUTION]
-> **As 15 pendências estão abertas.** Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236)
+> **As 16 pendências estão abertas.** Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
 
-Em 14/12/2026 o autor enviou 12 fotos e relatou outros três problemas. As fotos foram descritas em ordem. As imagens abaixo são **32 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
+Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
 ## Quem faz cada correção
 
@@ -14,7 +14,7 @@ Em 14/12/2026 o autor enviou 12 fotos e relatou outros três problemas. As fotos
 | IA 3 | Conferir o lado marítimo de 03–10 e 12, ligações e Atlas, os interiores dos portos, desembarque e migração de saves. Conciliar com o [PR #233](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/233). |
 | IA 4 | Começar pelo interior de Fallarbor em 11, redesenhar os oito ginásios extras e conferir a junção com a porta externa junto à IA 2. |
 | IA 5 | Revalidar habitats, encontros de terra e mar e indicações AREA afetadas por mudanças de água, margem, terreno ou acesso. |
-| IA 6 | Coordenar o gatilho de Saffron com a IA 2, testar os andares da Silph, as falas, portas e a continuidade da campanha. |
+| IA 6 | Garantir a presença única do rival em 16. Coordenar o gatilho de Saffron com a IA 2, testar os andares da Silph, as falas, portas e a continuidade da campanha. |
 
 A [planilha de responsáveis](../redistribuicao-mapas-gen1-4.tsv) define quem grava cada mapa. Transferir a edição na planilha antes de trocar de responsável. Usar branches separadas. A IA 1 integra os trechos comuns.
 
@@ -83,6 +83,21 @@ A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslo
 
 Separar visibilidade de conclusão. Nunca ligar `FLAG_HIDE_SAFFRON_ROCKETS` cedo para esconder a equipe, pois isso adiantaria a campanha. Conferir os civis 9–14 (`0x181C`), as duas ordens regionais, saves antigos e uma partida retomada em cada fase. Preservar o [teste de vitória e aliança](../../tools/hoenn/validate_silph_connection.py).
 
+### 16 · Rival em vários lugares com Leaf
+
+O autor começou com Leaf e viu “brandon” em Lavender Port e em outro lugar no mesmo estágio. O relato não identifica o segundo ponto ou a região inicial. **Reprodução independente com Leaf em Kanto** em cada edição, com o [save de Viridian](../integracao-ia1-pos-210/README.md) `02/2.sav`, zero insígnias e `0x4083 = 0`. O jogo identifica o rival como **BRENDAN**. Na mesma sessão, sem vencer qualquer duelo, o mesmo rival ofereceu a primeira luta em quatro locais. Em cada ponto, preparar apenas a posição de Leaf, virar para o rival, pressionar A duas vezes e recusar com B. Os comandos e as esperas em quadros estão no registro de cada edição.
+
+| Porto · grupo.mapa · posição do rival | Normal | Hard |
+| --- | --- | --- |
+| Lavender Port · 76.17 · (13,42) | ![Brendan em Lavender, Normal](Normal/16-lavender.png) | ![Brendan em Lavender, Hard](Hard/16-lavender.png) |
+| Vermilion · 37.5 · (22,32) | ![Brendan em Vermilion, Normal](Normal/16-vermilion.png) | ![Brendan em Vermilion, Hard](Hard/16-vermilion.png) |
+| One Island · 37.46 · (28,6) | ![Brendan em One Island, Normal](Normal/16-one.png) | ![Brendan em One Island, Hard](Hard/16-one.png) |
+| Slateport · 0.1 · (26,14) | ![Brendan em Slateport, Normal](Normal/16-slateport.png) | ![Brendan em Slateport, Hard](Hard/16-slateport.png) |
+
+A [montagem do circuito](../../tools/hoenn/build_gen1_4_third_rival.py) adiciona o ator a cada mapa. O [controle de vitórias](../../tools/hoenn/third_rival.c) decide a fala pelo porto e pela etapa. Falta uma localização exclusiva. O [seletor de personagens](../../tools/hoenn/story_rivals.c) depende também da região inicial. O estaleiro 76.17 é distinto do exterior 37.30 das fotos 07–09.
+
+**Regra permanente de presença.** Um personagem nomeado deve ocupar no máximo um lugar no mesmo estado da história. Ao mudar de local, retirar a versão anterior, a interação e a colisão. Indicar ao jogador onde encontrá-lo. Preservar a escolha de ordem dos portos e as quatro vitórias únicas. Conferir também encontros nativos, reencontros e cenas de missão. Testar recusa, derrota, revanche, vitória, portas dos ginásios, viagem de volta e Continue em saves novos e antigos. Repetir com Red, Leaf, Brendan e May e variar a região inicial. A IA 6 coordena a [correção #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238) com as IAs 2 e 3. A IA 1 verifica que a mesma etapa não oferece o mesmo rival em dois mapas.
+
 ## Critério permanente de aprovação
 
 - Antes de editar, seguir a [revisão do mapa inteiro](../../.agents/skills/gba-map-review/SKILL.md) e a [revisão de divisas](../SKILL-DIVISAS-E-CAMERAS.md). Inspecionar todos os consumidores dos recursos compartilhados.
@@ -92,7 +107,7 @@ Separar visibilidade de conclusão. Nunca ligar `FLAG_HIDE_SAFFRON_ROCKETS` cedo
 
 ## Como reproduzir a base defeituosa
 
-Base `be0aa393fb14dea6fbededd3822d65de3f6f2b91`. [Normal](Normal/registro.json) e [Hard](Hard/registro.json) guardam os hashes das ROMs, dos saves e dos quadros, mapas, posições, direção, duração dos comandos, estado de Surf, insígnias e flag da Silph. Cada comando recebe mais 42 quadros sem botão. O [script](capturar.py) usa FAST e avanço de quadros sem limitador. Prepara a posição inicial por mapa em cópias dos saves [de início](../integracao-ia1-pos-210/provas/saves.zip) e [de pós-jogo](../provas-ia2-gen1-4/crise-sootopolis/ilhas-228/balcao/). Isso reproduz defeitos locais. A campanha contínua e as correções ainda precisam de prova.
+Base `be0aa393fb14dea6fbededd3822d65de3f6f2b91`. [Normal](Normal/registro.json) e [Hard](Hard/registro.json) guardam os hashes das ROMs, dos saves e dos quadros, mapas, posições, direção, duração dos comandos, estado de Surf, insígnias e flag da Silph. Até o caso 15, cada comando recebe mais 42 quadros sem botão. Em 16, cada sequência registra botão, duração e espera. O [script](capturar.py) usa FAST e avanço de quadros sem limitador. Prepara a posição inicial por mapa em cópias dos saves [de início](../integracao-ia1-pos-210/provas/saves.zip) e [de pós-jogo](../provas-ia2-gen1-4/crise-sootopolis/ilhas-228/balcao/). Isso reproduz defeitos locais. A campanha contínua e as correções ainda precisam de prova.
 
 Na raiz deste PR, usando as duas ROMs da base indicada, com Python 3, Pillow, compilador C e libmgba 0.10.5 com cabeçalhos, use uma pasta temporária para preservar o arquivo histórico.
 
@@ -101,4 +116,4 @@ cc -O2 -shared -fPIC Aqui/provas-ia2-gen1-4/rodada-144/bridge_campo.c -lmgba -o 
 python3 Aqui/alerta-visual-234/capturar.py /tmp/campo234.so roms /tmp/revisao234
 ```
 
-O script espera os bloqueios históricos em 10 e 12. Para validar uma correção, usar um novo teste com o destino e a volta esperados, mantendo os registros anteriores.
+O script espera os bloqueios históricos em 10 e 12 e o convite repetido em 16. Para validar uma correção, usar um novo teste com o destino e a volta esperados, mantendo os registros anteriores.

@@ -53,6 +53,9 @@ def capture(core, edition, rom, out):
         with ZipFile(HERE.parent / "integracao-ia1-pos-210/provas/saves.zip") as archive:
             save.write_bytes(archive.read(f"{edition}/Pallet.sav"))
         series(core, rom, save, out, EARLY, record, False)
+        with ZipFile(HERE.parent / f"integracao-ia1-pos-210/provas/aberturas-{edition}.zip") as archive:
+            save.write_bytes(archive.read("02/2.sav"))
+        rival(core, rom, save, out, record)
     (out / "registro.json").write_text(json.dumps(record, indent=2) + "\n")
 
 
@@ -77,6 +80,47 @@ def series(core, rom, save, out, scenes, complete, postgame):
                 raise ValueError((name, badges, game.flag(0x181B)))
             row.update(save=digest(save), insignias=badges, flag_181b=game.flag(0x181B))
             complete["cenas"].append(row)
+    finally:
+        core.stop()
+
+
+# O mesmo save de Leaf visita os quatro portos, recusando cada convite com B.
+PORTS = (
+    ("16-lavender", (76, 17), (12, 42), RIGHT),
+    ("16-vermilion", (37, 5), (23, 32), LEFT),
+    ("16-one", (37, 46), (27, 6), RIGHT),
+    ("16-slateport", (0, 1), (26, 15), UP),
+)
+
+
+def rival(core, rom, save, out, record):
+    game = Regional(core, rom, save, save.parent, FIELD)
+    game.output = out
+    game.inputs, game.steps, game.meta = [], [], {}
+    try:
+        game.fast_text()
+        for name, loc, start, key in PORTS:
+            game.warp(loc, *start)
+            core.frames(140, 0)
+            moves = [(key, 1, 42), (1, 2, 90), (1, 2, 100)]
+            for button, frames, wait in moves:
+                game.press(button, frames, wait)
+            # STR_VAR_1 recebe o nome do rival antes da opção de duelo.
+            rival_name = bytes(core.read8(0x0203B4A8 + i) for i in range(8))
+            state = game.progress()
+            if (game.location() != loc or game.position() != start or game.unlocked()
+                    or state["protagonista"] != 2 or state["insignias"] != [0, 0, 0]
+                    or game.var(0x4083) != 0 or rival_name != bytes.fromhex("bc cc bf c8 be bb c8 ff")):
+                raise ValueError((name, state, rival_name))
+            row = game.photo(name)
+            row.update(save=digest(save), sha256=digest(out / row["arquivo"]),
+                       inicio=start, comandos=moves, recusa=[2, 2, 100],
+                       protagonista="Leaf", rival="BRENDAN", insignias=state["insignias"],
+                       var_4083=game.var(0x4083), surf=game.surfing(), flag_181b=game.flag(0x181B))
+            game.press(2, 2, 100)
+            if not game.unlocked() or game.var(0x4083) != 0:
+                raise ValueError((name, "recusa"))
+            record["cenas"].append(row)
     finally:
         core.stop()
 

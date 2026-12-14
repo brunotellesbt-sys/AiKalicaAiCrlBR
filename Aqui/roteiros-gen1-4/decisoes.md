@@ -1,5 +1,7 @@
 # Decisões de roteiro da IA 6 · Gen 1–4
 
+**[Alerta permanente #238 · caso 16](../alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Com Leaf em Kanto, Brendan oferece o mesmo primeiro duelo nos quatro portos. A IA 6 deve garantir um único local ativo por personagem e etapa, inclusive entre cenas nativas e portos. Preservar a escolha da ordem, as quatro vitórias, a revanche e o Continue. Conferir os quatro protagonistas, as regiões de início e os saves antigos nas duas edições.
+
 **[Saffron · #236, caso 15](../alerta-visual-234/README.md).** A IA 6 coordena a Silph com a IA 2, responsável pela rua. Restringir a ocupação ao intervalo entre a liberação de Giovanni (a partir da 6ª insígnia de Kanto com Celadon e missões regionais completas) e a vitória. Antes e depois, manter a cidade civil, com passagem livre e diálogos coerentes. Preservar a aliança em Hoenn. Testar saves antigos, derrota, abandono e retomada nas duas edições. A implementação está pendente.
 
 A referência é a [revisão de 12/12, commit 1727b630](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/1727b63021430402d60b01e77cbc3a2873ed99a9/Aqui/roteiros-gen1-4). As respostas em aberto dizem respeito às cenas propostas. Os encontros, bilhetes e acessos já entregues continuam valendo. Para cada linha, o autor pode escolher **implementar, ajustar, adiar ou arquivar**. As estimativas abaixo contam cenas, incluindo reencontros, e servem para comparar o escopo das propostas.

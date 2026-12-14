@@ -1,6 +1,6 @@
 # ROMs de Pokémon Journey
 
-**Gen 1–4 · [Pendências de mapas, ginásios e Saffron](../Aqui/alerta-visual-234/README.md).** Os 15 casos do alerta permanente #234 aguardam correção e verificação nas duas edições. A galeria documenta a versão do #230.
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** Os 16 casos do alerta permanente #234 aguardam correção e verificação nas duas edições. A galeria documenta a versão do #230.
 
 ## Gen 1–4 desta revisão
 

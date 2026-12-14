@@ -5,7 +5,7 @@ description: Planejar e revisar mapas GBA completos antes de alterar cidades, po
 
 # Desenho primeiro; revisão do mapa inteiro
 
-**[Alerta permanente #234 · exemplos que reprovam a revisão](../../../Aqui/alerta-visual-234/README.md).** Examinar as duas ROMs. Conferir copas, montanhas e pedras inteiras, bases e pisos compatíveis, margens fechadas, apoios de portos, camadas, colisão, retorno e NPCs inteiros na fase correta. Comparar percursos dos ginásios sem decoração. Preservar ledges com volta normal. Exigir regressão e prova no mGBA dos dois lados após Continue.
+**[Alerta permanente #234 · exemplos que reprovam a revisão](../../../Aqui/alerta-visual-234/README.md).** Examinar as duas ROMs. Conferir copas, montanhas e pedras inteiras, bases e pisos compatíveis, margens fechadas, apoios de portos, camadas, colisão, retorno e NPCs inteiros, sem duplicação e na fase correta. Comparar percursos dos ginásios sem decoração. Preservar ledges com volta normal. Exigir regressão e prova no mGBA dos dois lados após Continue.
 
 Use esta habilidade em toda alteração de terreno ou construção deste jogo. É uma preferência permanente do usuário.
 
