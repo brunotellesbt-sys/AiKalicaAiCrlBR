@@ -2,7 +2,34 @@
 
 **13/12/2026 · IA 5.** Nas [duas ROMs](../../../../roms/README.md), os treinadores comuns esperam o nível de aprendizado para usar golpes que só ficariam disponíveis mais tarde. A [montagem](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md) parte do [#232](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/232). Essa base já contém Harden, a progressão dos rivais e as curvas da IA 4. A proposta inicial ao fim da página registra a situação anterior.
 
-## O que mudou
+## O que falta após o #248
+
+**Na campanha do #248, 17 das 385 ocorrências têm uma fonte por nível numa pré-evolução de Victreebel.** Outra exige atenção ao nível. No registro 3358 de Nicolas, posição 2, o jogo gerou Victreebel com Slam nos níveis 37 e 95. Pela [referência de Scarlet e Violet usada pelo projeto](https://github.com/smogon/pokemon-showdown/tree/942cda71d14bf0618bd57991708a2e2734b6daba/data), Bellsprout aprende Slam no nível 47 e Weepinbell no 54. A linhagem explica o nível 95. O nível 37 fica abaixo das duas fontes.
+
+**Ensaio adicional de limite no mGBA.** Variei o nível do jogador de 1 a 100 nas duas edições com o mesmo sorteio por treinador. O segundo integrante foi idêntico nas duas. Do nível 33 ao 49 do jogador, Victreebel surgiu nos níveis 30 a 46, sempre com Slam. No nível 50 do jogador, Victreebel chegou ao 47 e manteve Slam com 20 PP. Essas 100 equipes por edição são um ensaio separado das 385 ocorrências. Cada linha do [registro comum às duas edições](nicolas-248.json) guarda espécie, nível, quatro golpes e quatro valores de PP, em ordem crescente de nível do jogador.
+
+O levantamento anterior parava na primeira espécie com qualquer fonte. Em Acid, por exemplo, encontrava `8V,7V` em Victreebel e deixava de consultar Weepinbell e Bellsprout. O [novo verificador](linhagem_248.py) percorre todas as pré-evoluções e separa os resultados por nível. A [tabela das 66 combinações](linhagem-248.tsv) mostra os registros afetados. Os totais abaixo valem por edição.
+
+| Situação | Ocorrências | Próxima verificação |
+| --- | ---: | --- |
+| Golpe classificado como `Past` na referência | 286 | Revisar a substituição ou preservação de cada golpe histórico, inclusive Dizzy Punch de Smeargle. |
+| Smeargle com Sketch disponível e golpe sem a restrição `nosketch` | 57 | Conferir o aprendizado e o efeito no jogo. A classificação indica apenas que o filtro da referência permite investigar a cópia. |
+| Golpe atual sem fonte de geração 9 para a espécie ou suas pré-evoluções | 24 | Separar espécies ausentes das mudanças de repertório. Inclui Charm de Delcatty e Slam de Raichu. |
+| Fonte de geração 9 na linhagem dentro do nível sorteado | 17 | Acid em 8 casos, Stun Spore em 6, Wrap em 2 e Slam em 1. Conferir retenção ao evoluir e compatibilidade com a regra dos treinadores. |
+| Fonte da linhagem acima do nível sorteado | 1 | Rever a seleção de Slam de Nicolas nos níveis 30 a 46 e preservar o acesso a partir do 47. |
+
+A primeira linha tem precedência sobre Sketch. As 385 ocorrências pertencem a 73 registros. Foram 74 com o jogador no nível 6, 154 no 40 e 157 no 100. O mGBA repetiu no #248 as 5.220 equipes, os ensaios de limite e o PWT por edição. Os três resultados coincidiram integralmente com os objetos `depois` do #230. A tabela explica fontes possíveis e preserva as 385 sinalizações da regra local. Nenhum golpe foi trocado.
+
+Para conferir a tabela, use o primeiro comando. Para refazer a classificação, defina `data` como a pasta de fontes indicada em [Como repetir](#como-repetir). O terceiro comando usa a biblioteca compilada no mesmo guia e o par do [#248](../../habitats-234/COSTA-248.md).
+
+```bash
+p=Aqui/ia5-camaras-e-treino/golpes/manuais
+python3 -BS "$p/linhagem_248.py"
+python3 -BS "$p/linhagem_248.py" --dados "$data"
+python3 -B "$p/linhagem_248.py" --lib "$d/estado.so" --roms roms
+```
+
+## O que mudou no #230
 
 - A dupla de Dianne (2320) mantém Claydol. Lanturn conserva Thunderbolt e troca Earthquake por Muddy Water, que tem fonte de máquina em Scarlet e Violet (`9M`) e atinge os adversários sem acertar o parceiro.
 - Owen (3055) tinha as listas de Nidorino e Nidorina invertidas. Nidorino volta a ter Leer e Horn Attack. Nidorina recebe Scratch e Bite. Ambos conservam Poison Sting e Double Kick quando disponíveis. A [referência para estas espécies](../formas/excecoes.tsv) é Sword e Shield. Horn Attack e Bite entram por nível no 36.

@@ -13,6 +13,9 @@ MOD = ROOT / "mods/hoenn/gen1-4-golpes-manuais"
 
 
 class ManualMovesTests(unittest.TestCase):
+    def test_coast_build_trainer_move_sources(self):
+        subprocess.run([sys.executable, "-BS", CHECK / "linhagem_248.py"], check=True, cwd=ROOT)
+
     def test_generation_pp_and_friendship(self):
         subprocess.run([sys.executable, "-BS", CHECK / "conferir_manuais.py"], check=True, cwd=ROOT)
 
