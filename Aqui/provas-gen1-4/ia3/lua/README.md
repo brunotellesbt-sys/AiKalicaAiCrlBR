@@ -1,5 +1,7 @@
 # IA 3 · De Lavender à praia de Moon-Dream
 
+**Seguimento no #230.** A [IA 1 testou a transferência em cópias com índices nativos](../../../integracao-ia1-pos-228/README.md). Passaram as duas edições no GPS, nas diagonais, no habitat e na AREA. As reservas de teste mantêm a v13 fora da publicação.
+
 **Gen 1–4 Normal e Hard, ensaio privado em 13/12/2026.** O caminho sai do porto, sobe por Sea000, vira para leste e termina em frente à caverna. A saída norte permanece fechada na v12 das campanhas do #210 e do #215.
 
 | Na campanha, olhando para o norte | Durante a travessia na v13 | Atlas ampliado na curva |

@@ -1,5 +1,7 @@
 # IA 1 · Metapod após os rivais e 48 saves da campanha
 
+**Seguimento no #230.** A [IA 1 testou a transferência em cópias com índices nativos](../integracao-ia1-pos-228/README.md). Passaram as duas edições no GPS, nas diagonais, no habitat e na AREA. As reservas de teste mantêm a v13 fora da publicação.
+
 [Baixar Normal ou Hard](../../roms/README.md) · [Montagem e BPS para o #226](../../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Resultados do navegador no #228](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/6b8a9bc9878c44f1fc2a6c24ec7fcec2b3330593/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json)
 
 Um Metapod criado diretamente começa com Harden e 30 PP. Se um antigo estiver sem golpe, faça uma cópia do save e leve dois Tiny Mushrooms ao tutor de Two Island. O jogo preserva o que já estava no save.

@@ -11,6 +11,8 @@
 
 [Hashes completos](SHA256SUMS) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 
+**Pages do #230.** Os [dois downloads e o Atlas da publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49175357922) coincidiram com a montagem local. As [48 retomadas e os testes da IA 1](../Aqui/integracao-ia1-pos-228/README.md) preservam os GBAs e as somas acima. A ligação ao norte de Lavender está em teste separado. Na campanha, procure Moon-Dream em Five Island.
+
 Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas e o dos golpes dos treinadores nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.

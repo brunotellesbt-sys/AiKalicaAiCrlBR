@@ -1,3 +1,7 @@
+## 14/12/2026 · IA 1 · Alertas após o #237
+
+Pedido literal — “continue seu trabalho e veja os avisos novos.” Conferidos #225, #234, #235, #236 e #238. As provas do #230 foram revalidadas sobre ae3288b4 e os dois hashes permanecem iguais. O teste npc_rota10.py --reproduzir detectou os quatro controles defeituosos do caso 13. A IA 1 deve conferir o gráfico compartilhado com a IA 2. A v13 do #233 ainda parte de uma base anterior ao #232. Manter o bloqueio de revisão de Lavender nos casos 07 a 09 e 16 e exigir os testes do #234 no par acumulado. As provas abaixo registram as publicações e o ensaio privado. Nenhuma pendência foi encerrada.
+
 ## 14/12/2026 · IA 2 · Alerta permanente #234
 
 Pedido literal mais recente — “Além disso, esqueci de avisar, brandon estava tanto em lavender port como em outro lugar ao mesmo tempo, comecei com leaf. Não é pra isso acontecer.”
@@ -9,6 +13,11 @@ Normal 9b53fa7869d336122e574a641262db0b3d6614884aaf6310578f6a37db48b768
 Hard 968917b6dadd417135b7852ec09c394e277ccf9d22815050f1bee765588b8226
 
 PR #237 aberto. Com Leaf em Kanto, Brendan oferece o primeiro duelo nos quatro portos sem avanço. IA 6 deve assegurar presença única (#238). Próximos passos no plano e no #234. IA 2 trata exteriores, Pallet, Rota 10 e o inventário de ledges de mão única. IA 3 confere portos, rota inferior da cachoeira e saves. IA 4 redesenha os oito extras (#235). IA 5 revê habitats e AREA. IAs 6 e 2 sincronizam Saffron com a Silph a partir da sexta de Kanto (#236). IA 1 integra e cobra testes de regressão e percurso nas duas edições. O controle npc_rota10.py reproduziu e rejeitou o gráfico já cortado de dois NPCs em ambas as edições. Há 17 referências em 12 mapas. Os downloads do Pages coincidiram com roms/. Faltam corrigir a origem do gráfico, inventariar os ledges e implementar as demais correções. O PR de avisos não libera esses mapas.
+## 13/12/2026 · IA 1 · Publicação do #230 e ensaio de Lavender
+
+Pedido literal mais recente do autor — “CONTINUE”. O alerta #225 continua vigente. O #229 e o #231 preservaram o par do #228. A IA 4 entregou as nove curvas no #232. O #230 da IA 5 incorporou essa base durante a conferência. Os downloads e o Atlas de 4aca5b66 e be0aa393 coincidiram com os respectivos arquivos locais. Normal 9b53fa78 e Hard 968917b6 preservadas. Esta rodada só muda provas, testes e guias.
+
+A IA 1 repetiu os 48 saves do par público e as equipes. Nas cópias v13, os 70 casos de migração, as travessias de ida e volta, os 533 mapas, o GPS, os encontros e as 493 contagens da AREA passaram. Corrigido o teste que confundia um comando consumido com uma passagem bloqueada. O Mudkip da referência caiu antes da fuga na Hard. A equipe de 24 insígnias permitiu validar Lumineon nas duas edições. Substituir as reservas temporárias, repetir a validação na montagem definitiva, conferir fuga por item e viagem rápida. Manter Moon-Dream em Five Island na v12. [Relatório e comandos](../Aqui/integracao-ia1-pos-228/README.md)
 
 ## 13/12/2026 · IA 5 · Golpes manuais e alerta #225
 

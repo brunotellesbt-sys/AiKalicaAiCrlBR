@@ -1,0 +1,145 @@
+{
+  "rom": "9b444dca15ff0932da8af6cb3bb59e81f4c50420fe7a816aeb982e474914c960",
+  "menus": {
+    "curva": {
+      "atlas-1x": {
+        "gps": [
+          99,
+          35
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "east": [
+          3,
+          3
+        ],
+        "sand": 161
+      },
+      "atlas-2x": {
+        "gps": [
+          99,
+          35
+        ],
+        "origin": [
+          43,
+          7
+        ],
+        "east": [
+          3,
+          3
+        ],
+        "sand": 161
+      }
+    },
+    "noroeste": {
+      "atlas-1x": {
+        "gps": [
+          98,
+          31
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "east": [
+          3,
+          3
+        ],
+        "sand": 161
+      },
+      "atlas-2x": {
+        "gps": [
+          98,
+          31
+        ],
+        "origin": [
+          42,
+          3
+        ],
+        "east": [
+          3,
+          3
+        ],
+        "sand": 161
+      }
+    },
+    "nordeste": {
+      "atlas-1x": {
+        "gps": [
+          100,
+          31
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "east": [
+          3,
+          3
+        ],
+        "sand": 161
+      },
+      "atlas-2x": {
+        "gps": [
+          100,
+          31
+        ],
+        "origin": [
+          44,
+          3
+        ],
+        "east": [
+          3,
+          3
+        ],
+        "sand": 161
+      }
+    },
+    "praia": {
+      "atlas-1x": {
+        "gps": [
+          99,
+          32
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "east": [
+          3,
+          3
+        ],
+        "sand": 161
+      },
+      "atlas-2x": {
+        "gps": [
+          99,
+          32
+        ],
+        "origin": [
+          43,
+          4
+        ],
+        "east": [
+          3,
+          3
+        ],
+        "sand": 161
+      }
+    }
+  },
+  "gps": {
+    "points": 2968,
+    "sha256": "add58766922c4fc5a72e8f86c5d265b10f6d8467b50ab13bc7f5438d8c15a52d"
+  },
+  "registry": {
+    "chunks": 533,
+    "corners": 1066,
+    "habitat": [
+      76,
+      18
+    ]
+  }
+}

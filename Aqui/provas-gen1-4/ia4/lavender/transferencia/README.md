@@ -1,5 +1,7 @@
 # IA 4 · Portas da Moon-Dream na praia 96.6
 
+**Seguimento no #230.** A [IA 1 testou a transferência em cópias com índices nativos](../../../../integracao-ia1-pos-228/README.md). Passaram as duas edições no GPS, nas diagonais, no habitat e na AREA. As reservas de teste mantêm a v13 fora da publicação.
+
 Na cópia de teste da campanha do #221, a saída da Moon-Dream leva à areia ao norte de Lavender. A entrada antiga de Five Island agora abre a Gratitude Grotto de Shaymin. A equipe, os eventos de captura e as portas internas seguem a campanha. As duas edições usam o mesmo contorno de 161 casas de areia do #207, registrado pela IA 3 no #220.
 
 | Noroeste | Atrás da caverna | Nordeste |

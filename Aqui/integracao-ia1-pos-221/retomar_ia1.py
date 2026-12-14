@@ -33,10 +33,10 @@ def battery(data, name):
     return titles
 
 
-def reopen(core, folder, ed, tmp):
+def reopen(core, folder, ed, tmp, *, manifest=CURRENT / "manifest.json"):
     rom = folder / f"Pokemon-Journey-Gen1-4-{ed}.gba"
     sha = digest(rom.read_bytes())
-    assert sha == json.loads((CURRENT / "manifest.json").read_bytes())[ed]["rom_sha256"]
+    assert sha == json.loads(manifest.read_bytes())[ed]["rom_sha256"]
     report = {}
     with ZipFile(HERE / "provas" / f"{ed}.zip") as archive:
         index = json.loads(archive.read("partidas.json"))

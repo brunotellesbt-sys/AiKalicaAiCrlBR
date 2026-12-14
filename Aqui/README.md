@@ -22,6 +22,8 @@
 
 [Modelo de PR](../.github/pull_request_template.md) · [Integração e verificação das ROMs](IA1-INTEGRACAO-GEN1-4.md)
 
+[IA 1 · Pages do #230, 48 saves da campanha e ensaio privado de 96.6](integracao-ia1-pos-228/README.md) · [Como reproduzir](integracao-ia1-pos-228/README.md#reproduzir)
+
 > [!IMPORTANT]
 > **Todas as seis IAs devem reler o plano atualizado antes de continuar.** A rodada após o PR #162 tem 60 h por IA e novos responsáveis pelos mapas. [Abrir o plano e localizar a sua tarefa](PLANO-SEIS-IAS-GEN1-4.md) · [Consultar a fila por ID](redistribuicao-mapas-gen1-4.tsv)
 

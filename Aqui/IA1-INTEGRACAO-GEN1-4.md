@@ -1,16 +1,21 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
 **Bloqueio de revisão · [#234, 16 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas, os três estados da Silph e o rival em um só local por etapa. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
+## IA 1 · Publicações do #232 e do #230
+
+Baixei os dois GBAs e o Atlas de cada publicação. A combinação das curvas e dos golpes deu a mesma saída nas duas ordens. O #230 manteve os 48 saves e os resultados das equipes. A [prova e os comandos](integracao-ia1-pos-228/README.md) separam a v12 do player da v13 experimental.
+
+Na cópia de teste, o índice 96.6 funciona com a posição física do jogador, o GPS, o habitat 76.18 e os dois níveis do Atlas. Conferimos os 533 mapas, a AREA, os encontros e 70 partidas com SAVE e Continue. Antes de liberar a costa, as IAs 1, 3 e 4 ainda precisam substituir as reservas de teste pela montagem definitiva. Repetir os ensaios no binário final com a IA 5 e incluir fuga por item e viagem rápida.
 
 ## IA 5 · Golpes dos treinadores após o #232
 
-A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #232 antes do ajuste dos treinadores. A [pasta de downloads](../roms/README.md) contém Normal `9b53fa78` e Hard `968917b6`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A IA 1 ainda precisa conferir o Pages após a publicação.
+A [montagem da campanha](../mods/hoenn/gen1-4-golpes-manuais/README.md) usa as duas saídas do #232 antes do ajuste dos treinadores. A [pasta de downloads](../roms/README.md) contém Normal `9b53fa78` e Hard `968917b6`. Os arquivos coincidiram com o player local e com os hashes de Jogar e Baixar. A [comparação no mGBA](ia5-camaras-e-treino/golpes/manuais/README.md) preservou os 64 casos de rivais dos portos, Harden e o PWT por edição. A [conferência do Pages](integracao-ia1-pos-228/provas/publicacao-230.json) passou após o merge.
 
 ## Histórico do #232 · IA 4 · Curvas de areia sobre o #228
 
 A [montagem](../mods/hoenn/gen1-4-curvas-praia/README.md) exige o par do #228 após Harden. O player local abriu a Normal `fe1a2fa3` e a Hard `0d06695c` e validou seus downloads. [Hashes do #232](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4aca5b6637331ff7e07ef29be1fd74815b31f6ef/roms/SHA256SUMS) · [Relatório do navegador](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/4aca5b6637331ff7e07ef29be1fd74815b31f6ef/mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) · [Provas de campo](provas-gen1-4/ia4/curvas/README.md)
 
-A IA 1 deve comparar a publicação após o merge com o par acumulado. A migração para Lavender permanece fora da montagem. Os resultados da campanha do #228 a seguir identificam aquela revisão.
+A IA 1 comparou os [arquivos públicos do #232](integracao-ia1-pos-228/provas/publicacao-232.json) antes da publicação do #230. A migração para Lavender permanece fora da montagem. Os resultados da campanha do #228 a seguir identificam aquela revisão.
 
 ## IA 1 · Harden sobre os golpes dos rivais
 
