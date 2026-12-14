@@ -118,3 +118,46 @@ class WaterPathHistory(unittest.TestCase):
         raw[0] ^= 1
         with self.assertRaisesRegex(ValueError, 'sector'):
             slots(raw)
+
+    def test_reopened_archives_distinguish_failures_from_valid_controls(self):
+        report = json.loads((PROOFS.parent / 'resumo-245.json').read_bytes())
+        self.assertEqual(report['archive'], ARCHIVE_HASH)
+        self.assertEqual(set(report['editions']), set(EDITIONS))
+        archive = PROOFS.parent / 'retomadas.zip'
+        self.assertEqual(digest(archive.read_bytes()),
+                         '077397754a7615b6d9a5bce830e721364d498bc269e826f038179d83c4b05799')
+        failures = 0
+        with ZipFile(archive) as replays:
+            for ed, name, folder, row in self.records():
+                results = report['editions'][ed]
+                self.assertEqual(results['rom'], row['rom'])
+                self.assertEqual(len(results['cases']), 18)
+                start, point, mode = CASES[name]
+                for key, xy, actual in (('continue', point, mode), ('retorno', start, 1)):
+                    entry = results['cases'][name + '/' + key]
+                    prefix = folder + key + '/'
+                    raw = self.proof.read(folder + key + '.sav')
+                    self.assertEqual(entry['source'], digest(raw))
+                    expected = 8 if TILES[xy] == 0x112b else 1
+                    self.assertEqual((entry['expected_xy'], entry['expected_mode']), (list(xy), expected))
+                    first = entry['first']
+                    self.assertEqual((first['map'], first['xy'], first['word'], first['mode']),
+                                     ([37, 56], list(xy), TILES[xy], actual))
+                    self.assertTrue(first['unlocked'])
+                    self.assertEqual(digest(replays.read(prefix + 'primeiro.png')), first['frame'])
+                    if actual != expected:
+                        failures += 1
+                        self.assertEqual(entry['failure'], 'a pé no mar' if actual == 1 else 'Surf em terra')
+                        self.assertNotIn('after', entry)
+                        continue
+                    self.assertNotIn('failure', entry)
+                    self.assertEqual(digest(replays.read(prefix + 'segundo.png')), entry['after']['frame'])
+                    for field in ('map', 'xy', 'word', 'mode', 'geometry', 'height', 'unlocked'):
+                        self.assertEqual(first[field], entry['after'][field])
+                    saved = replays.read(prefix + 'novo.sav')
+                    self.assertEqual(entry['save'], digest(saved))
+                    backup, current = slots(saved)
+                    self.assertTrue(backup == slots(raw)[1])
+                    self.assertEqual(backup[1][PAYLOAD:][FLAGS], current[1][PAYLOAD:][FLAGS])
+                    check_avatar(current[1][PAYLOAD:], xy, expected, TILES[xy] >> 12)
+        self.assertEqual((failures, report['failures']), (14, 14))
