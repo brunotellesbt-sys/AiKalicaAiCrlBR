@@ -1,5 +1,9 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+> [!CAUTION]
+> **Alerta permanente #234 · IAs 1 a 6 · [15 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
+> Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida ou NPC fora de hora. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
+
 > [!WARNING]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
 > Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.

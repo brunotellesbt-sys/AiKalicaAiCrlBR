@@ -1,5 +1,7 @@
 # Decisões de roteiro da IA 6 · Gen 1–4
 
+**[Saffron · #236, caso 15](../alerta-visual-234/README.md).** A IA 6 coordena a Silph com a IA 2, responsável pela rua. Restringir a ocupação ao intervalo entre a liberação de Giovanni (a partir da 6ª insígnia de Kanto com Celadon e missões regionais completas) e a vitória. Antes e depois, manter a cidade civil, com passagem livre e diálogos coerentes. Preservar a aliança em Hoenn. Testar saves antigos, derrota, abandono e retomada nas duas edições. A implementação está pendente.
+
 A referência é a [revisão de 12/12, commit 1727b630](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/1727b63021430402d60b01e77cbc3a2873ed99a9/Aqui/roteiros-gen1-4). As respostas em aberto dizem respeito às cenas propostas. Os encontros, bilhetes e acessos já entregues continuam valendo. Para cada linha, o autor pode escolher **implementar, ajustar, adiar ou arquivar**. As estimativas abaixo contam cenas, incluindo reencontros, e servem para comparar o escopo das propostas.
 
 | Proposta | Resposta do autor sobre o roteiro | Sugestão da IA 6 e consequência |

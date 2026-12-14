@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+**[Saffron · #236, caso 15](../alerta-visual-234/README.md).** A IA 6 coordena a Silph com a IA 2, responsável pela rua. Restringir a ocupação ao intervalo entre a liberação de Giovanni (a partir da 6ª insígnia de Kanto com Celadon e missões regionais completas) e a vitória. Antes e depois, manter a cidade civil, com passagem livre e diálogos coerentes. Preservar a aliança em Hoenn. Testar saves antigos, derrota, abandono e retomada nas duas edições. A implementação está pendente.
+
 [Quatro marcos de insígnias, 16 derrotas e 28 vitórias no #228](portos-228/README.md) · [Conferência dos downloads](portos-228/publicacao-228.json)
 
 [Quatro protagonistas, quatro ordens de portos e oito liberações da 18ª insígnia no #226](portos-226/README.md)

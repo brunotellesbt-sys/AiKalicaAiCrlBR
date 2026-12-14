@@ -1,0 +1,104 @@
+# Alerta permanente de mapas e eventos · Gen 1–4
+
+> [!CAUTION]
+> **As 15 pendências estão abertas.** Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236)
+
+Em 14/12/2026 o autor enviou 12 fotos e relatou outros três problemas. As fotos foram descritas em ordem. As imagens abaixo são **32 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
+
+## Quem faz cada correção
+
+| Frente | Trabalho prioritário |
+| --- | --- |
+| IA 1 | Integrar o par sobre a última main, verificar o resultado nas duas ROMs, recusar o aceite sem provas e conferir Jogar e Baixar conforme [#225](../../roms/README.md#entrega-de-cada-pr). |
+| IA 2 | Editar os exteriores 01–10 e 12–13, conduzir a auditoria 14 e cuidar dos NPCs da rua em 15. Inclui os três trechos da Rota 12. |
+| IA 3 | Conferir o lado marítimo de 03–10 e 12, ligações e Atlas, os interiores dos portos, desembarque e migração de saves. Conciliar com o [PR #233](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/233). |
+| IA 4 | Começar pelo interior de Fallarbor em 11, redesenhar os oito ginásios extras e conferir a junção com a porta externa junto à IA 2. |
+| IA 5 | Revalidar habitats, encontros de terra e mar e indicações AREA afetadas por mudanças de água, margem, terreno ou acesso. |
+| IA 6 | Coordenar o gatilho de Saffron com a IA 2, testar os andares da Silph, as falas, portas e a continuidade da campanha. |
+
+A [planilha de responsáveis](../redistribuicao-mapas-gen1-4.tsv) define quem grava cada mapa. Transferir a edição na planilha antes de trocar de responsável. Usar branches separadas. A IA 1 integra os trechos comuns.
+
+## Galeria de reprodução
+
+O primeiro número identifica o grupo e o segundo identifica o mapa. As coordenadas indicam onde está o jogador, a partir de zero. Abrir a imagem para ver o quadro nativo de 240 × 160.
+
+| Caso e ação necessária | Normal | Hard |
+| --- | --- | --- |
+| **01 · Fallarbor · lateral do ginásio**<br>0.13 · (17,19)<br>O GYM fica abaixo do MART. Há uma faixa de um tile entre a parede direita e a mata. Revisar o acabamento das copas, o corredor, a calçada e a porta em (14,22). O autor não individualizou qual detalhe da primeira foto motivou a queixa. | ![Fallarbor · lateral do ginásio, Normal](Normal/01.png) | ![Fallarbor · lateral do ginásio, Hard](Hard/01.png) |
+| **02 · Fallarbor · mata e barranco**<br>0.13 · (2,24)<br>Descer de (2,23) e virar para cima. A copa encobre parte do jogador no piso transitável e o barranco termina abruptamente. Refazer a borda e verificar camadas, colisão e volta. | ![Fallarbor · mata e barranco, Normal](Normal/02.png) | ![Fallarbor · mata e barranco, Hard](Hard/02.png) |
+| **03 · Rota 115 · perto de Meteor Falls**<br>0.30 · (10,40) em Surf<br>À esquerda de duas rochas inteiras restou meia pedra em (7,42–43). Recompor ou remover a peça inteira. Verificar também a água comum, a colisão e o caminho de volta. | ![Rota 115 · perto de Meteor Falls, Normal](Normal/03.png) | ![Rota 115 · perto de Meteor Falls, Hard](Hard/03.png) |
+| **04 · Rota 104 · sul de Rustboro**<br>0.19 · (38,15)<br>O píer fica à esquerda. A faixa de duas colunas de árvores termina numa emenda vertical entre águas de padrões diferentes. Conferir o banco do vizinho, fechar margens e copas e validar o limite pela câmera. A imagem não comprova uma travessia. | ![Rota 104 · sul de Rustboro, Normal](Normal/04.png) | ![Rota 104 · sul de Rustboro, Hard](Hard/04.png) |
+| **05 · Pallet · Surf sob o tablado**<br>37.0 · (18,25)<br>Surfar de (17,25) para a direita e olhar para cima. Uma tábua isolada encobre o corpo do jogador diante do porto. Refazer a união do piso com a margem. Testar embarque, desembarque, porta, volta e altura em cada camada. Conferir também o caso 12. | ![Pallet · Surf sob o tablado, Normal](Normal/05.png) | ![Pallet · Surf sob o tablado, Hard](Hard/05.png) |
+| **06 · Cinnabar · apoio do porto**<br>37.8 · (7,15)<br>A fachada listrada ocupa x=4–10, mais à esquerda que o apoio em x=6–11. O trecho inferior em x=9–10 parece solto junto ao barco. Rever sustentação, pedras à esquerda, rampa, acesso ao barco, porta e retorno. O Centro Pokémon aparece a nordeste. | ![Cinnabar · apoio do porto, Normal](Normal/06.png) | ![Cinnabar · apoio do porto, Hard](Hard/06.png) |
+| **07 · Lavender Port · ilha do item**<br>37.30 · (19,36)<br>Na Rota 12, a ilha estreita em x=18–19 termina em grama cortada à direita. Fechar a costa nos quatro lados, arredondar os cantos e confirmar coleta, desembarque e saída. | ![Lavender Port · ilha do item, Normal](Normal/07.png) | ![Lavender Port · ilha do item, Hard](Hard/07.png) |
+| **08 · Lavender Port · passarelas**<br>37.30 · (19,57)<br>O quadrado de grama em x=16–19, y=56–59 termina direto na água a leste. Refazer o contorno e o encaixe das duas passarelas. Testar a pé e em Surf. | ![Lavender Port · passarelas, Normal](Normal/08.png) | ![Lavender Port · passarelas, Hard](Hard/08.png) |
+| **09 · Lavender Port · casa azul**<br>37.30 · (16,86)<br>O terreno da casa, das flores e da cerca perde a margem direita. As três cenas 07–09 terminam em x=19 com água em x=20, dentro do mapa. Conferir cantos, base da cerca, passarelas, porta e retorno. | ![Lavender Port · casa azul, Normal](Normal/09.png) | ![Lavender Port · casa azul, Hard](Hard/09.png) |
+| **10 · Rota 114 · oeste de Fallarbor**<br>0.29 · (0,16) em Surf<br>Ir de (1,16) para oeste e insistir por 60 quadros. A mata e a montanha terminam em corte vertical e a travessia fica bloqueada. Refazer copas e rochas completas e ligar a água inferior aos dois destinos. | ![Rota 114 · oeste de Fallarbor, Normal](Normal/10.png) | ![Rota 114 · oeste de Fallarbor, Hard](Hard/10.png) |
+| **10-queda · Rota 114 · vista da queda**<br>0.29 · (12,13) em Surf<br>A queda aparece mais a leste no mesmo mapa. Testar seu funcionamento e criar a ligação navegável por baixo, ao norte para Cinnabar e ao sul para a rota perto de Meteor Falls. O posicionamento assistido só demonstra a vista. | ![Rota 114 · vista da queda, Normal](Normal/10-queda.png) | ![Rota 114 · vista da queda, Hard](Hard/10-queda.png) |
+| **11 · Ginásio extra de Fallarbor · Bugsy**<br>87.3 · (22,52)<br>Duas duplas de árvores em x=20–21 e 24–25, y=51–52, têm topos cortados e base turquesa sobre piso marrom. Recompor as árvores inteiras e o piso. Reabrir os oito percursos conforme o [pedido à IA 4](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235). | ![Ginásio extra de Fallarbor · Bugsy, Normal](Normal/11.png) | ![Ginásio extra de Fallarbor · Bugsy, Hard](Hard/11.png) |
+| **12 · Pallet · passo ao sul**<br>37.0 · (13,26) a pé<br>A foto mostra o jogador à esquerda de um NPC, acima das árvores. Segurar ↓ por 60 quadros mantém (13,26). Liberar o passo para (13,27) e a volta. Completar também as copas na fileira junto à cerca e inspecionar todos os usos desse conjunto. | ![Pallet · passo ao sul, Normal](Normal/12.png) | ![Pallet · passo ao sul, Hard](Hard/12.png) |
+| **13 · Rota 10 · norte de Lavender**<br>37.28 · (11,43)<br>Perto da usina, o NPC 5 em (13,44) aparece em partes, como se estivesse sob a terra. Reproduzido nas duas ROMs. Conferir o sprite inteiro, a interação e a abordagem em ambos os sentidos. | ![Rota 10 · norte de Lavender, Normal](Normal/13.png) | ![Rota 10 · norte de Lavender, Hard](Hard/13.png) |
+| **15 · Saffron · zero insígnias**<br>37.10 · (24,16)<br>Dois Rockets já visíveis na rua. No início a cidade deve estar em paz. A ocupação fica restrita à janela da Silph. | ![Saffron · zero insígnias, Normal](Normal/15.png) | ![Saffron · zero insígnias, Hard](Hard/15.png) |
+| **15-fim · Saffron · após a Silph**<br>37.10 · (24,16)<br>Na mesma rua, a vitória já afasta os guardas. Conservar a conclusão, os civis e a progressão em Hoenn. Esta captura usa outro save. | ![Saffron · após a Silph, Normal](Normal/15-fim.png) | ![Saffron · após a Silph, Hard](Hard/15-fim.png) |
+
+## Escopo das correções e testes que devem falhar antes do reparo
+
+### 03 · Pedras de mais de um tile
+
+Na Rota 115, sobraram as partes direitas `0x349` e `0x351` em (7,42) e (7,43). À esquerda há água `0x170` em vez de `0x348` e `0x350`. Comparar com as pedras completas iniciadas em (9,41) e (11,38). A verificação histórica de [outra família de pedras](../../tools/hoenn/atlas_surf_slateport_rocks.py) não garante a integridade desta. Identificar o banco ativo e testar o conjunto inteiro em cada ocorrência, incluindo divisas e partes removidas.
+
+### 10 · Cachoeira e rota inferior de Surf
+
+O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fecha a saída](../../tools/hoenn/atlas_surf_coasts.py) e a [rejeição da Rota 114](../../tools/hoenn/atlas_surf_adapters.py) explicam por que só restaurar o desenho não resolve. Preservar os testes históricos das bases. Atualizar o contrato da campanha e os testes da nova versão. Exigir a cachoeira funcional a oeste de Fallarbor, entrada na água de baixo e percursos de ida e volta até os corredores de Cinnabar e de Meteor Falls. Conferir o Atlas nos dois níveis, conexões recíprocas, progressão, encontros, margens, saves antigos e retorno pelos dois lados. Preservar o mapa-múndi até autorização de edição.
+
+### 11 · Ginásios extras
+
+O autor relata os mesmos formatos e curvas internas sob decorações diferentes. A captura confirma a falha visual de Bugsy. A comparação de percursos ainda precisa ser feita. A IA 4 deve apresentar lado a lado as oito plantas sem decoração, com paredes, espaço transitável, caminho da porta ao líder e abordagens dos quatro treinadores marcados. Cobrir Lavender, Lilycove, Ever Grande, Fallarbor, Slateport, Six Island, Three Island e o subsolo de Oak.
+
+Refazer curvas, distribuição de espaços, decisões de caminho e aproximação ao líder onde se repetirem. Reprovar cópia espelhada ou simples troca de tema. Verificar leitura do tipo, bases compatíveis com o piso, objetos completos, alcance dos treinadores sem atravessar decoração, batalha, insígnia, saída e retomada. Ver o [roteiro de execução](../ESBOCO-CAPTURAS-GEN1-4.md#ia-4--ginásios-extras-e-detecção-dos-treinadores).
+
+### 12 e 13 · Colisão e NPC
+
+Em Pallet, a peça `0x340F` em (13,27) tem colisão e faz parte do topo da árvore. Ajustar o desenho da fileira e a passagem para o corpo do jogador ficar visível. Testar uma casa para baixo, outra para cima, caminhada lateral e aproximação ao píer. Reprovar passagem através do tronco, novas metades ou recortes na cerca e nos demais mapas com a mesma montagem.
+
+Na Rota 10, o objeto 5 está em solo `0x30D9`, altura 3, logo abaixo da rocha. A causa da ocultação parcial ainda precisa ser isolada. Conferir quadro de animação, prioridade do sprite, efeito de campo, elevação e sobreposição da borda com a câmera parada e em movimento. Comparar com o objeto 3 do mesmo gráfico. Não apagar o NPC para esconder a falha. Validar a interação e a batalha quando aplicável.
+
+### 14 · Ledges que tornam o mapa de mão única
+
+**Remover apenas os desníveis que deixam o trajeto inteiro disponível só para descer ou só para subir.** Preservar atalhos de salto onde exista retorno normal no próprio trajeto. Não remover todos os ledges, barreiras de história ou requisitos de habilidade.
+
+1. Para cada mapa e par de entradas, registrar A → B e B → A com os mesmos recursos e etapa de campanha. Contar a direção real de cada salto, as conexões e passagens alternativas a pé. Não considerar Fly, teleporte de teste, derrota ou recarga como volta.
+2. Se só uma direção funcionar, simular a remoção pontual para provar que a causa é o ledge. Se a causa for outra, abrir diagnóstico separado. Onde houver retorno legítimo, manter o salto e registrar o caminho de controle.
+3. Substituir o mínimo necessário por terreno contínuo com altura, colisão e bordas corretas. Registrar mapa, coordenadas, sentidos antes/depois e um atalho preservado. Provar ambos os percursos pelos controles nas duas edições. A lista dos mapas efetivamente afetados ainda está em aberto.
+
+### 15 · Janela de Saffron e Silph
+
+A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslocou os guardas 3 e 6 sem alterar a visibilidade. Os oito Rockets da rua usam `0x181B`, que permanece desligada no início e registra a vitória sobre Giovanni. A [condição de confronto](../../tools/hoenn/team_story_gates.c.inc) já exige seis insígnias de Kanto, Celadon e missões regionais. Falta aplicar a janela de ocupação aos atores.
+
+| Estado | Resultado exigido |
+| --- | --- |
+| 0–5 de Kanto, inclusive 6 totais obtidas em regiões diferentes, ou 6+ de Kanto com antecedente pendente | Cidade civil, sem Rockets, com travessia livre e falas compatíveis. Conferir também a Silph. |
+| A partir da 6ª de Kanto, com `JourneyCanChallengeSilph()` verdadeira e Giovanni da Silph ainda não derrotado | Iniciar a ocupação ao completar o último requisito. Preservar ao sair, perder e voltar. Testar rival, Cartão, portas e 11º andar. |
+| Giovanni derrotado | Retirar os Rockets de forma definitiva, devolver os civis e manter a aliança em Hoenn. Não repetir recompensas ou reativar a ocupação. |
+
+Separar visibilidade de conclusão. Nunca ligar `FLAG_HIDE_SAFFRON_ROCKETS` cedo para esconder a equipe, pois isso adiantaria a campanha. Conferir os civis 9–14 (`0x181C`), as duas ordens regionais, saves antigos e uma partida retomada em cada fase. Preservar o [teste de vitória e aliança](../../tools/hoenn/validate_silph_connection.py).
+
+## Critério permanente de aprovação
+
+- Antes de editar, seguir a [revisão do mapa inteiro](../../.agents/skills/gba-map-review/SKILL.md) e a [revisão de divisas](../SKILL-DIVISAS-E-CAMERAS.md). Inspecionar todos os consumidores dos recursos compartilhados.
+- Entregar um teste que rejeite o padrão antigo e preserve um caso correto. Conferir no mGBA o mapa inteiro, a câmera antes de entrar, a travessia e a volta pelos dois lados. Verificar camadas, colisão, altura e posição dos NPCs. Caminhar sem reposicionamento no trecho que se pretende validar.
+- Em **Normal e Hard**, testar SAVE, reinício do emulador e Continue, inclusive a partir de saves antigos. Anexar antes/depois e registrar PR, coordenadas, comandos e SHA-256 do par integrado no [#234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234). Falha em uma edição ou prova ausente mantém o caso aberto. Reabrir se reaparecer.
+- A contagem de peças, a aprovação da CI e as capturas antigas não substituem a conferência visual. Manter esse bloqueio de revisão em cada PR que toque os casos, as bordas ou recursos compartilhados.
+
+## Como reproduzir a base defeituosa
+
+Base `be0aa393fb14dea6fbededd3822d65de3f6f2b91`. [Normal](Normal/registro.json) e [Hard](Hard/registro.json) guardam os hashes das ROMs, dos saves e dos quadros, mapas, posições, direção, duração dos comandos, estado de Surf, insígnias e flag da Silph. Cada comando recebe mais 42 quadros sem botão. O [script](capturar.py) usa FAST e avanço de quadros sem limitador. Prepara a posição inicial por mapa em cópias dos saves [de início](../integracao-ia1-pos-210/provas/saves.zip) e [de pós-jogo](../provas-ia2-gen1-4/crise-sootopolis/ilhas-228/balcao/). Isso reproduz defeitos locais. A campanha contínua e as correções ainda precisam de prova.
+
+Na raiz deste PR, usando as duas ROMs da base indicada, com Python 3, Pillow, compilador C e libmgba 0.10.5 com cabeçalhos, use uma pasta temporária para preservar o arquivo histórico.
+
+```sh
+cc -O2 -shared -fPIC Aqui/provas-ia2-gen1-4/rodada-144/bridge_campo.c -lmgba -o /tmp/campo234.so
+python3 Aqui/alerta-visual-234/capturar.py /tmp/campo234.so roms /tmp/revisao234
+```
+
+O script espera os bloqueios históricos em 10 e 12. Para validar uma correção, usar um novo teste com o destino e a volta esperados, mantendo os registros anteriores.

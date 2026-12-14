@@ -5,6 +5,8 @@ description: Revisar mapas vizinhos, layouts ativos e a faixa de câmera antes d
 
 # Lembrete permanente: o vizinho deve mostrar a edição antes da entrada
 
+**[Alerta permanente #234 · exemplos que reprovam a revisão](alerta-visual-234/README.md).** Examinar as duas ROMs. Conferir copas, montanhas e pedras inteiras, bases e pisos compatíveis, margens fechadas, apoios de portos, camadas, colisão, retorno e NPCs inteiros na fase correta. Comparar percursos dos ginásios sem decoração. Preservar ledges com volta normal. Exigir regressão e prova no mGBA dos dois lados após Continue.
+
 Pedido do autor em 17/11/2026: ao andar entre rotas modificadas, às vezes a
 visão da outra rota mostra a versão anterior e só muda depois de entrar.
 Identificar e reparar esse padrão; conservar este roteiro para não repeti-lo.

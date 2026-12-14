@@ -12,3 +12,11 @@
 ### Versões, resultados e pendências
 
 <!-- Registre o hash de cada edição, os documentos revistos e o que ainda falta. -->
+
+## Gen 1–4 · [Alerta permanente #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234)
+
+- [ ] Identifiquei os casos 01–15 atingidos, mapas vizinhos e recursos compartilhados, ou expliquei por que nenhum foi atingido.
+- [ ] Para cada correção, anexei o teste que rejeita o defeito antigo, mapa inteiro, antes e depois, ida e volta, SAVE, reinício e Continue no mGBA em Normal e Hard.
+- [ ] Conferi os casos aplicáveis de composição, colisão, ledges, NPCs, plantas dos oito extras (#235) e fases de Saffron (#236). Mantive em aberto qualquer caso sem prova nas duas edições.
+
+<!-- Relacione números, mapas, coordenadas, SHA-256 e provas. Não aprove o trecho com defeito mesmo se a CI passar. -->
