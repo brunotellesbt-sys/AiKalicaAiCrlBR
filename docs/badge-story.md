@@ -69,6 +69,10 @@ Nome, sprite, retrato e fala usam a mesma identidade. Os times, os gatilhos e
 as flags dos encontros nativos são preservados. Wally, Blue como líder de
 Viridian e os personagens próprios do PWT não entram nessa substituição.
 
+### Torre Pokémon e Four Island
+
+No segundo andar da Torre, o rival chega no passo que inicia a batalha. Uma derrota mantém o duelo disponível. A primeira passagem por Four Island traz a conversa do rival em uma chamada do PokéNav, inclusive para quem chega de Surf. Ao retornar, a praia fica livre. Esses eventos preservam o total de vitórias da balsa, a ordem dos encontros e os bloqueios de ginásios. [Percursos e retomadas em Normal e Hard](../Aqui/ia6-kanto/torre-four/README.md).
+
 ### Ordem dos portos e a 18ª insígnia
 
 Fale com o atendente da balsa para [chamar o rival ao porto escolhido](../Aqui/ia6-kanto/chamada-portos/README.md). Confirme a viagem e depois aceite o duelo. Se recusar, ele volta à balsa e você pode escolher outro cais.

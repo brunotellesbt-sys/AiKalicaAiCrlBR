@@ -1,6 +1,6 @@
 # Quatro duelos do terceiro rival · Gen 1–4
 
-**[Alerta permanente #238 · caso 16](../../../Aqui/alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Com Leaf em Kanto, Brendan oferece o mesmo primeiro duelo nos quatro portos. A IA 6 deve garantir um único local ativo por personagem e etapa, inclusive entre cenas nativas e portos. Preservar a escolha da ordem, as quatro vitórias, a revanche e o Continue. Conferir os quatro protagonistas, as regiões de início e os saves antigos nas duas edições.
+**[Alerta permanente #238 · caso 16](../../../Aqui/alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Com Leaf em Kanto, Brendan oferecia o mesmo primeiro duelo nos quatro portos. O #243 passou a exigir a chamada na balsa. [Estado da revisão após o #250](../../../Aqui/ia6-kanto/torre-four/README.md). A IA 6 deve garantir um único local ativo por personagem e etapa, inclusive entre cenas nativas e portos. Preservar a escolha da ordem, as quatro vitórias, a revanche e o Continue. Conferir os quatro protagonistas, as regiões de início e os saves antigos nas duas edições.
 
 A correção das equipes deve ser aplicada após a composição dos duelos. Ela faz o motor ler o número de Pokémon previsto para cada rival. [Patch e provas](../gen1-4-rival-team-fix/README.md)
 

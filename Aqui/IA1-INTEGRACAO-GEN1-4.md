@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 6 · Caso 16 após o #250
+
+Aplicar [Torre e Four Island](../mods/hoenn/gen1-4-rival-torre/README.md) sobre o #248, depois da instalação de Pallet. Reservar a faixa de scripts de `0x4EF800` até antes de `0x4F0000`. A sequência do Continue em `0x4F2000` permanece intacta. O [ensaio de campo](ia6-kanto/torre-four/README.md) cobre baterias anteriores, a saída da batalha e três entradas na ilha. Repetir o #238 nas fases seguintes. O player local conferiu Normal `3d5a09b8` e Hard `7be677db`. Após o merge comparar os downloads públicos com [SHA256SUMS](../roms/SHA256SUMS).
+
 ## IA 5 · Encontros e publicação do #248
 
 [Os downloads do Pages coincidem com o par de c718491d](ia5-camaras-e-treino/habitats-234/COSTA-248.md). A IA 5 conferiu os 12 saves e os pontos de Pallet, Rota 115 e Water Path. Executar `python3 -BS Aqui/ia5-camaras-e-treino/habitats-234/regressao.py` ao mudar o par. O resultado de campo fica vinculado aos hashes do #248. A revisão das cinco margens continua com as frentes do #234.

@@ -37,7 +37,9 @@ Os ensaios usam mGBA sem espera de tempo real e texto FAST. As visitas usam posi
 
 ## O que continua aberto
 
-**#238, presença fora dos portos.** Após a recusa e o Continue, [cenas.py](cenas.py) inspeciona Rustboro, Lavaridge, Rota 119, Cerulean, Torre Pokémon, Rota 22, Silph, Pallet, rotas 107 e 19 e Four Island. O token dos portos não apareceu nessas 176 inspeções. Nas duas edições, com Leaf de Kanto a zero insígnias, Red estava na Torre 2F, na Silph 7F e na cena de Four Island. Os quadros ficam em `nativas/02-2` nos arquivos de cenas. O posicionamento direto pula os acessos. Falta demonstrar a janela alcançável de cada cena, inclusive missões e reencontros tardios, antes de encerrar a exclusividade global. Não ocultar um ator obrigatório sem conferir a saída da missão.
+**#238, estado atual.** [perfis.py](../torre-four/perfis.py) retoma a bateria após a recusa e exige a ausência dos atores ociosos nos 11 pontos. A [nova prova](../torre-four/README.md) inclui a primeira conversa na ilha e o retorno à Torre. Os comandos desta página reproduzem o diagnóstico do #243.
+
+**#238, presença fora dos portos no #243.** Após a recusa e o Continue, [cenas.py](cenas.py) inspeciona Rustboro, Lavaridge, Rota 119, Cerulean, Torre Pokémon, Rota 22, Silph, Pallet, rotas 107 e 19 e Four Island. O token dos portos não apareceu nessas 176 inspeções. Nas duas edições, com Leaf de Kanto a zero insígnias, Red estava na Torre 2F, na Silph 7F e na cena de Four Island. Os quadros ficam em `nativas/02-2` nos arquivos de cenas. O posicionamento direto pula os acessos. Falta demonstrar a janela alcançável de cada cena, inclusive missões e reencontros tardios, antes de encerrar a exclusividade global. Não ocultar um ator obrigatório sem conferir a saída da missão.
 
 **#236, ocupação da Silph.** [saffron.py](saffron.py) usa oito saves por edição e registra posições e flags em `saffron/registro.json`. A ordem dos contadores é Hoenn, Kanto e extras. Os estados são os de `0x181B`, `0x181C`, Cartão e porta do 11º andar, nessa ordem.
 
@@ -73,12 +75,12 @@ Na raiz, com Python 3, Pillow e libmgba-dev, use pastas temporárias separadas p
 P=Aqui/ia6-kanto/chamada-portos
 python3 -BS "$P/conferir.py" --roms /tmp/par243
 cc -shared -fPIC -O2 Aqui/provas-ia2-gen1-4/rodada-144/bridge_campo.c -lmgba -o /tmp/ponte238.so
-python3 -B "$P/visitas.py" /tmp/ponte238.so roms /tmp/visitas238
+python3 -B "$P/visitas.py" /tmp/ponte238.so /tmp/par243 /tmp/visitas238
 for ed in Normal Hard; do
-  python3 -B "$P/legado.py" /tmp/ponte238.so /tmp/par230 roms /tmp/legado238 "$ed"
-  python3 -B "$P/cenas.py" /tmp/ponte238.so roms /tmp/cenas238 "$ed"
-  python3 -B "$P/saffron.py" /tmp/ponte238.so roms /tmp/saffron236 "$ed"
-  python3 -B "$P/entrada.py" /tmp/ponte238.so roms /tmp/entrada236 "$ed"
+  python3 -B "$P/legado.py" /tmp/ponte238.so /tmp/par230 /tmp/par243 /tmp/legado238 "$ed"
+  python3 -B "$P/cenas.py" /tmp/ponte238.so /tmp/par243 /tmp/cenas238 "$ed"
+  python3 -B "$P/saffron.py" /tmp/ponte238.so /tmp/par243 /tmp/saffron236 "$ed"
+  python3 -B "$P/entrada.py" /tmp/ponte238.so /tmp/par243 /tmp/entrada236 "$ed"
 done
 ```
 
