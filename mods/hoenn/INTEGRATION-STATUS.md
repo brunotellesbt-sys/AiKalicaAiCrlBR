@@ -10,6 +10,8 @@ A IA 1 [comparou as publicações do #232 e do #230](../../Aqui/integracao-ia1-p
 
 ### IA 5 · Encontros sob o alerta #234
 
+A [prova sobre o #248](../../Aqui/ia5-camaras-e-treino/habitats-234/COSTA-248.md) cobre os acessos a Pallet, Rota 115 e Water Path a partir das divisas. A AREA de 977 registros mostrou os 11 marcadores esperados nas duas edições. As provas preservam o par publicado e a sequência de montagem.
+
 A [prova com o par do #230](../../Aqui/ia5-camaras-e-treino/habitats-234/README.md) cobre 11 mapas e 40 saves. As tabelas e os 32 terrenos comparados permaneceram iguais após a integração do #240. Nessa versão, a IA 5 repetiu a AREA e as quatro capturas da Rota 10 com retorno após Continue. A [prova no #243 com a v13](../../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) confirmou os dois registros adicionais da AREA em 96.6. Nenhuma etapa nova de montagem é necessária para estes testes.
 
 ### #232 · Curvas de areia

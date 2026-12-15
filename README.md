@@ -16,7 +16,7 @@ Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia 
 
 **Gen 1–4 · Publicação do #230.** A [conferência dos arquivos do player e de 48 saves](Aqui/integracao-ia1-pos-228/README.md) confirmou a Normal `9b53fa78` e a Hard `968917b6`. Para atualizar, guarde uma cópia do save e escolha **Continue**.
 
-[Onde encontrar as espécies nas duas Gen 1–4](Aqui/ia5-camaras-e-treino/habitats-234/README.md) · [Provas de campo das rotas e dos portos](docs/design/habitats-234/README.md)
+[Onde capturar em Pallet, Rota 115 e Water Path](Aqui/ia5-camaras-e-treino/habitats-234/COSTA-248.md) · [Outros locais de encontro](Aqui/ia5-camaras-e-treino/habitats-234/README.md) · [Provas de campo](docs/design/habitats-234/README.md)
 
 Nas duas Gen 1–4, [os treinadores comuns esperam o nível de aprendizado](Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) para usar golpes que só aprenderiam mais tarde. Dianne e Owen receberam repertórios corrigidos. O Wailmer de Lucas conserva um ataque desde o nível 1.
 

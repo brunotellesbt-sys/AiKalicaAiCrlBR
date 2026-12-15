@@ -1,5 +1,9 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[Após o #248 · 12 capturas desde o mapa vizinho](habitats-234/COSTA-248.md).** As seis trilhas por edição passaram pelo SAVE, pelo Continue e pela volta à origem. Os 11 marcadores de Pallet, Rota 115 e Water Path foram verificados na Pokédex. As duas ROMs públicas coincidiram com as testadas.
+
+**[Golpes de treinadores no #248](golpes/manuais/README.md#o-que-falta-após-o-248).** O ensaio reproduziu as 5.220 equipes por edição. A triagem separou as fontes de aprendizado por linhagem e identificou o Slam de Victreebel no nível 37 em Nicolas, registro 3358.
+
 **[Alerta permanente #234](../alerta-visual-234/README.md).** Cruzar cada mudança de costa ou acesso com as tabelas de encontros, habitat, família, geração e AREA nas duas edições. Priorizar a Rota 12, o caminho de Surf abaixo da cachoeira da Rota 114 e as margens dos portos. Conferir a captura no ponto indicado e o caminho de volta.
 
 **14/12/2026 · [Habitat e AREA no #234](habitats-234/README.md).** Verifiquei 20 capturas por edição do #230, incluindo a grama da Rota 12, a água sob a queda da Rota 114 e seis portos. Repeti as quatro capturas da Rota 10 após o #240. Outras quatro pertencem ao ensaio isolado do #233. Repetir os acessos após as obras.

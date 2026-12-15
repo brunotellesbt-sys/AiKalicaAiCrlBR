@@ -24,7 +24,7 @@
 
 [IA 5 · Golpes pelo nível e equipes de Dianne e Owen](ia5-camaras-e-treino/golpes/manuais/README.md)
 
-[IA 5 · Capturas nas duas edições, AREA e trechos que exigem nova prova após as obras do #234](ia5-camaras-e-treino/habitats-234/README.md)
+[IA 5 · Como chegar aos encontros de Pallet, Rota 115 e Water Path e voltar após Continue](ia5-camaras-e-treino/habitats-234/COSTA-248.md) · [Demais habitats do #234](ia5-camaras-e-treino/habitats-234/README.md)
 
 [IA 4 · Noroeste e nordeste das cavernas](provas-gen1-4/ia4/curvas/README.md) · [Montagem sobre o #228](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Par jogável](../roms/README.md)
 

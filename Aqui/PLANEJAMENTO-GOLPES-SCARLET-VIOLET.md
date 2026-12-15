@@ -1,5 +1,7 @@
 # Planejamento de golpes e repertórios de Pokémon Scarlet e Violet
 
+**14/12 · [Linhagens no #248](ia5-camaras-e-treino/golpes/manuais/README.md#o-que-falta-após-o-248).** As 385 sinalizações por edição correspondem a 66 combinações de espécie e golpe. A consulta completa encontrou 17 ocorrências de Victreebel com fonte por nível e uma de Slam antes do nível 47. Preservar a contagem até validar a regra no jogo.
+
 **13/12/2026 · Após o #232.** A IA 5 [revisou os 144 registros da Gen 1–4](ia5-camaras-e-treino/golpes/manuais/README.md). O jogo agora considera o nível da equipe e corrige os repertórios de Dianne e Owen. Restam 385 das 766 ocorrências em 73 registros, com fontes históricas, pré-evoluções ou Sketch. Frustration foi medido com três valores de amizade. Seguem pendentes os percursos normais, selvagens, presentes, demais efeitos e fontes oficiais.
 
 **Em andamento desde 12/12/2026.** A IA 5 [comparou as duas Gen 1–4 do #205](ia5-camaras-e-treino/golpes/README.md) e mediu a divisão por golpe nos 30 turnos de controle. Na base do #210 corrigiu o [tutor de Two Island](ia5-camaras-e-treino/golpes/menus/README.md) e validou o aprendizado de Swampert, os ícones das três categorias, a cobrança, Surf e os PP em 16 saves. O #215 integrou o tutor.

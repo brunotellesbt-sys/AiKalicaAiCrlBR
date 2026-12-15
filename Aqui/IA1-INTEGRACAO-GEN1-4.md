@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 5 · Encontros e publicação do #248
+
+[Os downloads do Pages coincidem com o par de c718491d](ia5-camaras-e-treino/habitats-234/COSTA-248.md). A IA 5 conferiu os 12 saves e os pontos de Pallet, Rota 115 e Water Path. Executar `python3 -BS Aqui/ia5-camaras-e-treino/habitats-234/regressao.py` ao mudar o par. O resultado de campo fica vinculado aos hashes do #248. A revisão das cinco margens continua com as frentes do #234.
+
 ## IA 4 · Caso 11 após o #245
 
 A [etapa dos ginásios](../mods/hoenn/gen1-4-plantas/README.md) recebe o par da Silph e gera Normal `661b62ff` e Hard `fcd3dd70`. Verificar as [provas do #235](provas-gen1-4/ia4/plantas-235/README.md) e comparar os dois downloads no Pages após a publicação. A revisão da rua de Fallarbor segue com a IA 2.

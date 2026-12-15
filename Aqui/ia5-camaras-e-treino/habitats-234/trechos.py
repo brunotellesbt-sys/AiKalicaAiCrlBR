@@ -32,3 +32,6 @@ TARGETS = tuple(sorted({lane[0] for lane in LANES.values()}))
 CONTROLS = (13, 0x250A, 0x5703)
 EXTRA_GYMS = tuple(range(0x5700, 0x5708))
 PRIMARY = sorted(set(TARGETS + CONTROLS + EXTRA_GYMS + SHARED))
+
+# The three outdoor maps changed by #248. Do not expand the historical #230 sample.
+COAST = (30, 0x2500, 0x2538)

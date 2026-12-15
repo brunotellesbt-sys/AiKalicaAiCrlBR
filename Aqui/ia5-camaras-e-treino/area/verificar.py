@@ -69,7 +69,7 @@ def census(core, rom, seed, folder, rows):
         core.stop()
 
 
-def visit(core, rom, seed, folder, n, records, phase, pics):
+def visit(core, rom, seed, folder, n, records, phase, pics, *, focus_maps=()):
     run = Run(core, rom, seed, folder, FIELD)
     try:
         state = open_area(run, n)
@@ -163,6 +163,11 @@ def visit(core, rom, seed, folder, n, records, phase, pics):
                 for step in range(len(active)):
                     index = (step * sign) % len(active)
                     pos = check(index, 1)
+                    if sign == 1 and records[index][0] in focus_maps:
+                        mid, x, y = records[index]
+                        assert focus_visible(pos), (n, mid, index, pos)
+                        summary.setdefault("mapas", []).append([mid, x, y, index + 1, *pos])
+                        shot(f"mapa-{mid}")
                     if n in FISH and phase != "antes" and sign == 1:
                         assert focus_visible(pos), (phase, n, index, pos)
                         visible += 1
