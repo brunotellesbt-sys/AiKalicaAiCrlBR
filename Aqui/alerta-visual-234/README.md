@@ -7,6 +7,8 @@ Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As foto
 
 ## Conferência da IA 2 e repetição da IA 5 sobre o #247
 
+**[Conferência da IA 1 no par publicado](ia1/pos-248/README.md).** A Normal e a Hard preservaram as oito plantas e restauraram os 36 saves de Water Path no modo correto. O resultado cobre o par integrado em `c718491d`. A triagem continua sinalizando cinco trechos de margem em 37.8, 37.30 e 37.61.
+
 [Antes e depois, mapas inteiros, saves e comandos](../provas-ia2-gen1-4/alerta-234/README.md) · [Controle automático](../../tools/hoenn/test_gen1_4_pallet_rota115.py)
 
 - **03.** Na Rota 115, atravesse as duas linhas em (7,42–43) e a segunda abertura em (1–2,48). Reprovar fragmentos em qualquer dos 38 mapas do mesmo banco, inclusive nas divisas.

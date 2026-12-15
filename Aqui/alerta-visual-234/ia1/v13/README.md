@@ -1,5 +1,7 @@
 # Water Path permite andar no mar · testes do par v13
 
+**Histórico do par anterior ao #248.** Na [versão corrigida e conferida nas duas edições](../pos-248/README.md), abra uma cópia do `.sav` pelo Continue. O jogo recupera o modo de locomoção antes do primeiro passo. As instruções de saída abaixo se aplicam às versões antigas.
+
 **Em Six Island, o jogador pode entrar a pé na água por dois pontos de Water Path (37.56).** Ao salvar duas casas mar adentro e usar Continue, continua a pé sobre a água. Dá para voltar pelos mesmos passos. A falha existe na Normal e na Hard do #243 e do #233.
 
 [Surf ativo na grama e saída em quatro passos](DESEMBARQUE.md) · [Seis saves em terra](water-path.zip) · [Câmeras e registros](provas.zip) · [Inventário por edição](referencia.json) · [Publicação do #233](publicacao.json) · [Somas](SHA256SUMS)
