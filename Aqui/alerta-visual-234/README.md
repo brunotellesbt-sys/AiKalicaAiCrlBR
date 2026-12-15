@@ -123,7 +123,7 @@ A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslo
 
 Separar visibilidade de conclusão. Nunca ligar `FLAG_HIDE_SAFFRON_ROCKETS` cedo para esconder a equipe, pois isso adiantaria a campanha. Conferir os civis 9–14 (`0x181C`), as duas ordens regionais, saves antigos e uma partida retomada em cada fase. Preservar o [teste de vitória e aliança](../../tools/hoenn/validate_silph_connection.py).
 
-**Caso 16.** A [chamada por balsa](../ia6-kanto/chamada-portos/README.md) retirou o convite simultâneo dos quatro portos. O rival da Silph fica restrito à ocupação. A exclusividade nas demais cenas continua em revisão.
+**Caso 16.** A [chamada por balsa](../ia6-kanto/chamada-portos/README.md) retirou o convite simultâneo dos quatro portos. O rival da Silph fica restrito à ocupação. A [Torre e Four Island](../ia6-kanto/torre-four/README.md) passaram nas duas aproximações do duelo e nas três entradas da ilha, inclusive no Continue de saves do #248. O #238 continua aberto nas demais fases de missão e reencontros.
 
 ### 16 · Rival em vários lugares com Leaf
 

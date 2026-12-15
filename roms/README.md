@@ -1,6 +1,6 @@
 # ROMs de Pokémon Journey
 
-**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](../Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. A presença do rival em outras cenas e os demais casos seguem em revisão.
+**Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](../Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. Na [Torre Pokémon e em Four Island](../Aqui/ia6-kanto/torre-four/README.md), o rival aparece no duelo e liga na chegada à ilha. A revisão do #238 continua nas demais fases.
 
 ## Gen 1–4 desta revisão
 
@@ -10,12 +10,14 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `1ee277ca` | Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `68ce77be` | Mesmas correções de campo na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `3d5a09b8` | Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `7be677db` | Mesmas mudanças na Torre e em Four Island com a dificuldade Hard. |
 
 **[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
 
 **Versões anteriores.** O [guia de recuperação de Water Path](../Aqui/provas-gen1-4/ia3/water-path/README.md) descreve a saída por posição no #245. O teste dos [três portos](../Aqui/provas-gen1-4/ia3/portos-234/README.md) verifica os dois níveis da ponte.
+
+**[Rival na Torre e em Four Island](../Aqui/ia6-kanto/torre-four/README.md).** Suba ao segundo andar da Torre em Lavender. O rival aparece quando você se aproxima pelo leste ou sul. Se perder, volte para tentar de novo. Em Four Island, a primeira conversa chega pelo PokéNav. Quem já passou pela ilha pode usar Continue e caminhar pela praia sem encontrar uma cópia. [BPS sobre o #248 e montagem](../mods/hoenn/gen1-4-rival-torre/README.md).
 
 **Saffron.** Use o Continue de uma cópia da bateria. Antes da missão, saves nos andares superiores mostram um aviso e voltam ao saguão. Com seis insígnias de Kanto, Celadon e as demais missões cumpridas, os Rockets permanecem até Giovanni perder. [BPS sobre o #233](../mods/hoenn/gen1-4-ocupacao-silph/README.md) · [Provas e compatibilidade](../Aqui/ia6-kanto/ocupacao-silph/README.md).
 

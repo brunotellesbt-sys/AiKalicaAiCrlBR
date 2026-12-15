@@ -343,7 +343,9 @@ def stage(games, profiles):
         plans = run_path(str(PACKS / 'gen1-4-plantas/montar_plantas.py'))
         gyms = plans['install'](occupied, edition)
         coast_repairs = run_path(str(PACKS / 'gen1-4-pallet-rota115/montar.py'))
-        outputs[name] = coast_repairs['install'](gyms, edition)
+        repaired = coast_repairs['install'](gyms, edition)
+        scenes = run_path(str(PACKS / 'gen1-4-rival-torre/montar.py'))
+        outputs[name] = scenes['install'](repaired, edition)
         if outputs[name] != (ROOT / 'roms' / name).read_bytes():
             raise ValueError(f'Atualize roms/{name} com a mesma montagem do player')
     profiles = profiles.copy()

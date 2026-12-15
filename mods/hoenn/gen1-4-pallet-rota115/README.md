@@ -1,6 +1,6 @@
 # Pallet, Rota 115 e Water Path · Gen 1–4
 
-O [manifesto](manifest.json) identifica os arquivos com os oito ginásios do #247, preservados no #249. A etapa recebe a Normal `661b62ff` e a Hard `fcd3dd70` e produz a Normal `1ee277ca` e a Hard `68ce77be`. Para obter as duas ROMs a partir dessa base, aplique [Normal.bps](Normal.bps) ou [Hard.bps](Hard.bps) à edição correspondente. O navegador monta a mesma sequência a partir das bases preservadas e compara os bytes com [roms/](../../../roms/README.md).
+O [manifesto](manifest.json) identifica os arquivos com os oito ginásios do #247, preservados no #249. A etapa recebe a Normal `661b62ff` e a Hard `fcd3dd70` e produz a Normal `1ee277ca` e a Hard `68ce77be`. Para obter as duas ROMs a partir dessa base, aplique [Normal.bps](Normal.bps) ou [Hard.bps](Hard.bps) à edição correspondente. O navegador monta esta etapa intermediária, aplica [Torre Pokémon e Four Island](../gen1-4-rival-torre/README.md) e compara o resultado com [roms/](../../../roms/README.md).
 
 ## Reproduzir
 
@@ -21,7 +21,7 @@ for name in manifest.json Normal.bps Hard.bps; do
 done
 for ed in Normal Hard; do
   name="Pokemon-Journey-Gen1-4-$ed.gba"
-  cmp "$tmp/par/$name" "roms/$name"
+  git show "c718491d6b6028bae4c6ba9e24861d7b8a486eff:roms/$name" | cmp "$tmp/par/$name" -
 done
 python3 tools/hoenn/gen1_4_downloads.py
 python3 tools/hoenn/test_gen1_4_pallet_rota115.py -v

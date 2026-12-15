@@ -14,6 +14,16 @@ Aqui/ia5-camaras-e-treino/habitats-234/COSTA-248.md documenta os 12 saves com id
 
 Na mesma dupla, golpes/manuais/linhagem_248.py reproduziu os três ensaios do #230. A tabela linhagem-248.tsv separa 66 pares em 73 registros. Encontradas 17 fontes de Victreebel compatíveis por nível e um Slam antecipado no nível 37. O ensaio de 100 níveis confirmou Slam de 30 a 46 antes da fonte de nível 47. Rever a escolha do golpe no gerador. O jogo continua intacto.
 
+## 15/12/2026 · IA 6 · Torre Pokémon e Four Island sobre o #250
+
+Pedido literal — “continue”, após “continue para o próximo pr”. Última entrega concluída na main — ocupação da Silph no #245. A base ceaa89bd inclui o #250 e mantém as ROMs do #248. Nesta etapa do #238, a Torre chama o rival ao iniciar o duelo e Four Island usa o PokéNav na primeira visita. Continue remove as cópias de saves antigos. Permanecem as regras dos portos e dos ginásios.
+
+Arquivos — mods/hoenn/gen1-4-rival-torre/ contém os dois BPS e o instalador. tools/hoenn/verify_gen1_4_atlas_campaign.py encadeia a montagem e gen1_4_downloads.py confere roms/ e SHA256SUMS. Normal 3d5a09b84a65082ac0d022cbb3d375f9cc94d84f04f742b44c9bc1e554e0844b e Hard 7be677db1408031351a11189ff57da71b497e6553a5f15c6fd9310605a830754. Bases 172, Gen 1–9 e TESTE preservadas.
+
+Provas — Aqui/ia6-kanto/torre-four/ e tools/hoenn/test_gen1_4_rival_torre.py. Em mGBA, duas aproximações da Torre e três entradas na ilha por edição, 16 perfis, 80 visitas aos portos, 176 inspeções fora deles, regressão de Saffron, 36 retomadas de Water Path e 12 capturas na costa. A dupla da Rota 115 na Normal exigiu repetir o teste. Passaram 39 testes e o player local entregou os mesmos bytes de roms/.
+
+Em aberto — IA 6 continua o #238 nas fases de missão e nos reencontros de 19, 20 e 21 insígnias, com recusa, derrota, retorno e bloqueios de ginásio. As posições assistidas e batalhas preparadas não cobrem uma campanha inteira. IA 1 confere o Pages público após o merge.
+
 ## 14/12/2026 · IA 5 · Resolução do conflito do #248 após o #249
 
 Pedido literal — “Ainda tem conflito”. Depois do merge do #233, o PR aberto em conflito era o #248 da IA 2. A main 72baa566 já traz os oito ginásios do #247 e a conferência de costa do #249. Apliquei a alteração de campo depois dos ginásios. Os dois conjuntos alteram 833 e 20.500 bytes por edição, sem posição em comum. As duas ordens de montagem coincidem. Os BPS novos recebem exclusivamente o par do #247.

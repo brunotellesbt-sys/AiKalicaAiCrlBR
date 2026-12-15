@@ -2,7 +2,7 @@
 
 [Baixar Gen 1–4 Normal](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba) · [Baixar Gen 1–4 Hard](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba) · [SHA-256 da publicação](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)
 
-Na pasta [roms/](../../../roms/README.md), a [Silph](../gen1-4-ocupacao-silph/README.md) sucede a [praia de Moon-Dream](../gen1-4-lavender-lunar/README.md) do #233. Após a Silph, a montagem aplica os [oito ginásios](../gen1-4-plantas/README.md). O par local atual é Normal `661b62ff` e Hard `fcd3dd70`. Os arquivos desta pasta continuam como bases 172. Confira o manifesto do Pages antes de usar os links públicos.
+Na pasta [roms/](../../../roms/README.md), a [Silph](../gen1-4-ocupacao-silph/README.md) sucede a [praia de Moon-Dream](../gen1-4-lavender-lunar/README.md) do #233. Após a Silph, a montagem aplica os [oito ginásios](../gen1-4-plantas/README.md). Em seguida entram [Pallet, Rota 115 e Water Path](../gen1-4-pallet-rota115/README.md) e [Torre Pokémon e Four Island](../gen1-4-rival-torre/README.md). O par local atual é Normal `3d5a09b8` e Hard `7be677db`. Os arquivos desta pasta continuam como bases 172. Confira o manifesto do Pages antes de usar os links públicos.
 
 Depois do #240, a [chamada no porto](../gen1-4-chamada-portos/README.md) gera a Normal `efda855c` e a Hard `672aa61a`. Confira o manifesto servido pelo Pages após a publicação.
 

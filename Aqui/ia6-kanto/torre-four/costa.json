@@ -1,0 +1,287 @@
+{
+  "Normal": {
+    "rom": "3d5a09b84a65082ac0d022cbb3d375f9cc94d84f04f742b44c9bc1e554e0844b",
+    "area": [
+      170,
+      171,
+      206,
+      278,
+      279,
+      403,
+      404,
+      405,
+      417,
+      456,
+      457
+    ],
+    "fases_sha256": "b8cae75bbd771cf03adb0a4e55c3a4b66db4e96ca771aa787830c6d0e8fe975f",
+    "viagens": {
+      "Pallet": {
+        "especie": 279,
+        "encontro": [
+          17,
+          25
+        ],
+        "passos": 88,
+        "duelos": [],
+        "save_sha256": "b8093d06d855717a088454d0c430a576a064ea6c26d557ced8d2b5560bb54574"
+      },
+      "115-mar": {
+        "especie": 171,
+        "encontro": [
+          7,
+          42
+        ],
+        "passos": 54,
+        "duelos": [],
+        "save_sha256": "2b31ba540a988bfed8bab2629d165281c718111feeb92e91e02c085d2ff4bbea"
+      },
+      "115-terra": {
+        "especie": 417,
+        "encontro": [
+          7,
+          6
+        ],
+        "passos": 118,
+        "duelos": [
+          {
+            "sala": [
+              30,
+              11,
+              18,
+              1
+            ],
+            "adversario_por_turno": [
+              84,
+              84
+            ],
+            "resultado": 1,
+            "passo": 34,
+            "treinador": 748
+          },
+          {
+            "sala": [
+              30,
+              13,
+              15,
+              1
+            ],
+            "adversario_por_turno": [
+              66,
+              66
+            ],
+            "resultado": 1,
+            "passo": 38,
+            "treinador": 182
+          },
+          {
+            "sala": [
+              30,
+              13,
+              7,
+              1
+            ],
+            "adversario_por_turno": [
+              307,
+              296
+            ],
+            "resultado": 1,
+            "dupla": true,
+            "passo": 46,
+            "treinador": 751
+          }
+        ],
+        "save_sha256": "28fada25868eea36ecea115d0eb7026df11da63168120ffc2c78b9ab9a2ad568"
+      },
+      "Water-norte": {
+        "especie": 457,
+        "encontro": [
+          17,
+          8
+        ],
+        "passos": 156,
+        "duelos": [
+          {
+            "sala": [
+              9528,
+              12,
+              10,
+              1
+            ],
+            "adversario_por_turno": [
+              191,
+              191
+            ],
+            "resultado": 1,
+            "passo": 141,
+            "treinador": 1312
+          }
+        ],
+        "save_sha256": "5feb0454a6f9fd3f0ec41a0f23f4e40cc997bc22966500a1cf67664e20b19e5d"
+      },
+      "Water-sul": {
+        "especie": 457,
+        "encontro": [
+          20,
+          19
+        ],
+        "passos": 102,
+        "duelos": [],
+        "save_sha256": "247825b7eb0ad3d02d99a1c3dcd85e0381f70bbc4b6280e2964f4be62062f961"
+      },
+      "Water-terra": {
+        "especie": 206,
+        "encontro": [
+          10,
+          57
+        ],
+        "passos": 34,
+        "duelos": [],
+        "save_sha256": "c9358991b3c6e6b9ecf1864f935e24b1fdb19d4cc48d455d53a5318766799f40"
+      }
+    }
+  },
+  "Hard": {
+    "rom": "7be677db1408031351a11189ff57da71b497e6553a5f15c6fd9310605a830754",
+    "area": [
+      170,
+      171,
+      206,
+      278,
+      279,
+      403,
+      404,
+      405,
+      417,
+      456,
+      457
+    ],
+    "fases_sha256": "09a4da45b585e0eb16579e90a05ee049df887293ef5474559296e53be2662749",
+    "viagens": {
+      "Pallet": {
+        "especie": 279,
+        "encontro": [
+          12,
+          25
+        ],
+        "passos": 30,
+        "duelos": [],
+        "save_sha256": "e9fe096530ea705c7ed8fd18ad3a132efc08de6129d66c654bdf06cade7369f9"
+      },
+      "115-mar": {
+        "especie": 171,
+        "encontro": [
+          8,
+          43
+        ],
+        "passos": 46,
+        "duelos": [],
+        "save_sha256": "faeb022d381fdea49b87f6d32c1ba9e085f6babb5b645e0c3e949a541c2ec13c"
+      },
+      "115-terra": {
+        "especie": 417,
+        "encontro": [
+          4,
+          6
+        ],
+        "passos": 112,
+        "duelos": [
+          {
+            "sala": [
+              30,
+              11,
+              18,
+              1
+            ],
+            "adversario_por_turno": [
+              84,
+              84
+            ],
+            "resultado": 1,
+            "passo": 34,
+            "treinador": 748
+          },
+          {
+            "sala": [
+              30,
+              13,
+              15,
+              1
+            ],
+            "adversario_por_turno": [
+              66,
+              66
+            ],
+            "resultado": 1,
+            "passo": 38,
+            "treinador": 182
+          },
+          {
+            "sala": [
+              30,
+              13,
+              7,
+              1
+            ],
+            "adversario_por_turno": [
+              307,
+              296,
+              63,
+              280
+            ],
+            "resultado": 1,
+            "passo": 46,
+            "treinador": 750
+          }
+        ],
+        "save_sha256": "bd3aef95c5297e05d1b6757b3d0a75a05d1c5a10f06257082a0d651ea300ab2d"
+      },
+      "Water-norte": {
+        "especie": 457,
+        "encontro": [
+          17,
+          8
+        ],
+        "passos": 80,
+        "duelos": [],
+        "save_sha256": "a0934dddae7261658b0d5ebc86ca5d4c972596cd4283afd0e79e6caa17ad006d"
+      },
+      "Water-sul": {
+        "especie": 457,
+        "encontro": [
+          20,
+          19
+        ],
+        "passos": 130,
+        "duelos": [
+          {
+            "sala": [
+              9528,
+              12,
+              15,
+              1
+            ],
+            "adversario_por_turno": [
+              191,
+              191
+            ],
+            "resultado": 1,
+            "passo": 16,
+            "treinador": 1312
+          }
+        ],
+        "save_sha256": "e293681741bb9806b22866ebd3f1702b18ab2123e5289b7af2ed7da88d2f4a60"
+      },
+      "Water-terra": {
+        "especie": 405,
+        "encontro": [
+          10,
+          58
+        ],
+        "passos": 36,
+        "duelos": [],
+        "save_sha256": "d6e350099f3c5829a822d20aa9ef4e7a26cc83f5e8d38c091319e95a1c4e04bd"
+      }
+    }
+  }
+}
