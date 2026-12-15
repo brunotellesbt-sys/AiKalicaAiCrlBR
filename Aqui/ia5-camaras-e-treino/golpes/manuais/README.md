@@ -1,5 +1,7 @@
 # Golpes dos treinadores da Gen 1–4 Normal e Hard
 
+**15/12 · [Correção após o #252](../nicolas/README.md).** O segundo integrante de Nicolas recebeu Knock Off quando é Victreebel abaixo do nível 47. A ocorrência antecipada saiu da amostra. Restam 384 em 73 registros. Os números e arquivos do #230 e do #248 abaixo preservam os resultados anteriores.
+
 **13/12/2026 · IA 5.** Nas [duas ROMs](../../../../roms/README.md), os treinadores comuns esperam o nível de aprendizado para usar golpes que só ficariam disponíveis mais tarde. A [montagem](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md) parte do [#232](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/232). Essa base já contém Harden, a progressão dos rivais e as curvas da IA 4. A proposta inicial ao fim da página registra a situação anterior.
 
 ## O que falta após o #248
@@ -16,7 +18,7 @@ O levantamento anterior parava na primeira espécie com qualquer fonte. Em Acid,
 | Smeargle com Sketch disponível e golpe sem a restrição `nosketch` | 57 | Conferir o aprendizado e o efeito no jogo. A classificação indica apenas que o filtro da referência permite investigar a cópia. |
 | Golpe atual sem fonte de geração 9 para a espécie ou suas pré-evoluções | 24 | Separar espécies ausentes das mudanças de repertório. Inclui Charm de Delcatty e Slam de Raichu. |
 | Fonte de geração 9 na linhagem dentro do nível sorteado | 17 | Acid em 8 casos, Stun Spore em 6, Wrap em 2 e Slam em 1. Conferir retenção ao evoluir e compatibilidade com a regra dos treinadores. |
-| Fonte da linhagem acima do nível sorteado | 1 | Rever a seleção de Slam de Nicolas nos níveis 30 a 46 e preservar o acesso a partir do 47. |
+| Fonte da linhagem acima do nível sorteado | 1 | [Resolvida após o #252](../nicolas/README.md). A prova antiga permanece como controle. |
 
 A primeira linha tem precedência sobre Sketch. As 385 ocorrências pertencem a 73 registros. Foram 74 com o jogador no nível 6, 154 no 40 e 157 no 100. O mGBA repetiu no #248 as 5.220 equipes, os ensaios de limite e o PWT por edição. Os três resultados coincidiram integralmente com os objetos `depois` do #230. A tabela explica fontes possíveis e preserva as 385 sinalizações da regra local. Nenhum golpe foi trocado.
 

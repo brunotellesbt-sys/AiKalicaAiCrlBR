@@ -77,13 +77,19 @@ def main():
     with ZipFile(HERE / BUNDLE) as z:
         base = json.loads(z.read("campanha.json"))
         negatives(z, base)
-    hashes = json.loads(MANIFEST.read_bytes())
-    coast_pair = all(
-        digest((a.candidatas / path_for(ed)).read_bytes()) == hashes[ed]["rom_sha256"]
-        for ed in EDITIONS
-    )
-    if coast_pair:
-        verify(ARCHIVE, a.candidatas)
+    # Field evidence belongs only to a matching pair. A newer build still
+    # needs a fresh run even if the checked encounter tables stayed the same.
+    observed = {ed: digest((a.candidatas / path_for(ed)).read_bytes()) for ed in EDITIONS}
+    verified = None
+    for label, manifest, archive in (
+        ("#248", MANIFEST, ARCHIVE),
+        ("Nicolas", ROOT / "mods/hoenn/gen1-4-nicolas/manifest.json", HERE / "costa-nicolas.zip"),
+    ):
+        hashes = json.loads(manifest.read_bytes())
+        if all(observed[ed] == hashes[ed]["rom_sha256"] for ed in EDITIONS):
+            verify(archive, a.candidatas, manifest)
+            verified = label
+            break
     for ed in EDITIONS:
         raw = (a.candidatas / path_for(ed)).read_bytes()
         data = summarize(raw)
@@ -98,8 +104,8 @@ def main():
             current = data["mapas"][k]
             if current != previous:
                 status = (
-                    "mudou. Percurso do #248 conferido."
-                    if coast_pair and int(k) in COAST
+                    f"mudou desde o #230. Percurso conferido no par {verified}."
+                    if verified and int(k) in COAST
                     else "mudou. Repetir a prova no mGBA."
                 )
                 print(ed, numbers(int(k)), previous["nome"], status)

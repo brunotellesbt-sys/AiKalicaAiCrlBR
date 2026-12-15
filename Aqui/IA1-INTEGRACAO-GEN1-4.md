@@ -4,6 +4,10 @@
 
 Aplicar [Torre e Four Island](../mods/hoenn/gen1-4-rival-torre/README.md) sobre o #248, depois da instalação de Pallet. Reservar a faixa de scripts de `0x4EF800` até antes de `0x4F0000`. A sequência do Continue em `0x4F2000` permanece intacta. O [ensaio de campo](ia6-kanto/torre-four/README.md) cobre baterias anteriores, a saída da batalha e três entradas na ilha. Repetir o #238 nas fases seguintes. O player local conferiu Normal `3d5a09b8` e Hard `7be677db`. Após o merge comparar os downloads públicos com [SHA256SUMS](../roms/SHA256SUMS).
 
+## IA 5 · Equipe de Nicolas após o #252
+
+Aplicar [Nicolas](../mods/hoenn/gen1-4-nicolas/README.md) depois dos eventos da Torre e de Four Island. O ponteiro de treinadores em `0x873DC` chama 56 bytes a partir de `0x4E7604` e volta ao seletor do #230. A montagem local do Pages preservou o Atlas e entregou Normal `669a6326` e Hard `699ee8e2`. Após a publicação, comparar os dois downloads com [SHA256SUMS](../roms/SHA256SUMS). [Provas no mGBA](ia5-camaras-e-treino/golpes/nicolas/README.md)
+
 ## IA 5 · Encontros e publicação do #248
 
 [Os downloads do Pages coincidem com o par de c718491d](ia5-camaras-e-treino/habitats-234/COSTA-248.md). A IA 5 conferiu os 12 saves e os pontos de Pallet, Rota 115 e Water Path. Executar `python3 -BS Aqui/ia5-camaras-e-treino/habitats-234/regressao.py` ao mudar o par. O resultado de campo fica vinculado aos hashes do #248. A revisão das cinco margens continua com as frentes do #234.

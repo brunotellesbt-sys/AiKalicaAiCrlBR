@@ -1,5 +1,16 @@
 # IA 5 · Onde ainda é possível capturar após o alerta #234
 
+**15/12 · Par de [Nicolas](../golpes/nicolas/README.md) após o #252.** Repeti os [seis caminhos do #248](COSTA-248.md#repetir-no-mgba) em Pallet, na Rota 115 e em Water Path. O mGBA registrou seis capturas por edição, SAVE, reinício, Continue e retorno. Foram 616 passos na Normal e 606 na Hard. Também passaram as 11 fichas AREA e os 1.152 sorteios por edição. As 32 comparações de terreno e conexões por edição coincidiram com o #248. A revisão visual das margens continua separada.
+
+[Arquivo das duas edições](costa-nicolas.zip) · [Manifesto das ROMs](../../../mods/hoenn/gen1-4-nicolas/manifest.json). Para refazer a prova, use a preparação do #248 em uma pasta vazia e substitua o comando final de empacotamento pelo segundo comando abaixo. O primeiro confere o arquivo já guardado.
+
+```bash
+h=Aqui/ia5-camaras-e-treino/habitats-234
+p=mods/hoenn/gen1-4-nicolas
+python3 -BS "$h/conferir_costa.py" --manifesto "$p/manifest.json" --arquivo "$h/costa-nicolas.zip"
+python3 -BS "$h/conferir_costa.py" --manifesto "$p/manifest.json" --roms roms --empacotar "$out/provas" --arquivo "$out/nova.zip"
+```
+
 **#248 · [Seis caminhos desde os mapas vizinhos](COSTA-248.md).** A Normal e a Hard permitem capturar em Pallet, na Rota 115 e em Water Path e voltar pela mesma divisa após Continue. Os 12 Pokémon ficaram no PC. A AREA atual soma 977 registros, incluindo os dois de Moon-Dream. [Saves e trajetos completos](costa-248.zip).
 
 ## Histórico do #230 e do #240

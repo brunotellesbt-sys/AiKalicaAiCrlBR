@@ -1,6 +1,8 @@
 # Pokémon Journey — documentação do jogo
 
-**[Gen 1–4 · Oito percursos novos](../Aqui/provas-gen1-4/ia4/plantas-235/README.md).** Normal `3d5a09b8` e Hard `7be677db` preservam as árvores completas de Fallarbor e Lilycove. O primeiro Continue de um save antigo dentro de um ginásio extra leva ao saguão da mesma sala e mantém as vitórias.
+**[Gen 1–4 · Equipe de Nicolas](../Aqui/ia5-camaras-e-treino/golpes/nicolas/README.md).** O segundo Victreebel de Nicolas usa Knock Off até o nível 46 e Slam a partir do 47. A mudança vale na Normal e na Hard.
+
+**[Gen 1–4 · Oito percursos novos](../Aqui/provas-gen1-4/ia4/plantas-235/README.md).** Normal `669a6326` e Hard `699ee8e2` preservam as árvores completas de Fallarbor e Lilycove. O primeiro Continue de um save antigo dentro de um ginásio extra leva ao saguão da mesma sala e mantém as vitórias.
 
 **Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](../Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. Na [Torre Pokémon e em Four Island](../Aqui/ia6-kanto/torre-four/README.md), o rival aparece no duelo e liga na chegada à ilha. A revisão do #238 continua nas demais fases.
 

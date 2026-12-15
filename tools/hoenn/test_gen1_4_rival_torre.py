@@ -36,9 +36,13 @@ class TowerIsland(unittest.TestCase):
             self.assertEqual(
                 sha256((PACK / f"{ed}.bps").read_bytes()).hexdigest(), row["bps_sha256"]
             )
-            if ROOT / CURRENT != PACK / "manifest.json":
+            release = ROOT / CURRENT
+            nicolas = PACK.parent / "gen1-4-nicolas/manifest.json"
+            if release not in (PACK / "manifest.json", nicolas):
                 continue
             data = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            if release == nicolas:
+                data = run_path(str(nicolas.with_name("montar.py")))["parent"](data, ed)
             base = bytearray(data)
             start, limit = PATCH["START"], PATCH["LIMIT"]
             base[start:limit] = bytes(limit - start)

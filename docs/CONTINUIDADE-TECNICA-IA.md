@@ -6,6 +6,14 @@ Aqui/ia5-camaras-e-treino/habitats-234/COSTA-248.md documenta os 12 saves com id
 
 Na mesma dupla, golpes/manuais/linhagem_248.py reproduziu os três ensaios do #230. A tabela linhagem-248.tsv separa 66 pares em 73 registros. Encontradas 17 fontes de Victreebel compatíveis por nível e um Slam antecipado no nível 37. O ensaio de 100 níveis confirmou Slam de 30 a 46 antes da fonte de nível 47. Rever a escolha do golpe no gerador. O jogo continua intacto.
 
+## 15/12/2026 · IA 5 · Nível de Slam no registro 3358 de Nicolas
+
+Pedido literal — “Continue”. A main ceaa89bd incorporou o diagnóstico do #250. A montagem usa o #252 em d658983d para preservar a Torre Pokémon e Four Island. A pasta mods/hoenn/gen1-4-nicolas contém código, BPS e manifesto. Normal 669a6326 e Hard 699ee8e2 usam Knock Off até o nível 46 e Slam a partir do 47 no segundo Victreebel.
+
+Aqui/ia5-camaras-e-treino/golpes/nicolas contém as provas antes e depois. Por edição, 153 trocas em 900 equipes do 3358, 100 equipes do homônimo intactas, uma diferença nas 5.220 equipes do banco, PWT e limites preservados. Teste direto do gerador no mGBA com contextos preparados, SAVE e Continue. Os seis percursos por edição de habitats-234/costa-nicolas.zip passaram com captura e retorno. Player local, montagem do Pages, Atlas e downloads conferidos. A publicação pública aguarda integração.
+
+Próximos passos — IA 1 compara os arquivos públicos com roms/SHA256SUMS após o deploy. IA 5 verifica a retenção por evolução nos 17 casos compatíveis, dentro de 384 sinalizações restantes em 73 registros. A revisão visual do #234 e a ligação da Rota 114 permanecem abertas.
+
 ## 15/12/2026 · IA 6 · Torre Pokémon e Four Island sobre o #250
 
 Pedido literal — “continue”, após “continue para o próximo pr”. Última entrega concluída na main — ocupação da Silph no #245. A base ceaa89bd inclui o #250 e mantém as ROMs do #248. Nesta etapa do #238, a Torre chama o rival ao iniciar o duelo e Four Island usa o PokéNav na primeira visita. Continue remove as cópias de saves antigos. Permanecem as regras dos portos e dos ginásios.

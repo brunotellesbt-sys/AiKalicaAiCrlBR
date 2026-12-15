@@ -132,8 +132,8 @@ def trip(lane, row, maps=None):
         ]
 
 
-def verify(archive, roms=None):
-    hashes = json.loads(MANIFEST.read_bytes())
+def verify(archive, roms=None, manifest=None):
+    hashes = json.loads((manifest or MANIFEST).read_bytes())
     with ZipFile(archive) as z:
         assert z.testzip() is None and len(z.namelist()) == len(set(z.namelist()))
         for ed in EDITIONS:
@@ -150,7 +150,7 @@ def verify(archive, roms=None):
             points = maps = None
             if roms:
                 raw = (roms / path_for(ed)).read_bytes()
-                assert digest(raw) == sha, (ed, "Use o par do #248")
+                assert digest(raw) == sha, (ed, "Use o par do manifesto da prova")
                 points, maps = terrain(raw, area["contagens"])
             menu(area, read, points)
             draws(rolls["mapas"])
@@ -206,6 +206,7 @@ if __name__ == "__main__":
     parser.add_argument("--roms", type=Path)
     parser.add_argument("--arquivo", type=Path, default=ARCHIVE)
     parser.add_argument("--empacotar", type=Path)
+    parser.add_argument("--manifesto", type=Path, default=MANIFEST)
     args = parser.parse_args()
     if args.empacotar:
         with ZipFile(args.arquivo, "x", ZIP_DEFLATED, compresslevel=9) as z:
@@ -213,5 +214,5 @@ if __name__ == "__main__":
                 for f in sorted((args.empacotar / ed).rglob("*")):
                     if f.is_file() and f.suffix in (".sav", ".png", ".json"):
                         z.write(f, f.relative_to(args.empacotar))
-    verify(args.arquivo, args.roms)
+    verify(args.arquivo, args.roms, args.manifesto)
     negatives(args.arquivo)
