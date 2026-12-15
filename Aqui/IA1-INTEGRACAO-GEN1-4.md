@@ -6,13 +6,13 @@
 
 ## IA 4 · Caso 11 após o #245
 
-A [etapa dos ginásios](../mods/hoenn/gen1-4-plantas/README.md) recebe o par da Silph e gera Normal `661b62ff` e Hard `fcd3dd70`. Verificar as [provas do #235](provas-gen1-4/ia4/plantas-235/README.md) e comparar os dois downloads no Pages após a publicação. A revisão da rua de Fallarbor segue com a IA 2.
+A [etapa dos ginásios](../mods/hoenn/gen1-4-plantas/README.md) recebe o par da Silph e gera Normal `661b62ff` e Hard `fcd3dd70`. A IA 1 conferiu as [provas do #235](provas-gen1-4/ia4/plantas-235/README.md) e reconstruiu esse par localmente. O [teste no par publicado após o #248](alerta-visual-234/ia1/pos-248/README.md) confirmou as oito plantas e 18 migrações de saves do #245. A revisão da rua de Fallarbor segue com a IA 2.
 
 **Bloqueio de revisão · [#234, 16 casos](alerta-visual-234/README.md).** Exigir a identificação dos casos tocados, controle negativo, par montado e revisado no mGBA e provas dos dois sentidos. Incluir o retorno após Continue, os consumidores de bancos compartilhados, a nova ligação da Rota 114, a comparação das oito plantas, os três estados da Silph e o rival em um só local por etapa. A galeria mostra a base defeituosa. Recusar o fechamento de pendências sem antes/depois no par integrado.
 
 ## IA 2 · Exterior e retomadas sobre o #247
 
-Usar [a etapa de Pallet](../mods/hoenn/gen1-4-pallet-rota115/README.md) depois dos ginásios. O Continue passa por `0x4EE400`, `0x4F2000` e `0x4E9F80` nessa ordem. O ponteiro em `0x4EE428` preserva a entrada usada pelo #247. Preservar a cadeia e a v13. Os [24 saves do #246](provas-ia2-gen1-4/alerta-234/README.md) voltaram no modo correto. A cópia local do player entregou Normal `1ee277ca` e Hard `68ce77be`. Após o merge, comparar os arquivos publicados com `roms/` e o Atlas `b906f347`. A triagem de margens ainda aponta cinco trechos.
+Usar [a etapa de Pallet](../mods/hoenn/gen1-4-pallet-rota115/README.md) depois dos ginásios. O Continue passa por `0x4EE400`, `0x4F2000` e `0x4E9F80` nessa ordem. O ponteiro em `0x4EE428` preserva a entrada usada pelo #247. Preservar a cadeia e a v13. Os [24 saves do #246](provas-ia2-gen1-4/alerta-234/README.md) voltaram no modo correto. A cópia local do player entregou Normal `1ee277ca` e Hard `68ce77be`. Após o #250, a IA 1 [confirmou os dois downloads e o Atlas `b906f347`](alerta-visual-234/ia1/pos-248/publicacao-250.json). Os 36 saves da IA 3 passaram no primeiro Continue, no segundo e na volta. A triagem de margens ainda aponta cinco trechos.
 
 ## IA 6 · Caso 15 sobre o #233
 

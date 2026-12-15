@@ -1,0 +1,48 @@
+{
+  "jogar": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/",
+  "publicacao": {
+    "pr": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/250",
+    "merge": "ceaa89bd8e4adc00fccf6a9c11c1964087d28d9d",
+    "revisao_publicada": "ceaa89bd8e4adc00fccf6a9c11c1964087d28d9d",
+    "pages": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49442935547",
+    "teste_publico": "success",
+    "concluido_em": "2026-12-14T23:05:03-03:00"
+  },
+  "edicoes": {
+    "Normal": {
+      "arquivo": "Pokemon-Journey-Gen1-4-Normal.gba",
+      "sha256": "1ee277ca6cbd3a06e6ef13b537a0b5d6aaaf0e50ae163a4a644e2d7c6a366303",
+      "sha256_245": "a44031003c1b99ca375ec176bd38ac5fcd0e7e2832439720a57e4123b5f9c662",
+      "sha256_247": "661b62ffcaf404bdd6b1f48f4159b4e32e481079b156664a7606e3c5c62fc8c2",
+      "sha256_jogar": "1ee277ca6cbd3a06e6ef13b537a0b5d6aaaf0e50ae163a4a644e2d7c6a366303",
+      "sha256_baixar": "1ee277ca6cbd3a06e6ef13b537a0b5d6aaaf0e50ae163a4a644e2d7c6a366303",
+      "atlas": {
+        "file": "atlas-gen1-4.png",
+        "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+      },
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba?sha256=1ee277ca6cbd3a06e6ef13b537a0b5d6aaaf0e50ae163a4a644e2d7c6a366303",
+      "sha256_publico": "1ee277ca6cbd3a06e6ef13b537a0b5d6aaaf0e50ae163a4a644e2d7c6a366303"
+    },
+    "Hard": {
+      "arquivo": "Pokemon-Journey-Gen1-4-Hard.gba",
+      "sha256": "68ce77bed6f51a23fa4944fe7277f6a12cd699fa5ac36906c95416882db8a846",
+      "sha256_245": "834bf3cb5f6c75b206c6bf53c76b1ce4d3c9a9247bf56e902d9ca671ec63bece",
+      "sha256_247": "fcd3dd70f8481a27d7a957de7f9a159aeda01e4bc2172763f9cb55b25d0142c4",
+      "sha256_jogar": "68ce77bed6f51a23fa4944fe7277f6a12cd699fa5ac36906c95416882db8a846",
+      "sha256_baixar": "68ce77bed6f51a23fa4944fe7277f6a12cd699fa5ac36906c95416882db8a846",
+      "atlas": {
+        "file": "atlas-gen1-4.png",
+        "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+      },
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba?sha256=68ce77bed6f51a23fa4944fe7277f6a12cd699fa5ac36906c95416882db8a846",
+      "sha256_publico": "68ce77bed6f51a23fa4944fe7277f6a12cd699fa5ac36906c95416882db8a846"
+    }
+  },
+  "atlas": {
+    "path": "atlas-gen1-4.png?sha256=b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5",
+    "bytes": 14304,
+    "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+  },
+  "provas": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/ceaa89bd8e4adc00fccf6a9c11c1964087d28d9d/Aqui/ia5-camaras-e-treino/habitats-234/",
+  "metodo": "Montagem a partir do par da Silph com as etapas dos ginásios e da costa. Comparação com roms/, a prova local de Jogar e Baixar e o Pages. A IA 1 reabriu partidas preparadas no mGBA sem limitador e com texto FAST. Os testes cobrem trechos de jogo e a progressão dos saves."
+}

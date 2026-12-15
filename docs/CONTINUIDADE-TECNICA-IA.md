@@ -1,3 +1,11 @@
+## 14/12/2026 · IA 1 · Integração dos ginásios com a costa e validação do #250
+
+Pedido literal — “continue”, após “continue para o próximo pr”. Concluído o merge do #250 em ceaa89bd e conferido o par de c718491d no Pages. Normal 1ee277ca, Hard 68ce77be, Atlas b906f347. Apenas provas, verificação e documentação. Bases 172, Gen 1–9 e TESTE preservadas.
+
+Aqui/alerta-visual-234/ia1/pos-248/ contém o recibo, os registros e o verificador das duas etapas sobre o #245. No mGBA, 18 migrações de ginásio e 36 saves de Water Path passaram no par final. As 12 capturas com retorno passaram após uma repetição de Water-sul na Normal. Foram usados saves preparados para trechos da campanha.
+
+Em aberto no #234, cinco trechos de margem, outros exteriores e ledges com a IA 2, travessia da Rota 114 com a IA 3 e rival do #238 com a IA 6. A IA 5 acompanha Slam nos níveis 30–46 de Victreebel. A IA 1 deve revalidar as duas edições sobre a main vigente no próximo PR que alterar o jogo.
+
 ## 14/12/2026 · IA 5 · Acesso aos encontros após o #248
 
 Pedido literal — “Continue seu trabalho.” A main c718491d incorporou a resolução do conflito do #248. Os downloads públicos de Normal 1ee277ca e Hard 68ce77be coincidiram byte a byte com roms/. Somente provas, testes e documentação. Nenhuma alteração no jogo, nas bases ou nas demais edições.

@@ -1,5 +1,7 @@
 # Como sair da grama com Surf ativo em Water Path
 
+**Histórico do par anterior ao #248.** Na [versão corrigida e conferida nas duas edições](../pos-248/README.md), abra uma cópia do `.sav` pelo Continue. O jogo recupera o modo de locomoção antes do primeiro passo. As instruções de saída abaixo se aplicam às versões antigas.
+
 **Em (15,9) ou (18,20), ande ↑ → ↑ ←.** Faça um passo por seta. Um toque curto pode apenas virar o personagem. A sequência passa pela água e desembarca uma linha acima, em (15,7) ou (18,18). O personagem volta a andar a pé. Confirme que saiu da montaria antes de salvar.
 
 A IA 1 repetiu a saída com SAVE, reinício e Continue na Normal e na Hard das versões [#233](publicacao.json) e [#245](publicacao-245.json). Os dois pontos ficam no mapa 37.56, em Six Island. **O defeito continua presente.** A sequência recupera o controle a pé nesses dois locais.
