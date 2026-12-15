@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[15/12 · Equipe de Nicolas](golpes/nicolas/README.md).** O registro 3358 recebeu Knock Off antes do nível 47 nas duas edições. O mGBA confirmou os limites e a retomada pelo menu. Restam 384 sinalizações na amostra de treinadores. Os [percursos de costa](habitats-234/README.md) passaram novamente com as duas ROMs.
+
 **[Após o #248 · 12 capturas desde o mapa vizinho](habitats-234/COSTA-248.md).** As seis trilhas por edição passaram pelo SAVE, pelo Continue e pela volta à origem. Os 11 marcadores de Pallet, Rota 115 e Water Path foram verificados na Pokédex. As duas ROMs públicas coincidiram com as testadas.
 
 **[Golpes de treinadores no #248](golpes/manuais/README.md#o-que-falta-após-o-248).** O ensaio reproduziu as 5.220 equipes por edição. A triagem separou as fontes de aprendizado por linhagem e identificou o Slam de Victreebel no nível 37 em Nicolas, registro 3358.

@@ -1,5 +1,7 @@
 # Planejamento de golpes e repertórios de Pokémon Scarlet e Violet
 
+**15/12 · [Nicolas após o #252](ia5-camaras-e-treino/golpes/nicolas/README.md).** O registro 3358 agora conserva Slam só quando Victreebel já pode tê-lo aprendido como Bellsprout. O golpe provisório é Knock Off por máquina. Nas 5.220 equipes por edição, a única troca ocorreu no nível 37. Restam 384 sinalizações em 73 registros. Conferir a retenção de Acid, Stun Spore, Wrap e Slam ao evoluir antes de alterar os 17 casos compatíveis por nível.
+
 **14/12 · [Linhagens no #248](ia5-camaras-e-treino/golpes/manuais/README.md#o-que-falta-após-o-248).** As 385 sinalizações por edição correspondem a 66 combinações de espécie e golpe. A consulta completa encontrou 17 ocorrências de Victreebel com fonte por nível e uma de Slam antes do nível 47. Preservar a contagem até validar a regra no jogo.
 
 **13/12/2026 · Após o #232.** A IA 5 [revisou os 144 registros da Gen 1–4](ia5-camaras-e-treino/golpes/manuais/README.md). O jogo agora considera o nível da equipe e corrige os repertórios de Dianne e Owen. Restam 385 das 766 ocorrências em 73 registros, com fontes históricas, pré-evoluções ou Sketch. Frustration foi medido com três valores de amizade. Seguem pendentes os percursos normais, selvagens, presentes, demais efeitos e fontes oficiais.

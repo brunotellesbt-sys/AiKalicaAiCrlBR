@@ -3,7 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 
-CURRENT = 'mods/hoenn/gen1-4-rival-torre/manifest.json'
+CURRENT = 'mods/hoenn/gen1-4-nicolas/manifest.json'
 
 
 def require_sums(folder, hashes):
