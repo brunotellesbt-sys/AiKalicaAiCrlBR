@@ -4,6 +4,8 @@
 
 ## Gen 1–4 desta revisão
 
+**[Cinnabar e Lavender Port](../Aqui/provas-ia2-gen1-4/costa-234/README.md).** O cais cobre toda a fachada. O terreno tem contorno junto à água na Rota 12, em Cinnabar e em 37.61. Para atualizar, faça uma cópia da bateria e use Continue. [Montagem e BPS sobre o #253](../mods/hoenn/gen1-4-costa-234/README.md)
+
 **[Equipe de Nicolas](../Aqui/ia5-camaras-e-treino/golpes/nicolas/README.md).** O segundo Victreebel usa Knock Off até o nível 46 e Slam a partir do 47. Vale o nível do adversário sorteado. Pode continuar pelo menu com uma cópia da bateria anterior. [Montagem e BPS sobre o #252](../mods/hoenn/gen1-4-nicolas/README.md)
 
 [Oito ginásios e provas nas duas edições](../Aqui/provas-gen1-4/ia4/plantas-235/README.md) · [BPS sobre o #245](../mods/hoenn/gen1-4-plantas/README.md)
@@ -12,8 +14,8 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `669a6326` | Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `699ee8e2` | Mesmo limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `ccb888eb` | Cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `51f898c0` | Mesmo cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
 
 **[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
 
