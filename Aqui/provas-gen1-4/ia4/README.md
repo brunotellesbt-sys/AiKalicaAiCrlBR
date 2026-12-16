@@ -1,5 +1,7 @@
 # IA 4 · Ginásios, estojo e passagens da Gen 1–4
 
+**16/12 · [Insígnias alinhadas](estojo-alinhado/README.md).** O cartão agora exibe as insígnias dentro dos quadros e o contador na faixa BADGES. Comparei cada posição com o quadro vazio nas duas edições. A prova inclui SAVE e Continue com 8/8/8 e alternância por R, L e Select.
+
 ## 16/12 · Revisão dos trechos editados
 
 A IA 4 confere as alterações do PR antes de abrir o jogo. Locais concluídos e sem mudança ficam fora das visitas e das edições.

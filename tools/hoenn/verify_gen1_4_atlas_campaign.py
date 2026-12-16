@@ -355,7 +355,9 @@ def stage(games, profiles):
         lavender = run_path(str(PACKS / 'gen1-4-lavender-norte/montar.py'))
         north = lavender['install'](town, edition)
         coast_returns = run_path(str(PACKS / 'gen1-4-recuo/montar.py'))
-        outputs[name] = coast_returns['install'](north, edition)
+        recuo = coast_returns['install'](north, edition)
+        card = run_path(str(PACKS / 'gen1-4-estojo/montar.py'))
+        outputs[name] = card['install'](recuo, edition)
         if outputs[name] != (ROOT / 'roms' / name).read_bytes():
             raise ValueError(f'Atualize roms/{name} com a mesma montagem do player')
     profiles = profiles.copy()

@@ -1,3 +1,7 @@
+## 16/12/2026 · IA 4 · [Cartão do treinador](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md)
+
+A revisão documental do #260 manteve os arquivos do #257. O ajuste visual do cartão sobre `f039cca6` altera 19 bytes por edição e entrega [Normal `e7c3529b` e Hard `44e00b19`](../roms/README.md). A [montagem](../mods/hoenn/gen1-4-estojo/README.md) segue o recuo de Cinnabar. A bateria de teste da foto 11 permaneceu em (22,52) de 87.3. O ensaio do menu confirmou 8/8/8 após reinício, além dos testes em memória com cinco e zero. Conferir a publicação após o merge. Continuar somente nos trechos editados.
+
 ## 16/12/2026 · IA 3 · [Foz da Rota 114](../Aqui/provas-gen1-4/ia3/rota114/piloto/README.md)
 
 Pedidos do autor · “Já fiz o merge, continue seu trabalho, progrida nas suas tarefas o máximo que conseguir” e “Continue”. Orientação mais recente · “Não é pra mexer nem visitar lugares já feitos no jogo. Não tem motivo pra isso. Somente locais editados.”
