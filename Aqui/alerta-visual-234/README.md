@@ -9,6 +9,8 @@ Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As foto
 
 ## 16/12 · IA 2 · [Controles permanentes para 04, 06 e 14](../provas-ia2-gen1-4/recuo/README.md)
 
+**16/12 · Controles permanentes dos casos 10 e 14.** [Rota 114](../provas-ia2-gen1-4/piloto-rio-114/README.md) continua bloqueada na versão pública. A candidata deve sair e voltar pelo rio e pelo mar nas três fileiras. Reprovar se o Continue mantiver o recife em x=7 ou bloquear x=8, se o marcador saltar na divisa, se a encosta ou a mata terminarem cortadas ou se a malha de encontros continuar fora do traçado. No caso 14, consultar o [cruzamento dos 22 mapas](../provas-ia2-gen1-4/retornos-258/README.md) antes de remover um salto. A volta por outro andar também conta.
+
 - **06, Cinnabar (37.8).** O autor confirmou que mesmo a plataforma apoiada do #254 passava um tile do contorno à esquerda. A primeira coluna do terminal e do tablado deve ser x=5, com água em x=4. Reprovar qualquer janela cortada. Testar a porta (7,14), o barco e o Continue de (4,15) nas duas alturas. O pedestre deve voltar à primeira tábua e o Surf deve permanecer no lugar.
 - **04, Rota 104.** Em (38,15) a mata deve continuar até fora da câmera. Reprovar ondas atrás das árvores, copas interrompidas ou perda do item. Conferir a costa oeste e ida e volta pelos três vizinhos.
 - **14, retorno a pé.** Repetir Rustboro ↔ exterior de Meteor Falls e Rota 118 ↔ Rota 122 pela 123. Preservar o salto ao lado de cada passagem. Conferir os [22 mapas ainda sinalizados](../provas-ia2-gen1-4/recuo/triagem/) em jogo antes de mudar qualquer outro desnível. A ligação de Surf do caso 10 segue pendente nos downloads.

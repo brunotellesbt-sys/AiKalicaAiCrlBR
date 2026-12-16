@@ -2,6 +2,8 @@
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](Aqui/alerta-visual-234/README.md)**
 > Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
 
+16/12/2026 · [Caso 10 em laboratório](Aqui/provas-ia2-gen1-4/piloto-rio-114/README.md). A Rota 114 continua fechada nos downloads. Antes de aceitar a ligação, repetir as três fileiras de Surf, a abertura do SAVE pelo mar e pelo rio, posição no Atlas em 1× e 2× e a viagem com volta aos dois destinos. A grade do piloto usa espaço sem homologação. Preservar o teste da versão anterior e conferir os [desníveis em comum com a IA 4](Aqui/provas-ia2-gen1-4/retornos-258/README.md) antes de remover qualquer salto.
+
 16/12/2026 · IA 2 · Depois de Lavender Norte aplicar o [recuo de Cinnabar](mods/hoenn/gen1-4-recuo/README.md). A borda do terminal em 37.8 começa em x=5. Recusar a volta a x=4, qualquer meia janela e a perda de Surf em (4,15). Preservar a rotina da Rota 104 em `0x4F3500`, a nova entrada do Continue em `0x4F3700` até antes de `0x4F3900` e a tabela até antes de `0x4F2FB2`. Repetir as [baterias e os caminhos de volta nas Rotas 115 e 123](Aqui/provas-ia2-gen1-4/recuo/README.md) nas duas edições. O recuo substitui a medida do cais do #254 e amplia a tabela de Fallarbor.
 
 > [!WARNING]
