@@ -65,8 +65,13 @@ class Voyage(Trip):
         assert self.unlocked() and current == expected, (expected, current, self.unlocked())
         assert word == self.coast.word(expected), (current, hex(word))
         assert self.c.read8(AVATAR) & 31 == mode and self.var(0x40DC) == self.version
-        assert self.c.read8(0x0200159B) & 15 == word >> 12 == (1 if mode == 8 else 3)
+        actual = self.c.read8(0x0200159B) & 15
+        assert actual == self.elevation(expected, word, mode), (current, hex(word), mode, actual)
         self.track.append([*current, mode, word, len(self.buttons)])
+
+    def elevation(self, pos, word, mode):
+        assert word >> 12 == (1 if mode == 8 else 3)
+        return word >> 12
 
     def snap(self, label):
         filename = label + '.png'
@@ -98,6 +103,14 @@ class Voyage(Trip):
         self.snap(label + '-continue')
         self.saves[label] = [*pos, mode, len(self.track)-1]
 
+    def crossing(self, label):
+        self.snap(label + '-durante')
+        self.c.frames(33, 0)
+
+    def escape(self, label, start, key, border):
+        run_away(self, self.table, self.out / (label+'.png'))
+        assert self.c.read8(0x02000148) == 4
+
     def travel(self, route):
         for direction in route:
             start = self.pos()
@@ -110,8 +123,9 @@ class Voyage(Trip):
             for _ in range(2):
                 self.press(key, 1, 5)
                 if border and self.pos() != start:
-                    self.snap(label + '-durante')
-                self.c.frames(33, 0)
+                    self.crossing(label)
+                else:
+                    self.c.frames(33, 0)
                 if self.pos() != start:
                     break
             if not self.unlocked():
@@ -120,8 +134,7 @@ class Voyage(Trip):
                 if self.c.read32(0x030067D8) == 0x080853FD:
                     self.c.frames(500, 0)
                     self.snap(label + '-batalha')
-                    run_away(self, self.table, self.out / (label+'.png'))
-                    assert self.c.read8(0x02000148) == 4
+                    self.escape(label, start, key, border)
                 for _ in range(50):
                     if self.unlocked():
                         break
@@ -153,12 +166,13 @@ class Voyage(Trip):
             self.observe(SEA)
             self.resume('volta-' + name)
 
-    def cascade(self, label, target):
+    def cascade(self, label, target, column=10):
+        assert 9 <= column <= 12 and target in (9, 13)
         seen = []
         for _ in range(300):
             self.c.frames(1, 0)
             x, y = self.position()
-            assert self.location() == (0, 29) and x == 10 and self.c.read8(AVATAR) & 31 == 8
+            assert self.location() == (0, 29) and x == column and self.c.read8(AVATAR) & 31 == 8
             if y in (10, 11, 12) and y not in seen:
                 seen.append(y)
                 self.snap(f'{label}-{y}')
@@ -166,7 +180,7 @@ class Voyage(Trip):
                 break
         assert seen == ([12, 11, 10] if target == 9 else [10, 11, 12]), seen
         self.c.frames(100, 0)
-        self.observe((0, 29, 10, target))
+        self.observe((0, 29, column, target))
 
     def river(self, waterfall):
         assert badges(self) == [0, 0, 0]

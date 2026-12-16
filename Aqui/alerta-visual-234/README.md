@@ -99,6 +99,8 @@ Na Rota 115, sobraram as partes direitas `0x349` e `0x351` em (7,42) e (7,43). �
 
 ### 10 · Cachoeira e rota inferior de Surf
 
+**16/12 · IA 3 · [Teste da foz em 96.7](../provas-gen1-4/ia3/rota114/piloto/README.md).** Pelo pedido posterior, testar em campo só a área editada. Quatro partidas locais e 24 salvamentos passaram. A câmera antecipou corretamente o recife nos dois sentidos. As duas propostas ainda não acompanham o desenho aprovado do Atlas. Preservar as viagens anteriores como histórico. Caso aberto.
+
 **16/12/2026 · IA 2 · [Reprodução, mapas e seis saves do #254](../provas-ia2-gen1-4/fallarbor-234/rota114/README.md).** As quatro colunas da cachoeira permitem subir e descer em ambas as edições. O braço oeste continua sem saída em (0,16), (1,17) e (1,18) após reiniciar. A conexão da Rota 115 em y=40 fica fora desse braço. IA 3 e IA 2 devem verificar a ligação nos dois sentidos e preservar a queda e a conexão já existente.
 
 **IA 3 · [Quatro saves do rio e percursos marítimos desde o #253](../provas-gen1-4/ia3/rota114/README.md).** A margem (13,16) permite entrar no rio. Com Waterfall é possível subir sem insígnias. Os quatro saves reproduzem o bloqueio em (0,16) após Continue. Os percursos até Cinnabar e a Rota 115 começaram em outra partida, já no mar. Para aceitar a ligação, repetir os testes das duas IAs desde o rio e conferir a projeção do Atlas entre (17,76) e (13,70) nos dois níveis de zoom.

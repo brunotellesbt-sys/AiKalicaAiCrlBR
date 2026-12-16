@@ -1,5 +1,7 @@
 # Rota 114 · Onde o rio para
 
+**Escopo atual da IA 3 · [teste local da foz](piloto/README.md).** Usar `piloto/local.py` e retornar na primeira casa editada da Rota 115. As viagens longas abaixo pertencem ao histórico. Preservar os registros sem repetir visitas a lugares prontos.
+
 **[Conferência restrita após o #259](../../../provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** A tabela por casa e as capturas cobrem só a faixa alterada de 95.67. Em 162 casas por edição o marcador sai do azul nos dois zooms. Conservar os trajetos anteriores como histórico sem refazê-los em locais concluídos.
 
 **Continuação da IA 2** · [Piloto após o #258](../../../provas-ia2-gen1-4/piloto-rio-114/README.md). As três faixas foram atravessadas com os saves do rio e do mar. Manter o bloqueio como controle da ROM publicada até o aceite do corredor.

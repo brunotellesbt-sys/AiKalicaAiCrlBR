@@ -1,3 +1,9 @@
+## 16/12/2026 · IA 3 · [Foz da Rota 114](../Aqui/provas-gen1-4/ia3/rota114/piloto/README.md)
+
+Pedidos do autor · “Já fiz o merge, continue seu trabalho, progrida nas suas tarefas o máximo que conseguir” e “Continue”. Orientação mais recente · “Não é pra mexer nem visitar lugares já feitos no jogo. Não tem motivo pra isso. Somente locais editados.”
+
+A IA 3 interrompeu as viagens longas e registrou quatro idas e voltas na foz, com 156 passos por partida e 24 salvamentos ao todo. A rotina local limita as posições antes do comando. O recife permanece visível na divisa nas duas edições. A projeção do marcador ainda sai do traçado aprovado. Os dois pilotos disputam 0x4F3900. Manter o #257 nos downloads. Continuar apenas nos locais editados.
+
 ## 16/12/2026 · IA 2 · [Área editada de 95.67 após o #259](../Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md)
 
 Nas revisões de mapa, limitar a partida aos tiles editados. Não visitar nem alterar locais concluídos. No piloto, as três fileiras em x=7–70, y=17–19 têm 162 casas fora da linha azul nos dois zooms e 192 fora da malha por edição. As margens repetem árvores e rochas cortadas. Caso 10 reprovado. Sem alteração do par distribuído.

@@ -2,6 +2,10 @@
 
 **[Caso 10 após o #259](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Manter o piloto fora das ROMs. A malha não cobre a faixa editada e 189 das 192 casas ficam fora do índice de 95.67. A simulação dos campos de largura não autoriza gravá-los. Reaproveitar os registros anteriores dos lugares concluídos sem revisitá-los.
 
+## IA 3 · Duas alternativas de ligação na Rota 114
+
+O [piloto da foz](provas-gen1-4/ia3/rota114/piloto/README.md) e o [ensaio do #259](provas-ia2-gen1-4/piloto-rio-114/README.md) usam 0x4F3900. Não empilhar as rotinas nem publicar as cópias. A foz usa 0x4F3B00 para o recife fora da grade. O [Pages](provas-gen1-4/ia3/rota114/piloto/pages.json) abriu as cinco edições, com Gen 1–4 Normal `29009035` e Hard `10b0f95a`. Mesmos downloads do #257. Os próximos controles da IA 3 se limitam ao trecho editado.
+
 ## IA 2 · Distribuição após o #258 e piloto da Rota 114
 
 [Publicação conferida](provas-ia2-gen1-4/piloto-rio-114/pages.json) em `65f27c46`. As duas ROMs do site, o Atlas, o manifesto e o player coincidiram com a cópia local. O [piloto do caso 10](provas-ia2-gen1-4/piloto-rio-114/README.md) parte desse mesmo par e só grava cópias temporárias. Manter a distribuição do #257. A integração futura precisa homologar a faixa de memória, atualizar o índice espacial e repetir as provas dos saves anteriores.

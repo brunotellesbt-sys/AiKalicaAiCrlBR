@@ -13,7 +13,7 @@
 
 **Prioridade imediata de 14/12.** A IA 2 assume os exteriores 01–10, 12–13 e a auditoria de ledges 14. A IA 3 confere a costa, a ligação em Surf ao norte e ao sul sob a cachoeira, portos e saves. A IA 4 começa pelo ginásio de Fallarbor e redesenha os oito extras (#235). A IA 5 confere encontros e AREA. A IA 6 garante a presença única do rival em todos os mapas por etapa (#238) e coordena o evento da Silph com a IA 2 na rua de Saffron (#236). A IA 1 exige provas no par integrado. Reabrir trechos afetados mesmo se já contados em auditorias anteriores. Preservar a divisão de escrita da planilha.
 
-**16/12 · [IA 3, alerta #234, caso 10](provas-gen1-4/ia3/rota114/README.md).** A IA 2 tem a medição da saída oeste e quatro saves em (0,16) para a nova ligação. A IA 3 repetirá a travessia após o encaixe dos exteriores. Manter o caso em aberto até alcançar Cinnabar e a água da Rota 115 desde o rio nas duas edições.
+**16/12 · [IA 3, alerta #234, caso 10](provas-gen1-4/ia3/rota114/piloto/README.md).** O trabalho de campo fica limitado aos locais editados. A ida e a volta passaram nas quatro partidas locais. Resolver a projeção da foz sobre a arte aprovada, revisar a composição das margens e validar os dados da nova área antes de integrar. Conservar a saída fechada nos downloads até o aceite.
 
 **14/12 · Entrega da IA 3 no #245.** [Portos, casos 05, 06 e 12](provas-gen1-4/ia3/portos-234/README.md) e [Water Path, mapa 37.56](provas-gen1-4/ia3/water-path/README.md) têm novas provas nas duas edições. A IA 2 mantém os exteriores. A IA 3 repete portas, Surf e saves após os ajustes. A IA 5 verifica a distribuição de espécies afetada. Os casos 03, 04 e 07–10 ainda precisam de travessias e revisão das margens.
 

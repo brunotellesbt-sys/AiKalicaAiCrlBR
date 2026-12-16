@@ -9,17 +9,18 @@ sys.path.insert(0, str(Path('Aqui/provas-ia2-gen1-4/alerta-234').resolve()))
 from panorama import play, panorama
 
 
-def main(bridge, output):
+def main(bridge, output, *rooms, roms=Path('roms')):
+    points = [tuple(map(int, code.split("."))) for code in rooms] if rooms else (RIVER, SEA, NORTH, SOUTH)
     core = ctypes.CDLL(bridge)
     core.image.restype = ctypes.c_void_p
     core.read32.restype = ctypes.c_uint32
     for ed in ('Normal', 'Hard'):
         save = Path('Aqui/provas-ia2-gen1-4/24-insignias') / f'{ed.lower()}-24-insignias.sav'
-        rom = Path('roms') / f'Pokemon-Journey-Gen1-4-{ed}.gba'
+        rom = roms / f'Pokemon-Journey-Gen1-4-{ed}.gba'
         coast = Coast(rom.read_bytes())
         folder = Path(output) / ed / 'mapas'
         folder.mkdir(parents=True)
-        for group, number, _, _ in (RIVER, SEA, NORTH, SOUTH):
+        for group, number, *_ in points:
             w, h, _, _ = coast.layout(group, number)
             with tempfile.TemporaryDirectory() as tmp, play(core, rom.resolve(), save, Path(tmp)) as g:
                 g.c.frames(32, 0)

@@ -32,9 +32,11 @@
 
 14/12/2026 — A [campanha após o #243](mods/hoenn/gen1-4-lavender-lunar/README.md) já integra a praia 96.6, porta 83.5, passagem 92.36 para 98.44, GPS, AREA e saves v13. Preservar o par de [roms/](roms/README.md) e a faixa usada de `0x4dc000` até antes de `0x4e5e4c`. Não instalar a cena 99.1 nem a saída lunar-exit-fixture dos pilotos. Repetir os [percursos por edição](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) se alterar a costa, as portas, os índices ou os saves.
 
-14/12/2026 · IA 3 · Antes de aceitar alterações de costa, reabrir os [36 saves de Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md) e conferir os [dois níveis dos portos](Aqui/provas-gen1-4/ia3/portos-234/README.md). A v13 do #245 falhou em 14 retomadas em 37.56. Em Pallet (18,25) e Cinnabar (8,15), os dois modos são legítimos. Uma recuperação baseada só em coordenadas quebraria esses casos. Manter os testes dos casos 05, 06 e 12 em todas as revisões dos exteriores.
+14/12/2026 · IA 3 · Histórico dos [36 saves de Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md) e dos [dois níveis dos portos](Aqui/provas-gen1-4/ia3/portos-234/README.md). A v13 do #245 falhou em 14 retomadas em 37.56. Em Pallet (18,25) e Cinnabar (8,15), os dois modos são legítimos. Considerar a coordenada e o modo juntos se esses pontos voltarem a ser editados.
 
 16/12/2026 · IA 3 · Para o [caso 10](Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md), usar a tabela e as capturas por casa. O teste da faixa começa e termina dentro da alteração. As viagens completas e a queda do [controle anterior](Aqui/provas-gen1-4/ia3/rota114/README.md) ficam como histórico.
+
+16/12/2026 · IA 3 · Na [foz 96.7](Aqui/provas-gen1-4/ia3/rota114/piloto/README.md), usar `piloto/local.py` a partir do save em (0,16) da Rota 114. Conferir os dois zooms e voltar na primeira casa editada da Rota 115, em (0,0). O #253 e o #257 mantêm a saída oeste fechada. Os pilotos 95.67 e 96.7 usam o mesmo endereço 0x4F3900 e não podem ser combinados. A projeção no Atlas ainda impede o aceite.
 
 12/12/2026 — Para trabalhar nos corredores de Surf da Gen 1–4, partir da migração de Lavender v11 do #180. A [camada privada dos três pilotos](Aqui/provas-gen1-4/ia3/pilotos/README.md) acrescenta a v12 e mantém os destinos anteriores. A IA 1 precisa conciliar essa versão com a campanha e repetir a validação antes de publicar.
 

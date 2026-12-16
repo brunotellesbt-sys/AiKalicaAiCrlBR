@@ -1,6 +1,6 @@
 # Rio de Fallarbor: margens e desembarque
 
-**Gen 1–4 Normal e Hard · #253.** [Veja as capturas e os testes da Rota 114](../Aqui/provas-gen1-4/ia3/rota114/README.md). Entre no lago inferior pela margem leste e use Waterfall de frente para a queda. A saída oeste para o mar ainda está fechada.
+**Gen 1–4 Normal e Hard · #257.** A margem leste dá acesso à cachoeira. A saída a oeste continua fechada nos downloads. [Teste local da ligação sob a queda](../Aqui/provas-gen1-4/ia3/rota114/piloto/README.md).
 
 ## Percurso histórico pelo Western River
 
