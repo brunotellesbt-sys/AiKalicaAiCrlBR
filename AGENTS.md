@@ -11,11 +11,15 @@
 > [!IMPORTANT]
 > **IA 1 a IA 6 da Gen 1–4 — releiam o plano atualizado após o PR #162 antes de retomar suas tarefas.** A divisão vigente e os responsáveis por mapa estão em [Aqui/PLANO-SEIS-IAS-GEN1-4.md](Aqui/PLANO-SEIS-IAS-GEN1-4.md).
 
+16/12/2026 · Após a costa, repetir [Fallarbor](Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) e as duas divisas. A tabela do Continue termina antes de `0x4F2F62`. A grade de 0.13 mede 20 × 28 e ocupa de `0x4F3000` até antes de `0x4F3460`. Manter livre a última linha de caminhada, y=25.
+
+16/12/2026 · Em alterações na costa ou na cadeia do Continue, repetir [Cinnabar, Rota 12 e Tanoby Ruins](Aqui/provas-ia2-gen1-4/costa-234/README.md). Preservar os registros dos seis vizinhos até `0x4F2632` exclusivo e a continuação da tabela de Fallarbor. A Rota 21 exige prova de Surf na entrada norte e em (19,0) após reiniciar.
+
 14/12/2026 — Em alterações de terreno ou do Continue, repetir também os [saves antigos e os quatro protagonistas](Aqui/provas-ia2-gen1-4/alerta-234/README.md). Verificar o modo de locomoção ao carregar, antes do primeiro passo, e após novo SAVE e reinício. Preservar a [cadeia em `0x4F2000`](mods/hoenn/gen1-4-pallet-rota115/README.md).
 
 14/12/2026 — A [campanha após o #243](mods/hoenn/gen1-4-lavender-lunar/README.md) já integra a praia 96.6, porta 83.5, passagem 92.36 para 98.44, GPS, AREA e saves v13. Preservar o par de [roms/](roms/README.md) e a faixa usada de `0x4dc000` até antes de `0x4e5e4c`. Não instalar a cena 99.1 nem a saída lunar-exit-fixture dos pilotos. Repetir os [percursos por edição](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md) se alterar a costa, as portas, os índices ou os saves.
 
-14/12/2026 · IA 3 · Antes de aceitar alterações de costa, reabrir os [36 saves de Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md) e conferir os [dois níveis dos portos](Aqui/provas-gen1-4/ia3/portos-234/README.md). A v13 do #245 falhou em 14 retomadas em 37.56. Em Pallet (18,25) e Cinnabar (8,15), os dois modos são legítimos. Uma recuperação baseada só em coordenadas quebraria esses casos. Manter abertos 05, 06 e 12 até corrigir e retestar os exteriores com a IA 2.
+14/12/2026 · IA 3 · Antes de aceitar alterações de costa, reabrir os [36 saves de Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md) e conferir os [dois níveis dos portos](Aqui/provas-gen1-4/ia3/portos-234/README.md). A v13 do #245 falhou em 14 retomadas em 37.56. Em Pallet (18,25) e Cinnabar (8,15), os dois modos são legítimos. Uma recuperação baseada só em coordenadas quebraria esses casos. Manter os testes dos casos 05, 06 e 12 em todas as revisões dos exteriores.
 
 16/12/2026 · IA 3 · Para o [caso 10 do #234](Aqui/provas-gen1-4/ia3/rota114/README.md), partir dos quatro saves antigos do rio e executar `ligacao.py` sobre a candidata. O #253 falha ao sair para oeste. Os testes históricos registram a queda e a navegação em partidas separadas. Exigir ida e volta contínuas desde a água inferior e conferir o marcador em ambos os zooms antes de aceitar a ligação.
 

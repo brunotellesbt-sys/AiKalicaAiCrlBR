@@ -11,7 +11,7 @@ from vistas import place, play, screen
 MAPS = [(37, 0, 26, 30), (0, 30, 40, 80), (37, 56, 24, 100)]
 
 
-def panorama(g, room, w, h, save):
+def panorama(g, room, w, h, save, camera=place, last_y=None):
     sheet = Image.new("RGB", (w * 16, h * 16))
 
     def view(x, y, offsets):
@@ -20,7 +20,7 @@ def panorama(g, room, w, h, save):
             if not 0 <= u < w:
                 continue
             try:
-                place(g, room, (u, y))
+                camera(g, room, (u, y))
                 g.c.frames(174, 0)
                 if g.unlocked() and g.position() == (u, y):
                     return screen(g.c), u
@@ -32,7 +32,7 @@ def panorama(g, room, w, h, save):
 
     for y in range(0, h, 8):
         for x in range(0, w, 12):
-            cx, cy = min(x + 6, w - 1), min(y + 4, h - 1)
+            cx, cy = min(x + 6, w - 1), min(y + 4, h - 1 if last_y is None else last_y)
             a, u = view(cx, cy, [0, -1, 1, -2])
             b, v = view(u, cy, [-3, 3, -4, 4, -5, 5])
             # Obter da segunda câmera o retângulo encoberto pelo jogador.
