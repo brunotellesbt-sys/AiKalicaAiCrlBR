@@ -1,3 +1,13 @@
+## 16/12/2026 · IA 4 · [Lavender Norte](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md)
+
+Pedido anterior do autor · “Ah diminua por favor o tamanho desse braço norte do porto de lavander. Tá enorme, diminua pela metade.”
+
+Pedido mais recente · “Isso mesmo, e depois progrida mais em suas tarefas, se depender de outra IA no caminho pra finalizar sua Tarefa, faça o trabalho dela pra adiantar, isso também é um aviso que deve ser considerado. Faça o máximo de trabalho possível.”
+
+Concluído sobre `d8a8a4c5` do #255. O braço 3 × 28 agora mede 3 × 14. Assumidas a revisão da divisa de Surf, a migração das baterias, a adaptação do percurso lunar e a etapa do player. Aviso registrado em AGENTS.md e no plano das seis IAs. [Montagem](../mods/hoenn/gen1-4-lavender-norte/README.md) · [Normal `a8fa108f` e Hard `5ce7c5d7`](../roms/SHA256SUMS).
+
+Oito baterias do #255 por edição, três colunas percorridas nos dois sentidos e retomada no vizinho. Os testes usam posições iniciais preparadas no mGBA e SAVE pelo jogo. Não validam estados instantâneos de outra ROM. Próximo passo após a integração na main, conferir o par publicado no Pages. A prova de Lavender não fecha outros casos do #234, inclusive a ligação oeste da Rota 114.
+
 16/12/2026 · IA 2 · [Fallarbor, casos 01–02](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) · Normal `710ca620` e Hard `7078c669` após a costa. A primeira tentativa apenas deslocou a copa de (2,24) para a linha 25. O terreno novo preserva as casas livres e coloca duas fileiras fechadas abaixo delas. Reabrir saves nos três mapas antes de andar. Preservar a grade e a tabela até antes de 0x4F3460. Continuam pendentes a Rota 104, o braço oeste da Rota 114 e a auditoria de ledges.
 
 16/12/2026 · IA 2 · [Rota 114, caso 10 do #234](../Aqui/provas-ia2-gen1-4/fallarbor-234/rota114/README.md) · Diagnóstico do #254, sem alteração de ROM. Normal 318566bf e Hard 79d0515e conferidas em roms/. As quatro colunas da queda permitem subida e descida. Mesmo após SAVE e Continue, a saída oeste segue interrompida nas linhas 16 a 18. Preservar a conexão existente na linha 40. A IA 3 precisa conferir os dois destinos com a IA 2.

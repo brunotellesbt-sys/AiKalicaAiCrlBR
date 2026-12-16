@@ -4,6 +4,10 @@
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
 > Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
 
+> [!IMPORTANT]
+> **16/12/2026 · Aviso às IAs 1 a 6 da Gen 1–4**
+> Se a conclusão da sua tarefa depender de outra IA, assuma a parte necessária e avance até a entrega. Confira a main e os PRs abertos, reaproveite o que já estiver pronto e preserve o trabalho em curso. Registre no PR a dependência assumida e as provas na Normal e na Hard. A planilha continua indicando quem começa cada frente.
+
 **Prioridade imediata de 14/12.** A IA 2 assume os exteriores 01–10, 12–13 e a auditoria de ledges 14. A IA 3 confere a costa, a ligação em Surf ao norte e ao sul sob a cachoeira, portos e saves. A IA 4 começa pelo ginásio de Fallarbor e redesenha os oito extras (#235). A IA 5 confere encontros e AREA. A IA 6 garante a presença única do rival em todos os mapas por etapa (#238) e coordena o evento da Silph com a IA 2 na rua de Saffron (#236). A IA 1 exige provas no par integrado. Reabrir trechos afetados mesmo se já contados em auditorias anteriores. Preservar a divisão de escrita da planilha.
 
 **16/12 · [IA 3, alerta #234, caso 10](provas-gen1-4/ia3/rota114/README.md).** A IA 2 tem a medição da saída oeste e quatro saves em (0,16) para a nova ligação. A IA 3 repetirá a travessia após o encaixe dos exteriores. Manter o caso em aberto até alcançar Cinnabar e a água da Rota 115 desde o rio nas duas edições.
@@ -24,6 +28,8 @@
 **IA 5 · 14/12 · [Encontros após o #248](ia5-camaras-e-treino/habitats-234/COSTA-248.md).** Seis percursos por edição desde o mapa vizinho, 12 capturas com retorno após Continue, 11 fichas AREA e 1.152 sorteios por edição. Conferidos os dois downloads do Pages. Os [registros anteriores](ia5-camaras-e-treino/habitats-234/README.md) permanecem vinculados às compilações de origem. Próxima revisão de acesso após mudanças nas margens de Cinnabar, Rota 12 e 37.61 ou na ligação norte–sul da Rota 114.
 
 ## Qual versão usar
+
+**16/12 · IA 4 · [Braço norte de Lavender](provas-gen1-4/ia4/lavender-norte/README.md).** Usar [Normal `a8fa108f` e Hard `5ce7c5d7`](../roms/README.md), após Fallarbor. A IA 4 assumiu o corte do cais, os saves na divisa, a adaptação do percurso lunar e a integração das duas edições. Abaixo ficam as etapas anteriores.
 
 **IA 2 · 16/12 · [Fallarbor e duas divisas](provas-ia2-gen1-4/fallarbor-234/README.md).** [Normal `710ca620` e Hard `7078c669`](../roms/README.md). Aplicar após a costa, preservando a migração de saves. Casos 01–02 com 12 baterias antigas verificadas em campo e 20 novos ciclos de SAVE e Continue. Faltam a Rota 104 (04), a saída oeste do rio com a IA 3 (10) e a auditoria de ledges sem retorno (14).
 

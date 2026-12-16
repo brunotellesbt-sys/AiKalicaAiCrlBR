@@ -4,7 +4,9 @@
 
 ## Gen 1–4 desta revisão
 
-**[Fallarbor](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md).** O caminho do MART ao ginásio tem duas casas de largura. A fileira sul fica livre até a mata, com as copas inteiras além da passagem. A curva do barranco fica na Rota 114. A ligação de Surf a oeste ainda está pendente. [Montagem e BPS da última etapa](../mods/hoenn/gen1-4-fallarbor/README.md)
+**[Porto de Lavender](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md).** O braço norte passou de 28 para 14 casas e manteve a largura de três. Guarde uma cópia do arquivo .sav e use Continue no menu. Se você estava sobre o trecho retirado, volta a pé para a nova ponta. Quem salvou surfando continua na água. [Montagem após Fallarbor](../mods/hoenn/gen1-4-lavender-norte/README.md)
+
+**[Fallarbor](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md).** O caminho do MART ao ginásio tem duas casas de largura. A fileira sul fica livre até a mata, com as copas inteiras além da passagem. A curva do barranco fica na Rota 114. A ligação de Surf a oeste ainda está pendente. [Montagem e BPS de Fallarbor](../mods/hoenn/gen1-4-fallarbor/README.md)
 
 **[Cinnabar e Lavender Port](../Aqui/provas-ia2-gen1-4/costa-234/README.md).** O cais cobre toda a fachada. O telhado do ginásio deixa o canal livre. O terreno tem contorno junto à água na Rota 12, em Cinnabar e em Tanoby Ruins. Para atualizar, faça uma cópia da bateria e use Continue. [Montagem e BPS sobre o #253](../mods/hoenn/gen1-4-costa-234/README.md)
 
@@ -16,8 +18,8 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `710ca620` | Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `7078c669` | Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `a8fa108f` | Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `5ce7c5d7` | Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
 
 **[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
 
@@ -37,7 +39,7 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 **Pages do #230.** Os [dois downloads e o Atlas da publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49175357922) coincidiram com a montagem local. As [48 retomadas e os testes da IA 1](../Aqui/integracao-ia1-pos-228/README.md) documentam os arquivos daquela publicação. A ligação ao norte de Lavender está em teste separado. Na campanha, procure Moon-Dream em Five Island.
 
-Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas, o dos golpes dos treinadores, o do gráfico 0x117, o da chamada nos portos, o da praia lunar, o da Silph, o dos ginásios, o de [Pallet](../mods/hoenn/gen1-4-pallet-rota115/), o do [rival](../mods/hoenn/gen1-4-rival-torre/), o de [Nicolas](../mods/hoenn/gen1-4-nicolas/), o da [costa](../mods/hoenn/gen1-4-costa-234/) e o de [Fallarbor](../mods/hoenn/gen1-4-fallarbor/), nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
+Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas, o dos golpes dos treinadores, o do gráfico 0x117, o da chamada nos portos, o da praia lunar, o da Silph, o dos ginásios, o de [Pallet](../mods/hoenn/gen1-4-pallet-rota115/), o do [rival](../mods/hoenn/gen1-4-rival-torre/), o de [Nicolas](../mods/hoenn/gen1-4-nicolas/), o da [costa](../mods/hoenn/gen1-4-costa-234/), o de [Fallarbor](../mods/hoenn/gen1-4-fallarbor/) e o de [Lavender Norte](../mods/hoenn/gen1-4-lavender-norte/), nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 

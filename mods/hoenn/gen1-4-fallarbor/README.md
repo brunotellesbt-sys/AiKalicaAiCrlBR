@@ -2,7 +2,7 @@
 
 **IA 2 · Casos 01 e 02 do [alerta permanente #234](../../../Aqui/alerta-visual-234/README.md).** [Antes e depois e provas de campo](../../../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) · [Hashes do par](manifest.json) · [Lista das mudanças](terreno.txt) · [Teste](../../../tools/hoenn/test_gen1_4_fallarbor.py)
 
-O par parte da [camada da costa](../gen1-4-costa-234/README.md) no commit `c3bd0be9` do PR #254. O player aplica Nicolas, a costa e Fallarbor nessa ordem. O BPS exige o arquivo intermediário da mesma edição. A [pasta de downloads](../../../roms/README.md) já contém o resultado.
+O par parte da [camada da costa](../gen1-4-costa-234/README.md) no commit `c3bd0be9` do PR #254. O player aplica Nicolas, a costa e Fallarbor nessa ordem. O BPS exige o arquivo intermediário da mesma edição. A [pasta de downloads](../../../roms/README.md) inclui ainda a etapa seguinte de [Lavender Norte](../gen1-4-lavender-norte/README.md).
 
 | Edição | Base da costa | Após Fallarbor |
 | --- | --- | --- |

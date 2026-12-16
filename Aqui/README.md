@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+[IA 4 · Lavender Norte e saves](provas-gen1-4/ia4/lavender-norte/README.md) · [Montagem após Fallarbor](../mods/hoenn/gen1-4-lavender-norte/README.md) · [Aviso às seis IAs sobre dependências](PLANO-SEIS-IAS-GEN1-4.md)
+
 [IA 2 · Fallarbor e as Rotas 113 e 114](provas-ia2-gen1-4/fallarbor-234/README.md) · [Montagem após a costa](../mods/hoenn/gen1-4-fallarbor/README.md) · [Normal `710ca620` e Hard `7078c669`](../roms/README.md)
 
 [IA 2 · Cinnabar, Lavender Port e Tanoby Ruins](provas-ia2-gen1-4/costa-234/README.md) · [Montagem sobre o #253](../mods/hoenn/gen1-4-costa-234/README.md) · [Par da costa](../mods/hoenn/gen1-4-costa-234/manifest.json)
