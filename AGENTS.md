@@ -16,6 +16,8 @@
 > **16/12/2026 · Aviso às IAs 1 a 6 da Gen 1–4**
 > Se a conclusão da sua tarefa depender de outra IA, assuma a parte necessária e avance até a entrega. Confira a main e os PRs abertos, reaproveite o que já estiver pronto e preserve o trabalho em curso. Registre no PR a dependência assumida e as provas na Normal e na Hard. A planilha continua indicando quem começa cada frente.
 
+**IA 4 · Gen 1–4.** Revise somente os trechos editados. Confira o que mudou no PR antes de abrir o jogo. Não visite nem altere locais já concluídos que permanecem iguais. A [distribuição de mapas e os testes anteriores](Aqui/provas-gen1-4/ia4/README.md) servem de referência.
+
 16/12/2026 · Após Fallarbor, aplicar [Lavender Norte](mods/hoenn/gen1-4-lavender-norte/README.md). Preservar o Continue em `0x4F3600` até antes de `0x4F3700` e repetir as [retomadas](Aqui/provas-gen1-4/ia4/lavender-norte/README.md) ao mudar a costa ou a cadeia de saves. Em (4,2) do mapa 76.17 a bateria anterior está na madeira e a nova pode estar em Surf.
 
 > [!IMPORTANT]
