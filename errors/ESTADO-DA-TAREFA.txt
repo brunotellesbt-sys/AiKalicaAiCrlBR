@@ -1,3 +1,7 @@
+## 16/12/2026 · IA 2 · [Área editada de 95.67 após o #259](../Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md)
+
+Nas revisões de mapa, limitar a partida aos tiles editados. Não visitar nem alterar locais concluídos. No piloto, as três fileiras em x=7–70, y=17–19 têm 162 casas fora da linha azul nos dois zooms e 192 fora da malha por edição. As margens repetem árvores e rochas cortadas. Caso 10 reprovado. Sem alteração do par distribuído.
+
 ## 16/12/2026 · IA 2 · [Rota 114 e conferência da publicação](../Aqui/provas-ia2-gen1-4/piloto-rio-114/README.md)
 
 O #258 preservou o par de Cinnabar do #257. A conferência do Pages em `65f27c46` confirmou as duas ROMs, o manifesto, o Atlas, o HTML e o JavaScript. No ensaio isolado com as baterias da IA 3, a saída oeste funciona nas três fileiras em ambos os sentidos. O piloto corrige a janela antiga do mar e o salto do GPS na divisa. Ainda é preciso compor a margem, conciliar a malha, reservar o espaço e provar os encontros. [Cruzamento de retornos](../Aqui/provas-ia2-gen1-4/retornos-258/README.md) nos 22 mapas sinalizados. Nenhuma alteração nas ROMs ou no player nesta etapa.

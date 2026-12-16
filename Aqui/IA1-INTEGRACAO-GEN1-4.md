@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[Caso 10 após o #259](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Manter o piloto fora das ROMs. A malha não cobre a faixa editada e 189 das 192 casas ficam fora do índice de 95.67. A simulação dos campos de largura não autoriza gravá-los. Reaproveitar os registros anteriores dos lugares concluídos sem revisitá-los.
+
 ## IA 2 · Distribuição após o #258 e piloto da Rota 114
 
 [Publicação conferida](provas-ia2-gen1-4/piloto-rio-114/pages.json) em `65f27c46`. As duas ROMs do site, o Atlas, o manifesto e o player coincidiram com a cópia local. O [piloto do caso 10](provas-ia2-gen1-4/piloto-rio-114/README.md) parte desse mesmo par e só grava cópias temporárias. Manter a distribuição do #257. A integração futura precisa homologar a faixa de memória, atualizar o índice espacial e repetir as provas dos saves anteriores.
