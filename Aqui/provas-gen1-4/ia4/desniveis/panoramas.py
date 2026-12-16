@@ -8,6 +8,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from PIL import Image
+from triagem import ROMS
 from voltas import MANIFEST, OUT, SEED, Cart, Run, capture, place_outside, rows
 
 
@@ -54,7 +55,7 @@ def full(g, key, w, h):
 def cameras(ed, lib, output, *selection):
     dest = Path(output) / ed / "mapas"
     dest.mkdir(parents=True, exist_ok=True)
-    rom = Path(f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
+    rom = (ROMS / f"Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
     seed = SEED / f"{ed.lower()}-24-insignias.sav"
     core = ctypes.CDLL(lib)
     core.image.restype = ctypes.c_void_p

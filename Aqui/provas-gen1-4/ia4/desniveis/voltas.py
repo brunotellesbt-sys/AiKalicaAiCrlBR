@@ -7,7 +7,7 @@ from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from triagem import OUT, D, rows
+from triagem import OUT, ROMS, D, rows
 
 sys.path.insert(0, str(OUT.parent / "mapas"))
 from portas import Cart, Run, place_outside
@@ -141,7 +141,7 @@ def play(ed, lib, output, *tags):
     core = ctypes.CDLL(lib)
     core.image.restype = ctypes.c_void_p
     name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
-    rom = Path("roms", name).resolve()
+    rom = (ROMS / name).resolve()
     seed = SEED / f"{ed.lower()}-24-insignias.sav"
     cart = Cart(rom.read_bytes())
     sha = sha256(cart.data).hexdigest()

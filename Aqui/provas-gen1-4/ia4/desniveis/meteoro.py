@@ -8,6 +8,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from travessia import keypress, state
+from triagem import ROMS
 from voltas import MANIFEST, MOVES, OUT, SEED, Run, capture, place_outside, rows
 
 NORTE = [0, 29, 8, 64]
@@ -33,15 +34,15 @@ def circuit(i):
     return keys + lateral(6 - x) + "Ss", "n" + SUBIDA + "s"
 
 
-def play(ed, lib, output):
+def play(ed, lib, output, romdir=ROMS, manifest=MANIFEST):
     core = ctypes.CDLL(lib)
     core.image.restype = ctypes.c_void_p
     dest = Path(output) / ed / "meteoro"
     dest.mkdir(parents=True, exist_ok=True)
-    rom = Path(f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
+    rom = Path(romdir, f"Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
     seed = SEED / f"{ed.lower()}-24-insignias.sav"
     sha = sha256(rom.read_bytes()).hexdigest()
-    assert sha == json.loads(MANIFEST.read_bytes())[ed]["rom_sha256"]
+    assert sha == json.loads(Path(manifest).read_bytes())[ed]["rom_sha256"]
     cases = {
         (int(r["x"]), int(r["y"]))
         for r in rows(OUT / "saltos.tsv")

@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 
 from meteoro import lateral
 from travessia import keypress, state
+from triagem import ROMS
 from voltas import MANIFEST, MOVES, OUT, SEED, Run, capture, place_outside, rows
 
 START = [24, 1, 4, 14]
@@ -73,7 +74,7 @@ def play(ed, lib, output):
     core.image.restype = ctypes.c_void_p
     dest = Path(output) / ed / "subsolo"
     dest.mkdir(parents=True, exist_ok=True)
-    rom = Path(f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
+    rom = (ROMS / f"Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
     seed = SEED / f"{ed.lower()}-24-insignias.sav"
     sha = sha256(rom.read_bytes()).hexdigest()
     assert sha == json.loads(MANIFEST.read_bytes())[ed]["rom_sha256"]

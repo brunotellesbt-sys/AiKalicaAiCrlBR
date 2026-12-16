@@ -8,6 +8,7 @@ from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from triagem import ROMS
 from voltas import MANIFEST, MOVES, SEED, Run, act, capture, place_outside, prepare
 
 # Cada trecho termina na coordenada indicada. A letra após o percurso em terra
@@ -188,7 +189,7 @@ def travel(ed, lib, output):
     core.image.restype = ctypes.c_void_p
     dest = Path(output) / ed / "travessia"
     dest.mkdir(parents=True, exist_ok=True)
-    rom = Path(f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
+    rom = (ROMS / f"Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
     seed = SEED / f"{ed.lower()}-24-insignias.sav"
     sha = sha256(rom.read_bytes()).hexdigest()
     assert sha == json.loads(MANIFEST.read_bytes())[ed]["rom_sha256"]

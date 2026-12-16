@@ -13,7 +13,7 @@ import meteoro
 import subsolo
 from PIL import Image
 from travessia import IDA, VOLTA
-from triagem import OUT, export, rows, scan
+from triagem import OUT, ROMS, export, rows, scan
 from voltas import MOVES, SEED, Cart
 
 sys.path.insert(0, str(Path("tools/hoenn").resolve()))
@@ -21,7 +21,7 @@ from test_lavender_save_migration import latest_save_block
 
 
 def verify(archive, ed, source):
-    data = Path(f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+    data = (ROMS / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
     sha = sha256(data).hexdigest()
     cart = Cart(data)
     seed = sha256((SEED / f"{ed.lower()}-24-insignias.sav").read_bytes()).hexdigest()

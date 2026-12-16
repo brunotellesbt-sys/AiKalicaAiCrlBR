@@ -76,3 +76,27 @@ python3 "$p/test_conferir.py"
 - Os JSON usam N, S, L e O para norte, sul, leste e oeste. Em Meteor Falls, `p` indica salto ao sul, `n` e `s` indicam portas. Os estados registram coordenadas, altura e locomoção, com grupo e número nas travessias. O arquivo inclui 47 baterias de menu por edição. Cada uma foi reaberta no emulador. O verificador relê a posição no último conjunto completo de setores e confere a soma da bateria.
 - Os 21 panoramas por edição são mosaicos de quadros do mGBA, capturados em outra sessão com as abordagens desativadas para a câmera. Incluem as 17 grades, dois subsolos de ligação e duas câmaras. As imagens da caminhada e as baterias vêm dos trajetos. As imagens desta página são da Normal. A pasta Hard no arquivo traz as correspondentes.
 - As provas cobrem as condições descritas. Aquisição de habilidades, batalhas, outras fases de história e passagem em todos os horários continuam fora deste ensaio. Não usar estas baterias sobre uma partida pessoal.
+
+## Compatibilidade com a Rota 115 do #257
+
+A IA 2 alterou o terreno da Rota 115 no [#257 em 3d9c8537](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/257). Repetimos os nove circuitos de Meteor Falls a partir do par desse commit em uma pasta à parte. Na Normal e na Hard, os 951 comandos de cada edição deram as mesmas posições, alturas, modos de locomoção e passagem por 98.14 do #256. Os quatro SAVs adicionais retomaram a Rota 114 (8,64). A comparação cobre este trajeto. Não estende os resultados às demais mudanças do #257.
+
+[Arquivo complementar](rota115-257.zip) · [Verificador da comparação](rota115.py) · [PR da IA 4](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/258)
+
+Para verificar a comparação arquivada, use `python3 "$p/rota115.py"`. Para refazer o ensaio com os dois commits disponíveis no Git local e a biblioteca compilada acima, use uma pasta nova. As duas bases ficam fora de `roms/`. A variável `IA4_ROMS_256` permite consultar o par anterior mesmo depois de mudar a main.
+
+```bash
+base=1d7b7f4706acf5b8beb29659a09ccdce6379845f
+outra=3d9c85373673d68b917f5006f4c8040769a82213
+export IA4_ROMS_256="$work/base"
+mkdir -p "$IA4_ROMS_256" "$work/outra"
+git show "${outra}:mods/hoenn/gen1-4-recuo/manifest.json" > "$work/recuo.json"
+for ed in Normal Hard; do
+  nome="Pokemon-Journey-Gen1-4-$ed.gba"
+  git show "${base}:roms/$nome" > "$IA4_ROMS_256/$nome"
+  git show "${outra}:roms/$nome" > "$work/outra/$nome"
+  python3 "$p/meteoro.py" "$ed" "$work/mgba.so" "$work/novo" "$work/outra" "$work/recuo.json"
+done
+python3 "$p/conferir.py"
+python3 "$p/rota115.py" "$work/novo"
+```

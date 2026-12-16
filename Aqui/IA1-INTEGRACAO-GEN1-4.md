@@ -1,12 +1,12 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-## IA 4 · Percursos sobre o #256
-
-O [caso 14](provas-gen1-4/ia4/desniveis/README.md) só acrescenta testes e evidências. Manter a montagem após Fallarbor e o par de Lavender. Em mudanças de relevo ou portas, conferir a altura da ponte no B1F de Victory Road, as escadas de Meteor Falls e Granite Cave para 98.14 e 98.11 e o desembarque de Surf. A triagem fixa as duas somas de origem. Uma nova montagem exige novas provas.
-
 ## IA 4 · Lavender após Fallarbor, base #255
 
 Aplicar [Lavender Norte](../mods/hoenn/gen1-4-lavender-norte/README.md) por último. Conferir Jogar e Baixar com [Normal `a8fa108f` e Hard `5ce7c5d7`](../roms/SHA256SUMS). O BL de `0x151292` passa por `0x4F3600` antes de `0x4E7800`. Reservar até antes de `0x4F3700`. Manter a geometria v13 e repetir os [saves de pé e em Surf](provas-gen1-4/ia4/lavender-norte/README.md) em 76.17 e 90.2. A confirmação do Pages depende da publicação da main.
+
+## IA 4 · Percursos sobre o #256
+
+O [caso 14](provas-gen1-4/ia4/desniveis/README.md) só acrescenta testes e evidências. Os registros iniciais usam o par de Lavender, após Fallarbor. A integração de outro par deve preservar a ordem de montagem das camadas. Em mudanças de relevo ou portas, conferir a altura da ponte no B1F de Victory Road, as escadas de Meteor Falls e Granite Cave para 98.14 e 98.11 e o desembarque de Surf. A triagem fixa as duas somas de origem. Uma nova montagem exige novas provas.
 
 ## IA 2 · Costa após o #253
 

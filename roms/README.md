@@ -4,9 +4,9 @@
 
 ## Gen 1–4 desta revisão
 
-**[Gen 1–4 · Caminhos de volta nas cavernas](../Aqui/provas-gen1-4/ia4/desniveis/README.md).** Como atravessar Victory Road e Meteor Falls nos dois sentidos e passar pelo piso quebradiço de Granite Cave. Provas do #256 na Normal e na Hard. As ROMs continuam iguais.
-
 **[Porto de Lavender](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md).** O braço norte passou de 28 para 14 casas e manteve a largura de três. Guarde uma cópia do arquivo .sav e use Continue no menu. Se você estava sobre o trecho retirado, volta a pé para a nova ponta. Quem salvou surfando continua na água. [Montagem após Fallarbor](../mods/hoenn/gen1-4-lavender-norte/README.md)
+
+**[Gen 1–4 · Caminhos de volta nas cavernas](../Aqui/provas-gen1-4/ia4/desniveis/README.md).** Como atravessar Victory Road e Meteor Falls nos dois sentidos e passar pelo piso quebradiço de Granite Cave. Provas do #256 na Normal e na Hard. As ROMs continuam iguais.
 
 **[Fallarbor](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md).** O caminho do MART ao ginásio tem duas casas de largura. A fileira sul fica livre até a mata, com as copas inteiras além da passagem. A curva do barranco fica na Rota 114. A ligação de Surf a oeste ainda está pendente. [Montagem e BPS de Fallarbor](../mods/hoenn/gen1-4-fallarbor/README.md)
 

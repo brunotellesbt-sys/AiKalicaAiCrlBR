@@ -8,6 +8,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from travessia import keypress
+from triagem import ROMS
 from voltas import MANIFEST, MOVES, SEED, Run, capture, place_outside
 
 # A letra final de cada segmento aciona uma escada.
@@ -139,7 +140,7 @@ def play(ed, lib, output):
     core.image.restype = ctypes.c_void_p
     dest = Path(output) / ed / "granito"
     dest.mkdir(parents=True, exist_ok=True)
-    rom = Path(f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
+    rom = (ROMS / f"Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
     seed = SEED / f"{ed.lower()}-24-insignias.sav"
     sha = sha256(rom.read_bytes()).hexdigest()
     assert sha == json.loads(MANIFEST.read_bytes())[ed]["rom_sha256"]

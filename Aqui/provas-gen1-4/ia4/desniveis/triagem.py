@@ -3,10 +3,12 @@
 import csv
 import hashlib
 import json
+import os
 import struct
 from collections import Counter, deque
 from pathlib import Path
 
+ROMS = Path(os.environ.get("IA4_ROMS_256", "roms"))
 OUT = Path(__file__).resolve().parent
 D = [("leste", 1, 0), ("oeste", -1, 0), ("norte", 0, -1), ("sul", 0, 1)]
 
@@ -27,7 +29,7 @@ def export(name, lines):
 
 def scan(ed):
     name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
-    data = Path("roms", name).read_bytes()
+    data = (ROMS / name).read_bytes()
     sha = hashlib.sha256(data).hexdigest()
     assert (
         sha
