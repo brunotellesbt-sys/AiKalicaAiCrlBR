@@ -12,9 +12,9 @@ Aplicar [recuo](../mods/hoenn/gen1-4-recuo/README.md) ao par do #256. Repetir as
 
 Aplicar [Lavender Norte](../mods/hoenn/gen1-4-lavender-norte/README.md) antes do recuo. O [par intermediário](../mods/hoenn/gen1-4-lavender-norte/manifest.json) é Normal `a8fa108f` e Hard `5ce7c5d7`. O BL de `0x151292` passa por `0x4F3600` antes de `0x4E7800`. Reservar até antes de `0x4F3700`. Manter a geometria v13 e repetir os [saves de pé e em Surf](provas-gen1-4/ia4/lavender-norte/README.md) em 76.17 e 90.2. A confirmação do Pages depende da publicação da main.
 
-## IA 4 · Percursos sobre o #256
+## IA 4 · Revisão dos trechos editados
 
-O [caso 14](provas-gen1-4/ia4/desniveis/README.md) só acrescenta testes e evidências. Os registros iniciais usam o par de Lavender, após Fallarbor. A integração de outro par deve preservar a ordem de montagem das camadas. Em mudanças de relevo ou portas, conferir a altura da ponte no B1F de Victory Road, as escadas de Meteor Falls e Granite Cave para 98.14 e 98.11 e o desembarque de Surf. A triagem fixa as duas somas de origem. Uma nova montagem exige novas provas.
+[Conferência dos PRs #256 e #257](provas-gen1-4/ia4/README.md) na Normal e na Hard. Os PRs #258 e #259 mantiveram os mesmos binários do #257. Para a IA 4, comparar cada nova mudança com a versão anterior e limitar a revisão às áreas editadas. Manter os [percursos do #258](provas-gen1-4/ia4/desniveis/README.md) associados às versões testadas.
 
 ## IA 2 · Costa após o #253
 

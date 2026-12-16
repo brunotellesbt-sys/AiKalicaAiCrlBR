@@ -1,6 +1,22 @@
 # IA 4 · Ginásios, estojo e passagens da Gen 1–4
 
-**16/12 · [Desníveis do caso 14](desniveis/README.md).** Com o par do #256, 120 dos 166 saltos acionados têm retorno documentado em cada edição. [Tabela de resultados e pontos em aberto](desniveis/resultados.tsv).
+## 16/12 · Revisão dos trechos editados
+
+A IA 4 confere as alterações do PR antes de abrir o jogo. Locais concluídos e sem mudança ficam fora das visitas e das edições.
+
+Em `a1a0d2b7`, conferi as duas ROMs e os registros já salvos. Os PRs #258 e #259 preservaram o [par do #257](../../../roms/SHA256SUMS), Normal `29009035` e Hard `10b0f95a`. A tabela separa o que consta nas ROMs atuais das provas anteriores do emulador.
+
+| Trecho | Conferência na Normal e na Hard | Prova gravada |
+| --- | --- | --- |
+| [Lavender Norte](lavender-norte/README.md) | O braço passou de 3 × 28 para 3 × 14. As 42 casas retiradas viraram água. | #256 · As três colunas permitem voltar ao cais. O save antigo a pé em (4,2) retoma em (4,14). O registro em Surf mantém (4,2). |
+| [Cinnabar](../../provas-ia2-gen1-4/recuo/README.md#cinnabar) | Telhado, parede e plataforma começam em x=5. As duas janelas aparecem inteiras. | #257 · Em (4,15), o Continue leva quem estava a pé a (5,15) e mantém quem usava Surf na água. |
+| [Rota 104](../../provas-ia2-gen1-4/recuo/README.md#rota-104-ao-sul-de-rustboro) | Mudou o desenho fora da grade. A área caminhável ficou igual. | #257 · A captura de (38,15) mostra mata na borda leste. O trajeto até (39,15) termina de volta em (38,15). |
+| [Rota 115](../../provas-ia2-gen1-4/recuo/README.md#volta-a-pé-nas-rotas-115-e-123) | A abertura em (31,69) liga as duas fileiras. | #257 · Ida de (31,70) a (31,68) e volta pela abertura. |
+| [Rota 123](../../provas-ia2-gen1-4/recuo/README.md#volta-a-pé-nas-rotas-115-e-123) | Passagens em (42,17), (56,17), (71,15) e (81,17). | #257 · Os quatro registros mostram travessia e retorno pela mesma abertura. |
+
+## Histórico
+
+**16/12 · [Desníveis do caso 14](desniveis/README.md).** Com o par do #256, 120 dos 166 saltos acionados têm retorno documentado em cada edição. [Resultados do #258](desniveis/resultados.tsv).
 
 **16/12 · [Lavender Norte](lavender-norte/README.md).** Braço com 14 casas, provas de Surf, retomadas a pé e integração após Fallarbor. A IA 4 também assumiu o ajuste do percurso lunar para a nova ponta.
 
