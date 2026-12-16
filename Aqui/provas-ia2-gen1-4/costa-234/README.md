@@ -1,5 +1,7 @@
 # Cinnabar, Lavender Port e Tanoby Ruins
 
+**Registro do #254.** O [recuo posterior a Lavender Norte](../recuo/README.md) substitui a medida do cais em x=4 por x=5. As imagens e baterias desta página retratam a etapa anterior.
+
 **IA 2 · Gen 1–4 · [Alerta permanente #234](../../alerta-visual-234/README.md) · Casos 06–09.** As imagens mostram as ROMs do #253 e as novas edições [Normal `318566bf` e Hard `79d0515e`](../../../mods/hoenn/gen1-4-costa-234/manifest.json). Cada comparação usa a mesma bateria, reiniciada pelo menu do jogo. A [montagem](../../../mods/hoenn/gen1-4-costa-234/README.md) preserva as mudanças dos ginásios, da Torre, de Four Island e de Nicolas.
 
 ## O que mudou para quem joga

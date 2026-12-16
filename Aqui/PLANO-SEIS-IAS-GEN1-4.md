@@ -29,7 +29,9 @@
 
 ## Qual versão usar
 
-**16/12 · IA 4 · [Braço norte de Lavender](provas-gen1-4/ia4/lavender-norte/README.md).** Usar [Normal `a8fa108f` e Hard `5ce7c5d7`](../roms/README.md), após Fallarbor. A IA 4 assumiu o corte do cais, os saves na divisa, a adaptação do percurso lunar e a integração das duas edições. Abaixo ficam as etapas anteriores.
+**16/12 · IA 2 · [Cinnabar e Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md).** Usar [Normal `29009035` e Hard `10b0f95a`](../roms/README.md) após Lavender Norte. A IA 2 assumiu a integração, o Continue e as regressões de Surf e dos portos. A IA 1 confere o Pages após o merge. O caso 14 ainda tem 22 mapas para analisar. A IA 3 e a IA 2 devem conferir a ligação de Surf do caso 10 separadamente antes de distribuí-la.
+
+**16/12 · IA 4 · [Braço norte de Lavender](provas-gen1-4/ia4/lavender-norte/README.md).** Etapa anterior [Normal `a8fa108f` e Hard `5ce7c5d7`](../mods/hoenn/gen1-4-lavender-norte/manifest.json), após Fallarbor. A IA 4 assumiu o corte do cais, os saves na divisa, a adaptação do percurso lunar e a integração das duas edições. Abaixo ficam as etapas anteriores.
 
 **IA 2 · 16/12 · [Fallarbor e duas divisas](provas-ia2-gen1-4/fallarbor-234/README.md).** [Normal `710ca620` e Hard `7078c669`](../roms/README.md). Aplicar após a costa, preservando a migração de saves. Casos 01–02 com 12 baterias antigas verificadas em campo e 20 novos ciclos de SAVE e Continue. Faltam a Rota 104 (04), a saída oeste do rio com a IA 3 (10) e a auditoria de ledges sem retorno (14).
 

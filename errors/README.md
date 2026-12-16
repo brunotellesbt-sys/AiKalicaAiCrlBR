@@ -1,5 +1,7 @@
 # Registro de erros
 
+16/12/2026 · IA 2 · [Cinnabar com a ponta além da ilha, ondas na mata da 104 e retorno nas Rotas 115 e 123](../Aqui/provas-ia2-gen1-4/recuo/README.md). Repetir os controles de pé e de Surf ao alterar o Continue.
+
 16/12/2026 · IA 4 · [Braço norte de Lavender](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md). Na base #255, andar da travessa para o norte em x=4–6 percorria 28 casas até o limite do mapa. Retirar só as 14 primeiras fileiras deixaria tábuas antigas na janela restaurada por Continue. Conferir a bateria de (4,2) a pé e outra no mesmo ponto em Surf. O bloco central distingue os dois casos. Após a mudança, só a primeira vai para (4,14). Repetido também a partir de 90.2 nas duas edições.
 
 16/12/2026 · IA 2 · [Fallarbor, casos 01–02](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) · Normal `710ca620` e Hard `7078c669` após a costa. A primeira tentativa apenas deslocou a copa de (2,24) para a linha 25. O terreno novo preserva as casas livres e coloca duas fileiras fechadas abaixo delas. Reabrir saves nos três mapas antes de andar. Preservar a grade e a tabela até antes de 0x4F3460. Continuam pendentes a Rota 104, o braço oeste da Rota 114 e a auditoria de ledges.

@@ -122,11 +122,11 @@ def shore(g, tag):
         assert "10" not in g.actors()
 
 
-def harbor(g, tag):
+def harbor(g, tag, *, short=False):
     if tag == "06":
-        path(g, "LLL")
+        path(g, "LL" if short else "LLL")
         cold(g, "06-extremo")
-        path(g, "RRRRRDD")
+        path(g, "RRRRDD" if short else "RRRRRDD")
         photo(g, "06-rampa")
         path(g, "R")
         g.press(RIGHT, 20, 40)
@@ -162,12 +162,19 @@ def cases():
         yield "%d-%d" % room, room, x, y, room != (37, 60), (key, n, u, v)
 
 
-def run(core, ed, base, folder, out, selection):
+def run(core, ed, base, folder, out, selection, *, retreat=None):
     name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
     out.mkdir(exist_ok=True, parents=True)
     rows = list(
         struct.iter_unpack("<4BHH", M["extension"]((folder / name).read_bytes())[:-2])
     )
+    if retreat:
+        # A cabeça da tabela é histórica. Aplicar as substituições da nova
+        # ponta em sequência para comparar a RAM depois de Continue.
+        final = {(37, 8, x + 7, y + 7): new for x, y, _, new in retreat["edits"]()}
+        rows = [
+            (g, m, x, y, a, final.get((g, m, x, y), b)) for g, m, x, y, a, b in rows
+        ]
     with ZipFile(BASE / f"ilhas-228/balcao/{ed}.zip") as ar:
         data = ar.read("A/lilycove.sav")
     for tag, room, x, y, surf, link in cases():
@@ -202,7 +209,7 @@ def run(core, ed, base, folder, out, selection):
                             cold(g, tag + "-volta")
                             window(g, rows, False)
                         elif tag in ("06", "06-mar", "telhado"):
-                            harbor(g, tag)
+                            harbor(g, tag, short=bool(retreat))
                         else:
                             shore(g, tag)
                     report["antes" if old else "depois"] = g.meta

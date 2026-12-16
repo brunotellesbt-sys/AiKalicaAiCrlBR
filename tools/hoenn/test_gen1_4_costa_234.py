@@ -22,6 +22,15 @@ M = run_path(str(PACK / "montar.py"))
 ROWS = json.loads((PACK / "manifest.json").read_bytes())
 
 
+def coast_source(ed):
+    data = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+    # O #254 exige x=4. Repor a base exata e testar x=5 na montagem atual.
+    if CURRENT == "mods/hoenn/gen1-4-recuo/manifest.json":
+        current = run_path(str(PACK.parent / "gen1-4-recuo/montar.py"))
+        return current["parent"](data, ed)
+    return data
+
+
 def at(rom, n, x, y):
     w, h, grid = M["terrain"](rom, 37, n)
     if not (0 <= x < w and 0 <= y < h):
@@ -50,7 +59,7 @@ class Coast234(unittest.TestCase):
     def test_build_and_migration(self):
         parent = json.loads((PACK.parent / "gen1-4-nicolas/manifest.json").read_bytes())
         for ed, row in ROWS.items():
-            rom = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            rom = coast_source(ed)
             check(rom)
             report = survey(rom)
             self.assertFalse(report["margens"] or report["saidas_nivel_zero"])
@@ -114,9 +123,7 @@ class Coast234(unittest.TestCase):
 
     def test_shared_bank_and_negative_controls(self):
         for ed in ROWS:
-            rom = bytearray(
-                (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
-            )
+            rom = bytearray(coast_source(ed))
             # Os três atributos compartilhados só devem atingir o apoio da fachada.
             uses = []
             attributes = set(M["deck_attributes"](rom))
