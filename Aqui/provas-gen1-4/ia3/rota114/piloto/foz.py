@@ -113,3 +113,27 @@ def marker(x, y):
     if upstream:
         return 16 + sum(x >= t for t in (12, 14, 16, 17)) + 256 * 76
     return 20 + 256 * 76
+
+
+def edited(pos):
+    g, m, x, y = pos
+    if (g, m) == (96, 7):
+        return 0 <= x < SIZE and 0 <= y < SIZE
+    return pos in ((0, 29, 0, 16), (0, 29, 0, 17), (0, 29, 0, 18), (0, 30, 0, 0))
+
+
+def local_path(coast):
+    """End at the first modified tile of 115. Use both new openings in 114."""
+    from costa import REVERSE, RIVER
+
+    path = "LDRDL" + "L" * 28 + "D" * 9 + "R" * 6 + "D" * 4 + "L" * 9 + "DDLLLLDDDLLDLLDDD"
+    start = RIVER
+    for key in path:
+        end = coast.adjacent(start, key)
+        if end is None or not edited(end):
+            raise ValueError(("outside the estuary", start, key, end))
+        coast.step(start, key)
+        start = end
+    if start != (0, 30, 0, 0) or len(path) != 78:
+        raise ValueError(start)
+    return path + "".join(REVERSE[k] for k in reversed(path))

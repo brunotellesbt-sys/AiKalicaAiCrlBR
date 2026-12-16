@@ -43,20 +43,15 @@ def record(core, rom, seed, directory):
             check(pos)
             for key, goal in [
                 (128, (0, 30, 0, 0)),
-                (128, (0, 30, 0, 1)),
-                (128, (0, 30, 0, 2)),
-                (64, (0, 30, 0, 1)),
-                (64, (0, 30, 0, 0)),
                 (64, (96, 7, 0, 39)),
             ]:
-                for turn in range(2):
-                    border = goal[:2] != pos[:2]
+                for turn in range(4):
                     shots = [snap()]
                     for i in range(90):
                         core.frames(1, key if i == 0 else 0)
-                        if border or i == 89:
-                            shots.append(snap())
+                        shots.append(snap())
                     end = game.pos()
+                    print(directory, key, turn, end, flush=True)
                     assert end in (pos, goal)
                     check(end)
                     events.append(dict(start=pos, stop=end, key=key, held=1, idle=89, frames=shots))

@@ -17,7 +17,7 @@ def archive(group, root, target):
             ],
             "camera": [f"{ed}/{name}/camera.json" for name in ("controle", "foz")],
             "campanha": [f"{ed}/{name}/viagem.json" for name in ("oeste", "volta")],
-            "inicial": [f"{ed}/{name}/percurso.json" for name in ("sem", "com")],
+            "local": [f"{ed}/{name}/000-00/registro.json" for name in ("sem", "com")],
             "panoramas": [f"{ed}/mapas/{code}.png" for code in ("0-29", "0-30", "37-8", "96-7")],
         }[group]
         for name in required:

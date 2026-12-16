@@ -8,9 +8,9 @@ import json
 from tempfile import TemporaryDirectory
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from costa import Coast, routes
+from costa import Coast
 from build_gen1_4_good_rod import pointer, map_header, address
-from foz import SIZE, estuary, marker
+from foz import SIZE, estuary, marker, local_path
 from hooks import compile_hook, compile_corner, call
 
 ROOT = Path(__file__).resolve().parents[5]
@@ -160,7 +160,7 @@ def build(dest):
             if PARENT[ed] != manifest[ed]["rom_sha256"]:
                 raise ValueError("Recuo de Cinnabar")
             data = patch(old, ed)
-            print(ed, sha256(data).hexdigest(), {k: len(v) for k, v in routes(Coast(data)).items()})
+            print(ed, sha256(data).hexdigest(), len(local_path(Coast(data))))
             (copies / name).write_bytes(data)
         copies.rename(dest)
 

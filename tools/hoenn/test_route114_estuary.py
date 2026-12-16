@@ -30,7 +30,7 @@ GPS = {
 }
 
 
-def measure(frames, dy):
+def measure(frames, dy, highlight):
     """Follow the trees on the right and compare reef highlights on the left."""
     top = 57 if dy == -1 else 41
     motion, reef = [], []
@@ -53,7 +53,7 @@ def measure(frames, dy):
         # The 126 light pixels belong to the rocks, independent of the waves.
         roi = f.crop((0, y - 16, 96, y + 48))
         mask = bytes(
-            pixel == (198, 189, 189)
+            pixel == highlight
             for pixel in (
                 roi.get_flattened_data() if hasattr(roi, "get_flattened_data") else roi.getdata()
             )
@@ -156,6 +156,16 @@ class Estuary(unittest.TestCase):
         z = self.package(
             "camera", "7768b6dc8a16fb645f635ef4b536f530835c113b4bec541828b8ed76dc768431"
         )
+        self.corner(z, (198, 189, 189), False)
+
+    def test_turn_back_on_first_edited_square(self):
+        z = self.package(
+            "divisa", "c32d95dd16fc02b4673e6acdc93968019f0152b753ef848ca56c349cd3c503c5"
+        )
+        # Later recording, same pixel positions under the native dusk tint.
+        self.corner(z, (198, 181, 181), True)
+
+    def corner(self, z, highlight, local):
         with ZipFile(FOLDER / "campanha.zip") as tour:
             for ed in EDITIONS:
                 for name, hashes in (("foz", PILOT), ("controle", CONTROL)):
@@ -166,6 +176,14 @@ class Estuary(unittest.TestCase):
                     self.assertEqual(r["west"]["start"], MOUTH)
                     self.assertEqual(r["west"]["stop"], MOUTH)
                     self.assertEqual(r["west"]["key"], 32)
+                    if local:
+                        p = MOUTH
+                        for event in r["events"]:
+                            self.assertEqual(event["start"], p)
+                            self.assertEqual(event["key"], 128 if p == MOUTH else 64)
+                            p = event["stop"]
+                            self.assertIn(p, [MOUTH, SOUTH])
+                        self.assertEqual(p, MOUTH)
                     crossings = [e for e in r["events"] if e["start"][:2] != e["stop"][:2]]
                     self.assertEqual(len(crossings), 2)
                     for e, (a, b, key, dy) in zip(
@@ -182,7 +200,7 @@ class Estuary(unittest.TestCase):
                             self.assertEqual(digest(raw), sha)
                             return raw
 
-                        reef = measure(map(read, e["frames"]), dy)
+                        reef = measure(map(read, e["frames"]), dy, highlight)
                         if name == "foz":
                             self.assertTrue(all(reef))
                         else:
@@ -277,3 +295,61 @@ class Estuary(unittest.TestCase):
                 with Image.open(BytesIO(z.read(f"{ed}/mapas/{number}.png"))) as im:
                     self.assertEqual(im.size, (16 * w, 16 * h))
                     im.verify()
+
+    def test_local_saves_zero_badges_with_and_without_waterfall(self):
+        z = self.package(
+            "local", "2fd3b9b203faa954acc8fa7a71b134eaa4ec97901dd800286c52f1565088e5d2"
+        )
+        with ZipFile(FOLDER.parent / "provas.zip") as old:
+            for ed in EDITIONS:
+                for case in ("sem", "com"):
+                    seed = old.read(f"{ed}/{case}/rio.sav")
+                    path = []
+                    attempt = 0
+                    reports = sorted(
+                        f
+                        for f in z.namelist()
+                        if f.startswith(f"{ed}/{case}/") and f.endswith("/registro.json")
+                    )
+                    for filename in reports:
+                        row = json.loads(z.read(filename))
+                        self.assertEqual(row["rom"], PILOT[ed])
+                        self.assertEqual((row["start"], row["attempt"]), (len(path), attempt))
+                        self.assertEqual(row["team"][0][:2], [7, 5])
+                        self.assertEqual(127 in row["team"][0][2], case == "com")
+                        self.assertEqual(row["track"][0][:4], path[-1][1:5] if path else RIVER)
+                        for g, m, x, y, mode, word, _ in row["track"]:
+                            self.assertEqual((mode, word & 0xFC00), (8, 0x1000))
+                            if [g, m] == [96, 7]:
+                                self.assertTrue(0 <= x < 40 and 0 <= y < 40)
+                            else:
+                                self.assertIn(
+                                    [g, m, x, y], [RIVER, [0, 29, 0, 17], [0, 29, 0, 18], SOUTH]
+                                )
+                        part = self.walk(row)
+                        seed = self.battery(z, filename.rsplit("/", 1)[0] + "/", row, seed)
+                        if row["status"] == "encontro":
+                            self.assertFalse(row["saves"])
+                            self.assertTrue(
+                                any(name.endswith("-batalha.png") for name in row["files"])
+                            )
+                            attempt += 1
+                            continue
+                        self.assertEqual(row["status"], "salvo")
+                        self.assertEqual(set(row["saves"]), {"local"})
+                        self.assertEqual(len(part), 26)
+                        path.extend(part)
+                        attempt = 0
+                        if len(path) in (78, 156):
+                            self.check_chart(
+                                row, "borda", [20 if len(path) == 78 else 17, 76], path[-1][1:5]
+                            )
+                    self.assertEqual((len(path), attempt), (156, 0))
+                    self.assertEqual(path[2][1:], [0, 29, 0, 17, 8, 0x1170])
+                    self.assertEqual(path[3][1:], [0, 29, 0, 18, 8, 0x1170])
+                    self.assertEqual(path[77][1:], [*SOUTH, 8, 0x1123])
+                    self.assertEqual(path[-1][1:5], RIVER)
+                    self.assertEqual(
+                        [p[1:] for p in path[78:]],
+                        [p[1:] for p in reversed(path[:77])] + [[*RIVER, 8, 0x1189]],
+                    )
