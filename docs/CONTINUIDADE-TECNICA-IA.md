@@ -6,6 +6,8 @@ Pedido mais recente · “Isso mesmo, e depois progrida mais em suas tarefas, se
 
 Concluído sobre `d8a8a4c5` do #255. O braço 3 × 28 agora mede 3 × 14. Assumidas a revisão da divisa de Surf, a migração das baterias, a adaptação do percurso lunar e a etapa do player. Aviso registrado em AGENTS.md e no plano das seis IAs. [Montagem](../mods/hoenn/gen1-4-lavender-norte/README.md) · [Normal `a8fa108f` e Hard `5ce7c5d7`](../roms/SHA256SUMS).
 
+[PR #256](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/256) · [Regressões](../Aqui/provas-gen1-4/ia4/lavender-norte/regressoes.zip) · 95 testes locais aprovados e player local com os hashes de roms/. Por edição, 166 IDs, oito ginásios, 32 treinadores, estojo 8/8/8, oito perfis na balsa e 29 saves lunares.
+
 Oito baterias do #255 por edição, três colunas percorridas nos dois sentidos e retomada no vizinho. Os testes usam posições iniciais preparadas no mGBA e SAVE pelo jogo. Não validam estados instantâneos de outra ROM. Próximo passo após a integração na main, conferir o par publicado no Pages. A prova de Lavender não fecha outros casos do #234, inclusive a ligação oeste da Rota 114.
 
 16/12/2026 · IA 2 · [Fallarbor, casos 01–02](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) · Normal `710ca620` e Hard `7078c669` após a costa. A primeira tentativa apenas deslocou a copa de (2,24) para a linha 25. O terreno novo preserva as casas livres e coloca duas fileiras fechadas abaixo delas. Reabrir saves nos três mapas antes de andar. Preservar a grade e a tabela até antes de 0x4F3460. Continuam pendentes a Rota 104, o braço oeste da Rota 114 e a auditoria de ledges.

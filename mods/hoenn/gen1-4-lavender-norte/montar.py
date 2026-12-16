@@ -16,7 +16,6 @@ from build_gen1_4_good_rod import map_header, pointer, sha
 ENTRY, LIMIT, PREVIOUS = 0x4F3600, 0x4F3700, 0x4E7800
 PORT, DECK, WATER = 0x4C11, 0x32F3, 0x112B
 TIP, JUNCTION = 14, 28
-COLUMNS = range(4, 7)
 
 
 def code():

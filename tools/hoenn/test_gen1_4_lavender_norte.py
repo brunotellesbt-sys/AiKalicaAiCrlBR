@@ -1,5 +1,7 @@
 """Contrato do braço norte de Lavender Port e retomadas reais nas duas edições."""
 
+import csv
+
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -123,3 +125,118 @@ class NorthPier(unittest.TestCase):
                         data["lanes"][str(x)], dict(walk=14, surf=[x, 2], back=[x, 28])
                     )
                 check("divisa", [5, 7], COAST, True)
+
+    def test_allocated_maps_gyms_and_trainer_card(self):
+        with (ROOT / "Aqui/redistribuicao-mapas-gen1-4.tsv").open() as f:
+            assigned = {
+                r["map_id"]
+                for r in csv.DictReader(f, delimiter="\t")
+                if r["responsavel_atual"] == "IA 4"
+            }
+        self.assertEqual(len(assigned), 166)
+        with ZipFile(PROOF / "regressoes.zip") as z:
+            for ed, row in MANIFEST.items():
+
+                def read(name):
+                    data = json.loads(z.read(name + ".json"))
+                    self.assertEqual(data["rom_sha256"], row["rom_sha256"])
+                    self.assertEqual(data["edition"], ed)
+                    return data
+
+                maps = read("mapas/" + ed)["results"]
+                ids = {tuple(r["indices"]): r["map_id"] for r in maps}
+                self.assertEqual(set(ids.values()), assigned)
+                covered = {r["map_id"] for r in maps if r["status"] == "percurso"}
+                self.assertEqual(len(covered), 139)
+                for circuit in ("lost", "dotted"):
+                    for leg in read(f"mapas/{circuit}-{ed}")["trechos"]:
+                        for side in ("de", "para"):
+                            room = tuple(leg[side])
+                            if room in ids:
+                                covered.add(ids[room])
+                for case in read("mapas/condicoes-" + ed)["results"]:
+                    self.assertNotEqual(case["antes"]["status"], "percurso")
+                    self.assertEqual(case["depois"]["status"], "percurso")
+                    covered.add(case["map_id"])
+                covered.update(
+                    r["map_id"] for r in read("mapas/passagens-" + ed)["results"]
+                )
+                self.assertEqual(covered, assigned)
+                card = read(f"estojo/{ed}/resultado")
+                self.assertEqual(card["counts_hoenn_kanto_extra"], [8, 8, 8])
+                self.assertTrue(
+                    card["left_wrap"]
+                    and card["right_wrap"]
+                    and card["returned_to_field"]
+                )
+                for i in range(8):
+                    path = f"ligas/{ed}/percurso/{i}"
+                    route = read(path + "-route")
+                    self.assertEqual(route["room"], [87, i])
+                    self.assertTrue(route["reward_after_outside_continue"])
+                    self.assertEqual(
+                        [s["distance"] for s in route["students"]], [3] * 4
+                    )
+                    sight = read(path + "-sight")["sight"]
+                    self.assertEqual(
+                        {s["trainer"] for s in sight},
+                        {s["trainer"] for s in route["students"]},
+                    )
+                    self.assertEqual([s["distance"] for s in sight], [6] * 4)
+                    for suffix, xy, room in [
+                        ("meio", route["save"], route["room"]),
+                        ("volta", route["returned"], route["exterior"]),
+                    ]:
+                        save = latest_save_block(z.read(f"{path}-{suffix}.sav"))
+                        self.assertEqual(
+                            list(struct.unpack_from("<hhBB", save)), xy + room
+                        )
+
+    def test_port_visits_moon_dream_and_player(self):
+        with ZipFile(PROOF / "regressoes.zip") as z:
+            player = json.loads(z.read("player/browser-versions.json"))
+            self.assertTrue(player["passed"])
+            files = {r["file"]: r for r in player["checks"]}
+            for ed, row in MANIFEST.items():
+                sha = row["rom_sha256"]
+                browser = files[f"Pokemon-Journey-Gen1-4-{ed}.gba"]
+                self.assertEqual(browser["rom_sha256"], sha)
+                self.assertEqual(browser["download_sha256"], sha)
+                doors = json.loads(z.read(f"lunar/portas/{ed}/portas.json"))
+                self.assertEqual(doors["rom"], sha)
+                self.assertEqual(len(doors["saves"]), 29)
+                self.assertEqual(
+                    set(doors["doors"]), {"island", "hall", "moon", "garden"}
+                )
+                sea = json.loads(z.read(f"lunar/surf/{ed}/percurso.json"))
+                self.assertEqual(sea["rom"], sha)
+                self.assertEqual(len(sea["cases"]), 6)
+                for home in ("02", "18"):
+                    for hero in range(1, 5):
+                        base = f"balsa/{ed}/{home}-{hero}/"
+                        log = json.loads(z.read(base + "record.json"))
+                        self.assertEqual(
+                            (log["rom"], log["home"], log["hero"]), (sha, home, hero)
+                        )
+                        self.assertEqual(
+                            [v["site"] for v in log["visits"]],
+                            [
+                                "16-lavender",
+                                "16-vermilion",
+                                "16-one",
+                                "16-slateport",
+                                "16-lavender",
+                            ],
+                        )
+                        for key in (
+                            "chegada",
+                            "chamada",
+                            "visita",
+                            "partida",
+                            "retorno",
+                        ):
+                            shot = log["visits"][0]["images"][key]
+                            self.assertEqual(shot["grupo_numero"], PORT)
+                            self.assertEqual(
+                                digest(z.read(base + shot["arquivo"])), shot["sha256"]
+                            )
