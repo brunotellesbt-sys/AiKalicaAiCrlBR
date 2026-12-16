@@ -54,6 +54,8 @@ def teach(core, waterfall):
 
 
 class Voyage(Trip):
+    version = 13
+
     def pos(self):
         return (*self.location(), *self.position())
 
@@ -62,7 +64,7 @@ class Voyage(Trip):
         word = grid_word(self.c, *self.position())
         assert self.unlocked() and current == expected, (expected, current, self.unlocked())
         assert word == self.coast.word(expected), (current, hex(word))
-        assert self.c.read8(AVATAR) & 31 == mode and self.var(0x40DC) == 13
+        assert self.c.read8(AVATAR) & 31 == mode and self.var(0x40DC) == self.version
         assert self.c.read8(0x0200159B) & 15 == word >> 12 == (1 if mode == 8 else 3)
         self.track.append([*current, mode, word, len(self.buttons)])
 
@@ -262,6 +264,8 @@ def record(core, ed, scenario, folder):
 
 
 if __name__ == '__main__':
+    if not __debug__:
+        raise RuntimeError("Execute sem -O")
     library, output, *scenarios = sys.argv[1:]
     core = bridge(Path(library))
     core.read32.restype = ctypes.c_uint32

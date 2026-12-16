@@ -1,4 +1,5 @@
 """Read Journey's linked map headers. The first covering connection wins, even on a reef."""
+from collections import deque
 from functools import lru_cache
 from struct import unpack_from
 
@@ -86,3 +87,37 @@ class Coast:
         x, y = pos[2]-w-dx, east[3]-dy
         assert (x, y) == (-65, RIVER[3])
         return dict(sea_xy=[x, y], reef_x=x+1, missing_x=[x+2, -1], missing_columns=-x-2)
+
+
+def routes(coast):
+    """Plan from the west face only. All stored paths still need a real controller run."""
+    start = coast.adjacent(RIVER, 'L')
+    if start is None:
+        raise ValueError('Rota 114 (0,16) sem conexão a oeste')
+    if coast.step(RIVER, 'L')[:2] == RIVER[:2]:
+        raise ValueError('A saída não chegou ao mapa vizinho')
+    previous = {RIVER: None, start: (RIVER, 'L')}
+    queue = deque([start])
+    pending = {pos: name for name, (_, pos) in ROUTES.items()}
+    result = {}
+    while queue and pending:
+        current = queue.popleft()
+        if current in pending:
+            keys, pos = [], current
+            while pos != RIVER:
+                pos, key = previous[pos]
+                keys.append(key)
+            result[pending.pop(current)] = ''.join(reversed(keys))
+        for key in DIRECTION:
+            dest = coast.adjacent(current, key)
+            if not dest or dest in previous or dest[:2] == RIVER[:2]:
+                continue
+            if coast.word(dest) & 0xFC00 != 0x1000 or coast.adjacent(dest, REVERSE[key]) != current:
+                continue
+            if len(previous) >= 200000:
+                raise ValueError('Busca excedeu 200 mil casas')
+            previous[dest] = (current, key)
+            queue.append(dest)
+    if pending:
+        raise ValueError('Sem percurso recíproco para ' + ', '.join(pending.values()))
+    return result
