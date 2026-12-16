@@ -7,6 +7,14 @@
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
+## 16/12 · IA 2 · [Controles permanentes para 04, 06 e 14](../provas-ia2-gen1-4/recuo/README.md)
+
+- **06, Cinnabar (37.8).** O autor confirmou que mesmo a plataforma apoiada do #254 passava um tile do contorno à esquerda. A primeira coluna do terminal e do tablado deve ser x=5, com água em x=4. Reprovar qualquer janela cortada. Testar a porta (7,14), o barco e o Continue de (4,15) nas duas alturas. O pedestre deve voltar à primeira tábua e o Surf deve permanecer no lugar.
+- **04, Rota 104.** Em (38,15) a mata deve continuar até fora da câmera. Reprovar ondas atrás das árvores, copas interrompidas ou perda do item. Conferir a costa oeste e ida e volta pelos três vizinhos.
+- **14, retorno a pé.** Repetir Rustboro ↔ exterior de Meteor Falls e Rota 118 ↔ Rota 122 pela 123. Preservar o salto ao lado de cada passagem. Conferir os [22 mapas ainda sinalizados](../provas-ia2-gen1-4/recuo/triagem/) em jogo antes de mudar qualquer outro desnível. A ligação de Surf do caso 10 segue pendente nos downloads.
+
+[Testes que conferem a montagem, o terreno e os saves](../../tools/hoenn/test_gen1_4_recuo.py)
+
 ## 16/12 · IA 2 · Casos 01–02 em Fallarbor
 
 [Comparações, comandos, saves e três mapas](../provas-ia2-gen1-4/fallarbor-234/README.md) · [Testes de regressão](../../tools/hoenn/test_gen1_4_fallarbor.py)
@@ -129,6 +137,8 @@ No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pi
 1. Para cada mapa e par de entradas, registrar A → B e B → A com os mesmos recursos e etapa de campanha. Contar a direção real de cada salto, as conexões e passagens alternativas a pé. Não considerar Fly, teleporte de teste, derrota ou recarga como volta.
 2. Se só uma direção funcionar, simular a remoção pontual para provar que a causa é o ledge. Se a causa for outra, abrir diagnóstico separado. Onde houver retorno legítimo, manter o salto e registrar o caminho de controle.
 3. Substituir o mínimo necessário por terreno contínuo com altura, colisão e bordas corretas. Registrar mapa, coordenadas, sentidos antes/depois e um atalho preservado. Provar ambos os percursos pelos controles nas duas edições. A lista dos mapas efetivamente afetados ainda está em aberto.
+
+**16/12 · [IA 4 sobre o #256](../provas-gen1-4/ia4/desniveis/README.md).** As duas portas externas de Victory Road e de Meteor Falls permitem ida e volta nas condições testadas. Na Normal e na Hard, 33 voltas locais, 78 posições em circuitos de Meteor Falls e nove retornos em Granite Cave. Ver [46 saltos pendentes e 98 blocos fora do ensaio](../provas-gen1-4/ia4/desniveis/resultados.tsv). Preservar as escadas de 98.11 e 98.14. O caso 14 continua aberto.
 
 ### 15 · Janela de Saffron e Silph
 

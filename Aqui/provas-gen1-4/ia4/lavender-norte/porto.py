@@ -53,13 +53,14 @@ def window(g):
                 assert tile(g.c, i, j) == 0x112B, (i, j)
 
 
-def record(lib, base, folder, out, ed):
+def record(lib, base, folder, out, ed, *, target=PACK):
     core = ctypes.CDLL(str(lib.resolve()))
     core.image.restype = ctypes.c_void_p
     ref = json.loads((PACK / "manifest.json").read_bytes())[ed]
     name = "Pokemon-Journey-Gen1-4-" + ed + ".gba"
     old, rom = base / name, folder / name
-    assert digest(old) == ref["parent_sha256"] and digest(rom) == ref["rom_sha256"]
+    current = json.loads((target / "manifest.json").read_bytes())[ed]
+    assert digest(old) == ref["parent_sha256"] and digest(rom) == current["rom_sha256"]
     seed = (
         ROOT
         / "Aqui/provas-ia2-gen1-4/24-insignias"

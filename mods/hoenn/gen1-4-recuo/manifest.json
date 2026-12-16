@@ -1,0 +1,20 @@
+{
+  "Normal": {
+    "parent_sha256": "a8fa108fe83d1930b3fa9af034178fa59a6e4b4714f8df5a4f5f00746f9d023c",
+    "rom_sha256": "290090350640c2a66e2551fe6910588e1d04ff30b66d2bf967d1bb196333a9ee",
+    "bps_sha256": "62f6f3fc0b119d28f795c452c1474374d3ee4691eb8626ebc7f9041ee1f0c744",
+    "continue_size": 338,
+    "borda_size": 128,
+    "continue_sha256": "6ba6a6736e50a743b93e1a6890e658751bbe50591bd28a95d9edae8b64fef32b",
+    "borda_sha256": "c63c6095ab01166aa7a6c3f47a35757ee962de9320499eb1c44c5316d194d1f5"
+  },
+  "Hard": {
+    "parent_sha256": "5ce7c5d74f7e3793af9300ab8093138503b5bc5cbdcc0a1933a7176bfc21f0bf",
+    "rom_sha256": "10b0f95a718dbdace436ee6dd06f082d9ac45d81e592351fe2b6a3431af3fdda",
+    "bps_sha256": "292a441445f2b66b1f60ca19953c6588560a22fbacd66f1bb86ed8247394ba10",
+    "continue_size": 338,
+    "borda_size": 128,
+    "continue_sha256": "6ba6a6736e50a743b93e1a6890e658751bbe50591bd28a95d9edae8b64fef32b",
+    "borda_sha256": "c63c6095ab01166aa7a6c3f47a35757ee962de9320499eb1c44c5316d194d1f5"
+  }
+}

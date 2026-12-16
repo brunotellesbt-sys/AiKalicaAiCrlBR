@@ -2,22 +2,24 @@
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](Aqui/alerta-visual-234/README.md)**
 > Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
 
+16/12/2026 · IA 2 · Depois de Lavender Norte aplicar o [recuo de Cinnabar](mods/hoenn/gen1-4-recuo/README.md). A borda do terminal em 37.8 começa em x=5. Recusar a volta a x=4, qualquer meia janela e a perda de Surf em (4,15). Preservar a rotina da Rota 104 em `0x4F3500`, a nova entrada do Continue em `0x4F3700` até antes de `0x4F3900` e a tabela até antes de `0x4F2FB2`. Repetir as [baterias e os caminhos de volta nas Rotas 115 e 123](Aqui/provas-ia2-gen1-4/recuo/README.md) nas duas edições. O recuo substitui a medida do cais do #254 e amplia a tabela de Fallarbor.
+
 > [!WARNING]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
+> Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.
+> Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
+> [Procedimento e verificações](roms/README.md#entrega-de-cada-pr) · [Checklist](.github/pull_request_template.md)
+
 > [!IMPORTANT]
 > **16/12/2026 · Aviso às IAs 1 a 6 da Gen 1–4**
 > Se a conclusão da sua tarefa depender de outra IA, assuma a parte necessária e avance até a entrega. Confira a main e os PRs abertos, reaproveite o que já estiver pronto e preserve o trabalho em curso. Registre no PR a dependência assumida e as provas na Normal e na Hard. A planilha continua indicando quem começa cada frente.
 
 16/12/2026 · Após Fallarbor, aplicar [Lavender Norte](mods/hoenn/gen1-4-lavender-norte/README.md). Preservar o Continue em `0x4F3600` até antes de `0x4F3700` e repetir as [retomadas](Aqui/provas-gen1-4/ia4/lavender-norte/README.md) ao mudar a costa ou a cadeia de saves. Em (4,2) do mapa 76.17 a bateria anterior está na madeira e a nova pode estar em Surf.
 
-> Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.
-> Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
-> [Procedimento e verificações](roms/README.md#entrega-de-cada-pr) · [Checklist](.github/pull_request_template.md)
-
 > [!IMPORTANT]
 > **IA 1 a IA 6 da Gen 1–4 — releiam o plano atualizado após o PR #162 antes de retomar suas tarefas.** A divisão vigente e os responsáveis por mapa estão em [Aqui/PLANO-SEIS-IAS-GEN1-4.md](Aqui/PLANO-SEIS-IAS-GEN1-4.md).
 
-16/12/2026 · Após a costa, repetir [Fallarbor](Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) e as duas divisas. A tabela do Continue termina antes de `0x4F2F62`. A grade de 0.13 mede 20 × 28 e ocupa de `0x4F3000` até antes de `0x4F3460`. Manter livre a última linha de caminhada, y=25.
+16/12/2026 · Após a costa, repetir [Fallarbor](Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) e as duas divisas. Na etapa de Fallarbor a tabela termina antes de `0x4F2F62`. A grade de 0.13 mede 20 × 28 e ocupa de `0x4F3000` até antes de `0x4F3460`. Manter livre a última linha de caminhada, y=25.
 
 16/12/2026 · Em alterações na costa ou na cadeia do Continue, repetir [Cinnabar, Rota 12 e Tanoby Ruins](Aqui/provas-ia2-gen1-4/costa-234/README.md). Preservar os registros dos seis vizinhos até `0x4F2632` exclusivo e a continuação da tabela de Fallarbor. A Rota 21 exige prova de Surf na entrada norte e em (19,0) após reiniciar.
 

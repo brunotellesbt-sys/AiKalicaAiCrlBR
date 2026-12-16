@@ -4,7 +4,9 @@
 
 ## Distribuição da Gen 1–4
 
-O player aplica [Fallarbor](gen1-4-fallarbor/README.md) ao par da costa e compara cada byte com os downloads de [Normal `710ca620` e Hard `7078c669`](gen1-4-fallarbor/manifest.json). [Provas](../../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md)
+Depois de [Lavender Norte](gen1-4-lavender-norte/README.md), o player aplica o [recuo de Cinnabar](gen1-4-recuo/README.md) e compara o resultado com Normal `29009035` e Hard `10b0f95a`. [Provas de campo, saves e travessias](../../Aqui/provas-ia2-gen1-4/recuo/README.md).
+
+A etapa de [Fallarbor](gen1-4-fallarbor/README.md) transforma o par da costa em [Normal `710ca620` e Hard `7078c669`](gen1-4-fallarbor/manifest.json). [Provas](../../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md)
 
 A etapa de [costa](gen1-4-costa-234/README.md) após o #253 gera [Normal `318566bf` e Hard `79d0515e`](gen1-4-costa-234/manifest.json). A correção ocupa 46 células, três atributos e 98 novos registros no Continue do #248. [Campo, divisas e saves](../../Aqui/provas-ia2-gen1-4/costa-234/README.md).
 

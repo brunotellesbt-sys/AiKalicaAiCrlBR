@@ -1,6 +1,10 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Cinnabar e Rotas 104, 115 e 123](Aqui/provas-ia2-gen1-4/recuo/README.md).** A fachada e a plataforma recuaram um tile pela esquerda. O Continue mantém quem estava a pé sobre a madeira e quem usava Surf na água. A mata foi completada junto ao lago ao sul de Rustboro. Há caminhos de volta nas Rotas 115 e 123. [Normal e Hard](roms/README.md).
+
 **[Gen 1–4 · Porto de Lavender](Aqui/provas-gen1-4/ia4/lavender-norte/README.md).** O braço norte passou de 28 para 14 casas. A largura, a travessa e a balsa foram preservadas. Use Continue para retomar uma partida antiga. [Normal e Hard](roms/README.md)
+
+**[Gen 1–4 · Caminhos de volta nas cavernas](Aqui/provas-gen1-4/ia4/desniveis/README.md).** Como atravessar Victory Road e Meteor Falls nos dois sentidos e passar pelo piso quebradiço de Granite Cave. Provas do #256 na Normal e na Hard. As ROMs continuam iguais.
 
 **[Gen 1–4 · Cinnabar, Lavender Port e Tanoby Ruins](Aqui/provas-ia2-gen1-4/costa-234/README.md).** O cais agora sustenta toda a fachada. Dá para surfar atrás do ginásio de Cinnabar sem sumir sob o telhado. A ilha da TM48, as passarelas e a casa azul ganharam margens completas. [Normal `318566bf` e Hard `79d0515e`](roms/README.md).
 
