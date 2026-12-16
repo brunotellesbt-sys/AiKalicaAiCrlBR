@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+[IA 2 · Recuo de Cinnabar, mata e voltas nas Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md) · [Montagem após Lavender Norte](../mods/hoenn/gen1-4-recuo/README.md) · Normal `29009035` e Hard `10b0f95a`.
+
 [IA 4 · Lavender Norte e saves](provas-gen1-4/ia4/lavender-norte/README.md) · [Montagem após Fallarbor](../mods/hoenn/gen1-4-lavender-norte/README.md) · [Aviso às seis IAs sobre dependências](PLANO-SEIS-IAS-GEN1-4.md)
 
 [IA 2 · Fallarbor e as Rotas 113 e 114](provas-ia2-gen1-4/fallarbor-234/README.md) · [Montagem após a costa](../mods/hoenn/gen1-4-fallarbor/README.md) · [Normal `710ca620` e Hard `7078c669`](../roms/README.md)

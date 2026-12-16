@@ -18,6 +18,10 @@ ROWS = json.loads((PACK / "manifest.json").read_bytes())
 M = run_path(str(PACK / "montar.py"))
 EDITS = tuple(M["edits"]())
 TABLE = M["extension"]()
+# A camada de Cinnabar reaproveita o terminador após os 294 registros.
+if CURRENT == "mods/hoenn/gen1-4-recuo/manifest.json":
+    NEXT = run_path(str(PACK.parent / "gen1-4-recuo/montar.py"))
+    TABLE = TABLE[:-2] + NEXT["extension"]()
 
 
 def address(rom, n, x, y):
@@ -87,7 +91,7 @@ class Fallarbor(unittest.TestCase):
             self.assertEqual(new[13, x, 27], 0x0673 + x % 2)
         for y in range(18, 23):
             self.assertEqual([new[13, x, y] for x in (17, 18)], [0x32F0, 0x32F2])
-        rows = list(struct.iter_unpack("<4BHH", TABLE[:-2]))
+        rows = list(struct.iter_unpack("<4BHH", M["extension"]()[:-2]))
         self.assertEqual(len(set(v[:4] for v in rows)), 294)
         self.assertEqual(Counter(v[1] for v in rows), {13: 178, 28: 29, 29: 87})
         self.assertIn((0, 13, 4, 33, 0x0620, 0x0622), rows)

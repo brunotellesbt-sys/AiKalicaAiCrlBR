@@ -1,5 +1,7 @@
 # Lavender Port · braço norte
 
+**Etapa intermediária #256.** Aplicar em seguida o [recuo de Cinnabar](../gen1-4-recuo/README.md). A nova entrada do Continue em `0x4F3700` preserva e chama a rotina desta etapa.
+
 [Normal e Hard](../../../roms/README.md) · [Provas do mGBA](../../../Aqui/provas-gen1-4/ia4/lavender-norte/README.md) · [Hashes completos](manifest.json) · [Teste](../../../tools/hoenn/test_gen1_4_lavender_norte.py)
 
 Aplicar [Normal.bps](Normal.bps) ou [Hard.bps](Hard.bps) **uma vez**, somente na [saída de Fallarbor](../gen1-4-fallarbor/README.md) da mesma edição, igual nos PRs #254 e #255. Os downloads desta revisão já incluem a mudança.

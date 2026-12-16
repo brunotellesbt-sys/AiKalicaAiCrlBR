@@ -1,5 +1,9 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 16/12/2026 · [Terminal de Cinnabar e Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md)
+
+O autor pediu para recuar um tile da esquerda do terminal que ultrapassava o contorno da ilha. Ajustei juntos o telhado, a fachada, a janela e o apoio. O mesmo SAVE em (4,15) exige duas soluções conforme o modo de locomoção. Também corrigi o limite de mata da Rota 104 e abri a volta em cinco pontos das Rotas 115 e 123. Cada edição passou por 15 saves anteriores, 32 retomadas novas e 482 passos de controle. Repeti a costa da IA 3, Lavender Norte da IA 4 e a montagem da IA 1 sobre o #256. A revisão dos outros 22 mapas sinalizados e a ligação da Rota 114 continuam abertas.
+
 ## 16/12/2026 · [Casos 01 e 02 em Fallarbor](provas-ia2-gen1-4/fallarbor-234/README.md)
 
 O caminho do MART ao ginásio tem duas casas de largura. A fileira sul fica livre até a mata, com as copas inteiras além da passagem. A curva do barranco fica na Rota 114. A primeira solução deixava a copa na posição seguinte. Acrescentei duas linhas de mata após a última casa onde era possível salvar. Testei todas as 20 casas da linha 25, as duas divisas e a porta do ginásio após reiniciar em cada edição. O braço oeste do rio continua fechado. Normal `710ca620` e Hard `7078c669`.

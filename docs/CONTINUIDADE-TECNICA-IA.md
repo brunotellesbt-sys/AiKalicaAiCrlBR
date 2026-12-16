@@ -1,3 +1,9 @@
+## 16/12/2026 · IA 2 · [Cinnabar, Rota 104 e retornos a pé](../Aqui/provas-ia2-gen1-4/recuo/README.md)
+
+Pedido do autor · “Cinnabar precisa reduzir no lado esquerdo em relação ao personagem, em um tile. Pois está passando do contorno da ilha.”
+
+Após o #256 em `1d7b7f47`, [Normal `29009035` e Hard `10b0f95a`](../mods/hoenn/gen1-4-recuo/README.md). Telhado, janela e madeira alinhados em x=5. O Continue distingue Surf e caminhada na antiga ponta. Também corrigidas a mata em (38,15) da Rota 104 e a volta em cinco aberturas nas Rotas 115 e 123. A IA 2 assumiu a montagem e repetiu as provas da costa, de Lavender Norte, de Water Path e da campanha lunar. São 30 saves de origem e 64 retomadas novas nos percursos específicos. O Chromium abriu as cinco edições localmente. A publicação precisa de verificação após o merge. Restam 22 mapas da triagem de saltos e a ligação da Rota 114 nos downloads.
+
 ## 16/12/2026 · IA 4 · [Lavender Norte](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md)
 
 Pedido anterior do autor · “Ah diminua por favor o tamanho desse braço norte do porto de lavander. Tá enorme, diminua pela metade.”
