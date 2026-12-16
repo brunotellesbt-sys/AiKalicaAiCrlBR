@@ -27,6 +27,12 @@ def edits():
     yield 8, 6, 15, 0xF3F8, 0xF3F9
     for y in (5, 6):
         yield 8, 23, y, 0x112B, 0x112A
+    # Atrás do ginásio, a borda do telhado ocupava a água navegável.
+    # Conservar beiral, parede e porta. Retirar só a fileira intermediária.
+    for x, top in enumerate((0x0681, 0x0682, 0x1283, 0x1283, 0x1283, 0x1284), 17):
+        middle = 0x0541 if x == 17 else 0x0543 if x == 22 else 0x0542
+        yield 8, x, 0, top, 0x112B
+        yield 8, x, 1, middle, 0x0400 | (top & 0x03FF)
     # Ilha do item, passarelas e casa azul. Os dois últimos têm madeira acima.
     yield 30, 20, 35, 0x112B, 0x1129
     for top, bottom in ((36, 39), (56, 59), (84, 88)):
