@@ -1,11 +1,11 @@
 """Leitura de desníveis sem modificar jogo ou bateria. Execute na raiz da revisão 1d7b7f47."""
 
-from pathlib import Path
-import json
-import struct
 import csv
 import hashlib
-from collections import deque, Counter
+import json
+import struct
+from collections import Counter, deque
+from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
 D = [("leste", 1, 0), ("oeste", -1, 0), ("norte", 0, -1), ("sul", 0, 1)]
@@ -68,7 +68,8 @@ def scan(ed):
     assert len(names) == 2047 and set(lot) <= names.keys()
     maps = []
     events = []
-    for (g, n), title in names.items():
+
+    def inspect_map(g, n, title):
         header = ptr(ptr(0x1516C90 + g * 4) + 4 * n)
         layout = ptr(header)
         width, height = struct.unpack_from("<II", data, layout)
@@ -94,7 +95,7 @@ def scan(ed):
             for j in range(data[ev + 1]):
                 x, y = struct.unpack_from("<hh", data, ptr(ev + 8) + 8 * j)
                 warps.append((x, y))
-        base = dict(grupo=g, numero=n, mapa=title, id_ia4=lot.get((g, n), ""))
+        base = {"grupo": g, "numero": n, "mapa": title, "id_ia4": lot.get((g, n), "")}
         maps.append(
             dict(**base, largura=width, altura=height, corte=cut, saltos=len(hits))
         )
@@ -161,10 +162,13 @@ def scan(ed):
                     y=y,
                     sentido=direction,
                     bloco=hex(words[i]),
-                    retorno_estatico=back if isinstance(back, int) else len(back),
                     caminho=back if isinstance(back, str) else "",
+                    retorno_estatico=back if isinstance(back, int) else len(back),
                 )
             )
+
+    for (g, n), title in names.items():
+        inspect_map(g, n, title)
     print(
         ed,
         len(maps),

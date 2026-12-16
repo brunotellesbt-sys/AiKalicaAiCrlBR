@@ -4,7 +4,7 @@ Pedido mais recente · “Continue”
 
 Último pedido concluído · Braço norte de Lavender pela metade e aviso de assumir dependências das outras frentes no #256. Os dois downloads do Pages em 16/12 corresponderam byte a byte à main `1d7b7f47` (Normal `a8fa108f`, Hard `5ce7c5d7`). Preservar [as somas completas](../roms/SHA256SUMS).
 
-Em andamento · Continuação do #234 com a IA 4 assumindo a parte do caso 14 que atravessa seu lote. A triagem de 166 mapas e o ensaio de 33 voltas locais por edição chegaram ao ponto de partida depois de SAVE e Continue. Conferir os pares de entradas e manter os demais percursos em aberto.
+Em andamento · Para o #234, a IA 4 assumiu da IA 2 os desníveis no lote de cavernas e acompanhou a entrada da câmara 98.14 da IA 5. Nas duas edições, 166 saltos acionados, 33 voltas locais após Continue, Ever Grande sul → norte → sul e 20 circuitos em Meteor Falls, com 78 outras posições de salto. Os pontos iniciais e os recursos foram preparados em cópias. Conferir os 55 saltos sem volta documentada, os 98 blocos com lado obstruído e os demais pares de entradas. Manter o caso 14 aberto.
 
 ## 16/12/2026 · IA 4 · [Lavender Norte](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md)
 

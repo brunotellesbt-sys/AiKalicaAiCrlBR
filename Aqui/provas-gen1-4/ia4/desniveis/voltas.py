@@ -1,15 +1,16 @@
 """Percursos de volta com gravação de menu após o salto. Executar da raiz."""
 
 import ctypes
-from hashlib import sha256
 import json
-from pathlib import Path
 import sys
+from hashlib import sha256
+from pathlib import Path
 from tempfile import TemporaryDirectory
+
 from triagem import OUT, D, rows
 
 sys.path.insert(0, str(OUT.parent / "mapas"))
-from portas import Run, place_outside, Cart
+from portas import Cart, Run, place_outside
 from validar import capture
 
 MOVES = {
@@ -60,7 +61,7 @@ def travel(g, cart, row, out):
     group, num, x, y = [int(row[k]) for k in ("grupo", "numero", "x", "y")]
     tag = f"{group}-{num}_{x}-{y}"
     room = (group, num)
-    w, h, grid, _ = cart.room(room)
+    w, _h, grid, _ = cart.room(room)
 
     def tile(xy):
         i = grid + 2 * (xy[1] * w + xy[0])
@@ -93,9 +94,12 @@ def travel(g, cart, row, out):
     else:
         place_outside(g, room, *origin)
     g.c.frames(45, 0)
-    record = dict(
-        mapa=row["mapa"], ponto=tag, origem=observe(origin), volta=row["caminho"]
-    )
+    record = {
+        "mapa": row["mapa"],
+        "ponto": tag,
+        "origem": observe(origin),
+        "volta": row["caminho"],
+    }
     shot("origem")
     g.press(key, hold=12, wait=58)
     record["pouso"] = observe(landing)
@@ -120,10 +124,9 @@ def travel(g, cart, row, out):
         else:
             step(g, button, nxt)
         state = observe(nxt)
-        if lev == 15:
-            if state[2] not in levels:
-                shot("ponte-" + str(state[2]))
-                levels.add(state[2])
+        if lev == 15 and state[2] not in levels:
+            shot("ponte-" + str(state[2]))
+            levels.add(state[2])
         assert (state[3] == 8) == (lev == 1), state
         path.append(state)
     assert path[-1] == record["origem"], (tag, path[-1], record["origem"])
