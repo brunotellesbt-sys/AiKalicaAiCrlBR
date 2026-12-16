@@ -107,6 +107,10 @@ class Voyage(Trip):
         self.snap(label + '-durante')
         self.c.frames(33, 0)
 
+    def escape(self, label, start, key, border):
+        run_away(self, self.table, self.out / (label+'.png'))
+        assert self.c.read8(0x02000148) == 4
+
     def travel(self, route):
         for direction in route:
             start = self.pos()
@@ -130,8 +134,7 @@ class Voyage(Trip):
                 if self.c.read32(0x030067D8) == 0x080853FD:
                     self.c.frames(500, 0)
                     self.snap(label + '-batalha')
-                    run_away(self, self.table, self.out / (label+'.png'))
-                    assert self.c.read8(0x02000148) == 4
+                    self.escape(label, start, key, border)
                 for _ in range(50):
                     if self.unlocked():
                         break
