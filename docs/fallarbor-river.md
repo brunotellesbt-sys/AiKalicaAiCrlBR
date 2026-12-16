@@ -1,5 +1,9 @@
 # Rio de Fallarbor: margens e desembarque
 
+**Gen 1–4 Normal e Hard · #253.** [Veja as capturas e os testes da Rota 114](../Aqui/provas-gen1-4/ia3/rota114/README.md). Entre no lago inferior pela margem leste e use Waterfall de frente para a queda. A saída oeste para o mar ainda está fechada.
+
+## Percurso histórico pelo Western River
+
 ![Mapa aplicado com os tiles nativos](images/fallarbor/river-city-panorama.png)
 
 A abertura retangular antiga removia partes do paredão e dos arbustos na Rota 114. O contorno nativo foi restaurado e os recifes soltos foram retirados da boca do lago. Os arbustos da margem ficam completos e bloqueiam a passagem sob as folhas. As pedras que fecham os limites do Western River usam o desenho inteiro de um único metatile.

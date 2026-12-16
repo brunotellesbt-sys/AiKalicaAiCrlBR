@@ -1,3 +1,9 @@
+## 16/12/2026 · IA 3 · Rota 114 no #253
+
+Pedido literal — “Continue”. Base 3b9e2682. Alertas #225 e #234, caso 10. Na Gen 1–4 Normal 669a6326 e Hard 699ee8e2, a margem (13,16) permite Surf. Waterfall permite subir sem insígnias e voltar após Continue. A saída oeste em (0,16) reprova em quatro saves. Pelo mar, em outra partida, há ida e volta a Cinnabar e à Rota 115 com 624 passos e 34 travessias por edição. Os 24 saves e os percursos estão em Aqui/provas-gen1-4/ia3/rota114/. Os downloads públicos e o Atlas Gen 1–4 b906f347 coincidiram com o par local. Nenhuma ROM mudou.
+
+A IA 2 edita os exteriores. Conferir bancos, projeção e margens com a IA 3 antes de integrar. O alinhamento local via Rota 115 deixa 63 colunas entre bordas, com seis pixels de diferença vertical no GPS. Executar ligacao.py nas candidatas a partir do rio, preservar os saves dos dois lados e verificar encontros com a IA 5. Não certificar o trajeto pela prova histórica.
+
 ## 14/12/2026 · IA 1 · Integração dos ginásios com a costa e validação do #250
 
 Pedido literal — “continue”, após “continue para o próximo pr”. Concluído o merge do #250 em ceaa89bd e conferido o par de c718491d no Pages. Normal 1ee277ca, Hard 68ce77be, Atlas b906f347. Apenas provas, verificação e documentação. Bases 172, Gen 1–9 e TESTE preservadas.

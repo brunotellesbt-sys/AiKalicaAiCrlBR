@@ -1,5 +1,7 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
+**16/12 · [Rota 114, Cinnabar e Rota 115 no #253](rota114/README.md).** A queda funciona nas duas edições. A saída oeste continua fechada. Guardamos 24 saves e as travessias de 17 divisas nos dois sentidos. O teste da ligação parte de quatro baterias do rio e rejeita as duas ROMs do #253. O inventário histórico dos 944 mapas permanece inalterado.
+
 **[Comparação com a candidata #248 da IA 2](candidata-248/README.md).** As 36 partidas de Water Path passaram, o personagem ficou visível em Surf na ponte de Pallet e o passo sul permitiu salvar e voltar. Os resultados abaixo descrevem o #245.
 
 **14/12/2026 · Após a Silph, #245.** [Water Path](water-path/README.md) reproduziu o problema nos dois sentidos e guardou 36 partidas de teste. [Pallet, Cinnabar e Lavender](portos-234/README.md) ganharam 36 novas gravações a partir de seis antigas. As portas e as rampas testadas permitem a volta. Os casos 05, 06 e 12 seguem abertos. A rodada mantém os 944 registros originais e não acrescenta mapas ao total de aprovados.

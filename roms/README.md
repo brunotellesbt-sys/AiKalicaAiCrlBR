@@ -4,6 +4,8 @@
 
 ## Gen 1–4 desta revisão
 
+**[Rota 114 no #253](../Aqui/provas-gen1-4/ia3/rota114/README.md).** A cachoeira é acessível pela margem leste. O caminho para o mar continua fechado a oeste. A IA 3 testou as versões já publicadas, Normal `669a6326` e Hard `699ee8e2`. Os mesmos arquivos continuam válidos para baixar e jogar.
+
 **[Equipe de Nicolas](../Aqui/ia5-camaras-e-treino/golpes/nicolas/README.md).** O segundo Victreebel usa Knock Off até o nível 46 e Slam a partir do 47. Vale o nível do adversário sorteado. Pode continuar pelo menu com uma cópia da bateria anterior. [Montagem e BPS sobre o #252](../mods/hoenn/gen1-4-nicolas/README.md)
 
 [Oito ginásios e provas nas duas edições](../Aqui/provas-gen1-4/ia4/plantas-235/README.md) · [BPS sobre o #245](../mods/hoenn/gen1-4-plantas/README.md)

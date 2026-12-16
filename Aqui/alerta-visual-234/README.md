@@ -68,6 +68,8 @@ Na Rota 115, sobraram as partes direitas `0x349` e `0x351` em (7,42) e (7,43). �
 
 ### 10 · Cachoeira e rota inferior de Surf
 
+**[Controle do #253 nas duas edições](../provas-gen1-4/ia3/rota114/README.md).** A margem (13,16) permite entrar no rio. Waterfall permite subir sem insígnias. O jogador para em (0,16) mesmo depois de Continue. O mar permite chegar a Cinnabar e à Rota 115 em outra partida. A ligação completa reprovou nas quatro baterias do rio. Preservar os pontos do Atlas e verificar a projeção entre (17,76) e (13,70).
+
 O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fecha a saída](../../tools/hoenn/atlas_surf_coasts.py) e a [rejeição da Rota 114](../../tools/hoenn/atlas_surf_adapters.py) explicam por que só restaurar o desenho não resolve. Preservar os testes históricos das bases. Atualizar o contrato da campanha e os testes da nova versão. Exigir a cachoeira funcional a oeste de Fallarbor, entrada na água de baixo e percursos de ida e volta até os corredores de Cinnabar e de Meteor Falls. Conferir o Atlas nos dois níveis, conexões recíprocas, progressão, encontros, margens, saves antigos e retorno pelos dois lados. Preservar o mapa-múndi até autorização de edição.
 
 ### 11 · Ginásios extras

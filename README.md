@@ -6,6 +6,8 @@
 
 **Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. Na [Torre Pokémon e em Four Island](Aqui/ia6-kanto/torre-four/README.md), o rival aparece no duelo e liga na chegada à ilha. A revisão do #238 continua nas demais fases.
 
+**[Rota 114 na Gen 1–4](docs/fallarbor-river.md).** Dá para subir a cachoeira com Waterfall. A passagem a oeste do lago para o mar ainda está fechada.
+
 **[Pallet, Rota 115 e Water Path](Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama.
 
 [Gen 1–4 Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS) · [Guia de downloads](roms/README.md)

@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+[IA 3 · Rota 114 no #253](provas-gen1-4/ia3/rota114/README.md) · A cachoeira funciona. Falta ligar o rio ao mar. Há quatro saves para testar a abertura nas duas edições.
+
 [IA 5 · Nível de Slam na equipe de Nicolas](ia5-camaras-e-treino/golpes/nicolas/README.md) · [Montagem após o #252](../mods/hoenn/gen1-4-nicolas/README.md) · [Doze capturas com retorno](ia5-camaras-e-treino/habitats-234/README.md)
 
 [IA 4 · Oito ginásios do #235 e caso 11 do #234](provas-gen1-4/ia4/plantas-235/README.md) · [Montagem após a Silph](../mods/hoenn/gen1-4-plantas/README.md)
