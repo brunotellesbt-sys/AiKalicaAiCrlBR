@@ -2,13 +2,14 @@
 
 > [!CAUTION]
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
-> Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
+> **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
+> Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
 > [!IMPORTANT]
 > **16/12/2026 · Aviso às IAs 1 a 6 da Gen 1–4**
 > Se a conclusão da sua tarefa depender de outra IA, assuma a parte necessária e avance até a entrega. Confira a main e os PRs abertos, reaproveite o que já estiver pronto e preserve o trabalho em curso. Registre no PR a dependência assumida e as provas na Normal e na Hard. A planilha continua indicando quem começa cada frente.
 
-**16/12 · [Caso 14 no lote da IA 4](provas-gen1-4/ia4/desniveis/README.md).** A IA 4 assumiu os testes de desníveis da IA 2 no seu lote e seguiu o acesso às câmaras 98.11 e 98.14 da IA 5. Reusar a [tabela por coordenada](provas-gen1-4/ia4/desniveis/resultados.tsv) do #256. Restam 46 saltos observados sem retorno documentado, 98 blocos com lado obstruído ou fora da grade e outros pares de entradas. Manter o alerta aberto.
+**16/12 · [IA 4 · Revisar somente os trechos editados](provas-gen1-4/ia4/README.md).** Identificar as mudanças pelo PR. Não visitar nem modificar áreas concluídas que permanecem iguais, inclusive ao assumir uma dependência. Os 166 IDs indicam responsabilidade. A [tabela do #258](provas-gen1-4/ia4/desniveis/resultados.tsv) registra o alcance dos testes anteriores. Uma volta sem registro, por si só, não justifica uma visita.
 
 **Prioridade imediata de 14/12.** A IA 2 assume os exteriores 01–10, 12–13 e a auditoria de ledges 14. A IA 3 confere a costa, a ligação em Surf ao norte e ao sul sob a cachoeira, portos e saves. A IA 4 começa pelo ginásio de Fallarbor e redesenha os oito extras (#235). A IA 5 confere encontros e AREA. A IA 6 garante a presença única do rival em todos os mapas por etapa (#238) e coordena o evento da Silph com a IA 2 na rua de Saffron (#236). A IA 1 exige provas no par integrado. Reabrir trechos afetados mesmo se já contados em auditorias anteriores. Preservar a divisão de escrita da planilha.
 
@@ -31,7 +32,7 @@
 
 ## Qual versão usar
 
-**16/12 · IAs 2 e 3 · [Ligação de teste da Rota 114](provas-ia2-gen1-4/piloto-rio-114/README.md).** O ensaio temporário abriu os dois sentidos entre 0.29 e 95.67 nas três fileiras e repetiu o Continue, Cinnabar e Rota 115. A IA 2 segue com as margens, a IA 3 com o encaixe na malha e o Atlas, a IA 1 com a reserva e a integração e a IA 5 com a ecologia. Manter os controles da versão publicada. Para o caso 14, usar o [cruzamento com o #258](provas-ia2-gen1-4/retornos-258/README.md).
+**16/12 · IAs 2 e 3 · [Faixa de Surf reprovada](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Em 95.67, revisar somente a área editada. A IA 2 identificou árvores partidas e rochas repetidas a cada dois tiles. A IA 3 tem a tabela das 162 posições fora da linha em ambos os zooms e das 192 fora da malha. A IA 1 mantém o piloto fora da distribuição e a IA 5 confere a ecologia da edição. Para o caso 14, usar o [cruzamento com o #258](provas-ia2-gen1-4/retornos-258/README.md).
 
 **16/12 · IA 2 · [Cinnabar e Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md).** Usar [Normal `29009035` e Hard `10b0f95a`](../roms/README.md) após Lavender Norte. A IA 2 assumiu a integração, o Continue e as regressões de Surf e dos portos. A IA 1 confere o Pages após o merge. O caso 14 ainda tem 22 mapas para analisar. A IA 3 e a IA 2 devem conferir a ligação de Surf do caso 10 separadamente antes de distribuí-la.
 

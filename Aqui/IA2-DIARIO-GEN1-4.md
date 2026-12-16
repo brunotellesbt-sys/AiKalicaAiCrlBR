@@ -1,5 +1,9 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 16/12/2026 · [Revisão restrita da faixa de Surf](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md)
+
+Parti dos saves em x=7 e parei em x=70 nas três fileiras editadas de 95.67. A repetição de rochas e vegetação aparece a cada dois tiles. Em cada edição, o centro do marcador saiu do azul em 162 das 192 casas nos dois zooms. As viagens do #259 ficam arquivadas. Nenhuma mudança nos downloads.
+
 ## 16/12/2026 · [Caminho de Surf sob a cachoeira](provas-ia2-gen1-4/piloto-rio-114/README.md)
 
 Após os merges #257 e #258 conferi os dois downloads do Pages e o Atlas. No ensaio de ligação, parti da água inferior para os dois destinos com e sem Waterfall e voltei à origem. Reabri os saves do lado do mar e corrigi os bloqueios das colunas 7 e 8 no piloto. Testei as três fileiras nos dois zooms. Faltam a composição da costa, a malha do Atlas, a reserva de memória e a ecologia antes da publicação. O [cruzamento de 22 mapas](provas-ia2-gen1-4/retornos-258/README.md) separa saltos com volta observada de pares de entradas que ainda precisam de prova.

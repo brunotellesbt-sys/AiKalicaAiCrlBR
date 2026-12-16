@@ -11,10 +11,10 @@ A IA 4 assumiu a verificação dos desníveis da IA 2 em seu lote e seguiu as pa
 | Volta no mesmo andar | 33 | Dez em Meteor Falls, três em Tanoby Key e vinte em Victory Road. SAVE no pouso, reinício, Continue, tentativa inversa bloqueada e volta pelo desvio até a posição e a altura iniciais. |
 | Volta por um circuito | 78 | 34 na primeira sala de Meteor Falls e 44 na segunda. Cada circuito volta à entrada inicial. Os patamares intermediários podem exigir mais saltos. |
 | Volta por outros andares | 9 | Seis em Granite Cave 1F e três em B2F. SAVE no pouso, reinício, Continue e volta à posição inicial. |
-| Salto observado, volta pendente | 46 | Fortree Gym 15, Icefall Cave 9, Lavaridge Gym 7, Ruby Path 6, Dotted Hole 6 e Magma Hideout 3. |
-| Fora da amostra do emulador | 98 | A grade tem uma das casas adjacentes fora dos limites ou com colisão. Conferir alterações por scripts e acessos reais antes de classificar. |
+| Salto observado, volta sem registro | 46 | Fortree Gym 15, Icefall Cave 9, Lavaridge Gym 7, Ruby Path 6, Dotted Hole 6 e Magma Hideout 3. |
+| Fora da amostra do emulador | 98 | A grade tem uma das casas adjacentes fora dos limites ou com colisão. O ensaio não permite classificar essas posições. |
 
-**O caso 14 permanece aberto.** Falta cobrir os demais pares de entradas, outras etapas da campanha e os recursos de cada mapa. Em Magma Hideout, verificar a passagem em 24.91 (16,21) com a equipe presente. A busca de terreno passa por um NPC. Não assumir que o mapa tenha mão única por causa disso.
+**Limites do #258.** O caso 14 permanece aberto. O ensaio não cobriu todas as etapas da campanha. Em 24.91 (16,21), a busca de terreno passou por um NPC e não permite concluir que exista uma passagem de mão única. A tabela é histórica. A [revisão da IA 4](../README.md) fica restrita aos trechos editados.
 
 ## Victory Road
 
@@ -43,6 +43,8 @@ Na segunda sala, onze circuitos saíram de (4,14), passaram pelos dois lados da 
 Em 1F, retornar pelos dois subsolos, entrar em 98.11 pela escada de B2F (4,18) e voltar por ela. O desvio termina no mesmo ponto de partida depois de 148 ou 150 comandos contando o salto inicial. Em B2F, o piso de B1F cede se o jogador parar. A partir de (8,5), acelerar com a Mach Bike, seguir sete casas para oeste, três ao norte e onze a leste sem soltar o direcional entre as curvas. Descer pela escada em (12,3) e desmontar em B2F.
 
 ## Repetição
+
+Procedimento histórico do #258. Para a revisão atual, consultar os registros existentes e limitar qualquer teste novo ao trecho editado.
 
 Base `1d7b7f4706acf5b8beb29659a09ccdce6379845f`. O [manifesto de Lavender Norte](../../../../mods/hoenn/gen1-4-lavender-norte/manifest.json) fixa o par em [roms/](../../../../roms/SHA256SUMS). O código e as baterias de ensaio ficam fora da montagem. Os downloads do Pages conferidos em 16/12 coincidiram com o par da main após o [fluxo de publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49775401938).
 

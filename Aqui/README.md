@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[Somente locais editados](alerta-visual-234/README.md).** Usar os registros das áreas concluídas sem entrar nelas ou alterá-las. [Resultado da faixa editada da Rota 114](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md) · Atlas e margens reprovados em Normal e Hard.
+
 [IA 3 · Rota 114, comparação dos pilotos e retorno na primeira casa da 115](provas-gen1-4/ia3/rota114/piloto/README.md). Trabalhar só nas áreas editadas. A saída oeste permanece fechada nos downloads.
 
 [IA 2 · Ligação de teste da Rota 114 e conferência do Pages](provas-ia2-gen1-4/piloto-rio-114/README.md) · [Retornos do #258 e triagem do #257](provas-ia2-gen1-4/retornos-258/README.md). A versão pública mantém o par de Cinnabar. A ligação permanece em teste.

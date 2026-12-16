@@ -4,6 +4,10 @@ Pedidos do autor · “Já fiz o merge, continue seu trabalho, progrida nas suas
 
 A IA 3 interrompeu as viagens longas e registrou quatro idas e voltas na foz, com 156 passos por partida e 24 salvamentos ao todo. A rotina local limita as posições antes do comando. O recife permanece visível na divisa nas duas edições. A projeção do marcador ainda sai do traçado aprovado. Os dois pilotos disputam 0x4F3900. Manter o #257 nos downloads. Continuar apenas nos locais editados.
 
+## 16/12/2026 · IA 2 · [Área editada de 95.67 após o #259](../Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md)
+
+Nas revisões de mapa, limitar a partida aos tiles editados. Não visitar nem alterar locais concluídos. No piloto, as três fileiras em x=7–70, y=17–19 têm 162 casas fora da linha azul nos dois zooms e 192 fora da malha por edição. As margens repetem árvores e rochas cortadas. Caso 10 reprovado. Sem alteração do par distribuído.
+
 ## 16/12/2026 · IA 2 · [Rota 114 e conferência da publicação](../Aqui/provas-ia2-gen1-4/piloto-rio-114/README.md)
 
 O #258 preservou o par de Cinnabar do #257. A conferência do Pages em `65f27c46` confirmou as duas ROMs, o manifesto, o Atlas, o HTML e o JavaScript. No ensaio isolado com as baterias da IA 3, a saída oeste funciona nas três fileiras em ambos os sentidos. O piloto corrige a janela antiga do mar e o salto do GPS na divisa. Ainda é preciso compor a margem, conciliar a malha, reservar o espaço e provar os encontros. [Cruzamento de retornos](../Aqui/provas-ia2-gen1-4/retornos-258/README.md) nos 22 mapas sinalizados. Nenhuma alteração nas ROMs ou no player nesta etapa.
@@ -13,6 +17,12 @@ O #258 preservou o par de Cinnabar do #257. A conferência do Pages em `65f27c46
 Pedido do autor · “Cinnabar precisa reduzir no lado esquerdo em relação ao personagem, em um tile. Pois está passando do contorno da ilha.”
 
 Após o #256 em `1d7b7f47`, [Normal `29009035` e Hard `10b0f95a`](../mods/hoenn/gen1-4-recuo/README.md). Telhado, janela e madeira alinhados em x=5. O Continue distingue Surf e caminhada na antiga ponta. Também corrigidas a mata em (38,15) da Rota 104 e a volta em cinco aberturas nas Rotas 115 e 123. A IA 2 assumiu a montagem e repetiu as provas da costa, de Lavender Norte, de Water Path e da campanha lunar. São 30 saves de origem e 64 retomadas novas nos percursos específicos. O Chromium abriu as cinco edições localmente. A publicação precisa de verificação após o merge. Restam 22 mapas da triagem de saltos e a ligação da Rota 114 nos downloads.
+
+## 16/12/2026 · IA 4 · [Somente locais editados](../Aqui/provas-gen1-4/ia4/README.md)
+
+Orientação do autor · Revisar apenas os trechos editados. Não visitar nem modificar locais concluídos que permanecem iguais. Conferir o que mudou no PR antes de abrir o jogo.
+
+Conferi o braço norte de Lavender, o terminal de Cinnabar e os trechos editados das Rotas 104, 115 e 123 nas ROMs de `a1a0d2b7` com os registros dos PRs #256 e #257. A atualização é documental. [Normal e Hard](../roms/SHA256SUMS) seguem com os hashes do #257.
 
 ## 16/12/2026 · IA 4 · [Lavender Norte](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md)
 
@@ -28,15 +38,13 @@ Oito baterias do #255 por edição, três colunas percorridas nos dois sentidos 
 
 ## 16/12/2026 · IA 4 · [Desníveis do caso 14](../Aqui/provas-gen1-4/ia4/desniveis/README.md)
 
-Pedido mais recente · “Continue”
-
-Último pedido concluído · Braço norte de Lavender pela metade e aviso de assumir dependências das outras frentes no #256. Os dois downloads do Pages em 16/12 corresponderam byte a byte à main `1d7b7f47` (Normal `a8fa108f`, Hard `5ce7c5d7`). Preservar [as somas completas](../roms/SHA256SUMS).
+Contexto do #258 · Braço norte de Lavender pela metade e aviso de assumir dependências das outras frentes no #256. Os dois downloads do Pages em 16/12 corresponderam byte a byte à main `1d7b7f47` (Normal `a8fa108f`, Hard `5ce7c5d7`). Ver [as somas do #256](../mods/hoenn/gen1-4-lavender-norte/manifest.json).
 
 Concluído neste lote · A IA 4 assumiu a revisão do caso 14 da IA 2 nas cavernas de seu lote e acompanhou os acessos a 98.11 e 98.14 da IA 5. [Tabela de 264 posições](../Aqui/provas-gen1-4/ia4/desniveis/resultados.tsv) e [provas](../Aqui/provas-gen1-4/ia4/desniveis/provas.zip) com SHA-256 `9a700d9a39282a8a7e602e11b168d8b60a1076ca3e06d48af3c5d94c4512f13c`. Por edição, 166 saltos acionados, 33 voltas locais, 78 posições em 20 circuitos de Meteor Falls, nove retornos por outros andares de Granite Cave e Ever Grande sul → norte → sul via Victory Road. Foram reabertas 47 baterias por edição. Os seis testes de integridade passaram. A alteração é de testes e documentação.
 
 [PR #258](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/258) · A [comparação com o #257](../Aqui/provas-gen1-4/ia4/desniveis/rota115-257.zip) usa as ROMs de `3d9c8537` em separado. Os nove circuitos de 24.0 entre as rotas 114 e 115 reproduziram os mesmos 951 comandos por edição, com quatro novas baterias. Reorganizamos as notas da IA 4 para evitar os sete conflitos encontrados na simulação de integração com a IA 2.
 
-Em aberto · As cópias usam posições iniciais, Repel e recursos preparados. No #234, conferir as voltas de 46 saltos, incluindo a passagem em 24.91 (16,21) com a equipe presente, os 98 blocos com um lado obstruído ou fora da grade e os demais pares de entradas nas fases relevantes. Preservar cada atalho até comprovar a causa de uma passagem de mão única. As etapas abaixo descrevem as bases anteriores.
+Limites do #258 · As cópias usaram posições iniciais, Repel e recursos preparados. Os 46 saltos sem volta documentada e os 98 blocos fora da amostra representam limites daquele ensaio. O caso 14 do #234 continua aberto. Preservar os atalhos e restringir a revisão da IA 4 a trechos editados.
 
 16/12/2026 · IA 2 · [Fallarbor, casos 01–02](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) · Normal `710ca620` e Hard `7078c669` após a costa. A primeira tentativa apenas deslocou a copa de (2,24) para a linha 25. O terreno novo preserva as casas livres e coloca duas fileiras fechadas abaixo delas. Reabrir saves nos três mapas antes de andar. Preservar a grade e a tabela até antes de 0x4F3460. Continuam pendentes a Rota 104, o braço oeste da Rota 114 e a auditoria de ledges.
 
