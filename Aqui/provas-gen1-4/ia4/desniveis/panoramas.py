@@ -34,6 +34,9 @@ def full(g, key, w, h):
     for y in range(0, h, 8):
         for x in range(0, w, 12):
             u = min(w - 1, x + 6)
+            # O centro em (18,4) desaba em Granite Cave.
+            if key == (24, 8) and (u, y) == (18, 0):
+                u = 17
             screen, v = frame(u, min(h - 1, y + 4))
             left, top = 112 + 16 * (x - u), 72 + 16 * (y - v)
             assert top >= 0 and top + 16 * min(8, h - y) <= 160
@@ -48,7 +51,7 @@ def full(g, key, w, h):
     return panel
 
 
-def cameras(ed, lib, output):
+def cameras(ed, lib, output, *selection):
     dest = Path(output) / ed / "mapas"
     dest.mkdir(parents=True, exist_ok=True)
     rom = Path(f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").resolve()
@@ -68,7 +71,9 @@ def cameras(ed, lib, output):
                 core.write8(core.read32(0x030052CC) + 0x1E30 + byte, 255)
             for row in rows(OUT / "mapas.tsv"):
                 key = int(row["grupo"]), int(row["numero"])
-                if key not in ((24, 2), (98, 14)) and (
+                if selection and f"{key[0]}-{key[1]}" not in selection:
+                    continue
+                if key not in ((24, 2), (24, 8), (98, 11), (98, 14)) and (
                     not row["id_ia4"] or row["saltos"] == "0"
                 ):
                     continue

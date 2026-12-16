@@ -4,7 +4,9 @@ Pedido mais recente · “Continue”
 
 Último pedido concluído · Braço norte de Lavender pela metade e aviso de assumir dependências das outras frentes no #256. Os dois downloads do Pages em 16/12 corresponderam byte a byte à main `1d7b7f47` (Normal `a8fa108f`, Hard `5ce7c5d7`). Preservar [as somas completas](../roms/SHA256SUMS).
 
-Em andamento · Para o #234, a IA 4 assumiu da IA 2 os desníveis no lote de cavernas e acompanhou a entrada da câmara 98.14 da IA 5. Nas duas edições, 166 saltos acionados, 33 voltas locais após Continue, Ever Grande sul → norte → sul e 20 circuitos em Meteor Falls, com 78 outras posições de salto. Os pontos iniciais e os recursos foram preparados em cópias. Conferir os 55 saltos sem volta documentada, os 98 blocos com lado obstruído e os demais pares de entradas. Manter o caso 14 aberto.
+Concluído neste lote · A IA 4 assumiu a revisão do caso 14 da IA 2 nas cavernas de seu lote e acompanhou os acessos a 98.11 e 98.14 da IA 5. [Tabela de 264 posições](../Aqui/provas-gen1-4/ia4/desniveis/resultados.tsv) e [provas](../Aqui/provas-gen1-4/ia4/desniveis/provas.zip) com SHA-256 `9a700d9a39282a8a7e602e11b168d8b60a1076ca3e06d48af3c5d94c4512f13c`. Por edição, 166 saltos acionados, 33 voltas locais, 78 posições em 20 circuitos de Meteor Falls, nove retornos por outros andares de Granite Cave e Ever Grande sul → norte → sul via Victory Road. Foram reabertas 47 baterias por edição. Os seis testes de integridade passaram. A alteração é de testes e documentação.
+
+Em aberto · As cópias usam posições iniciais, Repel e recursos preparados. No #234, conferir as voltas de 46 saltos, incluindo a passagem em 24.91 (16,21) com a equipe presente, os 98 blocos com um lado obstruído ou fora da grade e os demais pares de entradas nas fases relevantes. Preservar cada atalho até comprovar a causa de uma passagem de mão única. As etapas abaixo descrevem as bases anteriores.
 
 ## 16/12/2026 · IA 4 · [Lavender Norte](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md)
 
