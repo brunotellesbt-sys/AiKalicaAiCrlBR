@@ -4,11 +4,13 @@
 
 ## Distribuição da Gen 1–4
 
+O player completa a cadeia do #253 com [costa](gen1-4-costa-234/README.md) e compara cada byte com os downloads de [Normal `318566bf` e Hard `79d0515e`](gen1-4-costa-234/manifest.json). A correção ocupa 46 células, três atributos e 98 novos registros no Continue do #248. [Campo, divisas e saves](../../Aqui/provas-ia2-gen1-4/costa-234/README.md).
+
 O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228, as curvas do #232 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). Sobre o [par do #230](gen1-4-golpes-manuais/manifest.json), o player reorganiza os blocos do gráfico 0x117. A [chamada por balsa](gen1-4-chamada-portos/README.md) usa o [par do #240](gen1-4-npc-117/manifest.json). A [praia de Moon-Dream](gen1-4-lavender-lunar/README.md) usa o [par do #243](gen1-4-chamada-portos/manifest.json). O [par lunar do #233](gen1-4-lavender-lunar/manifest.json) recebe a [ocupação da Silph](gen1-4-ocupacao-silph/README.md). O [par do #245](gen1-4-ocupacao-silph/manifest.json) recebe as [plantas do #235](gen1-4-plantas/README.md). Sobre [o par do #247](gen1-4-plantas/manifest.json), a [montagem de Pallet, Rota 115 e Water Path](gen1-4-pallet-rota115/README.md) gera [Normal `1ee277ca` e Hard `68ce77be`](gen1-4-pallet-rota115/manifest.json). As [provas de campo](../../Aqui/provas-ia2-gen1-4/alerta-234/README.md) incluem o Continue com os saves do #246. O Atlas do player acompanha a v13.
 
 O #252 aplica os [eventos da Torre e de Four Island](gen1-4-rival-torre/README.md) ao par do #248 mantido no #250. Gera [Normal `3d5a09b8` e Hard `7be677db`](gen1-4-rival-torre/manifest.json). A comparação byte a byte com `roms/` passou na montagem local.
 
-A última etapa aplica [Nicolas](gen1-4-nicolas/README.md) sobre o #252. O player local e os arquivos de `roms/` coincidem com [Normal `669a6326` e Hard `699ee8e2`](gen1-4-nicolas/manifest.json). O teste reconstrói a entrada exata para manter a verificação dos eventos da Torre. [Equipes e saves](../../Aqui/ia5-camaras-e-treino/golpes/nicolas/README.md) · [Percursos com captura](../../Aqui/ia5-camaras-e-treino/habitats-234/README.md)
+O #253 aplica [Nicolas](gen1-4-nicolas/README.md) sobre o #252. Nessa etapa foram geradas [Normal `669a6326` e Hard `699ee8e2`](gen1-4-nicolas/manifest.json). O teste reconstrói a entrada exata para manter a verificação dos eventos da Torre. [Equipes e saves](../../Aqui/ia5-camaras-e-treino/golpes/nicolas/README.md) · [Percursos com captura](../../Aqui/ia5-camaras-e-treino/habitats-234/README.md)
 
 A IA 1 [comparou as publicações do #232 e do #230](../../Aqui/integracao-ia1-pos-228/README.md) com as respectivas montagens e repetiu as equipes nas cópias privadas de 96.6. A campanha do #230 permanece na v12.
 

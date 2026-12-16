@@ -1,3 +1,11 @@
+16/12/2026 · IA 2 · Costa sobre o #253
+
+Pedido literal mais recente — “Continue”. Último lote concluído — casos 06–09 do alerta #234 na Gen 1–4, cinco margens e telhado de Cinnabar. Base main 3b9e2682. ROMs, SHA256SUMS e montagem em roms/ e mods/hoenn/gen1-4-costa-234/. Normal `318566bf` e Hard `79d0515e`. Conferir os hashes completos em [manifest.json](../mods/hoenn/gen1-4-costa-234/manifest.json).
+
+[Provas](../Aqui/provas-ia2-gen1-4/costa-234/README.md) — saves do #253 nos três mapas e em seis vizinhos, SAVE de menu, reinício, Continue, Surf, porta, rampa e TM48. A tabela do #248 foi estendida sem trocar a versão 13. O CI testa a restauração de cada defeito. As entradas usam posições assistidas, texto rápido e Repel. A revisão global da jornada ainda está em curso.
+
+Pendente — conferir a publicação depois do merge, continuar Fallarbor e Rota 104, combinar com IA 3 a cachoeira e a ligação de Surf do caso 10. No caso 14, comprovar falta de retorno antes de retirar ledges. Manter a Gen 1–9, TESTE e os arquivos de montagem do #172 intactos.
+
 14/12/2026 · IA 1 · Integração dos ginásios com a costa e validação do #250
 
 Pedido literal — “continue”, após “continue para o próximo pr”. Concluído o merge do #250 em ceaa89bd e conferido o par de c718491d no Pages. Normal 1ee277ca, Hard 68ce77be, Atlas b906f347. Apenas provas, verificação e documentação. Bases 172, Gen 1–9 e TESTE preservadas.

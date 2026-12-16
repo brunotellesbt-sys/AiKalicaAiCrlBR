@@ -4,7 +4,7 @@
 
 ## Gen 1–4 desta revisão
 
-**[Cinnabar e Lavender Port](../Aqui/provas-ia2-gen1-4/costa-234/README.md).** O cais cobre toda a fachada. O terreno tem contorno junto à água na Rota 12, em Cinnabar e em 37.61. Para atualizar, faça uma cópia da bateria e use Continue. [Montagem e BPS sobre o #253](../mods/hoenn/gen1-4-costa-234/README.md)
+**[Cinnabar e Lavender Port](../Aqui/provas-ia2-gen1-4/costa-234/README.md).** O cais cobre toda a fachada. O telhado do ginásio deixa o canal livre. O terreno tem contorno junto à água na Rota 12, em Cinnabar e em Tanoby Ruins. Para atualizar, faça uma cópia da bateria e use Continue. [Montagem e BPS sobre o #253](../mods/hoenn/gen1-4-costa-234/README.md)
 
 **[Equipe de Nicolas](../Aqui/ia5-camaras-e-treino/golpes/nicolas/README.md).** O segundo Victreebel usa Knock Off até o nível 46 e Slam a partir do 47. Vale o nível do adversário sorteado. Pode continuar pelo menu com uma cópia da bateria anterior. [Montagem e BPS sobre o #252](../mods/hoenn/gen1-4-nicolas/README.md)
 
@@ -33,7 +33,7 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 **Pages do #230.** Os [dois downloads e o Atlas da publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49175357922) coincidiram com a montagem local. As [48 retomadas e os testes da IA 1](../Aqui/integracao-ia1-pos-228/README.md) documentam os arquivos daquela publicação. A ligação ao norte de Lavender está em teste separado. Na campanha, procure Moon-Dream em Five Island.
 
-Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas, o dos golpes dos treinadores, o do gráfico 0x117, o da chamada nos portos, o da praia lunar, o da Silph e o dos ginásios nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
+Guarde uma cópia do save e abra pelo Continue antes da luta. Os downloads já incluem todos os ajustes. A equipe é gerada no início do duelo. Para atualizar pelo BPS a partir do #226, aplique o de [Harden](../mods/hoenn/gen1-4-golpes-iniciais/rivais/), o das curvas, o dos golpes dos treinadores, o do gráfico 0x117, o da chamada nos portos, o da praia lunar, o da Silph, o dos ginásios, o de [Pallet](../mods/hoenn/gen1-4-pallet-rota115/), o do [rival](../mods/hoenn/gen1-4-rival-torre/), o de [Nicolas](../mods/hoenn/gen1-4-nicolas/) e o da [costa](../mods/hoenn/gen1-4-costa-234/), nessa ordem, sempre da mesma edição. Se o Metapod antigo já estiver sem golpe, ensine Harden com dois Tiny Mushrooms no tutor de Two Island.
 
 O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a última publicação bem-sucedida da main. Para saber qual par está no ar, compare o [manifesto do Pages](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json) com as somas desta pasta. A publicação pode ocorrer depois do merge.
 

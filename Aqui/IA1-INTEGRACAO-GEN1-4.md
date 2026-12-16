@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## IA 2 · Costa após o #253
+
+Aplicar [costa](../mods/hoenn/gen1-4-costa-234/README.md) por último, depois de Nicolas. Usar [Normal `318566bf` e Hard `79d0515e`](../roms/README.md) para conferir a publicação e comparar Jogar e Baixar com `roms/SHA256SUMS`. A tabela em `0x4F2000` agora termina antes de `0x4F2632`. Preservar a reserva até `0x4F2800`, a versão 13 e os dois níveis do cais. [Verificações antes do primeiro passo](provas-ia2-gen1-4/costa-234/README.md).
+
 ## IA 6 · Caso 16 após o #250
 
 Aplicar [Torre e Four Island](../mods/hoenn/gen1-4-rival-torre/README.md) sobre o #248, depois da instalação de Pallet. Reservar a faixa de scripts de `0x4EF800` até antes de `0x4F0000`. A sequência do Continue em `0x4F2000` permanece intacta. O [ensaio de campo](ia6-kanto/torre-four/README.md) cobre baterias anteriores, a saída da batalha e três entradas na ilha. Repetir o #238 nas fases seguintes. O player local conferiu Normal `3d5a09b8` e Hard `7be677db`. Após o merge comparar os downloads públicos com [SHA256SUMS](../roms/SHA256SUMS).

@@ -1,10 +1,16 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 16/12/2026 · Cinnabar, Lavender Port e Tanoby Ruins
+
+[Casos 06–09, cinco margens e seis divisas](provas-ia2-gen1-4/costa-234/README.md). O caminho da Rota 21 revelou que o topo do ginásio cobria quem surfava em (19,0). A água agora passa entre a rota e o prédio. Guardei a posição da porta e da fachada. Em (8,15), o jogador continua visível a pé e em Surf. As três ilhas da Rota 12 e a saída de Sevault Canyon têm contorno na água. Normal `318566bf` e Hard `79d0515e` partem do #253.
+
+Próxima frente da IA 2 no [#234](alerta-visual-234/README.md) · conferir a mata e o barranco de Fallarbor (01–02), a emenda da Rota 104 (04) e a saída oeste da Rota 114 com a IA 3 (10). Na auditoria 14, só retirar ledges que impeçam o retorno no mapa inteiro.
+
 ## 14/12/2026 · Pallet, Rota 115 e Water Path
 
 [Galeria e testes nas duas edições](provas-ia2-gen1-4/alerta-234/README.md). Sobre o par do #247, 44 células mudaram. A resolução do #248 mantém as oito plantas e a migração de saves dos ginásios. A ponte de Pallet conserva dois níveis e usa outra camada de desenho. O Continue recupera a janela salva nos três mapas e na Rota 21 Norte. A segunda rodada incorporou os 24 saves de Water Path publicados no #246. Também passaram os oito cenários por edição com os quatro protagonistas, os caminhos de volta e as três capturas de controle. O gráfico de NPC do #240 passou nos dois atores da Rota 10, sem reaplicar o ensaio antigo.
 
-A seguir, revisar as cinco margens assinaladas, o desenho dos portos e a ligação oeste de Fallarbor. Para o caso 14, testar ida e volta e retirar apenas ledges que deixam um sentido sem passagem alternativa. As cenas do rival da IA 6 (#238) continuam em revisão própria.
+Naquela revisão, ficaram pendentes as cinco margens, os portos e a ligação oeste de Fallarbor. Para o caso 14, testar ida e volta e retirar apenas ledges que deixam um sentido sem passagem alternativa. As cenas do rival da IA 6 (#238) continuam em revisão própria.
 
 **Histórico anterior ao #240 · Rota 10 · [controle do caso 13](alerta-visual-234/README.md#controle-negativo-do-caso-13).** O quadro de 16 × 32 dos NPCs 5 e 3 chega à memória de vídeo com apenas dez linhas contendo pixels. A verificação local rejeitou o mesmo quadro nas duas edições. Corrigir o gráfico compartilhado e revisar as 17 referências em 12 mapas.
 
