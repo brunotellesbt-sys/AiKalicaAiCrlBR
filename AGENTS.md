@@ -1,8 +1,9 @@
 > [!CAUTION]
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](Aqui/alerta-visual-234/README.md)**
-> Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
+> **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
+> Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
-16/12/2026 · [Caso 10 em laboratório](Aqui/provas-ia2-gen1-4/piloto-rio-114/README.md). A Rota 114 continua fechada nos downloads. Antes de aceitar a ligação, repetir as três fileiras de Surf, a abertura do SAVE pelo mar e pelo rio, posição no Atlas em 1× e 2× e a viagem com volta aos dois destinos. A grade do piloto usa espaço sem homologação. Preservar o teste da versão anterior e conferir os [desníveis em comum com a IA 4](Aqui/provas-ia2-gen1-4/retornos-258/README.md) antes de remover qualquer salto.
+16/12/2026 · [Caso 10 reprovado](Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md). O piloto em 95.67 usa x=7–70 e y=17–19. Em 162 das 192 casas o marcador sai do azul nos dois zooms. Margens cortadas e traçado fora da malha. Manter a saída oeste fechada nos downloads. Preservar os [registros de desníveis da IA 4](Aqui/provas-ia2-gen1-4/retornos-258/README.md).
 
 16/12/2026 · IA 2 · Depois de Lavender Norte aplicar o [recuo de Cinnabar](mods/hoenn/gen1-4-recuo/README.md). A borda do terminal em 37.8 começa em x=5. Recusar a volta a x=4, qualquer meia janela e a perda de Surf em (4,15). Preservar a rotina da Rota 104 em `0x4F3500`, a nova entrada do Continue em `0x4F3700` até antes de `0x4F3900` e a tabela até antes de `0x4F2FB2`. Repetir as [baterias e os caminhos de volta nas Rotas 115 e 123](Aqui/provas-ia2-gen1-4/recuo/README.md) nas duas edições. O recuo substitui a medida do cais do #254 e amplia a tabela de Fallarbor.
 
@@ -31,7 +32,7 @@
 
 14/12/2026 · IA 3 · Antes de aceitar alterações de costa, reabrir os [36 saves de Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md) e conferir os [dois níveis dos portos](Aqui/provas-gen1-4/ia3/portos-234/README.md). A v13 do #245 falhou em 14 retomadas em 37.56. Em Pallet (18,25) e Cinnabar (8,15), os dois modos são legítimos. Uma recuperação baseada só em coordenadas quebraria esses casos. Manter os testes dos casos 05, 06 e 12 em todas as revisões dos exteriores.
 
-16/12/2026 · IA 3 · Para o [caso 10 do #234](Aqui/provas-gen1-4/ia3/rota114/README.md), partir dos quatro saves antigos do rio e executar `ligacao.py` sobre a candidata. O #253 falha ao sair para oeste. Os testes históricos registram a queda e a navegação em partidas separadas. Exigir ida e volta contínuas desde a água inferior e conferir o marcador em ambos os zooms antes de aceitar a ligação.
+16/12/2026 · IA 3 · Para o [caso 10](Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md), usar a tabela e as capturas por casa. O teste da faixa começa e termina dentro da alteração. As viagens completas e a queda do [controle anterior](Aqui/provas-gen1-4/ia3/rota114/README.md) ficam como histórico.
 
 12/12/2026 — Para trabalhar nos corredores de Surf da Gen 1–4, partir da migração de Lavender v11 do #180. A [camada privada dos três pilotos](Aqui/provas-gen1-4/ia3/pilotos/README.md) acrescenta a v12 e mantém os destinos anteriores. A IA 1 precisa conciliar essa versão com a campanha e repetir a validação antes de publicar.
 

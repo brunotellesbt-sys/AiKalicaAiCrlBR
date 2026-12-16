@@ -1,5 +1,7 @@
 # Registro de erros
 
+16/12/2026 · IA 2 · [Caso 10 após o #259](../Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md). A projeção suave esconde um desvio em 162 posições por edição. A margem repete a mesma arte a cada dois tiles. Manter o bloqueio.
+
 16/12/2026 · IA 2 · [Recife antigo, janela bloqueada após Continue e salto do marcador em 95.67](../Aqui/provas-ia2-gen1-4/piloto-rio-114/README.md). Correção demonstrada em cópia de teste. A saída a oeste ainda está fechada no jogo publicado.
 
 16/12/2026 · IA 2 · [Cinnabar com a ponta além da ilha, ondas na mata da 104 e retorno nas Rotas 115 e 123](../Aqui/provas-ia2-gen1-4/recuo/README.md). Repetir os controles de pé e de Surf ao alterar o Continue.

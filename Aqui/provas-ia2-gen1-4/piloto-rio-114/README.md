@@ -1,5 +1,10 @@
 # Rota 114 · Ensaio de ligação do rio a Sea211
 
+> [!CAUTION]
+> **[Revisão atual limitada às 192 casas editadas](FAIXA.md) · Reprovada em Normal e Hard.** Em 162 casas o centro do marcador sai da linha azul nos dois zooms. A encosta e as árvores aparecem partidas e repetidas. Usar apenas os saves da faixa editada. As viagens completas abaixo são registros anteriores do #259 e não devem ser repetidas em locais concluídos.
+
+## Histórico do piloto
+
 **Caso 10 do [alerta #234](../../alerta-visual-234/README.md) · IA 2 com o percurso da IA 3 · 16/12/2026.** A ligação funcionou em cópias temporárias do [par 3d9c8537 do PR #257](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/tree/3d9c85373673d68b917f5006f4c8040769a82213/roms). **A saída permanece fechada nos downloads.** O ensaio isola o problema de navegação, da janela antiga do Continue e do marcador do Atlas. A arte das margens, os encontros e a ocupação dos dados ainda impedem a publicação.
 
 [Partidas, tentativas interrompidas, comandos e imagens](provas.zip) · [Conferência das provas](verificar.py) · [Experimento](ensaio.py) · [Sonda dos dois lados](sonda.py) · [Continue e projeção](janela.s) · [Controle negativo e queda](../../provas-gen1-4/ia3/rota114/README.md)
@@ -37,19 +42,18 @@ A [publicação em 65f27c46](https://github.com/brunotellesbt-sys/AiKalicaAiCrlB
 Na primeira cópia, um passo para oeste deslocava o marcador de (17,76) para (21,70). O desvio experimental em `0x17AF96` interpola no retângulo x=7–70, y=17–19 de 95.67. Cada uma das 12 sondas conferiu 13 posições em 1× e 2×. A primeira projeção corrigia apenas a fileira superior. Os testes seguintes detectaram um pixel de diferença nas demais. A projeção atual encontra a divisa em (17,76) para a fileira 17 e (16,76) para as fileiras 18 e 19. Sea211 mantém (13,70) na origem. A projeção intermediária é provisória. A arte aprovada do Atlas continua idêntica. Um movimento suave ainda pode passar fora da rota desenhada.
 
 - **IA 2.** A ligação física está demonstrada. Os encontros entre a montanha, a mata e o mar no extremo oriental ainda têm cortes e repetição. Compor as margens e inspecionar cada câmera antes do aceite. A solução provisória repete duas colunas da Rota 114. O corredor de recifes serve só ao teste.
-- **IA 3.** Confrontar as 63 colunas com a malha oficial, os bancos de fundo, a ocupação dos vizinhos, os limites de acesso e o traçado aprovado. A grade experimental tem 71 × 32, mas o índice espacial continua registrando 8 × 32. Repetir as três fileiras após refazer as margens e trabalhar os saves dos vizinhos e a própria cachoeira.
+- **IA 3.** Confrontar as 63 colunas com a malha oficial, os bancos de fundo, a ocupação dos vizinhos, os limites de acesso e o traçado aprovado. A grade experimental tem 71 × 32, mas o índice espacial continua registrando 8 × 32. Revisar somente as casas que receberem edição. Reaproveitar as provas arquivadas dos vizinhos e da cachoeira.
 - **IA 1.** A grade e as conexões usam uma faixa zerada em `0x50D000` de um banco de treinadores, sem reserva homologada. Validar espaço e rotina com todos os consumidores antes da integração. Proteger a cadeia de Continue, as edições e os controles negativos das versões anteriores.
 - **IA 5.** Conferir encontros, habitats e AREA em toda a nova faixa. As fugas registradas não comprovam a ecologia nem o equilíbrio.
 
 ## Como conferir
 
-O verificador lê as provas sem executar uma ROM. Para repetir a execução, usar libmgba, GNU Arm Embedded Binutils, Python 3, Pillow e um clone que contenha o commit indicado. O script monta e remove as duas variantes numa pasta temporária. O diretório de saída guarda apenas as evidências. Os dois bloqueios antigos de (7,17) são esperados na variante inicial.
+Para ler as provas sem abrir o jogo, seguir a [conferência dos dados](FAIXA.md#conferir-os-dados). Para reproduzir só a faixa editada, usar libmgba, GNU Arm Embedded Binutils, Python 3, Pillow e um clone que contenha o commit indicado. Cada partida inicia em x=7 e termina em x=70 de 95.67. As cópias de teste são temporárias.
 
 ```bash
 set -eu
 d=Aqui/provas-ia2-gen1-4/piloto-rio-114
 (cd "$d" && sha256sum -c SHA256SUMS)
-python3 "$d/verificar.py"
 tmp=$(mktemp -d)
 mkdir "$tmp/base"
 rev=3d9c85373673d68b917f5006f4c8040769a82213
@@ -59,7 +63,11 @@ for ed in Normal Hard; do
     git show "$rev:roms/$n" > "$tmp/base/$n"
 done
 cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o "$tmp/mgba.so"
-python3 "$d/ensaio.py" "$tmp/base" "$tmp/provas" --bridge "$tmp/mgba.so"
+for ed in Normal Hard; do
+    python3 "$d/faixa.py" "$tmp/base" "$tmp/mgba.so" "$tmp/provas" "$ed"
+done
+python3 "$d/../recuo/arquivar.py" "$tmp/provas" "$tmp/faixa.zip"
+python3 "$d/atlas.py" "$tmp/base" --provas "$tmp/faixa.zip"
 ```
 
 | Edição | SHA-256 do par de entrada | SHA-256 da cópia temporária com Continue e GPS |
