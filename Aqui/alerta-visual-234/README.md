@@ -3,6 +3,8 @@
 > [!CAUTION]
 > **Registro permanente dos 16 casos.** A IA 1 conferiu a [publicação do caso 13 no #240](ia1/pos-240/README.md) nas duas ROMs. O [caso 15](../ia6-kanto/ocupacao-silph/README.md) passou nas duas edições e a IA 1 [verificou os arquivos do Pages](ia1/v13/publicacao-245.json). O [caso 11](../provas-gen1-4/ia4/plantas-235/README.md) tem provas sobre o #245. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
 
+**16/12 · IA 4 · [Lavender Port, 76.17](../provas-gen1-4/ia4/lavender-norte/README.md).** A mudança de comprimento fica no braço norte. Conferir o mapa 90.2 e o Continue de ambos os lados. Mantidos os eventos da balsa do caso 16 e os acessos aos portos e à Rota 12. A revisão das outras fases do rival continua separada.
+
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
 ## 16/12 · IA 2 · Casos 01–02 em Fallarbor

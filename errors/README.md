@@ -1,5 +1,7 @@
 # Registro de erros
 
+16/12/2026 · IA 4 · [Braço norte de Lavender](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md). Na base #255, andar da travessa para o norte em x=4–6 percorria 28 casas até o limite do mapa. Retirar só as 14 primeiras fileiras deixaria tábuas antigas na janela restaurada por Continue. Conferir a bateria de (4,2) a pé e outra no mesmo ponto em Surf. O bloco central distingue os dois casos. Após a mudança, só a primeira vai para (4,14). Repetido também a partir de 90.2 nas duas edições.
+
 16/12/2026 · IA 2 · [Fallarbor, casos 01–02](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) · Normal `710ca620` e Hard `7078c669` após a costa. A primeira tentativa apenas deslocou a copa de (2,24) para a linha 25. O terreno novo preserva as casas livres e coloca duas fileiras fechadas abaixo delas. Reabrir saves nos três mapas antes de andar. Preservar a grade e a tabela até antes de 0x4F3460. Continuam pendentes a Rota 104, o braço oeste da Rota 114 e a auditoria de ledges.
 
 16/12/2026 · IA 2 · [Rota 114, caso 10 do #234](../Aqui/provas-ia2-gen1-4/fallarbor-234/rota114/README.md) · Diagnóstico do #254, sem alteração de ROM. Normal 318566bf e Hard 79d0515e conferidas em roms/. As quatro colunas da queda permitem subida e descida. Mesmo após SAVE e Continue, a saída oeste segue interrompida nas linhas 16 a 18. Preservar a conexão existente na linha 40. A IA 3 precisa conferir os dois destinos com a IA 2.

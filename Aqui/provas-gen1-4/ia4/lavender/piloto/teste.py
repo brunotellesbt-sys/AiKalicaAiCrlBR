@@ -4,6 +4,7 @@ import argparse
 import ctypes
 import json
 import tempfile
+import struct
 from contextlib import contextmanager
 from hashlib import sha256
 from pathlib import Path
@@ -67,13 +68,29 @@ def mount(run, side):
     assert run.c.read8(0x02001560) & 8
 
 
+def pier_start(run):
+    # Both the original campaigns and the shorter north pier are replayable.
+    data = Path(run.rom).read_bytes()
+    layout = patch.ptr(data, patch.header(data, *PORT))
+    grid = patch.ptr(data, layout + 12)
+    assert struct.unpack_from("<II", data, layout) == (64, 60)
+    arm = [struct.unpack_from("<3H", data, grid + 2 * (64*y+4)) for y in range(28)]
+    if arm == [(0x32F3,)*3] * 28:
+        return 2
+    assert arm == [(0x112B,)*3] * 14 + [(0x32F3,)*3] * 14
+    return 14
+
+
 def journey(run, tmp, out, beach=BEACH):
     # Only the starting point is placed. The Swampert in the campaign save
     # knows Surf. Approach Sea000 west of the existing swimmer's sightline.
-    place(run, PORT, (4, 2))
-    at(run, PORT, (4, 2))
+    y = pier_start(run)
+    place(run, PORT, (4, y))
+    at(run, PORT, (4, y))
     screen(run.c).save(out / "porto.png")
     mount(run, "left")
+    at(run, PORT, (3, y), True)
+    paddle(run, "up", y - 2)
     at(run, PORT, (3, 2), True)
     paddle(run, "left", 3)
     paddle(run, "up", 4)
@@ -150,9 +167,13 @@ def back(run, out, beach=BEACH):
     paddle(run, "right", 1)
     paddle(run, "down", 4)
     at(run, PORT, (0, 2), True)
-    paddle(run, "right", 4)
+    y = pier_start(run)
+    paddle(run, "right", 3)
+    paddle(run, "down", y - 2)
+    at(run, PORT, (3, y), True)
+    paddle(run, "right", 1)
     run.c.frames(100, 0)
-    at(run, PORT, (4, 2))
+    at(run, PORT, (4, y))
     screen(run.c).save(out / "volta.png")
 
 
