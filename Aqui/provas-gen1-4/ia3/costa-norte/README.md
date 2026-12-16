@@ -1,5 +1,7 @@
 # Cinnabar e a costa depois de Lavender Norte
 
+**Registro histórico do #256.** O [#257](../../../../mods/hoenn/gen1-4-recuo/README.md) recuou o terminal. Os percursos desta página antecedem a orientação de trabalhar somente em locais editados. O [teste local da foz](../rota114/piloto/README.md) substitui a viagem longa para o trabalho atual da IA 3.
+
 A IA 3 repetiu as viagens em 16/12/2026 sobre o [merge #256](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/1d7b7f4706acf5b8beb29659a09ccdce6379845f). [Provas do mGBA](provas.zip) · [Verificador independente](../../../../tools/hoenn/test_cinnabar_route21.py) · [Teste do player público](pages-256.json)
 
 | Edição Gen 1–4 | SHA-256 da ROM aberta no mGBA e baixada pelo player |

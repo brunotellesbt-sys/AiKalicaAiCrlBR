@@ -1,5 +1,7 @@
 # Rota 114 · Onde o rio para
 
+**Escopo atual da IA 3 · [teste local da foz](piloto/README.md).** Usar `piloto/local.py` e retornar na primeira casa editada da Rota 115. As viagens longas abaixo pertencem ao histórico. Preservar os registros sem repetir visitas a lugares prontos.
+
 **Continuação da IA 2** · [Piloto após o #258](../../../provas-ia2-gen1-4/piloto-rio-114/README.md). As três faixas foram atravessadas com os saves do rio e do mar. Manter o bloqueio como controle da ROM publicada até o aceite do corredor.
 
 **Caso 10 do [alerta #234](../../../alerta-visual-234/README.md) em aberto.** No par Gen 1–4 do [#253](../../../../mods/hoenn/gen1-4-nicolas/manifest.json), dá para entrar no lago inferior pela margem leste, subir a cachoeira com Waterfall e descer de volta. A oeste, o jogador fica parado na última casa de água. Pelo lado de fora há um recife. Para chegar a Cinnabar ou à Rota 115 foi preciso começar uma segunda partida no mar.

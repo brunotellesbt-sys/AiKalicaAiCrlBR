@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+[IA 3 · Rota 114, comparação dos pilotos e retorno na primeira casa da 115](provas-gen1-4/ia3/rota114/piloto/README.md). Trabalhar só nas áreas editadas. A saída oeste permanece fechada nos downloads.
+
 [IA 2 · Ligação de teste da Rota 114 e conferência do Pages](provas-ia2-gen1-4/piloto-rio-114/README.md) · [Retornos do #258 e triagem do #257](provas-ia2-gen1-4/retornos-258/README.md). A versão pública mantém o par de Cinnabar. A ligação permanece em teste.
 
 [IA 2 · Recuo de Cinnabar, mata e voltas nas Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md) · [Montagem após Lavender Norte](../mods/hoenn/gen1-4-recuo/README.md) · Normal `29009035` e Hard `10b0f95a`.
