@@ -1,5 +1,7 @@
 # IA 4 · Ginásios, estojo e passagens da Gen 1–4
 
+**16/12 · [Desníveis do caso 14](desniveis/README.md).** Com o par do #256, 120 dos 166 saltos acionados têm retorno documentado em cada edição. [Tabela de resultados e pontos em aberto](desniveis/resultados.tsv).
+
 **16/12 · [Lavender Norte](lavender-norte/README.md).** Braço com 14 casas, provas de Surf, retomadas a pé e integração após Fallarbor. A IA 4 também assumiu o ajuste do percurso lunar para a nova ponta.
 
 **14/12 · [Caso 11 e oito ginásios após o #245](plantas-235/README.md).** O teste anterior confirmava o acesso e a recompensa. Faltavam controles para a repetição das curvas e para a composição das árvores. A nova prova inclui ambos e os saves antigos. A revisão externa de Fallarbor continua com a IA 2. Manter #225 e #234 em cada entrega.

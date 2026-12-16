@@ -8,6 +8,8 @@
 > **16/12/2026 · Aviso às IAs 1 a 6 da Gen 1–4**
 > Se a conclusão da sua tarefa depender de outra IA, assuma a parte necessária e avance até a entrega. Confira a main e os PRs abertos, reaproveite o que já estiver pronto e preserve o trabalho em curso. Registre no PR a dependência assumida e as provas na Normal e na Hard. A planilha continua indicando quem começa cada frente.
 
+**16/12 · [Caso 14 no lote da IA 4](provas-gen1-4/ia4/desniveis/README.md).** A IA 4 assumiu os testes de desníveis da IA 2 no seu lote e seguiu o acesso às câmaras 98.11 e 98.14 da IA 5. Reusar a [tabela por coordenada](provas-gen1-4/ia4/desniveis/resultados.tsv) do #256. Restam 46 saltos observados sem retorno documentado, 98 blocos com lado obstruído ou fora da grade e outros pares de entradas. Manter o alerta aberto.
+
 **Prioridade imediata de 14/12.** A IA 2 assume os exteriores 01–10, 12–13 e a auditoria de ledges 14. A IA 3 confere a costa, a ligação em Surf ao norte e ao sul sob a cachoeira, portos e saves. A IA 4 começa pelo ginásio de Fallarbor e redesenha os oito extras (#235). A IA 5 confere encontros e AREA. A IA 6 garante a presença única do rival em todos os mapas por etapa (#238) e coordena o evento da Silph com a IA 2 na rua de Saffron (#236). A IA 1 exige provas no par integrado. Reabrir trechos afetados mesmo se já contados em auditorias anteriores. Preservar a divisão de escrita da planilha.
 
 **16/12 · [IA 3, alerta #234, caso 10](provas-gen1-4/ia3/rota114/README.md).** A IA 2 tem a medição da saída oeste e quatro saves em (0,16) para a nova ligação. A IA 3 repetirá a travessia após o encaixe dos exteriores. Manter o caso em aberto até alcançar Cinnabar e a água da Rota 115 desde o rio nas duas edições.

@@ -8,13 +8,25 @@ Após o #256 em `1d7b7f47`, [Normal `29009035` e Hard `10b0f95a`](../mods/hoenn/
 
 Pedido anterior do autor · “Ah diminua por favor o tamanho desse braço norte do porto de lavander. Tá enorme, diminua pela metade.”
 
-Pedido mais recente · “Isso mesmo, e depois progrida mais em suas tarefas, se depender de outra IA no caminho pra finalizar sua Tarefa, faça o trabalho dela pra adiantar, isso também é um aviso que deve ser considerado. Faça o máximo de trabalho possível.”
+Pedido do #256 · “Isso mesmo, e depois progrida mais em suas tarefas, se depender de outra IA no caminho pra finalizar sua Tarefa, faça o trabalho dela pra adiantar, isso também é um aviso que deve ser considerado. Faça o máximo de trabalho possível.”
 
 Concluído sobre `d8a8a4c5` do #255. O braço 3 × 28 agora mede 3 × 14. Assumidas a revisão da divisa de Surf, a migração das baterias, a adaptação do percurso lunar e a etapa do player. Aviso registrado em AGENTS.md e no plano das seis IAs. [Montagem](../mods/hoenn/gen1-4-lavender-norte/README.md) · [Normal `a8fa108f` e Hard `5ce7c5d7`](../roms/SHA256SUMS).
 
 [PR #256](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/256) · [Regressões](../Aqui/provas-gen1-4/ia4/lavender-norte/regressoes.zip) · 95 testes locais aprovados e player local com os hashes de roms/. Por edição, 166 IDs, oito ginásios, 32 treinadores, estojo 8/8/8, oito perfis na balsa e 29 saves lunares.
 
-Oito baterias do #255 por edição, três colunas percorridas nos dois sentidos e retomada no vizinho. Os testes usam posições iniciais preparadas no mGBA e SAVE pelo jogo. Não validam estados instantâneos de outra ROM. Próximo passo após a integração na main, conferir o par publicado no Pages. A prova de Lavender não fecha outros casos do #234, inclusive a ligação oeste da Rota 114.
+Oito baterias do #255 por edição, três colunas percorridas nos dois sentidos e retomada no vizinho. Os testes usam posições iniciais preparadas no mGBA e SAVE pelo jogo. Não validam estados instantâneos de outra ROM. Par do Pages conferido em 16/12 após a integração na main. A prova de Lavender não fecha outros casos do #234, inclusive a ligação oeste da Rota 114.
+
+## 16/12/2026 · IA 4 · [Desníveis do caso 14](../Aqui/provas-gen1-4/ia4/desniveis/README.md)
+
+Pedido mais recente · “Continue”
+
+Último pedido concluído · Braço norte de Lavender pela metade e aviso de assumir dependências das outras frentes no #256. Os dois downloads do Pages em 16/12 corresponderam byte a byte à main `1d7b7f47` (Normal `a8fa108f`, Hard `5ce7c5d7`). Preservar [as somas completas](../roms/SHA256SUMS).
+
+Concluído neste lote · A IA 4 assumiu a revisão do caso 14 da IA 2 nas cavernas de seu lote e acompanhou os acessos a 98.11 e 98.14 da IA 5. [Tabela de 264 posições](../Aqui/provas-gen1-4/ia4/desniveis/resultados.tsv) e [provas](../Aqui/provas-gen1-4/ia4/desniveis/provas.zip) com SHA-256 `9a700d9a39282a8a7e602e11b168d8b60a1076ca3e06d48af3c5d94c4512f13c`. Por edição, 166 saltos acionados, 33 voltas locais, 78 posições em 20 circuitos de Meteor Falls, nove retornos por outros andares de Granite Cave e Ever Grande sul → norte → sul via Victory Road. Foram reabertas 47 baterias por edição. Os seis testes de integridade passaram. A alteração é de testes e documentação.
+
+[PR #258](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/258) · A [comparação com o #257](../Aqui/provas-gen1-4/ia4/desniveis/rota115-257.zip) usa as ROMs de `3d9c8537` em separado. Os nove circuitos de 24.0 entre as rotas 114 e 115 reproduziram os mesmos 951 comandos por edição, com quatro novas baterias. Reorganizamos as notas da IA 4 para evitar os sete conflitos encontrados na simulação de integração com a IA 2.
+
+Em aberto · As cópias usam posições iniciais, Repel e recursos preparados. No #234, conferir as voltas de 46 saltos, incluindo a passagem em 24.91 (16,21) com a equipe presente, os 98 blocos com um lado obstruído ou fora da grade e os demais pares de entradas nas fases relevantes. Preservar cada atalho até comprovar a causa de uma passagem de mão única. As etapas abaixo descrevem as bases anteriores.
 
 16/12/2026 · IA 2 · [Fallarbor, casos 01–02](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) · Normal `710ca620` e Hard `7078c669` após a costa. A primeira tentativa apenas deslocou a copa de (2,24) para a linha 25. O terreno novo preserva as casas livres e coloca duas fileiras fechadas abaixo delas. Reabrir saves nos três mapas antes de andar. Preservar a grade e a tabela até antes de 0x4F3460. Continuam pendentes a Rota 104, o braço oeste da Rota 114 e a auditoria de ledges.
 
