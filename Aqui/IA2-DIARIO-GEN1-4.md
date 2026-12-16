@@ -1,5 +1,9 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 16/12/2026 · [Caminho de Surf sob a cachoeira](provas-ia2-gen1-4/piloto-rio-114/README.md)
+
+Após os merges #257 e #258 conferi os dois downloads do Pages e o Atlas. No ensaio de ligação, parti da água inferior para os dois destinos com e sem Waterfall e voltei à origem. Reabri os saves do lado do mar e corrigi os bloqueios das colunas 7 e 8 no piloto. Testei as três fileiras nos dois zooms. Faltam a composição da costa, a malha do Atlas, a reserva de memória e a ecologia antes da publicação. O [cruzamento de 22 mapas](provas-ia2-gen1-4/retornos-258/README.md) separa saltos com volta observada de pares de entradas que ainda precisam de prova.
+
 ## 16/12/2026 · [Terminal de Cinnabar e Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md)
 
 O autor pediu para recuar um tile da esquerda do terminal que ultrapassava o contorno da ilha. Ajustei juntos o telhado, a fachada, a janela e o apoio. O mesmo SAVE em (4,15) exige duas soluções conforme o modo de locomoção. Também corrigi o limite de mata da Rota 104 e abri a volta em cinco pontos das Rotas 115 e 123. Cada edição passou por 15 saves anteriores, 32 retomadas novas e 482 passos de controle. Repeti a costa da IA 3, Lavender Norte da IA 4 e a montagem da IA 1 sobre o #256. A revisão dos outros 22 mapas sinalizados e a ligação da Rota 114 continuam abertas.
