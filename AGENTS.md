@@ -21,6 +21,8 @@
 
 14/12/2026 · IA 3 · Antes de aceitar alterações de costa, reabrir os [36 saves de Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md) e conferir os [dois níveis dos portos](Aqui/provas-gen1-4/ia3/portos-234/README.md). A v13 do #245 falhou em 14 retomadas em 37.56. Em Pallet (18,25) e Cinnabar (8,15), os dois modos são legítimos. Uma recuperação baseada só em coordenadas quebraria esses casos. Manter os testes dos casos 05, 06 e 12 em todas as revisões dos exteriores.
 
+16/12/2026 · IA 3 · Para o [caso 10 do #234](Aqui/provas-gen1-4/ia3/rota114/README.md), partir dos quatro saves antigos do rio e executar `ligacao.py` sobre a candidata. O #253 falha ao sair para oeste. Os testes históricos registram a queda e a navegação em partidas separadas. Exigir ida e volta contínuas desde a água inferior e conferir o marcador em ambos os zooms antes de aceitar a ligação.
+
 12/12/2026 — Para trabalhar nos corredores de Surf da Gen 1–4, partir da migração de Lavender v11 do #180. A [camada privada dos três pilotos](Aqui/provas-gen1-4/ia3/pilotos/README.md) acrescenta a v12 e mantém os destinos anteriores. A IA 1 precisa conciliar essa versão com a campanha e repetir a validação antes de publicar.
 
 28/11/2026 — Na arena do PWT, conferir no mGBA o adversário e o jogador durante o anúncio da rodada. A captura anterior mostrava a pista vazia mesmo com o teste aprovado. O registro da correção e as capturas das cinco edições estão em mods/hoenn/pwt-arena-positions/README.md.

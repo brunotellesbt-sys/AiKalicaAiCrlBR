@@ -30,6 +30,10 @@ Usar [a etapa de Pallet](../mods/hoenn/gen1-4-pallet-rota115/README.md) depois d
 
 A [etapa da Silph](../mods/hoenn/gen1-4-ocupacao-silph/README.md) recebe o par lunar preservado pelo #244. [Provas no mGBA](ia6-kanto/ocupacao-silph/README.md) em três fases, incluindo derrota e retorno, Cartão, rival, saves antigos e aliança em Hoenn. Player local comparado com os dois downloads e com o Atlas v13 preservado. A IA 1 [conferiu o Pages do #245](alerta-visual-234/ia1/v13/publicacao-245.json). A Normal `a4403100`, a Hard `834bf3cb` e o Atlas `b906f347` coincidiram com os arquivos locais. A [repetição de 24 partidas em Water Path](alerta-visual-234/ia1/v13/DESEMBARQUE.md) manteve os resultados do #233. A IA 2 mantém a conferência visual da rua. Water Path e Rota 115 continuam na lista da [auditoria v13](alerta-visual-234/ia1/v13/README.md).
 
+## IA 3 · Caso 10 no #253
+
+[Percursos e teste para a candidata](provas-gen1-4/ia3/rota114/README.md). Normal `669a6326` e Hard `699ee8e2` mantêm duas águas separadas. O teste histórico passa. O percurso oeste do rio falha em quatro de quatro partidas. A candidata c3bd0be9 do #254 preserva os 24 saves e os percursos no mar e mantém o bloqueio. Cobrar a travessia desde a Rota 114, os dois destinos, as duas voltas e o GPS nos dois zooms. A IA 2 mantém os exteriores e a IA 5 revisa encontros após a integração.
+
 ## IA 3 · Regressões de costa no par do #245
 
 Normal `a4403100`, Hard `834bf3cb` e Atlas `b906f347` conferidos na montagem local do Pages. O #246 mantém esses arquivos. Preservar as duas alturas de [Pallet e Cinnabar](provas-gen1-4/ia3/portos-234/README.md) e a porta do estaleiro de Lavender. [Water Path](provas-gen1-4/ia3/water-path/README.md) exige a recuperação dos 14 saves inconsistentes e a preservação dos 22 controles. O teste histórico dos portos recompõe o #243 mesmo depois da integração lunar e da Silph. A validação da versão distribuída continua independente.

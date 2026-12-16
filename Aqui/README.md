@@ -12,6 +12,8 @@
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
 > Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
 
+[IA 3 · Rota 114 no #253](provas-gen1-4/ia3/rota114/README.md) · A cachoeira funciona. Falta ligar o rio ao mar. Há quatro saves para testar a abertura nas duas edições.
+
 **IA 3 · [Water Path](provas-gen1-4/ia3/water-path/README.md) e [portos](provas-gen1-4/ia3/portos-234/README.md).** Das 36 partidas de Water Path, 14 retomavam no modo errado no #245. No #248 sobre os ginásios, as 36 retomaram no modo correto. Há saídas por controles e saves para reprodução. A revisão dos casos 05, 06 e 12 distingue as passagens sob o tablado do piso superior.
 
 **IA 6 · [Ocupação da Silph](ia6-kanto/ocupacao-silph/README.md).** O caso 15 passou na Normal e na Hard após o #233. IA 2 continua com a revisão da rua. O caso 16 recebeu a [chamada no cais](ia6-kanto/chamada-portos/README.md) e o limite da cena do 7º andar. A [Torre e Four Island](ia6-kanto/torre-four/README.md) receberam o duelo por aproximação e a chamada do PokéNav. Falta cruzar as fases posteriores da campanha.

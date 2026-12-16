@@ -21,6 +21,8 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 **[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
 
+**[Rota 114 no #253](../Aqui/provas-gen1-4/ia3/rota114/README.md).** A cachoeira é acessível pela margem leste. O caminho para o mar continua fechado a oeste. A IA 3 testou as versões já publicadas, Normal `669a6326` e Hard `699ee8e2`. Os mesmos arquivos continuam válidos para baixar e jogar.
+
 **Versões anteriores.** O [guia de recuperação de Water Path](../Aqui/provas-gen1-4/ia3/water-path/README.md) descreve a saída por posição no #245. O teste dos [três portos](../Aqui/provas-gen1-4/ia3/portos-234/README.md) verifica os dois níveis da ponte.
 
 **[Rival na Torre e em Four Island](../Aqui/ia6-kanto/torre-four/README.md).** Suba ao segundo andar da Torre em Lavender. O rival aparece quando você se aproxima pelo leste ou sul. Se perder, volte para tentar de novo. Em Four Island, a primeira conversa chega pelo PokéNav. Quem já passou pela ilha pode usar Continue e caminhar pela praia sem encontrar uma cópia. [BPS sobre o #248 e montagem](../mods/hoenn/gen1-4-rival-torre/README.md).

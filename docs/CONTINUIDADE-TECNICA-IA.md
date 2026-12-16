@@ -79,6 +79,14 @@ Pedido literal — “continue para o próximo pr”. Integração do #245 concl
 
 Pendente no #234 — Water Path, 37.56, mantém Surf sobre a grama em (15,9) e (18,20). Saída confirmada com ↑ → ↑ ← e Continue. As 24 baterias deram os mesmos percursos nos pares do #233 e #245. Esta entrega só acrescenta regressão e documentação. A IA 2 mantém a correção da margem e a revisão da rua de Saffron. Repetir a navegação e a leitura dos saves após o reparo. Rota 115, ginásios e cenas do rival continuam em aberto. [Instruções, testes e hashes](../Aqui/alerta-visual-234/ia1/v13/DESEMBARQUE.md).
 
+## 16/12/2026 · IA 3 · Rota 114 no #253
+
+Pedido literal — “Continue”. Base 3b9e2682. Alertas #225 e #234, caso 10. Na Gen 1–4 Normal 669a6326 e Hard 699ee8e2, a margem (13,16) permite Surf. Waterfall permite subir sem insígnias e voltar após Continue. A saída oeste em (0,16) reprova em quatro saves. Pelo mar, em outra partida, há ida e volta a Cinnabar e à Rota 115 com 624 passos e 34 travessias por edição. Os 24 saves e os percursos estão em Aqui/provas-gen1-4/ia3/rota114/. Os downloads públicos e o Atlas Gen 1–4 b906f347 coincidiram com o par local. Nenhuma ROM mudou.
+
+A candidata c3bd0be9 do #254 também retomou os 24 saves e repetiu os dois percursos do mar por edição. Os 32 saves novos e os quatro bloqueios do rio estão em costa-254.zip.
+
+A IA 2 edita os exteriores. Conferir bancos, projeção e margens com a IA 3 antes de integrar. O alinhamento local via Rota 115 deixa 63 colunas entre bordas, com seis pixels de diferença vertical no GPS. Executar ligacao.py nas candidatas a partir do rio, preservar os saves dos dois lados e verificar encontros com a IA 5. Não certificar o trajeto pela prova histórica.
+
 ## 14/12/2026 · IA 3 · Water Path e os portos após a Silph
 
 Pedidos literais — “Continue seu trabalho e veja os avisos novos.” e “Continue”. Base 728ea97d (#246), Normal a4403100 e Hard 834bf3cb do #245. Sem alteração dos binários ou do Atlas. Os alertas #225 e #234 continuam ativos. A equipe da IA 2 mantém os exteriores.
