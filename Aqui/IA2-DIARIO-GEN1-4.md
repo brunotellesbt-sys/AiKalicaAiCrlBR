@@ -1,5 +1,9 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 16/12/2026 · A oeste de Fallarbor
+
+[Diagnóstico da Rota 114 no #254](provas-ia2-gen1-4/fallarbor-234/rota114/README.md). Na Normal e na Hard, testei as quatro colunas da queda com Waterfall. As três tentativas para oeste depois de Continue chegaram a (0,16), (1,17) e (1,18). A IA 3 pode retomar os seis saves ao conferir a ligação do caso 10. Este diagnóstico mantém os hashes do #254.
+
 ## 16/12/2026 · Cinnabar, Lavender Port e Tanoby Ruins
 
 [Casos 06–09, cinco margens e seis divisas](provas-ia2-gen1-4/costa-234/README.md). O caminho da Rota 21 revelou que o topo do ginásio cobria quem surfava em (19,0). A água agora passa entre a rota e o prédio. Guardei a posição da porta e da fachada. Em (8,15), o jogador continua visível a pé e em Surf. As três ilhas da Rota 12 e a saída de Sevault Canyon têm contorno na água. Normal `318566bf` e Hard `79d0515e` partem do #253.

@@ -1,5 +1,7 @@
 # Registro de erros
 
+16/12/2026 · IA 2 · [Rota 114, caso 10 do #234](../Aqui/provas-ia2-gen1-4/fallarbor-234/rota114/README.md) · Diagnóstico do #254, sem alteração de ROM. Normal 318566bf e Hard 79d0515e conferidas em roms/. As quatro colunas da queda permitem subida e descida. Mesmo após SAVE e Continue, a saída oeste segue interrompida nas linhas 16 a 18. Preservar a conexão existente na linha 40. A IA 3 precisa conferir os dois destinos com a IA 2.
+
 **16/12 · IA 2 · [Casos 06–09 e telhado de Cinnabar](../Aqui/provas-ia2-gen1-4/costa-234/README.md).** O #253 desenhava a borda do telhado em cima do Surf em (19,0), as tábuas na frente do personagem e água sem contorno em cinco margens. Alterar só a camada do telhado deixava a montaria em cima do prédio. Recuar o topo, manter o beiral e a porta, completar o apoio e corrigir a janela do Continue também nos seis vizinhos. [Teste das duas ROMs](../tools/hoenn/test_gen1_4_costa_234.py).
 
 **14/12 · IA 1 · [Water Path após o #248](../Aqui/alerta-visual-234/ia1/pos-248/README.md).** Reabrir em 37.56 com o teste de piso do #245 rejeita 14 registros. A nova margem usa altura 3 em (15,9) e (18,20). Use `--margem-248` no par atualizado, confira o modo antes de andar e repita o percurso após salvar e reiniciar. As 36 retomadas e voltas passaram na soma da Normal e da Hard.

@@ -23,6 +23,8 @@
 
 ## Qual versão usar
 
+**Caso 10 · IA 2 e IA 3.** Usar [os seis saves da Rota 114](provas-ia2-gen1-4/fallarbor-234/rota114/README.md) para conferir o acesso oeste quando os trajetos até Cinnabar e Meteor Falls estiverem ligados. A cachoeira funcionou nas quatro colunas do #254. A boca do rio continua bloqueada.
+
 **IA 2 · 16/12 · [Cinnabar, Lavender Port e Tanoby Ruins](provas-ia2-gen1-4/costa-234/README.md).** [Normal `318566bf` e Hard `79d0515e`](../roms/README.md), sobre o #253. Casos 06–09 e as cinco margens da IA 1 com testes de retorno. A IA 1 confere os downloads após a publicação. A IA 3 repete os dois níveis de Cinnabar. A IA 5 confere encontros na água de Cinnabar, Rota 12 e Tanoby Ruins. IA 2 segue com 01, 02, 04, 10 e 14. O [alerta #234](alerta-visual-234/README.md) continua em vigor.
 
 **IA 5 · 15/12 · [Nicolas após o #252](ia5-camaras-e-treino/golpes/nicolas/README.md).** [Base do #253](../mods/hoenn/gen1-4-nicolas/manifest.json). O segundo Victreebel só usa Slam a partir do nível 47. Na triagem de golpes, 382 de 766 ocorrências resolvidas por edição. Das 384 restantes, verificar primeiro a retenção das 17 com nível compatível. Revistos os [seis percursos de costa](ia5-camaras-e-treino/habitats-234/README.md) em ambas. IA 1 confere os downloads após publicação.

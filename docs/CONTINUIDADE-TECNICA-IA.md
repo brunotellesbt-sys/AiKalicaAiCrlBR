@@ -1,3 +1,5 @@
+16/12/2026 · IA 2 · [Rota 114, caso 10 do #234](../Aqui/provas-ia2-gen1-4/fallarbor-234/rota114/README.md) · Diagnóstico do #254, sem alteração de ROM. Normal 318566bf e Hard 79d0515e conferidas em roms/. As quatro colunas da queda permitem subida e descida. Mesmo após SAVE e Continue, a saída oeste segue interrompida nas linhas 16 a 18. Preservar a conexão existente na linha 40. A IA 3 precisa conferir os dois destinos com a IA 2.
+
 ## 16/12/2026 · IA 2 · Costa sobre o #253
 
 Pedido literal mais recente — “Continue”. Último lote concluído — casos 06–09 do alerta #234 na Gen 1–4, cinco margens e telhado de Cinnabar. Base main 3b9e2682. ROMs, SHA256SUMS e montagem em roms/ e mods/hoenn/gen1-4-costa-234/. Normal `318566bf` e Hard `79d0515e`. Conferir os hashes completos em [manifest.json](../mods/hoenn/gen1-4-costa-234/manifest.json).

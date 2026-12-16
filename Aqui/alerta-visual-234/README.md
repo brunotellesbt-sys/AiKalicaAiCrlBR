@@ -76,6 +76,8 @@ Na Rota 115, sobraram as partes direitas `0x349` e `0x351` em (7,42) e (7,43). �
 
 ### 10 · Cachoeira e rota inferior de Surf
 
+**16/12/2026 · IA 2 · [Reprodução, mapas e seis saves do #254](../provas-ia2-gen1-4/fallarbor-234/rota114/README.md).** As quatro colunas da cachoeira permitem subir e descer em ambas as edições. O braço oeste continua sem saída em (0,16), (1,17) e (1,18) após reiniciar. A conexão da Rota 115 em y=40 fica fora desse braço. IA 3 e IA 2 devem verificar a ligação nos dois sentidos e preservar a queda e a conexão já existente.
+
 O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fecha a saída](../../tools/hoenn/atlas_surf_coasts.py) e a [rejeição da Rota 114](../../tools/hoenn/atlas_surf_adapters.py) explicam por que só restaurar o desenho não resolve. Preservar os testes históricos das bases. Atualizar o contrato da campanha e os testes da nova versão. Exigir a cachoeira funcional a oeste de Fallarbor, entrada na água de baixo e percursos de ida e volta até os corredores de Cinnabar e de Meteor Falls. Conferir o Atlas nos dois níveis, conexões recíprocas, progressão, encontros, margens, saves antigos e retorno pelos dois lados. Preservar o mapa-múndi até autorização de edição.
 
 ### 11 · Ginásios extras
