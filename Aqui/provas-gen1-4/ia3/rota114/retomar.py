@@ -45,31 +45,38 @@ def replay(core, rom, case, label, seed, expected, out):
             core.stop()
 
 
-def main(library, roms, manifest, output):
+def main(library, roms, manifest, output, *intermediate):
     if not __debug__:
         raise RuntimeError('Execute sem -O')
     core = bridge(Path(library))
     core.read32.restype = ctypes.c_uint32
-    hashes = json.loads(Path(manifest).read_bytes())
+    chain = [Path(path).read_bytes() for path in (*intermediate, manifest)]
     archive = HERE/'provas.zip'
     assert digest(archive.read_bytes()) == ARCHIVE
     with ZipFile(archive) as z:
         for ed in ('Normal', 'Hard'):
             rom = Path(roms).resolve()/f'Pokemon-Journey-Gen1-4-{ed}.gba'
             sha = digest(rom.read_bytes())
-            assert sha == hashes[ed]['rom_sha256']
+            assert sha == json.loads(chain[-1])[ed]['rom_sha256']
             rows = {}
             for case in ('mar', 'sem', 'com'):
                 prefix = f'{ed}/{case}/'
                 old = json.loads(z.read(prefix+'percurso.json'))
-                assert old['rom'] == hashes[ed]['parent_sha256']
+                parent = old['rom']
+                for data in chain:
+                    layer = json.loads(data)[ed]
+                    assert parent == layer['parent_sha256']
+                    parent = layer['rom_sha256']
+                assert parent == sha
                 for label in old['saves']:
                     key = f'{case}/{label}'
                     seed = z.read(prefix + label + '.sav')
                     assert digest(seed) == old['files'][label+'.sav']
                     print(ed, key, flush=True)
                     rows[key] = replay(core, rom, case, label, seed, old, Path(output)/ed/key)
-            result = dict(rom=sha, manifest=digest(Path(manifest).read_bytes()), cases=rows)
+            result = dict(rom=sha, manifest=digest(chain[-1]), cases=rows)
+            if intermediate:
+                result["intermediate"] = [digest(data) for data in chain[:-1]]
             (Path(output)/ed/'resumo.json').write_text(json.dumps(result, indent=1)+'\n')
 
 
