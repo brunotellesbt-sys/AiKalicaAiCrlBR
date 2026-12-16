@@ -29,18 +29,30 @@ CHANNEL = {**DECK, EDGE: 0x01E0}
 
 
 class Harbor(Coast):
+    def __init__(self, data):
+        super().__init__(data)
+        self.channel = CHANNEL.copy()
+        if digest(data) in {
+            '290090350640c2a66e2551fe6910588e1d04ff30b66d2bf967d1bb196333a9ee',
+            '10b0f95a718dbdace436ee6dd06f082d9ac45d81e592351fe2b6a3431af3fdda',
+        }:
+            # After #257 the westernmost post moved one tile east.
+            self.channel[37, 8, 4, 15] = 0x112B
+            self.channel[37, 8, 5, 15] = 0xF3F8
+
+
     def step(self, pos, key):
         dest = self.adjacent(pos, key)
-        if dest not in CHANNEL:
+        if dest not in self.channel:
             return super().step(pos, key)
-        assert self.adjacent(dest, REVERSE[key]) == pos and self.word(dest) == CHANNEL[dest]
+        assert self.adjacent(dest, REVERSE[key]) == pos and self.word(dest) == self.channel[dest]
         return dest
 
 
 class Passage(Voyage):
     def elevation(self, pos, word, mode):
-        if pos in CHANNEL:
-            assert word == CHANNEL[pos] and mode == 8
+        if pos in self.coast.channel:
+            assert word == self.coast.channel[pos] and mode == 8
             return 0 if pos == EDGE else 1
         return super().elevation(pos, word, mode)
 

@@ -1,4 +1,4 @@
-"""Private estuary experiment on #256. Run from repository root."""
+"""Private estuary experiment on #257. Run from repository root."""
 
 from pathlib import Path
 import sys
@@ -11,22 +11,22 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from costa import Coast, routes
 from build_gen1_4_good_rod import pointer, map_header, address
 from foz import SIZE, estuary, marker
-from hooks import compile_hook, call
+from hooks import compile_hook, compile_corner, call
 
 ROOT = Path(__file__).resolve().parents[5]
 PARENT = {
-    "Normal": "a8fa108fe83d1930b3fa9af034178fa59a6e4b4714f8df5a4f5f00746f9d023c",
-    "Hard": "5ce7c5d74f7e3793af9300ab8093138503b5bc5cbdcc0a1933a7176bfc21f0bf",
+    "Normal": "290090350640c2a66e2551fe6910588e1d04ff30b66d2bf967d1bb196333a9ee",
+    "Hard": "10b0f95a718dbdace436ee6dd06f082d9ac45d81e592351fe2b6a3431af3fdda",
 }
 PILOT = {
-    "Normal": "bfdef69075147041479dc1363bb1c4629f63336303a011146fa017f2ed8c6c83",
-    "Hard": "06877b4e1d46826d39a15134ec97af3fb01005e519ae9ee43cbb8c9647525b38",
+    "Normal": "9977a49a2f2d19e1386c0a8beff84060ded34756b69a3530e1a247e70563bbf6",
+    "Hard": "0d600f0a80f62b1499a9bcf352851fc698676944b501f649c4f7408a71c39674",
 }
 
 
 def patch(source, edition):
     if not __debug__ or sha256(source).hexdigest() != PARENT[edition]:
-        raise ValueError("Expected the exact #256 parent for " + edition)
+        raise ValueError("Expected the exact #257 parent for " + edition)
 
     c = Coast(source)
     buf = bytearray(source)
@@ -125,9 +125,20 @@ def patch(source, edition):
     ref(0x17B178, original + 4, new + 4)
     setat(0x17B07C, pack("<H", 0x2995), pack("<H", 0x2996))
     hook = compile_hook(terrain)
-    assert len(hook) < 0x800
-    setat(0x4F3700, bytes(len(hook)), hook)
-    setat(0x151292, call(0x4F3600), call(0x4F3700))
+    assert 0 < len(hook) <= 0x200
+    setat(0x4F3900, bytes(len(hook)), hook)
+    setat(0x151292, call(0x4F3700), call(0x4F3900))
+    # Follow the actual western connection at row 31. Its repeating reef is
+    # also what the 115 camera shows in the undefined northwest corner.
+    assert (3, 31, 92, 69) in c.layout(0, 30)[3]
+    west = pointer(source, map_header(source, 0x5C45))
+    border = pointer(source, west + 8)
+    assert source[border : border + 8] == pack("<H", 0x15F9) * 4
+    assert source[west + 16 : west + 20] == source[layout + 16 : layout + 20]
+    corner = compile_corner(new_layout, border)
+    assert 0 < len(corner) <= 0x100
+    setat(0x4F3B00, bytes(len(corner)), corner)
+    setat(0x151786, bytes.fromhex("e31f0393"), call(0x4F3B00, 0x151786))
     if sha256(buf).hexdigest() != PILOT[edition]:
         raise ValueError("Unexpected binary. Check ARM GCC 14.2.1 and the source files.")
     return bytes(buf)
@@ -139,7 +150,7 @@ def build(dest):
         raise ValueError("Use um diretório privado novo fora do repositório")
     if dest.exists():
         raise FileExistsError(dest)
-    manifest = json.loads((ROOT / "mods/hoenn/gen1-4-lavender-norte/manifest.json").read_text())
+    manifest = json.loads((ROOT / "mods/hoenn/gen1-4-recuo/manifest.json").read_text())
     with TemporaryDirectory(dir=dest.parent) as tmp:
         copies = Path(tmp) / "roms"
         copies.mkdir()
@@ -147,7 +158,7 @@ def build(dest):
             name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
             old = (ROOT / "roms" / name).read_bytes()
             if PARENT[ed] != manifest[ed]["rom_sha256"]:
-                raise ValueError("Lavender Norte")
+                raise ValueError("Recuo de Cinnabar")
             data = patch(old, ed)
             print(ed, sha256(data).hexdigest(), {k: len(v) for k, v in routes(Coast(data)).items()})
             (copies / name).write_bytes(data)
