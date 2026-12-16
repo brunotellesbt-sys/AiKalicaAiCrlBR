@@ -5,16 +5,31 @@
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
+## 16/12 · IA 2 · Casos 01–02 em Fallarbor
+
+[Comparações, comandos, saves e três mapas](../provas-ia2-gen1-4/fallarbor-234/README.md) · [Testes de regressão](../../tools/hoenn/test_gen1_4_fallarbor.py)
+
+- **01.** Verificar o personagem em (17,19), as duas colunas até a esquina e o retorno da porta em (14,22). Reabrir depois de SAVE em 87.3 e sair. Reprovar se a mata encobrir o caminho ou se a passagem perder a segunda coluna.
+- **02.** Reabrir a foto em (2,24), atravessar a linha 25 nos dois sentidos e tentar descer em cada coluna. Recusar se uma copa cobrir o personagem ou se a parede de rocha terminar sem canto. Conferir as Rotas 113 e 114 antes e depois da troca de mapa e após Continue. A saída oeste do caso 10 continua bloqueada.
+
+## 16/12 · IA 2 · Casos 06–09 e saída de Sevault Canyon
+
+[Antes e depois nas duas edições, mapas completos, comandos e baterias](../provas-ia2-gen1-4/costa-234/README.md) · [Regressão](../../tools/hoenn/test_gen1_4_costa_234.py)
+
+- **06.** Reprovar se a ponta esquerda do porto ficar sem apoio, se o cais ocultar o jogador a pé ou em Surf, ou se houver sobreposição do telhado ao entrar pela Rota 21. Conferir altura 1 e 3 em (8,15), os extremos do cais, a rampa, a porta e a volta. Reabrir um save antigo em (19,0) antes de mover.
+- **07–09.** Reprovar se a grama terminar reta na água a leste. Conferir a ilha da TM48, a coleta uma única vez, as duas passarelas e a entrada e saída da casa. A conferência inclui a vista do lado de Lavender Port.
+- **Cinnabar e Tanoby Ruins.** Manter as margens completas junto à placa e entre as paredes de rocha. A IA 1 deve repetir a triagem e a IA 3, as passagens a pé e em Surf. Conservar as fotos e as descrições originais abaixo para comparação.
+
 ## Conferência da IA 2 e repetição da IA 5 sobre o #247
 
-**[Conferência da IA 1 no par publicado](ia1/pos-248/README.md).** A Normal e a Hard preservaram as oito plantas e restauraram os 36 saves de Water Path no modo correto. O resultado cobre o par integrado em `c718491d`. A triagem continua sinalizando cinco trechos de margem em 37.8, 37.30 e 37.61.
+**[Conferência da IA 1 no par publicado](ia1/pos-248/README.md).** A Normal e a Hard preservaram as oito plantas e restauraram os 36 saves de Water Path no modo correto. O resultado cobre o par integrado em `c718491d`. Naquela versão, a triagem sinalizou cinco trechos de margem em 37.8, 37.30 e 37.61.
 
 [Antes e depois, mapas inteiros, saves e comandos](../provas-ia2-gen1-4/alerta-234/README.md) · [Controle automático](../../tools/hoenn/test_gen1_4_pallet_rota115.py)
 
 - **03.** Na Rota 115, atravesse as duas linhas em (7,42–43) e a segunda abertura em (1–2,48). Reprovar fragmentos em qualquer dos 38 mapas do mesmo banco, inclusive nas divisas.
 - **05 e 12.** Em Pallet, a porta deve funcionar a pé, o personagem deve aparecer inteiro em Surf e o passo (13,26) → (13,27) deve ter volta. Olhar para a cerca dos dois lados da divisa com a Rota 21 Norte. Repetir o teste com a janela antiga salva.
 - **Water Path.** Reprovar tanto caminhar sobre o mar quanto surfar em terra, inclusive logo ao abrir Continue. Os 24 saves anteriores e 16 situações dos quatro protagonistas passaram nas duas edições somadas. Preservar o acesso ao Elixir.
-- **Continuam reprovados na triagem visual** os contatos retos de grama com água em Cinnabar (37.8, x=22, y=6), na Rota 12 (37.30, x=19, y=36–39, 56–59 e 84–88) e em 37.61 (x=66, y=2–4). A IA 2 mantém esses cinco trechos em revisão. Os outros relatos e as fotos de referência continuam abaixo.
+- **Reprovados até o #253** os contatos retos de grama com água em Cinnabar (37.8, x=22, y=6), na Rota 12 (37.30, x=19, y=36–39, 56–59 e 84–88) e em 37.61 (x=66, y=2–4). Esses cinco trechos são controles negativos permanentes. Os outros relatos e as fotos de referência continuam abaixo.
 
 **Histórico anterior ao #248 · #233.** A [regressão da IA 1 nas duas edições](ia1/v13/README.md) confirmou duas passagens a pé no mar em Water Path, 37.56, a partir de (15,8) e (18,19). O erro persiste após Continue. [Seis partidas em terra](ia1/v13/water-path.zip). Na volta, o Surf pode continuar em terra. [Saída em quatro passos e saves com a montaria](ia1/v13/DESEMBARQUE.md). A IA 2 mantém a edição do exterior. As margens 07–09 da Rota 12 seguem abertas. O convite do #243 passou nos quatro portos do #233. O #238 continua aberto nas demais cenas.
 
@@ -68,11 +83,13 @@ Na Rota 115, sobraram as partes direitas `0x349` e `0x351` em (7,42) e (7,43). �
 
 ### 10 · Cachoeira e rota inferior de Surf
 
+**16/12/2026 · IA 2 · [Reprodução, mapas e seis saves do #254](../provas-ia2-gen1-4/fallarbor-234/rota114/README.md).** As quatro colunas da cachoeira permitem subir e descer em ambas as edições. O braço oeste continua sem saída em (0,16), (1,17) e (1,18) após reiniciar. A conexão da Rota 115 em y=40 fica fora desse braço. IA 3 e IA 2 devem verificar a ligação nos dois sentidos e preservar a queda e a conexão já existente.
+
 O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fecha a saída](../../tools/hoenn/atlas_surf_coasts.py) e a [rejeição da Rota 114](../../tools/hoenn/atlas_surf_adapters.py) explicam por que só restaurar o desenho não resolve. Preservar os testes históricos das bases. Atualizar o contrato da campanha e os testes da nova versão. Exigir a cachoeira funcional a oeste de Fallarbor, entrada na água de baixo e percursos de ida e volta até os corredores de Cinnabar e de Meteor Falls. Conferir o Atlas nos dois níveis, conexões recíprocas, progressão, encontros, margens, saves antigos e retorno pelos dois lados. Preservar o mapa-múndi até autorização de edição.
 
 ### 11 · Ginásios extras
 
-A [comparação inicial da IA 1](ia1/pos-240/README.md) confirmou curvas repetidas em espelho. A IA 4 refez os oito interiores e corrigiu as árvores de Fallarbor e Lilycove. [Plantas sem decoração, câmeras, mapas inteiros e provas do #235](../provas-gen1-4/ia4/plantas-235/README.md). O caso 01 permanece aberto para a calçada e a lateral externa do GYM. A porta (14,22) foi testada nos dois sentidos.
+A [comparação inicial da IA 1](ia1/pos-240/README.md) confirmou curvas repetidas em espelho. A IA 4 refez os oito interiores e corrigiu as árvores de Fallarbor e Lilycove. [Plantas sem decoração, câmeras, mapas inteiros e provas do #235](../provas-gen1-4/ia4/plantas-235/README.md). A IA 2 conferiu a calçada e a lateral externa do GYM na etapa dos casos 01–02 acima. A porta (14,22) foi testada nos dois sentidos.
 
 Refazer curvas, distribuição de espaços, decisões de caminho e aproximação ao líder onde se repetirem. Reprovar cópia espelhada ou simples troca de tema. Verificar leitura do tipo, bases compatíveis com o piso, objetos completos, alcance dos treinadores sem atravessar decoração, batalha, insígnia, saída e retomada. Ver o [roteiro de execução](../ESBOCO-CAPTURAS-GEN1-4.md#ia-4--ginásios-extras-e-detecção-dos-treinadores).
 

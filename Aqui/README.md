@@ -1,5 +1,9 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+[IA 2 · Fallarbor e as Rotas 113 e 114](provas-ia2-gen1-4/fallarbor-234/README.md) · [Montagem após a costa](../mods/hoenn/gen1-4-fallarbor/README.md) · [Normal `710ca620` e Hard `7078c669`](../roms/README.md)
+
+[IA 2 · Cinnabar, Lavender Port e Tanoby Ruins](provas-ia2-gen1-4/costa-234/README.md) · [Montagem sobre o #253](../mods/hoenn/gen1-4-costa-234/README.md) · [Par da costa](../mods/hoenn/gen1-4-costa-234/manifest.json)
+
 [IA 5 · Nível de Slam na equipe de Nicolas](ia5-camaras-e-treino/golpes/nicolas/README.md) · [Montagem após o #252](../mods/hoenn/gen1-4-nicolas/README.md) · [Doze capturas com retorno](ia5-camaras-e-treino/habitats-234/README.md)
 
 [IA 4 · Oito ginásios do #235 e caso 11 do #234](provas-gen1-4/ia4/plantas-235/README.md) · [Montagem após a Silph](../mods/hoenn/gen1-4-plantas/README.md)

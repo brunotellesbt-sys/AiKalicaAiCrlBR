@@ -55,6 +55,8 @@ class Coast(unittest.TestCase):
             audit = verify(raw)
             start = M["START"]
             table = M["cache_table"]()
+            if ROOT / CURRENT != PACK / "manifest.json":
+                table = table[:-2]  # A extensão da costa ocupa o antigo terminador.
             self.assertEqual(digest(raw[start : start + M["SIZE"]]), M["CODE_SHA"])
             self.assertEqual(
                 raw[start + M["SIZE"] : start + M["SIZE"] + len(table)], table
