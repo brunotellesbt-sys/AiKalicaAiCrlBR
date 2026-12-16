@@ -95,3 +95,44 @@ done
 (cd "$p" && sha256sum -c SHA256SUMS)
 python3 -m unittest discover -s tools/hoenn -p test_gen1_4_costa_234.py -v
 ```
+
+## Compatibilidade com o restante da campanha
+
+Os [registros das verificações adicionais](regressoes.zip) incluem os quadros e saves das duas edições. As contagens de cada ensaio são independentes. Alguns usam a mesma partida de origem.
+
+| Prova | Resultado verificado no par da costa |
+| --- | --- |
+| [Margens da IA 1](../../alerta-visual-234/ia1/v13/margens.py) | As sete saídas a pé por edição param em terra, inclusive as duas de Water Path. Após Continue, o jogador consegue recuar e repetir o passo. |
+| [Portos](../../provas-gen1-4/ia3/portos-234/README.md) | Nas duas edições, partida antiga da pousada, porta do terminal, cais e regresso em Pallet, Cinnabar e Lavender. A mesma posição de Pallet e a de Cinnabar preservam dois modos de locomoção. |
+| [Water Path](../../provas-gen1-4/ia3/candidata-248/README.md) | 36 de 36 retomadas em 37.56 e novos percursos de ida e volta. O ensaio [legado](../alerta-234/legado.py) repetiu 12 baterias e oito posições dos quatro protagonistas por edição. |
+| [Ginásios](../../provas-gen1-4/ia4/plantas-235/README.md) | Nove baterias antigas por edição, com as oito plantas e duas posições de Fallarbor. A primeira abertura reposiciona dentro do ginásio. O novo SAVE preserva a posição após reinício. |
+| [Campanha lunar](../../provas-gen1-4/ia3/campanha-lunar/README.md) | Portas, baterias, capturas, seis colunas da travessia, encontros em Surf e AREA. O [executor](lunar.py) copia os testes originais sem modificá-los. Um manifesto temporário compara a entrada do #243 e a saída desta revisão. |
+
+Para repetir, use o mesmo `run` do ensaio de campo e o histórico do #243 e do #245. `arquivar.py` recria a galeria e os ZIPs. Os quadros e os horários das partidas podem variar. Os hashes arquivados identificam esta execução.
+
+```bash
+set -eu
+b=Aqui/provas-gen1-4/ia3
+h=Aqui/provas-gen1-4/ia4/plantas-235
+export PYTHONPATH="$PWD/tools/hoenn"
+lib="$run/campo.so"
+mkdir "$run/243" "$run/245"
+python3 "$u/margens.py" roms "$lib" "$run/pe"
+python3 "$b/portos-234/portos.py" "$lib" "$run/portos" --roms roms --pallet-248
+python3 "$b/water-path/reabrir.py" "$lib" "$run/retomadas" --roms roms --margem-248
+python3 "$b/candidata-248/cruzar.py" "$lib" roms "$run/retomadas" "$run/travessias"
+for ed in Normal Hard; do
+  f="Pokemon-Journey-Gen1-4-$ed.gba"
+  git show "2a199ab01a75a17c5f88904694772dce180619a1:roms/$f" > "$run/243/$f"
+  git show "7d8ae0441ee374efbdb4cc5c10c242b8b4f58ac5:roms/$f" > "$run/245/$f"
+  python3 "$p/../alerta-234/legado.py" "$lib" "$run/245" roms "$run/legado" "$ed"
+  unzip -p "$h/provas.zip" "$ed/circuito.sav" > "$run/$ed.sav"
+  PYTHONPATH="$PWD/Aqui/provas-gen1-4/ia4/ginasios:$PYTHONPATH" python3 "$h/legado.py" "$run/245/$f" "$PWD/roms/$f" "$lib" "$run/$ed.sav" "$run/ginasios/$ed"
+done
+python3 "$p/lunar.py" "$lib" "$run/243" roms "$run/lua"
+python3 "$p/arquivar.py" "$run"
+```
+
+**Limite do teste lunar.** Na primeira tentativa da Normal, o controle automático atingiu o limite de entradas na fuga de Lumineon. A [captura da tentativa](Normal/457-primeira-tentativa.png) mostra o menu de batalha. Ao repetir as seis colunas e os dois encontros, o teste de Surf passou na Normal e na Hard. A causa da primeira falha ficou indeterminada. Para repetir apenas uma etapa, use outra pasta de saída e passe, por exemplo, `surf-Normal` depois do caminho dessa pasta em `lunar.py`.
+
+**Distribuição.** As cinco edições abriram no Chromium. O player local e os downloads em `roms/` coincidem nas duas Gen 1–4. Para a Gen 1–9, o player usa a montagem do Atlas e a pasta conserva as bases. Os hashes de cada uma dessas duas fontes continuam iguais aos da respectiva fonte no #253. A publicação remota deve ser conferida pela IA 1 após o merge.

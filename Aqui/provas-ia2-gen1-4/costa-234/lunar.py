@@ -13,7 +13,16 @@ MODS = Path("mods/hoenn")
 
 
 def main():
-    lib, base, current, out = sys.argv[1:]
+    lib, base, current, out, *filters = sys.argv[1:]
+    if not __debug__:
+        raise SystemExit("Execute sem -O.")
+    valid = {
+        f"{step}-{ed}"
+        for step in ("portas", "surf", "dex")
+        for ed in ("Normal", "Hard")
+    }
+    if set(filters) - valid:
+        raise ValueError(f"Etapa desconhecida. Use {sorted(valid)}")
     with tempfile.TemporaryDirectory() as temp:
         tmp = Path(temp)
         (tmp / IA3).mkdir(parents=True)
@@ -44,6 +53,8 @@ def main():
             script = IA3 / (step + ".py")
             shutil.copyfile(ROOT / script, tmp / script)
             for ed in ("Normal", "Hard"):
+                if filters and f"{step}-{ed}" not in filters:
+                    continue
                 name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
                 subprocess.run(
                     [
