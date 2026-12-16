@@ -1,10 +1,10 @@
 # Onde começar com as seis IAs da Gen 1–4
 
-**[Somente locais editados](alerta-visual-234/README.md).** Usar os registros das áreas concluídas sem entrar nelas ou alterá-las. [Resultado da faixa editada da Rota 114](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md) · Atlas e margens reprovados em Normal e Hard.
+**[Somente locais editados](alerta-visual-234/README.md).** Usar os registros das áreas concluídas sem entrar nelas ou alterá-las. [IA 2 · Foz da Rota 114](provas-ia2-gen1-4/foz/README.md) · Normal `239e18a3` e Hard `b3960614`. [Montagem](../mods/hoenn/gen1-4-foz/README.md) após o #257.
 
-[IA 3 · Rota 114, comparação dos pilotos e retorno na primeira casa da 115](provas-gen1-4/ia3/rota114/piloto/README.md). Trabalhar só nas áreas editadas. A saída oeste permanece fechada nos downloads.
+Histórico · [Projeção da IA 3 no #262](provas-gen1-4/ia3/rota114/piloto/README.md) · [Faixa de teste da IA 2](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md). Não aplicar esses pilotos sobre a foz.
 
-[IA 2 · Ligação de teste da Rota 114 e conferência do Pages](provas-ia2-gen1-4/piloto-rio-114/README.md) · [Retornos do #258 e triagem do #257](provas-ia2-gen1-4/retornos-258/README.md). A versão pública mantém o par de Cinnabar. A ligação permanece em teste.
+Histórico do #259 · [Conferência do Pages](provas-ia2-gen1-4/piloto-rio-114/README.md) · [Retornos do #258 e triagem do #257](provas-ia2-gen1-4/retornos-258/README.md).
 
 [IA 2 · Recuo de Cinnabar, mata e voltas nas Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md) · [Montagem após Lavender Norte](../mods/hoenn/gen1-4-recuo/README.md) · Normal `29009035` e Hard `10b0f95a`.
 
@@ -24,7 +24,7 @@
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
 > Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
 
-[IA 3 · Rota 114 no #253](provas-gen1-4/ia3/rota114/README.md) · A cachoeira funciona. Falta ligar o rio ao mar. Há quatro saves para testar a abertura nas duas edições.
+[IA 3 · Rota 114 no #253](provas-gen1-4/ia3/rota114/README.md) · Origem das quatro baterias usadas na nova passagem.
 
 **IA 3 · [Water Path](provas-gen1-4/ia3/water-path/README.md) e [portos](provas-gen1-4/ia3/portos-234/README.md).** Das 36 partidas de Water Path, 14 retomavam no modo errado no #245. No #248 sobre os ginásios, as 36 retomaram no modo correto. Há saídas por controles e saves para reprodução. A revisão dos casos 05, 06 e 12 distingue as passagens sob o tablado do piso superior.
 

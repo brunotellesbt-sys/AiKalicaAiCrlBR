@@ -1,6 +1,6 @@
 # Rio de Fallarbor: margens e desembarque
 
-**Gen 1–4 Normal e Hard · #257.** A margem leste dá acesso à cachoeira. A saída a oeste continua fechada nos downloads. [Teste local da ligação sob a queda](../Aqui/provas-gen1-4/ia3/rota114/piloto/README.md).
+**Gen 1–4 Normal e Hard.** A margem leste dá acesso à cachoeira. Sob a queda, na ponta oeste, desça uma casa e siga à esquerda de Surf. A [foz](../Aqui/provas-ia2-gen1-4/foz/README.md) passa pela curva e desemboca na rota marítima junto à Rota 115. A volta usa o mesmo canal.
 
 ## Percurso histórico pelo Western River
 

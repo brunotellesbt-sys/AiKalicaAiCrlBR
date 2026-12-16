@@ -1,5 +1,11 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+## Foz da Rota 114 · Após o #262
+
+[Montagem atual](../mods/hoenn/gen1-4-foz/README.md) sobre o #257 · Normal `239e18a3` e Hard `b3960614`. O player aplica o BPS da foz por último. As tabelas e os intervalos estão no manifesto. Usar as [provas da edição atual](provas-ia2-gen1-4/foz/README.md). Conservar os dois pilotos abaixo como histórico. Conferir o Pages no commit incorporado.
+
+## Histórico de avaliação
+
 **[Caso 10 após o #259](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Manter o piloto fora das ROMs. A malha não cobre a faixa editada e 189 das 192 casas ficam fora do índice de 95.67. A simulação dos campos de largura não autoriza gravá-los. Reaproveitar os registros anteriores dos lugares concluídos sem revisitá-los.
 
 ## IA 3 · Duas alternativas de ligação na Rota 114

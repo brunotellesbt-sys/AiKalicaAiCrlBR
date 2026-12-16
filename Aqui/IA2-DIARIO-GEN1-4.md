@@ -1,5 +1,9 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 16/12/2026 · [Ligação da Rota 114 ao recife existente](provas-ia2-gen1-4/foz/README.md)
+
+Após o #262, integrei Normal `239e18a3` e Hard `b3960614`. As quatro partidas nas duas edições somaram 1.092 passos, 48 ciclos de SAVE e Continue e 96 telas do Atlas. As 11 passagens foram atravessadas nos dois sentidos em cada edição. Aproveitei a análise da IA 3 e mudei o ponto de saída para preservar o Atlas e a Rota 115. O player foi reconstruído localmente e coincidiu com as ROMs. A publicação ainda depende do merge e do Pages.
+
 ## 16/12/2026 · [Revisão restrita da faixa de Surf](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md)
 
 Parti dos saves em x=7 e parei em x=70 nas três fileiras editadas de 95.67. A repetição de rochas e vegetação aparece a cada dois tiles. Em cada edição, o centro do marcador saiu do azul em 162 das 192 casas nos dois zooms. As viagens do #259 ficam arquivadas. Nenhuma mudança nos downloads.

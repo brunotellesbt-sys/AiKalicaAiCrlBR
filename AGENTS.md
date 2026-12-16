@@ -3,7 +3,7 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
-16/12/2026 · [Caso 10 reprovado](Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md). O piloto em 95.67 usa x=7–70 e y=17–19. Em 162 das 192 casas o marcador sai do azul nos dois zooms. Margens cortadas e traçado fora da malha. Manter a saída oeste fechada nos downloads. Preservar os [registros de desníveis da IA 4](Aqui/provas-ia2-gen1-4/retornos-258/README.md).
+16/12/2026 · [Foz da Rota 114](Aqui/provas-ia2-gen1-4/foz/README.md) · Aplicar a [montagem da foz](mods/hoenn/gen1-4-foz/README.md) após o recuo do #257. O caso 10 agora usa 96.7 e 96.8 entre a margem de 0.29 e a linha de recifes de 92.69. Não instalar os pilotos dos PRs #259 e #262. Preservar a cadeia da rotina de Continue em `0x4F3900` e a projeção em `0x4F3B00`. Para os desníveis, consultar os [registros da IA 4](Aqui/provas-ia2-gen1-4/retornos-258/README.md).
 
 16/12/2026 · IA 2 · Depois de Lavender Norte aplicar o [recuo de Cinnabar](mods/hoenn/gen1-4-recuo/README.md). A borda do terminal em 37.8 começa em x=5. Recusar a volta a x=4, qualquer meia janela e a perda de Surf em (4,15). Preservar a rotina da Rota 104 em `0x4F3500`, a nova entrada do Continue em `0x4F3700` até antes de `0x4F3900` e a tabela até antes de `0x4F2FB2`. Repetir as [baterias e os caminhos de volta nas Rotas 115 e 123](Aqui/provas-ia2-gen1-4/recuo/README.md) nas duas edições. O recuo substitui a medida do cais do #254 e amplia a tabela de Fallarbor.
 
@@ -36,7 +36,7 @@
 
 16/12/2026 · IA 3 · Para o [caso 10](Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md), usar a tabela e as capturas por casa. O teste da faixa começa e termina dentro da alteração. As viagens completas e a queda do [controle anterior](Aqui/provas-gen1-4/ia3/rota114/README.md) ficam como histórico.
 
-16/12/2026 · IA 3 · Na [foz 96.7](Aqui/provas-gen1-4/ia3/rota114/piloto/README.md), usar `piloto/local.py` a partir do save em (0,16) da Rota 114. Conferir os dois zooms e voltar na primeira casa editada da Rota 115, em (0,0). O #253 e o #257 mantêm a saída oeste fechada. Os pilotos 95.67 e 96.7 usam o mesmo endereço 0x4F3900 e não podem ser combinados. A projeção no Atlas ainda impede o aceite.
+16/12/2026 · IA 3 · As viagens completas da foz anterior ficam no histórico. O [teste atual](Aqui/provas-ia2-gen1-4/foz/README.md) termina nos recifes alterados de 92.69, x=2–5 em y=0. A Rota 115 e Sea211 ficaram intactas. Preservar o desenho do Atlas nos dois zooms e as quatro partes das 32 pedras grandes.
 
 12/12/2026 — Para trabalhar nos corredores de Surf da Gen 1–4, partir da migração de Lavender v11 do #180. A [camada privada dos três pilotos](Aqui/provas-gen1-4/ia3/pilotos/README.md) acrescenta a v12 e mantém os destinos anteriores. A IA 1 precisa conciliar essa versão com a campanha e repetir a validação antes de publicar.
 

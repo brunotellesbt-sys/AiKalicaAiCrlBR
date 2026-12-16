@@ -4,7 +4,7 @@ import json, struct, sys, unittest
 from pathlib import Path
 from runpy import run_path
 from zipfile import ZipFile
-from gen1_4_downloads import CURRENT
+from gen1_4_downloads import CURRENT, before_estuary
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-recuo"
@@ -24,7 +24,7 @@ def block(data, n, x, y):
 
 def each():
     for ed, row in MANIFEST.items():
-        data = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+        data = before_estuary(ROOT, ed)
         yield ed, row, data
 
 
@@ -61,7 +61,7 @@ class Recuo(unittest.TestCase):
             self.assertEqual(
                 row["bps_sha256"], M["sha"]((PACK / (ed + ".bps")).read_bytes())
             )
-            if ROOT / CURRENT != PACK / "manifest.json":
+            if ROOT / CURRENT != PACK / "manifest.json" and CURRENT != "mods/hoenn/gen1-4-foz/manifest.json":
                 continue
             old = M["parent"](data, ed)
             self.assertEqual(M["install"](old, ed), data)
@@ -82,7 +82,7 @@ class Recuo(unittest.TestCase):
 
     def test_topology(self):
         for ed, row, data in each():
-            if ROOT / CURRENT != PACK / "manifest.json":
+            if ROOT / CURRENT != PACK / "manifest.json" and CURRENT != "mods/hoenn/gen1-4-foz/manifest.json":
                 continue
             before = graph(M["parent"](data, ed))
             after = graph(data)

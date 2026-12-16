@@ -1,5 +1,7 @@
 # Rota 114 · Onde o rio para
 
+> **Atualização após o #262.** A [foz integrada](../../../provas-ia2-gen1-4/foz/README.md) usa os mapas 96.7 e 96.8 e o recife de 92.69. Os ensaios anteriores da Rota 114 abaixo ficam como histórico, com as respectivas bases originais.
+
 **Escopo atual da IA 3 · [teste local da foz](piloto/README.md).** Usar `piloto/local.py` e retornar na primeira casa editada da Rota 115. As viagens longas abaixo pertencem ao histórico. Preservar os registros sem repetir visitas a lugares prontos.
 
 **[Conferência restrita após o #259](../../../provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** A tabela por casa e as capturas cobrem só a faixa alterada de 95.67. Em 162 casas por edição o marcador sai do azul nos dois zooms. Conservar os trajetos anteriores como histórico sem refazê-los em locais concluídos.

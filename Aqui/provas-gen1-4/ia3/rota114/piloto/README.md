@@ -1,5 +1,7 @@
 # A foz da Rota 114 · ensaio local da IA 3
 
+> **Atualização após o #262.** A [foz integrada](../../../../provas-ia2-gen1-4/foz/README.md) usa os mapas 96.7 e 96.8 e o recife de 92.69. Os ensaios anteriores da Rota 114 abaixo ficam como histórico, com as respectivas bases originais.
+
 **Caso 10 aberto.** A saída oeste continua fechada nos downloads. O teste liga a água inferior do rio à primeira casa da Rota 115 por uma curva de 40 × 40. A nova área só existe em duas cópias temporárias. A arte aprovada do Atlas ficou intacta.
 
 [Partidas locais](local.zip) · [Divisa e controle negativo](divisa.zip) · [Medição das duas propostas](auditoria.json) · [Testes](../../../../../tools/hoenn/test_route114_estuary.py) · [Pedidos e provas do #234](../../../../alerta-visual-234/README.md)

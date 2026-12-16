@@ -4,13 +4,15 @@
 
 ## Gen 1–4 desta revisão
 
+**[Foz da Rota 114](../Aqui/provas-ia2-gen1-4/foz/README.md).** Use Surf na água abaixo da cachoeira, siga para oeste e contorne as pedras até o canal ao sul. Ele desemboca na rota marítima que já liga Cinnabar e a Rota 115. A passagem funciona nos dois sentidos. Para continuar uma partida antiga, guarde uma cópia do arquivo .sav e entre pelo menu Continue. [Montagem e atualizações sobre o #257](../mods/hoenn/gen1-4-foz/README.md).
+
 **[Cinnabar e Rotas 104, 115 e 123](../Aqui/provas-ia2-gen1-4/recuo/README.md).** A fachada e o cais começam um quadrado mais à direita. Se você salvou a pé na ponta retirada, use Continue para voltar à primeira tábua. Quem estava em Surf continua na água. A mata acompanha o lago da Rota 104. Há passagens de ida e volta nas Rotas 115 e 123, ao lado dos saltos. [Montagem sobre Lavender Norte](../mods/hoenn/gen1-4-recuo/README.md).
 
 **[Porto de Lavender](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md).** O braço norte passou de 28 para 14 casas e manteve a largura de três. Guarde uma cópia do arquivo .sav e use Continue no menu. Se você estava sobre o trecho retirado, volta a pé para a nova ponta. Quem salvou surfando continua na água. [Montagem após Fallarbor](../mods/hoenn/gen1-4-lavender-norte/README.md)
 
 **[Gen 1–4 · Caminhos de volta nas cavernas](../Aqui/provas-gen1-4/ia4/desniveis/README.md).** Como atravessar Victory Road e Meteor Falls nos dois sentidos e passar pelo piso quebradiço de Granite Cave. Provas do #256 na Normal e na Hard. As ROMs continuam iguais.
 
-**[Fallarbor](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md).** O caminho do MART ao ginásio tem duas casas de largura. A fileira sul fica livre até a mata, com as copas inteiras além da passagem. A curva do barranco fica na Rota 114. A ligação de Surf a oeste ainda está pendente. [Montagem e BPS de Fallarbor](../mods/hoenn/gen1-4-fallarbor/README.md)
+**[Fallarbor](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md).** O caminho do MART ao ginásio tem duas casas de largura. A fileira sul fica livre até a mata, com as copas inteiras além da passagem. A curva do barranco fica na Rota 114. A ligação de Surf a oeste está aberta nas versões desta pasta. [Montagem e BPS de Fallarbor](../mods/hoenn/gen1-4-fallarbor/README.md)
 
 **[Cinnabar e Lavender Port](../Aqui/provas-ia2-gen1-4/costa-234/README.md).** O cais cobre toda a fachada. O telhado do ginásio deixa o canal livre. O terreno tem contorno junto à água na Rota 12, em Cinnabar e em Tanoby Ruins. Para atualizar, faça uma cópia da bateria e use Continue. [Montagem e BPS sobre o #253](../mods/hoenn/gen1-4-costa-234/README.md)
 
@@ -22,12 +24,10 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `29009035` | Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `10b0f95a` | Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `239e18a3` | Foz da Rota 114 aberta. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `b3960614` | Foz da Rota 114 aberta. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
 
 **[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
-
-**[Rota 114](../Aqui/provas-gen1-4/ia3/rota114/piloto/README.md).** A saída de Surf a oeste do rio ainda está fechada na Normal e na Hard. A ligação da foz está em teste. Os dois downloads continuam com o recuo de Cinnabar do #257.
 
 **Versões anteriores.** O [guia de recuperação de Water Path](../Aqui/provas-gen1-4/ia3/water-path/README.md) descreve a saída por posição no #245. O teste dos [três portos](../Aqui/provas-gen1-4/ia3/portos-234/README.md) verifica os dois níveis da ponte.
 

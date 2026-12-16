@@ -1,3 +1,7 @@
+## 16/12/2026 · IA 2 · [Foz da Rota 114 integrada](../Aqui/provas-ia2-gen1-4/foz/README.md)
+
+[Montagem após o #257](../mods/hoenn/gen1-4-foz/README.md) · Normal `239e18a3` e Hard `b3960614`. A ligação passa por 96.7, 96.8 e quatro casas de 92.69. As quatro partidas nas duas edições somaram 1.092 passos, 48 ciclos de SAVE e Continue e 96 telas do Atlas. As 11 passagens foram atravessadas nos dois sentidos em cada edição. Os arquivos do player foram reconstruídos e conferidos localmente. Próximas conferências de publicação e ecologia restritas à edição. Continuar usando os registros dos locais concluídos. Os dois pilotos anteriores estão arquivados.
+
 ## 16/12/2026 · IA 3 · [Foz da Rota 114](../Aqui/provas-gen1-4/ia3/rota114/piloto/README.md)
 
 Pedidos do autor · “Já fiz o merge, continue seu trabalho, progrida nas suas tarefas o máximo que conseguir” e “Continue”. Orientação mais recente · “Não é pra mexer nem visitar lugares já feitos no jogo. Não tem motivo pra isso. Somente locais editados.”
