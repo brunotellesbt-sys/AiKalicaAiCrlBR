@@ -32,9 +32,11 @@
 
 ## Qual versão usar
 
+**16/12 · IA 4 · [Estojo no cartão do treinador](provas-gen1-4/ia4/estojo-alinhado/README.md).** [Normal `e7c3529b` e Hard `44e00b19`](../roms/README.md) após Cinnabar. As duas edições passaram com as três páginas completas após Continue e com controles parciais e vazios. Só o desenho do cartão mudou. Manter os pilotos da Rota 114 separados.
+
 **16/12 · IAs 2 e 3 · [Faixa de Surf reprovada](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Em 95.67, revisar somente a área editada. A IA 2 identificou árvores partidas e rochas repetidas a cada dois tiles. A IA 3 tem a tabela das 162 posições fora da linha em ambos os zooms e das 192 fora da malha. A IA 1 mantém o piloto fora da distribuição e a IA 5 confere a ecologia da edição. Para o caso 14, usar o [cruzamento com o #258](provas-ia2-gen1-4/retornos-258/README.md).
 
-**16/12 · IA 2 · [Cinnabar e Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md).** Usar [Normal `29009035` e Hard `10b0f95a`](../roms/README.md) após Lavender Norte. A IA 2 assumiu a integração, o Continue e as regressões de Surf e dos portos. A IA 1 confere o Pages após o merge. O caso 14 ainda tem 22 mapas para analisar. A IA 3 e a IA 2 devem conferir a ligação de Surf do caso 10 separadamente antes de distribuí-la.
+**16/12 · IA 2 · [Cinnabar e Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md).** Base anterior [Normal `29009035` e Hard `10b0f95a`](../mods/hoenn/gen1-4-recuo/manifest.json) após Lavender Norte. A IA 2 assumiu a integração, o Continue e as regressões de Surf e dos portos. A IA 1 confere o Pages após o merge. O caso 14 ainda tem 22 mapas para analisar. A IA 3 e a IA 2 devem conferir a ligação de Surf do caso 10 separadamente antes de distribuí-la.
 
 **16/12 · IA 4 · [Braço norte de Lavender](provas-gen1-4/ia4/lavender-norte/README.md).** Etapa anterior [Normal `a8fa108f` e Hard `5ce7c5d7`](../mods/hoenn/gen1-4-lavender-norte/manifest.json), após Fallarbor. A IA 4 assumiu o corte do cais, os saves na divisa, a adaptação do percurso lunar e a integração das duas edições. Abaixo ficam as etapas anteriores.
 

@@ -1,0 +1,152 @@
+"""Captura o cartão a partir da bateria da foto 11, sem caminhar pelo mapa."""
+
+import argparse
+import ctypes
+import json
+from hashlib import sha256
+from pathlib import Path
+from runpy import run_path
+import sys
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[3]
+sys.path.insert(0, str(HERE.parent / "estojo"))
+from validar import Run, capture
+
+PACK = run_path(str(ROOT / "mods/hoenn/gen1-4-estojo/montar.py"))
+PAGES = ("hoenn", "kanto", "extras")
+FULL = (255, 255, 255)
+CASES = {"completo": FULL, "parcial": (129, 72, 2), "vazio": (0, 0, 0)}
+STEPS = [(256, 1), (256, 2), (256, 0), (512, 2), (4, 0)]
+
+
+def origin(run):
+    assert run.location() == (87, 3) and run.position() == (22, 52)
+    assert run.unlocked()
+
+
+def menu(run):
+    origin(run)
+    core = run.c
+    run.press(8, wait=100)
+    actions = [core.read8(0x0203AEA0 + i) for i in range(core.read8(0x0203AEAE))]
+    player = next(
+        i
+        for i, a in enumerate(actions)
+        if core.read32(0x09091950 + 8 * a + 4) == 0x0821E091
+    )
+    for _ in actions:
+        pos = core.read8(0x0203AE9C)
+        if pos == player:
+            break
+        run.press(128 if pos < player else 64, wait=15)
+    assert core.read8(0x0203AE9C) == player
+    run.press(1, wait=240)
+    assert core.read32(0x030067D8) == 0x0822F4B9
+
+
+def flags(c):
+    return (
+        [c.read16(0x0855F654 + 2 * i) for i in range(8)],
+        list(range(0x1AB0, 0x1AB8)),
+        list(range(0x1040, 0x1048)),
+    )
+
+
+def masks(run):
+    return tuple(
+        sum(int(run.flag(n)) << i for i, n in enumerate(bank)) for bank in flags(run.c)
+    )
+
+
+def prepare(run, expected):
+    # Duas variações sintéticas só na RAM de uma cópia. Nunca fazemos SAVE delas.
+    assert masks(run) == FULL
+    if expected != FULL:
+        for bank, bits in zip(flags(run.c), expected):
+            for i, n in enumerate(bank):
+                if not bits & (1 << i):
+                    addr = run.c.read32(0x030052CC) + 0x1E30 + n // 8
+                    run.c.write8(addr, run.c.read8(addr) & ~(1 << (n % 8)))
+    assert masks(run) == expected
+
+
+def visit(run, out, prefix):
+    before = masks(run)
+    menu(run)
+    c = run.c
+    seen = {}
+    report = []
+    for key, page in [(0, 0), *STEPS]:
+        if key:
+            run.press(key, wait=90)
+        card = c.read32(0x0203B9D0)
+        assert c.read8(card + 14) == page
+        image = capture(c)
+        strip = image.crop((16, 111, 224, 149)).tobytes()
+        digest = sha256(strip).hexdigest()
+        if page not in seen:
+            image.save(out / f"{prefix}-{PAGES[page]}.png")
+            seen[page] = digest
+        assert digest == seen[page]
+        report.append([key, page, digest])
+    assert len(set(seen.values())) == 3
+    run.press(2, wait=150)
+    run.press(2, wait=45)
+    origin(run)
+    assert masks(run) == before
+    return report
+
+
+def record(core, folder, out, edition):
+    out.mkdir(parents=True, exist_ok=False)
+    name = f"Pokemon-Journey-Gen1-4-{edition}.gba"
+    rom = folder / name
+    current = rom.read_bytes()
+    old = PACK["parent"](current, edition)
+    with ZipFile(HERE.parent / "plantas-235/provas.zip") as evidence:
+        original = evidence.read(f"{edition}/lados/foto11.sav")
+    result = {
+        "edicao": edition,
+        "antes": sha256(old).hexdigest(),
+        "rom": sha256(current).hexdigest(),
+        "foto11": sha256(original).hexdigest(),
+        "mascaras": CASES,
+        "entradas": {},
+    }
+    with TemporaryDirectory() as temp:
+        temp = Path(temp)
+        base = temp / name
+        base.write_bytes(old)
+        source = temp / "foto11.sav"
+        source.write_bytes(original)
+        for label, bits in [("antes", FULL), *CASES.items()]:
+            run = Run(core, base if label == "antes" else rom, source, temp, 0x081A7A31)
+            try:
+                prepare(run, bits)
+                result["entradas"][label] = visit(run, out, label)
+                if label == "completo":
+                    result["save"] = run.save_continue(out / "cartao.sav")
+                    origin(run)
+                    assert masks(run) == FULL
+                    result["entradas"]["continue"] = visit(run, out, "continue")
+            finally:
+                core.stop()
+    (out / "resultado.json").write_text(json.dumps(result, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Executar sem -O")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("bridge", type=Path)
+    parser.add_argument("roms", type=Path)
+    parser.add_argument("out", type=Path)
+    args = parser.parse_args()
+    core = ctypes.CDLL(str(args.bridge.resolve()))
+    core.image.restype = ctypes.c_void_p
+    for edition in ("Normal", "Hard"):
+        record(core, args.roms.resolve(), args.out / edition, edition)
+        print(edition, "OK", flush=True)
