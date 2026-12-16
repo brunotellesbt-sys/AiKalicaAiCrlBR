@@ -37,6 +37,11 @@ def check(rom):
         if struct.unpack_from("<I", rom, pos)[0] != 0x20000071:
             raise ValueError("camada do cais")
     table = M["extension"](rom)
+    # A próxima camada reaproveita só o terminador. Os 98 registros
+    # originais e a nova cauda inteira precisam continuar exatos.
+    if ROOT / CURRENT != PACK / "manifest.json":
+        later = run_path(str(PACK.parent / "gen1-4-fallarbor/montar.py"))
+        table = table[:-2] + later["extension"]()
     if rom[M["APPEND"] : M["APPEND"] + len(table)] != table:
         raise ValueError("Continue")
 

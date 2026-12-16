@@ -2,6 +2,8 @@
 
 O par da Gen 1–4 usa o [#253](../gen1-4-nicolas/README.md) como entrada. Cada BPS transforma apenas a edição correspondente. [Manifesto com hashes de entrada, saída e patch](manifest.json) · [Mapas, saves, trajetos e galeria](../../../Aqui/provas-ia2-gen1-4/costa-234/README.md)
 
+Esta etapa gera o par intermediário de `c3bd0be9`. Para comparar com os downloads, concluir a [montagem de Fallarbor](../gen1-4-fallarbor/README.md).
+
 ## Montagem a partir da raiz
 
 Com Python 3.11 ou mais recente e o commit `3b9e2682` disponível, use uma pasta temporária. O gerador confere a base, cada célula e a aplicação do BPS antes de gravar o resultado.
@@ -18,7 +20,7 @@ done
 python3 "$m/montar.py" "$tmp/base" "$tmp/out"
 for ed in Normal Hard; do
   f="Pokemon-Journey-Gen1-4-$ed.gba"
-  cmp "$tmp/out/$f" "roms/$f"
+  sha256sum "$tmp/out/$f"
   cmp "$tmp/out/$ed.bps" "$m/$ed.bps"
 done
 cmp "$tmp/out/manifest.json" "$m/manifest.json"

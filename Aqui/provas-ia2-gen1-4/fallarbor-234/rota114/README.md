@@ -23,7 +23,7 @@ Na ROM do #254, a conexão oeste com a Rota 115 (0.30) só começa em y=40. Em (
 
 ### Reproduzir o bloqueio histórico
 
-Usar a raiz desta revisão com as duas ROMs do #254, Python 3.11+, Pillow, libmgba-dev e um compilador C. O [ensaio](cachoeira.py) espera encontrar o bloqueio e verifica o hash da revisão antiga. Para aprovar uma edição corrigida, testar as chegadas reais aos dois destinos.
+Usar a raiz do commit `10b41082` com as duas ROMs da costa de `c3bd0be9`, Python 3.11+, Pillow, libmgba-dev e um compilador C. O [ensaio](cachoeira.py) espera encontrar o bloqueio e verifica o hash da revisão antiga. Para aprovar uma edição corrigida, testar as chegadas reais aos dois destinos.
 
 ```bash
 set -eu

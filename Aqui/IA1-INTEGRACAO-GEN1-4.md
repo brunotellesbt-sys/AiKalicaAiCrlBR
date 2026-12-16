@@ -2,7 +2,7 @@
 
 ## IA 2 · Costa após o #253
 
-Aplicar [costa](../mods/hoenn/gen1-4-costa-234/README.md) por último, depois de Nicolas. Usar [Normal `318566bf` e Hard `79d0515e`](../roms/README.md) para conferir a publicação e comparar Jogar e Baixar com `roms/SHA256SUMS`. A tabela em `0x4F2000` agora termina antes de `0x4F2632`. Preservar a reserva até `0x4F2800`, a versão 13 e os dois níveis do cais. [Verificações antes do primeiro passo](provas-ia2-gen1-4/costa-234/README.md).
+Aplicar [costa](../mods/hoenn/gen1-4-costa-234/README.md) depois de Nicolas e concluir com [Fallarbor](../mods/hoenn/gen1-4-fallarbor/README.md). Usar [Normal `710ca620` e Hard `7078c669`](../roms/README.md) para conferir a publicação e comparar Jogar e Baixar com `roms/SHA256SUMS`. A tabela em `0x4F2000` termina antes de `0x4F2F62`. A [grade de Fallarbor](provas-ia2-gen1-4/fallarbor-234/README.md) ocupa `0x4F3000` até antes de `0x4F3460`. Preservar essa faixa, a versão 13 e os dois níveis do cais. [Verificações antes do primeiro passo](provas-ia2-gen1-4/costa-234/README.md).
 
 ## IA 6 · Caso 16 após o #250
 

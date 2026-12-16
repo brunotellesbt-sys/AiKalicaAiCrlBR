@@ -1,6 +1,6 @@
 # Cinnabar, Lavender Port e Tanoby Ruins
 
-**IA 2 · Gen 1–4 · [Alerta permanente #234](../../alerta-visual-234/README.md) · Casos 06–09.** As imagens mostram as ROMs do #253 e as novas edições [Normal `318566bf` e Hard `79d0515e`](../../../roms/README.md). Cada comparação usa a mesma bateria, reiniciada pelo menu do jogo. A [montagem](../../../mods/hoenn/gen1-4-costa-234/README.md) preserva as mudanças dos ginásios, da Torre, de Four Island e de Nicolas.
+**IA 2 · Gen 1–4 · [Alerta permanente #234](../../alerta-visual-234/README.md) · Casos 06–09.** As imagens mostram as ROMs do #253 e as novas edições [Normal `318566bf` e Hard `79d0515e`](../../../mods/hoenn/gen1-4-costa-234/manifest.json). Cada comparação usa a mesma bateria, reiniciada pelo menu do jogo. A [montagem](../../../mods/hoenn/gen1-4-costa-234/README.md) preserva as mudanças dos ginásios, da Torre, de Four Island e de Nicolas.
 
 ## O que mudou para quem joga
 
@@ -85,12 +85,13 @@ set -eu
 p=Aqui/provas-ia2-gen1-4/costa-234
 u=Aqui/alerta-visual-234/ia1/v13
 run=$(mktemp -d)
+python3 mods/hoenn/gen1-4-costa-234/montar.py "$base" "$run/intermediaria"
 cc -O2 -shared -fPIC Aqui/provas-ia2-gen1-4/rodada-144/bridge_campo.c -lmgba -o "$run/campo.so"
-python3 "$u/triagem.py" roms "$run/triagem"
+python3 "$u/triagem.py" "$run/intermediaria" "$run/triagem"
 for ed in Normal Hard; do
-  python3 "$p/costa.py" "$run/campo.so" "$base" roms "$run/costa" "$ed"
+  python3 "$p/costa.py" "$run/campo.so" "$base" "$run/intermediaria" "$run/costa" "$ed"
   python3 "$p/mapas.py" "$run/campo.so" "$base" "$ed" "$run/antes"
-  python3 "$p/mapas.py" "$run/campo.so" roms "$ed" "$run/depois"
+  python3 "$p/mapas.py" "$run/campo.so" "$run/intermediaria" "$ed" "$run/depois"
 done
 (cd "$p" && sha256sum -c SHA256SUMS)
 python3 -m unittest discover -s tools/hoenn -p test_gen1_4_costa_234.py -v
@@ -117,20 +118,20 @@ h=Aqui/provas-gen1-4/ia4/plantas-235
 export PYTHONPATH="$PWD/tools/hoenn"
 lib="$run/campo.so"
 mkdir "$run/243" "$run/245"
-python3 "$u/margens.py" roms "$lib" "$run/pe"
-python3 "$b/portos-234/portos.py" "$lib" "$run/portos" --roms roms --pallet-248
-python3 "$b/water-path/reabrir.py" "$lib" "$run/retomadas" --roms roms --margem-248
-python3 "$b/candidata-248/cruzar.py" "$lib" roms "$run/retomadas" "$run/travessias"
+python3 "$u/margens.py" "$run/intermediaria" "$lib" "$run/pe"
+python3 "$b/portos-234/portos.py" "$lib" "$run/portos" --roms "$run/intermediaria" --pallet-248
+python3 "$b/water-path/reabrir.py" "$lib" "$run/retomadas" --roms "$run/intermediaria" --margem-248
+python3 "$b/candidata-248/cruzar.py" "$lib" "$run/intermediaria" "$run/retomadas" "$run/travessias"
 for ed in Normal Hard; do
   f="Pokemon-Journey-Gen1-4-$ed.gba"
   git show "2a199ab01a75a17c5f88904694772dce180619a1:roms/$f" > "$run/243/$f"
   git show "7d8ae0441ee374efbdb4cc5c10c242b8b4f58ac5:roms/$f" > "$run/245/$f"
-  python3 "$p/../alerta-234/legado.py" "$lib" "$run/245" roms "$run/legado" "$ed"
+  python3 "$p/../alerta-234/legado.py" "$lib" "$run/245" "$run/intermediaria" "$run/legado" "$ed"
   unzip -p "$h/provas.zip" "$ed/circuito.sav" > "$run/$ed.sav"
-  PYTHONPATH="$PWD/Aqui/provas-gen1-4/ia4/ginasios:$PYTHONPATH" python3 "$h/legado.py" "$run/245/$f" "$PWD/roms/$f" "$lib" "$run/$ed.sav" "$run/ginasios/$ed"
+  PYTHONPATH="$PWD/Aqui/provas-gen1-4/ia4/ginasios:$PYTHONPATH" python3 "$h/legado.py" "$run/245/$f" "$run/intermediaria/$f" "$lib" "$run/$ed.sav" "$run/ginasios/$ed"
 done
-python3 "$p/lunar.py" "$lib" "$run/243" roms "$run/lua"
-python3 "$p/arquivar.py" "$run"
+python3 "$p/lunar.py" "$lib" "$run/243" "$run/intermediaria" "$run/lua"
+
 ```
 
 **Limite do teste lunar.** Na primeira tentativa da Normal, o controle automático atingiu o limite de entradas na fuga de Lumineon. A [captura da tentativa](Normal/457-primeira-tentativa.png) mostra o menu de batalha. Ao repetir as seis colunas e os dois encontros, o teste de Surf passou na Normal e na Hard. A causa da primeira falha ficou indeterminada. Para repetir apenas uma etapa, use outra pasta de saída e passe, por exemplo, `surf-Normal` depois do caminho dessa pasta em `lunar.py`.

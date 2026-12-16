@@ -11,7 +11,9 @@
 > [!IMPORTANT]
 > **IA 1 a IA 6 da Gen 1–4 — releiam o plano atualizado após o PR #162 antes de retomar suas tarefas.** A divisão vigente e os responsáveis por mapa estão em [Aqui/PLANO-SEIS-IAS-GEN1-4.md](Aqui/PLANO-SEIS-IAS-GEN1-4.md).
 
-16/12/2026 · Em alterações na costa ou na cadeia do Continue, repetir [Cinnabar, Rota 12 e Tanoby Ruins](Aqui/provas-ia2-gen1-4/costa-234/README.md). Preservar os registros dos seis vizinhos até `0x4F2632` exclusivo e a reserva até `0x4F2800`. A Rota 21 exige prova de Surf na entrada norte e em (19,0) após reiniciar.
+16/12/2026 · Após a costa, repetir [Fallarbor](Aqui/provas-ia2-gen1-4/fallarbor-234/README.md) e as duas divisas. A tabela do Continue termina antes de `0x4F2F62`. A grade de 0.13 mede 20 × 28 e ocupa de `0x4F3000` até antes de `0x4F3460`. Manter livre a última linha de caminhada, y=25.
+
+16/12/2026 · Em alterações na costa ou na cadeia do Continue, repetir [Cinnabar, Rota 12 e Tanoby Ruins](Aqui/provas-ia2-gen1-4/costa-234/README.md). Preservar os registros dos seis vizinhos até `0x4F2632` exclusivo e a continuação da tabela de Fallarbor. A Rota 21 exige prova de Surf na entrada norte e em (19,0) após reiniciar.
 
 14/12/2026 — Em alterações de terreno ou do Continue, repetir também os [saves antigos e os quatro protagonistas](Aqui/provas-ia2-gen1-4/alerta-234/README.md). Verificar o modo de locomoção ao carregar, antes do primeiro passo, e após novo SAVE e reinício. Preservar a [cadeia em `0x4F2000`](mods/hoenn/gen1-4-pallet-rota115/README.md).
 

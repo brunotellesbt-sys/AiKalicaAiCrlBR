@@ -5,6 +5,13 @@
 
 Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As fotos foram descritas em ordem. As imagens abaixo são **40 capturas novas do mGBA** feitas nas duas edições. Os originais do celular ficaram na conversa. Horário, protagonista, câmera e posição dos NPCs podem variar. Os quadros 10-queda e 15-fim complementam as comparações. O caso 14 exige examinar todos os trajetos, sem foto específica.
 
+## 16/12 · IA 2 · Casos 01–02 em Fallarbor
+
+[Comparações, comandos, saves e três mapas](../provas-ia2-gen1-4/fallarbor-234/README.md) · [Testes de regressão](../../tools/hoenn/test_gen1_4_fallarbor.py)
+
+- **01.** Verificar o personagem em (17,19), as duas colunas até a esquina e o retorno da porta em (14,22). Reabrir depois de SAVE em 87.3 e sair. Reprovar se a mata encobrir o caminho ou se a passagem perder a segunda coluna.
+- **02.** Reabrir a foto em (2,24), atravessar a linha 25 nos dois sentidos e tentar descer em cada coluna. Recusar se uma copa cobrir o personagem ou se a parede de rocha terminar sem canto. Conferir as Rotas 113 e 114 antes e depois da troca de mapa e após Continue. A saída oeste do caso 10 continua bloqueada.
+
 ## 16/12 · IA 2 · Casos 06–09 e saída de Sevault Canyon
 
 [Antes e depois nas duas edições, mapas completos, comandos e baterias](../provas-ia2-gen1-4/costa-234/README.md) · [Regressão](../../tools/hoenn/test_gen1_4_costa_234.py)
@@ -82,7 +89,7 @@ O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fec
 
 ### 11 · Ginásios extras
 
-A [comparação inicial da IA 1](ia1/pos-240/README.md) confirmou curvas repetidas em espelho. A IA 4 refez os oito interiores e corrigiu as árvores de Fallarbor e Lilycove. [Plantas sem decoração, câmeras, mapas inteiros e provas do #235](../provas-gen1-4/ia4/plantas-235/README.md). O caso 01 permanece aberto para a calçada e a lateral externa do GYM. A porta (14,22) foi testada nos dois sentidos.
+A [comparação inicial da IA 1](ia1/pos-240/README.md) confirmou curvas repetidas em espelho. A IA 4 refez os oito interiores e corrigiu as árvores de Fallarbor e Lilycove. [Plantas sem decoração, câmeras, mapas inteiros e provas do #235](../provas-gen1-4/ia4/plantas-235/README.md). A IA 2 conferiu a calçada e a lateral externa do GYM na etapa dos casos 01–02 acima. A porta (14,22) foi testada nos dois sentidos.
 
 Refazer curvas, distribuição de espaços, decisões de caminho e aproximação ao líder onde se repetirem. Reprovar cópia espelhada ou simples troca de tema. Verificar leitura do tipo, bases compatíveis com o piso, objetos completos, alcance dos treinadores sem atravessar decoração, batalha, insígnia, saída e retomada. Ver o [roteiro de execução](../ESBOCO-CAPTURAS-GEN1-4.md#ia-4--ginásios-extras-e-detecção-dos-treinadores).
 

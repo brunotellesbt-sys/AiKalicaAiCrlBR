@@ -4,7 +4,9 @@
 
 ## Distribuição da Gen 1–4
 
-O player completa a cadeia do #253 com [costa](gen1-4-costa-234/README.md) e compara cada byte com os downloads de [Normal `318566bf` e Hard `79d0515e`](gen1-4-costa-234/manifest.json). A correção ocupa 46 células, três atributos e 98 novos registros no Continue do #248. [Campo, divisas e saves](../../Aqui/provas-ia2-gen1-4/costa-234/README.md).
+O player aplica [Fallarbor](gen1-4-fallarbor/README.md) ao par da costa e compara cada byte com os downloads de [Normal `710ca620` e Hard `7078c669`](gen1-4-fallarbor/manifest.json). [Provas](../../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md)
+
+A etapa de [costa](gen1-4-costa-234/README.md) após o #253 gera [Normal `318566bf` e Hard `79d0515e`](gen1-4-costa-234/manifest.json). A correção ocupa 46 células, três atributos e 98 novos registros no Continue do #248. [Campo, divisas e saves](../../Aqui/provas-ia2-gen1-4/costa-234/README.md).
 
 O player aplica os rivais do #226, [Harden para Metapod](gen1-4-golpes-iniciais/README.md) do #228, as curvas do #232 e os [golpes dos treinadores](gen1-4-golpes-manuais/README.md). Sobre o [par do #230](gen1-4-golpes-manuais/manifest.json), o player reorganiza os blocos do gráfico 0x117. A [chamada por balsa](gen1-4-chamada-portos/README.md) usa o [par do #240](gen1-4-npc-117/manifest.json). A [praia de Moon-Dream](gen1-4-lavender-lunar/README.md) usa o [par do #243](gen1-4-chamada-portos/manifest.json). O [par lunar do #233](gen1-4-lavender-lunar/manifest.json) recebe a [ocupação da Silph](gen1-4-ocupacao-silph/README.md). O [par do #245](gen1-4-ocupacao-silph/manifest.json) recebe as [plantas do #235](gen1-4-plantas/README.md). Sobre [o par do #247](gen1-4-plantas/manifest.json), a [montagem de Pallet, Rota 115 e Water Path](gen1-4-pallet-rota115/README.md) gera [Normal `1ee277ca` e Hard `68ce77be`](gen1-4-pallet-rota115/manifest.json). As [provas de campo](../../Aqui/provas-ia2-gen1-4/alerta-234/README.md) incluem o Continue com os saves do #246. O Atlas do player acompanha a v13.
 

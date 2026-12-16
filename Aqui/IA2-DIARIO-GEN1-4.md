@@ -1,5 +1,9 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+## 16/12/2026 · [Casos 01 e 02 em Fallarbor](provas-ia2-gen1-4/fallarbor-234/README.md)
+
+O caminho do MART ao ginásio tem duas casas de largura. A fileira sul fica livre até a mata, com as copas inteiras além da passagem. A curva do barranco fica na Rota 114. A primeira solução deixava a copa na posição seguinte. Acrescentei duas linhas de mata após a última casa onde era possível salvar. Testei todas as 20 casas da linha 25, as duas divisas e a porta do ginásio após reiniciar em cada edição. O braço oeste do rio continua fechado. Normal `710ca620` e Hard `7078c669`.
+
 ## 16/12/2026 · A oeste de Fallarbor
 
 [Diagnóstico da Rota 114 no #254](provas-ia2-gen1-4/fallarbor-234/rota114/README.md). Na Normal e na Hard, testei as quatro colunas da queda com Waterfall. As três tentativas para oeste depois de Continue chegaram a (0,16), (1,17) e (1,18). A IA 3 pode retomar os seis saves ao conferir a ligação do caso 10. Este diagnóstico mantém os hashes do #254.
