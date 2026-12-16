@@ -1,5 +1,7 @@
 # Registro de erros
 
+16/12/2026 · IA 2 · [Recife antigo, janela bloqueada após Continue e salto do marcador em 95.67](../Aqui/provas-ia2-gen1-4/piloto-rio-114/README.md). Correção demonstrada em cópia de teste. A saída a oeste ainda está fechada no jogo publicado.
+
 16/12/2026 · IA 2 · [Cinnabar com a ponta além da ilha, ondas na mata da 104 e retorno nas Rotas 115 e 123](../Aqui/provas-ia2-gen1-4/recuo/README.md). Repetir os controles de pé e de Surf ao alterar o Continue.
 
 16/12/2026 · IA 4 · [Braço norte de Lavender](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md). Na base #255, andar da travessa para o norte em x=4–6 percorria 28 casas até o limite do mapa. Retirar só as 14 primeiras fileiras deixaria tábuas antigas na janela restaurada por Continue. Conferir a bateria de (4,2) a pé e outra no mesmo ponto em Surf. O bloco central distingue os dois casos. Após a mudança, só a primeira vai para (4,14). Repetido também a partir de 90.2 nas duas edições.

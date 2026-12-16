@@ -1,3 +1,7 @@
+## 16/12/2026 · IA 2 · [Rota 114 e conferência da publicação](../Aqui/provas-ia2-gen1-4/piloto-rio-114/README.md)
+
+O #258 preservou o par de Cinnabar do #257. A conferência do Pages em `65f27c46` confirmou as duas ROMs, o manifesto, o Atlas, o HTML e o JavaScript. No ensaio isolado com as baterias da IA 3, a saída oeste funciona nas três fileiras em ambos os sentidos. O piloto corrige a janela antiga do mar e o salto do GPS na divisa. Ainda é preciso compor a margem, conciliar a malha, reservar o espaço e provar os encontros. [Cruzamento de retornos](../Aqui/provas-ia2-gen1-4/retornos-258/README.md) nos 22 mapas sinalizados. Nenhuma alteração nas ROMs ou no player nesta etapa.
+
 ## 16/12/2026 · IA 2 · [Cinnabar, Rota 104 e retornos a pé](../Aqui/provas-ia2-gen1-4/recuo/README.md)
 
 Pedido do autor · “Cinnabar precisa reduzir no lado esquerdo em relação ao personagem, em um tile. Pois está passando do contorno da ilha.”

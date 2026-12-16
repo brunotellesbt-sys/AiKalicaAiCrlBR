@@ -31,6 +31,8 @@
 
 ## Qual versão usar
 
+**16/12 · IAs 2 e 3 · [Ligação de teste da Rota 114](provas-ia2-gen1-4/piloto-rio-114/README.md).** O ensaio temporário abriu os dois sentidos entre 0.29 e 95.67 nas três fileiras e repetiu o Continue, Cinnabar e Rota 115. A IA 2 segue com as margens, a IA 3 com o encaixe na malha e o Atlas, a IA 1 com a reserva e a integração e a IA 5 com a ecologia. Manter os controles da versão publicada. Para o caso 14, usar o [cruzamento com o #258](provas-ia2-gen1-4/retornos-258/README.md).
+
 **16/12 · IA 2 · [Cinnabar e Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md).** Usar [Normal `29009035` e Hard `10b0f95a`](../roms/README.md) após Lavender Norte. A IA 2 assumiu a integração, o Continue e as regressões de Surf e dos portos. A IA 1 confere o Pages após o merge. O caso 14 ainda tem 22 mapas para analisar. A IA 3 e a IA 2 devem conferir a ligação de Surf do caso 10 separadamente antes de distribuí-la.
 
 **16/12 · IA 4 · [Braço norte de Lavender](provas-gen1-4/ia4/lavender-norte/README.md).** Etapa anterior [Normal `a8fa108f` e Hard `5ce7c5d7`](../mods/hoenn/gen1-4-lavender-norte/manifest.json), após Fallarbor. A IA 4 assumiu o corte do cais, os saves na divisa, a adaptação do percurso lunar e a integração das duas edições. Abaixo ficam as etapas anteriores.
