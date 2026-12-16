@@ -1,7 +1,5 @@
 # Registro de erros
 
-**16/12 · [IA 3 · Rota 114 no #253](../Aqui/provas-gen1-4/ia3/rota114/README.md).** O chão de água em (0,16) permite Surf, mas falta a conexão a oeste. As duas viagens pelo mar começam em outra partida. O teste `ligacao.py` rejeitou o percurso desde o rio nas quatro partidas. Comparar a equipe inteira em cada reinício. Entre viagens, a amizade aumenta com os passos.
-
 **14/12 · IA 1 · [Water Path após o #248](../Aqui/alerta-visual-234/ia1/pos-248/README.md).** Reabrir em 37.56 com o teste de piso do #245 rejeita 14 registros. A nova margem usa altura 3 em (15,9) e (18,20). Use `--margem-248` no par atualizado, confira o modo antes de andar e repita o percurso após salvar e reiniciar. As 36 retomadas e voltas passaram na soma da Normal e da Hard.
 
 **14/12 · IA 5 · [Teste de acesso a partir das divisas](../Aqui/ia5-camaras-e-treino/habitats-234/COSTA-248.md).** A prova curta começava no habitat. Na Rota 115, um treinador pode interromper a virada em (11,18) antes do passo e dois podem desafiar juntos em (13,7). O teste agora termina o duelo, confere a posição e só repete o comando se o jogador ficou parado. O perfil `--costa` usa os 977 registros atuais da AREA e mantém o ensaio de 975 no histórico. As duas edições passaram sem alteração de ROM.
@@ -13,6 +11,8 @@
 **14/12 · IA 5 · [Fontes dos golpes de Victreebel](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md#o-que-falta-após-o-248).** A consulta de origem parava na primeira fonte histórica. O teste do #248 percorre a linhagem até Bellsprout. O registro 3358 de Nicolas usa Slam no nível 37, abaixo do primeiro aprendizado por nível encontrado em Scarlet e Violet. A decisão sobre o gerador está pendente.
 
 **14/12/2026 · [Correção de Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** A bateria guarda as peças visíveis e a pose do personagem. Mesmo com o terreno novo, o Continue restaurava a margem antiga ou deixava o jogador no modo errado. A [rotina](../mods/hoenn/gen1-4-pallet-rota115/README.md) compara a posição e o valor de cada peça e, em Water Path, a altura e o gráfico do protagonista. Os 24 saves do #246 voltaram a permitir saída e nova gravação. Conferir também a camada da ponte, o passo ao sul de Pallet e as duas pedras da Rota 115. Restam cinco margens no filtro visual.
+
+**16/12 · [IA 3 · Rota 114 no #253](../Aqui/provas-gen1-4/ia3/rota114/README.md).** O chão de água em (0,16) permite Surf, mas falta a conexão a oeste. As duas viagens pelo mar começam em outra partida. O teste `ligacao.py` rejeitou o percurso desde o rio nas quatro partidas. Comparar a equipe inteira em cada reinício. Entre viagens, a amizade aumenta com os passos.
 
 **Histórico do #246 · Water Path e Rota 115.** Em 37.56, o personagem entra no mar a pé em (16,8) e (19,19) e pode salvar sobre a água. Em 0.30, duas pedras têm só metade do desenho. A [reprodução no #243 e no #233](../Aqui/alerta-visual-234/ia1/v13/README.md) separa o erro de colisão das demais margens. Os [saves de teste](../Aqui/alerta-visual-234/ia1/v13/water-path.zip) começam em terra. No sentido inverso, a montaria permanece na grama após Continue. [Saves e saída em quatro passos](../Aqui/alerta-visual-234/ia1/v13/DESEMBARQUE.md). A IA 2 mantém esses dois exteriores.
 

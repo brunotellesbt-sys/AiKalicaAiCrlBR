@@ -28,7 +28,7 @@ A [etapa da Silph](../mods/hoenn/gen1-4-ocupacao-silph/README.md) recebe o par l
 
 ## IA 3 · Caso 10 no #253
 
-[Percursos e teste para a candidata](provas-gen1-4/ia3/rota114/README.md). Normal `669a6326` e Hard `699ee8e2` mantêm duas águas separadas. O teste histórico passa. O percurso oeste do rio falha em quatro de quatro partidas. Cobrar a travessia desde a Rota 114, os dois destinos, as duas voltas e o GPS nos dois zooms. A IA 2 mantém os exteriores e a IA 5 revisa encontros após a integração.
+[Percursos e teste para a candidata](provas-gen1-4/ia3/rota114/README.md). Normal `669a6326` e Hard `699ee8e2` mantêm duas águas separadas. O teste histórico passa. O percurso oeste do rio falha em quatro de quatro partidas. A candidata c3bd0be9 do #254 preserva os 24 saves e os percursos no mar e mantém o bloqueio. Cobrar a travessia desde a Rota 114, os dois destinos, as duas voltas e o GPS nos dois zooms. A IA 2 mantém os exteriores e a IA 5 revisa encontros após a integração.
 
 ## IA 3 · Regressões de costa no par do #245
 

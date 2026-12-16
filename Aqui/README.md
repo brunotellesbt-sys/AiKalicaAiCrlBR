@@ -1,7 +1,5 @@
 # Onde começar com as seis IAs da Gen 1–4
 
-[IA 3 · Rota 114 no #253](provas-gen1-4/ia3/rota114/README.md) · A cachoeira funciona. Falta ligar o rio ao mar. Há quatro saves para testar a abertura nas duas edições.
-
 [IA 5 · Nível de Slam na equipe de Nicolas](ia5-camaras-e-treino/golpes/nicolas/README.md) · [Montagem após o #252](../mods/hoenn/gen1-4-nicolas/README.md) · [Doze capturas com retorno](ia5-camaras-e-treino/habitats-234/README.md)
 
 [IA 4 · Oito ginásios do #235 e caso 11 do #234](provas-gen1-4/ia4/plantas-235/README.md) · [Montagem após a Silph](../mods/hoenn/gen1-4-plantas/README.md)
@@ -9,6 +7,8 @@
 > [!CAUTION]
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](alerta-visual-234/README.md)**
 > Antes de revisar mapas, rotas, ginásios ou eventos da Gen 1–4, conferir os casos atingidos e os recursos compartilhados. Bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual, regressão e ida e volta com reinício e Continue na Normal e na Hard. Manter a regra após a correção.
+
+[IA 3 · Rota 114 no #253](provas-gen1-4/ia3/rota114/README.md) · A cachoeira funciona. Falta ligar o rio ao mar. Há quatro saves para testar a abertura nas duas edições.
 
 **IA 3 · [Water Path](provas-gen1-4/ia3/water-path/README.md) e [portos](provas-gen1-4/ia3/portos-234/README.md).** Das 36 partidas de Water Path, 14 retomavam no modo errado no #245. No #248 sobre os ginásios, as 36 retomaram no modo correto. Há saídas por controles e saves para reprodução. A revisão dos casos 05, 06 e 12 distingue as passagens sob o tablado do piso superior.
 

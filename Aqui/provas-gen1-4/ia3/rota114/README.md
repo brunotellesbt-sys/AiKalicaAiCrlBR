@@ -72,6 +72,26 @@ python3 "$case10/ligacao.py" "$BRIDGE" roms /tmp/rota114-ligacao
 | [Atlas Gen 1–4](../../../../mods/hoenn/gen1-4-lavender-lunar/mapa.png) | `b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5` |
 | provas.zip | `c9235edca4fbeefafb6696fc510e32b619cb06c4d572ffac8ecf88a775c1d95f` |
 
+## Comparação independente com o #254 da IA 2
+
+A [candidata c3bd0be9](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/254) muda o cais de Cinnabar. Abri **as 24 baterias anteriores** nas duas ROMs correspondentes dessa candidata. Cada uma preservou posição, modo, altura e terreno. O save do mar voltou a percorrer os 624 passos e 34 divisas em cada edição. O GPS e a posição de chegada sob o cais permaneceram iguais. O conjunto produziu **32 novos saves** com reinício, incluindo os dois destinos e os dois regressos por edição. A saída oeste do rio continuou reprovada nas quatro partidas.
+
+[Comparação, comandos, baterias, manifesto e capturas](costa-254.zip) · [Leitor das duas gravações de cada bateria](test_retomadas.py) · [Teste em mGBA](retomar.py). A candidata foi lida em pasta separada, sem substituir os downloads do projeto.
+
+| Candidata do #254 | SHA-256 |
+| --- | --- |
+| Normal | `318566bf4b0aa8067c58d0f79d7294f17d7a2ea36beddb2a674df630ee73ce86` |
+| Hard | `79d0515ecb4591748bba4e2f99c1d00609a158a2fcc82c368c6a15a011a4ace3` |
+| costa-254.zip | `fe40d524b2d5e31242e2cfabd5fbadef4afc9029a3b50f70cb5aa53d9d7167f8` |
+
+Para repetir, aponte `COSTA` para a raiz da revisão c3bd0be9 e mantenha as variáveis do exemplo anterior.
+
+```bash
+python3 "$case10/retomar.py" "$BRIDGE" "$COSTA/roms" "$COSTA/mods/hoenn/gen1-4-costa-234/manifest.json" /tmp/rota114-254
+python3 -m unittest discover -s "$case10" -v
+python3 "$case10/ligacao.py" "$BRIDGE" "$COSTA/roms" /tmp/rota114-ligacao-254
+```
+
 ## Conferência do site em 16/12/2026
 
 O [teste no endereço público](pages-253.json) abriu as cinco edições no Chromium. Os arquivos baixados da Normal e Hard e o manifesto `games/versions.json` coincidiram byte a byte com a montagem local. O [mapa específico da Gen 1–4](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/atlas-gen1-4.png) também coincidiu com `mapa.png`. O site mantém `atlas-atual.png` para o mapa geral. Esta rodada não fez publicação.
