@@ -8,7 +8,9 @@ Na [primeira execução do Pages](https://github.com/brunotellesbt-sys/AiKalicaA
 
 ## Repetição da implantação
 
-Na [segunda tentativa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50040332660/job/154450647614), o GitHub manteve dois pacotes chamados `github-pages` para a mesma execução. O deploy recusou a seleção ambígua. O [fluxo corrigido](../../../.github/workflows/pages.yml) usa `github-pages-${{ github.run_attempt }}` ao enviar o pacote e ao escolher o arquivo para a publicação. Cada nova tentativa tem um número diferente dentro da mesma execução. O ambiente de publicação, as permissões e as conferências das cinco edições permanecem iguais.
+Na [segunda tentativa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50040332660/job/154450647614), o GitHub manteve dois pacotes chamados `github-pages` para a mesma execução. O deploy recusou a seleção ambígua. O [fluxo corrigido](../../../.github/workflows/pages.yml) usa `github-pages-${{ github.run_attempt }}` ao enviar o pacote e ao escolher o arquivo para a publicação. Cada nova tentativa tem um número diferente dentro da mesma execução. O ambiente de publicação e as conferências das cinco edições permanecem iguais.
+
+Outra [execução da main](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50095674898/job/154453657400) confirmou o envio do pacote `17136567331` e, no passo seguinte, informou que nenhum pacote estava disponível. A listagem posterior já mostrava o arquivo com 313.181.264 bytes. Antes de implantar, o fluxo consulta o nome da tentativa dentro da execução e compara o ID com a saída do envio. Usa somente leitura de Actions (`actions: read`) para essa consulta. Há até cinco consultas, com pausas de 2, 4, 8, 16 e 30 segundos. Se a API não confirmar o único ID correto, ativo e com conteúdo, a implantação é interrompida.
 
 ## Reprodução e correção
 

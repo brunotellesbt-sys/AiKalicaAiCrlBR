@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths: ['web/**', 'docs/**', 'roms/**', 'mods/hoenn/playable/**', 'mods/hoenn/versions/**', 'mods/hoenn/atlas-route-pruning/**', 'mods/hoenn/pwt-complete-rosters/**', 'mods/hoenn/sootopolis-rescue/**', 'mods/hoenn/titan-story/**', 'mods/hoenn/crossover-badges/**', 'mods/hoenn/pwt-arena-positions/**', 'mods/hoenn/phione-frontier/**', 'mods/hoenn/atlas-approved-routes/**', 'mods/hoenn/gen1-4-atlas-campaign/**', 'mods/hoenn/gen1-4-joint/**', 'mods/hoenn/frontier-dex-habitats/**', 'mods/hoenn/persistent-avatar/**', 'mods/hoenn/avatar-coast-campaign/**', 'mods/hoenn/porygon-prayer/install.py', 'mods/hoenn/porygon-prayer/validation.json', 'tools/unova/bps.py', 'tools/hoenn/verify_gen1_4_atlas_campaign.py', 'mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/**', 'tools/hoenn/verify_atlas_approved_routes.py', 'mods/hoenn/versions-validation/browser-atlas-approved/**', 'tools/hoenn/verify_phione_frontier.py', 'mods/hoenn/versions-validation/browser-phione-frontier/**', 'tools/hoenn/verify_pwt_arena_positions.py', 'mods/hoenn/versions-validation/browser-pwt-arena/**', 'mods/hoenn/versions-validation/browser-crossover-badges/**', 'tools/hoenn/verify_titan_story.py', 'tools/hoenn/verify_crossover_badges.py', 'mods/hoenn/versions-validation/browser-sootopolis-rescue/**', 'tools/hoenn/verify_sootopolis_rescue.py', 'mods/hoenn/versions-validation/browser-pwt-complete/**', 'tools/hoenn/stage_pages.py', 'tools/hoenn/verify_versions.py', 'tools/hoenn/verify_atlas_route_pruning.py', 'tools/hoenn/verify_pwt_complete_rosters.py', 'tools/hoenn/run_versions_browser.py', 'tools/hoenn/validate_versions_browser.cjs', 'tools/ci/**', '.github/workflows/pages.yml']
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -39,10 +40,26 @@ jobs:
         run: python3 tools/hoenn/run_versions_browser.py
       - name: Stage static player and current ROM
         run: python3 tools/hoenn/stage_pages.py --output /tmp/player-site
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+      - id: package
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           name: ${{ env.PAGES_ARTIFACT }}
           path: /tmp/player-site
+      - name: Wait for this attempt's Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UPLOAD_ID: ${{ steps.package.outputs.artifact_id }}
+        run: |
+          [[ "$UPLOAD_ID" =~ ^[0-9]+$ ]] || exit 1
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$PAGES_ARTIFACT"
+          for delay in 2 4 8 16 30; do
+            sleep "$delay"
+            if ids=$(gh api "$endpoint" --jq '.artifacts[] | select(.expired == false and .size_in_bytes > 0) | .id') && [[ "$ids" == "$UPLOAD_ID" ]]; then
+              exit 0
+            fi
+          done
+          echo "::error::Could not confirm Pages artifact $PAGES_ARTIFACT ($UPLOAD_ID) in this run."
+          exit 1
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
