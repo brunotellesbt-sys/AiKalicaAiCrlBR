@@ -3,6 +3,8 @@
 > [!IMPORTANT]
 > **[Aviso permanente #272 para as seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)** · Se depender de outra IA, confira o que já foi feito, conclua a parte necessária e siga com a sua tarefa. [Orientações para a equipe](PLANO-SEIS-IAS-GEN1-4.md).
 
+**[Aviso permanente #278 · IAs 1 a 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278)** · Use o [projeto dos 2.050 mapas](../Porymap/README.md). Toda edição no Porymap exige, no mesmo PR, o ZIP atualizado, Normal e Hard `.gba` em `roms/`, montagem e provas. Confira o par com `python3 tools/porymap/migrar.py conferir`.
+
 **[Somente locais editados](alerta-visual-234/README.md).** Usar os registros das áreas concluídas sem entrar nelas ou alterá-las. [IA 3 · Câmera da Rota 114](provas-gen1-4/ia3/rota114/divisas/README.md) · Normal `e9588068` e Hard `50f35691`. A [montagem](../mods/hoenn/gen1-4-camera-114/README.md) vem depois da [foz da IA 2](provas-ia2-gen1-4/foz/README.md) do #264.
 
 [IA 4 · Guia das 24 insígnias](provas-gen1-4/ia4/guia-insignias/README.md) · Normal `78a573e4` e Hard `0e728a35`. [Montagem depois do #266](../mods/hoenn/gen1-4-guia-insignias/README.md).

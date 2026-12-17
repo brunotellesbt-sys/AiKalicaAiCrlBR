@@ -18,6 +18,7 @@
 <!-- Registre o hash de cada edição, os documentos revistos e o que ainda falta. -->
 
 - [ ] Se editei mapas, usei o [Porymap padrão das seis IAs](../tools/porymap/README.md), identifiquei os mapas, conferi as células alteradas e validei a integração nas duas edições.
+- [ ] [#278 · Porymap](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278) · Se editei o projeto, incluí [o ZIP atualizado](../Porymap/README.md) e as duas ROMs `.gba` no mesmo PR, com hashes, montagem e provas. Rodei `python3 tools/porymap/migrar.py conferir`. Se apenas migrei dados, comprovei a igualdade byte a byte.
 
 ## Gen 1–4 · [Alerta permanente #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234)
 

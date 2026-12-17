@@ -6,6 +6,14 @@ Normal `78a573e4` e Hard `0e728a35` incluem a [consulta no cartão](../mods/hoen
 
 O [kit do editor padrão](../tools/porymap/README.md) inclui o executável Linux e os fontes 6.3.1. A instalação foi repetida em um perfil limpo. O editor alterou e reabriu a oficina sintética, incluindo os formatos Emerald e FireRed. A instalação preserva a Normal `b0607e50` e a Hard `148f29e7` da base `1bf56447`.
 
+## 17/12/2026 · IA 2 · [Migração dos mapas para o Porymap](../Porymap/README.md) · [Aviso permanente #278](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278)
+
+> Sobre o porymap que foi instalado, migre todo o jogo, desde a última atualização para porymap, e além disso, crie um aviso que toda vez que montar um PR com edições feitas no porymap, essas edições tem que ser migradas pra um arquivo rom .gba, pro jogo estar sempre atualizado com as modificações do porymap. Monte tudo e abra um PR, explicando tudo isso pras outras IA'S.
+
+Após a instalação do #275, a IA 2 exportou `806c4fa` para `Porymap/Journey-Gen1-4.zip` (SHA-256 `c53fbe2a…`). `tools/porymap/migrar.py` compara os 11.658 arquivos com Normal `78a573e4…` e Hard `0e728a35…`. Sem alterações, as duas ROMs e o ZIP saíram idênticos byte a byte. Os 13 testes passaram com Ctrl+S no canal 96.8 em cópia temporária. A lógica de campanha continua na montagem da ROM. O guia registra limites e hashes completos.
+
+Pendente a integração do PR na main. Se outra frente modificar mapas, regerar o projeto e conferir o par atual antes do merge. Em cada mudança de jogo, entregar os dois .gba e as provas locais no mesmo PR. Permanecem os casos de jogo do #234 sem prova individual.
+
 ## 17/12/2026 · [Aviso permanente às seis IAs sobre dependências](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)
 
 A orientação do #256 está fixada no GitHub e em destaque no [guia das IAs](../AGENTS.md) e no [plano](../Aqui/PLANO-SEIS-IAS-GEN1-4.md). Se uma tarefa depender de outra IA, complete a parte necessária e prossiga com a sua. A atualização é documental. As ROMs da `main` em `85edc826` mantêm os [hashes](../roms/SHA256SUMS) da Normal `b0607e50` e da Hard `148f29e7`.

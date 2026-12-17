@@ -10,6 +10,8 @@
 
 **17/12 · IA 4 · [Porymap 6.3.1](../tools/porymap/README.md).** O editor de mapas está padronizado para as seis IAs. O kit verifica a origem nas duas edições e lista as diferenças da grade para a montagem. A instalação não muda o player nem os hashes da Gen 1–4.
 
+**[Aviso permanente #278 · IAs 1 a 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278)** · Use o [projeto dos 2.050 mapas](../Porymap/README.md). Toda edição no Porymap exige, no mesmo PR, o ZIP atualizado, Normal e Hard `.gba` em `roms/`, montagem e provas. Confira o par com `python3 tools/porymap/migrar.py conferir`.
+
 **17/12 · [IA 4 · Conferência do cartão publicado](provas-gen1-4/ia4/paginas-estojo/README.md#recompensas-dos-oito-líderes-extras).** Em `faecea6f`, [Jogar e Baixar](provas-gen1-4/ia4/paginas-estojo/pages-266.json) coincidem com Normal `b0607e50` e Hard `148f29e7`. A prova das recompensas usa os arquivos do #235. Somente testes e documentação mudaram.
 
 17/12 · [IA 3 · Leitura da água à esquerda da saída sul](provas-gen1-4/ia3/rota114/divisas/README.md). Aplicar a [câmera](../mods/hoenn/gen1-4-camera-114/README.md) após a foz do #264. O par de entrada `cf732c4d` e `73610dd5` gera Normal `e9588068` e Hard `50f35691`. O player local deve montar os mesmos bytes. Para obter os arquivos históricos, desfazer primeiro a câmera e depois a foz. O cartão, o GPS e o Continue mantêm suas posições.

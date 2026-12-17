@@ -22,6 +22,10 @@ def read(data, pos, size):
 
 
 def unpack_tiles(data, offset):
+    if read(data, offset, 1)[0] & 15 in (1, 5, 6):
+        from smol import decode
+
+        return decode(data, offset)
     # GBA LZ77, com referências que podem se sobrepor.
     header = int.from_bytes(read(data, offset, 4), "little")
     size = header >> 8
@@ -64,6 +68,14 @@ def save_bank(folder, data, offset, count, capacity, stride, active_pals):
         tiles = unpack_tiles(data, pointer(data, offset + 4))
     else:
         tiles = source(4, capacity * 32)
+    palettes = [
+        read(data, pointer(data, offset + 8) + i * 32, 32)
+        if i in active_pals else bytes(32) for i in range(16)
+    ]
+    save_art(folder, tiles, capacity, palettes, active_pals.start)
+
+
+def save_art(folder, tiles, capacity, palettes, first):
     if len(tiles) > capacity * 32:
         raise ValueError("Tiles excedem o banco")
     # 4 bpp em blocos de 8×8, 16 blocos por linha do PNG indexado do editor.
@@ -79,17 +91,12 @@ def save_bank(folder, data, offset, count, capacity, stride, active_pals):
         pixels[pos] = byte & 15
         pixels[pos + 1] = byte >> 4
     image = Image.frombytes("P", (128, capacity // 2), bytes(pixels))
-    for i in range(16):
-        palette = (
-            read(data, pointer(data, offset + 8) + i * 32, 32)
-            if i in active_pals
-            else bytes(32)
-        )
+    for i, palette in enumerate(palettes):
         colors = [
             tuple(((word >> k) & 31) * 255 // 31 for k in (0, 5, 10))
             for (word,) in iter_unpack("<H", palette)
         ]
-        if i == active_pals.start:
+        if i == first:
             image.putpalette(bytes(c for color in colors for c in color))
         write(
             folder,

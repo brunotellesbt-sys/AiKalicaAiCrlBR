@@ -1,0 +1,196 @@
+"""Testes sem visitas no jogo. O Porymap trabalha numa cópia descartável do canal 96.8."""
+
+from hashlib import sha256
+import json
+import os
+import subprocess
+from pathlib import Path
+from struct import pack_into, unpack_from
+from tempfile import TemporaryDirectory
+import unittest
+from zipfile import ZipFile
+
+from aplicar_edicoes import patch
+from campanha import Campaign
+from mapa import pointer
+from migrar import ARCHIVE, ROOT, START, build, check_archive, export, filename, pair
+from testar import execute
+
+
+def save_in_xvfb(root, folder, marker):
+    # O teclado fica restrito ao servidor X temporário, mesmo com desktop aberto.
+    env = dict(os.environ, XDG_DATA_HOME=str(root / "data"), XDG_CONFIG_HOME=str(root / "config"),
+               QT_QPA_PLATFORM="xcb")
+    script = """
+        porymap "$1" >"$2" 2>&1 &
+        editor=$!
+        trap 'kill "$editor" 2>/dev/null || true' EXIT
+        for i in $(seq 1 200); do
+            grep -qF "$3" "$2" && break
+            kill -0 "$editor" || exit 1
+            sleep 0.1
+        done
+        grep -qF "$3" "$2"
+        xdotool search --sync --onlyvisible --pid "$editor" --name "$4" windowfocus --sync key ctrl+s
+        for i in $(seq 1 100); do
+            if ! cmp -s "$1/data/layouts/J1835/map.bin" "$5"; then
+                sleep 1
+                exit 0
+            fi
+            sleep 0.1
+        done
+        exit 1
+    """
+    log = root / "log"
+    before = root / "antes.bin"
+    before.write_bytes((folder / "data/layouts/J1835/map.bin").read_bytes())
+    proc = subprocess.run(["xvfb-run", "-a", "-s", "-screen 0 1680x1050x24 -nolisten tcp",
+                           "sh", "-ec", script, "teste", folder, log, marker, START, before],
+                          env=env, timeout=45)
+    text = log.read_text(errors="replace")
+    if proc.returncode or "ERROR" in text or "Porymap v6.3.1" not in text:
+        raise RuntimeError(text)
+
+
+class CampaignProject(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        temp = TemporaryDirectory()
+        cls.addClassCleanup(temp.cleanup)
+        cls.root = Path(temp.name)
+        cls.project = cls.root / "edicao"
+        cls.roms = pair(ROOT / "roms")
+        export(cls.project, cls.roms)
+        check_archive(cls.project, ARCHIVE)
+
+    def test_all_maps_and_aliases(self):
+        for ed, rom in self.roms.items():
+            game = Campaign(rom)
+            self.assertEqual((len(game.names), len(game.layouts)), (2050, 1760), ed)
+            self.assertEqual(game.lids[96, 8], 1835)
+            for key, header in game.headers.items():
+                lid = game.lids[key]
+                offset = pointer(rom, pointer(rom, header) + 12)
+                dims = unpack_from("<II", rom, game.layouts[lid])
+                n = 2 * dims[0] * dims[1]
+                self.assertEqual((self.project / f"data/layouts/J{lid}/map.bin").read_bytes(),
+                                 rom[offset:offset+n], (ed, key))
+
+    def test_block_unpublished_and_shared_changes(self):
+        with self.assertRaises(ValueError):
+            patch(self.roms["Normal"], self.project, {"src/data/wild_encounters.json"})
+        game = Campaign(self.roms["Hard"])
+        seen = set()
+        for lid in game.lids.values():
+            if lid in seen:
+                with self.assertRaisesRegex(ValueError, "compartilhada"):
+                    patch(game.data, self.project, {f"data/layouts/J{lid}/map.bin"})
+                break
+            seen.add(lid)
+        else:
+            self.fail("Faltou controle de grade compartilhada")
+
+    def test_reject_padding_between_banks(self):
+        game = Campaign(self.roms["Normal"])
+        for lid, (cut, primary, _) in game.limits.items():
+            if primary < cut and list(game.lids.values()).count(lid) == 1:
+                path = f"data/layouts/J{lid}/map.bin"
+                target = self.root / "padding" / path
+                target.parent.mkdir(parents=True)
+                cells = bytearray((self.project / path).read_bytes())
+                pack_into("<H", cells, 0, primary)
+                target.write_bytes(cells)
+                with self.assertRaisesRegex(ValueError, "fora dos bancos"):
+                    patch(game.data, self.root / "padding", {path})
+                return
+        self.fail("Faltou controle de preenchimento")
+
+    def test_real_editor_to_both_cartridges(self):
+        root = self.root / "teste"
+        folder = root / "projeto"
+        with ZipFile(ARCHIVE) as archive:
+            archive.extractall(folder)
+        grid = folder / "data/layouts/J1835/map.bin"
+        cells = bytearray(grid.read_bytes())
+        old = unpack_from("<H", cells, 16)[0]
+        changed = old ^ 0x400
+        expected = json.loads((folder / "journey/origem.json").read_bytes())["mapas"]
+        names = [v[0] for v in expected.values()]
+        (folder / "porymap.user.cfg").write_text(
+            f"recent_map_or_layout={START}\nuse_encounter_json=1\ncustom_scripts=ensaio.js:1\n")
+        js = folder / "ensaio.js"
+        js.write_text(f"""
+export function onMapOpened(name) {{
+    if (name !== "{START}" || map.getWidth() !== 7 || map.getHeight() !== 31) return;
+    const names = new Set(utility.getMapNames());
+    if ({json.dumps(names)}.some(n => !names.has(n))) throw new Error("Mapa ausente");
+    if (utility.getLayoutNames().length !== 1760 || utility.getTilesetNames().length !== 189) return;
+    if (map.getNumPrimaryTilesetMetatiles() !== 512 || map.getMetatileBehavior(44) !== 21) return;
+    if (map.getMetatileBehaviorName(44) !== "MB_OCEAN_WATER") return;
+    if (map.getBlock(1,1).rawValue !== {old}) return;
+    map.setBlock(1,1,{changed},true,true);
+    utility.log("PORYMAP_ROM " + map.getBlock(1,1).rawValue);
+}}
+""")
+        marker = f"PORYMAP_ROM {changed}"
+        pack_into("<H", cells, 16, changed)
+        if os.getenv("PORYMAP_CTRL_S") == "1":
+            save_in_xvfb(root, folder, marker)
+            self.assertEqual(grid.read_bytes(), cells)
+        else:
+            execute("porymap", root, folder, marker)
+            grid.write_bytes(cells)
+        js.unlink()
+        (folder / "porymap.user.cfg").write_bytes((self.project / "porymap.user.cfg").read_bytes())
+        with self.assertRaisesRegex(ValueError, "J1835"):
+            check_archive(folder, ARCHIVE)
+        out = root / "saida"
+        build(folder, out, self.roms)
+        for ed, original in self.roms.items():
+            game = Campaign(original)
+            at = pointer(original, game.layouts[1835] + 12) + 16
+            expected = bytearray(original)
+            pack_into("<H", expected, at, changed)
+            saved = (out / "roms" / filename(ed)).read_bytes()
+            self.assertEqual(sha256(saved).digest(), sha256(expected).digest())
+            self.assertNotEqual(saved, original)
+
+    def test_events_and_scripts_survive_moving_existing_events(self):
+        # Controle em memória, sem entrar no mapa. O índice contém endereços reais.
+        key = (37, 8)
+        for source in self.roms.values():
+            game = Campaign(source)
+            path = f"data/maps/{game.names[key]}"
+            obj = json.loads((self.project / path / "map.json").read_bytes())
+            scripts = (self.project / path / "scripts.inc").read_text()
+            labels = {obj["journey_map_scripts"]}
+            for kind in ("object_events", "warp_events", "coord_events", "bg_events"):
+                event = obj[kind][0]
+                event["x"] += 1
+                labels.update(ev["script"] for ev in obj[kind] if "script" in ev)
+            for label in labels - {"NULL"}:
+                self.assertIn(f".equ {label}, 0x{label.split('_')[-1]}\n", scripts)
+            target = self.root / "posicoes" / path / "map.json"
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(json.dumps(obj))
+            changed = patch(source, self.root / "posicoes", {path + "/map.json"})
+            self.assertEqual(Campaign(changed).map(key), obj)
+            self.assertEqual(sum(a != b for a, b in zip(source, changed, strict=True)), 4)
+
+    def test_event_has_to_match_the_same_map(self):
+        game = Campaign(self.roms["Normal"])
+        key = next(k for k in game.headers if game.map(k)["warp_events"])
+        path = f"data/maps/{game.names[key]}/map.json"
+        original = self.project / path
+        folder = self.root / "evento"
+        target = folder / path
+        target.parent.mkdir(parents=True)
+        obj = json.loads(original.read_bytes())
+        obj["warp_events"][0]["x"] = 65536
+        target.write_text(json.dumps(obj))
+        with self.assertRaises(ValueError):
+            patch(game.data, folder, {path})
+
+
+if __name__ == "__main__":
+    unittest.main()

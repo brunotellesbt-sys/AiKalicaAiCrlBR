@@ -1,0 +1,76 @@
+# Journey Gen 1–4 no Porymap
+
+**[Baixar o projeto](Journey-Gen1-4.zip)** · [Instalar o editor 6.3.1](../tools/porymap/README.md) · [Índice dos mapas](../tools/porymap/mapas.tsv)
+
+> [!IMPORTANT]
+> **[Aviso permanente #278 para as seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278)**
+> Toda edição feita no Porymap precisa estar jogável nas duas ROMs **no mesmo PR**. Entregue o projeto atualizado, os dois arquivos `.gba` em `roms/`, hashes, montagem reproduzível e provas. Se faltar uma mudança em qualquer edição, corrija antes do merge.
+
+## Abrir
+
+Extraia o ZIP inteiro em uma pasta nova. No Porymap, escolha **File → Open Project** e selecione a pasta que contém `porymap.project.cfg`, `data` e `src`. Cada IA usa uma cópia própria fora de `Porymap/`. O projeto abre no canal da Rota 114, último trecho criado. Revise apenas a área da tarefa e use as provas arquivadas das demais.
+
+Para obter a mesma pasta a partir dos arquivos da última `main`, execute na raiz do repositório com Python 3.11 ou superior e Pillow.
+
+```sh
+python3 tools/porymap/instalar.py
+export PATH="$HOME/.local/bin:$PATH"
+python3 tools/porymap/migrar.py conferir
+python3 tools/porymap/migrar.py exportar .local/porymap/minha-copia
+porymap .local/porymap/minha-copia
+```
+
+O comando `conferir` verifica o SHA-256 de cada ROM, extrai os mapas das duas e compara os arquivos com o ZIP. O comando `exportar` cria uma nova pasta de trabalho. Concilie qualquer diferença com a versão atual antes de editar.
+
+## Levar uma edição para o jogo
+
+1. Confira a `main` e os PRs abertos. Identifique grupo, número, layout, recursos compartilhados e coordenadas. Salve no Porymap com **Ctrl+S** e feche o projeto.
+2. Monte em uma pasta nova, fora da cópia de trabalho. Estes comandos preservam as ROMs de origem.
+
+```sh
+python3 tools/porymap/migrar.py montar .local/porymap/minha-copia .local/porymap/saida
+python3 tools/porymap/migrar.py --roms .local/porymap/saida/roms --zip .local/porymap/saida/Porymap/Journey-Gen1-4.zip conferir
+```
+
+3. Confira `saida/montagem/manifest.json`, os arquivos alterados e os hashes de entrada e saída. Quando há edição, a pasta contém os BPS de ida e volta de cada versão. A ferramenta aplica e verifica os patches e relê os mapas das duas ROMs. Qualquer diferença pendente impede a conclusão.
+4. Integre os patches e o manifesto na [montagem acumulada](../tools/hoenn/verify_gen1_4_atlas_campaign.py). Atualize a [seleção dos downloads](../tools/hoenn/gen1_4_downloads.py) e as versões do player seguindo a [entrega do par](../roms/README.md#entrega-de-cada-pr). Copie as duas Gen 1–4 verificadas de `saida/roms/` para `roms/` e o ZIP de `saida/Porymap/` para `Porymap/`. Atualize as duas linhas de `roms/SHA256SUMS`, preservando a Gen 1–9. O arquivo de somas da saída contém apenas duas linhas.
+5. Rode `python3 tools/porymap/migrar.py conferir` na raiz novamente. No mGBA, teste **somente os trechos modificados** em Normal e Hard. Registre antes e depois, ida e volta, SAVE, reinício e Continue. Inclua os hashes e as provas no PR. Se a base avançar, repita a integração sobre a nova versão. A IA autora responde pela entrega e a IA 1 confere o par publicado.
+
+## O que o projeto contém
+
+| Dados ativos compartilhados por Normal e Hard | Quantidade |
+| --- | ---: |
+| Mapas em 100 grupos | 2.050 |
+| Layouts distintos, com grades e bordas | 1.760 |
+| Conjuntos gráficos no editor | 189 |
+| Conexões entre mapas | 1.734 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 5.268 + 3.118 + 679 + 1.549 |
+| Pontos de retorno após derrota | 42 |
+| Tabelas nativas de encontros | 654 |
+| Listas da campanha em `journey/` | 1.007 + 1.821 |
+
+`journey/origem.json` liga cada grupo e número ao nome e layout ativo. As referências compartilhadas são preservadas. O formato comum acomoda os bancos Emerald e FireRed sem mudar os IDs da grade. Há 415 prévias estáticas de objetos. Gráficos variáveis, animações, paletas por horário e fases da história dependem da execução do jogo. Cada mapa tem um arquivo `scripts.inc` com os endereços da tabela do mapa e dos scripts associados aos eventos. Os identificadores são referências à ROM. A implementação dos scripts continua no jogo. A [lista de 240 comportamentos](../tools/porymap/metatile_behaviors.h) identifica por nome terrenos como água, cachoeira, saltos e escadas. Código, batalhas e lógica de progressão continuam na montagem da campanha. O ZIP é o projeto de mapas, e a ROM continua sendo o arquivo para jogar.
+
+### Limites da montagem direta
+
+O conversor aceita grade, colisão, altura e bordas de mesmo tamanho. Também aceita posição e elevação de eventos existentes, raio de movimento, alcance de treinador, destino de porta fixa, deslocamento de conexão e permissões de bicicleta, fuga, corrida e exibição do nome do mapa. A releitura precisa reproduzir a edição por inteiro.
+
+Para novos mapas, redimensionamento, grades compartilhadas, eventos novos, scripts, gráficos e encontros, integre a alteração na etapa específica da campanha. Confira cada referência afetada. Reexporte o par montado para outro ZIP e compare com a edição pretendida antes de substituir o projeto. Guarde a cópia de trabalho até a conferência final.
+
+```sh
+python3 tools/porymap/migrar.py --roms .local/par-final --zip .local/projeto-final.zip empacotar
+```
+
+## Prova da migração inicial
+
+Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4fafcedbed3e0a5f3e8e1d2111fc2377a398), com o guia de insígnias do #276 e o aviso do #277. A montagem sem edições reproduziu as duas ROMs e o ZIP byte a byte. Este registro é histórico. Para a versão vigente, consulte [as somas de distribuição](../roms/SHA256SUMS).
+
+| Arquivo | SHA-256 na migração |
+| --- | --- |
+| Normal | `78a573e4783b41485178945c4736c6e485b198df27da4f798a9bab69c52e3d09` |
+| Hard | `0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0` |
+| Journey-Gen1-4.zip | `c53fbe2a8e728efabcbab0fd8d5406fc769f8d8521d794bf5b2e53df4ea49e0a` |
+
+O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.050 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
+
+A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.658 arquivos da exportação inicial com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
