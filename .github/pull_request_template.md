@@ -2,6 +2,10 @@
 
 <!-- Descreva o efeito para quem joga, a base usada, os testes e as limitações. -->
 
+## [Aviso permanente #272 · Trabalho entre as seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)
+
+- [ ] Se dependi de outra IA, conferi os PRs em andamento, completei a parte que faltava e retomei minha tarefa. Registrei aqui o que assumi e como testei a integração.
+
 ## Gen 1–4 · [Alerta às seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)
 
 - [ ] Revisei a última main, preservei as entregas das outras IAs e conferi Normal e Hard.

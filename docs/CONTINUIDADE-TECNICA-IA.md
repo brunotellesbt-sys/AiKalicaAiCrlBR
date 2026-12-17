@@ -1,3 +1,7 @@
+## 17/12/2026 · [Aviso permanente às seis IAs sobre dependências](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)
+
+A orientação do #256 está fixada no GitHub e em destaque no [guia das IAs](../AGENTS.md) e no [plano](../Aqui/PLANO-SEIS-IAS-GEN1-4.md). Se uma tarefa depender de outra IA, complete a parte necessária e prossiga com a sua. A atualização é documental. As ROMs da `main` em `85edc826` mantêm os [hashes](../roms/SHA256SUMS) da Normal `b0607e50` e da Hard `148f29e7`.
+
 ## 17/12/2026 · IA 2 · Escolha da edição no navegador
 
 Os [downloads do Pages](../Aqui/provas-ia2-gen1-4/publicacao-268/pages.json) conferem com a main `faecea6f`. Se a rede falhar antes de aparecer a lista, [Retry editions](../Aqui/provas-ia2-gen1-4/publicacao-268/README.md) recupera o seletor. O novo teste usa uma aba isolada e preserva as cinco inicializações reais. Nenhum arquivo de jogo mudou.

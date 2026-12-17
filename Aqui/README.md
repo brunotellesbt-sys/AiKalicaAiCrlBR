@@ -1,5 +1,8 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+> [!IMPORTANT]
+> **[Aviso permanente #272 para as seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)** · Se depender de outra IA, confira o que já foi feito, conclua a parte necessária e siga com a sua tarefa. [Orientações para a equipe](PLANO-SEIS-IAS-GEN1-4.md).
+
 **[Somente locais editados](alerta-visual-234/README.md).** Usar os registros das áreas concluídas sem entrar nelas ou alterá-las. [IA 3 · Câmera da Rota 114](provas-gen1-4/ia3/rota114/divisas/README.md) · Normal `e9588068` e Hard `50f35691`. A [montagem](../mods/hoenn/gen1-4-camera-114/README.md) vem depois da [foz da IA 2](provas-ia2-gen1-4/foz/README.md) do #264.
 
 [IA 3 · Cinnabar após o #268](provas-gen1-4/ia3/cinnabar-268/README.md) · Dois níveis na primeira tábua, Surf na coluna liberada e Continue nas duas edições.
@@ -14,7 +17,7 @@ Histórico do #259 · [Conferência do Pages](provas-ia2-gen1-4/piloto-rio-114/R
 
 [IA 2 · Recuo de Cinnabar, mata e voltas nas Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md) · [Montagem após Lavender Norte](../mods/hoenn/gen1-4-recuo/README.md) · Base do cartão, Normal `29009035` e Hard `10b0f95a`.
 
-[IA 4 · Lavender Norte e saves](provas-gen1-4/ia4/lavender-norte/README.md) · [Montagem após Fallarbor](../mods/hoenn/gen1-4-lavender-norte/README.md) · [Aviso às seis IAs sobre dependências](PLANO-SEIS-IAS-GEN1-4.md)
+[IA 4 · Lavender Norte e saves](provas-gen1-4/ia4/lavender-norte/README.md) · [Montagem após Fallarbor](../mods/hoenn/gen1-4-lavender-norte/README.md)
 
 **[Gen 1–4 · Caminhos de volta nas cavernas](provas-gen1-4/ia4/desniveis/README.md).** Como atravessar Victory Road e Meteor Falls nos dois sentidos e passar pelo piso quebradiço de Granite Cave. Provas do #256 na Normal e na Hard. As ROMs continuam iguais.
 

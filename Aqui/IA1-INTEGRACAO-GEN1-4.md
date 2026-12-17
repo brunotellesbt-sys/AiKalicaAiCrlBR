@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[Aviso permanente #272](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)** · Quando uma entrega depender de outra IA, complete a parte necessária e continue a sua tarefa. Antes de integrar, confira se os PRs relacionados preservam o trabalho de ambas as frentes.
+
 **17/12 · IA 2 · [Seletor de edição no Pages](provas-ia2-gen1-4/publicacao-268/README.md).** A câmera e o cartão chegaram aos downloads Normal `b0607e50` e Hard `148f29e7`. O teste de recuperação do player exige que a lista possa ser carregada de novo sem iniciar o jogo padrão. Preservar os hashes das duas ROMs.
 
 **17/12 · Ordem atual.** Foz do #264 → câmera do #265 → páginas do cartão do #266. O [teste da IA 2](provas-gen1-4/ia4/paginas-estojo/README.md) abre o cartão em 96.8 (2,30) com o par integrado, sem sair do local editado. O par final é Normal `b0607e50` e Hard `148f29e7`. As capturas do cartão anterior continuam relacionadas à montagem sem a câmera.
