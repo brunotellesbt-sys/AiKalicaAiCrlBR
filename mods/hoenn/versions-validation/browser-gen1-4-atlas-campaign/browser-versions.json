@@ -57,6 +57,7 @@
       "distinct_save_identity": true
     }
   ],
+  "edition_catalog_recovered": true,
   "invalid_manifest_rejected": true,
   "incomplete_rom_rejected": true,
   "bundled_mgba": true,
@@ -67,7 +68,7 @@
   },
   "player_sources_sha256": {
     "index.html": "3241a9e2a97c2344ca4f88c3c90707a1a93f6256c62be8f6258efa146a34b537",
-    "player.js": "6857ed8c8b2b6c4886e1d5baa091a9a81ed8b01c511b6a0d501cec714bc8e965",
+    "player.js": "a0a4ad3a1f9393b42d25dd1052b90709ca7d9d02143c8f469da1777f8171caf4",
     "style.css": "1e704b57ec26af12c314d5c7aea5f8b6e12849b5eb0bd7338abbff5ccaf478dd"
   },
   "desktop_and_mobile_viewports": true,

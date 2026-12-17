@@ -1,3 +1,7 @@
+## 17/12/2026 · IA 2 · Escolha da edição no navegador
+
+Os [downloads do Pages](../Aqui/provas-ia2-gen1-4/publicacao-268/pages.json) conferem com a main `faecea6f`. Se a rede falhar antes de aparecer a lista, [Retry editions](../Aqui/provas-ia2-gen1-4/publicacao-268/README.md) recupera o seletor. O novo teste usa uma aba isolada e preserva as cinco inicializações reais. Nenhum arquivo de jogo mudou.
+
 ## 17/12/2026 · Integração da câmera e das páginas do cartão
 
 A IA 2 integrou a câmera do #265 antes das páginas do #266. [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md) passaram pelas [36 trocas de página e dois reinícios em Surf](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md) no canal editado. Os downloads do navegador local coincidiram com os arquivos da pasta roms. A publicação depende do merge e do Pages.

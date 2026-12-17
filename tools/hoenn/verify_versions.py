@@ -18,6 +18,8 @@ def verify_browser(release, *, review=None, report_path=None):
     report=json.loads(report_path.read_text())
     assert report['passed'] is True and report['bundled_mgba'] is True
     assert report['invalid_manifest_rejected'] and report['incomplete_rom_rejected']
+    if release.get('validation_scope') == 'gen1-4-atlas-campaign':
+        assert report.get('edition_catalog_recovered') is True, 'Missing edition selector recovery test'
     expected={r['file']:r['sha256'] for r in release['variants']}
     if release.get('validation_scope') in TEST_EDITION_SCOPES:
         assert report['stale_test_edition_rejected']
