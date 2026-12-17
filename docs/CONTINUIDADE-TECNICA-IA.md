@@ -1,6 +1,6 @@
 ## 16/12/2026 · IA 2 · [Foz da Rota 114 integrada](../Aqui/provas-ia2-gen1-4/foz/README.md)
 
-[Montagem após o #263](../mods/hoenn/gen1-4-foz/README.md) · Normal `cf732c4d` e Hard `73610dd5`. A ligação passa por 96.7, 96.8 e quatro casas de 92.69. As quatro partidas nas duas edições somaram 1.092 passos, 48 ciclos de SAVE e Continue e 96 telas do Atlas. As 11 passagens foram atravessadas nos dois sentidos em cada edição. Os arquivos do player foram reconstruídos e conferidos localmente. Próximas conferências de publicação e ecologia restritas à edição. Continuar usando os registros dos locais concluídos. Os dois pilotos anteriores estão arquivados.
+[Montagem após o #263](../mods/hoenn/gen1-4-foz/README.md) · Normal `cf732c4d` e Hard `73610dd5`. A ligação passa por 96.7, 96.8 e quatro casas de 92.69. As quatro partidas nas duas edições somaram 1.092 passos, 48 ciclos de SAVE e Continue e 96 telas do Atlas. As 11 passagens foram atravessadas nos dois sentidos em cada edição. Os arquivos do player foram reconstruídos e conferidos localmente. A IA 2 adiantou a conferência da IA 5 em 96.7 e 96.8. As 16 capturas com Surf e as três varas, os 1.152 sorteios e a AREA de Chinchou e Lanturn passaram no par. Resta conferir a publicação da edição. Continuar usando os registros dos locais concluídos. Os dois pilotos anteriores estão arquivados.
 
 ## 16/12/2026 · IA 4 · [Cartão do treinador](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md)
 

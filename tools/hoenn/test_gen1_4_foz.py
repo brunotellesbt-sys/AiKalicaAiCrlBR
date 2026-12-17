@@ -232,6 +232,57 @@ class Estuary(unittest.TestCase):
                     all(any(a == p for a, b in borders) for p in M["F"]["PORTS"])
                 )
 
+    def test_estuary_encounters_and_saves(self):
+        with ZipFile(PROOF / "pesca.zip") as z, ZipFile(PROOF / "provas.zip") as seeds:
+            for ed, row in META.items():
+                report = json.loads(z.read(f"{ed}/resultados.json"))
+                self.assertEqual(report["rom"], row["rom_sha256"])
+                for number, count in [(7, 563), (8, 142)]:
+                    room = report["salas"][str(number)]
+                    seed = seeds.read(room["origem"])
+                    self.assertEqual(digest(seed), room["sha"])
+                    self.assertEqual(room["agua"], count)
+                    for phase, expected in [
+                        (0, {"170"}),
+                        (6, {"170", "171"}),
+                        (12, {"171"}),
+                    ]:
+                        for method in (1, 3):
+                            rolls = room["sorteios"][f"{phase}-{method}"]
+                            self.assertEqual(set(rolls), expected)
+                            self.assertEqual(sum(rolls.values()), 48)
+                    for item in (0, 709, 710, 711):
+                        record = room["capturas"][str(item)]
+                        self.assertEqual(record["especie"], 171 if item == 711 else 170)
+                        path = f"{ed}/96-{number}/{item}/"
+                        save = z.read(path + "captura.sav")
+                        self.assertEqual(digest(save), record["save"])
+                        old, current = slots(save)
+                        self.assertEqual(old, slots(seed)[1])
+                        mid, x, y, mode = record["posicao"]
+                        self.assertEqual((mid, mode), (0x6000 + number, 8))
+                        self.assertEqual(
+                            struct.unpack_from("<hhBB", current[1], PAYLOAD),
+                            (x, y, 96, number),
+                        )
+                        for label in ("inicio", "batalha", "captura", "continue"):
+                            self.assertEqual(
+                                digest(z.read(path + label + ".png")),
+                                record["imagens"][label],
+                            )
+                for species in (170, 171):
+                    dex = report["area"][str(species)]
+                    self.assertEqual(dex["passos_zoom"], 2 * dex["registros"])
+                    (marker,) = dex["mapas"]
+                    self.assertEqual(marker[:3], [29, 26, 71])
+                    with Image.open(
+                        BytesIO(z.read(f"{ed}/campanha-{species}-mapa-29.png"))
+                    ) as pic:
+                        self.assertEqual(
+                            pic.convert("RGB").getpixel(tuple(marker[-2:])),
+                            (255, 214, 33),
+                        )
+
     def test_continue_only_replaces_obsolete_cells(self):
         import ctypes
         import subprocess

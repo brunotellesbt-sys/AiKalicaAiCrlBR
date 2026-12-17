@@ -37,9 +37,25 @@ A imagem abaixo é uma vista composta de câmeras do mGBA. O percurso e os salva
 | ![Foz na Normal](Normal-96-7.png) | ![Canal na Normal](Normal-96-8.png) |
 | ![Foz na Hard](Hard-96-7.png) | ![Canal na Hard](Hard-96-8.png) |
 
+## Surf, pesca e Pokédex
+
+As duas salas novas usam a tabela da Rota 114. As 563 casas aquáticas da foz e as 142 do canal têm gatilho de encontro. As duas espécies aparecem na AREA com o pino regional da Rota 114 em (26,71). Esse pino indica a rota inteira. O marcador do jogador no Atlas acompanha a curva local da foz.
+
+| Insígnias simuladas | Espécies sorteadas em Surf e na pesca | Capturas pelo controle em cada mapa e edição |
+| --- | --- | --- |
+| 0 | Chinchou | Chinchou em Surf, Old Rod e Good Rod |
+| 6 | Chinchou e Lanturn | Somente sorteios nesta fase |
+| 12 | Lanturn | Lanturn com Super Rod |
+
+As **16 capturas** usaram cópias das baterias gravadas durante a travessia sem Waterfall. O teste começa em (23,15) da foz ou (2,3) do canal. No Surf só vai até a casa à direita e volta. Na pesca o jogador permanece na casa inicial. Em cada tentativa bem-sucedida, o mGBA gravou pelo menu, reiniciou, carregou com Continue e confirmou a espécie capturada e a posição em Surf. Para acelerar, o teste habilitou a Pokédex e o texto rápido, preparou insígnias, varas e uma Master Ball e retirou o repelente na busca. Os saves de origem ficaram intactos.
+
+As rotinas de seleção do jogo fizeram 48 sorteios por fase, método, mapa e edição, totalizando **1.152 sorteios** em amostra separada. O teste da AREA percorreu as 12 posições de cada ficha nos dois sentidos pelo menu, sem viajar aos mapas indicados. Não medimos raridade, dificuldade ou acesso às varas na campanha.
+
+[Script de reprodução](pesca.py) · [16 baterias, telas e resultados por edição](pesca.zip). As subpastas 0, 709, 710 e 711 correspondem a Surf, Old Rod, Good Rod e Super Rod. O arquivo de cada edição identifica a bateria de origem no ZIP da travessia.
+
 ## Reprodução
 
-Na raiz do repositório, com Python 3, Pillow, um compilador C e libmgba, usar uma pasta temporária vazia. O primeiro teste lê as provas gravadas. Os dois scripts seguintes executam apenas o recorte editado.
+Na raiz do repositório, com Python 3, Pillow, um compilador C e libmgba, usar uma pasta temporária vazia. O primeiro teste lê as provas gravadas. Os três scripts seguintes executam apenas o recorte editado.
 
 ```bash
 set -eu
@@ -53,6 +69,7 @@ for ed in Normal Hard; do
     for modo in sem com; do
         python3 "$g/jogar.py" "$tmp/mgba.so" roms "$tmp/partidas" "$ed" "$modo"
     done
+    python3 "$g/pesca.py" "$tmp/mgba.so" "$ed" "$tmp/pesca"
     python3 "$g/quadros.py" "$tmp/mgba.so" roms "$tmp/vistas" "$ed"
 done
 ```

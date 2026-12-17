@@ -13,7 +13,7 @@ Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As foto
 
 ## 16/12 · IA 2 · [Controles permanentes para 04, 06 e 14](../provas-ia2-gen1-4/recuo/README.md)
 
-**16/12 · Controles permanentes dos casos 10 e 14.** A [foz](../provas-ia2-gen1-4/foz/README.md) tem duas aberturas no rio, cinco no canal e quatro no recife. Preservar as 11 passagens e a continuação das margens. No caso 14, consultar o [cruzamento dos 22 mapas](../provas-ia2-gen1-4/retornos-258/README.md) antes de remover um salto. A volta por outro andar também conta.
+**16/12 · Controles permanentes dos casos 10 e 14.** A [foz](../provas-ia2-gen1-4/foz/README.md) tem duas aberturas no rio, cinco no canal e quatro no recife. Preservar as 11 passagens e a continuação das margens. O [teste da pesca e da Pokédex](../provas-ia2-gen1-4/foz/README.md#surf-pesca-e-pokédex) exige os encontros aquáticos da Rota 114 nas duas salas, a persistência da captura e os pinos de Chinchou e Lanturn. No caso 14, consultar o [cruzamento dos 22 mapas](../provas-ia2-gen1-4/retornos-258/README.md) antes de remover um salto. A volta por outro andar também conta.
 
 - **06, Cinnabar (37.8).** O autor confirmou que mesmo a plataforma apoiada do #254 passava um tile do contorno à esquerda. A primeira coluna do terminal e do tablado deve ser x=5, com água em x=4. Reprovar qualquer janela cortada. Testar a porta (7,14), o barco e o Continue de (4,15) nas duas alturas. O pedestre deve voltar à primeira tábua e o Surf deve permanecer no lugar.
 - **04, Rota 104.** Em (38,15) a mata deve continuar até fora da câmera. Reprovar ondas atrás das árvores, copas interrompidas ou perda do item. Conferir a costa oeste e ida e volta pelos três vizinhos.
