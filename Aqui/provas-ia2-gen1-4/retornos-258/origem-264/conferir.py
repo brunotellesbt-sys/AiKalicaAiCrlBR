@@ -6,6 +6,7 @@ from csv import DictReader
 from hashlib import sha256
 import json
 from pathlib import Path
+from runpy import run_path
 from struct import unpack, unpack_from
 import sys
 
@@ -97,6 +98,22 @@ def compare(source, current, w):
     }
 
 
+def load_reference(roms, edition, expected):
+    """Com --roms, conferir os bytes fornecidos sem aplicar ou desfazer etapas."""
+    if roms is None:
+        reader = run_path(str(ROOT / "tools/hoenn/gen1_4_downloads.py")).get("rom_at_layer")
+        if reader is not None:
+            data = reader(ROOT, edition, "gen1-4-foz")
+        else:
+            # No próprio #264 o leitor de etapas ainda não existia.
+            data = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{edition}.gba").read_bytes()
+    else:
+        data = (roms / f"Pokemon-Journey-Gen1-4-{edition}.gba").read_bytes()
+    if sha256(data).hexdigest() != expected:
+        raise ValueError(f"{edition} não corresponde à referência do #264")
+    return data
+
+
 def verify(roms, folder=None):
     record = json.loads((HERE / "base.json").read_bytes())
     with (HERE.parent / "mapas.tsv").open(encoding="utf-8") as f:
@@ -107,8 +124,7 @@ def verify(roms, folder=None):
     ]
     same = {}
     for ed in ("Normal", "Hard"):
-        data = (roms / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
-        assert sha256(data).hexdigest() == record["roms"][ed], ed
+        data = load_reference(roms, ed, record["roms"][ed])
         ptr = {f"{g}.{n}": off for g, n, off in map_headers(data)}
         audit = json.loads((BASE / f"triagem/{ed}-depois.json").read_bytes())["triagem"]
         assert {k for k, r in audit.items() if r["sentido_unico"]} == targets.keys()
@@ -169,7 +185,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Use Python sem -O")
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--roms", type=Path, default=ROOT / "roms")
+    p.add_argument("--roms", type=Path, help="Pasta com o par exato do #264")
     p.add_argument(
         "--fonte", type=Path, help="Raiz da fonte original fixada em base.json"
     )

@@ -1,10 +1,34 @@
 """Verificações locais independentes das ROMs para o comparador da IA 2."""
 
+from hashlib import sha256
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
-from conferir import compare, profile, reach
+from unittest.mock import patch
+
+from conferir import ROOT, compare, load_reference, profile, reach
 
 
 class Guardas(unittest.TestCase):
+    def test_leitor_de_etapas_exige_referencia_exata(self):
+        expected = sha256(b"foz").hexdigest()
+        with patch("conferir.run_path") as pack:
+            reader = pack.return_value.get.return_value
+            reader.return_value = b"foz"
+            self.assertEqual(load_reference(None, "Normal", expected), b"foz")
+            reader.assert_called_once_with(ROOT, "Normal", "gen1-4-foz")
+            reader.return_value = b"outra etapa"
+            with self.assertRaises(ValueError):
+                load_reference(None, "Normal", expected)
+
+    def test_arquivo_explicito_incorreto_nao_recua_para_rom_local(self):
+        with TemporaryDirectory() as tmp, patch("conferir.run_path") as pack:
+            folder = Path(tmp)
+            (folder / "Pokemon-Journey-Gen1-4-Hard.gba").write_bytes(b"invalida")
+            with self.assertRaises(ValueError):
+                load_reference(folder, "Hard", sha256(b"foz").hexdigest())
+            pack.assert_not_called()
+
     def test_salto_so_no_sentido_permitido(self):
         # Piso em 0 e 2, salto leste no meio. A fileira inferior cria a volta.
         terrain = (3, 56, 3)

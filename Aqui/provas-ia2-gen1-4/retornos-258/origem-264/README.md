@@ -40,4 +40,4 @@ python3 "$p/conferir.py"
 python3 "$p/conferir.py" --fonte "$FONTE"
 ```
 
-Em revisões posteriores, passe `--roms` com a pasta que contém os dois arquivos da revisão `88d713d1`. O verificador rejeita outras versões.
+A referência é sempre o par do #264 (`88d713d1`). Se o projeto já tiver o leitor `rom_at_layer` do #266, o verificador desfaz em memória as etapas posteriores à foz. Confere o SHA-256 de cada ROM recuperada antes de iniciar a análise. Para conferir uma pasta externa, passe `--roms PASTA` com os dois arquivos exatos do #264. Nesse modo não há conversão nem substituição pelo par local.

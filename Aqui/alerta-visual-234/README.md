@@ -17,7 +17,7 @@ Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As foto
 
 - **06, Cinnabar (37.8).** O autor confirmou que mesmo a plataforma apoiada do #254 passava um tile do contorno à esquerda. A primeira coluna do terminal e do tablado deve ser x=5, com água em x=4. Reprovar qualquer janela cortada. Testar a porta (7,14), o barco e o Continue de (4,15) nas duas alturas. O pedestre deve voltar à primeira tábua e o Surf deve permanecer no lugar.
 - **04, Rota 104.** Em (38,15) a mata deve continuar até fora da câmera. Reprovar ondas atrás das árvores, copas interrompidas ou perda do item. Conferir a costa oeste e ida e volta pelos três vizinhos.
-- **14, retorno a pé.** Repetir Rustboro ↔ exterior de Meteor Falls e Rota 118 ↔ Rota 122 pela 123. Preservar o salto ao lado de cada passagem. Conferir os [22 mapas ainda sinalizados](../provas-ia2-gen1-4/recuo/triagem/) em jogo antes de mudar qualquer outro desnível. A ligação de Surf do caso 10 segue pendente nos downloads.
+- **14, retorno a pé.** Usar as [provas arquivadas das Rotas 115 e 123](../provas-ia2-gen1-4/recuo/README.md) para Rustboro ↔ exterior de Meteor Falls e Rota 118 ↔ Rota 122. Preservar o salto ao lado de cada passagem. A [triagem dos 22 mapas](../provas-ia2-gen1-4/retornos-258/origem-264/README.md) não exige novas visitas. Só repetir em jogo o trecho editado se a mudança afetar a passagem. A ligação de Surf do caso 10 já consta nos downloads do #264.
 
 [Testes que conferem a montagem, o terreno e os saves](../../tools/hoenn/test_gen1_4_recuo.py)
 
@@ -142,7 +142,7 @@ No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pi
 
 **Remover apenas os desníveis que deixam o trajeto inteiro disponível só para descer ou só para subir.** Preservar atalhos de salto onde exista retorno normal no próprio trajeto. Não remover todos os ledges, barreiras de história ou requisitos de habilidade.
 
-1. Para cada mapa e par de entradas, registrar A → B e B → A com os mesmos recursos e etapa de campanha. Contar a direção real de cada salto, as conexões e passagens alternativas a pé. Não considerar Fly, teleporte de teste, derrota ou recarga como volta.
+1. No trecho editado, para cada par de entradas afetado, registrar A → B e B → A com os mesmos recursos e etapa de campanha. Contar a direção real de cada salto, as conexões e passagens alternativas a pé. Não considerar Fly, teleporte de teste, derrota ou recarga como volta.
 2. Se só uma direção funcionar, simular a remoção pontual para provar que a causa é o ledge. Se a causa for outra, abrir diagnóstico separado. Onde houver retorno legítimo, manter o salto e registrar o caminho de controle.
 3. Substituir o mínimo necessário por terreno contínuo com altura, colisão e bordas corretas. Registrar mapa, coordenadas, sentidos antes/depois e um atalho preservado. Provar ambos os percursos pelos controles nas duas edições. A lista dos mapas efetivamente afetados ainda está em aberto.
 
