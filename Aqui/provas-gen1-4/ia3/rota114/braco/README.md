@@ -1,6 +1,6 @@
 # Rota 114 · Conferência do #264 e preservação do ensaio da IA 3
 
-**A versão para jogar é a do [#264](../../../../provas-ia2-gen1-4/foz/README.md).** O [Pages](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50031929563) publicou o commit `88d713d1`. Os [arquivos públicos](pages-264.json) coincidiram byte a byte com Normal `cf732c4d`, Hard `73610dd5` e o Atlas Gen 1–4. O #265 conserva esses arquivos e acrescenta verificações. Para sair da água abaixo da cachoeira, desça uma casa na extremidade oeste, vire à esquerda e contorne as pedras até o canal.
+**Registro histórico do [#264](../../../../provas-ia2-gen1-4/foz/README.md).** O [Pages](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50031929563) publicou o commit `88d713d1`. Os [arquivos públicos](pages-264.json) coincidiram byte a byte com Normal `cf732c4d`, Hard `73610dd5` e o Atlas Gen 1–4. O #265 preserva a ligação e aplica a [correção da câmera](../divisas/README.md) depois desses arquivos. Para sair da água abaixo da cachoeira, desça uma casa na extremidade oeste, vire à esquerda e contorne as pedras até o canal.
 
 ## O que foi conferido no par publicado
 

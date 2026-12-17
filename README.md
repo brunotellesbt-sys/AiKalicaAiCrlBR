@@ -1,6 +1,6 @@
 # AiKalicaAiCrlBR
 
-**[Gen 1–4 · Foz da Rota 114](Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](roms/README.md) preservam as 24 insígnias alinhadas no cartão.
+**[Gen 1–4 · Foz da Rota 114](Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](roms/README.md) preservam as 24 insígnias alinhadas no cartão. [Veja a correção dos recifes na saída sul](Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).
 
 **[Gen 1–4 · Insígnias no cartão do treinador](Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md).** As insígnias de Hoenn, Kanto e Extras ocupam os quadros numerados. O tempo de jogo e a contagem ficam visíveis. Use R ou Select para avançar e L para voltar. [Baixar Normal e Hard](roms/README.md).
 

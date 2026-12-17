@@ -1,5 +1,7 @@
 # Registro de erros
 
+17/12 · [IA 3 · Recifes que apareciam no canto sudoeste do canal](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md). A consulta de dois vizinhos terminava uma coluna antes de alcançar a água real. O teste compara as duas direções, oito fases de animação e os saves antigos nas duas edições.
+
 17/12 · [Caso 10 · Conferência do #264](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md). O Pages publicou Normal `cf732c4d` e Hard `73610dd5`. O #265 verifica as quatro saídas pelo recife 92.69 e guarda o braço de 92.74 como ensaio separado. As duas soluções usam o mapa 96.7 e a entrada do Continue em `0x4F3900`. Não empilhar os patches nem trocar os saves de teste.
 
 16/12/2026 · IA 2 · [Ligação da foz nas duas ROMs](../Aqui/provas-ia2-gen1-4/foz/README.md). A projeção nova segue o azul, o Continue atualiza os recifes e a Rota 115 fica intacta. Os bloqueios descritos abaixo se referem a etapas anteriores.

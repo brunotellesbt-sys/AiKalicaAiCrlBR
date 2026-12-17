@@ -2,6 +2,8 @@
 
 **Gen 1–4 Normal e Hard.** A margem leste dá acesso à cachoeira. Sob a queda, na ponta oeste, desça uma casa e siga à esquerda de Surf. A [foz](../Aqui/provas-ia2-gen1-4/foz/README.md) passa pela curva e desemboca na rota marítima junto à Rota 115. A volta usa o mesmo canal. [Conferência da ligação ao sul e ao norte](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md).
 
+**[Vista do canal](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).** Na descida, a água aparece abaixo da fileira de recifes à esquerda. As quatro aberturas continuam no mesmo lugar.
+
 ## Percurso histórico pelo Western River
 
 ![Mapa aplicado com os tiles nativos](images/fallarbor/river-city-panorama.png)
