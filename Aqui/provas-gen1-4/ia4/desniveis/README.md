@@ -48,7 +48,7 @@ Em 1F, retornar pelos dois subsolos, entrar em 98.11 pela escada de B2F (4,18) e
 
 Procedimento histórico do #258. Para a revisão atual, consultar os registros existentes e limitar qualquer teste novo ao trecho editado.
 
-Base `1d7b7f4706acf5b8beb29659a09ccdce6379845f`. O [manifesto de Lavender Norte](../../../../mods/hoenn/gen1-4-lavender-norte/manifest.json) fixa o par em [roms/](../../../../roms/SHA256SUMS). O código e as baterias de ensaio ficam fora da montagem. Os downloads do Pages conferidos em 16/12 coincidiram com o par da main após o [fluxo de publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49775401938).
+Base `1d7b7f4706acf5b8beb29659a09ccdce6379845f`. O [manifesto de Lavender Norte](../../../../mods/hoenn/gen1-4-lavender-norte/manifest.json) fixa o par de gravação. A conferência recupera essa etapa em memória a partir do [par atual](../../../../roms/SHA256SUMS). Se definir `IA4_ROMS_256`, forneça os arquivos exatos da gravação. Confira também [os cinco pares nos registros e os quatro desvios em estudo](../../../provas-ia2-gen1-4/retornos-258/README.md). O código e as baterias de ensaio ficam fora da montagem. Os downloads do Pages conferidos em 16/12 coincidiram com o par da main após o [fluxo de publicação](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49775401938).
 
 Na raiz, usar Python 3.11 ou superior e Pillow. Para verificar o arquivo já incluído, sem executar o emulador, usar os dois comandos abaixo.
 
@@ -58,7 +58,7 @@ python3 "$p/conferir.py"
 python3 "$p/test_conferir.py"
 ```
 
-Para refazer no mGBA, instalar também a biblioteca de desenvolvimento do mGBA e um compilador C. A última etapa substitui o arquivo de provas e a tabela de resultados após conferir as duas edições.
+Para a reprodução histórica no mGBA, apontar `IA4_ROMS_256` para o par original antes de executar os comandos e instalar também a biblioteca de desenvolvimento do mGBA e um compilador C. A última etapa substitui o arquivo de provas e a tabela de resultados após conferir as duas edições.
 
 ```bash
 set -e

@@ -2,6 +2,55 @@
 
 A [triagem da IA 2](../recuo/README.md) encontrou 42 pares de áreas com entradas e sentido único local em 22 mapas. A [IA 4](../../provas-gen1-4/ia4/desniveis/README.md) verificou o retorno após saltar em posições individuais. Os critérios são diferentes. O jogador pode voltar por outro andar ou entrar na sala por outra porta.
 
+## Nove pares nos sete mapas com alterações de grade
+
+A [comparação com a origem](origem-264/README.md) reduziu a análise a nove pares dos 42. Nas duas edições, os registros existentes mostram **cinco pares com passagens nos dois sentidos**. Os outros quatro têm desvios calculados. O [caso 14](../../alerta-visual-234/README.md) segue aberto. Nenhum salto foi removido.
+
+### Passagens no arquivo do #258
+
+O [verificador](circuitos.py) autentica o ZIP da IA 4 e a ROM de gravação. Compara terreno, comportamento das células, objetos, portas, gatilhos e conexões dos percursos com os dados de `806c4fa`. Os números dos patamares identificam a primeira casa de cada região da triagem, contando a partir de zero. Cada linha conta mudanças entre dois patamares na ordem gravada, inclusive quando a passagem percorre outro andar.
+
+| Mapa | A | B | A → B | B → A |
+| --- | ---: | ---: | ---: | ---: |
+| 24.1 · Meteor Falls | 68 | 469 | 11 | 11 |
+| 24.1 · Meteor Falls | 68 | 488 | 6 | 6 |
+| 24.1 · Meteor Falls | 488 | 469 | 6 | 5 |
+| 24.7 · Granite Cave 1F | 138 | 272 | 3 | 6 |
+| 24.9 · Granite Cave B2F | 43 | 33 | 3 | 3 |
+
+As onze voltas de Meteor Falls ocorreram em uma sessão. A contagem termina no último registro, sem ligar o fim ao começo. Em Granite Cave cada saída é independente. Três começam em um patamar intermediário e em B2F a volta depende da Mach Bike. Os números reutilizam os ensaios com recursos preparados do #258. O total histórico de 120 voltas em 166 posições acionadas por edição permanece igual. As duas posições sem ensaio em 1F seguem pendentes.
+
+### Quatro desvios a confirmar
+
+Cada [sequência](desvios.tsv) começa sobre uma casa anterior ao salto, cruza o desnível e volta à coordenada de origem. As letras L, O, N e S indicam leste, oeste, norte e sul. A coluna final indica a passagem para a próxima linha. O total considera os deslocamentos do modelo após o primeiro salto, inclusive as transições entre mapas. A duração de animações e os comandos de menu ficam de fora.
+
+| Mapa e partida | Volta calculada | Deslocamentos |
+| --- | --- | ---: |
+| 0.19 · Rota 104 (29, 51) | Pelas duas entradas de Petalburg Woods | 66 |
+| 37.33 · Rota 15 (71, 8) | Entrar na Rota 14, usar Cut em (1, 47) e voltar a oeste | 10 |
+| 24.49 · Shoal Cave (19, 3) | Com maré baixa, pelas escadas de 24.47 e 24.48 | 160 |
+| 26.14 · Battle Frontier (28, 8) | Usar Surf, descer a cachoeira e passar por Artisan Cave | 236 |
+
+O teste confere o sentido do salto, alturas, colisão, portas recíprocas, conexões, obstáculos e chegada. O objeto de Cut precisa ter o ID completo 386. A busca admite o uso das habilidades e ignora o movimento futuro de NPCs. A execução de scripts e a volta jogável ainda dependem de prova. Consulte também os [desvios da IA 4 para as 46 posições remanescentes do #258](../../provas-gen1-4/ia4/desniveis/retornos/README.md).
+
+### Repetir sem abrir o jogo
+
+Na raiz atual, o verificador da IA 4 recupera a versão #256 e a primeira triagem da IA 2 recupera o #257 em memória. O cruzamento dos percursos usa a edição distribuída e a versão de gravação. Arquivos em `roms/` e baterias são apenas lidos.
+
+```bash
+p=Aqui/provas-ia2-gen1-4/retornos-258
+a=Aqui/provas-gen1-4/ia4/desniveis
+(cd "$p" && sha256sum -c SHA256SUMS)
+python3 "$p/conferir.py"
+python3 "$a/conferir.py"
+python3 "$p/circuitos.py"
+python3 -m unittest discover -s tools/hoenn -p 'test_gen1_4_retornos.py'
+```
+
+## Cruzamento inicial por posição
+
+A tabela a seguir retrata o levantamento anterior ao cruzamento por patamar acima.
+
 O [cruzamento](mapas.tsv) combina o número do mapa e as coordenadas. Os oito mapas presentes nas duas fontes têm a mesma grade nas bases dos dois ensaios, em Normal e Hard. O teste compara também os resultados de conectividade das duas edições. As quantidades abaixo valem por edição.
 
 | Mapa | Volta observada pela IA 4 | O que falta confirmar |
@@ -16,9 +65,3 @@ O [cruzamento](mapas.tsv) combina o número do mapa e as coordenadas. Os oito ma
 | 35.115 · Dotted Hole | 6 saltos acionados com volta pendente | As passagens entre andares |
 
 São **63 posições com retorno demonstrado, 31 com salto confirmado e volta pendente e duas sem ensaio** nesses oito mapas. Os outros 14 mapas da triagem não aparecem na tabela do #258. A contagem de 120 retornos no #258 inclui mapas fora desta interseção. Preservar todos os saltos até confirmar em jogo se algum par só admite uma direção. Não usar Fly, derrota ou teleporte como retorno.
-
-Para repetir o cruzamento na raiz da revisão `65f27c46`, usar Python 3. O teste recalcula as duas triagens, confere as grades antigas e atuais e rejeita uma tabela divergente.
-
-```bash
-python3 Aqui/provas-ia2-gen1-4/retornos-258/conferir.py
-```

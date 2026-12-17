@@ -174,7 +174,8 @@ def check_tile(r, key, x, y, requirements):
     for obj in r.objects:
         if unpack_from("<HH", obj, 4) == (x, y):
             # A árvore da Rota 14 continua sendo um obstáculo sem Cut.
-            assert (key, x, y, obj[1]) == ((37, 32), 1, 47, 130), (key, x, y)
+            gfx, = unpack_from("<H", obj, 1)
+            assert (key, x, y, gfx) == ((37, 32), 1, 47, 386), (key, x, y, gfx)
             requirements.add("Cut")
     assert (word >> 12 == 1) == (kind in (19, 21))
     if kind in (19, 21):

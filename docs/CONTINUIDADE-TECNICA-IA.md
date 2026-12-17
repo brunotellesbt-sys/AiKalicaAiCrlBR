@@ -18,6 +18,12 @@ Os [downloads do Pages](../Aqui/provas-ia2-gen1-4/publicacao-268/pages.json) con
 
 A IA 2 integrou a câmera do #265 antes das páginas do #266. [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md) passaram pelas [36 trocas de página e dois reinícios em Surf](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md) no canal editado. Os downloads do navegador local coincidiram com os arquivos da pasta roms. A publicação depende do merge e do Pages.
 
+## 17/12/2026 · IA 2 · Retornos entre patamares
+
+> Continue seu trabalho, se depender de outra I.A no caminho, adiante o trabalho dela.
+
+A IA 2 ajustou os verificadores das duas frentes para recuperar #256 e #257 em memória. Os [nove pares de áreas editadas](../Aqui/provas-ia2-gen1-4/retornos-258/README.md) foram conferidos em Normal `78a573e4` e Hard `0e728a35`. Cinco têm os dois sentidos no arquivo da IA 4. Faltam provas em jogo dos quatro desvios calculados. Preservar terreno e consultar as provas de cada área antes de qualquer alteração. A migração para o Porymap segue separada no PR #279.
+
 ## 17/12/2026 · IA 4 · Caso 14 e o evento de Maxie
 
 A IA 4 estendeu a triagem da IA 2 aos [46 saltos com volta pendente](../Aqui/provas-gen1-4/ia4/desniveis/retornos/README.md). Nas duas edições, 44 trajetos calculados chegam à origem e dois ao patamar. Em 24.91, a aproximação chega a (15,21). O teste antigo começava em (16,22), que tem colisão. Com os [saves do #266](../Aqui/provas-gen1-4/ia4/desniveis/retornos/pares.tsv), a busca acha ida e volta nos oito pares de áreas. Recolocar Maxie em (16,21) impede os dois retornos de Magma Hideout. Os nove testes novos e os seis do #258 passaram. Permanecem 120 retornos demonstrados por edição. Nenhum local foi revisitado. A análise preserva [Normal `b0607e50` e Hard `148f29e7`](../roms/SHA256SUMS).

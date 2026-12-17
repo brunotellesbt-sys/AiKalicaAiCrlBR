@@ -68,7 +68,8 @@ class ReturnPaths(unittest.TestCase):
     def test_tree_is_not_an_arbitrary_passable_object(self):
         objects = self.room((37, 32)).objects
         index = next(i for i, obj in enumerate(objects) if unpack_from("<HH", obj, 4) == (1, 47))
-        objects[index] = objects[index][:1] + b"\x01" + objects[index][2:]
+        # ID 130 tem o mesmo byte inferior de 386, mas identifica outro objeto.
+        objects[index] = objects[index][:2] + b"\x00" + objects[index][3:]
         self.reject()
 
     def test_wrong_elevation_on_shoal_stairs(self):
