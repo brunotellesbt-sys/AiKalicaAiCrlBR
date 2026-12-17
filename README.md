@@ -2,7 +2,7 @@
 
 **[Gen 1–4 · Foz da Rota 114](Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](roms/README.md) preservam as 24 insígnias alinhadas no cartão. [Veja a correção dos recifes na saída sul](Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).
 
-**[Gen 1–4 · Páginas do cartão](Aqui/provas-gen1-4/ia4/paginas-estojo/README.md).** Abra o menu com Start e escolha seu nome. As setas ao lado de BADGES mostram como alternar entre Hoenn, Kanto e Extras. R ou Select avança e L volta. [Normal e Hard](roms/README.md).
+**[Gen 1–4 · Onde buscar as insígnias](Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** Abra **Start → seu nome**. Pressione **← ou →** para ver o líder, o local e se a insígnia ainda falta. R e Select avançam uma página. L volta. [Normal e Hard](roms/README.md).
 
 **[Gen 1–4 · Cinnabar e Rotas 104, 115 e 123](Aqui/provas-ia2-gen1-4/recuo/README.md).** A fachada e a plataforma recuaram um tile pela esquerda. O [Continue no cais de Cinnabar](Aqui/provas-gen1-4/ia3/cinnabar-268/README.md) mantém quem estava a pé sobre a madeira e quem usava Surf na água. A mata foi completada junto ao lago ao sul de Rustboro. Há caminhos de volta nas Rotas 115 e 123. [Normal e Hard](roms/README.md).
 

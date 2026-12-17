@@ -7,7 +7,8 @@ from runpy import run_path
 # O player aplica as etapas nesta ordem. Os testes históricos desfazem
 # apenas as que vieram depois da versão em que cada prova foi gravada.
 LAYERS = ('gen1-4-lavender-norte', 'gen1-4-recuo', 'gen1-4-estojo',
-          'gen1-4-foz', 'gen1-4-camera-114', 'gen1-4-paginas-estojo')
+          'gen1-4-foz', 'gen1-4-camera-114', 'gen1-4-paginas-estojo',
+          'gen1-4-guia-insignias')
 CURRENT = f'mods/hoenn/{LAYERS[-1]}/manifest.json'
 
 

@@ -1,5 +1,7 @@
 # Registro de erros
 
+**17/12 · IA 4 · [Faixa do guia de ginásios](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** No primeiro ensaio, a barra do nome da dupla de Mossdeep tocou a linha inferior das insígnias. A legenda final usa “TATE E LIZA”. A captura dos ícones e do contador permanece igual ao percorrer as oito posições de cada região.
+
 **17/12 · IA 2 · [Seletor de edição no Pages](../Aqui/provas-ia2-gen1-4/publicacao-268/README.md).** A câmera e o cartão chegaram aos downloads Normal `b0607e50` e Hard `148f29e7`. O teste de recuperação do player exige que a lista possa ser carregada de novo sem iniciar o jogo padrão. Preservar os hashes das duas ROMs.
 
 17/12 · [IA 3 · Recifes que apareciam no canto sudoeste do canal](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md). A consulta de dois vizinhos terminava uma coluna antes de alcançar a água real. O teste compara as duas direções, oito fases de animação e os saves antigos nas duas edições.

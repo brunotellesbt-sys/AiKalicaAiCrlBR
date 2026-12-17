@@ -12,6 +12,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 sys.path[:0] = [str(HERE.parent / p) for p in ("estojo-alinhado", "estojo")]
 from gravar import FULL, masks, visit
+sys.path.insert(0, str(ROOT / "tools/hoenn"))
+from gen1_4_downloads import rom_at_layer
 from validar import Run, capture
 
 ARCHIVE = HERE.parents[1] / "ia3/rota114/divisas/antes.zip"
@@ -29,9 +31,9 @@ def check_position(run):
 
 
 def record(core, folder, ed):
-    rom = ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba"
+    rom_data = rom_at_layer(ROOT, ed, "gen1-4-paginas-estojo")
     manifest = ROOT / "mods/hoenn/gen1-4-paginas-estojo/manifest.json"
-    digest = sha256(rom.read_bytes()).hexdigest()
+    digest = sha256(rom_data).hexdigest()
     assert digest == json.loads(manifest.read_bytes())[ed]["rom_sha256"]
     with ZipFile(ARCHIVE) as z:
         seed = json.loads(z.read(f"{ed}/{SEED}/registro.json"))
@@ -43,6 +45,8 @@ def record(core, folder, ed):
     row = {"rom": digest, "origem": key, "posicao": [96, 8, 2, 30]}
     with TemporaryDirectory() as name:
         tmp = Path(name)
+        rom = tmp / "cartao-266.gba"
+        rom.write_bytes(rom_data)
         src = tmp / "canal.sav"
         src.write_bytes(data)
         game = Run(core, rom, src, tmp, 0x081A7A31)

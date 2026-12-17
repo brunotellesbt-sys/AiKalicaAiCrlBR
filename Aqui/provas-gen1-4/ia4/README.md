@@ -1,5 +1,7 @@
 # IA 4 · Ginásios, estojo e passagens da Gen 1–4
 
+**17/12 · [Consulta das 24 insígnias](guia-insignias/README.md).** Normal `78a573e4` e Hard `0e728a35`. Os testes do cartão usam o save do #266 sem deslocamento. As setas consultam cada quadro e mostram o líder, o local e a situação.
+
 **17/12 · [Instalação compartilhada do Porymap](../../../tools/porymap/README.md).** A IA 4 testou a instalação pelo código-fonte e pelo executável em perfil limpo. O ensaio do editor alterou e restaurou uma célula artificial de 0x3002 para 0x4403. Nenhum local concluído foi aberto.
 
 **17/12 · [Recompensas dos oito líderes extras](paginas-estojo/README.md#recompensas-dos-oito-líderes-extras).** Nos registros do #235, o cartão do #266 identificou em cada edição os oito quadros que faltavam, um por revanche. A conferência usou os saves arquivados e a rotina isolada do cartão, sem entrar nos mapas.
