@@ -11,7 +11,7 @@ from runpy import run_path
 from zipfile import ZipFile
 
 from atlas_surf_truth import reference_blue_pixels
-from gen1_4_downloads import CURRENT
+from gen1_4_downloads import before_camera
 from PIL import Image
 from water_path_saves import PAYLOAD, slots
 
@@ -40,12 +40,9 @@ def position(p):
 
 def pair():
     for ed, row in META.items():
-        data = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
-        if (
-            ROOT / CURRENT != PACK / "manifest.json"
-            and digest(data) != row["rom_sha256"]
-        ):
-            raise ValueError("Recuperar a camada da foz antes de conferir")
+        data = before_camera(ROOT, ed)
+        if digest(data) != row["rom_sha256"]:
+            raise ValueError("A ROM histórica da foz não corresponde às provas do #264")
         yield ed, row, data
 
 

@@ -4,7 +4,7 @@ import json, struct, sys, unittest
 from pathlib import Path
 from runpy import run_path
 from zipfile import ZipFile
-from gen1_4_downloads import CURRENT, before_estuary
+from gen1_4_downloads import CURRENT, WITH_CARD, before_estuary
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-recuo"
@@ -25,7 +25,7 @@ def block(data, n, x, y):
 def each():
     for ed, row in MANIFEST.items():
         data = before_estuary(ROOT, ed)
-        if CURRENT in ("mods/hoenn/gen1-4-estojo/manifest.json", "mods/hoenn/gen1-4-foz/manifest.json"):
+        if CURRENT in WITH_CARD:
             card = run_path(str(PACK.parent / "gen1-4-estojo/montar.py"))
             data = card["parent"](data, ed)
         yield ed, row, data
