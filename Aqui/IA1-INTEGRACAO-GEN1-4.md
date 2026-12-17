@@ -8,6 +8,8 @@
 
 17/12 · [IA 3 · Leitura da água à esquerda da saída sul](provas-gen1-4/ia3/rota114/divisas/README.md). Aplicar a [câmera](../mods/hoenn/gen1-4-camera-114/README.md) após a foz do #264. O par de entrada `cf732c4d` e `73610dd5` gera Normal `e9588068` e Hard `50f35691`. O player local deve montar os mesmos bytes. Para obter os arquivos históricos, desfazer primeiro a câmera e depois a foz. O cartão, o GPS e o Continue mantêm suas posições.
 
+17/12 · [IA 3 · Cinnabar no par do #268](provas-gen1-4/ia3/cinnabar-268/README.md). Normal `b0607e50` e Hard `148f29e7` passaram nos dois níveis. As cinco edições abriram no site público e o par baixado coincidiu com `roms/`. O [#269 da IA 2](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/269) trata da publicação.
+
 17/12 · [Caso 10 · Conferência do #264](provas-gen1-4/ia3/rota114/braco/README.md). O Pages publicou Normal `cf732c4d` e Hard `73610dd5`. O #265 verifica as quatro saídas pelo recife 92.69 e guarda o braço de 92.74 como ensaio separado. As duas soluções usam o mapa 96.7 e a entrada do Continue em `0x4F3900`. Não empilhar os patches nem trocar os saves de teste.
 
 ## Foz da Rota 114 · Após o #263

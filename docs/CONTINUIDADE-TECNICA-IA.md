@@ -18,6 +18,12 @@ Caso 10 do #234. Na passagem entre 96.8 e 92.69, a consulta de dois vizinhos rep
 
 Em cada par, 1.092 passos, 80 travessias e 92 salvamentos pelo menu com reinício. Mais oito baterias do #264 retomadas na correção. O navegador local abriu as cinco edições e o site preparado reproduziu os downloads. As sete suítes locais tiveram 1.379 aprovações e 49 testes opcionais pulados por dependências históricas, sem falhas. A prova do Pages ainda corresponde ao #264. Conferir os novos hashes após publicação. Não revisitar as demais áreas.
 
+## 17/12/2026 · IA 3 · Cinnabar no par do #268
+
+[Provas do cais](../Aqui/provas-gen1-4/ia3/cinnabar-268/README.md) · [Teste com as baterias arquivadas](../tools/hoenn/test_cinnabar_268.py)
+
+Caso 06, mapa 37.8. Quatro partidas anteriores ao recuo retomadas em Normal `b0607e50` e Hard `148f29e7`. Na altura 3 o pedestre volta a (5,15). Na altura 1 o Surf permanece em (4,15). Ambos salvam sobre o mesmo bloco em níveis diferentes. Dez SAVEs preservam a equipe, a cópia anterior e as insígnias. Considerar a chamada de Scott no retorno pela coluna x=4. Consultar a IA 2 para as provas da porta e do barco. As ROMs continuam na camada do #266.
+
 ## 17/12/2026 · IA 2 · Publicação do #264 e conciliação com a IA 3
 
 Pedido do autor · “Continue”. A [publicação](../Aqui/provas-gen1-4/ia3/rota114/braco/pages-264.json) de `88d713d1` entregou os mesmos bytes de Normal `cf732c4d`, Hard `73610dd5` e Atlas Gen 1–4. O [#265](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md) preserva a montagem do #264. A IA 2 separou o ensaio de 92.74 e aproveitou o teste da IA 3 para verificar cada saída em 92.69 e a volta até as referências das duas rotas. São leituras das ROMs e provas anteriores. Nenhum lugar concluído foi revisitado. Manter as provas dos dois pares separadas. Próximo passo da integração após o merge do #265 é comparar novamente as somas publicadas. A auditoria de desníveis do caso 14 continua limitada aos locais editados.
