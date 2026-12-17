@@ -1,8 +1,8 @@
 # Registro de erros
 
-17/12 · [Pages encontrou dois pacotes na execução do #268](../tools/ci/README.md#publicação-do-pages-em-uma-nova-tentativa). O envio e o deploy agora usam o identificador da execução e o número da tentativa. [Verificação separada dos downloads e dos saves de Cinnabar](../Aqui/provas-gen1-4/ia3/cinnabar-268/README.md).
-
 17/12 · [IA 3 · Recifes que apareciam no canto sudoeste do canal](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md). A consulta de dois vizinhos terminava uma coluna antes de alcançar a água real. O teste compara as duas direções, oito fases de animação e os saves antigos nas duas edições.
+
+17/12 · [IA 3 · Continue na primeira tábua de Cinnabar](../Aqui/provas-gen1-4/ia3/cinnabar-268/README.md). Em (5,15) o bloco `0xF3F8` aceita dois níveis. Testar a altura do personagem ao lado da posição para identificar um retorno incorreto.
 
 17/12 · [Caso 10 · Conferência do #264](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md). O Pages publicou Normal `cf732c4d` e Hard `73610dd5`. O #265 verifica as quatro saídas pelo recife 92.69 e guarda o braço de 92.74 como ensaio separado. As duas soluções usam o mapa 96.7 e a entrada do Continue em `0x4F3900`. Não empilhar os patches nem trocar os saves de teste.
 

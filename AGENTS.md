@@ -3,7 +3,7 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
-17/12/2026 · IA 3 · [Cinnabar, caso 06](Aqui/provas-gen1-4/ia3/cinnabar-268/README.md). Para a ponta recuada em 37.8, use as quatro baterias antigas e as dez novas já registradas. A mesma tábua (5,15) aceita alturas 1 e 3. Só o pedestre antigo de (4,15) deve mudar de posição. O [Pages](tools/ci/README.md#publicação-do-pages-em-uma-nova-tentativa) deve enviar e publicar um único pacote por tentativa.
+17/12/2026 · IA 3 · [Cinnabar, caso 06](Aqui/provas-gen1-4/ia3/cinnabar-268/README.md). Para a ponta recuada em 37.8, use as quatro baterias antigas e as dez novas já registradas. A mesma tábua (5,15) aceita alturas 1 e 3. Só o pedestre antigo de (4,15) deve mudar de posição.
 
 17/12/2026 · IA 3 · [Câmera da Rota 114](Aqui/provas-gen1-4/ia3/rota114/divisas/README.md) · Aplicar a [leitura do canto](mods/hoenn/gen1-4-camera-114/README.md) sobre a foz do #264 em Normal e Hard. Reservar `0x151786…0x151789` e `0x4F3B50…0x4F3B8F`. A água abaixo do recife no lado esquerdo deve permanecer visível antes, durante e depois da travessia e no Continue. Conferir as provas do caso 10 com `test_foz_114_cameras.py`.
 

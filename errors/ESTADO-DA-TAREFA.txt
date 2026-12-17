@@ -1,11 +1,3 @@
-## 17/12/2026 · IA 3 · Cinnabar e publicação do #268
-
-[Provas do cais](../Aqui/provas-gen1-4/ia3/cinnabar-268/README.md) · [Teste com as baterias arquivadas](../tools/hoenn/test_cinnabar_268.py) · [Publicação por tentativa](../tools/ci/README.md#publicação-do-pages-em-uma-nova-tentativa)
-
-Caso 06, mapa 37.8. Quatro partidas anteriores ao recuo retomadas em Normal `b0607e50` e Hard `148f29e7`. Na altura 3 o pedestre volta a (5,15). Na altura 1 o Surf permanece em (4,15). Ambos salvam sobre o mesmo bloco em níveis diferentes. Dez SAVEs preservam a equipe, a cópia anterior e as insígnias. Considerar a chamada de Scott no retorno pela coluna x=4. Consultar a IA 2 para as provas da porta e do barco. As ROMs continuam na camada do #266.
-
-O Chromium abriu as cinco edições localmente e no Pages. A execução 50040332660 falhou no Deploy porque consultou dois artefatos de mesmo nome. O workflow passou a separar as tentativas. Conferir o deploy e a validação pública da próxima execução na main.
-
 ## 17/12/2026 · Integração da câmera e das páginas do cartão
 
 A IA 2 integrou a câmera do #265 antes das páginas do #266. [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md) passaram pelas [36 trocas de página e dois reinícios em Surf](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md) no canal editado. Os downloads do navegador local coincidiram com os arquivos da pasta roms. A publicação depende do merge e do Pages.
@@ -17,6 +9,12 @@ A IA 2 integrou a câmera do #265 antes das páginas do #266. [Normal `b0607e50`
 Caso 10 do #234. Na passagem entre 96.8 e 92.69, a consulta de dois vizinhos repetia recifes onde uma coluna de 92.71 separava a câmera da água de 92.74. O código consulta as 30 casas reais do terceiro mapa só no canto indefinido. Não muda colisões, Atlas, IDs, encontros, cartão ou Continue. O gravador histórico do cartão inicialmente recusou os downloads corrigidos. Agora recupera o #264 por BPS inverso antes de recuperar o #263 e recusa bytes adulterados.
 
 Em cada par, 1.092 passos, 80 travessias e 92 salvamentos pelo menu com reinício. Mais oito baterias do #264 retomadas na correção. O navegador local abriu as cinco edições e o site preparado reproduziu os downloads. As sete suítes locais tiveram 1.379 aprovações e 49 testes opcionais pulados por dependências históricas, sem falhas. A prova do Pages ainda corresponde ao #264. Conferir os novos hashes após publicação. Não revisitar as demais áreas.
+
+## 17/12/2026 · IA 3 · Cinnabar no par do #268
+
+[Provas do cais](../Aqui/provas-gen1-4/ia3/cinnabar-268/README.md) · [Teste com as baterias arquivadas](../tools/hoenn/test_cinnabar_268.py)
+
+Caso 06, mapa 37.8. Quatro partidas anteriores ao recuo retomadas em Normal `b0607e50` e Hard `148f29e7`. Na altura 3 o pedestre volta a (5,15). Na altura 1 o Surf permanece em (4,15). Ambos salvam sobre o mesmo bloco em níveis diferentes. Dez SAVEs preservam a equipe, a cópia anterior e as insígnias. Considerar a chamada de Scott no retorno pela coluna x=4. Consultar a IA 2 para as provas da porta e do barco. As ROMs continuam na camada do #266.
 
 ## 17/12/2026 · IA 2 · Publicação do #264 e conciliação com a IA 3
 

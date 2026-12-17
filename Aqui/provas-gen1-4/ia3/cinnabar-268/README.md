@@ -27,7 +27,7 @@ Cada registro associa os comandos à posição, modo, altura e aos dez blocos ca
 
 ## ROMs e publicação
 
-Base `faecea6f`, com a [camada de páginas do cartão](../../../../mods/hoenn/gen1-4-paginas-estojo/manifest.json) aplicada sobre a câmera da foz. Esta rodada verifica a integração e corrige a seleção do pacote de publicação. Os bytes das ROMs seguem iguais.
+Base `faecea6f`, com a [camada de páginas do cartão](../../../../mods/hoenn/gen1-4-paginas-estojo/manifest.json) aplicada sobre a câmera da foz. Esta rodada verifica os saves e os downloads dessa integração. Os bytes das ROMs seguem iguais.
 
 | Gen 1–4 | SHA-256 em roms/, no site local e no download público |
 | --- | --- |
@@ -36,7 +36,7 @@ Base `faecea6f`, com a [camada de páginas do cartão](../../../../mods/hoenn/ge
 
 O Chromium abriu as cinco edições [localmente](local.json) e no [Pages público](pages.json). Os dois downloads Gen 1–4 e o Atlas foram comparados byte a byte. A primeira consulta ainda devolveu o par do #264. A segunda já entregava os arquivos acima. O navegador testa inicialização e identidade das edições. A prova de campo se limita à Normal e à Hard da Gen 1–4.
 
-A [execução do #268](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50040332660) terminou com dois artefatos chamados `github-pages`. A conferência externa do site é independente desse resultado. [Mudança e verificação da próxima publicação](../../../../tools/ci/README.md#publicação-do-pages-em-uma-nova-tentativa).
+A [execução do #268](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50040332660) terminou com dois artefatos chamados `github-pages`. A conferência externa do site é independente desse resultado. A IA 2 trata da escolha do pacote no [#269](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/269).
 
 ## Conferência a partir da raiz
 
