@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**17/12 · Ordem atual.** Foz do #264 → câmera do #265 → páginas do cartão do #266. O [teste da IA 2](provas-gen1-4/ia4/paginas-estojo/README.md) abre o cartão em 96.8 (2,30) com o par integrado, sem sair do local editado. O par final é Normal `b0607e50` e Hard `148f29e7`. As capturas do cartão anterior continuam relacionadas à montagem sem a câmera.
+
 17/12 · [IA 3 · Leitura da água à esquerda da saída sul](provas-gen1-4/ia3/rota114/divisas/README.md). Aplicar a [câmera](../mods/hoenn/gen1-4-camera-114/README.md) após a foz do #264. O par de entrada `cf732c4d` e `73610dd5` gera Normal `e9588068` e Hard `50f35691`. O player local deve montar os mesmos bytes. Para obter os arquivos históricos, desfazer primeiro a câmera e depois a foz. O cartão, o GPS e o Continue mantêm suas posições.
 
 17/12 · [Caso 10 · Conferência do #264](provas-gen1-4/ia3/rota114/braco/README.md). O Pages publicou Normal `cf732c4d` e Hard `73610dd5`. O #265 verifica as quatro saídas pelo recife 92.69 e guarda o braço de 92.74 como ensaio separado. As duas soluções usam o mapa 96.7 e a entrada do Continue em `0x4F3900`. Não empilhar os patches nem trocar os saves de teste.
@@ -8,11 +10,15 @@
 
 [Montagem atual](../mods/hoenn/gen1-4-foz/README.md) sobre o #263 · Normal `cf732c4d` e Hard `73610dd5`. O player aplica o BPS da foz por último. As tabelas e os intervalos estão no manifesto. Usar as [provas da edição atual](provas-ia2-gen1-4/foz/README.md). Conservar os dois pilotos abaixo como histórico. Os dois downloads e o Atlas Gen 1–4 foram comparados no commit do merge.
 
+## Etapa seguinte à câmera do #265 · IA 4 · Páginas do estojo
+
+A ordem descrita acima vale para o #264. Na versão atual, [aplicar o indicador de página](../mods/hoenn/gen1-4-paginas-estojo/README.md) depois da foz e da correção de câmera do #265. Conferir [Normal `b0607e50` e Hard `148f29e7`](../roms/SHA256SUMS) após a publicação. A [lista de etapas](../tools/hoenn/gen1_4_downloads.py) orienta a montagem do player e a recuperação das bases de teste em ordem inversa. [Prova das três páginas](provas-gen1-4/ia4/paginas-estojo/README.md).
+
 ## Histórico de avaliação
 
 ## IA 4 · Cartão do treinador após o #257
 
-Aplicar o [ajuste do estojo](../mods/hoenn/gen1-4-estojo/README.md) depois de Cinnabar. Versões de entrada da foz · [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json). [Provas com as 24 insígnias](provas-gen1-4/ia4/estojo-alinhado/README.md). Os pilotos do rio usam as bases arquivadas do #257. Para recuperar essas bases, use `parent` do montador do estojo.
+Aplicar o [ajuste do estojo](../mods/hoenn/gen1-4-estojo/README.md) depois de Cinnabar. Versões de entrada da foz · [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json). [Provas com as 24 insígnias](provas-gen1-4/ia4/estojo-alinhado/README.md). Os pilotos do rio usam as bases arquivadas do #257. Para recuperar essas bases, use `rom_at_layer` com a etapa `gen1-4-recuo`.
 
 **[Caso 10 após o #259](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Manter o piloto fora das ROMs. A malha não cobre a faixa editada e 189 das 192 casas ficam fora do índice de 95.67. A simulação dos campos de largura não autoriza gravá-los. Reaproveitar os registros anteriores dos lugares concluídos sem revisitá-los.
 

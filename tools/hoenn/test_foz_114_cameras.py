@@ -11,6 +11,7 @@ from struct import unpack_from
 from zipfile import ZipFile
 
 from PIL import Image, ImageChops
+from gen1_4_downloads import rom_at_layer
 from test_gen1_4_foz import RIVER, ROOT, C, digest, pair, position
 from water_path_saves import PAYLOAD, slots
 
@@ -105,7 +106,7 @@ class EstuaryCameras(unittest.TestCase):
         if shutil.which("arm-none-eabi-as") and shutil.which("arm-none-eabi-objcopy"):
             self.assertEqual(digest(M["assemble"]()), CODE)
         for ed, row, old in pair():
-            rom = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            rom = rom_at_layer(ROOT, ed, PACK.name)
             self.assertEqual(digest(rom), META[ed]["rom_sha256"])
             self.assertEqual(row["rom_sha256"], META[ed]["parent_sha256"])
             self.assertEqual(M["parent"](rom, ed), old)
@@ -351,7 +352,7 @@ class EstuaryCameras(unittest.TestCase):
                 rom = (
                     parent
                     if old
-                    else (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+                    else rom_at_layer(ROOT, ed, PACK.name)
                 )
                 borders = Counter()
                 for case in ("oeste", "volta"):
@@ -377,7 +378,7 @@ class EstuaryCameras(unittest.TestCase):
         )
         with ZipFile(PROOF / "antes.zip") as old, ZipFile(path) as z:
             for ed in ("Normal", "Hard"):
-                rom = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+                rom = rom_at_layer(ROOT, ed, PACK.name)
                 coast = C["Coast"](rom)
                 for case in (
                     "oeste/107-00",

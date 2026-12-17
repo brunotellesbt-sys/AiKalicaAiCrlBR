@@ -9,7 +9,7 @@ import unittest
 from zipfile import ZipFile
 
 from PIL import Image
-from gen1_4_downloads import before_camera, before_estuary
+from gen1_4_downloads import before_estuary, rom_at_layer
 
 from test_lavender_save_migration import latest_save_block
 
@@ -79,9 +79,11 @@ class BadgeCase(unittest.TestCase):
         recover = run_path(str(PROOF / "gravar.py"))["card_pair"]
         for ed in ("Normal", "Hard"):
             integrated = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            estuary = rom_at_layer(ROOT, ed, "gen1-4-foz")
             card = before_estuary(ROOT, ed)
             old = M["parent"](card, ed)
-            for data in (integrated, before_camera(ROOT, ed), card):
+            camera = rom_at_layer(ROOT, ed, "gen1-4-camera-114")
+            for data in (integrated, camera, estuary, card):
                 previous, current = recover(data, ed)
                 self.assertEqual(digest(previous), digest(old))
                 self.assertEqual(digest(current), digest(card))

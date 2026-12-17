@@ -1,6 +1,6 @@
 # Câmera da saída sul da Rota 114 · Gen 1–4
 
-Última etapa após a [foz do #264](../gen1-4-foz/README.md). Os [downloads](../../../roms/README.md) e a montagem do navegador usam a mesma transformação. A [comparação no mGBA](../../../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md) registra a diferença no canto inferior esquerdo.
+Etapa entre a [foz do #264](../gen1-4-foz/README.md) e as [páginas do cartão](../gen1-4-paginas-estojo/README.md). Os [downloads](../../../roms/README.md) e a montagem do navegador usam a mesma transformação. A [comparação no mGBA](../../../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md) registra a diferença no canto inferior esquerdo.
 
 | Edição | Entrada do #264 | SHA-256 da ROM após a correção | Retorno ao #264 |
 | --- | --- | --- | --- |
@@ -23,20 +23,21 @@ Na raiz do repositório, com Python 3 e binutils para ARM, recuperar o par anter
 set -eu
 m=mods/hoenn/gen1-4-camera-114
 tmp=$(mktemp -d)
-mkdir "$tmp/base"
-python3 - "$m" "$tmp/base" <<'PY'
+mkdir "$tmp/base" "$tmp/camera"
+PYTHONPATH=tools/hoenn python3 - "$tmp" <<'PYTHON'
 from pathlib import Path
-from runpy import run_path
+from gen1_4_downloads import rom_at_layer
 import sys
-parent = run_path(str(Path(sys.argv[1]) / 'montar.py'))['parent']
 for ed in ('Normal', 'Hard'):
-    path = Path('roms') / f'Pokemon-Journey-Gen1-4-{ed}.gba'
-    (Path(sys.argv[2]) / path.name).write_bytes(parent(path.read_bytes(), ed))
-PY
+    name = f'Pokemon-Journey-Gen1-4-{ed}.gba'
+    for folder, layer in [('base', 'gen1-4-foz'), ('camera', 'gen1-4-camera-114')]:
+        data = rom_at_layer(Path.cwd(), ed, layer)
+        (Path(sys.argv[1]) / folder / name).write_bytes(data)
+PYTHON
 python3 "$m/montar.py" "$tmp/base" "$tmp/out"
 for f in "$tmp/out/"*; do
     case "$f" in
-        *.gba) cmp "$f" "roms/$(basename "$f")" ;;
+        *.gba) cmp "$f" "$tmp/camera/$(basename "$f")" ;;
         *) cmp "$f" "$m/$(basename "$f")" ;;
     esac
 done

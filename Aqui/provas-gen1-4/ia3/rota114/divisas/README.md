@@ -29,7 +29,9 @@ O [teste do Pages publicado](pages-264.json) identifica os downloads do #264. O 
 
 ## Reprodução
 
-Na raiz do repositório, com Python 3, Pillow, a ponte mGBA do projeto e Unicorn 2 para a verificação Thumb. A variável `bridge` aponta para a biblioteca e `base` para o par anterior, recuperado no [procedimento de montagem](../../../../../mods/hoenn/gen1-4-camera-114/README.md).
+As capturas, o teste isolado de instruções e as retomadas desta pasta foram registrados na revisão `d9c3252c` do #265. Para conferir as provas na versão integrada, execute somente o teste unitário abaixo. Ele recupera em memória o par anterior às páginas do cartão. A [prova integrada das páginas no canal](../../../ia4/paginas-estojo/README.md) usa o novo par.
+
+Para reproduzir a coleta histórica quando o trecho voltar a ser editado, use a raiz da revisão `d9c3252c`, Python 3, Pillow, a ponte mGBA do projeto e Unicorn 2 para a verificação Thumb. A variável `bridge` aponta para a biblioteca e `base` para o par anterior, recuperado no [procedimento de montagem](../../../../../mods/hoenn/gen1-4-camera-114/README.md).
 
 ```bash
 set -eu

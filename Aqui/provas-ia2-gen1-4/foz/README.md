@@ -55,7 +55,7 @@ As rotinas de seleção do jogo fizeram 48 sorteios por fase, método, mapa e ed
 
 ## Reprodução
 
-Na raiz do repositório, com Python 3, Pillow, um compilador C e libmgba, usar uma pasta temporária vazia. O primeiro teste lê as provas gravadas. Os três scripts seguintes executam apenas o recorte editado.
+Na raiz do repositório, com Python 3, Pillow, um compilador C e libmgba, usar uma pasta temporária vazia. O primeiro teste lê as provas gravadas e recupera em memória o par do #264. Para reproduzir as partidas da foz nas versões originais, use os três scripts seguintes no commit `88d713d1` quando o trecho voltar a ser editado.
 
 ```bash
 set -eu

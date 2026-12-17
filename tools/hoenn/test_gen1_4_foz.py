@@ -11,7 +11,7 @@ from runpy import run_path
 from zipfile import ZipFile
 
 from atlas_surf_truth import reference_blue_pixels
-from gen1_4_downloads import before_camera
+from gen1_4_downloads import rom_at_layer
 from PIL import Image
 from water_path_saves import PAYLOAD, slots
 
@@ -40,10 +40,7 @@ def position(p):
 
 def pair():
     for ed, row in META.items():
-        data = before_camera(ROOT, ed)
-        if digest(data) != row["rom_sha256"]:
-            raise ValueError("A ROM histórica da foz não corresponde às provas do #264")
-        yield ed, row, data
+        yield ed, row, rom_at_layer(ROOT, ed, PACK.name)
 
 
 class Estuary(unittest.TestCase):

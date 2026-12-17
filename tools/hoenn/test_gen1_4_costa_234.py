@@ -10,7 +10,7 @@ import sys
 import unittest
 from zipfile import ZipFile
 
-from gen1_4_downloads import CURRENT, WITH_CARD, WITH_RECESS, before_estuary
+from gen1_4_downloads import CURRENT, rom_at_layer
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-costa-234"
@@ -23,15 +23,8 @@ ROWS = json.loads((PACK / "manifest.json").read_bytes())
 
 
 def coast_source(ed):
-    data = before_estuary(ROOT, ed)
-    # O #254 exige x=4. Repor a base exata e testar x=5 na montagem atual.
-    if CURRENT in WITH_CARD:
-        card = run_path(str(PACK.parent / "gen1-4-estojo/montar.py"))
-        data = card["parent"](data, ed)
-    if CURRENT in WITH_RECESS:
-        current = run_path(str(PACK.parent / "gen1-4-recuo/montar.py"))
-        return current["parent"](data, ed)
-    return data
+    # Repor os bytes anteriores ao recuo de Cinnabar para conferir x=4.
+    return rom_at_layer(ROOT, ed, "gen1-4-lavender-norte")
 
 
 def at(rom, n, x, y):

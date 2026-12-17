@@ -1,3 +1,7 @@
+## 17/12/2026 · Integração da câmera e das páginas do cartão
+
+A IA 2 integrou a câmera do #265 antes das páginas do #266. [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md) passaram pelas [36 trocas de página e dois reinícios em Surf](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md) no canal editado. Os downloads do navegador local coincidiram com os arquivos da pasta roms. A publicação depende do merge e do Pages.
+
 ## 17/12/2026 · IA 3 · Câmera da Rota 114 sobre o #264
 
 [Antes, depois e baterias de 24 insígnias](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md) · [Montagem e retorno](../mods/hoenn/gen1-4-camera-114/README.md) · Normal `e9588068` e Hard `50f35691`. Mantida a conciliação da IA 2 em `a2f31883`. A ligação publicada por 96.7 e 96.8 substitui o protótipo alternativo da IA 3.
@@ -13,6 +17,10 @@ Pedido do autor · “Continue”. A [publicação](../Aqui/provas-gen1-4/ia3/ro
 ## 16/12/2026 · IA 2 · [Foz da Rota 114 integrada](../Aqui/provas-ia2-gen1-4/foz/README.md)
 
 [Montagem após o #263](../mods/hoenn/gen1-4-foz/README.md) · Normal `cf732c4d` e Hard `73610dd5`. A ligação passa por 96.7, 96.8 e quatro casas de 92.69. As quatro partidas nas duas edições somaram 1.092 passos, 48 ciclos de SAVE e Continue e 96 telas do Atlas. As 11 passagens foram atravessadas nos dois sentidos em cada edição. Os arquivos do player foram reconstruídos e conferidos localmente. A IA 2 adiantou a conferência da IA 5 em 96.7 e 96.8. As 16 capturas com Surf e as três varas, os 1.152 sorteios e a AREA de Chinchou e Lanturn passaram no par. Resta conferir a publicação da edição. Continuar usando os registros dos locais concluídos. Os dois pilotos anteriores estão arquivados.
+
+## 17/12/2026 · IA 4 · [Páginas do cartão](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md)
+
+A [etapa sobre a câmera do #265](../mods/hoenn/gen1-4-paginas-estojo/README.md) gera [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md). Os 106 bytes alterados em cada edição pertencem ao cartão local. As setas e a página ficam na linha BADGES. O teste verifica L, R e Select em todas as páginas, as contagens e o retorno após SAVE e Continue. O jogador ficou parado. A foz do #264 e os dados de progresso permanecem iguais. Conferir os downloads do Pages após o merge.
 
 ## 16/12/2026 · IA 4 · [Cartão do treinador](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md)
 
