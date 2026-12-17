@@ -24,6 +24,8 @@ A ordem descrita acima vale para o #264. Na versão atual, [aplicar o indicador 
 
 ## Histórico de avaliação
 
+**17/12 · IA 4 · [Caso 14, desníveis e eventos](provas-gen1-4/ia4/desniveis/retornos/README.md).** A busca reproduz a mesma tabela nas duas edições de `b354b168`. O teste confere os andares com a base do #256 e separa a passagem por Maxie em 24.91. Diagnóstico sem alteração na montagem ou no player. Mantidos [Normal `b0607e50` e Hard `148f29e7`](../roms/SHA256SUMS).
+
 **17/12 · IA 2 · [Caso 14, origem dos desníveis](provas-ia2-gen1-4/retornos-258/origem-264/README.md).** Nos 22 mapas sinalizados, os 571 blocos de salto mantêm direção e posição. Os 42 pares já tinham o mesmo sentido único local na base original. A análise de grade não decide a volta por outros andares ou por eventos. Preservar os atalhos até comprovar um bloqueio no trecho editado. As provas deste lote usam o par do #264 e não modificam o player ou as ROMs.
 
 ## IA 4 · Cartão do treinador após o #257

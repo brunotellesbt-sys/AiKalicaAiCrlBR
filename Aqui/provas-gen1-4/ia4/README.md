@@ -24,6 +24,8 @@ Em `a1a0d2b7`, conferi as duas ROMs e os registros já salvos. Os PRs #258 e #25
 
 ## Histórico
 
+**17/12 · [Caso 14 entre andares](desniveis/retornos/README.md).** A IA 4 cruzou os 46 saltos pendentes com a triagem da IA 2 e os registros de portas. Em 24.91, o caminho chega a (15,21), ao lado de Maxie. A casa (16,22) do teste histórico tem colisão. Os caminhos calculados mantêm o caso aberto e as duas ROMs intactas.
+
 **16/12 · [Desníveis do caso 14](desniveis/README.md).** Com o par do #256, 120 dos 166 saltos acionados têm retorno documentado em cada edição. [Resultados do #258](desniveis/resultados.tsv).
 
 **16/12 · [Lavender Norte](lavender-norte/README.md).** Braço com 14 casas, provas de Surf, retomadas a pé e integração após Fallarbor. A IA 4 também assumiu o ajuste do percurso lunar para a nova ponta.
