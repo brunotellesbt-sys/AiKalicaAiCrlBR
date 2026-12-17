@@ -64,6 +64,10 @@ Concluído sobre `d8a8a4c5` do #255. O braço 3 × 28 agora mede 3 × 14. Assumi
 
 Oito baterias do #255 por edição, três colunas percorridas nos dois sentidos e retomada no vizinho. Os testes usam posições iniciais preparadas no mGBA e SAVE pelo jogo. Não validam estados instantâneos de outra ROM. Par do Pages conferido em 16/12 após a integração na main. A prova de Lavender não fecha outros casos do #234, inclusive a ligação oeste da Rota 114.
 
+## 17/12/2026 · IA 2 · [Caso 14 nas ROMs do #264](../Aqui/provas-ia2-gen1-4/retornos-258/origem-264/README.md)
+
+Pedido do autor · “Continue”. A comparação de 39 arquivos de origem com Normal `cf732c4d` e Hard `73610dd5` confirmou as mesmas direções nas 571 peças e nos 42 pares de 22 mapas do #257. Só nove casas tiveram mudança no critério de movimento a pé. O teste não simula portas, eventos e caminhos entre andares. Não houve edição de terreno, visita a áreas concluídas ou alteração dos downloads. Conservar os retornos do #258. Quando um trajeto for editado, confrontar suas entradas com as provas anteriores e exigir demonstração de bloqueio completo antes de retirar o salto.
+
 ## 16/12/2026 · IA 4 · [Desníveis do caso 14](../Aqui/provas-gen1-4/ia4/desniveis/README.md)
 
 Contexto do #258 · Braço norte de Lavender pela metade e aviso de assumir dependências das outras frentes no #256. Os dois downloads do Pages em 16/12 corresponderam byte a byte à main `1d7b7f47` (Normal `a8fa108f`, Hard `5ce7c5d7`). Ver [as somas do #256](../mods/hoenn/gen1-4-lavender-norte/manifest.json).

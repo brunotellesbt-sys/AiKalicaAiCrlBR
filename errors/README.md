@@ -8,6 +8,8 @@
 
 16/12/2026 · IA 4 · [Insígnias sobre o tempo de jogo](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md). O teste antigo aceitava a troca de página com os oito quadros vazios. Os ícones começavam na linha 13 em vez da 15. O novo teste compara os quadros ocupados, as lacunas, o relógio e a contagem nas três páginas da Normal e da Hard.
 
+**17/12 · IA 2 · [Caso 14, origem dos desníveis](../Aqui/provas-ia2-gen1-4/retornos-258/origem-264/README.md).** Nos 22 mapas sinalizados, os 571 blocos de salto mantêm direção e posição. Os 42 pares já tinham o mesmo sentido único local na base original. A análise de grade não decide a volta por outros andares ou por eventos. Preservar os atalhos até comprovar um bloqueio no trecho editado.
+
 16/12/2026 · IA 2 · [Caso 10 após o #259](../Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md). A projeção suave esconde um desvio em 162 posições por edição. A margem repete a mesma arte a cada dois tiles. Manter o bloqueio.
 
 16/12/2026 · IA 2 · [Recife antigo, janela bloqueada após Continue e salto do marcador em 95.67](../Aqui/provas-ia2-gen1-4/piloto-rio-114/README.md). Correção demonstrada em cópia de teste. A saída a oeste ainda está fechada no jogo publicado.
