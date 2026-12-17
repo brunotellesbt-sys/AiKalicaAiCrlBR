@@ -1,4 +1,4 @@
-"""Leitura de desníveis sem modificar jogo ou bateria. Execute na raiz da revisão 1d7b7f47."""
+"""Leitura dos desníveis de 1d7b7f47 sem modificar jogo ou bateria."""
 
 import csv
 import hashlib
@@ -7,6 +7,7 @@ import os
 import struct
 from collections import Counter, deque
 from pathlib import Path
+from runpy import run_path
 
 ROMS = Path(os.environ.get("IA4_ROMS_256", "roms"))
 OUT = Path(__file__).resolve().parent
@@ -27,16 +28,24 @@ def export(name, lines):
         w.writerows(lines)
 
 
+def reference(ed):
+    """Recuperar o #256 em memória. Uma pasta explícita exige o par original."""
+    root = OUT.parents[3]
+    if "IA4_ROMS_256" in os.environ:
+        folder = Path(os.environ["IA4_ROMS_256"])
+        data = (folder / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+    else:
+        reader = run_path(str(root / "tools/hoenn/gen1_4_downloads.py"))
+        data = reader["rom_at_layer"](root, ed, "gen1-4-lavender-norte")
+    manifest = root / "mods/hoenn/gen1-4-lavender-norte/manifest.json"
+    expected = json.loads(manifest.read_bytes())[ed]["rom_sha256"]
+    if hashlib.sha256(data).hexdigest() != expected:
+        raise ValueError(f"{ed} não corresponde à ROM do #256")
+    return data
+
+
 def scan(ed):
-    name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
-    data = (ROMS / name).read_bytes()
-    sha = hashlib.sha256(data).hexdigest()
-    assert (
-        sha
-        == json.loads(
-            Path("mods/hoenn/gen1-4-lavender-norte/manifest.json").read_text()
-        )[ed]["rom_sha256"]
-    )
+    data = reference(ed)
 
     def u32(i):
         return struct.unpack_from("<I", data, i)[0]

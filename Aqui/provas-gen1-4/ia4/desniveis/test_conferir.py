@@ -1,10 +1,14 @@
 """Controles negativos em memória. Nunca regravar o arquivo de provas."""
 
 import json
+import os
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 import unittest
 from zipfile import ZipFile
 
-from conferir import OUT, rows, verify
+from conferir import OUT, reference, rows, verify
 
 
 class Substitution:
@@ -28,6 +32,14 @@ class ProofChecks(unittest.TestCase):
         copy = Substitution(self.proof, f"{ed}/{path}", content)
         with self.assertRaises(AssertionError):
             verify(copy, ed, self.data)
+
+    def test_explicit_folder_must_hold_the_exact_reference(self):
+        with TemporaryDirectory() as folder, patch.dict(os.environ, IA4_ROMS_256=folder):
+            with self.assertRaises(FileNotFoundError):
+                reference("Hard")
+            (Path(folder) / "Pokemon-Journey-Gen1-4-Hard.gba").write_bytes(b"outra")
+            with self.assertRaisesRegex(ValueError, "#256"):
+                reference("Hard")
 
     def test_real_evidence(self):
         for ed in ("Normal", "Hard"):
