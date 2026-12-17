@@ -34,3 +34,21 @@ preservação dos repositórios e das chaves, rejeitam outro sistema operacional
 e verificam a execução repetida. O parâmetro `--root` é destinado a essas
 árvores de teste. A execução normal é feita com `sudo` somente nos runners
 Ubuntu 24.04 das workflows.
+
+## Publicação do Pages em uma nova tentativa
+
+Na [execução 50040332660](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50040332660)
+do #268, o GitHub manteve os artefatos 17107614303 e 17136186410 com o nome
+`github-pages`. A etapa Deploy recebeu dois resultados e parou antes dos
+testes do site público.
+
+O [workflow](../../.github/workflows/pages.yml) usa o identificador da execução
+e o número da tentativa no nome do pacote. O envio recebe esse valor em
+`name` e a publicação em `artifact_name`. O ambiente de implantação continua
+se chamando `github-pages`. A nova tentativa pode publicar o próprio arquivo
+sem apagar o anterior.
+
+[O teste de CI](test_pages_artifact.py) verifica esse vínculo. Na execução
+real, conferir um único artefato com o nome da tentativa, Deploy concluído e
+a validação das cinco edições publicadas. A abertura do site por fora do
+workflow, por si só, não confirma que o deploy da tentativa terminou.
