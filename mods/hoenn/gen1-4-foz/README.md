@@ -1,11 +1,11 @@
 # Montagem da foz da Rota 114 · Gen 1–4
 
-Aplique esta etapa sobre o [recuo de Cinnabar](../gen1-4-recuo/README.md) do #257. Os pilotos dos PRs #259 e #262 ficaram arquivados. Os [dois arquivos em roms/](../../../roms/README.md) já incluem a foz. Para jogar, guarde uma cópia da bateria e escolha Continue. Um estado instantâneo do emulador contém o terreno antigo.
+Aplique esta etapa sobre o [cartão de insígnias](../gen1-4-estojo/README.md) do #263. Os pilotos dos PRs #259 e #262 ficaram arquivados. Os [dois arquivos em roms/](../../../roms/README.md) já incluem a foz. Para jogar, guarde uma cópia da bateria e escolha Continue. Um estado instantâneo do emulador contém o terreno antigo.
 
 | Edição | Base | SHA-256 do arquivo desta etapa | Retorno à base |
 | --- | --- | --- | --- |
-| [Normal](Normal.bps) | `29009035` | `239e18a34c749081dfe246a8247e70996bc34e95999a6aafa95d83fc350675ac` | [BPS inverso](Normal-volta.bps) |
-| [Hard](Hard.bps) | `10b0f95a` | `b39606147d7cc74e4f0eba5b5d4d528715ae1eeb86bc422edf2c61f48fdcc975` | [BPS inverso](Hard-volta.bps) |
+| [Normal](Normal.bps) | `e7c3529b` | `cf732c4d810079e2e3874a8e682c1a4f6074b01cf0ed5e485ba6fa76461abc5a` | [BPS inverso](Normal-volta.bps) |
+| [Hard](Hard.bps) | `44e00b19` | `73610dd58ca2cb15cb797c8abed4560ba66377ab132a326782354d44b20ef4b7` | [BPS inverso](Hard-volta.bps) |
 
 [Manifesto de hashes e intervalos escritos](manifest.json) · [Percursos, imagens e limites](../../../Aqui/provas-ia2-gen1-4/foz/README.md) · [Testes](../../../tools/hoenn/test_gen1_4_foz.py)
 
@@ -24,18 +24,18 @@ O [marcador](gps.s) segue a curva do rio na faixa aprovada do Atlas. Trata-se da
 
 - A praia lunar transferiu os registros de pontos para `0x4E24C8`. O montador confere os seis ponteiros ativos e a igualdade da tabela desativada com a cópia antes de reutilizar parte dela. A nova grade ocupa `[0x9E6FE8,0x9E815A)`. Os cabeçalhos, grupo, encontros e conexões estão em `[0x9E8700,0x9E8866)`. Os cinco consumidores passam a apontar para a tabela de layouts em `[0x9E8B00,0x9EA7AC)`, com os 1.833 registros anteriores e os dois novos. O montador recusa sobreposição entre escritas. A antiga tabela de layouts em `0x1505010` ficou intacta.
 - [Continue](continuar.c) usa `[0x4F3900,0x4F3A28)` e encadeia a entrada de Cinnabar em `0x4F3700`. Na janela de 15 × 14, troca apenas as seis pedras antigas e preenche os espaços antes indefinidos que agora pertencem às duas salas. A versão permanece v13. A chamada do Atlas em `0x17AF96` usa `[0x4F3B00,0x4F3B4C)`.
-- A montagem do player aplica o BPS sobre o #257 e exige igualdade com a ROM da pasta. A verificação inversa recupera o #257 byte a byte para os testes históricos. Esta etapa não altera Gen 1–9 ou TESTE.
+- A montagem do player aplica o BPS sobre o #263 e exige igualdade com a ROM da pasta. A verificação inversa recupera o #263 byte a byte para os testes históricos. Esta etapa não altera Gen 1–9 ou TESTE.
 
 ## Reproduzir os arquivos
 
-Na raiz do clone, usar Python 3, ARM GCC 14.2.1 e Binutils 2.40. A base é o par da main após o #262, idêntico ao #257.
+Na raiz do clone, usar Python 3, ARM GCC 14.2.1 e Binutils 2.40. A base é o par da main após o #263, com as 24 insígnias alinhadas.
 
 ```bash
 set -eu
 h=mods/hoenn/gen1-4-foz
 tmp=$(mktemp -d)
 mkdir "$tmp/base"
-rev=f039cca64e493d93d37dc230c6dbcdccc4d2751f
+rev=6f0f42efeef7ab0c195eb469abec7c0e2ad5a392
 git cat-file -e "$rev^{commit}" || git fetch --depth=1 origin "$rev"
 for ed in Normal Hard; do
     n=Pokemon-Journey-Gen1-4-$ed.gba

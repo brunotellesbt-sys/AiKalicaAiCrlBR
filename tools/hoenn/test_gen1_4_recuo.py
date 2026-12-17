@@ -25,6 +25,9 @@ def block(data, n, x, y):
 def each():
     for ed, row in MANIFEST.items():
         data = before_estuary(ROOT, ed)
+        if CURRENT in ("mods/hoenn/gen1-4-estojo/manifest.json", "mods/hoenn/gen1-4-foz/manifest.json"):
+            card = run_path(str(PACK.parent / "gen1-4-estojo/montar.py"))
+            data = card["parent"](data, ed)
         yield ed, row, data
 
 
@@ -61,8 +64,7 @@ class Recuo(unittest.TestCase):
             self.assertEqual(
                 row["bps_sha256"], M["sha"]((PACK / (ed + ".bps")).read_bytes())
             )
-            if ROOT / CURRENT != PACK / "manifest.json" and CURRENT != "mods/hoenn/gen1-4-foz/manifest.json":
-                continue
+            self.assertEqual(M["sha"](data), row["rom_sha256"])
             old = M["parent"](data, ed)
             self.assertEqual(M["install"](old, ed), data)
             with self.assertRaises(ValueError):
@@ -82,8 +84,7 @@ class Recuo(unittest.TestCase):
 
     def test_topology(self):
         for ed, row, data in each():
-            if ROOT / CURRENT != PACK / "manifest.json" and CURRENT != "mods/hoenn/gen1-4-foz/manifest.json":
-                continue
+            self.assertEqual(M["sha"](data), row["rom_sha256"])
             before = graph(M["parent"](data, ed))
             after = graph(data)
             self.assertEqual(before["mapas"], 2048)

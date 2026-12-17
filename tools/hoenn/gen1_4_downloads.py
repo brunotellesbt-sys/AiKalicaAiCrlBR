@@ -7,7 +7,7 @@ CURRENT = 'mods/hoenn/gen1-4-foz/manifest.json'
 
 
 def before_estuary(root, edition):
-    """Reabrir os bytes exatos do #257 para os testes históricos da costa."""
+    """Reabrir os bytes exatos do #263 para os testes históricos da costa."""
     from runpy import run_path
     data = (root / 'roms' / f'Pokemon-Journey-Gen1-4-{edition}.gba').read_bytes()
     if CURRENT == 'mods/hoenn/gen1-4-foz/manifest.json':

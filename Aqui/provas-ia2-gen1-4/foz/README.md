@@ -6,6 +6,8 @@
 
 ## Percurso com controle
 
+Repetido no par final do #264 sobre o cartão de insígnias do #263. Normal `cf732c4d` e Hard `73610dd5`. A comparação com a primeira montagem do #264 encontrou somente os 19 bytes do cartão alterados em cada edição.
+
 | Edição | Abertura do rio | Curva | Canal | Encontro com o mar |
 | --- | --- | --- | --- | --- |
 | Normal | ![Entrada](Normal-boca.png) | ![Curva](Normal-curva.png) | ![Canal](Normal-canal.png) | ![Recife](Normal-mar.png) |
@@ -15,12 +17,12 @@ Usei os [saves de origem da IA 3](../../provas-gen1-4/ia3/rota114/provas.zip) co
 
 | Edição | Waterfall | Passos de ida e volta | SAVE e Continue | Tentativas interrompidas por encontro |
 | --- | --- | ---: | ---: | ---: |
-| Normal | Sem | 252 | 12 | 0 |
-| Normal | Com | 294 | 12 | 3 |
-| Hard | Sem | 252 | 12 | 2 |
+| Normal | Sem | 252 | 12 | 2 |
+| Normal | Com | 294 | 12 | 4 |
+| Hard | Sem | 252 | 12 | 6 |
 | Hard | Com | 294 | 12 | 3 |
 
-As quatro partidas somaram **1.092 passos e 48 reinícios**. As oito tentativas interrompidas ficaram no ZIP. Quando começou uma batalha, o teste voltou ao último SAVE e repetiu a etapa com outra espera. Os encontros permaneceram ativos. Este percurso não avaliou a distribuição das espécies, a pesca, a página AREA ou o balanceamento das batalhas.
+As quatro partidas somaram **1.092 passos e 48 reinícios**. As 15 tentativas interrompidas ficaram no ZIP. Quando começou uma batalha, o teste voltou ao último SAVE e repetiu a etapa com outra espera. Os encontros permaneceram ativos. Este percurso não avaliou a distribuição das espécies, a pesca, a página AREA ou o balanceamento das batalhas.
 
 Cada edição cruzou as duas aberturas da Rota 114, as cinco colunas da divisa interna e as quatro saídas do canal nos dois sentidos. O [limite do percurso](caminho_foz.py) é conferido antes do comando. O teste começa e termina em (0,16) da Rota 114. Fica nas duas casas liberadas logo abaixo, nos mapas novos 96.7 e 96.8 e nas quatro casas abertas em 92.69, x=2–5 na fileira 0. Os antigos percursos para o norte e o sul permanecem [arquivados](../../provas-gen1-4/ia3/rota114/README.md). Nenhuma cidade ou rota pronta foi revisitada.
 

@@ -1,5 +1,9 @@
 # Pokémon Journey — documentação do jogo
 
+**[Gen 1–4 · Foz da Rota 114](../Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](../roms/README.md) preservam as 24 insígnias alinhadas no cartão.
+
+**[Cartão do treinador · Gen 1–4](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md).** Abra o menu com Start e escolha seu nome. As insígnias de cada região aparecem nos quadros numerados. R ou Select avança para a próxima página e L retorna. No teclado do player, use S para avançar e A para voltar. [Normal e Hard](../roms/README.md).
+
 **[Gen 1–4 · Caminhos de volta nas cavernas](../Aqui/provas-gen1-4/ia4/desniveis/README.md).** Como atravessar Victory Road e Meteor Falls nos dois sentidos e passar pelo piso quebradiço de Granite Cave. Provas do #256 na Normal e na Hard. As ROMs continuam iguais.
 
 **[Gen 1–4 · Porto de Lavender](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md).** O braço norte passou de 28 para 14 casas. A largura, a travessa e a balsa foram preservadas. Use Continue para retomar uma partida antiga. [Normal e Hard](../roms/README.md)

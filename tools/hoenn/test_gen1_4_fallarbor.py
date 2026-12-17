@@ -19,7 +19,7 @@ M = run_path(str(PACK / "montar.py"))
 EDITS = tuple(M["edits"]())
 TABLE = M["extension"]()
 # A camada de Cinnabar reaproveita o terminador após os 294 registros.
-if CURRENT in ("mods/hoenn/gen1-4-recuo/manifest.json", "mods/hoenn/gen1-4-foz/manifest.json"):
+if CURRENT in ("mods/hoenn/gen1-4-recuo/manifest.json", "mods/hoenn/gen1-4-estojo/manifest.json", "mods/hoenn/gen1-4-foz/manifest.json"):
     NEXT = run_path(str(PACK.parent / "gen1-4-recuo/montar.py"))
     TABLE = TABLE[:-2] + NEXT["extension"]()
 

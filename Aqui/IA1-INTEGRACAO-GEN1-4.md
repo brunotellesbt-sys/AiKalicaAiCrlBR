@@ -1,10 +1,14 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-## Foz da Rota 114 · Após o #262
+## Foz da Rota 114 · Após o #263
 
-[Montagem atual](../mods/hoenn/gen1-4-foz/README.md) sobre o #257 · Normal `239e18a3` e Hard `b3960614`. O player aplica o BPS da foz por último. As tabelas e os intervalos estão no manifesto. Usar as [provas da edição atual](provas-ia2-gen1-4/foz/README.md). Conservar os dois pilotos abaixo como histórico. Conferir o Pages no commit incorporado.
+[Montagem atual](../mods/hoenn/gen1-4-foz/README.md) sobre o #263 · Normal `cf732c4d` e Hard `73610dd5`. O player aplica o BPS da foz por último. As tabelas e os intervalos estão no manifesto. Usar as [provas da edição atual](provas-ia2-gen1-4/foz/README.md). Conservar os dois pilotos abaixo como histórico. Conferir o Pages no commit incorporado.
 
 ## Histórico de avaliação
+
+## IA 4 · Cartão do treinador após o #257
+
+Aplicar o [ajuste do estojo](../mods/hoenn/gen1-4-estojo/README.md) depois de Cinnabar. Versões de entrada da foz · [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json). [Provas com as 24 insígnias](provas-gen1-4/ia4/estojo-alinhado/README.md). Os pilotos do rio usam as bases arquivadas do #257. Para recuperar essas bases, use `parent` do montador do estojo.
 
 **[Caso 10 após o #259](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Manter o piloto fora das ROMs. A malha não cobre a faixa editada e 189 das 192 casas ficam fora do índice de 95.67. A simulação dos campos de largura não autoriza gravá-los. Reaproveitar os registros anteriores dos lugares concluídos sem revisitá-los.
 
@@ -18,7 +22,7 @@ O [piloto da foz](provas-gen1-4/ia3/rota114/piloto/README.md) e o [ensaio do #25
 
 ## IA 2 · Cinnabar após Lavender Norte, base #256
 
-Aplicar [recuo](../mods/hoenn/gen1-4-recuo/README.md) ao par do #256. Repetir as [baterias e regressões](provas-ia2-gen1-4/recuo/README.md) antes de comparar Jogar e Baixar com [Normal `29009035` e Hard `10b0f95a`](../roms/SHA256SUMS). O BL em `0x151292` chama `0x4F3700` → `0x4F3600` → `0x4E7800`. A tabela de 304 entradas termina antes de `0x4F2FB2`. O desenho dos limites em `0x151988` chama `0x4F3500` e só muda a vista da Rota 104. A v13 permanece. Conferir no Pages após o merge.
+Aplicar [recuo](../mods/hoenn/gen1-4-recuo/README.md) ao par do #256. As [baterias e regressões](provas-ia2-gen1-4/recuo/README.md) pertencem à etapa anterior [Normal `29009035` e Hard `10b0f95a`](../mods/hoenn/gen1-4-recuo/manifest.json). O BL em `0x151292` chama `0x4F3700` → `0x4F3600` → `0x4E7800`. A tabela de 304 entradas termina antes de `0x4F2FB2`. O desenho dos limites em `0x151988` chama `0x4F3500` e só muda a vista da Rota 104. A v13 permanece. Conferir no Pages após o merge.
 
 ## IA 4 · Lavender após Fallarbor, base #255
 

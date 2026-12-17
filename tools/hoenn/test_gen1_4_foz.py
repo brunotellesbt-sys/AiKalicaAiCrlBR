@@ -58,6 +58,8 @@ class Estuary(unittest.TestCase):
             self.assertEqual(digest(rom), row["rom_sha256"])
             base = M["parent"](rom, ed)
             self.assertEqual(digest(base), M["PARENT"][ed]["rom_sha256"])
+            # O desenho do estojo do #263 fica intacto no par que vai ao jogador.
+            self.assertEqual(rom[0x22E854:0x22EAA0], base[0x22E854:0x22EAA0])
             self.assertEqual(M["install"](base, ed), rom)
             with self.assertRaises(ValueError):
                 M["install"](rom, ed)

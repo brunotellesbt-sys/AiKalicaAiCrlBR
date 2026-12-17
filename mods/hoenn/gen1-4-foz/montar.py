@@ -1,4 +1,4 @@
-"""Montar o par Gen 1–4 da foz sobre o recuo de Cinnabar do #257."""
+"""Montar o par Gen 1–4 da foz sobre o estojo de insígnias do #263."""
 
 import argparse
 import json
@@ -17,7 +17,7 @@ from build_gen1_4_good_rod import address, apply, bps, map_header, pointer, sha
 F = run_path(str(HERE / "foz.py"))
 H = run_path(str(HERE / "hooks.py"))
 call = H["call"]
-PARENT = json.loads((HERE.parent / "gen1-4-recuo/manifest.json").read_bytes())
+PARENT = json.loads((HERE.parent / "gen1-4-estojo/manifest.json").read_bytes())
 DATA = 0x9E6FE8
 
 
@@ -35,7 +35,7 @@ def gps():
 
 def patch(source, edition):
     if not __debug__ or sha(source) != PARENT[edition]["rom_sha256"]:
-        raise ValueError("Use o par do #257")
+        raise ValueError("Use o par do #263")
     result = bytearray(source)
     ranges = []
 
