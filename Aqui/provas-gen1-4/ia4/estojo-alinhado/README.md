@@ -32,7 +32,7 @@ O [teste local do player](../../../../mods/hoenn/versions-validation/browser-gen
 
 ## Repetir na raiz do repositório
 
-Usar Python 3 com Pillow, GCC e libmgba. O gravador aceita o par do #263 e o do [#264](../../../../mods/hoenn/gen1-4-foz/README.md). Com o #264, ele desfaz a foz na cópia de teste e confere os hashes do #263 e do #257 antes de abrir o mGBA. As ROMs e os saves de entrada ficam intactos.
+Usar Python 3 com Pillow, GCC e libmgba. Sem opções, o gravador recupera o #263 a partir do [par com as setas](../paginas-estojo/README.md) e também aceita o par do #263 e o do [#264](../../../../mods/hoenn/gen1-4-foz/README.md). Com o #264, ele desfaz a foz na cópia de teste e confere os hashes do #263 e do #257 antes de abrir o mGBA. As ROMs e os saves de entrada ficam intactos.
 
 ```bash
 set -eu

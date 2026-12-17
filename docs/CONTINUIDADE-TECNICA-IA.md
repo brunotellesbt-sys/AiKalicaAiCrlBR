@@ -2,6 +2,10 @@
 
 [Montagem após o #263](../mods/hoenn/gen1-4-foz/README.md) · Normal `cf732c4d` e Hard `73610dd5`. A ligação passa por 96.7, 96.8 e quatro casas de 92.69. As quatro partidas nas duas edições somaram 1.092 passos, 48 ciclos de SAVE e Continue e 96 telas do Atlas. As 11 passagens foram atravessadas nos dois sentidos em cada edição. Os arquivos do player foram reconstruídos e conferidos localmente. A IA 2 adiantou a conferência da IA 5 em 96.7 e 96.8. As 16 capturas com Surf e as três varas, os 1.152 sorteios e a AREA de Chinchou e Lanturn passaram no par. Resta conferir a publicação da edição. Continuar usando os registros dos locais concluídos. Os dois pilotos anteriores estão arquivados.
 
+## 17/12/2026 · IA 4 · [Páginas do cartão](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md)
+
+A [etapa sobre o #264](../mods/hoenn/gen1-4-paginas-estojo/README.md) gera [Normal `6ecfe90b` e Hard `6b11897f`](../roms/README.md). Os 106 bytes alterados em cada edição pertencem ao cartão local. As setas e a página ficam na linha BADGES. O teste verifica L, R e Select em todas as páginas, as contagens e o retorno após SAVE e Continue. O jogador ficou parado. A foz do #264 e os dados de progresso permanecem iguais. Conferir os downloads do Pages após o merge.
+
 ## 16/12/2026 · IA 4 · [Cartão do treinador](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md)
 
 A revisão documental do #260 manteve os arquivos do #257. O ajuste visual do cartão sobre `f039cca6` altera 19 bytes por edição e entrega [Normal `e7c3529b` e Hard `44e00b19`](../roms/README.md). A [montagem](../mods/hoenn/gen1-4-estojo/README.md) segue o recuo de Cinnabar. A bateria de teste da foto 11 permaneceu em (22,52) de 87.3. O ensaio do menu confirmou 8/8/8 após reinício, além dos testes em memória com cinco e zero. Conferir a publicação após o merge. Continuar somente nos trechos editados.

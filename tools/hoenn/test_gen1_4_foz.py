@@ -11,7 +11,7 @@ from runpy import run_path
 from zipfile import ZipFile
 
 from atlas_surf_truth import reference_blue_pixels
-from gen1_4_downloads import CURRENT
+from gen1_4_downloads import rom_at_layer
 from PIL import Image
 from water_path_saves import PAYLOAD, slots
 
@@ -40,13 +40,7 @@ def position(p):
 
 def pair():
     for ed, row in META.items():
-        data = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
-        if (
-            ROOT / CURRENT != PACK / "manifest.json"
-            and digest(data) != row["rom_sha256"]
-        ):
-            raise ValueError("Recuperar a camada da foz antes de conferir")
-        yield ed, row, data
+        yield ed, row, rom_at_layer(ROOT, ed, PACK.name)
 
 
 class Estuary(unittest.TestCase):

@@ -2,17 +2,26 @@
 import hashlib
 import json
 from pathlib import Path
+from runpy import run_path
 
-CURRENT = 'mods/hoenn/gen1-4-foz/manifest.json'
+# O player aplica as etapas nesta ordem. Os testes históricos desfazem
+# apenas as que vieram depois da versão em que cada prova foi gravada.
+LAYERS = ('gen1-4-lavender-norte', 'gen1-4-recuo', 'gen1-4-estojo',
+          'gen1-4-foz', 'gen1-4-paginas-estojo')
+CURRENT = f'mods/hoenn/{LAYERS[-1]}/manifest.json'
+
+
+def rom_at_layer(root, edition, layer):
+    data = (root / 'roms' / f'Pokemon-Journey-Gen1-4-{edition}.gba').read_bytes()
+    for name in reversed(LAYERS[LAYERS.index(layer) + 1:]):
+        pack = run_path(str(root / 'mods/hoenn' / name / 'montar.py'))
+        data = pack['parent'](data, edition)
+    return data
 
 
 def before_estuary(root, edition):
-    """Reabrir os bytes exatos do #263 para os testes históricos da costa."""
-    from runpy import run_path
-    data = (root / 'roms' / f'Pokemon-Journey-Gen1-4-{edition}.gba').read_bytes()
-    if CURRENT == 'mods/hoenn/gen1-4-foz/manifest.json':
-        return run_path(str(root / 'mods/hoenn/gen1-4-foz/montar.py'))['parent'](data, edition)
-    return data
+    """Recuperar a base comum do #263 para as provas das duas fozes."""
+    return rom_at_layer(root, edition, 'gen1-4-estojo')
 
 
 def require_sums(folder, hashes):

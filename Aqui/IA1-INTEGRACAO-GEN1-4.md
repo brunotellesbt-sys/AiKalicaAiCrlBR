@@ -4,11 +4,15 @@
 
 [Montagem atual](../mods/hoenn/gen1-4-foz/README.md) sobre o #263 · Normal `cf732c4d` e Hard `73610dd5`. O player aplica o BPS da foz por último. As tabelas e os intervalos estão no manifesto. Usar as [provas da edição atual](provas-ia2-gen1-4/foz/README.md). Conservar os dois pilotos abaixo como histórico. Conferir o Pages no commit incorporado.
 
+## Etapa seguinte ao #264 · IA 4 · Páginas do estojo
+
+A ordem descrita acima vale para o #264. Na versão atual, [aplicar o indicador de página](../mods/hoenn/gen1-4-paginas-estojo/README.md) depois da foz. Conferir [Normal `6ecfe90b` e Hard `6b11897f`](../roms/SHA256SUMS) após a publicação. A [lista de etapas](../tools/hoenn/gen1_4_downloads.py) orienta a montagem do player e a recuperação das bases de teste em ordem inversa. [Prova das três páginas](provas-gen1-4/ia4/paginas-estojo/README.md).
+
 ## Histórico de avaliação
 
 ## IA 4 · Cartão do treinador após o #257
 
-Aplicar o [ajuste do estojo](../mods/hoenn/gen1-4-estojo/README.md) depois de Cinnabar. Versões de entrada da foz · [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json). [Provas com as 24 insígnias](provas-gen1-4/ia4/estojo-alinhado/README.md). Os pilotos do rio usam as bases arquivadas do #257. Para recuperar essas bases, use `parent` do montador do estojo.
+Aplicar o [ajuste do estojo](../mods/hoenn/gen1-4-estojo/README.md) depois de Cinnabar. Versões de entrada da foz · [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json). [Provas com as 24 insígnias](provas-gen1-4/ia4/estojo-alinhado/README.md). Os pilotos do rio usam as bases arquivadas do #257. Para recuperar essas bases, use `rom_at_layer` com a etapa `gen1-4-recuo`.
 
 **[Caso 10 após o #259](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Manter o piloto fora das ROMs. A malha não cobre a faixa editada e 189 das 192 casas ficam fora do índice de 95.67. A simulação dos campos de largura não autoriza gravá-los. Reaproveitar os registros anteriores dos lugares concluídos sem revisitá-los.
 

@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+[IA 4 · Setas e páginas do cartão](provas-gen1-4/ia4/paginas-estojo/README.md) · [Montagem sobre o #264](../mods/hoenn/gen1-4-paginas-estojo/README.md) · [Normal `6ecfe90b` e Hard `6b11897f`](../roms/README.md).
+
 **[Somente locais editados](alerta-visual-234/README.md).** Usar os registros das áreas concluídas sem entrar nelas ou alterá-las. [IA 2 · Foz da Rota 114](provas-ia2-gen1-4/foz/README.md) · Normal `cf732c4d` e Hard `73610dd5`. [Montagem](../mods/hoenn/gen1-4-foz/README.md) após o #263.
 
 [IA 4 · Cartão do treinador](provas-gen1-4/ia4/estojo-alinhado/README.md) · [Montagem depois do #257](../mods/hoenn/gen1-4-estojo/README.md) · [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json).

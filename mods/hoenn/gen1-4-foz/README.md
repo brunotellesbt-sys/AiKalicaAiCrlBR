@@ -24,7 +24,7 @@ O [marcador](gps.s) segue a curva do rio na faixa aprovada do Atlas. Trata-se da
 
 - A praia lunar transferiu os registros de pontos para `0x4E24C8`. O montador confere os seis ponteiros ativos e a igualdade da tabela desativada com a cópia antes de reutilizar parte dela. A nova grade ocupa `[0x9E6FE8,0x9E815A)`. Os cabeçalhos, grupo, encontros e conexões estão em `[0x9E8700,0x9E8866)`. Os cinco consumidores passam a apontar para a tabela de layouts em `[0x9E8B00,0x9EA7AC)`, com os 1.833 registros anteriores e os dois novos. O montador recusa sobreposição entre escritas. A antiga tabela de layouts em `0x1505010` ficou intacta.
 - [Continue](continuar.c) usa `[0x4F3900,0x4F3A28)` e encadeia a entrada de Cinnabar em `0x4F3700`. Na janela de 15 × 14, troca apenas as seis pedras antigas e preenche os espaços antes indefinidos que agora pertencem às duas salas. A versão permanece v13. A chamada do Atlas em `0x17AF96` usa `[0x4F3B00,0x4F3B4C)`.
-- A montagem do player aplica o BPS sobre o #263 e exige igualdade com a ROM da pasta. A verificação inversa recupera o #263 byte a byte para os testes históricos. Esta etapa não altera Gen 1–9 ou TESTE.
+- O player aplica o BPS sobre o #263 antes de instalar as [páginas do cartão](../gen1-4-paginas-estojo/README.md). A verificação inversa recupera o #263 byte a byte para os testes históricos. Esta etapa não altera Gen 1–9 ou TESTE.
 
 ## Reproduzir os arquivos
 
@@ -42,9 +42,11 @@ for ed in Normal Hard; do
     git show "$rev:roms/$n" > "$tmp/base/$n"
 done
 python3 "$h/montar.py" "$tmp/base" "$tmp/resultado"
+final=88d713d1f884bda6ce850868e77e6f515f1c82fa
+git cat-file -e "$final^{commit}" || git fetch --depth=1 origin "$final"
 for f in "$tmp/resultado/"*; do
     case "$f" in
-        *.gba) cmp "$f" "roms/$(basename "$f")" ;;
+        *.gba) git show "$final:roms/$(basename "$f")" | cmp "$f" - ;;
         *) cmp "$f" "$h/$(basename "$f")" ;;
     esac
 done

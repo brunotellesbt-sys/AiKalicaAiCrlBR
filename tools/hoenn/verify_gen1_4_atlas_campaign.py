@@ -5,6 +5,8 @@ from pathlib import Path
 from runpy import run_path
 from zipfile import ZipFile
 
+from gen1_4_downloads import LAYERS
+
 ROOT = Path(__file__).resolve().parents[2]
 PACKS = ROOT / 'mods/hoenn'
 DIRECTORY = PACKS / 'gen1-4-atlas-campaign'
@@ -352,14 +354,11 @@ def stage(games, profiles):
         coast_rom = coast['install'](slam, edition)
         fallarbor = run_path(str(PACKS / 'gen1-4-fallarbor/montar.py'))
         town = fallarbor['install'](coast_rom, edition)
-        lavender = run_path(str(PACKS / 'gen1-4-lavender-norte/montar.py'))
-        north = lavender['install'](town, edition)
-        coast_returns = run_path(str(PACKS / 'gen1-4-recuo/montar.py'))
-        recuo = coast_returns['install'](north, edition)
-        card = run_path(str(PACKS / 'gen1-4-estojo/montar.py'))
-        badges = card['install'](recuo, edition)
-        estuary = run_path(str(PACKS / 'gen1-4-foz/montar.py'))
-        outputs[name] = estuary['install'](badges, edition)
+        current = town
+        for layer in LAYERS:
+            pack = run_path(str(PACKS / layer / 'montar.py'))
+            current = pack['install'](current, edition)
+        outputs[name] = current
         if outputs[name] != (ROOT / 'roms' / name).read_bytes():
             raise ValueError(f'Atualize roms/{name} com a mesma montagem do player')
     profiles = profiles.copy()

@@ -60,7 +60,7 @@ def masks(run):
 
 
 def prepare(run, expected):
-    # Duas variações sintéticas só na RAM de uma cópia. Nunca fazemos SAVE delas.
+    # Variações sintéticas só na RAM de uma cópia. Nunca fazemos SAVE delas.
     assert masks(run) == FULL
     if expected != FULL:
         for bank, bits in zip(flags(run.c), expected):
@@ -71,7 +71,7 @@ def prepare(run, expected):
     assert masks(run) == expected
 
 
-def visit(run, out, prefix):
+def visit(run, out, prefix, steps):
     from validar import capture
 
     before = masks(run)
@@ -79,7 +79,7 @@ def visit(run, out, prefix):
     c = run.c
     seen = {}
     report = []
-    for key, page in [(0, 0), *STEPS]:
+    for key, page in [(0, 0), *steps]:
         if key:
             run.press(key, wait=90)
         card = c.read32(0x0203B9D0)
@@ -101,19 +101,35 @@ def visit(run, out, prefix):
 
 
 def card_pair(data, edition):
-    """Aceitar as ROMs do #263 ou desfazer a foz do #264 na cópia de teste."""
+    """Reproduzir o #263 com o par original, o da foz ou o das páginas."""
+    pages = run_path(str(ROOT / "mods/hoenn/gen1-4-paginas-estojo/montar.py"))
+    if sha256(data).hexdigest() == pages["metadata"](edition)["rom_sha256"]:
+        data = pages["parent"](data, edition)
     if sha256(data).hexdigest() != PACK["metadata"](edition)["rom_sha256"]:
         estuary = run_path(str(ROOT / "mods/hoenn/gen1-4-foz/montar.py"))
         data = estuary["parent"](data, edition)
     return PACK["parent"](data, edition), data
 
 
-def record(core, folder, out, edition):
+def record(core, folder, out, edition, pages=False):
     sys.path.insert(0, str(HERE.parent / "estojo"))
     from validar import Run
 
     name = f"Pokemon-Journey-Gen1-4-{edition}.gba"
-    old, current = card_pair((folder / name).read_bytes(), edition)
+    current = (folder / name).read_bytes()
+    if pages:
+        module = run_path(str(ROOT / "mods/hoenn/gen1-4-paginas-estojo/montar.py"))
+        old = module["parent"](current, edition)
+        # Todas as nove transições, inclusive o retorno por L e Select.
+        steps = [
+            (key, (i * delta) % 3)
+            for key, delta in ((256, 1), (512, -1), (4, 1))
+            for i in (1, 2, 3)
+        ]
+        cases = {**CASES, "nove": (255, 1, 0), "dez": (255, 1, 128)}
+    else:
+        old, current = card_pair(current, edition)
+        steps, cases = STEPS, CASES
     out.mkdir(parents=True, exist_ok=False)
     with ZipFile(HERE.parent / "plantas-235/provas.zip") as evidence:
         original = evidence.read(f"{edition}/lados/foto11.sav")
@@ -122,7 +138,7 @@ def record(core, folder, out, edition):
         "antes": sha256(old).hexdigest(),
         "rom": sha256(current).hexdigest(),
         "foto11": sha256(original).hexdigest(),
-        "mascaras": CASES,
+        "mascaras": cases,
         "entradas": {},
     }
     with TemporaryDirectory() as temp:
@@ -133,16 +149,16 @@ def record(core, folder, out, edition):
         rom.write_bytes(current)
         source = temp / "foto11.sav"
         source.write_bytes(original)
-        for label, bits in [("antes", FULL), *CASES.items()]:
+        for label, bits in [("antes", FULL), *cases.items()]:
             run = Run(core, base if label == "antes" else rom, source, temp, 0x081A7A31)
             try:
                 prepare(run, bits)
-                result["entradas"][label] = visit(run, out, label)
+                result["entradas"][label] = visit(run, out, label, steps)
                 if label == "completo":
                     result["save"] = run.save_continue(out / "cartao.sav")
                     origin(run)
                     assert masks(run) == FULL
-                    result["entradas"]["continue"] = visit(run, out, "continue")
+                    result["entradas"]["continue"] = visit(run, out, "continue", steps)
             finally:
                 core.stop()
     (out / "resultado.json").write_text(json.dumps(result, indent=2) + "\n")
@@ -155,9 +171,14 @@ if __name__ == "__main__":
     parser.add_argument("bridge", type=Path)
     parser.add_argument("roms", type=Path)
     parser.add_argument("out", type=Path)
+    parser.add_argument(
+        "--paginas",
+        action="store_true",
+        help="Comparar o cartão com as setas e a versão do #264",
+    )
     args = parser.parse_args()
     core = ctypes.CDLL(str(args.bridge.resolve()))
     core.image.restype = ctypes.c_void_p
     for edition in ("Normal", "Hard"):
-        record(core, args.roms.resolve(), args.out / edition, edition)
+        record(core, args.roms.resolve(), args.out / edition, edition, args.paginas)
         print(edition, "OK", flush=True)
