@@ -7,12 +7,23 @@ As suites, componentes, chaves de assinatura e os demais repositórios são
 preservados. O APT recebe timeout de 30 segundos e duas novas tentativas por
 download; verificação de assinaturas e TLS permanece habilitada.
 
-Isso corrige o bloqueio observado em `fonts-freefont-ttf`, que consumiu o
-limite de dez minutos do job durante `playwright install --with-deps chromium`.
-A instalação completa do Playwright, o limite do job e todas as validações
-continuam em vigor. As ROMs não precisam ser recompiladas para este ajuste.
+O ajuste do APT foi introduzido após uma demora no download de
+`fonts-freefont-ttf` durante a instalação do Chromium. Os limites do APT
+valem para cada download. O relógio do job começa no checkout e cobre
+também as provas históricas, os testes, o Chromium e o mGBA.
 
-Na raiz do repositório, execute os testes sem alterar o APT da máquina:
+## Prazo do job de Surf
+
+O [job de Surf](../../.github/workflows/sea-routes.yml) dispõe de 20 minutos
+para completar todas as etapas. O prazo anterior de 10 minutos interrompeu
+a [execução do #265](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50033591578/attempts/1)
+durante a validação no navegador e a
+[execução do #266](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50034639001/attempts/1)
+nas travessias de Surf, após a instalação do mGBA. A alteração mantém os controles de rede,
+os testes, o envio das provas e o fluxo de publicação do Pages.
+Uma execução interrompida continua sem comprovar a aprovação.
+
+Execute o teste do configurador na raiz do projeto. Ele usa uma cópia temporária do APT.
 
 ```bash
 python3 -m unittest discover -s tools/ci -v
