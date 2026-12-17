@@ -10,6 +10,8 @@ from zipfile import ZipFile
 
 from PIL import Image
 
+from gen1_4_downloads import card_edition
+
 from test_lavender_save_migration import latest_save_block
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -50,7 +52,7 @@ class BadgeCase(unittest.TestCase):
     def test_only_card_instructions(self):
         prior = json.loads((PACK.parent / "gen1-4-recuo/manifest.json").read_bytes())
         for ed in ("Normal", "Hard"):
-            rom = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            rom = card_edition(ROOT, ed)
             base = M["parent"](rom, ed)
             self.assertEqual(digest(base), prior[ed]["rom_sha256"])
             self.assertEqual(M["install"](base, ed), rom)

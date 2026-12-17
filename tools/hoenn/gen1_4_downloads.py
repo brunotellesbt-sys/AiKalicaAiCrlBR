@@ -2,8 +2,16 @@
 import hashlib
 import json
 from pathlib import Path
+from runpy import run_path
 
-CURRENT = 'mods/hoenn/gen1-4-estojo/manifest.json'
+CURRENT = 'mods/hoenn/gen1-4-foz/manifest.json'
+
+
+def card_edition(root, ed):
+    """Recover the exact #263 input for the card and older coastal checks."""
+    rom = (root / f'roms/Pokemon-Journey-Gen1-4-{ed}.gba').read_bytes()
+    mouth = run_path(str(root / 'mods/hoenn/gen1-4-foz/montar.py'))
+    return mouth['parent'](rom, ed)
 
 
 def require_sums(folder, hashes):

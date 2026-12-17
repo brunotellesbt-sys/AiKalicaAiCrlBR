@@ -28,6 +28,13 @@ def map_headers(data):
         if struct.unpack_from("<H", data, beach + 18)[0] != 1833:
             raise ValueError("Layout inesperado para a praia 96.6")
         ends[95], ends[96] = ORIGINAL_96, start + 28
+        if start == 0x4E6420:
+            mouth = pointer(data, start + 28)
+            layouts = pointer(data, 0x9B5EC)
+            if (struct.unpack_from("<H", data, mouth + 18)[0] != 1834
+                    or pointer(data, mouth) != pointer(data, layouts + 1833 * 4)):
+                raise ValueError("Layout inesperado para a foz 96.7")
+            ends[96] += 4
     for group, (first, end) in enumerate(zip(starts, ends, strict=True)):
         if (end - first) % 4 or not 0 < end - first <= 256 * 4:
             raise ValueError(f"Faixa de mapas inválida no grupo {group}")

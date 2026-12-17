@@ -12,7 +12,7 @@
 
 **[Gen 1–4 · Caminhos de volta nas cavernas](../Aqui/provas-gen1-4/ia4/desniveis/README.md).** Como atravessar Victory Road e Meteor Falls nos dois sentidos e passar pelo piso quebradiço de Granite Cave. Provas do #256 na Normal e na Hard. As ROMs continuam iguais.
 
-**[Fallarbor](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md).** O caminho do MART ao ginásio tem duas casas de largura. A fileira sul fica livre até a mata, com as copas inteiras além da passagem. A curva do barranco fica na Rota 114. A ligação de Surf a oeste ainda está pendente. [Montagem e BPS de Fallarbor](../mods/hoenn/gen1-4-fallarbor/README.md)
+**[Fallarbor](../Aqui/provas-ia2-gen1-4/fallarbor-234/README.md).** O caminho do MART ao ginásio tem duas casas de largura. A fileira sul fica livre até a mata, com as copas inteiras além da passagem. A curva do barranco fica na Rota 114. [Montagem e BPS de Fallarbor](../mods/hoenn/gen1-4-fallarbor/README.md)
 
 **[Cinnabar e Lavender Port](../Aqui/provas-ia2-gen1-4/costa-234/README.md).** O cais cobre toda a fachada. O telhado do ginásio deixa o canal livre. O terreno tem contorno junto à água na Rota 12, em Cinnabar e em Tanoby Ruins. Para atualizar, faça uma cópia da bateria e use Continue. [Montagem e BPS sobre o #253](../mods/hoenn/gen1-4-costa-234/README.md)
 
@@ -24,12 +24,12 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `e7c3529b` | Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `44e00b19` | Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `78333025` | Saída de Surf da Rota 114 para o mar. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `a537fb50` | Saída de Surf da Rota 114 para o mar. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
 
 **[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
 
-**[Rota 114](../Aqui/provas-gen1-4/ia3/rota114/piloto/README.md).** A saída de Surf a oeste do rio ainda está fechada na Normal e na Hard. A ligação da foz está em teste. Os dois downloads continuam com o recuo de Cinnabar do #257.
+**[Rota 114](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md).** A saída oeste do rio alcança o mar nas duas edições. O traçado segue o braço azul do Atlas. [Montagem e BPS da foz](../mods/hoenn/gen1-4-foz/README.md)
 
 **Versões anteriores.** O [guia de recuperação de Water Path](../Aqui/provas-gen1-4/ia3/water-path/README.md) descreve a saída por posição no #245. O teste dos [três portos](../Aqui/provas-gen1-4/ia3/portos-234/README.md) verifica os dois níveis da ponte.
 

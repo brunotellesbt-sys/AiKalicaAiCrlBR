@@ -4,7 +4,7 @@ import json, struct, sys, unittest
 from pathlib import Path
 from runpy import run_path
 from zipfile import ZipFile
-from gen1_4_downloads import CURRENT
+from gen1_4_downloads import card_edition
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-recuo"
@@ -24,10 +24,8 @@ def block(data, n, x, y):
 
 def each():
     for ed, row in MANIFEST.items():
-        data = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
-        if CURRENT == "mods/hoenn/gen1-4-estojo/manifest.json":
-            card = run_path(str(PACK.parent / "gen1-4-estojo/montar.py"))
-            data = card["parent"](data, ed)
+        card = run_path(str(PACK.parent / "gen1-4-estojo/montar.py"))
+        data = card["parent"](card_edition(ROOT, ed), ed)
         yield ed, row, data
 
 
