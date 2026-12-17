@@ -1,5 +1,7 @@
 # IA 4 · Ginásios, estojo e passagens da Gen 1–4
 
+**17/12 · [Recompensas dos oito líderes extras](paginas-estojo/README.md#recompensas-dos-oito-líderes-extras).** Nos registros do #235, o cartão do #266 identificou em cada edição os oito quadros que faltavam, um por revanche. A conferência usou os saves arquivados e a rotina isolada do cartão, sem entrar nos mapas.
+
 **17/12 · [Páginas do cartão](paginas-estojo/README.md).** [Normal `b0607e50` e Hard `148f29e7`](../../../roms/README.md) mostram as setas e o número da página. O menu passou por todas as nove transições com L, R e Select nas duas edições. As provas incluem SAVE, reinício, Continue e os totais de 0, 5, 9, 10 e 24 insígnias.
 
 **16/12 · [Insígnias alinhadas](estojo-alinhado/README.md).** O cartão agora exibe as insígnias dentro dos quadros e o contador na faixa BADGES. Comparei cada posição com o quadro vazio nas duas edições. A prova inclui SAVE e Continue com 8/8/8 e alternância por R, L e Select.

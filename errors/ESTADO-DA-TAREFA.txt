@@ -1,3 +1,7 @@
+## 17/12/2026 · IA 4 · Insígnias extras nos saves do #235
+
+[Conferência do cartão do #266](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md#recompensas-dos-oito-líderes-extras) · Em cada edição, o leitor do cartão confirmou o quadro de cada líder em oito pares de salvamentos arquivados. Os controles detectam a troca de duas insígnias e a mistura de saves com o mesmo total. Nenhum mapa foi aberto. Os testes e a documentação preservam as [ROMs publicadas](../Aqui/provas-gen1-4/ia4/paginas-estojo/pages-266.json), Normal `b0607e50` e Hard `148f29e7`.
+
 ## 17/12/2026 · Integração da câmera e das páginas do cartão
 
 A IA 2 integrou a câmera do #265 antes das páginas do #266. [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md) passaram pelas [36 trocas de página e dois reinícios em Surf](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md) no canal editado. Os downloads do navegador local coincidiram com os arquivos da pasta roms. A publicação depende do merge e do Pages.

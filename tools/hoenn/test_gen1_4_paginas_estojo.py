@@ -5,6 +5,7 @@ import struct
 import unittest
 from pathlib import Path
 from runpy import run_path
+from unittest.mock import patch
 from zipfile import ZipFile
 
 from gen1_4_downloads import rom_at_layer
@@ -169,6 +170,50 @@ class BadgePages(unittest.TestCase):
             for data in (a, b):
                 self.assertEqual(struct.unpack_from("<hhBB", data), (22, 52, 87, 3))
             self.assertEqual(a[0x1E30:0x2198], b[0x1E30:0x2198])
+
+    def test_published_pair_matches_card_release(self):
+        report = json.loads((PROOF / "pages-266.json").read_bytes())
+        self.assertTrue(report["passed"] and report["bundled_mgba"])
+        self.assertEqual(len(report["checks"]), 2)
+        for edition, row in zip(("Normal", "Hard"), report["checks"]):
+            name = f"Pokemon-Journey-Gen1-4-{edition}.gba"
+            self.assertEqual(row["file"], name)
+            self.assertEqual(row["actual_game_name"], name)
+            self.assertEqual(row["downloaded_bytes"], 32 * 1024 * 1024)
+            self.assertEqual(row["rom_sha256"], M["metadata"](edition)["rom_sha256"])
+            self.assertEqual(row["download_sha256"], row["rom_sha256"])
+            self.assertGreater(row["native_frames"], 360)
+
+    def test_extra_badges_across_both_save_slots(self):
+        audit = run_path(str(PROOF / "recompensas.py"))
+        expected = [
+            "MORTY",
+            "WHITNEY",
+            "STEVEN",
+            "BUGSY",
+            "CANDICE",
+            "CLAIR",
+            "KAREN",
+            "OAK",
+        ]
+        with ZipFile(audit["ARCHIVE"]) as archive:
+            for ed in ("Normal", "Hard"):
+                rows = list(audit["recorded"](archive, ed))
+                self.assertEqual([key for key, _, _ in rows], expected)
+
+    def test_reject_another_gyms_save_with_the_same_total(self):
+        audit = run_path(str(PROOF / "recompensas.py"))
+        with ZipFile(audit["ARCHIVE"]) as archive:
+            read = archive.read
+
+            def swapped(name):
+                # Ambas as baterias finais têm 24/24 e checksums válidos.
+                return read(name.replace("/0-volta.sav", "/1-volta.sav"))
+
+            with patch.object(archive, "read", swapped):
+                for ed in ("Normal", "Hard"):
+                    with self.assertRaisesRegex(ValueError, "sequência dos saves"):
+                        list(audit["recorded"](archive, ed))
 
     def test_channel_reef_and_water_before_and_after_continue(self):
         camera = PROOF.parents[1] / "ia3/rota114/divisas"

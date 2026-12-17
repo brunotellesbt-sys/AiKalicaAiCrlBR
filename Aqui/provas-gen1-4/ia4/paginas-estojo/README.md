@@ -37,6 +37,36 @@ Em cada abertura, percorri as três páginas com R, voltei com L e repeti a volt
 
 Essas quatro variações foram descartadas sem salvar. O [teste de regressão](../../../../tools/hoenn/test_gen1_4_paginas_estojo.py) compara a legenda com os recortes conferidos nas duas edições e confere a ocupação dos oito quadros. A [montagem](../../../../mods/hoenn/gen1-4-paginas-estojo/README.md) preserva a foz e a rotina de Continue do #264.
 
+## Recompensas dos oito líderes extras
+
+Com a Normal e a Hard do #266, o cartão leu **23/24 no meio de cada percurso e 24/24 na volta**. São oito revanches independentes por edição. Cada uma partiu da mesma bateria preparada para a versão do [#235](../plantas-235/README.md), com uma insígnia diferente retirada antes da entrada. Em todas elas, Hoenn e Kanto mantiveram 8/8. Na terceira página, somente o quadro do líder testado mudou.
+
+| Quadro em Extras | Líder | Normal | Hard |
+| --- | --- | --- | --- |
+| 1 | Morty | 7/8 → 8/8 | 7/8 → 8/8 |
+| 2 | Whitney | 7/8 → 8/8 | 7/8 → 8/8 |
+| 3 | Steven | 7/8 → 8/8 | 7/8 → 8/8 |
+| 4 | Bugsy | 7/8 → 8/8 | 7/8 → 8/8 |
+| 5 | Candice | 7/8 → 8/8 | 7/8 → 8/8 |
+| 6 | Clair | 7/8 → 8/8 | 7/8 → 8/8 |
+| 7 | Karen | 7/8 → 8/8 | 7/8 → 8/8 |
+| 8 | Oak | 7/8 → 8/8 | 7/8 → 8/8 |
+
+O [teste automatizado](../../../../tools/hoenn/test_gen1_4_paginas_estojo.py) lê os arquivos `N-meio.sav` e `N-volta.sav` do [arquivo de provas](../plantas-235/provas.zip). Ele confere os setores dos dois registros de cada bateria, a continuidade entre eles, o mapa e as coordenadas do jogador. Entre os dois salvamentos, apenas cinco indicadores de progresso mudaram em cada caso. São o terceiro e o quarto treinador, o líder, a insígnia e a entrega da TM. Substituir a bateria final de Morty pela de Whitney faz o teste falhar mesmo com 24/24 nas duas.
+
+O [teste de instruções](recompensas.py) usa Unicorn 2 para executar a leitura dos 24 quadros em `0x0822EF1E` e a montagem da legenda em `0x0822E8D0`. Ele pula a cópia da paleta e para antes do desenho. Além dos 16 salvamentos por edição, confere 71 combinações em memória. Elas cobrem todos os totais e cada insígnia como única presente ou única ausente. Inverter os dois primeiros identificadores de Extras na cópia de teste mantém 7/8 e 23/24, mas a conferência da posição detecta a troca.
+
+Para repetir sem abrir mapas, rode na raiz com Python 3 e Pillow. A segunda linha requer `unicorn==2.1.4`.
+
+```bash
+python3 -m unittest discover -s tools/hoenn -p test_gen1_4_paginas_estojo.py -v
+python3 Aqui/provas-gen1-4/ia4/paginas-estojo/recompensas.py
+```
+
+### Par publicado
+
+Em 17/12, com a main em `faecea6f`, [Jogar e Baixar](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) entregaram os mesmos 33.554.432 bytes de cada edição. A [verificação no Chromium](pages-266.json) usou janelas de 1280 × 844 para Normal e 390 × 844 para Hard. O mGBA iniciou com identificadores de save distintos. A verificação cobre a abertura do player e os downloads. Os percursos e combates estão nas provas arquivadas.
+
 ## Repetir apenas a prova de menu
 
 Para revisar uma mudança nesta área, execute os comandos abaixo na raiz com Pillow e libmgba. Para apenas ler os registros, execute a última linha. As capturas e os saves de teste vão para a pasta temporária.
