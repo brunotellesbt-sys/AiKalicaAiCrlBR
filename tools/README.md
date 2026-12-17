@@ -1,3 +1,7 @@
+# Editor padrão das seis IAs
+
+**[Porymap 6.3.1](porymap/README.md)** · Execute `python3 tools/porymap/instalar.py` na raiz para instalar o editor, o perfil e o teste de abertura. O kit inclui o executável Linux, o código-fonte e o modo sem desktop.
+
 # Ferramentas para LeafGreen
 
 | Ferramenta | Versão | Finalidade | Origem |

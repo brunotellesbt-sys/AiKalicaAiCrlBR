@@ -1,0 +1,33 @@
+#!/bin/sh
+# Instalado por tools/porymap/instalar.py. Um perfil por projeto.
+set -eu
+here=$(dirname "$(readlink -f "$0")")
+if [ "${1:-}" = "--version" ]; then
+    cat "$here/VERSION"
+    exit
+fi
+if [ "$#" -gt 1 ]; then
+    echo "Uso: porymap [pasta-do-projeto]" >&2
+    exit 2
+fi
+if [ "$#" -eq 1 ]; then
+    dir=$(realpath "$1")
+    test -f "$dir/data/layouts/layouts.json" && test -f "$dir/data/maps/map_groups.json" || {
+        echo "Indique o projeto-fonte do Porymap com layouts.json e map_groups.json." >&2
+        exit 2
+    }
+    case "$dir" in *','*|*'
+'*) echo "O formato do Porymap não aceita esta pasta." >&2; exit 2;; esac
+    id=$(printf %s "$dir" | sha256sum | cut -c1-20)
+    export XDG_DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}/journey-porymap/$id"
+    profile="$XDG_DATA_HOME/pret/porymap"
+    mkdir -p "$profile"
+    config="$profile/porymap.cfg"
+    if [ -f "$config" ]; then
+        sed -i -E '/^(recent_project|project_manually_closed|reopen_on_launch|check_for_updates|show_project_loading_screen)=/d' "$config"
+    fi
+    cat "$here/perfil.cfg" >> "$config"
+    printf 'recent_project=%s\n' "$dir" >> "$config"
+fi
+export LD_LIBRARY_PATH="$here/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+exec "$here/bin/porymap"
