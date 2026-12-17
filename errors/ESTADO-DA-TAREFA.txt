@@ -1,3 +1,9 @@
+## 17/12/2026 · IA 3 · [Rota 114, saída pelo sul](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md)
+
+A [camada da foz](../mods/hoenn/gen1-4-foz/README.md) entra depois do #263 (`6f0f42ef`). Normal `78333025` e Hard `a537fb50`. O par foi reconstruído e testado de novo após a entrada do estojo. O leitor de grupos, a montagem do player, os downloads e as provas do navegador acompanham a atualização. As provas das bases anteriores usam os BPS inversos. Não combinar os pilotos com esta camada.
+
+Em 96.7 há 159 casas de Surf conectadas. O mGBA cobriu as duas conexões em ambos os sentidos, com 48 ciclos de SAVE e Continue em oito viagens. Controles só no trecho editado. As referências distantes foram verificadas no grafo das ROMs. A comparação do player é local. Ainda falta conferir o Pages público depois da publicação.
+
 ## 16/12/2026 · IA 4 · [Cartão do treinador](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md)
 
 A revisão documental do #260 manteve os arquivos do #257. O ajuste visual do cartão sobre `f039cca6` altera 19 bytes por edição e entrega [Normal `e7c3529b` e Hard `44e00b19`](../roms/README.md). A [montagem](../mods/hoenn/gen1-4-estojo/README.md) segue o recuo de Cinnabar. A bateria de teste da foto 11 permaneceu em (22,52) de 87.3. O ensaio do menu confirmou 8/8/8 após reinício, além dos testes em memória com cinco e zero. Conferir a publicação após o merge. Continuar somente nos trechos editados.

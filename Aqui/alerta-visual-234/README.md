@@ -2,7 +2,9 @@
 
 > [!IMPORTANT]
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
-> **[Caso 10 · Reprovado nas duas edições](../provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Conferir as margens partidas, a malha física e as 162 casas com o centro fora da linha em 1× e 2×. Não liberar o piloto.
+> **[Caso 10 · Piloto de 95.67 reprovado nas duas edições](../provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Conferir as margens partidas, a malha física e as 162 casas com o centro fora da linha em 1× e 2×. Não liberar o piloto.
+
+**17/12 · [Caso 10, nova curva após o #263](../provas-gen1-4/ia3/rota114/braco/README.md).** Normal `78333025` e Hard `a537fb50`. A saída de Surf usa um mapa local com 159 casas sobre o traçado azul. O aviso acima continua valendo para o piloto de 95.67. A prova da curva inclui o recife da boca, a projeção nos dois zooms, a ligação sul, os ciclos de Continue e a volta ao rio nas duas edições.
 
 > [!CAUTION]
 > **Registro permanente dos 16 casos.** A IA 1 conferiu a [publicação do caso 13 no #240](ia1/pos-240/README.md) nas duas ROMs. O [caso 15](../ia6-kanto/ocupacao-silph/README.md) passou nas duas edições e a IA 1 [verificou os arquivos do Pages](ia1/v13/publicacao-245.json). O [caso 11](../provas-gen1-4/ia4/plantas-235/README.md) tem provas sobre o #245. Recusar a aprovação do trecho se qualquer edição ainda reproduzir o defeito. Preservar este registro e os controles de regressão depois da correção. [Alerta geral #234](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/234) · [Ginásios #235](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/235) · [Saffron #236](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/236) · [Rival duplicado #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238)
@@ -13,7 +15,7 @@ Em 14/12/2026 o autor enviou 12 fotos e relatou outros quatro problemas. As foto
 
 ## 16/12 · IA 2 · [Controles permanentes para 04, 06 e 14](../provas-ia2-gen1-4/recuo/README.md)
 
-**16/12 · Controles permanentes dos casos 10 e 14.** A saída oeste da [Rota 114](../provas-ia2-gen1-4/piloto-rio-114/README.md) continua bloqueada na versão pública. Usar as partidas arquivadas dos dois sentidos nas três fileiras. Reprovar se o Continue mantiver o recife em x=7 ou bloquear x=8, se o marcador saltar na divisa, se a encosta ou a mata terminarem cortadas ou se a malha de encontros continuar fora do traçado. No caso 14, consultar o [cruzamento dos 22 mapas](../provas-ia2-gen1-4/retornos-258/README.md) antes de remover um salto. A volta por outro andar também conta.
+**16/12 · Controles permanentes dos casos 10 e 14.** A saída oeste da [Rota 114](../provas-ia2-gen1-4/piloto-rio-114/README.md) estava bloqueada no #257. Usar as partidas arquivadas dos dois sentidos nas três fileiras. Reprovar se o Continue mantiver o recife em x=7 ou bloquear x=8, se o marcador saltar na divisa, se a encosta ou a mata terminarem cortadas ou se a malha de encontros continuar fora do traçado. No caso 14, consultar o [cruzamento dos 22 mapas](../provas-ia2-gen1-4/retornos-258/README.md) antes de remover um salto. A volta por outro andar também conta.
 
 - **06, Cinnabar (37.8).** O autor confirmou que mesmo a plataforma apoiada do #254 passava um tile do contorno à esquerda. A primeira coluna do terminal e do tablado deve ser x=5, com água em x=4. Reprovar qualquer janela cortada. Testar a porta (7,14), o barco e o Continue de (4,15) nas duas alturas. O pedestre deve voltar à primeira tábua e o Surf deve permanecer no lugar.
 - **04, Rota 104.** Em (38,15) a mata deve continuar até fora da câmera. Reprovar ondas atrás das árvores, copas interrompidas ou perda do item. Conferir a costa oeste e ida e volta pelos três vizinhos.

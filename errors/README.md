@@ -1,5 +1,7 @@
 # Registro de erros
 
+17/12/2026 · IA 3 · [Caso 10](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md). O primeiro ensaio da foz projetava as 362 casas fora do azul. A curva nova usa o braço já desenhado e descarta as duas geometrias reprovadas. Testar toda a grade navegável e a posição na tabela do vizinho. Uma passagem contínua, sozinha, não detecta uma projeção incorreta. Para recuperar o cartão histórico do #263, aplicar o BPS inverso da foz.
+
 16/12/2026 · IA 4 · [Insígnias sobre o tempo de jogo](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md). O teste antigo aceitava a troca de página com os oito quadros vazios. Os ícones começavam na linha 13 em vez da 15. O novo teste compara os quadros ocupados, as lacunas, o relógio e a contagem nas três páginas da Normal e da Hard.
 
 16/12/2026 · IA 2 · [Caso 10 após o #259](../Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md). A projeção suave esconde um desvio em 162 posições por edição. A margem repete a mesma arte a cada dois tiles. Manter o bloqueio.

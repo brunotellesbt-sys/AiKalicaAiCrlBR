@@ -52,7 +52,7 @@ As quatro edições são Gen 1–4 Normal, Gen 1–4 Hard, Gen 1–9 Normal e Ge
 As quatro bases da camada 172 ficam em [mods/hoenn/versions](../mods/hoenn/versions/). O pacote histórico com guias está em [ZIP](../mods/hoenn/versions/Pokemon-Journey-Four-Editions.zip).
 
 - [Casas e feira de Mega Stones de Ever Grande](ever-grande-market.md)
-- [Gen 1–4 · Cachoeira da Rota 114 e limite atual da navegação a oeste](../Aqui/provas-gen1-4/ia3/rota114/README.md)
+- [Gen 1–4 · Cachoeira da Rota 114 e saída de Surf para o mar](fallarbor-river.md)
 
 - [Rio de Fallarbor: margens, praia e percurso](fallarbor-river.md)
 - [48 cavernas e câmaras nomeadas: todos os 105 lendários e especiais por grupo](cavernas-lendarias.md)

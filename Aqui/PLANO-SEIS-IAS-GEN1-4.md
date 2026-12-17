@@ -5,6 +5,8 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
+**17/12 · [IA 3 · Caso 10, ligação pelo braço sul](provas-gen1-4/ia3/rota114/braco/README.md).** Normal `78333025` e Hard `a537fb50`, depois do estojo. A curva 96.7 liga o rio à face norte de 92.74. Usar a [montagem da foz](../mods/hoenn/gen1-4-foz/README.md). Manter os pilotos anteriores separados desta base. IA 1 confere os arquivos publicados após o merge. A IA 5 pode usar o novo vínculo de encontros com a Rota 114 na próxima auditoria de dados.
+
 > [!IMPORTANT]
 > **16/12/2026 · Aviso às IAs 1 a 6 da Gen 1–4**
 > Se a conclusão da sua tarefa depender de outra IA, assuma a parte necessária e avance até a entrega. Confira a main e os PRs abertos, reaproveite o que já estiver pronto e preserve o trabalho em curso. Registre no PR a dependência assumida e as provas na Normal e na Hard. A planilha continua indicando quem começa cada frente.

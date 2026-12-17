@@ -1,12 +1,12 @@
 # Onde começar com as seis IAs da Gen 1–4
 
-[IA 4 · Cartão do treinador](provas-gen1-4/ia4/estojo-alinhado/README.md) · [Montagem depois do #257](../mods/hoenn/gen1-4-estojo/README.md) · [Normal `e7c3529b` e Hard `44e00b19`](../roms/README.md).
+[IA 4 · Cartão do treinador](provas-gen1-4/ia4/estojo-alinhado/README.md) · [Base do #263](../mods/hoenn/gen1-4-estojo/README.md), preservada na montagem da foz.
 
-**[Somente locais editados](alerta-visual-234/README.md).** Usar os registros das áreas concluídas sem entrar nelas ou alterá-las. [Resultado da faixa editada da Rota 114](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md) · Atlas e margens reprovados em Normal e Hard.
+**[Somente locais editados](alerta-visual-234/README.md).** Usar os registros das áreas concluídas sem entrar nelas ou alterá-las. Os dois [pilotos anteriores](provas-gen1-4/ia3/rota114/piloto/README.md) ficam arquivados.
 
-[IA 3 · Rota 114, comparação dos pilotos e retorno na primeira casa da 115](provas-gen1-4/ia3/rota114/piloto/README.md). Trabalhar só nas áreas editadas. A saída oeste permanece fechada nos downloads.
+[IA 3 · Caso 10, saída da Rota 114 para o mar](provas-gen1-4/ia3/rota114/braco/README.md) · [Normal `78333025` e Hard `a537fb50`](../roms/README.md) · [Montagem sobre o #263](../mods/hoenn/gen1-4-foz/README.md). Usar esta base para as próximas camadas.
 
-[IA 2 · Ligação de teste da Rota 114 e conferência do Pages](provas-ia2-gen1-4/piloto-rio-114/README.md) · [Retornos do #258 e triagem do #257](provas-ia2-gen1-4/retornos-258/README.md). Na conferência do #258, o Pages servia o par de Cinnabar. A ligação permanece em teste.
+[IA 2 · Ligação de teste da Rota 114 e conferência do Pages](provas-ia2-gen1-4/piloto-rio-114/README.md) · [Retornos do #258 e triagem do #257](provas-ia2-gen1-4/retornos-258/README.md). Na conferência do #258, o Pages servia o par de Cinnabar. A ligação daquele piloto permaneceu em teste.
 
 [IA 2 · Recuo de Cinnabar, mata e voltas nas Rotas 104, 115 e 123](provas-ia2-gen1-4/recuo/README.md) · [Montagem após Lavender Norte](../mods/hoenn/gen1-4-recuo/README.md) · Base do cartão, Normal `29009035` e Hard `10b0f95a`.
 
