@@ -29,9 +29,9 @@ O [teste do Pages publicado](pages-264.json) identifica os downloads do #264. O 
 
 ## Reprodução
 
-As capturas, o teste isolado de instruções e as retomadas desta pasta foram registrados na revisão `d9c3252c` do #265. Para conferir as provas na versão integrada, execute somente o teste unitário abaixo. Ele recupera em memória o par anterior às páginas do cartão. A [prova integrada das páginas no canal](../../../ia4/paginas-estojo/README.md) usa o novo par.
+As capturas, o teste isolado de instruções e as retomadas desta pasta foram registrados na revisão `d9c3252c` do #265. Para conferir as provas sem abrir o jogo, execute o primeiro bloco abaixo. O teste e a verificação de instruções recuperam em memória o par anterior às páginas do cartão. A [prova integrada das páginas no canal](../../../ia4/paginas-estojo/README.md) usa o novo par.
 
-Para reproduzir a coleta histórica quando o trecho voltar a ser editado, use a raiz da revisão `d9c3252c`, Python 3, Pillow, a ponte mGBA do projeto e Unicorn 2 para a verificação Thumb. A variável `bridge` aponta para a biblioteca e `base` para o par anterior, recuperado no [procedimento de montagem](../../../../../mods/hoenn/gen1-4-camera-114/README.md).
+Use a raiz do repositório atual, Python 3, Pillow e Unicorn 2 para a verificação Thumb.
 
 ```bash
 set -eu
@@ -42,6 +42,11 @@ export PYTHONPATH="$PWD/tools/hoenn"
 python3 -m unittest discover -s tools/hoenn -p test_foz_114_cameras.py -v
 python3 "$p/instrucoes.py" "$out/instrucoes.json"
 cmp "$p/instrucoes.json" "$out/instrucoes.json"
+```
+
+Para reproduzir a coleta histórica quando o trecho voltar a ser editado, continue na mesma sessão. A variável `bridge` aponta para a ponte mGBA e `base` para o par do #264 recuperado no [procedimento de montagem](../../../../../mods/hoenn/gen1-4-camera-114/README.md). Os gravadores usam cópias temporárias do par do #265.
+
+```bash
 for ed in Normal Hard; do
     for c in oeste volta; do
         python3 "$p/cameras.py" "$bridge" "$out/antes" "$ed" "$c" "$base"

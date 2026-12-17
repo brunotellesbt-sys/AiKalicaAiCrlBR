@@ -1,16 +1,16 @@
 """Páginas do cartão local nas edições Gen 1–4 Normal e Hard."""
 
 import json
-from pathlib import Path
-from runpy import run_path
 import struct
 import unittest
+from pathlib import Path
+from runpy import run_path
 from zipfile import ZipFile
 
 from gen1_4_downloads import rom_at_layer
+from PIL import Image
 from test_gen1_4_estojo import PAGES, STRIP, capture, digest, occupancy
 from test_lavender_save_migration import latest_save_block
-
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-paginas-estojo"
@@ -27,9 +27,25 @@ REFERENCES = {
 }
 
 
+def channel_view(path):
+    # A animação da água pode estar em outra fase em cada abertura.
+    # A coluna de água e o recife de referência são do mesmo quadro.
+    with Image.open(path) as frame:
+        if frame.size != (240, 160):
+            raise ValueError(path)
+        screen = frame.convert("RGB")
+    reef = screen.crop((160, 88, 176, 104))
+    water = screen.crop((144, 104, 224, 160))
+    border = all(screen.crop((x, 88, x + 16, 104)) == reef for x in range(0, 80, 16))
+    distinct = reef != water.crop((0, 0, 16, 16))
+    return border and distinct, screen.crop((0, 104, 80, 160)) == water
+
+
 class BadgePages(unittest.TestCase):
     def test_card_only_and_exact_reversal(self):
-        prior = json.loads((PACK.parent / "gen1-4-camera-114/manifest.json").read_bytes())
+        prior = json.loads(
+            (PACK.parent / "gen1-4-camera-114/manifest.json").read_bytes()
+        )
         for ed in ("Normal", "Hard"):
             rom = rom_at_layer(ROOT, ed, PACK.name)
             base = M["parent"](rom, ed)
@@ -153,6 +169,17 @@ class BadgePages(unittest.TestCase):
             for data in (a, b):
                 self.assertEqual(struct.unpack_from("<hhBB", data), (22, 52, 87, 3))
             self.assertEqual(a[0x1E30:0x2198], b[0x1E30:0x2198])
+
+    def test_channel_reef_and_water_before_and_after_continue(self):
+        camera = PROOF.parents[1] / "ia3/rota114/divisas"
+        for ed in ("Normal", "Hard"):
+            # O #264 conservava a fileira superior, mas repetia recifes abaixo.
+            self.assertEqual(channel_view(camera / f"{ed}-antes.png"), (True, False))
+            self.assertEqual(channel_view(camera / f"{ed}-canal.png"), (True, True))
+            for phase in ("entrada", "continue"):
+                with self.subTest(edition=ed, phase=phase):
+                    path = PROOF / "canal" / ed / f"{phase}.png"
+                    self.assertEqual(channel_view(path), (True, True))
 
     def test_integrated_card_on_edited_channel(self):
         evidence = PROOF.parents[1] / "ia3/rota114/divisas/antes.zip"

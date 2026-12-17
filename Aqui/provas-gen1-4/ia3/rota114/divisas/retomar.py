@@ -16,6 +16,7 @@ from cameras import (
     Coast,
     badges,
     bridge,
+    camera_copy,
     digest,
     members,
     slots,
@@ -36,7 +37,7 @@ def run(core, out):
     )
     with ZipFile(HERE / "antes.zip") as z, TemporaryDirectory() as tmp:
         for ed in ("Normal", "Hard"):
-            rom = ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba"
+            rom = camera_copy(tmp, ed)
             data = rom.read_bytes()
             assert digest(data) == current[ed]["rom_sha256"]
             for case, pos in CASES.items():

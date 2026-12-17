@@ -8,6 +8,9 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
+sys.path.insert(0, str(ROOT / "tools/hoenn"))
+from gen1_4_downloads import rom_at_layer
+
 sys.path.insert(0, str(ROOT / "Aqui/provas-ia2-gen1-4/foz"))
 from jogar import (
     FIELD,
@@ -105,10 +108,23 @@ class Cameras(Local):
                 self.measure(label + "-saida")
 
 
+def camera_copy(folder, ed):
+    rom = Path(folder) / f"Pokemon-Journey-Gen1-4-{ed}.gba"
+    rom.write_bytes(rom_at_layer(ROOT, ed, "gen1-4-camera-114"))
+    return rom
+
+
 def run(core, ed, case, target, baseline):
-    rom = ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba"
-    if baseline:
-        rom = baseline / rom.name
+    with TemporaryDirectory() as tmp:
+        rom = (
+            baseline / f"Pokemon-Journey-Gen1-4-{ed}.gba"
+            if baseline
+            else camera_copy(tmp, ed)
+        )
+        record(core, ed, case, target, baseline, rom)
+
+
+def record(core, ed, case, target, baseline, rom):
     pack = "gen1-4-foz" if baseline else "gen1-4-camera-114"
     data = rom.read_bytes()
     manifest = json.loads((ROOT / "mods/hoenn" / pack / "manifest.json").read_bytes())

@@ -20,6 +20,8 @@ O par integrado inclui a câmera do #265 antes das páginas. As capturas e os ar
 
 As duas partidas usaram uma cópia da bateria de `oeste/107-00` do #264. O jogador ficou em Surf em 96.8 (2,30), na saída editada. Em cada edição, R, L e Select fizeram uma volta completa cada um. O ensaio repetiu os nove comandos após SAVE, reinício e Continue. As 36 transições mantiveram os recortes das três páginas, as 24 insígnias e a posição. O teste compara as flags de progresso de cada bateria e os pixels das faixas com as capturas anteriores.
 
+O teste visual confere também a fileira de cinco recifes à esquerda e os 80 × 56 pixels de água abaixo dela, na entrada e após Continue. A referência é outra faixa de água na mesma tela, para que a animação das ondas não cause diferença falsa. A [captura antiga do canal](../../ia3/rota114/divisas/README.md) conserva a fileira, mas falha na comparação da água nas duas edições.
+
 ## Conferência anterior no mGBA
 
 Usei uma cópia de `lados/foto11.sav` de cada edição nas [provas dos ginásios](../plantas-235/provas.zip). O jogador abriu o menu e voltou ao mesmo ponto, (22,52) de 87.3, sem dar passos. As partidas completas passaram por SAVE, reinício do núcleo e Continue. Os dados de progresso e a posição permaneceram iguais.
