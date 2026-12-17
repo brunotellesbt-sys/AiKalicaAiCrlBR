@@ -75,6 +75,21 @@ class BadgeCase(unittest.TestCase):
             with self.assertRaises(ValueError):
                 M["transform"](damaged)
 
+    def test_recorder_accepts_card_and_integrated_pair(self):
+        recover = run_path(str(PROOF / "gravar.py"))["card_pair"]
+        for ed in ("Normal", "Hard"):
+            integrated = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            card = before_estuary(ROOT, ed)
+            old = M["parent"](card, ed)
+            for data in (integrated, card):
+                previous, current = recover(data, ed)
+                self.assertEqual(digest(previous), digest(old))
+                self.assertEqual(digest(current), digest(card))
+                damaged = bytearray(data)
+                damaged[0x22E868] ^= 1
+                with self.assertRaises(ValueError):
+                    recover(damaged, ed)
+
     def test_boxes_and_counter(self):
         for ed in ("Normal", "Hard"):
             folder = PROOF / ed

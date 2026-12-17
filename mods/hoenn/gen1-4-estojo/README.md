@@ -13,7 +13,7 @@ O [montador](montar.py) confere o SHA-256 da entrada e as instruções Thumb de 
 
 ## Reconstrução pela raiz do repositório
 
-Em um clone com a base `f039cca6` do #262, que manteve as ROMs do #257, execute os comandos a seguir. A saída deve coincidir byte a byte com a pasta de downloads. O instalador do player também compara as instruções aplicadas diretamente com o resultado dos patches.
+Em um clone com a base `f039cca6` do #262, que manteve as ROMs do #257, execute os comandos a seguir. A saída é o par intermediário do #263. Para comparar com os downloads do #264, o comando abaixo aplica a [foz da Rota 114](../gen1-4-foz/README.md) em memória. O instalador do player também compara as instruções aplicadas diretamente com o resultado dos patches.
 
 ```bash
 set -eu
@@ -26,10 +26,21 @@ done
 p=mods/hoenn/gen1-4-estojo
 python3 "$p/montar.py" "$tmp/base" "$tmp/saida"
 for ed in Normal Hard; do
-    n="Pokemon-Journey-Gen1-4-$ed.gba"
-    cmp "$tmp/saida/$n" "roms/$n"
     cmp "$tmp/saida/$ed.bps" "$p/$ed.bps"
 done
 cmp "$tmp/saida/manifest.json" "$p/manifest.json"
+python3 - "$tmp/saida" <<'PYTHON'
+from pathlib import Path
+from runpy import run_path
+import sys
+
+foz = run_path("mods/hoenn/gen1-4-foz/montar.py")
+for ed in ("Normal", "Hard"):
+    name = f"Pokemon-Journey-Gen1-4-{ed}.gba"
+    card = (Path(sys.argv[1]) / name).read_bytes()
+    final = (Path("roms") / name).read_bytes()
+    if foz["install"](card, ed) != final or foz["parent"](final, ed) != card:
+        raise SystemExit(f"Montagem divergente em {ed}")
+PYTHON
 python3 tools/hoenn/gen1_4_downloads.py
 ```
