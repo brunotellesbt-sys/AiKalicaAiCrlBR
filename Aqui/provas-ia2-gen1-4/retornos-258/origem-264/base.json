@@ -1,0 +1,423 @@
+{
+  "repository": "eonlynx/pokecrossroads",
+  "commit": "e05c82865d38a6638173fd30b2c830d1250aa50d",
+  "entrega": "88d713d1f884bda6ce850868e77e6f515f1c82fa",
+  "roms": {
+    "Normal": "cf732c4d810079e2e3874a8e682c1a4f6074b01cf0ed5e485ba6fa76461abc5a",
+    "Hard": "73610dd58ca2cb15cb797c8abed4560ba66377ab132a326782354d44b20ef4b7"
+  },
+  "sha256": {
+    "data/layouts/Route104/map.bin": "4dcbb4276d1010228e45ebe2dd1e3c9c2bd5843ba127ae108968c646d41f4329",
+    "data/tilesets/primary/general/metatile_attributes.bin": "06c9548a6c70d133b6d47638090f5d36f3fec92aace3d90deca758a4404cfa9b",
+    "data/tilesets/secondary/rustboro/metatile_attributes.bin": "1c3c55c0f4643722502a895997545c6b2a9186863eaf13ff1f522e8077f73a4f",
+    "data/layouts/Route112/map.bin": "f47781dfb67f0661cf8665c39fe7b6d41cde4a59db5652093336a9029dca10d3",
+    "data/tilesets/secondary/lavaridge/metatile_attributes.bin": "ef2ec94a84b2f49701f265ac320596f0bec8835d90bc0a5657c607cdb792e578",
+    "data/layouts/LavaridgeTown_Gym_1F/map.bin": "7e802f74bd6b0e527c0322200d55c50532be0e2b3ec29ed2f9aeecc92ab27af9",
+    "data/tilesets/primary/building/metatile_attributes.bin": "7a153a1748dc4bd03e621acad6c6b7e90c2d3acfc467a928ad23d21f34e73128",
+    "data/tilesets/secondary/lavaridge_gym/metatile_attributes.bin": "94483f94e25e31f982c7d2a505f37a710e99554207190e76ec72708ebff02c19",
+    "data/layouts/LavaridgeTown_Gym_B1F/map.bin": "d50a38bc4d0a3a38bf1a5866277dba9ef41e43d65c78f24a03ba219b9d8262c8",
+    "data/layouts/MeteorFalls_1F_2R/map.bin": "dfa714512128ca72ddc44fa9692c7c3de46c61f7a9470d02fe8243621f95a802",
+    "data/tilesets/secondary/meteor_falls/metatile_attributes.bin": "4b9b872436d652f88db7b18ac5705f7d3612c1c545b9270cb8a829dbfe1c6b85",
+    "data/layouts/GraniteCave_1F/map.bin": "6e8e5420747a9e2c18c9ecc04e43e028cac70e6030a8015a52edcac739459bbf",
+    "data/tilesets/secondary/cave/metatile_attributes.bin": "35737e4634461b7461e4dfab12a150d9cad7ff78591a51e23f74a61219d86ad2",
+    "data/layouts/GraniteCave_B2F/map.bin": "a4937ea8f0329dd8f6512f893cda7280327044d1af0f99e1fee14ef03d05475b",
+    "data/layouts/SeafloorCavern_Room4/map.bin": "c8cf6df7db51ce8b39ce9e27ea0f4dcd3bc80ce05e06276b00fd9ba0abde5b0e",
+    "data/layouts/ShoalCave_LowTideLowerRoom/map.bin": "0b1956beaae66090b00a36f915537c7ad9bcf4fc964c9f479d31c387fe49f73f",
+    "data/layouts/MagmaHideout_1F/map.bin": "5b0b99ed326ba904628936f2d342ab59e3712e9d8915c299008722579d98f5e5",
+    "data/layouts/SafariZone_Southwest/map.bin": "158a126e05d21315e810f9d8919d7516857bc5603f7cce06d4eee3815c9e62fe",
+    "data/tilesets/secondary/lilycove/metatile_attributes.bin": "89a199ac8077cdc00c77661f1f0e4c80149cc1f71adecc856cc02e7a04edc9c5",
+    "data/layouts/BattleFrontier_OutsideEast/map.bin": "71c00faaeff210b9a2f9a30ee9ae6f18c6f55355d573a151581ea506b71fbaca",
+    "data/tilesets/secondary/battle_frontier_outside_east/metatile_attributes.bin": "bf0f7ad7954189ee681e8a7482593c8becc7967afde39c929148da6c9279f7b8",
+    "data/layouts/MtEmber_Exterior_Frlg/map.bin": "4c5fe95ed02bc1ee28cb168831f08af4d294ba45b87df2939f755533218e30e7",
+    "data/tilesets/primary/general_frlg/metatile_attributes.bin": "ce2d5af25a5f0b6b0118eb329a6655ea2ccf9aacf109a8eee8d777a6c352e57a",
+    "data/tilesets/secondary/sevii_islands_123_frlg/metatile_attributes.bin": "27c62d72ecd54458760478351af6399778e68d149620d2d7070f10f0ea93ce04",
+    "data/layouts/MtEmber_RubyPath_1F_Frlg/map.bin": "c4881290befcbd3ba0e8d4d14ab5c0720dfe2d7b8ed508897df9fce8d885c8bf",
+    "data/tilesets/secondary/mt_ember_frlg/metatile_attributes.bin": "b5154159abd069852f2724d5a3faaa2bcecea9a59a43d0c25cdd3ac66f402f5e",
+    "data/layouts/FourIsland_IcefallCave_1F_Frlg/map.bin": "821ac75b6ad7a6991ac540d8462f61b81896b31426fc71e8893072e44e2a7f77",
+    "data/tilesets/secondary/seafoam_islands_frlg/metatile_attributes.bin": "2c3fe32453f7ba5f170bf396de2e63b80fef53b6ed6eca71f5bb0d0b6c13e7ee",
+    "data/layouts/SixIsland_DottedHole_1F_Frlg/map.bin": "d6eec8245311f202898aa9e0ec858bfe9ba6007635b93fd30685b67dc0c8048f",
+    "data/tilesets/secondary/navel_rock_frlg/metatile_attributes.bin": "9953cd9bcdc77abbe9c91a5b270a861df93b6fb403952002335a0ab940e45335",
+    "data/layouts/CeruleanCity_Frlg/map.bin": "28f8502c01cc0e44abada9a0e055d454939af180e43f6c039560f8e1efaed2cd",
+    "data/tilesets/secondary/cerulean_city_frlg/metatile_attributes.bin": "58fd5373125e9d0b4380b8ea44751b5bd5783ef96db0a1674c304a4164b73e3f",
+    "data/layouts/Route4_Frlg/map.bin": "a7e4cc45bac2c77de409b513140c717acb1809c2f15d3cfd51d7eb4566705560",
+    "data/layouts/Route5_Frlg/map.bin": "692bcd89c9e2d7c7947c5061136ebfc89838e3680336799ee0ac6321d4f78e11",
+    "data/layouts/Route10_Frlg/map.bin": "46cc01e174ffa8f3ddc5cf5bb1fc17b76846da00e8bc4eadff302e1bc5e023f4",
+    "data/tilesets/secondary/lavender_town_frlg/metatile_attributes.bin": "3a11624dd8f722ca09f312a2ff24d180144a0d5968d6f3aed96e9e47edfa0a28",
+    "data/layouts/Route15_Frlg/map.bin": "2fc4469c839f55d855d996e426d10136625ffbfbdce221a2030258d829871590",
+    "data/tilesets/secondary/fuchsia_city_frlg/metatile_attributes.bin": "9558b51df074afcedc067736647466786a41d5e0edb40ac3a0fa7da9edb652ef",
+    "data/layouts/Route24_Frlg/map.bin": "f188a41e965f2d1b53f4cc2ca72021d16a669883334aec375e7cfa31fab4fcc3"
+  },
+  "mapas": {
+    "0.19": {
+      "nome": "Route104",
+      "arquivos": [
+        "data/layouts/Route104/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/rustboro/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 150,
+        "comportamento": 41,
+        "salto_e_vizinhos": [],
+        "perfil": [
+          [
+            15,
+            47,
+            3,
+            -1
+          ],
+          [
+            16,
+            47,
+            3,
+            -1
+          ],
+          [
+            17,
+            47,
+            3,
+            -1
+          ],
+          [
+            18,
+            47,
+            3,
+            -1
+          ],
+          [
+            19,
+            47,
+            3,
+            -1
+          ],
+          [
+            16,
+            50,
+            -1,
+            0
+          ],
+          [
+            17,
+            50,
+            0,
+            -1
+          ]
+        ]
+      }
+    },
+    "0.27": {
+      "nome": "Route112",
+      "arquivos": [
+        "data/layouts/Route112/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/lavaridge/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "4.1": {
+      "nome": "LavaridgeTown_Gym_1F",
+      "arquivos": [
+        "data/layouts/LavaridgeTown_Gym_1F/map.bin",
+        "data/tilesets/primary/building/metatile_attributes.bin",
+        "data/tilesets/secondary/lavaridge_gym/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "4.2": {
+      "nome": "LavaridgeTown_Gym_B1F",
+      "arquivos": [
+        "data/layouts/LavaridgeTown_Gym_B1F/map.bin",
+        "data/tilesets/primary/building/metatile_attributes.bin",
+        "data/tilesets/secondary/lavaridge_gym/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "24.1": {
+      "nome": "MeteorFalls_1F_2R",
+      "arquivos": [
+        "data/layouts/MeteorFalls_1F_2R/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/meteor_falls/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 6,
+        "comportamento": 4,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "24.7": {
+      "nome": "GraniteCave_1F",
+      "arquivos": [
+        "data/layouts/GraniteCave_1F/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/cave/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 1,
+        "comportamento": 1,
+        "salto_e_vizinhos": [
+          [
+            16,
+            9,
+            8,
+            97
+          ]
+        ],
+        "perfil": []
+      }
+    },
+    "24.9": {
+      "nome": "GraniteCave_B2F",
+      "arquivos": [
+        "data/layouts/GraniteCave_B2F/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/cave/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 2,
+        "comportamento": 2,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "24.31": {
+      "nome": "SeafloorCavern_Room4",
+      "arquivos": [
+        "data/layouts/SeafloorCavern_Room4/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/cave/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "24.49": {
+      "nome": "ShoalCave_LowTideLowerRoom",
+      "arquivos": [
+        "data/layouts/ShoalCave_LowTideLowerRoom/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/cave/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 2,
+        "comportamento": 2,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "24.86": {
+      "nome": "MagmaHideout_1F",
+      "arquivos": [
+        "data/layouts/MagmaHideout_1F/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/lavaridge/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "26.2": {
+      "nome": "SafariZone_Southwest",
+      "arquivos": [
+        "data/layouts/SafariZone_Southwest/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/lilycove/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "26.14": {
+      "nome": "BattleFrontier_OutsideEast",
+      "arquivos": [
+        "data/layouts/BattleFrontier_OutsideEast/map.bin",
+        "data/tilesets/primary/general/metatile_attributes.bin",
+        "data/tilesets/secondary/battle_frontier_outside_east/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 111,
+        "comportamento": 88,
+        "salto_e_vizinhos": [],
+        "perfil": [
+          [
+            33,
+            23,
+            1,
+            -1
+          ],
+          [
+            45,
+            23,
+            1,
+            -1
+          ]
+        ]
+      }
+    },
+    "35.97": {
+      "nome": "MtEmber_Exterior_Frlg",
+      "arquivos": [
+        "data/layouts/MtEmber_Exterior_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/sevii_islands_123_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "35.103": {
+      "nome": "MtEmber_RubyPath_1F_Frlg",
+      "arquivos": [
+        "data/layouts/MtEmber_RubyPath_1F_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/mt_ember_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "35.111": {
+      "nome": "FourIsland_IcefallCave_1F_Frlg",
+      "arquivos": [
+        "data/layouts/FourIsland_IcefallCave_1F_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/seafoam_islands_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "35.115": {
+      "nome": "SixIsland_DottedHole_1F_Frlg",
+      "arquivos": [
+        "data/layouts/SixIsland_DottedHole_1F_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/navel_rock_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "37.3": {
+      "nome": "CeruleanCity_Frlg",
+      "arquivos": [
+        "data/layouts/CeruleanCity_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/cerulean_city_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "37.22": {
+      "nome": "Route4_Frlg",
+      "arquivos": [
+        "data/layouts/Route4_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/cerulean_city_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "37.23": {
+      "nome": "Route5_Frlg",
+      "arquivos": [
+        "data/layouts/Route5_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/cerulean_city_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "37.28": {
+      "nome": "Route10_Frlg",
+      "arquivos": [
+        "data/layouts/Route10_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/lavender_town_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "37.33": {
+      "nome": "Route15_Frlg",
+      "arquivos": [
+        "data/layouts/Route15_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/fuchsia_city_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 6,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    },
+    "37.43": {
+      "nome": "Route24_Frlg",
+      "arquivos": [
+        "data/layouts/Route24_Frlg/map.bin",
+        "data/tilesets/primary/general_frlg/metatile_attributes.bin",
+        "data/tilesets/secondary/cerulean_city_frlg/metatile_attributes.bin"
+      ],
+      "delta": {
+        "grade": 0,
+        "comportamento": 0,
+        "salto_e_vizinhos": [],
+        "perfil": []
+      }
+    }
+  }
+}

@@ -6,6 +6,8 @@ Após o #263, integrei Normal `cf732c4d` e Hard `73610dd5`. As quatro partidas n
 
 17/12 · Antecipei a revisão da IA 5 na [foz e no canal](provas-ia2-gen1-4/foz/README.md#surf-pesca-e-pokédex). As 16 capturas com Surf e as três varas permaneceram após reiniciar. As provas incluem os sorteios em três fases e os pinos de Chinchou e Lanturn na AREA. A conferência usou os mesmos arquivos do #264.
 
+**17/12 · IA 2 · [Caso 14, origem dos desníveis](provas-ia2-gen1-4/retornos-258/origem-264/README.md).** Nos 22 mapas sinalizados, os 571 blocos de salto mantêm direção e posição. Os 42 pares já tinham o mesmo sentido único local na base original. A análise de grade não decide a volta por outros andares ou por eventos. Preservar os atalhos até comprovar um bloqueio no trecho editado.
+
 ## 16/12/2026 · [Revisão restrita da faixa de Surf](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md)
 
 Parti dos saves em x=7 e parei em x=70 nas três fileiras editadas de 95.67. A repetição de rochas e vegetação aparece a cada dois tiles. Em cada edição, o centro do marcador saiu do azul em 162 das 192 casas nos dois zooms. As viagens do #259 ficam arquivadas. Nenhuma mudança nos downloads.

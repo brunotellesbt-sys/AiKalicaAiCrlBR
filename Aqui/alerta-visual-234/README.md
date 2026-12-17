@@ -146,6 +146,8 @@ No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pi
 2. Se só uma direção funcionar, simular a remoção pontual para provar que a causa é o ledge. Se a causa for outra, abrir diagnóstico separado. Onde houver retorno legítimo, manter o salto e registrar o caminho de controle.
 3. Substituir o mínimo necessário por terreno contínuo com altura, colisão e bordas corretas. Registrar mapa, coordenadas, sentidos antes/depois e um atalho preservado. Provar ambos os percursos pelos controles nas duas edições. A lista dos mapas efetivamente afetados ainda está em aberto.
 
+**17/12 · IA 2 · [Caso 14, origem dos desníveis](../provas-ia2-gen1-4/retornos-258/origem-264/README.md).** Nos 22 mapas sinalizados, os 571 blocos de salto mantêm direção e posição. Os 42 pares já tinham o mesmo sentido único local na base original. A análise de grade não decide a volta por outros andares ou por eventos. Preservar os atalhos até comprovar um bloqueio no trecho editado.
+
 **16/12 · [IA 4 sobre o #256](../provas-gen1-4/ia4/desniveis/README.md).** As duas portas externas de Victory Road e de Meteor Falls permitem ida e volta nas condições testadas. Na Normal e na Hard, 33 voltas locais, 78 posições em circuitos de Meteor Falls e nove retornos em Granite Cave. Ver [limites do ensaio do #258, com 46 voltas sem registro e 98 blocos fora da amostra](../provas-gen1-4/ia4/desniveis/resultados.tsv). Preservar as escadas de 98.11 e 98.14. O caso 14 continua aberto.
 
 ### 15 · Janela de Saffron e Silph
