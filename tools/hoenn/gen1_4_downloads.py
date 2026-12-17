@@ -4,27 +4,24 @@ import json
 from pathlib import Path
 from runpy import run_path
 
-CAMERA = 'mods/hoenn/gen1-4-camera-114/manifest.json'
-ESTUARY = 'mods/hoenn/gen1-4-foz/manifest.json'
-WITH_CARD = ('mods/hoenn/gen1-4-estojo/manifest.json', ESTUARY, CAMERA)
-WITH_RECESS = ('mods/hoenn/gen1-4-recuo/manifest.json', *WITH_CARD)
-CURRENT = CAMERA
+# O player aplica as etapas nesta ordem. Os testes históricos desfazem
+# apenas as que vieram depois da versão em que cada prova foi gravada.
+LAYERS = ('gen1-4-lavender-norte', 'gen1-4-recuo', 'gen1-4-estojo',
+          'gen1-4-foz', 'gen1-4-camera-114', 'gen1-4-paginas-estojo')
+CURRENT = f'mods/hoenn/{LAYERS[-1]}/manifest.json'
 
 
-def before_camera(root, edition):
-    """Recuperar a foz usada nas provas do #264 sem alterar o download."""
+def rom_at_layer(root, edition, layer):
     data = (root / 'roms' / f'Pokemon-Journey-Gen1-4-{edition}.gba').read_bytes()
-    if CURRENT == CAMERA:
-        return run_path(str((root / CAMERA).with_name('montar.py')))['parent'](data, edition)
+    for name in reversed(LAYERS[LAYERS.index(layer) + 1:]):
+        pack = run_path(str(root / 'mods/hoenn' / name / 'montar.py'))
+        data = pack['parent'](data, edition)
     return data
 
 
 def before_estuary(root, edition):
-    """Reabrir os bytes exatos do #263 para os testes históricos da costa."""
-    data = before_camera(root, edition)
-    if CURRENT in (ESTUARY, CAMERA):
-        return run_path(str((root / ESTUARY).with_name('montar.py')))['parent'](data, edition)
-    return data
+    """Recuperar a base comum do #263 para as provas das duas fozes."""
+    return rom_at_layer(root, edition, 'gen1-4-estojo')
 
 
 def require_sums(folder, hashes):

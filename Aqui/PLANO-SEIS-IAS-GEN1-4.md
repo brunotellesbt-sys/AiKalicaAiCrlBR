@@ -34,6 +34,8 @@
 
 ## Qual versão usar
 
+**17/12 · IA 4 · [Páginas do cartão](provas-gen1-4/ia4/paginas-estojo/README.md).** [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md) sobre a câmera do #265. O menu indica as três páginas e os botões L e R. O teste inclui a volta completa por Select e verifica as 24 insígnias após Continue. Os testes da foz usam o par recuperado em memória.
+
 **16/12 · IA 4 · [Estojo no cartão do treinador](provas-gen1-4/ia4/estojo-alinhado/README.md).** [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json) após Cinnabar. As duas edições passaram com as três páginas completas após Continue e com controles parciais e vazios. Só o desenho do cartão mudou. Manter os pilotos da Rota 114 separados.
 
 **16/12 · IAs 2 e 3 · [Faixa de Surf reprovada](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Em 95.67, revisar somente a área editada. A IA 2 identificou árvores partidas e rochas repetidas a cada dois tiles. A IA 3 tem a tabela das 162 posições fora da linha em ambos os zooms e das 192 fora da malha. A IA 1 mantém o piloto fora da distribuição e a IA 5 confere a ecologia da edição. Para o caso 14, usar o [cruzamento com o #258](provas-ia2-gen1-4/retornos-258/README.md).

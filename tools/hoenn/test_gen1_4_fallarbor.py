@@ -9,7 +9,7 @@ import struct
 import unittest
 from zipfile import ZipFile
 
-from gen1_4_downloads import CURRENT, WITH_RECESS, before_estuary
+from gen1_4_downloads import CURRENT, LAYERS, rom_at_layer
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-fallarbor"
@@ -19,7 +19,7 @@ M = run_path(str(PACK / "montar.py"))
 EDITS = tuple(M["edits"]())
 TABLE = M["extension"]()
 # A camada de Cinnabar reaproveita o terminador após os 294 registros.
-if CURRENT in WITH_RECESS:
+if "gen1-4-recuo" in LAYERS:
     NEXT = run_path(str(PACK.parent / "gen1-4-recuo/montar.py"))
     TABLE = TABLE[:-2] + NEXT["extension"]()
 
@@ -51,7 +51,7 @@ class Fallarbor(unittest.TestCase):
         self.assertEqual(len({c[:3] for c in EDITS}), 178)
         for ed, row in ROWS.items():
             self.assertEqual(row["parent_sha256"], coast[ed]["rom_sha256"])
-            rom = before_estuary(ROOT, ed)
+            rom = rom_at_layer(ROOT, ed, "gen1-4-recuo")
             validate(rom)
             if ROOT / CURRENT != PACK / "manifest.json":
                 continue
@@ -101,9 +101,7 @@ class Fallarbor(unittest.TestCase):
 
     def test_undo_each_cell(self):
         for ed in ROWS:
-            rom = bytearray(
-                before_estuary(ROOT, ed)
-            )
+            rom = bytearray(rom_at_layer(ROOT, ed, "gen1-4-recuo"))
             for n, x, y, old, new in EDITS:
                 pos = address(rom, n, x, y)
                 struct.pack_into("<H", rom, pos, old)
