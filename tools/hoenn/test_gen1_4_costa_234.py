@@ -10,7 +10,7 @@ import sys
 import unittest
 from zipfile import ZipFile
 
-from gen1_4_downloads import CURRENT
+from gen1_4_downloads import CURRENT, before_estuary
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-costa-234"
@@ -23,12 +23,12 @@ ROWS = json.loads((PACK / "manifest.json").read_bytes())
 
 
 def coast_source(ed):
-    data = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+    data = before_estuary(ROOT, ed)
     # O #254 exige x=4. Repor a base exata e testar x=5 na montagem atual.
-    if CURRENT == "mods/hoenn/gen1-4-estojo/manifest.json":
+    if CURRENT in ("mods/hoenn/gen1-4-estojo/manifest.json", "mods/hoenn/gen1-4-foz/manifest.json"):
         card = run_path(str(PACK.parent / "gen1-4-estojo/montar.py"))
         data = card["parent"](data, ed)
-    if CURRENT in ("mods/hoenn/gen1-4-recuo/manifest.json", "mods/hoenn/gen1-4-estojo/manifest.json"):
+    if CURRENT in ("mods/hoenn/gen1-4-recuo/manifest.json", "mods/hoenn/gen1-4-estojo/manifest.json", "mods/hoenn/gen1-4-foz/manifest.json"):
         current = run_path(str(PACK.parent / "gen1-4-recuo/montar.py"))
         return current["parent"](data, ed)
     return data

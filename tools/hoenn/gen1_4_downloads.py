@@ -3,7 +3,16 @@ import hashlib
 import json
 from pathlib import Path
 
-CURRENT = 'mods/hoenn/gen1-4-estojo/manifest.json'
+CURRENT = 'mods/hoenn/gen1-4-foz/manifest.json'
+
+
+def before_estuary(root, edition):
+    """Reabrir os bytes exatos do #263 para os testes históricos da costa."""
+    from runpy import run_path
+    data = (root / 'roms' / f'Pokemon-Journey-Gen1-4-{edition}.gba').read_bytes()
+    if CURRENT == 'mods/hoenn/gen1-4-foz/manifest.json':
+        return run_path(str(root / 'mods/hoenn/gen1-4-foz/montar.py'))['parent'](data, edition)
+    return data
 
 
 def require_sums(folder, hashes):

@@ -1,5 +1,7 @@
 # Rota 114 · Revisão da faixa de Surf editada no piloto
 
+> **Atualização após o #262.** A [foz integrada](../../provas-ia2-gen1-4/foz/README.md) usa os mapas 96.7 e 96.8 e o recife de 92.69. Os ensaios anteriores da Rota 114 abaixo ficam como histórico, com as respectivas bases originais.
+
 **Reprovada nas duas edições da Gen 1–4.** A água permite atravessar o trecho na cópia de teste. O marcador sai da rota desenhada, a malha de Surf não cobre a faixa e as margens terminam em pedaços de árvore e rocha. A saída oeste continua fechada nos downloads. O [caso 10](../../alerta-visual-234/README.md) permanece aberto.
 
 [Resultados por coordenada](faixa.tsv) · [Capturas originais do mGBA e registros](faixa.zip) · [Verificador](atlas.py) · [Percurso restrito](faixa.py) · [Histórico do piloto](README.md)

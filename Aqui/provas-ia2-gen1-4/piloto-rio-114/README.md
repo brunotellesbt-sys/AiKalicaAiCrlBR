@@ -1,5 +1,7 @@
 # Rota 114 · Ensaio de ligação do rio a Sea211
 
+> **Atualização após o #262.** A [foz integrada](../../provas-ia2-gen1-4/foz/README.md) usa os mapas 96.7 e 96.8 e o recife de 92.69. Os ensaios anteriores da Rota 114 abaixo ficam como histórico, com as respectivas bases originais.
+
 > [!CAUTION]
 > **[Revisão atual limitada às 192 casas editadas](FAIXA.md) · Reprovada em Normal e Hard.** Em 162 casas o centro do marcador sai da linha azul nos dois zooms. A encosta e as árvores aparecem partidas e repetidas. Usar apenas os saves da faixa editada. As viagens completas abaixo são registros anteriores do #259 e não devem ser repetidas em locais concluídos.
 

@@ -1,5 +1,7 @@
 # IA 5 · Onde encontrar cada espécie nas edições Gen 1–4
 
+**[Foz da Rota 114 no #264](provas-ia2-gen1-4/foz/README.md#surf-pesca-e-pokédex).** A IA 2 testou a foz e o canal em Normal e Hard. Chinchou aparece no começo, Chinchou e Lanturn na fase intermediária e Lanturn na fase final. A AREA das duas espécies aponta para a Rota 114. As provas incluem as três varas e Surf.
+
 **[Pallet, Rota 115 e Water Path no #248](ia5-camaras-e-treino/habitats-234/COSTA-248.md).** Confira de qual mapa entrar, onde pedir Surf, onde desembarcar e quais encontros apareceram nas duas edições. A tabela distingue a posição local de cada batalha do pino regional na AREA.
 
 As provas repetidas sobre a compilação da IA 1 estão no [relatório da Pokédex com a Frontier](IA5-POKEDEX-E-FRONTIER.md).

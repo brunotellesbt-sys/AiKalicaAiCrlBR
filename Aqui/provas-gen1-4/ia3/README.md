@@ -1,5 +1,7 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
+> **Atualização após o #262.** A [foz integrada](../../provas-ia2-gen1-4/foz/README.md) usa os mapas 96.7 e 96.8 e o recife de 92.69. Os ensaios anteriores da Rota 114 abaixo ficam como histórico, com as respectivas bases originais.
+
 **16/12 · [Foz da Rota 114 depois do #259](rota114/piloto/README.md).** Trabalhar só nas áreas editadas. O teste da IA 3 limita os quatro saves sem insígnias à foz e às duas entradas. O caso 10 permanece aberto pela projeção no Atlas, pelas margens, pela reserva de dados e pela ecologia. A saída continua fechada nas ROMs de download.
 
 **16/12 · [Rota 114, Cinnabar e Rota 115 no #253](rota114/README.md).** A queda funciona nas duas edições. A saída oeste continua fechada. Guardamos 24 saves e as travessias de 17 divisas nos dois sentidos. O teste da ligação parte de quatro baterias do rio e rejeita as duas ROMs do #253. O inventário histórico dos 944 mapas permanece inalterado.

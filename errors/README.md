@@ -1,5 +1,7 @@
 # Registro de erros
 
+16/12/2026 · IA 2 · [Ligação da foz nas duas ROMs](../Aqui/provas-ia2-gen1-4/foz/README.md). A projeção nova segue o azul, o Continue atualiza os recifes e a Rota 115 fica intacta. Os bloqueios descritos abaixo se referem a etapas anteriores.
+
 16/12/2026 · IA 4 · [Insígnias sobre o tempo de jogo](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md). O teste antigo aceitava a troca de página com os oito quadros vazios. Os ícones começavam na linha 13 em vez da 15. O novo teste compara os quadros ocupados, as lacunas, o relógio e a contagem nas três páginas da Normal e da Hard.
 
 16/12/2026 · IA 2 · [Caso 10 após o #259](../Aqui/provas-ia2-gen1-4/piloto-rio-114/FAIXA.md). A projeção suave esconde um desvio em 162 posições por edição. A margem repete a mesma arte a cada dois tiles. Manter o bloqueio.

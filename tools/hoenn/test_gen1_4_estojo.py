@@ -9,6 +9,7 @@ import unittest
 from zipfile import ZipFile
 
 from PIL import Image
+from gen1_4_downloads import before_estuary
 
 from test_lavender_save_migration import latest_save_block
 
@@ -50,7 +51,7 @@ class BadgeCase(unittest.TestCase):
     def test_only_card_instructions(self):
         prior = json.loads((PACK.parent / "gen1-4-recuo/manifest.json").read_bytes())
         for ed in ("Normal", "Hard"):
-            rom = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            rom = before_estuary(ROOT, ed)
             base = M["parent"](rom, ed)
             self.assertEqual(digest(base), prior[ed]["rom_sha256"])
             self.assertEqual(M["install"](base, ed), rom)
@@ -73,6 +74,21 @@ class BadgeCase(unittest.TestCase):
             damaged[0x22E868] ^= 1
             with self.assertRaises(ValueError):
                 M["transform"](damaged)
+
+    def test_recorder_accepts_card_and_integrated_pair(self):
+        recover = run_path(str(PROOF / "gravar.py"))["card_pair"]
+        for ed in ("Normal", "Hard"):
+            integrated = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            card = before_estuary(ROOT, ed)
+            old = M["parent"](card, ed)
+            for data in (integrated, card):
+                previous, current = recover(data, ed)
+                self.assertEqual(digest(previous), digest(old))
+                self.assertEqual(digest(current), digest(card))
+                damaged = bytearray(data)
+                damaged[0x22E868] ^= 1
+                with self.assertRaises(ValueError):
+                    recover(damaged, ed)
 
     def test_boxes_and_counter(self):
         for ed in ("Normal", "Hard"):
