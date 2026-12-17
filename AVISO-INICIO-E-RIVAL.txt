@@ -25,19 +25,35 @@ jogador vencer o rival nesse local. A vitória libera o desafio. O rival
 volta a aparecer em outro local fixo quando a campanha alcança o marco
 seguinte. A ordem dos ginásios disponíveis continua livre entre as travas.
 
-Pseudocódigo do evento, usando os marcos de insígnias totais do #176.
+Locais fixos na ordem do capítulo do terceiro rival. Os números de
+insígnias são os totais da campanha. Mapa e coordenadas (x,y) seguem
+os pontos de duelo registrados no #174 e identificados no #243.
 
-    ETAPAS = [(6, LOCAL_1), (10, LOCAL_2), (14, LOCAL_3), (17, LOCAL_4)]
+MARCO | TRAVA              | MAPA  | (X,Y)   | LOCAL DO RIVAL
+ 6    | Antes da 7ª        | 37.5  | (22,32) | Vermilion, lado oeste da saída do píer
+10    | Antes da 11ª       | 0.1   | (26,14) | Slateport, calçada do terminal na saída para a cidade
+14    | Antes da 15ª       | 37.46 | (28,6)  | One Island, ponta da passarela de Treasure Beach
+17    | Antes da 18ª       | 76.17 | (13,42) | Lavender Port, estaleiro da Rota 12 perto da entrada terrestre do terminal
+
+Vermilion abre a sequência em Kanto. Slateport leva o segundo duelo
+a Hoenn antes do capítulo da Rota 108. One Island leva o terceiro duelo
+a Sevii antes do capítulo da Ilha 6. Lavender encerra a sequência em
+terra, antes da 18ª insígnia que abre a competição.
+
+Pseudocódigo do evento.
+
+    ETAPAS = as quatro linhas da tabela, em ordem de marco
 
     etapa = primeira etapa ainda sem vitória registrada
     encontro_ativo = etapa existe e total_de_insígnias >= etapa.marco
 
     ao entrar no mapa
-        mostrar o rival se encontro_ativo e mapa == etapa.local
-        nos demais mapas, retirar a presença e a colisão deste rival
+        se encontro_ativo e mapa_atual == etapa.mapa
+            mostrar o rival nas coordenadas da etapa
+        senão, ocultar este rival e retirar sua colisão
 
     ao tentar disputar a próxima insígnia
-        se encontro_ativo, bloquear o desafio e indicar etapa.local
+        se encontro_ativo, bloquear o desafio e indicar porto e ponto do encontro
 
     ao vencer o rival no local ativo
         registrar a vitória desta etapa no save
@@ -49,10 +65,14 @@ Pseudocódigo do evento, usando os marcos de insígnias totais do #176.
     ao usar Continue
         recalcular a etapa pelas insígnias e pelas vitórias do save
 
-LOCAL_1 a LOCAL_4 são os pontos fixos do roteiro. A ordem dos quatro
-locais ainda precisa ser definida. Os marcos existentes bloqueiam a 7ª,
-11ª, 15ª e 18ª insígnias até a vitória correspondente. Conferir cada
-marco nas duas edições, inclusive com derrota e Continue.
+A mensagem no ginásio deve apontar o destino no WORLD PORTS e o ponto
+onde o rival espera. A balsa leva o jogador ao porto. O duelo começa ao
+falar com o próprio rival. Em qualquer cidade inicial, o jogador precisa
+conseguir chegar e voltar antes de ganhar a insígnia bloqueada.
+
+Conferir cada marco na Normal e na Hard, inclusive com derrota e Continue.
+Referências de posição e acesso em Aqui/ia6-kanto/chamada-portos/README.md
+e mods/hoenn/gen1-4-third-rival/README.md.
 
 Verificar o início em Novo Jogo e a retomada por Continue nas duas edições.
 Este aviso registra o comportamento pedido. A correção ainda precisa de prova.
