@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+17/12 · [IA 3 · Cinnabar no par do #268](provas-gen1-4/ia3/cinnabar-268/README.md). Normal `b0607e50` e Hard `148f29e7` passaram nos dois níveis. As cinco edições abriram no site público e o par baixado coincidiu com `roms/`. O job do #268 encontrou dois pacotes homônimos. Na [próxima publicação](../tools/ci/README.md#publicação-do-pages-em-uma-nova-tentativa), conferir o nome da tentativa e a etapa de teste público.
+
 **17/12 · Ordem atual.** Foz do #264 → câmera do #265 → páginas do cartão do #266. O [teste da IA 2](provas-gen1-4/ia4/paginas-estojo/README.md) abre o cartão em 96.8 (2,30) com o par integrado, sem sair do local editado. O par final é Normal `b0607e50` e Hard `148f29e7`. As capturas do cartão anterior continuam relacionadas à montagem sem a câmera.
 
 17/12 · [IA 3 · Leitura da água à esquerda da saída sul](provas-gen1-4/ia3/rota114/divisas/README.md). Aplicar a [câmera](../mods/hoenn/gen1-4-camera-114/README.md) após a foz do #264. O par de entrada `cf732c4d` e `73610dd5` gera Normal `e9588068` e Hard `50f35691`. O player local deve montar os mesmos bytes. Para obter os arquivos históricos, desfazer primeiro a câmera e depois a foz. O cartão, o GPS e o Continue mantêm suas posições.

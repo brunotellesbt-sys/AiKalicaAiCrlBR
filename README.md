@@ -4,7 +4,7 @@
 
 **[Gen 1–4 · Páginas do cartão](Aqui/provas-gen1-4/ia4/paginas-estojo/README.md).** Abra o menu com Start e escolha seu nome. As setas ao lado de BADGES mostram como alternar entre Hoenn, Kanto e Extras. R ou Select avança e L volta. [Normal e Hard](roms/README.md).
 
-**[Gen 1–4 · Cinnabar e Rotas 104, 115 e 123](Aqui/provas-ia2-gen1-4/recuo/README.md).** A fachada e a plataforma recuaram um tile pela esquerda. O Continue mantém quem estava a pé sobre a madeira e quem usava Surf na água. A mata foi completada junto ao lago ao sul de Rustboro. Há caminhos de volta nas Rotas 115 e 123. [Normal e Hard](roms/README.md).
+**[Gen 1–4 · Cinnabar e Rotas 104, 115 e 123](Aqui/provas-ia2-gen1-4/recuo/README.md).** A fachada e a plataforma recuaram um tile pela esquerda. O [Continue no cais de Cinnabar](Aqui/provas-gen1-4/ia3/cinnabar-268/README.md) mantém quem estava a pé sobre a madeira e quem usava Surf na água. A mata foi completada junto ao lago ao sul de Rustboro. Há caminhos de volta nas Rotas 115 e 123. [Normal e Hard](roms/README.md).
 
 **[Gen 1–4 · Porto de Lavender](Aqui/provas-gen1-4/ia4/lavender-norte/README.md).** O braço norte passou de 28 para 14 casas. A largura, a travessa e a balsa foram preservadas. Use Continue para retomar uma partida antiga. [Normal e Hard](roms/README.md)
 

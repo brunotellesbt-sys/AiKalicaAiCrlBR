@@ -10,7 +10,7 @@
 
 **[Cartão do treinador](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md).** A faixa BADGES mostra a página atual e os botões L e R. Use R ou Select para avançar e L para voltar. A contagem da região e o total continuam visíveis. [Montagem e patches para quem tem o par do #264](../mods/hoenn/gen1-4-paginas-estojo/README.md).
 
-**[Cinnabar e Rotas 104, 115 e 123](../Aqui/provas-ia2-gen1-4/recuo/README.md).** A fachada e o cais começam um quadrado mais à direita. Se você salvou a pé na ponta retirada, use Continue para voltar à primeira tábua. Quem estava em Surf continua na água. A mata acompanha o lago da Rota 104. Há passagens de ida e volta nas Rotas 115 e 123, ao lado dos saltos. [Montagem sobre Lavender Norte](../mods/hoenn/gen1-4-recuo/README.md).
+**[Cinnabar e Rotas 104, 115 e 123](../Aqui/provas-ia2-gen1-4/recuo/README.md).** A fachada e o cais começam um quadrado mais à direita. Se você salvou a pé na ponta retirada, use Continue para voltar à primeira tábua. Quem estava em Surf continua na água. [Onde voltar e como usar Surf na ponta](../Aqui/provas-gen1-4/ia3/cinnabar-268/README.md). A mata acompanha o lago da Rota 104. Há passagens de ida e volta nas Rotas 115 e 123, ao lado dos saltos. [Montagem sobre Lavender Norte](../mods/hoenn/gen1-4-recuo/README.md).
 
 **[Porto de Lavender](../Aqui/provas-gen1-4/ia4/lavender-norte/README.md).** O braço norte passou de 28 para 14 casas e manteve a largura de três. Guarde uma cópia do arquivo .sav e use Continue no menu. Se você estava sobre o trecho retirado, volta a pé para a nova ponta. Quem salvou surfando continua na água. [Montagem após Fallarbor](../mods/hoenn/gen1-4-lavender-norte/README.md)
 

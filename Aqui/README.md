@@ -2,6 +2,8 @@
 
 **[Somente locais editados](alerta-visual-234/README.md).** Usar os registros das áreas concluídas sem entrar nelas ou alterá-las. [IA 3 · Câmera da Rota 114](provas-gen1-4/ia3/rota114/divisas/README.md) · Normal `e9588068` e Hard `50f35691`. A [montagem](../mods/hoenn/gen1-4-camera-114/README.md) vem depois da [foz da IA 2](provas-ia2-gen1-4/foz/README.md) do #264.
 
+[IA 3 · Cinnabar após o #268](provas-gen1-4/ia3/cinnabar-268/README.md) · Dois níveis na primeira tábua, Surf na coluna liberada e Continue nas duas edições. [Publicação por tentativa](../tools/ci/README.md#publicação-do-pages-em-uma-nova-tentativa).
+
 [IA 4 · Setas e páginas do cartão](provas-gen1-4/ia4/paginas-estojo/README.md) · [Montagem sobre a câmera do #265](../mods/hoenn/gen1-4-paginas-estojo/README.md) · [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md).
 
 [IA 4 · Cartão do treinador](provas-gen1-4/ia4/estojo-alinhado/README.md) · [Montagem depois do #257](../mods/hoenn/gen1-4-estojo/README.md) · [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json).

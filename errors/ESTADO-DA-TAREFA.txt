@@ -1,3 +1,11 @@
+## 17/12/2026 · IA 3 · Cinnabar e publicação do #268
+
+[Provas do cais](../Aqui/provas-gen1-4/ia3/cinnabar-268/README.md) · [Teste com as baterias arquivadas](../tools/hoenn/test_cinnabar_268.py) · [Publicação por tentativa](../tools/ci/README.md#publicação-do-pages-em-uma-nova-tentativa)
+
+Caso 06, mapa 37.8. Quatro partidas anteriores ao recuo retomadas em Normal `b0607e50` e Hard `148f29e7`. Na altura 3 o pedestre volta a (5,15). Na altura 1 o Surf permanece em (4,15). Ambos salvam sobre o mesmo bloco em níveis diferentes. Dez SAVEs preservam a equipe, a cópia anterior e as insígnias. Considerar a chamada de Scott no retorno pela coluna x=4. Consultar a IA 2 para as provas da porta e do barco. As ROMs continuam na camada do #266.
+
+O Chromium abriu as cinco edições localmente e no Pages. A execução 50040332660 falhou no Deploy porque consultou dois artefatos de mesmo nome. O workflow passou a separar as tentativas. Conferir o deploy e a validação pública da próxima execução na main.
+
 ## 17/12/2026 · Integração da câmera e das páginas do cartão
 
 A IA 2 integrou a câmera do #265 antes das páginas do #266. [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md) passaram pelas [36 trocas de página e dois reinícios em Surf](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md) no canal editado. Os downloads do navegador local coincidiram com os arquivos da pasta roms. A publicação depende do merge e do Pages.
