@@ -4,7 +4,7 @@ from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from conferir import ROOT, compare, load_reference, profile, reach
 
@@ -12,14 +12,20 @@ from conferir import ROOT, compare, load_reference, profile, reach
 class Guardas(unittest.TestCase):
     def test_leitor_de_etapas_exige_referencia_exata(self):
         expected = sha256(b"foz").hexdigest()
-        with patch("conferir.run_path") as pack:
-            reader = pack.return_value.get.return_value
-            reader.return_value = b"foz"
+        reader = Mock(return_value=b"foz")
+        with patch("conferir.run_path", return_value={"rom_at_layer": reader}):
             self.assertEqual(load_reference(None, "Normal", expected), b"foz")
             reader.assert_called_once_with(ROOT, "Normal", "gen1-4-foz")
             reader.return_value = b"outra etapa"
             with self.assertRaises(ValueError):
                 load_reference(None, "Normal", expected)
+
+    def test_camera_sem_leitor_de_etapas(self):
+        reader = Mock(return_value=b"foz")
+        with patch("conferir.run_path", return_value={"before_camera": reader}):
+            data = load_reference(None, "Hard", sha256(b"foz").hexdigest())
+            reader.assert_called_once_with(ROOT, "Hard")
+            self.assertEqual(data, b"foz")
 
     def test_arquivo_explicito_incorreto_nao_recua_para_rom_local(self):
         with TemporaryDirectory() as tmp, patch("conferir.run_path") as pack:

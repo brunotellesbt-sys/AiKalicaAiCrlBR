@@ -100,13 +100,14 @@ def compare(source, current, w):
 
 def load_reference(roms, edition, expected):
     """Com --roms, conferir os bytes fornecidos sem aplicar ou desfazer etapas."""
+    readers = {}
     if roms is None:
-        reader = run_path(str(ROOT / "tools/hoenn/gen1_4_downloads.py")).get("rom_at_layer")
-        if reader is not None:
-            data = reader(ROOT, edition, "gen1-4-foz")
-        else:
-            # No próprio #264 o leitor de etapas ainda não existia.
-            data = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{edition}.gba").read_bytes()
+        readers = run_path(str(ROOT / "tools/hoenn/gen1_4_downloads.py"))
+        roms = ROOT / "roms"
+    if "rom_at_layer" in readers:
+        data = readers["rom_at_layer"](ROOT, edition, "gen1-4-foz")
+    elif "before_camera" in readers:
+        data = readers["before_camera"](ROOT, edition)
     else:
         data = (roms / f"Pokemon-Journey-Gen1-4-{edition}.gba").read_bytes()
     if sha256(data).hexdigest() != expected:
