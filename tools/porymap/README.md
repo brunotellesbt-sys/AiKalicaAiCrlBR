@@ -1,5 +1,7 @@
 # Porymap 6.3.1 para as seis IAs
 
+**[Abrir a campanha completa e montar Normal e Hard](../../Porymap/README.md)** · [Regra permanente #278](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278). Entregue no mesmo PR cada edição do Porymap no ZIP e nas duas ROMs. A oficina individual abaixo continua disponível para trabalhar em um trecho isolado.
+
 Use o Porymap como editor padrão de mapas. A instalação é local a cada ambiente. O repositório guarda o editor para Linux, os fontes, os perfis, a preparação de terreno e os testes. O Porymap abre projetos-fonte. Uma ROM `.gba` e um save `.sav` não são pastas de projeto.
 
 ## Instalação
@@ -44,7 +46,7 @@ A preparação verifica os hashes, a grade e a borda da Normal e da Hard. O índ
 
 O comando `alteracoes` produz JSON com as coordenadas e palavras antes e depois. Ele rejeita troca de base, dimensões ou borda. A oficina parcial serve para a grade, colisão e altura. Os campos de eventos da oficina ficam vazios. O relatório não importa mudanças de scripts, conexões, paletas, eventos ou tilesets. Para esses recursos, use o projeto-fonte completo e as ferramentas de integração da campanha.
 
-Incorpore as alterações na etapa de montagem da frente. Não substitua uma ROM com o conteúdo da oficina. Confira o resultado no mGBA dentro da área editada nas duas edições e siga a [entrega do par](../../roms/README.md#entrega-de-cada-pr). A regra [#234](../../Aqui/alerta-visual-234/README.md) continua valendo. Os testes automáticos usam somente dados sintéticos.
+Incorpore as alterações na etapa de montagem da frente. Não substitua uma ROM com o conteúdo da oficina. Confira o resultado no mGBA dentro da área editada nas duas edições e siga a [entrega do par](../../roms/README.md#entrega-de-cada-pr). A regra [#234](../../Aqui/alerta-visual-234/README.md) continua valendo. A oficina usa dados sintéticos. A suíte de integração também lê o par distribuído e salva uma edição de teste em cópias descartáveis.
 
 ## Arquivos e origem
 

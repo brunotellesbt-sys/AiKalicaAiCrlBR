@@ -10,6 +10,9 @@
 > [!IMPORTANT]
 > **IAs 1 a 6 · [Porymap 6.3.1 é o editor padrão de mapas](tools/porymap/README.md).** Antes da primeira edição em cada ambiente, execute `python3 tools/porymap/instalar.py` na raiz. Use o Porymap nas edições de mapas, inclusive sem desktop com `tools/porymap/editar.py`. Trabalhe só no trecho solicitado. Preserve os scripts e os testes do mGBA. Registre no PR a grade editada e as provas das duas edições.
 
+> [!WARNING]
+> **[Aviso permanente #278 · IAs 1 a 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278)** · Toda edição no [projeto completo do Porymap](Porymap/README.md) deve chegar às duas ROMs Gen 1–4 **no mesmo PR**. Inclua o ZIP atualizado, Normal e Hard em `roms/`, SHA-256, montagem, downloads e provas. Rode `python3 tools/porymap/migrar.py conferir`. Se faltar qualquer edição em uma ROM, corrija antes de entregar.
+
 > [!CAUTION]
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](Aqui/alerta-visual-234/README.md)**
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.

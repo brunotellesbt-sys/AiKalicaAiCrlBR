@@ -1,5 +1,7 @@
 # Registro de erros
 
+**17/12 · IA 2 · [Porymap e ROMs fora de sincronia](../Porymap/README.md)** · Ctrl+S salva os dados do projeto. A ROM continua na versão anterior até a montagem. No teste, salvar uma mudança de colisão em 96.8 faz a comparação com o ZIP anterior falhar em J1835. Depois da montagem a releitura confere nas duas edições. O teste também rejeita IDs de preenchimento entre os bancos gráficos. O par sem a edição experimental conserva Normal `78a573e4` e Hard `0e728a35`.
+
 **17/12 · IA 4 · [Faixa do guia de ginásios](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** No primeiro ensaio, a barra do nome da dupla de Mossdeep tocou a linha inferior das insígnias. A legenda final usa “TATE E LIZA”. A captura dos ícones e do contador permanece igual ao percorrer as oito posições de cada região.
 
 **17/12 · IA 2 · [Seletor de edição no Pages](../Aqui/provas-ia2-gen1-4/publicacao-268/README.md).** A câmera e o cartão chegaram aos downloads Normal `b0607e50` e Hard `148f29e7`. O teste de recuperação do player exige que a lista possa ser carregada de novo sem iniciar o jogo padrão. Preservar os hashes das duas ROMs.

@@ -1,5 +1,7 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+**17/12 · IA 2 · [Migração para o Porymap](../Porymap/README.md)** · A partir de `806c4fa`, 2.050 mapas e 10.614 eventos no mesmo projeto. As ROMs remontadas sem edição coincidem byte a byte com Normal `78a573e4` e Hard `0e728a35`. Testei Ctrl+S em uma cópia de 96.8, sem mudar a distribuição. O aviso #278 vale para as seis IAs.
+
 **17/12 · IA 2 · [Seletor de edição no Pages](provas-ia2-gen1-4/publicacao-268/README.md).** A câmera e o cartão chegaram aos downloads Normal `b0607e50` e Hard `148f29e7`. O teste de recuperação do player exige que a lista possa ser carregada de novo sem iniciar o jogo padrão. Preservar os hashes das duas ROMs.
 
 17/12 · [Caso 10 · Conferência do #264](provas-gen1-4/ia3/rota114/braco/README.md). O Pages publicou Normal `cf732c4d` e Hard `73610dd5`. O #265 verifica as quatro saídas pelo recife 92.69 e guarda o braço de 92.74 como ensaio separado. As duas soluções usam o mapa 96.7 e a entrada do Continue em `0x4F3900`. Não empilhar os patches nem trocar os saves de teste.

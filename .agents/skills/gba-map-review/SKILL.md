@@ -7,6 +7,8 @@ description: Planejar e revisar mapas GBA completos antes de alterar cidades, po
 
 **Editor padrão das seis IAs.** Use o [Porymap 6.3.1](../../../tools/porymap/README.md) para cada edição de mapa. Execute `python3 tools/porymap/instalar.py` no primeiro uso. Para trabalho sem desktop, a API do editor está em `tools/porymap/editar.py`. Confira a saída de `mapa.py alteracoes` antes de integrar a grade. A oficina de terreno preserva a ROM de entrada.
 
+**[Aviso permanente #278](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278)** · Parta do [projeto completo](../../../Porymap/README.md). Se editar no Porymap, entregue o projeto, a montagem e as duas ROMs `.gba` no mesmo PR. Confirme os hashes e execute `python3 tools/porymap/migrar.py conferir` antes das provas locais no mGBA.
+
 **[Alerta permanente #234 · exemplos que reprovam a revisão](../../../Aqui/alerta-visual-234/README.md).** Examinar as duas ROMs. Conferir copas, montanhas e pedras inteiras, bases e pisos compatíveis, margens fechadas, apoios de portos, camadas, colisão, retorno e NPCs inteiros, sem duplicação e na fase correta. Comparar percursos dos ginásios sem decoração. Preservar ledges com volta normal. Exigir regressão e prova no mGBA dos dois lados após Continue.
 
 Use esta habilidade em toda alteração de terreno ou construção deste jogo. É uma preferência permanente do usuário.

@@ -1,7 +1,15 @@
 name: Porymap
 on:
   pull_request:
-    paths: ['tools/porymap/**', '.github/workflows/porymap.yml']
+    paths:
+      - 'Porymap/**'
+      - 'tools/porymap/**'
+      - 'roms/Pokemon-Journey-Gen1-4-*.gba'
+      - 'roms/SHA256SUMS'
+      - 'mods/hoenn/gen1-4-joint/elf.py'
+      - 'mods/hoenn/gen1-4-joint/symbols.xz'
+      - 'Aqui/alerta-visual-234/ia1/grupos.py'
+      - '.github/workflows/porymap.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -14,16 +22,26 @@ jobs:
       - name: Dependências do editor
         run: |
           apt-get update -qq
-          apt-get install -y --no-install-recommends ca-certificates curl git python3 python3-pil libqt6charts6 libqt6qml6 qt6-qpa-plugins fonts-dejavu-core
+          apt-get install -y --no-install-recommends ca-certificates curl git python3 python3-pil libqt6charts6 libqt6qml6 qt6-qpa-plugins fonts-dejavu-core libxcb-cursor0 xvfb xauth xdotool
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
+          sparse-checkout-cone-mode: false
           sparse-checkout: |
-            tools/porymap
-            Aqui/alerta-visual-234/ia1
-      - name: Instalar, editar e reabrir os dois formatos
+            /tools/porymap/
+            /tools/SHA256SUMS
+            /tools/rom_hacks/remove_hm_walls.py
+            /tools/unova/bps.py
+            /Aqui/alerta-visual-234/ia1/grupos.py
+            /mods/hoenn/gen1-4-joint/elf.py
+            /mods/hoenn/gen1-4-joint/symbols.xz
+            /Porymap/
+            /roms/Pokemon-Journey-Gen1-4-*.gba
+            /roms/SHA256SUMS
+      - name: Conferir o projeto, editar no Porymap e montar as duas ROMs
         run: |
           (cd tools && grep '  porymap/' SHA256SUMS | sha256sum -c -)
           python3 tools/porymap/instalar.py
           export PATH="$HOME/.local/bin:$PATH"
           python3 tools/porymap/testar.py
-          python3 -m unittest discover -s tools/porymap -v
+          python3 tools/porymap/migrar.py conferir
+          PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v

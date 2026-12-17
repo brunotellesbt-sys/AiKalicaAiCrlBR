@@ -2,6 +2,8 @@
 
 **[Porymap 6.3.1](porymap/README.md)** · Execute `python3 tools/porymap/instalar.py` na raiz para instalar o editor, o perfil e o teste de abertura. O kit inclui o executável Linux, o código-fonte e o modo sem desktop.
 
+**[Aviso permanente #278 · IAs 1 a 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278)** · Use o [projeto dos 2.050 mapas](../Porymap/README.md). Toda edição no Porymap exige, no mesmo PR, o ZIP atualizado, Normal e Hard `.gba` em `roms/`, montagem e provas. Confira o par com `python3 tools/porymap/migrar.py conferir`.
+
 # Ferramentas para LeafGreen
 
 | Ferramenta | Versão | Finalidade | Origem |
