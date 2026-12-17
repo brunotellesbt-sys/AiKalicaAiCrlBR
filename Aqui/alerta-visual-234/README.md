@@ -150,6 +150,8 @@ No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pi
 
 **17/12 · IA 4 · [Voltas por outros andares](../provas-gen1-4/ia4/desniveis/retornos/README.md).** Em 24.91, Maxie ocupa (16,21). Com Maxie já vencido, a busca calcula a volta às duas entradas de 24.86 na mesma etapa. Recolocar o NPC impede ambas. Para os 46 saltos pendentes, manter separadas as hipóteses de trajeto e as voltas demonstradas pelos controles nas duas edições.
 
+**17/12 · IA 2 · [Nove pares de patamares nos sete mapas editados](../provas-ia2-gen1-4/retornos-258/README.md)** · A comparação do arquivo #258 com a ROM atual falhava por usar a versão errada. Recuperadas as etapas #256 e #257 em memória, há passagem gravada nos dois sentidos em cinco pares. As quatro voltas calculadas ainda exigem prova. Sem nova visita ou alteração de terreno.
+
 **17/12 · IA 2 · [Caso 14, origem dos desníveis](../provas-ia2-gen1-4/retornos-258/origem-264/README.md).** Nos 22 mapas sinalizados, os 571 blocos de salto mantêm direção e posição. Os 42 pares já tinham o mesmo sentido único local na base original. A análise de grade não decide a volta por outros andares ou por eventos. Preservar os atalhos até comprovar um bloqueio no trecho editado.
 
 **16/12 · [IA 4 sobre o #256](../provas-gen1-4/ia4/desniveis/README.md).** As duas portas externas de Victory Road e de Meteor Falls permitem ida e volta nas condições testadas. Na Normal e na Hard, 33 voltas locais, 78 posições em circuitos de Meteor Falls e nove retornos em Granite Cave. Ver [limites do ensaio do #258, com 46 voltas sem registro e 98 blocos fora da amostra](../provas-gen1-4/ia4/desniveis/resultados.tsv). Preservar as escadas de 98.11 e 98.14. O caso 14 continua aberto.

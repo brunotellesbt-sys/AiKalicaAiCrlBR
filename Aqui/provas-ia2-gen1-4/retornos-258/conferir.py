@@ -15,6 +15,7 @@ IA4 = ROOT / "Aqui/provas-gen1-4/ia4/desniveis/resultados.tsv"
 sys.path.insert(0, str(SOURCE))
 from ledges import graph
 
+rom_at_layer = run_path(str(ROOT / "tools/hoenn/gen1_4_downloads.py"))["rom_at_layer"]
 M = run_path(str(ROOT / "mods/hoenn/gen1-4-recuo/montar.py"))
 
 
@@ -34,7 +35,7 @@ def compare():
 
     reports = []
     for ed in ("Normal", "Hard"):
-        data = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+        data = rom_at_layer(ROOT, ed, "gen1-4-recuo")
         base = M["parent"](data, ed)
         report = json.loads((SOURCE / f"triagem/{ed}-depois.json").read_text())
         assert json.loads(json.dumps(graph(data))) == report
