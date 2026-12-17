@@ -10,10 +10,43 @@ const edition = document.querySelector('#edition');
 let editions;
 let defaultAtlas;
 let editionError;
-const editionsReady = fetch('games/versions.json', {cache: 'no-store'}).then(async response => {
-  if (response.status === 404) return;
-  if (!response.ok) throw new Error('The edition list could not load. Please retry.');
-  const info = await response.json();
+let editionsReady = loadEditions().catch(showCatalogError);
+
+// Bound each small JSON request independently. A failed validation never
+// becomes a successful catalog just because the network is back.
+async function catalogJson(file) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    if (attempt) await new Promise(resolve => setTimeout(resolve, 300));
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 6000);
+    try {
+      const response = await fetch('games/' + file, {cache: 'no-store', signal: controller.signal});
+      if (response.ok) return await response.json();
+      // Legacy single-ROM sites only have release.json.
+      if (response.status === 404 && file === 'versions.json') {
+        if (attempt) return undefined;
+      } else if (response.status !== 408 && response.status < 500) {
+        break;
+      }
+    } catch (error) {
+      if (error.name !== 'AbortError' && error.name !== 'TypeError') throw error;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  throw new Error('Could not load ' + file + '. Please retry.');
+}
+
+function showCatalogError(error) {
+  editionError = error;
+  play.textContent = 'Retry editions';
+  document.querySelector('#download-rom').hidden = true;
+  status.textContent = error.message;
+}
+
+async function loadEditions() {
+  const info = await catalogJson('versions.json');
+  if (info === undefined) return;
   if (info.validated !== true || !Array.isArray(info.variants) || info.variants.length !== 4) {
     throw new Error('The four editions are unavailable.');
   }
@@ -22,29 +55,28 @@ const editionsReady = fetch('games/versions.json', {cache: 'no-store'}).then(asy
   if (names.size !== 4 || [...edition.options].filter(option => !option.disabled).some(option => !names.has(option.value))) {
     throw new Error('The edition list is invalid.');
   }
-  editions = [...info.variants];
+  const rows = [...info.variants];
   if (['atlas-surf-layout','atlas-route-pruning','pwt-complete-rosters','sootopolis-rescue','titan-story','crossover-badges','pwt-arena-positions','phione-frontier','atlas-approved-routes','gen1-4-atlas-campaign','extra-gyms','dewford-coast-safety','generated-area-review','coast-scenery-review','sevii-route-boundaries','game-continuity-review','arrival-coast-review','coastal-ecology','generated-world-audit','badge-story','coastal-closures','sevii-integrated-piers'].includes(info.validation_scope)) {
-    const response = await fetch('games/review.json', {cache: 'no-store'});
-    if (!response.ok) throw new Error('The test edition could not load. Please retry.');
-    const review = validateRelease(await response.json());
-    const normal = editions.find(row => row.file === review.base_normal_file);
+    const review = validateRelease(await catalogJson('review.json'));
+    const normal = rows.find(row => row.file === review.base_normal_file);
     if (review.file !== 'Pokemon-Journey-TESTE.gba' || !normal ||
         review.base_normal_sha256 !== normal.sha256 || review.automatic_trainer_approaches !== false ||
         review.random_wild_encounters !== false || review.separate_save_identity !== true) {
       throw new Error('The test edition does not match the current game.');
     }
-    editions.push(review);
+    rows.push(review);
     const option = edition.querySelector('[value="Pokemon-Journey-TESTE.gba"]');
     option.disabled = false;
     option.hidden = false;
   }
+  editions = rows;
   document.querySelector('#edition-label').hidden = false;
   document.querySelector('#edition-description').hidden = false;
   if (info.atlas?.file === 'atlas-atual.png') {
     defaultAtlas = info.atlas;
   }
   updateDownload();
-}).catch(error => { editionError = error; status.textContent = error.message; });
+}
 
 function validateRelease(info) {
   if (!/^Pokemon-Journey-[A-Za-z0-9-]+\.gba$/.test(info.file) ||
@@ -159,7 +191,23 @@ async function launch(localFile) {
   }
 }
 
-play.addEventListener('click', () => launch());
+play.addEventListener('click', async () => {
+  if (!editionError) return launch();
+  // Restore the selector first. Never start the default game on a retry.
+  play.disabled = true;
+  fileInput.disabled = true;
+  status.textContent = 'Loading editions…';
+  editionError = undefined;
+  editionsReady = loadEditions().catch(showCatalogError);
+  await editionsReady;
+  if (!editionError) {
+    document.querySelector('#download-rom').hidden = false;
+    play.textContent = 'Play';
+    status.textContent = editions ? 'Choose an edition, then press Play.' : '';
+  }
+  play.disabled = false;
+  fileInput.disabled = false;
+});
 fileInput.addEventListener('change', () => {
   const file = fileInput.files[0];
   if (file) launch(file);

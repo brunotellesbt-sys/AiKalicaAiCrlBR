@@ -11,6 +11,44 @@ const includesTestEdition = ['atlas-surf-layout','atlas-route-pruning','pwt-comp
 if (includesTestEdition) releases.push(JSON.parse(fs.readFileSync(gamesDir ? path.join(gamesDir, 'review.json') : path.join(ROOT,'roms/rom-de-teste/review.json'))));
 const OUT = process.env.BROWSER_VALIDATION_OUTPUT || path.join(ROOT, 'mods/hoenn/versions-validation/browser');
 const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
+
+async function checkCatalogRecovery(browser) {
+  const page = await browser.newPage();
+  let lists = 0, reviews = 0, launches = 0;
+  const json = (route, data) => route.fulfill({contentType: 'application/json', body: JSON.stringify(data)});
+  try {
+    // Inject failures only on this page. The real five boots below use the server.
+    await page.route('**/games/versions.json', route => {
+      if (++lists === 1) return route.abort('failed');
+      return json(route, manifest);
+    });
+    if (includesTestEdition) {
+      await page.route('**/games/review.json', route => {
+        if (++reviews < 3) return route.fulfill({status: 503});
+        return json(route, releases.at(-1));
+      });
+    }
+    await page.route('**/games/*.gba*', route => { launches++; return route.abort(); });
+    await page.goto(url);
+    if (includesTestEdition) {
+      await page.getByRole('button', {name: 'Retry editions'}).waitFor();
+      if (lists !== 2 || reviews !== 2 || await page.locator('#edition-label').isVisible() ||
+          await page.locator('#download-rom').isVisible()) throw new Error('Partial catalog became available');
+      await page.locator('#play').click();
+    }
+    await page.locator('#edition-label').waitFor({state: 'visible'});
+    if (lists !== (includesTestEdition ? 3 : 2) || reviews !== (includesTestEdition ? 3 : 0) ||
+        launches || await page.evaluate(() => !!window.EJS_emulator)) throw new Error('Incorrect catalog retry');
+    const game = releases.find(r => r.max_national === 493);
+    await page.locator('#edition').selectOption(game.file);
+    const link = page.locator('#download-rom');
+    if (!await link.isVisible() || await link.getAttribute('href') !== 'games/' + game.file + '?sha256=' + game.sha256 ||
+        !await page.getByRole('button', {name: 'Play', exact: true}).isEnabled()) {
+      throw new Error('Cannot select a Gen 1–4 edition after recovery');
+    }
+  } finally { await page.close(); }
+}
+
 (async () => {
   const browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH || (fs.existsSync('/usr/bin/chromium') ? '/usr/bin/chromium' : undefined),headless:true,
     args:['--no-sandbox','--disable-dev-shm-usage','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
@@ -42,6 +80,7 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
       await map.waitForURL(new URL(servedAtlas.file, url).href);
       await map.close();
     }
+    await checkCatalogRecovery(browser);
     const invalid = await browser.newPage();
     await invalid.route('**/games/versions.json',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({...manifest,validated:false})}));
     await invalid.goto(url);await invalid.locator('#play').click();
@@ -67,7 +106,12 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
     for(const row of releases){
       const page=await browser.newPage({viewport:{width:row.max_national===493?1280:390,height:844}});
       await page.goto(url);
-      await page.locator('#edition-label').waitFor({state:'visible'});
+      try {
+        await page.locator('#edition-label').waitFor({state:'visible'});
+      } catch (error) {
+        const status = await page.locator('#status').textContent({timeout: 1000}).catch(() => '');
+        throw new Error('Edition selector missing for ' + row.file + ' (' + (status || 'no player status') + ')', {cause: error});
+      }
       await page.locator('#edition').selectOption(row.file);
       const download = await page.locator('#download-rom').getAttribute('href');
       if(download !== 'games/' + row.file + '?sha256=' + row.sha256)throw new Error('Wrong edition download');
@@ -123,7 +167,7 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
     }
     if(new Set(checks.map(c=>c.actual_game_name)).size!==releases.length)throw new Error('Save identities collide');
     fs.writeFileSync(path.join(OUT,'browser-versions.json'),JSON.stringify({passed:true,checks,
-      invalid_manifest_rejected:true,incomplete_rom_rejected:true,bundled_mgba:true,
+      edition_catalog_recovered:true,invalid_manifest_rejected:true,incomplete_rom_rejected:true,bundled_mgba:true,
       stale_test_edition_rejected:includesTestEdition,
       served_atlas:servedAtlas,
       player_sources_sha256:playerSources,

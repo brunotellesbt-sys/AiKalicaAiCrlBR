@@ -1,0 +1,25 @@
+{
+  "commit": "faecea6f3ed1a89f8ac54e31d63b33388b9428f9",
+  "manifest": {
+    "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json",
+    "bytes": 1451,
+    "sha256": "0888e56efea41b33767eed218dde34824c3909b925a1af1bc3e370f1fcfd3a89"
+  },
+  "downloads": [
+    {
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba",
+      "bytes": 33554432,
+      "sha256": "b0607e50b04d44b31e29bc8f3eb73a290641ec4fbccad9c355dc2675702f71fc"
+    },
+    {
+      "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba",
+      "bytes": 33554432,
+      "sha256": "148f29e76089c2789ff5d7c56303f29065084ebbfb9a87ae380c54f570074c2f"
+    }
+  ],
+  "atlas": {
+    "url": "https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/atlas-gen1-4.png",
+    "bytes": 14304,
+    "sha256": "b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5"
+  }
+}

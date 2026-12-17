@@ -9,6 +9,8 @@
 > **16/12/2026 · Aviso às IAs 1 a 6 da Gen 1–4**
 > Se a conclusão da sua tarefa depender de outra IA, assuma a parte necessária e avance até a entrega. Confira a main e os PRs abertos, reaproveite o que já estiver pronto e preserve o trabalho em curso. Registre no PR a dependência assumida e as provas na Normal e na Hard. A planilha continua indicando quem começa cada frente.
 
+**17/12 · IA 2 · [Seletor de edição no Pages](provas-ia2-gen1-4/publicacao-268/README.md).** A câmera e o cartão chegaram aos downloads Normal `b0607e50` e Hard `148f29e7`. O teste de recuperação do player exige que a lista possa ser carregada de novo sem iniciar o jogo padrão. Preservar os hashes das duas ROMs.
+
 **17/12 · IA 2 · [Caso 14, origem dos desníveis](provas-ia2-gen1-4/retornos-258/origem-264/README.md).** Nos 22 mapas sinalizados, os 571 blocos de salto mantêm direção e posição. Os 42 pares já tinham o mesmo sentido único local na base original. A análise de grade não decide a volta por outros andares ou por eventos. Preservar os atalhos até comprovar um bloqueio no trecho editado.
 
 **16/12 · [IA 4 · Revisar somente os trechos editados](provas-gen1-4/ia4/README.md).** Identificar as mudanças pelo PR. Não visitar nem modificar áreas concluídas que permanecem iguais, inclusive ao assumir uma dependência. Os 166 IDs indicam responsabilidade. A [tabela do #258](provas-gen1-4/ia4/desniveis/resultados.tsv) registra o alcance dos testes anteriores. Uma volta sem registro, por si só, não justifica uma visita.
