@@ -2,7 +2,7 @@
 
 **[Gen 1–4 · Foz da Rota 114](../Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](../roms/README.md) preservam as 24 insígnias alinhadas no cartão. [Veja a correção dos recifes na saída sul](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).
 
-**[Gen 1–4 · Páginas do cartão](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md).** Abra o menu com Start e escolha seu nome. As setas ao lado de BADGES mostram como alternar entre Hoenn, Kanto e Extras. R ou Select avança e L volta. No teclado do player, use S para avançar e A para voltar. [Normal e Hard](../roms/README.md).
+**[Gen 1–4 · Onde buscar as insígnias](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** Abra **Start → seu nome**. Pressione **← ou →** para ver o líder, o local e se a insígnia ainda falta. R e Select avançam uma página. L volta. No teclado do player, S avança e A volta. [Normal e Hard](../roms/README.md).
 
 **[Gen 1–4 · Caminhos de volta nas cavernas](../Aqui/provas-gen1-4/ia4/desniveis/README.md).** Como atravessar Victory Road e Meteor Falls nos dois sentidos e passar pelo piso quebradiço de Granite Cave. Provas do #256 na Normal e na Hard. As ROMs continuam iguais.
 

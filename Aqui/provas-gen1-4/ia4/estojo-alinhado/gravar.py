@@ -100,18 +100,26 @@ def visit(run, out, prefix, steps, origin=origin):
     return report
 
 
+def recover(data, edition, target):
+    """Aceita a edição integrada e os pares históricos a partir de target."""
+    layers = run_path(str(ROOT / "tools/hoenn/gen1_4_downloads.py"))["LAYERS"]
+    checksum = sha256(data).hexdigest()
+    matched = False
+    for name in reversed(layers[layers.index(target) :]):
+        package = ROOT / "mods/hoenn" / name
+        if not matched:
+            row = json.loads((package / "manifest.json").read_bytes())[edition]
+            matched = checksum == row["rom_sha256"]
+            if not matched:
+                continue
+        if name == target:
+            return data
+        data = run_path(str(package / "montar.py"))["parent"](data, edition)
+    raise ValueError(f"Não foi possível recuperar {target} em {edition}")
+
+
 def card_pair(data, edition):
-    """Recuperar o #263 na cópia, desfazendo as páginas, a câmera e a foz."""
-    pages = run_path(str(ROOT / "mods/hoenn/gen1-4-paginas-estojo/montar.py"))
-    if sha256(data).hexdigest() == pages["metadata"](edition)["rom_sha256"]:
-        data = pages["parent"](data, edition)
-    camera = ROOT / "mods/hoenn/gen1-4-camera-114"
-    row = json.loads((camera / "manifest.json").read_bytes())[edition]
-    if sha256(data).hexdigest() == row["rom_sha256"]:
-        data = run_path(str(camera / "montar.py"))["parent"](data, edition)
-    if sha256(data).hexdigest() != PACK["metadata"](edition)["rom_sha256"]:
-        estuary = run_path(str(ROOT / "mods/hoenn/gen1-4-foz/montar.py"))
-        data = estuary["parent"](data, edition)
+    data = recover(data, edition, "gen1-4-estojo")
     return PACK["parent"](data, edition), data
 
 
@@ -122,6 +130,7 @@ def record(core, folder, out, edition, pages=False):
     name = f"Pokemon-Journey-Gen1-4-{edition}.gba"
     current = (folder / name).read_bytes()
     if pages:
+        current = recover(current, edition, "gen1-4-paginas-estojo")
         module = run_path(str(ROOT / "mods/hoenn/gen1-4-paginas-estojo/montar.py"))
         old = module["parent"](current, edition)
         # Todas as nove transições, inclusive o retorno por L e Select.

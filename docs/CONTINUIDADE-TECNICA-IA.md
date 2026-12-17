@@ -1,3 +1,7 @@
+## 17/12/2026 · IA 4 · [Guia das 24 insígnias](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md)
+
+Normal `78a573e4` e Hard `0e728a35` incluem a [consulta no cartão](../mods/hoenn/gen1-4-guia-insignias/README.md) depois do #266. Reservar `[0x4F3B90,0x4F3F03)` para código e legendas. O guia usa a posição temporária no cartão. A prova de SAVE e Continue preserva as flags e a posição. As rotinas históricas recuperam o par anterior em memória.
+
 ## 17/12/2026 · IA 4 · Porymap para as seis IAs
 
 O [kit do editor padrão](../tools/porymap/README.md) inclui o executável Linux e os fontes 6.3.1. A instalação foi repetida em um perfil limpo. O editor alterou e reabriu a oficina sintética, incluindo os formatos Emerald e FireRed. A instalação preserva a Normal `b0607e50` e a Hard `148f29e7` da base `1bf56447`.

@@ -4,11 +4,13 @@
 
 ## Gen 1–4 desta revisão
 
+**[Guia das 24 insígnias](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** Abra o cartão do treinador. Use **← ou →** para consultar cada quadro da página. O cartão mostra o líder, o local e **OK** ou **FALTA**. [Patches para quem já tem o par do #266](../mods/hoenn/gen1-4-guia-insignias/README.md).
+
 **[Câmera da saída sul da Rota 114](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).** A água à esquerda do recife já aparece enquanto você desce pelo canal. O caminho continua igual. Para retomar a partida, use Continue com uma cópia do save de bateria.
 
 **[Foz da Rota 114](../Aqui/provas-ia2-gen1-4/foz/README.md).** Use Surf na água abaixo da cachoeira, siga para oeste e contorne as pedras até o canal ao sul. Ele desemboca na rota marítima que já liga Cinnabar e a Rota 115. A passagem funciona nos dois sentidos. Para continuar uma partida antiga, guarde uma cópia do arquivo .sav e entre pelo menu Continue. [Montagem e atualizações sobre o #263](../mods/hoenn/gen1-4-foz/README.md).
 
-**[Cartão do treinador](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md).** A faixa BADGES mostra a página atual e os botões L e R. Use R ou Select para avançar e L para voltar. A contagem da região e o total continuam visíveis. [Montagem e patches para quem tem o par do #264](../mods/hoenn/gen1-4-paginas-estojo/README.md).
+**[Cartão do treinador](../Aqui/provas-gen1-4/ia4/paginas-estojo/README.md).** A faixa BADGES mostra a página atual e os botões L e R. Use R ou Select para avançar e L para voltar. A contagem da região e o total continuam visíveis. [Montagem e patches para quem tem o par do #265](../mods/hoenn/gen1-4-paginas-estojo/README.md).
 
 **[Cinnabar e Rotas 104, 115 e 123](../Aqui/provas-ia2-gen1-4/recuo/README.md).** A fachada e o cais começam um quadrado mais à direita. Se você salvou a pé na ponta retirada, use Continue para voltar à primeira tábua. Quem estava em Surf continua na água. [Onde voltar e como usar Surf na ponta](../Aqui/provas-gen1-4/ia3/cinnabar-268/README.md). A mata acompanha o lago da Rota 104. Há passagens de ida e volta nas Rotas 115 e 123, ao lado dos saltos. [Montagem sobre Lavender Norte](../mods/hoenn/gen1-4-recuo/README.md).
 
@@ -28,8 +30,8 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `b0607e50` | Página e botões no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `148f29e7` | Página e botões no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `78a573e4` | Guia das 24 insígnias no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `0e728a35` | Guia das 24 insígnias no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
 
 **[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
 
