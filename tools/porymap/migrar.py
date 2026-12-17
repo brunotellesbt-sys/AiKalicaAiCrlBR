@@ -10,7 +10,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from bancos import write_banks
-from campanha import Campaign, ROOT
+from campanha import Campaign, EVENTS, ROOT
 from projeto import project, write
 from objetos import frames, write_frames
 
@@ -49,6 +49,17 @@ def same(a, b, field):
     return a
 
 
+def script_index(row):
+    """O Porymap procura scripts.inc ao carregar os eventos do mapa."""
+    labels = {row["journey_map_scripts"]}
+    labels.update(ev["script"] for kind in EVENTS for ev in row[kind] if "script" in ev)
+    result = "@ Journey Gen 1-4 | Endereços na ROM. Código mantido pela montagem da campanha.\n"
+    for label in sorted(labels - {"NULL"}):
+        value = int(label.removeprefix("JourneyScript_"), 16)
+        result += f".equ {label}, 0x{value:08X}\n"
+    return result
+
+
 def export(root, roms):
     normal, hard = common(roms)
     project(root, 1, 1, bytes(2), bytes(8))
@@ -72,6 +83,7 @@ metatile_attributes_size=4
         name = normal.names[key]
         row = same(normal.map(key), hard.map(key), name)
         write(root, f"data/maps/{name}/map.json", row)
+        write(root, f"data/maps/{name}/scripts.inc", script_index(row))
         groups[f"gMapGroup_J{g:02d}"].append(name)
         catalog[f"{g}.{n}"] = [name, normal.lids[key]]
     write(root, "data/maps/map_groups.json", {"group_order": list(groups), **groups})
@@ -85,6 +97,8 @@ metatile_attributes_size=4
         formats[lid] = "FRLG" if fr else "Emerald"
     write(root, "data/layouts/layouts.json", dict(layouts_table_label="gMapLayouts", layouts=layouts))
     write_banks(root, normal.resources)
+    write(root, "include/constants/metatile_behaviors.h",
+          Path(__file__).with_name("metatile_behaviors.h").read_bytes())
     sprites = same(dict(frames(normal)), dict(frames(hard)), "gráficos de campo")
     write_frames(root, sprites)
     normal.count["sprites"] = len(sprites)

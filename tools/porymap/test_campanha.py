@@ -126,6 +126,7 @@ export function onMapOpened(name) {{
     if ({json.dumps(names)}.some(n => !names.has(n))) throw new Error("Mapa ausente");
     if (utility.getLayoutNames().length !== 1760 || utility.getTilesetNames().length !== 189) return;
     if (map.getNumPrimaryTilesetMetatiles() !== 512 || map.getMetatileBehavior(44) !== 21) return;
+    if (map.getMetatileBehaviorName(44) !== "MB_OCEAN_WATER") return;
     if (map.getBlock(1,1).rawValue !== {old}) return;
     map.setBlock(1,1,{changed},true,true);
     utility.log("PORYMAP_ROM " + map.getBlock(1,1).rawValue);
@@ -153,6 +154,28 @@ export function onMapOpened(name) {{
             saved = (out / "roms" / filename(ed)).read_bytes()
             self.assertEqual(sha256(saved).digest(), sha256(expected).digest())
             self.assertNotEqual(saved, original)
+
+    def test_events_and_scripts_survive_moving_existing_events(self):
+        # Controle em memória, sem entrar no mapa. O índice contém endereços reais.
+        key = (37, 8)
+        for source in self.roms.values():
+            game = Campaign(source)
+            path = f"data/maps/{game.names[key]}"
+            obj = json.loads((self.project / path / "map.json").read_bytes())
+            scripts = (self.project / path / "scripts.inc").read_text()
+            labels = {obj["journey_map_scripts"]}
+            for kind in ("object_events", "warp_events", "coord_events", "bg_events"):
+                event = obj[kind][0]
+                event["x"] += 1
+                labels.update(ev["script"] for ev in obj[kind] if "script" in ev)
+            for label in labels - {"NULL"}:
+                self.assertIn(f".equ {label}, 0x{label.split('_')[-1]}\n", scripts)
+            target = self.root / "posicoes" / path / "map.json"
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(json.dumps(obj))
+            changed = patch(source, self.root / "posicoes", {path + "/map.json"})
+            self.assertEqual(Campaign(changed).map(key), obj)
+            self.assertEqual(sum(a != b for a, b in zip(source, changed, strict=True)), 4)
 
     def test_event_has_to_match_the_same_map(self):
         game = Campaign(self.roms["Normal"])

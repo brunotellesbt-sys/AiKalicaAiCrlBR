@@ -49,7 +49,7 @@ python3 tools/porymap/migrar.py --roms .local/porymap/saida/roms --zip .local/po
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |
 
-`journey/origem.json` liga cada grupo e número ao nome e layout ativo. As referências compartilhadas são preservadas. O formato comum acomoda os bancos Emerald e FireRed sem mudar os IDs da grade. Há 415 prévias estáticas de objetos. Gráficos variáveis, animações, paletas por horário e fases da história dependem da execução do jogo. Scripts mantêm referências por endereço. Código, batalhas e lógica de progressão continuam na montagem da campanha. O ZIP é o projeto de mapas, e a ROM continua sendo o arquivo para jogar.
+`journey/origem.json` liga cada grupo e número ao nome e layout ativo. As referências compartilhadas são preservadas. O formato comum acomoda os bancos Emerald e FireRed sem mudar os IDs da grade. Há 415 prévias estáticas de objetos. Gráficos variáveis, animações, paletas por horário e fases da história dependem da execução do jogo. Cada mapa tem um arquivo `scripts.inc` com os endereços da tabela do mapa e dos scripts associados aos eventos. Os identificadores são referências à ROM. A implementação dos scripts continua no jogo. A [lista de 240 comportamentos](../tools/porymap/metatile_behaviors.h) identifica por nome terrenos como água, cachoeira, saltos e escadas. Código, batalhas e lógica de progressão continuam na montagem da campanha. O ZIP é o projeto de mapas, e a ROM continua sendo o arquivo para jogar.
 
 ### Limites da montagem direta
 
@@ -69,8 +69,8 @@ Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4
 | --- | --- |
 | Normal | `78a573e4783b41485178945c4736c6e485b198df27da4f798a9bab69c52e3d09` |
 | Hard | `0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0` |
-| Journey-Gen1-4.zip | `bffb67e326696bea241471bfe1b3cca7efaae84d25efa7541197f6a32e8d9d50` |
+| Journey-Gen1-4.zip | `c53fbe2a8e728efabcbab0fd8d5406fc769f8d8521d794bf5b2e53df4ea49e0a` |
 
 O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.050 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
 
-A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 9.608 arquivos da exportação inicial com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
+A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.658 arquivos da exportação inicial com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.

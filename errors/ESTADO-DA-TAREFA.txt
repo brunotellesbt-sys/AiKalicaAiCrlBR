@@ -10,7 +10,7 @@ O [kit do editor padrão](../tools/porymap/README.md) inclui o executável Linux
 
 > Sobre o porymap que foi instalado, migre todo o jogo, desde a última atualização para porymap, e além disso, crie um aviso que toda vez que montar um PR com edições feitas no porymap, essas edições tem que ser migradas pra um arquivo rom .gba, pro jogo estar sempre atualizado com as modificações do porymap. Monte tudo e abra um PR, explicando tudo isso pras outras IA'S.
 
-Após a instalação do #275, a IA 2 exportou `806c4fa` para `Porymap/Journey-Gen1-4.zip` (SHA-256 `bffb67e3…`). `tools/porymap/migrar.py` compara os 9.608 arquivos com Normal `78a573e4…` e Hard `0e728a35…`. Sem alterações, as duas ROMs e o ZIP saíram idênticos byte a byte. Os 12 testes passaram com Ctrl+S no canal 96.8 em cópia temporária. A lógica de campanha continua na montagem da ROM. O guia registra limites e hashes completos.
+Após a instalação do #275, a IA 2 exportou `806c4fa` para `Porymap/Journey-Gen1-4.zip` (SHA-256 `c53fbe2a…`). `tools/porymap/migrar.py` compara os 11.658 arquivos com Normal `78a573e4…` e Hard `0e728a35…`. Sem alterações, as duas ROMs e o ZIP saíram idênticos byte a byte. Os 13 testes passaram com Ctrl+S no canal 96.8 em cópia temporária. A lógica de campanha continua na montagem da ROM. O guia registra limites e hashes completos.
 
 Pendente a integração do PR na main. Se outra frente modificar mapas, regerar o projeto e conferir o par atual antes do merge. Em cada mudança de jogo, entregar os dois .gba e as provas locais no mesmo PR. Permanecem os casos de jogo do #234 sem prova individual.
 
