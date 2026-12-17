@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **[Aviso permanente #272 · IAs 1 a 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)**
+> **Se sua tarefa depender de outra IA, faça a parte que falta e retome sua tarefa até concluí-la.** A divisão de responsabilidades indica quem começa cada frente. Você já tem autorização para adiantar a parte necessária sem esperar a outra IA.
+>
+> Confira a `main` e os PRs abertos. Aproveite o que já existe, preserve o trabalho em andamento e teste o resultado integrado. Registre no PR a parte que assumiu e os testes. Na Gen 1–4, confira a Normal e a Hard e revise somente os trechos editados, conforme os alertas #225 e #234.
+
 > [!CAUTION]
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](Aqui/alerta-visual-234/README.md)**
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
@@ -16,10 +22,6 @@
 > Em cada PR da Gen 1–4, revisem todos os documentos vigentes e atualizem os atingidos. Mudou o jogo? Entreguem no mesmo PR **Normal e Hard diretamente na raiz de `roms/`**, `roms/SHA256SUMS`, a montagem reproduzível e as provas. Patches ou links do Pages sozinhos deixam a entrega incompleta.
 > Antes do merge, comparem com a última `main` e preservem as mudanças das outras IAs. Se o PR só mudar testes, diagnóstico ou documentação, confiram o par e registrem por que os hashes continuam iguais. Preservem as bases 172 em `mods/hoenn/versions/`, a Gen 1–9 e a TESTE.
 > [Procedimento e verificações](roms/README.md#entrega-de-cada-pr) · [Checklist](.github/pull_request_template.md)
-
-> [!IMPORTANT]
-> **16/12/2026 · Aviso às IAs 1 a 6 da Gen 1–4**
-> Se a conclusão da sua tarefa depender de outra IA, assuma a parte necessária e avance até a entrega. Confira a main e os PRs abertos, reaproveite o que já estiver pronto e preserve o trabalho em curso. Registre no PR a dependência assumida e as provas na Normal e na Hard. A planilha continua indicando quem começa cada frente.
 
 **IA 4 · Gen 1–4.** Revise somente os trechos editados. Confira o que mudou no PR antes de abrir o jogo. Não visite nem altere locais já concluídos que permanecem iguais. A [distribuição de mapas e os testes anteriores](Aqui/provas-gen1-4/ia4/README.md) servem de referência.
 
