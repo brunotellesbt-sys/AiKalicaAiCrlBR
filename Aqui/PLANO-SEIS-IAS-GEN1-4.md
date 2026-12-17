@@ -1,5 +1,7 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+**[Editor padrão das seis IAs · Porymap 6.3.1](../tools/porymap/README.md).** Cada IA instala o kit no próprio ambiente. Use uma pasta por tarefa, confira as alterações da grade e teste somente o local editado.
+
 > [!IMPORTANT]
 > **[Aviso permanente #272 · IAs 1 a 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)**
 > **Se sua tarefa depender de outra IA, faça a parte que falta e retome sua tarefa até concluí-la.** A divisão de responsabilidades indica quem começa cada frente. Você já tem autorização para adiantar a parte necessária sem esperar a outra IA.

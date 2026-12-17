@@ -61,5 +61,24 @@
         "sha256": "3eb48e580c81f119b9c635d88f4c38f0cc52c1062db1e99c80debb814d34a32b"
       }
     ]
+  },
+  {
+    "tool": "Porymap",
+    "version": "6.3.1",
+    "repository": "https://github.com/huderlem/porymap",
+    "release": "https://github.com/huderlem/porymap/releases/tag/6.3.1",
+    "commit": "139eda92b3b06a5fd675a9825a07ac62e98c1566",
+    "files": [
+      {
+        "name": "porymap/porymap-6.3.1-linux-amd64.gz",
+        "size": 1989230,
+        "sha256": "6596e4d30a3ce11d6a9231890bb79396322841f401b5c2d70963e2b1e612fb88"
+      },
+      {
+        "name": "porymap/porymap-6.3.1-source.tar.gz",
+        "size": 727153,
+        "sha256": "1f233be9da9a4db8675d9e579d7d0ddf736f368fbab20f94ebb8f70d396b37eb"
+      }
+    ]
   }
 ]

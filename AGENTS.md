@@ -4,6 +4,9 @@
 >
 > Confira a `main` e os PRs abertos. Aproveite o que já existe, preserve o trabalho em andamento e teste o resultado integrado. Registre no PR a parte que assumiu e os testes. Na Gen 1–4, confira a Normal e a Hard e revise somente os trechos editados, conforme os alertas #225 e #234.
 
+> [!IMPORTANT]
+> **IAs 1 a 6 · [Porymap 6.3.1 é o editor padrão de mapas](tools/porymap/README.md).** Antes da primeira edição em cada ambiente, execute `python3 tools/porymap/instalar.py` na raiz. Use o Porymap nas edições de mapas, inclusive sem desktop com `tools/porymap/editar.py`. Trabalhe só no trecho solicitado. Preserve os scripts e os testes do mGBA. Registre no PR a grade editada e as provas das duas edições.
+
 > [!CAUTION]
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](Aqui/alerta-visual-234/README.md)**
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.

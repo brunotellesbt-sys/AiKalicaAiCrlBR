@@ -1,3 +1,7 @@
+## 17/12/2026 · IA 4 · Porymap para as seis IAs
+
+O [kit do editor padrão](../tools/porymap/README.md) inclui o executável Linux e os fontes 6.3.1. A instalação foi repetida em um perfil limpo. O editor alterou e reabriu a oficina sintética, incluindo os formatos Emerald e FireRed. A instalação preserva a Normal `b0607e50` e a Hard `148f29e7` da base `1bf56447`.
+
 ## 17/12/2026 · [Aviso permanente às seis IAs sobre dependências](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)
 
 A orientação do #256 está fixada no GitHub e em destaque no [guia das IAs](../AGENTS.md) e no [plano](../Aqui/PLANO-SEIS-IAS-GEN1-4.md). Se uma tarefa depender de outra IA, complete a parte necessária e prossiga com a sua. A atualização é documental. As ROMs da `main` em `85edc826` mantêm os [hashes](../roms/SHA256SUMS) da Normal `b0607e50` e da Hard `148f29e7`.
