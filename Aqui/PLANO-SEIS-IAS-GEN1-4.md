@@ -38,6 +38,8 @@
 
 ## Qual versão usar
 
+**17/12 · IA 4 · [Dois salvamentos por líder](provas-gen1-4/ia4/paginas-estojo/README.md#recompensas-dos-oito-líderes-extras).** Em 16 revanches arquivadas, o cartão do #266 mostra 23/24 antes do líder e 24/24 no retorno. Os oito quadros de Extras foram conferidos nas duas edições.
+
 **17/12 · IA 4 · [Páginas do cartão](provas-gen1-4/ia4/paginas-estojo/README.md).** [Normal `b0607e50` e Hard `148f29e7`](../roms/README.md) sobre a câmera do #265. O menu indica as três páginas e os botões L e R. O teste inclui a volta completa por Select e verifica as 24 insígnias após Continue. Os testes da foz usam o par recuperado em memória.
 
 **16/12 · IA 4 · [Estojo no cartão do treinador](provas-gen1-4/ia4/estojo-alinhado/README.md).** [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json) após Cinnabar. As duas edições passaram com as três páginas completas após Continue e com controles parciais e vazios. Só o desenho do cartão mudou. Manter os pilotos da Rota 114 separados.
