@@ -2,16 +2,28 @@
 import hashlib
 import json
 from pathlib import Path
+from runpy import run_path
 
-CURRENT = 'mods/hoenn/gen1-4-foz/manifest.json'
+CAMERA = 'mods/hoenn/gen1-4-camera-114/manifest.json'
+ESTUARY = 'mods/hoenn/gen1-4-foz/manifest.json'
+WITH_CARD = ('mods/hoenn/gen1-4-estojo/manifest.json', ESTUARY, CAMERA)
+WITH_RECESS = ('mods/hoenn/gen1-4-recuo/manifest.json', *WITH_CARD)
+CURRENT = CAMERA
+
+
+def before_camera(root, edition):
+    """Recuperar a foz usada nas provas do #264 sem alterar o download."""
+    data = (root / 'roms' / f'Pokemon-Journey-Gen1-4-{edition}.gba').read_bytes()
+    if CURRENT == CAMERA:
+        return run_path(str((root / CAMERA).with_name('montar.py')))['parent'](data, edition)
+    return data
 
 
 def before_estuary(root, edition):
     """Reabrir os bytes exatos do #263 para os testes históricos da costa."""
-    from runpy import run_path
-    data = (root / 'roms' / f'Pokemon-Journey-Gen1-4-{edition}.gba').read_bytes()
-    if CURRENT == 'mods/hoenn/gen1-4-foz/manifest.json':
-        return run_path(str(root / 'mods/hoenn/gen1-4-foz/montar.py'))['parent'](data, edition)
+    data = before_camera(root, edition)
+    if CURRENT in (ESTUARY, CAMERA):
+        return run_path(str((root / ESTUARY).with_name('montar.py')))['parent'](data, edition)
     return data
 
 

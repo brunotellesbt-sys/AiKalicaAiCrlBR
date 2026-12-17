@@ -28,13 +28,17 @@ def map_headers(data):
         if struct.unpack_from("<H", data, beach + 18)[0] != 1833:
             raise ValueError("Layout inesperado para a praia 96.6")
         ends[95], ends[96] = ORIGINAL_96, start + 28
-        if 0x9E8700 <= start < 0x9E8B00:
-            # A foz acrescenta duas salas após a praia, sem renumerar as antigas.
-            for n in (7, 8):
+        # O protótipo da IA 3 tinha só 96.7. A versão publicada tem também 96.8.
+        if start == 0x4E6420 or 0x9E8700 <= start < 0x9E8B00:
+            count = 8 if start == 0x4E6420 else 9
+            layouts = pointer(data, 0x9B5EC)
+            for n in range(7, count):
                 head = pointer(data, start + n * 4)
-                if struct.unpack_from("<H", data, head + 18)[0] != 1827 + n:
+                layout = 1827 + n
+                if (struct.unpack_from("<H", data, head + 18)[0] != layout
+                        or pointer(data, head) != pointer(data, layouts + 4 * (layout - 1))):
                     raise ValueError(f"Layout inesperado para a foz 96.{n}")
-            ends[96] = start + 36
+            ends[96] = start + 4 * count
     for group, (first, end) in enumerate(zip(starts, ends, strict=True)):
         if (end - first) % 4 or not 0 < end - first <= 256 * 4:
             raise ValueError(f"Faixa de mapas inválida no grupo {group}")

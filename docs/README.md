@@ -1,6 +1,6 @@
 # Pokémon Journey — documentação do jogo
 
-**[Gen 1–4 · Foz da Rota 114](../Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](../roms/README.md) preservam as 24 insígnias alinhadas no cartão.
+**[Gen 1–4 · Foz da Rota 114](../Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](../roms/README.md) preservam as 24 insígnias alinhadas no cartão. [Veja a correção dos recifes na saída sul](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).
 
 **[Cartão do treinador · Gen 1–4](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md).** Abra o menu com Start e escolha seu nome. As insígnias de cada região aparecem nos quadros numerados. R ou Select avança para a próxima página e L retorna. No teclado do player, use S para avançar e A para voltar. [Normal e Hard](../roms/README.md).
 
@@ -54,7 +54,7 @@ As quatro edições são Gen 1–4 Normal, Gen 1–4 Hard, Gen 1–9 Normal e Ge
 As quatro bases da camada 172 ficam em [mods/hoenn/versions](../mods/hoenn/versions/). O pacote histórico com guias está em [ZIP](../mods/hoenn/versions/Pokemon-Journey-Four-Editions.zip).
 
 - [Casas e feira de Mega Stones de Ever Grande](ever-grande-market.md)
-- [Gen 1–4 · Cachoeira da Rota 114 e limite atual da navegação a oeste](../Aqui/provas-gen1-4/ia3/rota114/README.md)
+- [Gen 1–4 · Ligações do rio com a Rota 115 e Cinnabar](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md)
 
 - [Rio de Fallarbor: margens, praia e percurso](fallarbor-river.md)
 - [48 cavernas e câmaras nomeadas: todos os 105 lendários e especiais por grupo](cavernas-lendarias.md)

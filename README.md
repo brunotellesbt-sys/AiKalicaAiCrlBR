@@ -1,6 +1,6 @@
 # AiKalicaAiCrlBR
 
-**[Gen 1–4 · Foz da Rota 114](Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](roms/README.md) preservam as 24 insígnias alinhadas no cartão.
+**[Gen 1–4 · Foz da Rota 114](Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](roms/README.md) preservam as 24 insígnias alinhadas no cartão. [Veja a correção dos recifes na saída sul](Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).
 
 **[Gen 1–4 · Insígnias no cartão do treinador](Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md).** As insígnias de Hoenn, Kanto e Extras ocupam os quadros numerados. O tempo de jogo e a contagem ficam visíveis. Use R ou Select para avançar e L para voltar. [Baixar Normal e Hard](roms/README.md).
 
@@ -18,7 +18,7 @@
 
 **Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. Na [Torre Pokémon e em Four Island](Aqui/ia6-kanto/torre-four/README.md), o rival aparece no duelo e liga na chegada à ilha. A revisão do #238 continua nas demais fases.
 
-**[Rota 114 na Gen 1–4](docs/fallarbor-river.md).** Dá para subir a cachoeira com Waterfall. A passagem a oeste do lago para o mar ainda está fechada.
+**[Rota 114 na Gen 1–4](docs/fallarbor-river.md).** Dá para subir a cachoeira com Waterfall. Para entrar no canal a oeste basta Surf.
 
 **[Pallet, Rota 115 e Water Path](Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama.
 

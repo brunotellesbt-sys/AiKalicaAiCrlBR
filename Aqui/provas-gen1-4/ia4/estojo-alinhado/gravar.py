@@ -101,7 +101,11 @@ def visit(run, out, prefix):
 
 
 def card_pair(data, edition):
-    """Aceitar as ROMs do #263 ou desfazer a foz do #264 na cópia de teste."""
+    """Recuperar o #263 a partir da foz ou da correção de câmera, na cópia."""
+    camera = ROOT / "mods/hoenn/gen1-4-camera-114"
+    row = json.loads((camera / "manifest.json").read_bytes())[edition]
+    if sha256(data).hexdigest() == row["rom_sha256"]:
+        data = run_path(str(camera / "montar.py"))["parent"](data, edition)
     if sha256(data).hexdigest() != PACK["metadata"](edition)["rom_sha256"]:
         estuary = run_path(str(ROOT / "mods/hoenn/gen1-4-foz/montar.py"))
         data = estuary["parent"](data, edition)

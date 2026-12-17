@@ -359,7 +359,9 @@ def stage(games, profiles):
         card = run_path(str(PACKS / 'gen1-4-estojo/montar.py'))
         badges = card['install'](recuo, edition)
         estuary = run_path(str(PACKS / 'gen1-4-foz/montar.py'))
-        outputs[name] = estuary['install'](badges, edition)
+        mouth = estuary['install'](badges, edition)
+        camera = run_path(str(PACKS / 'gen1-4-camera-114/montar.py'))
+        outputs[name] = camera['install'](mouth, edition)
         if outputs[name] != (ROOT / 'roms' / name).read_bytes():
             raise ValueError(f'Atualize roms/{name} com a mesma montagem do player')
     profiles = profiles.copy()

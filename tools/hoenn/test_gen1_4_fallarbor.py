@@ -9,7 +9,7 @@ import struct
 import unittest
 from zipfile import ZipFile
 
-from gen1_4_downloads import CURRENT, before_estuary
+from gen1_4_downloads import CURRENT, WITH_RECESS, before_estuary
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-fallarbor"
@@ -19,7 +19,7 @@ M = run_path(str(PACK / "montar.py"))
 EDITS = tuple(M["edits"]())
 TABLE = M["extension"]()
 # A camada de Cinnabar reaproveita o terminador após os 294 registros.
-if CURRENT in ("mods/hoenn/gen1-4-recuo/manifest.json", "mods/hoenn/gen1-4-estojo/manifest.json", "mods/hoenn/gen1-4-foz/manifest.json"):
+if CURRENT in WITH_RECESS:
     NEXT = run_path(str(PACK.parent / "gen1-4-recuo/montar.py"))
     TABLE = TABLE[:-2] + NEXT["extension"]()
 

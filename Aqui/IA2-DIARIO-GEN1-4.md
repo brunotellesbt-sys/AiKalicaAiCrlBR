@@ -1,5 +1,7 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+17/12 · [Caso 10 · Conferência do #264](provas-gen1-4/ia3/rota114/braco/README.md). O Pages publicou Normal `cf732c4d` e Hard `73610dd5`. O #265 verifica as quatro saídas pelo recife 92.69 e guarda o braço de 92.74 como ensaio separado. As duas soluções usam o mapa 96.7 e a entrada do Continue em `0x4F3900`. Não empilhar os patches nem trocar os saves de teste.
+
 ## 16/12/2026 · [Ligação da Rota 114 ao recife existente](provas-ia2-gen1-4/foz/README.md)
 
 Após o #263, integrei Normal `cf732c4d` e Hard `73610dd5`. As quatro partidas nas duas edições somaram 1.092 passos, 48 ciclos de SAVE e Continue e 96 telas do Atlas. As 11 passagens foram atravessadas nos dois sentidos em cada edição. Aproveitei a análise da IA 3 e mudei o ponto de saída para preservar o Atlas e a Rota 115. O player foi reconstruído localmente e coincidiu com as ROMs. A publicação ainda depende do merge e do Pages.

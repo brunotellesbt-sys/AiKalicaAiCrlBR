@@ -2,7 +2,7 @@
 
 **16/12 · [Insígnias alinhadas](estojo-alinhado/README.md).** O cartão agora exibe as insígnias dentro dos quadros e o contador na faixa BADGES. Comparei cada posição com o quadro vazio nas duas edições. A prova inclui SAVE e Continue com 8/8/8 e alternância por R, L e Select.
 
-**Integração com a [foz da Rota 114](../../provas-ia2-gen1-4/foz/README.md).** O [gravador](estojo-alinhado/gravar.py) recupera o cartão do #263 a partir do par do #264. A verificação mantém os downloads Normal `cf732c4d` e Hard `73610dd5` e usa as provas de menu arquivadas.
+**Integração com a [foz da Rota 114](../../provas-ia2-gen1-4/foz/README.md).** O [gravador](estojo-alinhado/gravar.py) recupera o cartão do #263 a partir do par do #264 e da [correção de câmera](../ia3/rota114/divisas/README.md). A verificação trabalha em uma cópia e usa as provas de menu arquivadas.
 
 ## 16/12 · Revisão dos trechos editados
 
