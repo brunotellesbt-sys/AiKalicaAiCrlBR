@@ -2,6 +2,8 @@
 
 [Resultados por coordenada](resultados.tsv) · [Capturas, registros e baterias](provas.zip) · [Caso 14 do alerta #234](../../../alerta-visual-234/README.md) · [ROMs e hashes](../../../../roms/README.md)
 
+**17/12 · [Desvios calculados para as 46 voltas pendentes](retornos/README.md).** Há 44 trajetos até a posição de partida e dois até o mesmo patamar. A [tabela](retornos/rotas.tsv) separa os trechos que dependem de eventos, habilidades e quebra-cabeças. O total demonstrado no emulador continua em 120 por edição.
+
 Na Normal e na Hard do #256, **120 dos 166 saltos acionados têm um caminho de volta demonstrado**. O jogador pode voltar entre as entradas de Victory Road com Surf e Waterfall e entre as rotas 114 e 115 a pé por Meteor Falls. Mantivemos os atalhos. Os testes ainda não demonstraram nenhum trecho que exija remoção de terreno.
 
 A IA 4 assumiu a verificação dos desníveis da IA 2 em seu lote e seguiu as passagens que entram nas câmaras da IA 5. Os números da tabela valem para cada edição.

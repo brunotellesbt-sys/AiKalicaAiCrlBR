@@ -15,6 +15,8 @@
 
 **17/12 · IA 2 · [Caso 14, origem dos desníveis](provas-ia2-gen1-4/retornos-258/origem-264/README.md).** Nos 22 mapas sinalizados, os 571 blocos de salto mantêm direção e posição. Os 42 pares já tinham o mesmo sentido único local na base original. A análise de grade não decide a volta por outros andares ou por eventos. Preservar os atalhos até comprovar um bloqueio no trecho editado.
 
+**17/12 · IA 4 · [Caso 14, análise dos 46 saltos pendentes](provas-gen1-4/ia4/desniveis/retornos/README.md).** A IA 4 completou a busca entre andares para oito pares da IA 2 e separou os 15 saltos de Fortree. Preservar os atalhos. Os controles de uma eventual alteração precisam distinguir a passagem por Maxie da volta na mesma etapa da campanha.
+
 **16/12 · [IA 4 · Revisar somente os trechos editados](provas-gen1-4/ia4/README.md).** Identificar as mudanças pelo PR. Não visitar nem modificar áreas concluídas que permanecem iguais, inclusive ao assumir uma dependência. Os 166 IDs indicam responsabilidade. A [tabela do #258](provas-gen1-4/ia4/desniveis/resultados.tsv) registra o alcance dos testes anteriores. Uma volta sem registro, por si só, não justifica uma visita.
 
 **Prioridade imediata de 14/12.** A IA 2 assume os exteriores 01–10, 12–13 e a auditoria de ledges 14. A IA 3 confere a costa, a ligação em Surf ao norte e ao sul sob a cachoeira, portos e saves. A IA 4 começa pelo ginásio de Fallarbor e redesenha os oito extras (#235). A IA 5 confere encontros e AREA. A IA 6 garante a presença única do rival em todos os mapas por etapa (#238) e coordena o evento da Silph com a IA 2 na rua de Saffron (#236). A IA 1 exige provas no par integrado. Reabrir trechos afetados mesmo se já contados em auditorias anteriores. Preservar a divisão de escrita da planilha.
