@@ -1,8 +1,10 @@
-## 17/12/2026 · IA 3 · [Rota 114, saída pelo sul](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md)
+## 17/12/2026 · IA 2 · Publicação do #264 e conciliação com a IA 3
 
-A [camada da foz](../mods/hoenn/gen1-4-foz/README.md) entra depois do #263 (`6f0f42ef`). Normal `78333025` e Hard `a537fb50`. O par foi reconstruído e testado de novo após a entrada do estojo. O leitor de grupos, a montagem do player, os downloads e as provas do navegador acompanham a atualização. As provas das bases anteriores usam os BPS inversos. Não combinar os pilotos com esta camada.
+Pedido do autor · “Continue”. A [publicação](../Aqui/provas-gen1-4/ia3/rota114/braco/pages-264.json) de `88d713d1` entregou os mesmos bytes de Normal `cf732c4d`, Hard `73610dd5` e Atlas Gen 1–4. O [#265](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md) preserva a montagem do #264. A IA 2 separou o ensaio de 92.74 e aproveitou o teste da IA 3 para verificar cada saída em 92.69 e a volta até as referências das duas rotas. São leituras das ROMs e provas anteriores. Nenhum lugar concluído foi revisitado. Manter as provas dos dois pares separadas. Próximo passo da integração após o merge do #265 é comparar novamente as somas publicadas. A auditoria de desníveis do caso 14 continua limitada aos locais editados.
 
-Em 96.7 há 159 casas de Surf conectadas. O mGBA cobriu as duas conexões em ambos os sentidos, com 48 ciclos de SAVE e Continue em oito viagens. Controles só no trecho editado. As referências distantes foram verificadas no grafo das ROMs. A comparação do player é local. Ainda falta conferir o Pages público depois da publicação.
+## 16/12/2026 · IA 2 · [Foz da Rota 114 integrada](../Aqui/provas-ia2-gen1-4/foz/README.md)
+
+[Montagem após o #263](../mods/hoenn/gen1-4-foz/README.md) · Normal `cf732c4d` e Hard `73610dd5`. A ligação passa por 96.7, 96.8 e quatro casas de 92.69. As quatro partidas nas duas edições somaram 1.092 passos, 48 ciclos de SAVE e Continue e 96 telas do Atlas. As 11 passagens foram atravessadas nos dois sentidos em cada edição. Os arquivos do player foram reconstruídos e conferidos localmente. A IA 2 adiantou a conferência da IA 5 em 96.7 e 96.8. As 16 capturas com Surf e as três varas, os 1.152 sorteios e a AREA de Chinchou e Lanturn passaram no par. Resta conferir a publicação da edição. Continuar usando os registros dos locais concluídos. Os dois pilotos anteriores estão arquivados.
 
 ## 16/12/2026 · IA 4 · [Cartão do treinador](../Aqui/provas-gen1-4/ia4/estojo-alinhado/README.md)
 

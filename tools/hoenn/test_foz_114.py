@@ -1,4 +1,4 @@
-"""Native Route 114 mouth on both Gen 1–4 campaigns, after PR 263."""
+"""Test both estuaries from the common #263 base, without installing the archived one."""
 
 from collections import deque
 import ctypes
@@ -13,10 +13,12 @@ import unittest
 from zipfile import ZipFile
 
 from PIL import Image
+from gen1_4_downloads import before_estuary
 from water_path_saves import ROOT, EDITIONS, PAYLOAD, digest, slots
 
-PACK = ROOT / "mods/hoenn/gen1-4-foz"
 PROOF = ROOT / "Aqui/provas-gen1-4/ia3/rota114/braco"
+PACK = PROOF / "prototipo"
+PUBLIC = run_path(str(ROOT / "mods/hoenn/gen1-4-foz/montar.py"))
 M = run_path(str(PACK / "montar.py"))
 GROUPS = run_path(str(ROOT / "Aqui/alerta-visual-234/ia1/grupos.py"))
 PINS = {
@@ -31,7 +33,7 @@ SEA = (92, 74, 24, 0)
 
 
 def game(ed):
-    rom = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+    rom = M["install"](before_estuary(ROOT, ed), ed)
     if digest(rom) != PINS[ed]:
         raise ValueError("Wrong ROM for the estuary evidence")
     return rom
@@ -60,7 +62,64 @@ def gps(c, pos):
     return unpack_from("BB", c.data, c.pointer(0x17B184) + 2 * (offset + y * w + x))
 
 
-class Estuary114(unittest.TestCase):
+def distances(coast, start, *, sea_only=False):
+    """Shortest reciprocal Surf routes to the two archived reference points."""
+    targets = ((37, 8, 9, 18), (0, 30, 5, 35))
+    dist = {start: 0}
+    pending = deque([start])
+    while pending and not all(p in dist for p in targets):
+        p = pending.popleft()
+        if dist[p] >= 512:
+            break
+        for key, back in zip("UDLR", "DURL"):
+            to = coast.adjacent(p, key)
+            if not to or to in dist or (sea_only and to[:2] == (96, 8)):
+                continue
+            if coast.word(to) & 0xFC00 == 0x1000 and coast.adjacent(to, back) == p:
+                dist[to] = dist[p] + 1
+                pending.append(to)
+    return tuple(dist.get(p) for p in targets)
+
+
+class PublishedEstuary114(unittest.TestCase):
+    def test_no_stacking_or_cross_rollback(self):
+        for ed in EDITIONS:
+            base = before_estuary(ROOT, ed)
+            current = PUBLIC["install"](base, ed)
+            archived = M["install"](base, ed)
+            for recipe, other in [(M, current), (PUBLIC, archived)]:
+                with self.assertRaises(ValueError):
+                    recipe["install"](other, ed)
+                with self.assertRaises(ValueError):
+                    recipe["parent"](other, ed)
+            self.assertEqual(PUBLIC["parent"](current, ed), M["parent"](archived, ed))
+            # A header with the correct ID but the wrong grid must not pass.
+            for image in (current, archived):
+                c = M["Coast"](image)
+                group = c.pointer(0x1516C90 + 96 * 4)
+                header = c.pointer(group + 7 * 4)
+                damaged = bytearray(image)
+                damaged[header : header + 4] = image[
+                    c.pointer(group) : c.pointer(group) + 4
+                ]
+                with self.assertRaises(ValueError):
+                    list(GROUPS["map_headers"](damaged))
+
+    def test_both_destinations_via_each_published_outlet(self):
+        # No emulator visits. The control runs in #264 stop on the edited reef.
+        for ed in EDITIONS:
+            base = before_estuary(ROOT, ed)
+            c = M["Coast"](PUBLIC["install"](base, ed))
+            self.assertEqual(distances(M["Coast"](base), START), (None, None))
+            self.assertEqual(distances(c, START), (422, 136))
+            for x in range(2, 6):
+                port = (92, 69, x, 0)
+                self.assertEqual(c.step(port, "U"), (96, 8, x - 1, 30))
+                # The other three openings cannot hide a dead end at this one.
+                self.assertEqual(distances(c, port, sea_only=True), (297 + x, 17 - x))
+
+
+class ArchivedEstuary114(unittest.TestCase):
     def test_rebuild_rollback_and_registry(self):
         for ed in EDITIONS:
             rom = game(ed)
@@ -113,7 +172,9 @@ class Estuary114(unittest.TestCase):
             self.assertEqual(c.word((0, 29, 0, 18)), 0x1170)
 
     def test_all_water_is_connected_and_blue_on_both_scales(self):
-        art = Image.open(PACK.parent / "gen1-4-lavender-lunar/mapa.png").convert("RGB")
+        art = Image.open(ROOT / "mods/hoenn/gen1-4-lavender-lunar/mapa.png").convert(
+            "RGB"
+        )
         for ed in EDITIONS:
             c = M["Coast"](game(ed))
             wet = set()
@@ -172,28 +233,8 @@ class Estuary114(unittest.TestCase):
             )
 
     def test_reciprocal_routes_from_the_river_in_rom_data(self):
-        # Topology only. No emulator movement beyond the new connections.
         for ed in EDITIONS:
-            c = M["Coast"](game(ed))
-            start = (0, 29, 1, 18)
-            targets = {(37, 8, 9, 18): 317, (0, 30, 5, 35): 51}
-            dist = {start: 0}
-            pending = deque([start])
-            while pending and not targets.keys() <= dist.keys():
-                p = pending.popleft()
-                if dist[p] >= max(targets.values()):
-                    break
-                for key, back in zip("UDLR", "DURL"):
-                    to = c.adjacent(p, key)
-                    if (
-                        to
-                        and to not in dist
-                        and c.word(to) & 0xFC00 == 0x1000
-                        and c.adjacent(to, back) == p
-                    ):
-                        dist[to] = dist[p] + 1
-                        pending.append(to)
-            self.assertEqual({p: dist.get(p) for p in targets}, targets)
+            self.assertEqual(distances(M["Coast"](game(ed)), (0, 29, 1, 18)), (317, 51))
 
     def test_continue_repairs_only_stale_view_and_is_idempotent(self):
         with TemporaryDirectory() as tmp:

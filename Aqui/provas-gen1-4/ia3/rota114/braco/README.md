@@ -1,6 +1,25 @@
-# Rota 114 · A curva para o mar
+# Rota 114 · Conferência do #264 e preservação do ensaio da IA 3
 
-Na edição Normal `78333025` e na Hard `a537fb50`, use Surf na parte baixa do rio, contorne a pedra e siga para oeste junto à margem sul. A passagem desce para o mar. A cachoeira fica a leste e não é requisito para sair pelo braço novo.
+**A versão para jogar é a do [#264](../../../../provas-ia2-gen1-4/foz/README.md).** O [Pages](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50031929563) publicou o commit `88d713d1`. Os [arquivos públicos](pages-264.json) coincidiram byte a byte com Normal `cf732c4d`, Hard `73610dd5` e o Atlas Gen 1–4. O #265 conserva esses arquivos e acrescenta verificações. Para sair da água abaixo da cachoeira, desça uma casa na extremidade oeste, vire à esquerda e contorne as pedras até o canal.
+
+## O que foi conferido no par publicado
+
+As duas soluções partiram do cartão de insígnias do #263. As duas usam o número 96.7, o endereço do Continue em `0x4F3900` e parte da mesma região de memória. A versão publicada tem 96.7 de 63 × 32, o canal 96.8 e a saída em 92.69. A alternativa da IA 3 tem 96.7 de 22 × 31 e sai em 92.74. Combinar as duas invalidaria a posição de quem salvou na foz. Não carregar baterias experimentais do ZIP em uma ROM de download.
+
+O [teste de retorno](../../../../../tools/hoenn/test_foz_114.py) só aceita passos de Surf com volta pela direção oposta. Na base #263 o rio fica isolado. No par publicado, desde (0,16) da Rota 114, o menor caminho leva **136 passos até (5,35) da Rota 115** e **422 até (9,18) de Cinnabar**. O teste lê as grades, sem abrir áreas concluídas no emulador. A tabela mostra as distâncias desde cada saída, proibindo voltar ao canal para usar outra passagem.
+
+| Saída em 92.69 | Até a Rota 115 | Até Cinnabar |
+| --- | ---: | ---: |
+| (2,0) | 15 | 299 |
+| (3,0) | 14 | 300 |
+| (4,0) | 13 | 301 |
+| (5,0) | 12 | 302 |
+
+O teste também recusa instalar uma solução sobre a outra, aplicar a reversão trocada ou aceitar uma sala cujo cabeçalho aponte para a grade errada. As provas de controle, salvamento e pesca válidas para a entrega estão no [registro da IA 2](../../../../provas-ia2-gen1-4/foz/README.md).
+
+## Ensaio arquivado da IA 3
+
+Os quadros, baterias e números abaixo correspondem exclusivamente ao [ensaio original](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/880df7e12f8b53c6ba360a9b8adc4610b4482015), Normal `78333025` e Hard `a537fb50`. O [protótipo](prototipo/README.md) está isolado da cadeia de montagem e do player.
 
 | Margem do rio | Entrada da foz | Saída sul |
 | --- | --- | --- |
@@ -34,24 +53,12 @@ O panorama usa posicionamento assistido para reunir a área inteira. As viagens 
 | --- | --- |
 | ![Foz na Normal](Normal.png) | ![Foz na Hard](Hard.png) |
 
-## Reprodução
+## Como conferir os dois conjuntos de provas
 
-A [montagem](../../../../../mods/hoenn/gen1-4-foz/README.md) explica como reconstruir o par. Para repetir no mGBA, use a biblioteca de testes do projeto em `BRIDGE`, uma pasta vazia e a raiz do repositório. Os encontros podem mudar de tentativa.
+Na raiz do projeto, com Python, Pillow e um compilador C, executar o comando abaixo. Os testes recuperam a base comum em memória, reconstituem o ensaio e conferem os registros dos dois pares. Não escrevem em `roms/` nem iniciam viagens no emulador.
 
 ```sh
-set -eu
-p=Aqui/provas-gen1-4/ia3/rota114/braco
-d=$(mktemp -d)
-cp roms/Pokemon-Journey-Gen1-4-*.gba mods/hoenn/gen1-4-foz/manifest.json "$d/"
-for ed in Normal Hard
-do
-  for caso in sem com oeste volta
-  do
-    python3 "$p/campo.py" "$BRIDGE" "$d" "$d/provas" "$ed" "$caso"
-  done
-done
-python3 "$p/panorama_foz.py" "$BRIDGE" "$d" "$d"
-python3 "$p/arquivar.py" "$d/provas" "$d/campo.zip"
+python3 -m unittest discover -s tools/hoenn -p 'test*foz*.py' -v
 ```
 
-Em [campo.zip](campo.zip), cada pasta edição/caso/tentativa contém o registro original. A chave `files` aponta cada anexo para `blobs/<sha256>` dentro do arquivo. O [teste](../../../../../tools/hoenn/test_foz_114.py) lê e valida esses bytes. A [prova do navegador](../../../../../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json) trata do site local antes da publicação.
+Em [campo.zip](campo.zip), a chave `files` de cada registro indica os anexos em `blobs/<sha256>`. Os scripts [campo.py](campo.py), [panorama_foz.py](panorama_foz.py) e [arquivar.py](arquivar.py) registram como as provas antigas foram obtidas. Os dois primeiros consultam apenas o manifesto do ensaio.

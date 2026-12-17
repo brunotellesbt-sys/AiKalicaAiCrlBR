@@ -12,8 +12,6 @@ from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
-sys.path.insert(0, str(HERE.parent / "estojo"))
-from validar import Run, capture
 
 PACK = run_path(str(ROOT / "mods/hoenn/gen1-4-estojo/montar.py"))
 PAGES = ("hoenn", "kanto", "extras")
@@ -74,6 +72,8 @@ def prepare(run, expected):
 
 
 def visit(run, out, prefix):
+    from validar import capture
+
     before = masks(run)
     menu(run)
     c = run.c
@@ -100,12 +100,21 @@ def visit(run, out, prefix):
     return report
 
 
+def card_pair(data, edition):
+    """Aceitar as ROMs do #263 ou desfazer a foz do #264 na cópia de teste."""
+    if sha256(data).hexdigest() != PACK["metadata"](edition)["rom_sha256"]:
+        estuary = run_path(str(ROOT / "mods/hoenn/gen1-4-foz/montar.py"))
+        data = estuary["parent"](data, edition)
+    return PACK["parent"](data, edition), data
+
+
 def record(core, folder, out, edition):
-    out.mkdir(parents=True, exist_ok=False)
+    sys.path.insert(0, str(HERE.parent / "estojo"))
+    from validar import Run
+
     name = f"Pokemon-Journey-Gen1-4-{edition}.gba"
-    rom = folder / name
-    current = rom.read_bytes()
-    old = PACK["parent"](current, edition)
+    old, current = card_pair((folder / name).read_bytes(), edition)
+    out.mkdir(parents=True, exist_ok=False)
     with ZipFile(HERE.parent / "plantas-235/provas.zip") as evidence:
         original = evidence.read(f"{edition}/lados/foto11.sav")
     result = {
@@ -118,8 +127,10 @@ def record(core, folder, out, edition):
     }
     with TemporaryDirectory() as temp:
         temp = Path(temp)
-        base = temp / name
+        base = temp / "antes.gba"
         base.write_bytes(old)
+        rom = temp / name
+        rom.write_bytes(current)
         source = temp / "foto11.sav"
         source.write_bytes(original)
         for label, bits in [("antes", FULL), *CASES.items()]:

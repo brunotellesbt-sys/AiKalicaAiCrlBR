@@ -1,6 +1,12 @@
-# Rota 114 · Do rio ao mar
+# Rota 114 · Saída pelo recife
 
-**[Ligação de Surf na Normal e na Hard](braco/README.md).** O braço novo termina na face norte de 92.74. Os pilotos e as viagens longas abaixo ficam como histórico. Usar os registros das áreas prontas sem repetir as visitas.
+> **Atualização após o #262.** A [foz integrada](../../../provas-ia2-gen1-4/foz/README.md) usa os mapas 96.7 e 96.8 e o recife de 92.69. Os ensaios anteriores da Rota 114 abaixo ficam como histórico, com as respectivas bases originais.
+
+17/12 · [Caso 10 · Conferência do #264](braco/README.md). O Pages publicou Normal `cf732c4d` e Hard `73610dd5`. O #265 verifica as quatro saídas pelo recife 92.69 e guarda o braço de 92.74 como ensaio separado. As duas soluções usam o mapa 96.7 e a entrada do Continue em `0x4F3900`. Não empilhar os patches nem trocar os saves de teste.
+
+## Histórico
+
+**Escopo anterior da IA 3 · [teste local da foz](piloto/README.md).** Usar `piloto/local.py` e retornar na primeira casa editada da Rota 115. As viagens longas abaixo pertencem ao histórico. Preservar os registros sem repetir visitas a lugares prontos.
 
 **[Conferência restrita após o #259](../../../provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** A tabela por casa e as capturas cobrem só a faixa alterada de 95.67. Em 162 casas por edição o marcador sai do azul nos dois zooms. Conservar os trajetos anteriores como histórico sem refazê-los em locais concluídos.
 

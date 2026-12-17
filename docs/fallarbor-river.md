@@ -1,6 +1,6 @@
 # Rio de Fallarbor: margens e desembarque
 
-**Gen 1–4 · Normal `78333025` e Hard `a537fb50`.** A cachoeira fica a leste. Para chegar ao mar, siga a margem sul do rio para oeste, passe por baixo da pedra e desça pela abertura entre os recifes. A travessia funciona sem Waterfall. [Fotos, Atlas e testes de salvamento](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md)
+**Gen 1–4 Normal e Hard.** A margem leste dá acesso à cachoeira. Sob a queda, na ponta oeste, desça uma casa e siga à esquerda de Surf. A [foz](../Aqui/provas-ia2-gen1-4/foz/README.md) passa pela curva e desemboca na rota marítima junto à Rota 115. A volta usa o mesmo canal. [Conferência da ligação ao sul e ao norte](../Aqui/provas-gen1-4/ia3/rota114/braco/README.md).
 
 ## Percurso histórico pelo Western River
 

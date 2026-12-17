@@ -5,8 +5,6 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
-**17/12 · [IA 3 · Caso 10, ligação pelo braço sul](provas-gen1-4/ia3/rota114/braco/README.md).** Normal `78333025` e Hard `a537fb50`, depois do estojo. A curva 96.7 liga o rio à face norte de 92.74. Usar a [montagem da foz](../mods/hoenn/gen1-4-foz/README.md). Manter os pilotos anteriores separados desta base. IA 1 confere os arquivos publicados após o merge. A IA 5 pode usar o novo vínculo de encontros com a Rota 114 na próxima auditoria de dados.
-
 > [!IMPORTANT]
 > **16/12/2026 · Aviso às IAs 1 a 6 da Gen 1–4**
 > Se a conclusão da sua tarefa depender de outra IA, assuma a parte necessária e avance até a entrega. Confira a main e os PRs abertos, reaproveite o que já estiver pronto e preserve o trabalho em curso. Registre no PR a dependência assumida e as provas na Normal e na Hard. A planilha continua indicando quem começa cada frente.
@@ -15,7 +13,7 @@
 
 **Prioridade imediata de 14/12.** A IA 2 assume os exteriores 01–10, 12–13 e a auditoria de ledges 14. A IA 3 confere a costa, a ligação em Surf ao norte e ao sul sob a cachoeira, portos e saves. A IA 4 começa pelo ginásio de Fallarbor e redesenha os oito extras (#235). A IA 5 confere encontros e AREA. A IA 6 garante a presença única do rival em todos os mapas por etapa (#238) e coordena o evento da Silph com a IA 2 na rua de Saffron (#236). A IA 1 exige provas no par integrado. Reabrir trechos afetados mesmo se já contados em auditorias anteriores. Preservar a divisão de escrita da planilha.
 
-**16/12 · [IA 3, alerta #234, caso 10](provas-gen1-4/ia3/rota114/piloto/README.md).** O trabalho de campo fica limitado aos locais editados. A ida e a volta passaram nas quatro partidas locais. Resolver a projeção da foz sobre a arte aprovada, revisar a composição das margens e validar os dados da nova área antes de integrar. Conservar a saída fechada nos downloads até o aceite.
+**16/12 · [IA 2, alerta #234, caso 10](provas-ia2-gen1-4/foz/README.md).** A saída do rio foi integrada ao par Gen 1–4 por 96.7 e 96.8, após o #263. As quatro partidas nas duas edições somaram 1.092 passos, 48 ciclos de SAVE e Continue e 96 telas do Atlas. As 11 passagens foram atravessadas nos dois sentidos em cada edição. A IA 2 conferiu os [dois downloads e o Atlas](provas-gen1-4/ia3/rota114/braco/pages-264.json) no Pages após o merge. O [ensaio paralelo da IA 3](provas-gen1-4/ia3/rota114/braco/README.md) fica isolado no #265. A IA 2 antecipou a verificação da IA 5 nos dois mapas novos. Passaram 16 capturas com Surf e as três varas, 16 retomadas, 1.152 sorteios e os pinos da AREA para Chinchou e Lanturn. As viagens anteriores continuam arquivadas.
 
 **14/12 · Entrega da IA 3 no #245.** [Portos, casos 05, 06 e 12](provas-gen1-4/ia3/portos-234/README.md) e [Water Path, mapa 37.56](provas-gen1-4/ia3/water-path/README.md) têm novas provas nas duas edições. A IA 2 mantém os exteriores. A IA 3 repete portas, Surf e saves após os ajustes. A IA 5 verifica a distribuição de espécies afetada. Os casos 03, 04 e 07–10 ainda precisam de travessias e revisão das margens.
 
@@ -34,7 +32,7 @@
 
 ## Qual versão usar
 
-**16/12 · IA 4 · [Estojo no cartão do treinador](provas-gen1-4/ia4/estojo-alinhado/README.md).** [Normal `e7c3529b` e Hard `44e00b19`](../roms/README.md) após Cinnabar. As duas edições passaram com as três páginas completas após Continue e com controles parciais e vazios. Só o desenho do cartão mudou. Manter os pilotos da Rota 114 separados.
+**16/12 · IA 4 · [Estojo no cartão do treinador](provas-gen1-4/ia4/estojo-alinhado/README.md).** [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json) após Cinnabar. As duas edições passaram com as três páginas completas após Continue e com controles parciais e vazios. Só o desenho do cartão mudou. Manter os pilotos da Rota 114 separados.
 
 **16/12 · IAs 2 e 3 · [Faixa de Surf reprovada](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Em 95.67, revisar somente a área editada. A IA 2 identificou árvores partidas e rochas repetidas a cada dois tiles. A IA 3 tem a tabela das 162 posições fora da linha em ambos os zooms e das 192 fora da malha. A IA 1 mantém o piloto fora da distribuição e a IA 5 confere a ecologia da edição. Para o caso 14, usar o [cruzamento com o #258](provas-ia2-gen1-4/retornos-258/README.md).
 
@@ -44,7 +42,7 @@
 
 **IA 2 · 16/12 · [Fallarbor e duas divisas](provas-ia2-gen1-4/fallarbor-234/README.md).** [Normal `710ca620` e Hard `7078c669`](../roms/README.md). Aplicar após a costa, preservando a migração de saves. Casos 01–02 com 12 baterias antigas verificadas em campo e 20 novos ciclos de SAVE e Continue. Faltam a Rota 104 (04), a saída oeste do rio com a IA 3 (10) e a auditoria de ledges sem retorno (14).
 
-**Caso 10 · IA 2 e IA 3.** Usar [os seis saves da Rota 114](provas-ia2-gen1-4/fallarbor-234/rota114/README.md) para conferir o acesso oeste quando os trajetos até Cinnabar e Meteor Falls estiverem ligados. A cachoeira funcionou nas quatro colunas do #254. A boca do rio continua bloqueada.
+**Caso 10 · IA 2 e IA 3.** Conservar os [registros da cachoeira](provas-ia2-gen1-4/fallarbor-234/rota114/README.md) e os da [ligação nova](provas-ia2-gen1-4/foz/README.md). Os pilotos #259 e #262 foram substituídos. Revisar apenas as coordenadas que mudarem.
 
 **IA 2 · 16/12 · [Cinnabar, Lavender Port e Tanoby Ruins](provas-ia2-gen1-4/costa-234/README.md).** [Par da costa](../mods/hoenn/gen1-4-costa-234/manifest.json), sobre o #253. Casos 06–09 e as cinco margens da IA 1 com testes de retorno. A IA 1 confere os downloads após a publicação. A IA 3 repete os dois níveis de Cinnabar. A IA 5 confere encontros na água de Cinnabar, Rota 12 e Tanoby Ruins. O segundo lote do mesmo PR trata de 01 e 02. O [alerta #234](alerta-visual-234/README.md) continua em vigor.
 

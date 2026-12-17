@@ -1,14 +1,16 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-## IA 3 · Saída do rio após o #263
+17/12 · [Caso 10 · Conferência do #264](provas-gen1-4/ia3/rota114/braco/README.md). O Pages publicou Normal `cf732c4d` e Hard `73610dd5`. O #265 verifica as quatro saídas pelo recife 92.69 e guarda o braço de 92.74 como ensaio separado. As duas soluções usam o mapa 96.7 e a entrada do Continue em `0x4F3900`. Não empilhar os patches nem trocar os saves de teste.
 
-Aplicar a [foz](../mods/hoenn/gen1-4-foz/README.md) depois do estojo. Arquivos de referência em [roms/](../roms/README.md), Normal `78333025` e Hard `a537fb50`. O player local monta o mesmo par. Após publicar, conferir os hashes servidos no Pages. [Provas das duas divisas e do Continue](provas-gen1-4/ia3/rota114/braco/README.md).
+## Foz da Rota 114 · Após o #263
 
-O grupo 96 tem oito entradas em 0x4E6420. Preservar o layout 1834, o dono de encontros da Rota 114 e a chamada de 0x4F3900 para 0x4F3700. Os dois pilotos anteriores ocupavam o mesmo endereço. Para testar a base #263 usar a reversão da foz antes das reversões históricas.
+[Montagem atual](../mods/hoenn/gen1-4-foz/README.md) sobre o #263 · Normal `cf732c4d` e Hard `73610dd5`. O player aplica o BPS da foz por último. As tabelas e os intervalos estão no manifesto. Usar as [provas da edição atual](provas-ia2-gen1-4/foz/README.md). Conservar os dois pilotos abaixo como histórico. Os dois downloads e o Atlas Gen 1–4 foram comparados no commit do merge.
+
+## Histórico de avaliação
 
 ## IA 4 · Cartão do treinador após o #257
 
-Aplicar o [ajuste do estojo](../mods/hoenn/gen1-4-estojo/README.md) depois de Cinnabar. A base intermediária do #263 é Normal `e7c3529b` e Hard `44e00b19`. [Provas com as 24 insígnias](provas-gen1-4/ia4/estojo-alinhado/README.md). Os pilotos do rio usam as bases arquivadas do #257. Para recuperar essas bases, use `parent` do montador do estojo.
+Aplicar o [ajuste do estojo](../mods/hoenn/gen1-4-estojo/README.md) depois de Cinnabar. Versões de entrada da foz · [Normal `e7c3529b` e Hard `44e00b19`](../mods/hoenn/gen1-4-estojo/manifest.json). [Provas com as 24 insígnias](provas-gen1-4/ia4/estojo-alinhado/README.md). Os pilotos do rio usam as bases arquivadas do #257. Para recuperar essas bases, use `parent` do montador do estojo.
 
 **[Caso 10 após o #259](provas-ia2-gen1-4/piloto-rio-114/FAIXA.md).** Manter o piloto fora das ROMs. A malha não cobre a faixa editada e 189 das 192 casas ficam fora do índice de 95.67. A simulação dos campos de largura não autoriza gravá-los. Reaproveitar os registros anteriores dos lugares concluídos sem revisitá-los.
 

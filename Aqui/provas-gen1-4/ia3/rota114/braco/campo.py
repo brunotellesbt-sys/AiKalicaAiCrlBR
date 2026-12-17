@@ -87,7 +87,7 @@ def run(core, rom, out, ed, case):
 
     pins = {
         k: v["rom_sha256"]
-        for k, v in json.loads((rom.parent / "manifest.json").read_text()).items()
+        for k, v in json.loads((HERE / "prototipo/manifest.json").read_text()).items()
     }
     data = rom.read_bytes()
     if digest(data) != pins[ed]:

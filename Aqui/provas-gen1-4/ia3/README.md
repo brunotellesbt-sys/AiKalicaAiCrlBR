@@ -1,6 +1,10 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
-**17/12 · [Caso 10 · Foz da Rota 114](rota114/braco/README.md).** Normal `78333025` e Hard `a537fb50`. O braço sul substitui as duas propostas anteriores. Os dados preservam o Atlas e o estojo do #263. As oito viagens no mGBA retornaram ao rio. Preservar as capturas para futuras comparações.
+17/12 · [Caso 10 · Conferência do #264](rota114/braco/README.md). O Pages publicou Normal `cf732c4d` e Hard `73610dd5`. O #265 verifica as quatro saídas pelo recife 92.69 e guarda o braço de 92.74 como ensaio separado. As duas soluções usam o mapa 96.7 e a entrada do Continue em `0x4F3900`. Não empilhar os patches nem trocar os saves de teste.
+
+## Histórico
+
+> **Atualização após o #262.** A [foz integrada](../../provas-ia2-gen1-4/foz/README.md) usa os mapas 96.7 e 96.8 e o recife de 92.69. Os ensaios anteriores da Rota 114 abaixo ficam como histórico, com as respectivas bases originais.
 
 **16/12 · [Foz da Rota 114 depois do #259](rota114/piloto/README.md).** Trabalhar só nas áreas editadas. O teste da IA 3 limita os quatro saves sem insígnias à foz e às duas entradas. O caso 10 permanece aberto pela projeção no Atlas, pelas margens, pela reserva de dados e pela ecologia. A saída continua fechada nas ROMs de download.
 

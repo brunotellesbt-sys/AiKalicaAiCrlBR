@@ -1,43 +1,52 @@
-# Gen 1–4 · Foz da Rota 114
+# Montagem da foz da Rota 114 · Gen 1–4
 
-Camada posterior ao [estojo do #263](../gen1-4-estojo/README.md). A entrada da Rota 114 fica em (0,18). O recife de (0,17) e a pedra à frente permanecem inteiros. A curva de 22 × 31 liga o rio a três casas na face norte de 92.74. Veja os [percursos e capturas](../../../Aqui/provas-gen1-4/ia3/rota114/braco/README.md).
+Aplique esta etapa sobre o [cartão de insígnias](../gen1-4-estojo/README.md) do #263. Os pilotos dos PRs #259 e #262 ficaram arquivados. Os [dois arquivos em roms/](../../../roms/README.md) já incluem a foz. Para jogar, guarde uma cópia da bateria e escolha Continue. Um estado instantâneo do emulador contém o terreno antigo.
 
-| Edição | Entrada do #263 | Saída | Reversão |
+| Edição | Base | SHA-256 do arquivo desta etapa | Retorno à base |
 | --- | --- | --- | --- |
-| Normal | e7c3529b | 78333025 | Normal-263.bps |
-| Hard | 44e00b19 | a537fb50 | Hard-263.bps |
+| [Normal](Normal.bps) | `e7c3529b` | `cf732c4d810079e2e3874a8e682c1a4f6074b01cf0ed5e485ba6fa76461abc5a` | [BPS inverso](Normal-volta.bps) |
+| [Hard](Hard.bps) | `44e00b19` | `73610dd58ca2cb15cb797c8abed4560ba66377ab132a326782354d44b20ef4b7` | [BPS inverso](Hard-volta.bps) |
 
-## Reprodução
+[Manifesto de hashes e intervalos escritos](manifest.json) · [Percursos, imagens e limites](../../../Aqui/provas-ia2-gen1-4/foz/README.md) · [Testes](../../../tools/hoenn/test_gen1_4_foz.py)
 
-Na raiz, com Python 3.12, arm-none-eabi-gcc 14.2.1 e binutils ARM no PATH, use uma pasta de saída nova. O montador exige as imagens exatas do #263. A montagem do player usa os BPS, refaz a receita e verifica o código Thumb com os hashes do [manifesto](manifest.json).
+## Geografia
 
-```sh
+A margem da Rota 114 em x=0, y=17–18 dá acesso à nova foz. A saída ao sul do canal liga x=2–5 da fileira 0 de 92.69. As duas salas novas usam os mesmos bancos gráficos da margem. Os retângulos abaixo se encaixam no espaço entre os vizinhos e não sobrepõem os 533 retângulos marítimos. As salas locais herdam o nome e a tabela de encontros da Rota 114. Os traçados e índices marítimos existentes permanecem intactos.
+
+| Mapa | Layout | Origem em casas | Dimensões | Conexões |
+| --- | ---: | --- | --- | --- |
+| 96.7 | 1834 | (112,553) | 63 × 32 | Leste com 0.29, sul com 96.8 |
+| 96.8 | 1835 | (128,585) | 7 × 31 | Norte com 96.7, sul com 92.69 |
+
+O [marcador](gps.s) segue a curva do rio na faixa aprovada do Atlas. Trata-se da projeção local dos dois mapas. Uma casa física não corresponde a um pixel individual. O marcador atravessa três pixels azuis entre o rio e o recife. O ponto de transição na margem usa (16,76). A arte em ambos os níveis de zoom foi preservada. A Rota 115 e Sea211 mantêm suas grades, tabelas e saídas originais.
+
+## Dados e saves
+
+- A praia lunar transferiu os registros de pontos para `0x4E24C8`. O montador confere os seis ponteiros ativos e a igualdade da tabela desativada com a cópia antes de reutilizar parte dela. A nova grade ocupa `[0x9E6FE8,0x9E815A)`. Os cabeçalhos, grupo, encontros e conexões estão em `[0x9E8700,0x9E8866)`. Os cinco consumidores passam a apontar para a tabela de layouts em `[0x9E8B00,0x9EA7AC)`, com os 1.833 registros anteriores e os dois novos. O montador recusa sobreposição entre escritas. A antiga tabela de layouts em `0x1505010` ficou intacta.
+- [Continue](continuar.c) usa `[0x4F3900,0x4F3A28)` e encadeia a entrada de Cinnabar em `0x4F3700`. Na janela de 15 × 14, troca apenas as seis pedras antigas e preenche os espaços antes indefinidos que agora pertencem às duas salas. A versão permanece v13. A chamada do Atlas em `0x17AF96` usa `[0x4F3B00,0x4F3B4C)`.
+- A montagem do player aplica o BPS sobre o #263 e exige igualdade com a ROM da pasta. A verificação inversa recupera o #263 byte a byte para os testes históricos. Esta etapa não altera Gen 1–9 ou TESTE.
+
+## Reproduzir os arquivos
+
+Na raiz do clone, usar Python 3, ARM GCC 14.2.1 e Binutils 2.40. A base é o par da main após o #263, com as 24 insígnias alinhadas.
+
+```bash
 set -eu
+h=mods/hoenn/gen1-4-foz
 tmp=$(mktemp -d)
-for ed in Normal Hard
-do
-  name="Pokemon-Journey-Gen1-4-$ed.gba"
-  git show "6f0f42ef:roms/$name" > "$tmp/$name"
+mkdir "$tmp/base"
+rev=6f0f42efeef7ab0c195eb469abec7c0e2ad5a392
+git cat-file -e "$rev^{commit}" || git fetch --depth=1 origin "$rev"
+for ed in Normal Hard; do
+    n=Pokemon-Journey-Gen1-4-$ed.gba
+    git show "$rev:roms/$n" > "$tmp/base/$n"
 done
-pack=mods/hoenn/gen1-4-foz
-python3 "$pack/montar.py" "$tmp" "$tmp/build"
-for item in Normal.bps Hard.bps Normal-263.bps Hard-263.bps manifest.json
-do
-  cmp "$pack/$item" "$tmp/build/$item"
+python3 "$h/montar.py" "$tmp/base" "$tmp/resultado"
+for f in "$tmp/resultado/"*; do
+    case "$f" in
+        *.gba) cmp "$f" "roms/$(basename "$f")" ;;
+        *) cmp "$f" "$h/$(basename "$f")" ;;
+    esac
 done
-for ed in Normal Hard
-do
-  name="Pokemon-Journey-Gen1-4-$ed.gba"
-  cmp "roms/$name" "$tmp/build/$name"
-done
-(cd "$pack" && sha256sum -c SHA256SUMS)
-python3 -m unittest discover -s tools/hoenn -p 'test_foz_114.py' -v
+python3 tools/hoenn/gen1_4_downloads.py
 ```
-
-## Limites e compatibilidade
-
-- O grupo 96 mantém os sete cabeçalhos e recebe 96.7, layout 1834. A tabela nova começa em 0x4E6420. O índice 1834 em 0x4DF3F0 coincidia com um destino de porta de 96.6. O montador exige uma referência única e transfere os oito bytes intactos antes de usar o índice. Preserva os demais endereços de cabeçalhos.
-- Dados novos em [0x4E5E50, 0x4E6BBC) da reserva já liberada. Os 533 retângulos do mar e os quatro blocos gráficos do Atlas permanecem iguais. A tabela local passou de 149 para 150 entradas. O novo mapa usa pontos a partir de 0x9E9D00 na cópia aposentada. A tabela ativa continua em 0x4E24C8. O montador confere as referências e rejeita ponteiros para a faixa reaproveitada.
-- O mapa local herda o dono de encontros da Rota 114. A ligação sul usa deslocamento −17 e a volta +17. Não aumentar a largura de Sea211 nem combinar as tentativas dos PRs #259 e #262.
-- O Continue chama 0x4F3900 e encadeia 0x4F3700. A rotina de 268 bytes só trata a janela antiga no oeste de 0.29 e ao norte de 92.74. Preserva versão 13, coordenadas, modo e demais campos. Não há rotina de canto em 0x4F3B00 nesta montagem. O ELF temporário pertence somente à rotina Thumb. As ROMs são deltas BPS sobre os binários da campanha.
-- Para recuperar imagens históricas, use `parent(rom, ed)` desta camada até o #263 e depois o `parent` do estojo até o #257. Os relatórios anteriores permanecem vinculados às suas imagens originais.

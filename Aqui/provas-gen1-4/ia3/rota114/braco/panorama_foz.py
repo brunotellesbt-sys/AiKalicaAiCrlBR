@@ -17,7 +17,7 @@ def main(bridge, folder, output):
     core.image.restype = ctypes.c_void_p
     core.read32.restype = ctypes.c_uint32
     for ed, row in json.loads(
-        (ROOT / "mods/hoenn/gen1-4-foz/manifest.json").read_bytes()
+        (Path(__file__).resolve().parent / "prototipo/manifest.json").read_bytes()
     ).items():
         save = (
             ROOT
