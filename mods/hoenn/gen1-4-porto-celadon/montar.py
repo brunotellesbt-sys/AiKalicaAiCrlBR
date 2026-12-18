@@ -21,6 +21,29 @@ PARENT = json.loads((HERE.parent / "gen1-4-guia-insignias/manifest.json").read_b
 DATA = 0x4DD74C
 
 
+def lz77(art):
+    # Formato de VRAM da GBA. Distância mínima de dois bytes.
+    blob = bytearray(pack("<I", (len(art) << 8) | 0x10))
+    i = 0
+    while i < len(art):
+        at = len(blob)
+        blob.append(0)
+        for bit in range(7, -1, -1):
+            if i == len(art):
+                break
+            for n in range(min(18, len(art) - i), 2, -1):
+                found = art.rfind(art[i : i + n], max(0, i - 4096), i)
+                if found >= 0:
+                    blob[at] |= 1 << bit
+                    blob.extend(pack(">H", ((n - 3) << 12) | (i - found - 1)))
+                    i += n
+                    break
+            else:
+                blob.append(art[i])
+                i += 1
+    return blob
+
+
 def gps():
     with TemporaryDirectory() as folder:
         obj = Path(folder) / "gps.o"
@@ -87,7 +110,9 @@ def patch(source, edition, edits=None):
 
         return add(bytes(map(code, msg)) + b"\xff")
 
-    cel, verm, foz, sea = [map_header(source, i) for i in (0x2506, 0x2505, 0x6008, 0x2525)]
+    cel, verm, foz, sea = [
+        map_header(source, i) for i in (0x2506, 0x2505, 0x6008, 0x2525)
+    ]
     for head, new in [(cel, (1, 32, 96, 9)), (verm, (3, -40, 96, 9))]:
         old = pointer(source, head + 12)
         count = unpack_from("<I", source, old)[0]
@@ -100,7 +125,9 @@ def patch(source, edition, edits=None):
 
     def read(tile, idx=12, fmt="8H", stride=16):
         base = pointer(source, (p if tile < 640 else s) + idx)
-        return unpack_from("<" + fmt, source, base + stride * (tile if tile < 640 else tile - 640))
+        return unpack_from(
+            "<" + fmt, source, base + stride * (tile if tile < 640 else tile - 640)
+        )
 
     # Subtiles do farol e da fachada. Agrupar os
     # usados e manter todas as animações do primário original de Kanto.
@@ -112,9 +139,13 @@ def patch(source, edition, edits=None):
     attrs = [0, 0] + [read(i, 16, "I", 4)[0] for i in F["LAMPS"]]
     for n in F["CABIN"]:
         local = n - 640
-        block = list(unpack_from("<8H", source, pointer(source, lavender + 12) + 16 * local))
+        block = list(
+            unpack_from("<8H", source, pointer(source, lavender + 12) + 16 * local)
+        )
         custom.append(block)
-        attrs.append(unpack_from("<I", source, pointer(source, lavender + 16) + 4 * local)[0])
+        attrs.append(
+            unpack_from("<I", source, pointer(source, lavender + 16) + 4 * local)[0]
+        )
     assert len(custom) == len(attrs)
     tiles = {}
     art = bytearray()
@@ -131,10 +162,8 @@ def patch(source, edition, edits=None):
                     art.extend(original[k * 32 : k * 32 + 32])
                 block[j] = (word & ~1023) | tiles[bank, k]
             custom[i] = block
-    # LZ77 da GBA com grupos literais. Não alterar Pallet, Cinnabar ou Vermilion.
-    packed = pack("<I", (len(art) << 8) | 0x10) + b"".join(
-        b"\0" + art[i : i + 8] for i in range(0, len(art), 8)
-    )
+    palette = F["vessel"](source, read, art, custom, attrs)
+    packed = lz77(art)
     assert 0x4E5E68 + len(packed) <= 0x4E6500
     setat(0x4E5E68, bytes(len(packed)), packed)
     assert unpack_tiles(result, 0x4E5E68) == art
@@ -144,10 +173,18 @@ def patch(source, edition, edits=None):
     assert 0x9E8160 + len(data) <= 0x9E8700
     old = 0x4E24C8 + 0x9E8160 - 0x9E6FE8
     setat(0x9E8160, source[old : old + len(data)], data)
+    # Reservar as paletas do canal na mesma tabela desativada do Atlas.
+    pal_at = 0x9E8440
+    pal_src = pointer(source, lavender + 8)
+    colors = bytearray(source[pal_src : pal_src + 16 * 32])
+    colors[8 * 32 : 9 * 32] = palette
+    assert 0x9E8160 + len(data) <= pal_at and pal_at + len(colors) <= 0x9E8700
+    base = old + pal_at - 0x9E8160
+    setat(pal_at, source[base : base + len(colors)], colors)
     sec = add(
         source[lavender : lavender + 4]
         + address(0x4E5E68)
-        + source[lavender + 8 : lavender + 12]
+        + address(pal_at)
         + address(0x9E8160)
         + address(0x9E8160 + len(blocks))
         + source[lavender + 20 : lavender + 24]
@@ -164,7 +201,10 @@ def patch(source, edition, edits=None):
     # Mesmo comando de batalha e mesmo encerramento dos nadadores do Atlas.
     events = []
     lines = [
-        ("Primeira vez no cais?\nMostre seu SURF!", "Depois das ilhas siga\npara leste."),
+        (
+            "Primeira vez no cais?\nMostre seu SURF!",
+            "Depois das ilhas siga\npara leste.",
+        ),
         ("Uma corrida na areia?\nVamos batalhar antes!", "Vou descansar na praia."),
         ("Treino onde a corrente\nvira para leste!", "VERMILION fica a leste."),
         ("Consegue ver as luzes\ndo porto?", "Siga ao norte para\nchegar a CELADON."),
@@ -178,12 +218,26 @@ def patch(source, edition, edits=None):
         code[5:9] = address(text(intro))
         code[43:47] = address(text(after))
         events.append(
-            pack("<BHBhhBBBxHHIHxx", i, gfx, 0, x, y, 1, move, 0, 1, sight, 0x8000000 + add(code), 0)
+            pack(
+                "<BHBhhBBBxHHIHxx",
+                i,
+                gfx,
+                0,
+                x,
+                y,
+                1,
+                move,
+                0,
+                1,
+                sight,
+                0x8000000 + add(code),
+                0,
+            )
         )
     sign_text = text("PORTO DE CELADON\nSul e leste para VERMILION.")
     script = add(b"\x0f\x00" + address(sign_text) + b"\x09\x03\x02")
     sign = add(pack("<hhBBxxI", 18, 2, 0, 0, 0x8000000 + script))
-    gate = add(pack("<hhBBBB", 22, 12, 0, 0, 10, 96))
+    gate = add(pack("<hhBBBB", 22, 14, 0, 0, 10, 96))
     obj = add(
         bytes([len(events), 1, 0, 1])
         + address(add(b"".join(events)))
@@ -195,11 +249,14 @@ def patch(source, edition, edits=None):
     # saídas no tablado de Celadon sem alterar nenhum destino de Pallet.
     harbor = map_header(source, 0x4C29)
     staff = pointer(source, pointer(source, harbor + 4) + 4)
-    sailor = bytearray(source[staff : staff + 48])
-    guide = text("Siga os recifes ao sul.\nDepois vire para leste!")
-    sailor[40:44] = address(add(b"\x0f\x00" + address(guide) + b"\x09\x02\x02"))
+    network = run_path(str(HERE / "balsa.py"))
+    captain = network["install"](source, setat, add, text)
+    # Copiar somente o barqueiro. O navio no interior de Pallet é outro objeto.
+    sailor = bytearray(source[staff + 24 : staff + 48])
+    assert sailor[1:3] == pack("<H", 49)
+    sailor[16:20] = address(captain)
     exits = add(b"".join(pack("<hhBBBB", x, 14, 0, 0, 9, 96) for x in (11, 12)))
-    inside = add(bytes([2, 2, 0, 0]) + address(add(sailor)) + address(exits) + bytes(8))
+    inside = add(bytes([1, 2, 0, 0]) + address(add(sailor)) + address(exits) + bytes(8))
     room = add(
         source[harbor : harbor + 4]
         + address(inside)
@@ -268,7 +325,9 @@ def ink(source, setat):
 
     cells = unpack_from("<1024H", source, 0x9EA918)
     pens = defaultdict(int)
-    for x, y in [(64, 29)] + [(65, y) for y in range(29, 40)] + [(x, 39) for x in range(66, 74)]:
+    for x, y in (
+        [(64, 29)] + [(65, y) for y in range(29, 40)] + [(x, 39) for x in range(66, 74)]
+    ):
         slot = cells[(y // 8 + 3) * 32 + x // 8 + 1] & 1023
         assert sum((c & 1023) == slot for c in cells) == 1
         pos = 0x915CB8 + slot * 32 + (y % 8) * 4 + x % 8 // 2
@@ -302,7 +361,9 @@ def atlas(rom):
 
 def checked(source, ed, reverse):
     row = json.loads((HERE / "manifest.json").read_bytes())[ed]
-    before, after = ("rom_sha256", "parent_sha256") if reverse else ("parent_sha256", "rom_sha256")
+    before, after = (
+        ("rom_sha256", "parent_sha256") if reverse else ("parent_sha256", "rom_sha256")
+    )
     name = ed + ("-volta" if reverse else "")
     code = (HERE / (name + ".bps")).read_bytes()
     if sha(source) != row[before] or sha(code) != row[name + "_sha256"]:

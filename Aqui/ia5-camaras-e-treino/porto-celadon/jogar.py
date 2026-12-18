@@ -18,10 +18,55 @@ CROSS = {
     (M, 51, 60, "R"): (V, 0, 20),
     (V, 0, 20, "L"): (M, 51, 60),
 }
-LAND = {(M, 22, 20, "D"), (V, 8, 20, "L"), (M, 19, 26, "L"), (M, 16, 43, "R"), (M, 38, 60, "R")}
+LAND = {
+    (M, 22, 20, "D"),
+    (V, 8, 20, "L"),
+    (M, 19, 26, "L"),
+    (M, 16, 43, "R"),
+    (M, 38, 60, "R"),
+}
 
 
 class Cruise(Trip):
+    def ferry(self):
+        def keys(seq):
+            for k in seq:
+                self.g.press(
+                    {"A": 1, "B": 2, "U": 64, "D": 128}[k], 2, 110 if k in "AB" else 35
+                )
+
+        def voyage(target, name):
+            keys("AA")
+            assert self.c.read32(0x030067D8) == 0x0820F501
+            self.shot("balsa-" + name)
+            self.c.frames(650, 0)
+            assert self.state() == (target, 16, 13, 1) and self.g.unlocked(), (
+                self.state()
+            )
+            self.record(name)
+            keys("U")
+
+        # Falar com o marinheiro. Sair sem viajar e reabrir o menu.
+        keys("AA")
+        self.record("barqueiro")
+        keys("B")
+        assert self.g.unlocked()
+        self.resume("continue-casa")
+        self.g.press(16, 2, 35)
+        self.ports = []
+        for name, choices, mid in [
+            ("pallet", "ADD", 0x4C29),
+            ("dewford", "DAAD", 0x4C3B),
+            ("two-island", "DDAD", 0x4C33),
+        ]:
+            keys("AA" + choices)
+            self.shot("menu-" + name)
+            voyage(mid, name)
+            keys("AAAUU")
+            self.shot("menu-volta-" + name)
+            voyage(0x600A, "celadon-" + name)
+            self.ports.append([mid, self.state()[0]])
+
     def cabin(self):
         self.walk("R" * 8)
         self.record("fachada")
@@ -29,26 +74,38 @@ class Cruise(Trip):
         assert self.state() == (0x600A, 11, 14, 1), self.state()
         self.walk("UURRRR")
         self.g.press(16, 2, 22)
-        self.g.press(1, wait=150)
-        assert not self.g.unlocked()
-        self.record("barqueiro")
-        self.g.press(2, wait=65)
-        self.resume("continue-casa")
-        self.walk("LLLD")
+        self.ferry()
+        self.walk("LLLL")
         self.g.press(128, 36, 290)
         self.record("saida")
-        assert self.state() == (M, 22, 13, 1), self.state()
+        assert self.state() == (M, 22, 15, 1), self.state()
         self.g.press(64, 16, 270)
         assert self.state() == (0x600A, 11, 14, 1)
         self.walk("U")
         self.g.press(128, 36, 290)
-        assert self.state() == (M, 22, 13, 1)
-        self.walk("D" + "R" * 6 + "D")
+        assert self.state() == (M, 22, 15, 1)
+        self.walk("R" * 6)
         self.reef("D", "areia-leste")
-        self.walk("U" + "L" * 10 + "D")
+        self.walk("L" * 10)
         self.reef("D", "areia-oeste")
-        self.walk("U" + "R" * 4)
+        self.walk("R" * 4)
         self.record("farol")
+
+    def sides(self):
+        self.walk("RRRRUU")
+        self.reef("L", "lateral-farol")
+        self.walk("U")
+        self.reef("L", "topo-farol")
+        self.walk("U")
+        self.reef("L", "lateral-pedra")
+        self.walk("U")
+        self.reef("L", "topo-pedra")
+        self.walk("DDDDDLLLLLLLLU")
+        self.reef("R", "lateral-barco")
+        self.walk("U")
+        self.reef("R", "topo-barco")
+        self.walk("DDRRRR")
+        assert self.state() == (M, 22, 21, 8)
 
     def reef(self, direction, label):
         before = self.state()
@@ -74,7 +131,10 @@ class Cruise(Trip):
             print(name, tag, v, flush=True)
             self.charts[name + "-" + tag] = v
             assert (
-                v[:2] == dict(norte=[65, 33], centro=[65, 37], curva=[65, 39], leste=[71, 39])[name]
+                v[:2]
+                == dict(
+                    norte=[65, 33], centro=[65, 37], curva=[65, 39], leste=[71, 39]
+                )[name]
             ), v
             self.shot(name + "-" + tag)
 
@@ -140,14 +200,15 @@ class Cruise(Trip):
         assert not self.g.unlocked()
         self.record("placa")
         self.g.press(2, wait=60)
-        self.walk("LLL" + "D" * 11)
+        self.walk("LLL" + "D" * 13)
         self.record("cais")
         self.cabin()
-        self.walk("D" * 6)
+        self.walk("D" * 5)
         self.resume("continue-tablado")
         self.chart("norte")
         self.walk("D")
         self.record("surf")
+        self.sides()
         self.walk("L" * 8 + "D" * 5 + "R" * 4)
         self.record("praia1")
         self.walk("R")
@@ -188,9 +249,9 @@ class Cruise(Trip):
             + "L" * 4
             + "U" * 5
             + "R" * 8
-            + "U" * 8
+            + "U" * 6
             + "L" * 8
-            + "U" * 17
+            + "U" * 19
         )
         assert self.state() == (C, 46, 36, 1)
         self.record("volta")
@@ -218,8 +279,11 @@ def main():
                 saves=t.saves,
                 telas=t.frames,
                 atlas=t.charts,
+                balsas=t.ports,
             )
-            (dest / "viagem.json").write_text(json.dumps(log, separators=(",", ":")) + "\n")
+            (dest / "viagem.json").write_text(
+                json.dumps(log, separators=(",", ":")) + "\n"
+            )
         except Exception:
             print(t.state(), t.track[-2:], flush=True)
             t.shot("erro")

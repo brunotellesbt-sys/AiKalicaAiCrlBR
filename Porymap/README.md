@@ -38,7 +38,7 @@ python3 tools/porymap/migrar.py --roms .local/porymap/saida/roms --zip .local/po
 
 ## Porto de Celadon
 
-Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonChannel` (96.9, J1836). A porta em (22, 12) abre `JourneyCeladonHarbor` (96.10), com o layout J870 e saídas próprias. A conexão a leste leva a `VermilionCity_Frlg`. [Montagem e validação](../mods/hoenn/gen1-4-porto-celadon/README.md).
+Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonChannel` (96.9, J1836). A porta em (22, 14) abre `JourneyCeladonHarbor` (96.10), com o layout J870, o barqueiro e saídas próprias. O barco fica no canal em (19, 19) e a rocha em (24, 16). Os dois ocupam 2 × 2 células cada. A conexão a leste leva a `VermilionCity_Frlg`. [Montagem e validação](../mods/hoenn/gen1-4-porto-celadon/README.md).
 
 ## O que o projeto contém
 
@@ -48,7 +48,7 @@ Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonCha
 | Layouts distintos, com grades e bordas | 1.761 |
 | Conjuntos gráficos no editor | 190 |
 | Conexões entre mapas | 1.738 |
-| Objetos, portas, gatilhos de posição e eventos de cenário | 5.274 + 3.121 + 679 + 1.550 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 5.273 + 3.121 + 679 + 1.550 |
 | Pontos de retorno após derrota | 42 |
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |

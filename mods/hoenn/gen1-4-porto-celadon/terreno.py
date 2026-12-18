@@ -96,7 +96,11 @@ def island(g, x, y, lines):
             if (i + u, j + v) not in shape
         )
         for k, (dx, dy) in enumerate(((-1, -1), (1, -1), (-1, 1), (1, 1))):
-            if (i + dx, j + dy) not in shape and (i + dx, j) in shape and (i, j + dy) in shape:
+            if (
+                (i + dx, j + dy) not in shape
+                and (i + dx, j) in shape
+                and (i, j + dy) in shape
+            ):
                 mask |= 16 << k
         assert mask in BEACH, (i, j, mask)
         g[j][i] = 0x3000 + BEACH[mask]
@@ -107,7 +111,9 @@ def channel():
     for y in range(14, 67):
         for x in range(7, 31 if y < 55 else W):
             g[y][x] = (
-                REEF if (x == 7 or y == 66 or (x == 30 and y <= 55) or (y == 55 and x > 30)) else SEA
+                REEF
+                if (x == 7 or y == 66 or (x == 30 and y <= 55) or (y == 55 and x > 30))
+                else SEA
             )
     # A largura da rua e as duas faces de cada tronco atravessam a divisa.
     for y in range(6):
@@ -144,17 +150,19 @@ def channel():
     for x in (*range(8), *range(30, W)):
         for y in (12, 13):
             g[y][x] |= 0x400
-    # Fachada 7x6 do porto de Lavender, afastada da água e do farol.
+    # Fachada 7x6 do porto de Lavender, com a soleira sobre a primeira tábua.
     for j, row in enumerate(HOUSE):
-        g[7 + j][19:26] = [tile | (0x3000 if tile == DOOR else 0x400) for tile in row]
-    # Dois caminhos de areia diante da porta. Uma ponte de três colunas
-    # centrada na porta, com o único farol na água à direita da ponta.
+        g[9 + j][19:26] = [tile | (0x3000 if tile == DOOR else 0x400) for tile in row]
+    # Passagem pela areia nas duas laterais. Uma rocha inteira fecha o
+    # intervalo entre a praia e o farol. O barco fica à esquerda.
     g[15][21:24] = [0x31BD, 0x31BE, 0x31BF]
     for y in range(16, 21):
         g[y][21:24] = [0x31C5, 0x31C6, 0x31C7]
     g[21][21:24] = [0x11CD, 0x11CE, 0x11CF]
+    quad(g, 24, 16, BOULDER)
+    quad(g, 19, 19, BOAT)
     for j in range(3):
-        g[18 + j][24:26] = [(0x1000 if not j else 0x400) | (0x282 + j * 2 + i) for i in range(2)]
+        g[18 + j][24:26] = [0x400 | (0x282 + j * 2 + i) for i in range(2)]
 
     for x, y in [
         (9, 32),
@@ -167,7 +175,12 @@ def channel():
         (19, 63),
     ]:
         quad(g, x, y, BOULDER)
-    island(g, 19, 23, [(2, 7), (1, 8), (0, 9), (0, 9), (0, 9), (0, 9), (1, 8), (2, 7), (3, 6)])
+    island(
+        g,
+        19,
+        23,
+        [(2, 7), (1, 8), (0, 9), (0, 9), (0, 9), (0, 9), (1, 8), (2, 7), (3, 6)],
+    )
     island(g, 10, 40, [(2, 4), (1, 5), (0, 6), (0, 6), (0, 6), (0, 6), (1, 5), (2, 4)])
     island(g, 28, 58, [(2, 8), (1, 9), (0, 10), (0, 10), (1, 9), (2, 8)])
     grove(g, 21, 25, 4)
@@ -190,6 +203,7 @@ FACADE = (
 CABIN = sorted(set(sum(FACADE, ())))
 HOUSE = tuple(tuple(0x288 + CABIN.index(x) for x in row) for row in FACADE)
 DOOR = HOUSE[5][3]
+BOAT = tuple(0x1400 | (0x288 + len(CABIN) + i) for i in range(4))
 
 
 def grove(g, x, y, width=2):
@@ -205,7 +219,10 @@ def grove(g, x, y, width=2):
     for i in range(1, width + 1, 2):
         g[y][x + i : x + i + 2] = [0x3280, 0x3281]
         g[y + 1][x + i : x + i + 2] = [0x41E, 0x41F]
-        g[y + 2][x + i : x + i + 2] = [0x426 if i == 1 else 0x424, 0x427 if i + 1 == width else 0x425]
+        g[y + 2][x + i : x + i + 2] = [
+            0x426 if i == 1 else 0x424,
+            0x427 if i + 1 == width else 0x425,
+        ]
 
 
 def custom(read):
@@ -213,3 +230,24 @@ def custom(read):
     blocks = [list(read(0x1E6)[:4]) + list(read(tree)[4:]) for tree in (0xE, 0xF)]
     blocks.extend(read(t) for t in LAMPS)
     return blocks
+
+
+def vessel(rom, read, art, custom, attrs):
+    # O sprite de Pallet mede 32x32. Como objeto ele ficaria centrado em
+    # meia célula. Os quatro metatiles mantêm o casco e a colisão alinhados.
+    from objetos import frames
+    from types import SimpleNamespace
+
+    game = SimpleNamespace(data=rom, defs={"event_objects": {"boat": 88}})
+    _, (w, h, pixels, palette) = next(frames(game))
+    assert (w, h) == (32, 32)
+    assert len(pixels) == 512 and len(palette) == 32
+    assert 640 + len(custom) == BOAT[0] & 1023
+    first = 640 + len(art) // 32
+    assert all(t >> 12 != 8 for block in custom for t in block)
+    art.extend(pixels)
+    for corner in (0, 2, 8, 10):
+        overlay = [0x8000 | (first + corner + i) for i in (0, 1, 4, 5)]
+        custom.append(list(read(SEA & 1023)[:4]) + overlay)
+        attrs.append(0)
+    return palette

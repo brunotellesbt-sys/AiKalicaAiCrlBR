@@ -6,17 +6,42 @@ __attribute__((used,noinline)) void refresh(u16 *block) {
     const u16 *canal = (const u16 *)0x084dd74c;
     const u16 *cidade = (const u16 *)0x0937dabc;
     int celadon = block[2] == 0x0625;
-    if (!celadon && block[2] != 0x0525) return;
+    int channel = block[2] == 0x0960;
+    if (block[2] == 0x0a60) {
+        /* Na primeira versão havia um navio antes do barqueiro. O Continue
+         * atualiza o script do primeiro molde, mas conserva a lista salva. */
+        u16 *t = block + 0x1830/2;
+        if (t[0] == 0x8c01 && t[12] == 0x3102) {
+            for (int i=0; i<8; ++i) t[i]=t[i+12];
+            for (int i=12; i<24; ++i) t[i]=0;
+            for (int n=0; n<2; ++n) {
+                u16 *obj = n ? block + 0x15f0/2 : (u16 *)0x02001590;
+                for (int i=0; i<16; ++i, obj+=18)
+                    if (obj[4]==0x0a01 && (obj[5]&255)==96) obj[0]&=~1;
+            }
+        }
+        return;
+    }
+    if (!celadon && !channel && block[2] != 0x0525) return;
     int x0 = (s16)block[0], y0 = (s16)block[1];
+    int x=x0, y=y0;
     u16 *cell = block + 0x34/2;
-    if (!celadon) {
+    if (channel) {
+        if (y0>27) return;
+        /* Uma casa na areia, um casco e uma rocha na água. Manter o modo
+         * de deslocamento ao retirar o jogador das células ocupadas. */
+        if (x>=19 && x<=25 && (y==13 || y==14)) y=15;
+        if ((x==19 || x==20) && (y==19 || y==20)) x=18;
+        if ((x==24 || x==25) && y>=16 && y<=18) x=26;
+    } else if (!celadon) {
         cidade = (const u16 *)0x0937cb98;
-        int x = x0, y = y0;
         if (!x && (y < 16 || (y >= 26 && y < 39))) x = 1;
         if (!y && x <= 20) {
             y = 1;
         }
         if (y >= 30 && y < 39 && x == 47) x = 46;
+    }
+    if (channel || x != x0 || y != y0) {
         if (x != x0 || y != y0) {
             /* SaveBlock1.objectEvents e a cópia de campo guardam as
              * coordenadas anterior, atual e de origem do mesmo jogador. */
@@ -32,9 +57,9 @@ __attribute__((used,noinline)) void refresh(u16 *block) {
             }
             block[0] = x;
             block[1] = y;
-            for (int i=0; i<256; ++i) cell[i] = 0;
-            return;
         }
+        for (int i=0; i<256; ++i) cell[i] = 0;
+        return;
     }
     for (int j=0; j<14; ++j) {
         for (int i=0; i<15; ++i, ++cell) {
