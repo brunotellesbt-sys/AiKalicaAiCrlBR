@@ -43,10 +43,10 @@ def browser_evidence(release):
 
 def stage_gen1_4_chart(site, variants):
     from verify_atlas_approved_routes import sha
-    chart = ROOT / 'mods/hoenn/gen1-4-porto-celadon/mapa.png'
+    chart = ROOT / 'mods/hoenn/gen1-4-atlas-oeste/mapa.png'
     digest = sha(chart.read_bytes())
-    if digest != '56bf2a5dfcafe786914dd3bdd817d0cf9e837fdc446bb9d40e05373008deb896':
-        raise ValueError('Unexpected Gen 1–4 Celadon chart')
+    if digest != json.loads((chart.parent / 'manifest.json').read_text())['Normal']['atlas_sha256']:
+        raise ValueError('Unexpected Gen 1–4 west coast chart')
     filename = 'atlas-gen1-4.png'
     shutil.copyfile(chart, site / filename)
     for row in variants:

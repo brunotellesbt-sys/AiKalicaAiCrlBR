@@ -1,5 +1,7 @@
 # Registro de erros
 
+**18/12 · IA 1 · [Ícones sobre cavernas e posição no Atlas](../Aqui/alerta-visual-234/ia1/atlas-oeste/README.md).** As caixas grandes cobriam entradas e parte das ilhas. A entrada de One Island ainda usava o deslocamento da tabela antiga. A montagem agora protege os pixels das cavernas, limita cada símbolo à área disponível e lê o centro da cidade quando o jogador está em terra. A Rota 104 tem verificação própria de continuidade. No mGBA, espere o fim da rolagem e da placa de rota antes de conferir a posição. No Continue, teste as baterias gravadas nos antigos canais verticais.
+
 **17/12 · IA 2 · [Porymap e ROMs fora de sincronia](../Porymap/README.md)** · Ctrl+S salva os dados do projeto. A ROM continua na versão anterior até a montagem. No teste, salvar uma mudança de colisão em 96.8 faz a comparação com o ZIP anterior falhar em J1835. Depois da montagem a releitura confere nas duas edições. O teste também rejeita IDs de preenchimento entre os bancos gráficos. O par sem a edição experimental conserva Normal `78a573e4` e Hard `0e728a35`.
 
 **17/12 · IA 4 · [Faixa do guia de ginásios](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** No primeiro ensaio, a barra do nome da dupla de Mossdeep tocou a linha inferior das insígnias. A legenda final usa “TATE E LIZA”. A captura dos ícones e do contador permanece igual ao percorrer as oito posições de cada região.

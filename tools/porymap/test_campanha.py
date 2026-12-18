@@ -11,6 +11,7 @@ import unittest
 from zipfile import ZipFile
 
 from aplicar_edicoes import patch
+from atlas_journey import atlas_files, edited_pixels, palette, read, verify_atlas
 from campanha import Campaign
 from mapa import pointer
 from migrar import ARCHIVE, ROOT, START, build, check_archive, export, filename, pair
@@ -77,6 +78,39 @@ class CampaignProject(unittest.TestCase):
                 n = 2 * dims[0] * dims[1]
                 self.assertEqual((self.project / f"data/layouts/J{lid}/map.bin").read_bytes(),
                                  rom[offset:offset+n], (ed, key))
+
+    def test_region_map_editor(self):
+        # Trabalhar fora do projeto de referência usado pelos outros testes.
+        from shutil import copytree
+        from atlas_journey import export_atlas
+        from projeto import write
+
+        draft = self.root / "atlas"
+        copytree(self.project / "graphics", draft / "graphics")
+        a = self.roms["Normal"]
+        changes = set()
+        for scale in (1, 2):
+            self.assertEqual(edited_pixels(draft, scale, palette(a)), read(a, scale))
+            path = f"graphics/journey/atlas{scale}.bin"
+            file = draft / path
+            data = bytearray(file.read_bytes())
+            pack_into("<H", data, 0, 0x1000)
+            file.write_bytes(data)
+            with self.assertRaises(ValueError):
+                patch(a, draft, {path})
+            # Inverter um bloco assimétrico no canto superior de Hoenn.
+            index = 2 * (8 * scale * 28 * scale + 3 * scale)
+            data = bytearray((self.project / path).read_bytes())
+            data[index + 1] ^= 12
+            file.write_bytes(data)
+            changes.add(path)
+        out = {ed: patch(rom, draft, changes) for ed, rom in self.roms.items()}
+        rebuilt = self.root / "atlas-rebuilt"
+        export_atlas(rebuilt, out, write)
+        self.assertEqual(verify_atlas(draft, rebuilt, out, changes), atlas_files(1) | atlas_files(2))
+        for scale in (1, 2):
+            for ed in self.roms:
+                self.assertNotEqual(read(self.roms[ed], scale), read(out[ed], scale))
 
     def test_block_unpublished_and_shared_changes(self):
         with self.assertRaises(ValueError):

@@ -1,3 +1,17 @@
+## 18/12/2026 · IA 1 · [Atlas, costa de Petalburg e Sete Ilhas](../mods/hoenn/gen1-4-atlas-oeste/README.md)
+
+Pedido literal mais recente — “Continue”
+
+Última correção solicitada — “eu não quero blocos com branco dentro e você ultrapassou cavernas e outras coisas no mapa com esses blocos. deixando ilhas confusas, diminua nas ilhas, você fez besteira na ilha com duas cavernas lá embaixo, tirou uma faixa de terra em cima e deixou bugada, a ilha a direita dela e a de cima - direita também.”
+
+Concluído na montagem sobre `d81ac1f2` — [Atlas](../mods/hoenn/gen1-4-atlas-oeste/mapa.png) nos dois níveis, posição em terra, portos e mar, faixa de terra entre Rustboro e Petalburg, foz curta e costa com ligação horizontal e retorno ao sul. As duas ROMs e o ZIP do Porymap pertencem à mesma versão. Os arquivos de origem da Gen 1–9 e TESTE foram preservados.
+
+- Normal `63fd8093885e7f08185357e743186842da66b0683ea13f771478e989809183ed`
+- Hard `295f0788d0a17fa3ec251b3a1fc71ed46ea15afd832d532c77335ed6e5d29a9f`
+- Atlas `1a25b7fa27dc71c9f04ef79879c5734b773415d9f16fb276cd9b9145f9eeae39`
+
+[Provas do mGBA](../Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) · [Montagem e BPS](../mods/hoenn/gen1-4-atlas-oeste/manifest.json) · [Downloads](../roms/README.md). Os percursos cobrem os trechos editados. O início de cada caso usa uma cópia de bateria preparada. A validação de publicação é separada. Após o merge, conferir o workflow Pages e comparar as duas ROMs e o Atlas publicados com esses hashes.
+
 ## 17/12/2026 · IA 4 · [Guia das 24 insígnias](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md)
 
 Normal `78a573e4` e Hard `0e728a35` incluem a [consulta no cartão](../mods/hoenn/gen1-4-guia-insignias/README.md) depois do #266. Reservar `[0x4F3B90,0x4F3F03)` para código e legendas. O guia usa a posição temporária no cartão. A prova de SAVE e Continue preserva as flags e a posição. As rotinas históricas recuperam o par anterior em memória.
