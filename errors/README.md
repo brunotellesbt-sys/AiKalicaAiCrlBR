@@ -1,5 +1,7 @@
 # Registro de erros
 
+**18/12 · [Menu do caminhão e Good Rod](../Aqui/alerta-visual-234/ia1/abertura/README.md).** A lista ignorava a resposta ao professor e a entrega exigia procurar o pai. Agora o jogo filtra a lista e aciona o presente após o inicial. Ao testar os laboratórios, reler os endereços e a chave da mochila depois da troca de mapa.
+
 **[IA 5 · Água cortando a mata de Celadon](../Aqui/ia5-camaras-e-treino/mata-celadon/README.md).** Após a conexão do porto, a consulta de vizinhos retornava água em 413 posições externas. Reproduzir em (25, 37), (4, 37), (4, 31) e (4, 2). A câmera agora usa a borda nativa de J487 nas células sem terreno. Para detectar regressões, conferir a câmera junto ao limite, inclusive após Continue. Uma renderização só da grade não mostra a falha.
 
 **[IA 5 · Linha verde e bloqueios invisíveis em Celadon](../Aqui/ia5-camaras-e-treino/patio-celadon/README.md).** Em (44, 33), cinco bordas superiores na linha 32 atravessavam o piso. A junção passou a usar duas bordas inferiores, os dois cantos internos e o centro. Em (8, 13) e (29, 12) do porto, a areia já bloqueava o jogador. As pedras agora identificam as duas barreiras, preservando os limites da grama e da água. O teste cobre as duas fileiras e a volta pelo Continue.

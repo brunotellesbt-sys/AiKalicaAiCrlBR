@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Novo Jogo](Aqui/alerta-visual-234/ia1/abertura/README.md).** Responda **BOY** para escolher Red ou Brendan e **GIRL** para escolher Leaf ou May. Oak usa a mesma bolsa de Birch. Depois do inicial, o pai entrega a Good Rod em casa ou a envia ao laboratório em Pallet e Littleroot.
+
 **[Gen 1–4 · Pátio e praia de Celadon](Aqui/ia5-camaras-e-treino/patio-celadon/README.md).** Veja o encontro do piso branco com a grama e as duas pedras que fecham as laterais da praia.
 
 **[Gen 1–4 · Margens, praias e caminhos](Aqui/ia6-kanto/margens/README.md).** A saída de Surf da Rota 114 continua aberta. Há pedras nas frestas que isolavam o jogador. A lateral do ginásio de Cerulean e o gramado do cais de Pallet estão livres.

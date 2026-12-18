@@ -1,3 +1,12 @@
+## 18/12/2026 · IA 1 · [Abertura após o #287](../mods/hoenn/gen1-4-abertura/README.md)
+
+Pedido mais recente — “Quando seleciona girl é só para aparecer leaf e may, e quando seleciona boy, é só pra aparecer Red e brendan, a bolsa tem que ser igual a do prof Birch, que é mais bem feita.”
+
+O pedido atual mantém a pergunta do professor. A lista usa dois nomes por resposta. J389 aponta para a bolsa de Birch. A Good Rod do pai entra no fim da visita ou no laboratório. A [validação local](../Aqui/alerta-visual-234/ia1/abertura/README.md) cobre 24 partidas novas com SAVE e Continue e oito testes com baterias preparadas nos laboratórios. O destino e o rival do aviso têm acompanhamento separado.
+
+- Normal `e80fa79c57a7f4e710847fe67abfaaba15cd56c4907cb91fe1429679889e7436`
+- Hard `87bb3403332fbaa67fe517c126af293c7fa34bb2091cf3ca05e66d9fc353b1bb`
+
 ## 18/12/2026 · IA 5 · [Mata de Celadon](../Aqui/ia5-camaras-e-treino/mata-celadon/README.md)
 
 > Pq enfiou água aqui? Aqui é só árvore, limite de mapa, sem sentido isso. Essa área é inacessível, deve permanecer só árvore.
