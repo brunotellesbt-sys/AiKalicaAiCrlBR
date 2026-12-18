@@ -71,7 +71,7 @@ def export(root, roms):
 default_primary_tileset={primary}
 default_secondary_tileset={secondary}
 enable_event_weather_trigger=1
-enable_event_secret_base=1
+enable_event_secret_base={int((25, 0) in normal.names)}
 enable_event_clone_object=1
 use_custom_border_size=1
 metatile_attributes_size=4
@@ -87,6 +87,8 @@ metatile_attributes_size=4
         write(root, f"data/maps/{name}/scripts.inc", script_index(row))
         groups[f"gMapGroup_J{g:02d}"].append(name)
         catalog[f"{g}.{n}"] = [name, normal.lids[key]]
+    if (25, 0) not in normal.names:
+        (root / "include/constants/secret_bases.h").unlink(missing_ok=True)
     write(root, "data/maps/map_groups.json", {"group_order": list(groups), **groups})
     layouts = []
     formats = {}

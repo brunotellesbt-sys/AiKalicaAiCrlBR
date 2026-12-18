@@ -1,3 +1,15 @@
+## 18/12/2026 · IA 5 · [Atlas, bases secretas e ledges](../Aqui/ia5-camaras-e-treino/sem-bases/README.md)
+
+> Ao abrir o mapa. Deixa eu te falar, apaga tudo do jogo relacionado a secret base, itens, lugares, e tudo mais, os tiles de secret base deverão ser iguais aos tiles ao lado pra evitar defeitos gráficos. Assim libera mais memória no jogo e remove coisas inúteis.
+>
+> Elimine todos os ledges do jogo por favor, tire todos.
+>
+> Não precisa ficar checando saves antigos, ok? Só faça. Sem excesso de testes.
+
+**Entrega local.** A partir do #289, a [primeira etapa](../mods/hoenn/gen1-4-sem-bases/README.md) retira as bases e reserva os buffers do Atlas. A [segunda](../mods/hoenn/gen1-4-sem-ledges/README.md) retira os saltos em 80 grades e nos dois andares gerados. Os 11.458 arquivos do projeto foram conferidos nas duas ROMs. Normal `f3eb25f7` e Hard `0f80dc79`. [Somas completas](../roms/SHA256SUMS).
+
+**Limite e continuidade.** O erro foi reproduzido com pressão de memória induzida. A prova final cobre o zoom e a volta a pé na Rota 1, Rota 101 e Meteor Falls. Não houve nova rodada com saves antigos. O player local usa os mesmos bytes das ROMs. A publicação no Pages depende da integração na main. Preservar Pallet e a abertura ao integrar.
+
 ## 18/12/2026 · IA 6 · [Porto de Pallet](../Aqui/ia6-kanto/pallet-lago/README.md)
 
 > Ainda com árvores pela metade no porto de pallet, e áreas que originalmente dariam pra passar, não consigo. Defeito de tiles no lago. Basicamente sobrepõe a cabeça do player. Corrija com porymap

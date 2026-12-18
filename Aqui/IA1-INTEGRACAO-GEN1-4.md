@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**18/12 · IA 5 · [Atlas e caminhos](ia5-camaras-e-treino/sem-bases/README.md).** Após o #289, aplicar [gen1-4-sem-bases](../mods/hoenn/gen1-4-sem-bases/README.md) e [gen1-4-sem-ledges](../mods/hoenn/gen1-4-sem-ledges/README.md). Distribuir Normal `f3eb25f7` e Hard `0f80dc79`. Preservar o código em `0x4E6F50…0x4E6FFF` e os buffers em `0x0203BF00…0x0203C717` e `0x0203C800…0x0203F91F`.
+
 **18/12 · Integração de Pallet.** Aplicar [gen1-4-pallet-lago](../mods/hoenn/gen1-4-pallet-lago/README.md) depois de gen1-4-abertura. Entradas e80fa79c e 87bb3403, saídas 43549e60 e bd1c6f7a. A rotina do #284 foi recompilada na mesma reserva, com os registros da J481. [Provas](ia6-kanto/pallet-lago/README.md).
 
 **18/12 · IA 1 · [Abertura da Gen 1–4](alerta-visual-234/ia1/abertura/README.md).** Após o #287, aplicar a [montagem](../mods/hoenn/gen1-4-abertura/README.md) da Normal `e80fa79c` e da Hard `87bb3403`. A resposta ao professor filtra o menu do caminhão. As 24 partidas e os oito testes nos laboratórios cobrem os ajustes do aviso #285. A escolha de cidade e o caso 16 seguem separados.

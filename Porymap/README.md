@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Caminhos sem salto](../mods/hoenn/gen1-4-sem-ledges/README.md) e [terrenos sem bases](../mods/hoenn/gen1-4-sem-bases/README.md).** As duas etapas atualizam o mesmo projeto. Os mapas ativos do grupo 25 começam em 25.24. Consulte `journey/origem.json` para obter os números originais da ROM. O índice histórico conserva os nomes necessários para ler versões anteriores.
+
 **[Porto de Pallet · J481](../mods/hoenn/gen1-4-pallet-lago/README.md).** A grade de PalletTown_Frlg recebe 44 alterações. Em (18,25) use o piso 0x32DA. A água do canal termina na margem em x=10. A Rota 21 fornece o restante das árvores na divisa. [Conferir no mGBA](../Aqui/ia6-kanto/pallet-lago/README.md).
 
 **[Bolsa de Oak](../mods/hoenn/gen1-4-abertura/README.md).** O objeto J389 passou a usar a arte de J97, a bolsa de Birch. Os dois arquivos em `graphics/object_events/` são idênticos. Os eventos mantêm seus IDs e coordenadas.
@@ -60,11 +62,11 @@ Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonCha
 
 | Dados ativos compartilhados por Normal e Hard | Quantidade |
 | --- | ---: |
-| Mapas em 100 grupos | 2.052 |
-| Layouts distintos, com grades e bordas | 1.761 |
-| Conjuntos gráficos no editor | 190 |
+| Mapas em 100 grupos | 2.028 |
+| Layouts distintos, com grades e bordas | 1.737 |
+| Conjuntos gráficos no editor | 183 |
 | Conexões entre mapas | 1.736 |
-| Objetos, portas, gatilhos de posição e eventos de cenário | 5.273 + 3.121 + 679 + 1.550 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 4.889 + 3.097 + 679 + 1.475 |
 | Pontos de retorno após derrota | 42 |
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |
@@ -91,6 +93,6 @@ Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4
 | Hard | `0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0` |
 | Journey-Gen1-4.zip | `c53fbe2a8e728efabcbab0fd8d5406fc769f8d8521d794bf5b2e53df4ea49e0a` |
 
-O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.052 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
+O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.028 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
 
 A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.688 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
