@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Porto de Celadon](Aqui/ia5-camaras-e-treino/porto-celadon/README.md).** Siga a calçada entre as árvores ao sul de Celadon. Entre na casa vermelha para viajar de balsa. A ponte começa na porta, com o barco à esquerda e o farol à direita. Use Surf no fim da ponte, desça pelas ilhotas e vire para leste até a praia do lado oeste de Vermilion. [Mapa](mods/hoenn/gen1-4-atlas-oeste/mapa.png) · [Normal e Hard](roms/README.md).
+
 **[Gen 1–4 · Foz da Rota 114](Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](roms/README.md) preservam as 24 insígnias alinhadas no cartão. [Veja a correção dos recifes na saída sul](Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).
 
 **[Gen 1–4 · Onde buscar as insígnias](Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** Abra **Start → seu nome**. Pressione **← ou →** para ver o líder, o local e se a insígnia ainda falta. R e Select avançam uma página. L volta. [Normal e Hard](roms/README.md).

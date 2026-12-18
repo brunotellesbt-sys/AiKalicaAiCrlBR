@@ -45,6 +45,12 @@ class Campaign:
         self.data = data
         self.names, self.ids = registry()
         self.headers = {(g, n): h for g, n, h in map_headers(data)}
+        # A campanha da foz antecede a inclusão do canal de Celadon.
+        if (96, 8) in self.headers and (96, 9) not in self.headers:
+            self.names.pop((96, 9), None)
+            self.ids.pop((96, 9), None)
+            self.names.pop((96, 10), None)
+            self.ids.pop((96, 10), None)
         if self.headers.keys() != self.names.keys():
             raise ValueError("Atualize os nomes com os grupos ativos")
         if len(set(self.ids.values())) != len(self.ids):

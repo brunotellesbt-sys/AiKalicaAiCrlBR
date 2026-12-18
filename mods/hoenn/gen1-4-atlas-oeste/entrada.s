@@ -22,7 +22,7 @@ original:
     pop {r0-r4}
     pop {r3}
     mov lr,r3
-    ldr r3,=0x084f3b01
+    ldr r3,=0x084e6f01
     bx r3
 .ltorg
 .thumb_func
@@ -34,6 +34,6 @@ resume:
     pop {r0-r4}
     pop {r3}
     mov lr,r3
-    ldr r3,=0x084f3901
+    ldr r3,=0x084e6c01
     bx r3
 .ltorg

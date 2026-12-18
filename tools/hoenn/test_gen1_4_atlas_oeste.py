@@ -29,7 +29,7 @@ class West(unittest.TestCase):
         for ed in META:
             rom = rom_at_layer(ROOT, ed, PACK.name)
             base = M["parent"](rom, ed)
-            self.assertEqual(base, rom_at_layer(ROOT, ed, "gen1-4-guia-insignias"))
+            self.assertEqual(base, rom_at_layer(ROOT, ed, "gen1-4-porto-celadon"))
             self.assertEqual(M["install"](base, ed), rom)
             with Image.open(BytesIO(M["chart"](rom))) as chart, Image.open(
                 PACK / "mapa.png"
@@ -133,6 +133,9 @@ class West(unittest.TestCase):
             self.assertLessEqual(region(18, 88, 20, 92), {10, 11})
             self.assertLessEqual(region(20, 92, 21, 95), {10, 11})
             self.assertLessEqual(region(16, 88, 17, 92), {3, 4, 5})
+            # Canal de Celadon a Vermilion, em L.
+            for rect in ((64, 29, 65, 29), (65, 29, 65, 39), (65, 39, 73, 39)):
+                self.assertEqual(region(*rect), {2}, (z, rect))
             for rect in ((11, 94, 19, 94), (20, 97, 23, 97), (19, 100, 19, 101), (14, 101, 19, 101)):
                 self.assertEqual(region(*rect), {2}, (z, rect))
 

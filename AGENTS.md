@@ -18,7 +18,7 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
-**18/12 · IA 1 · [Atlas do oeste](mods/hoenn/gen1-4-atlas-oeste/README.md).** Normal `1bbc1e9d` e Hard `c98757e0` usam os dois fundos e a posição do jogador após o guia das 24 insígnias. Na montagem, preservar o trecho `0x46E000…0x46E8BF` e as chamadas anteriores da foz. Usar as [provas arquivadas](Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) dos percursos, portos e Sete Ilhas.
+**18/12 · IA 1 · [Atlas do oeste](mods/hoenn/gen1-4-atlas-oeste/README.md).** Normal `63fd8093` e Hard `295f0788` usam os dois fundos e a posição do jogador após a integração do porto de Celadon (#282). Na montagem, preservar o trecho `0x46E000…0x46E8BF` e as chamadas da foz e do porto de Celadon. Usar as [provas arquivadas](Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) dos percursos, portos e Sete Ilhas.
 
 17/12/2026 · IA 3 · [Cinnabar, caso 06](Aqui/provas-gen1-4/ia3/cinnabar-268/README.md). Para a ponta recuada em 37.8, use as quatro baterias antigas e as dez novas já registradas. A mesma tábua (5,15) aceita alturas 1 e 3. Só o pedestre antigo de (4,15) deve mudar de posição.
 

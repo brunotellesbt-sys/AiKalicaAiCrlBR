@@ -67,8 +67,10 @@ class CampaignProject(unittest.TestCase):
     def test_all_maps_and_aliases(self):
         for ed, rom in self.roms.items():
             game = Campaign(rom)
-            self.assertEqual((len(game.names), len(game.layouts)), (2050, 1760), ed)
+            self.assertEqual((len(game.names), len(game.layouts)), (2052, 1761), ed)
             self.assertEqual(game.lids[96, 8], 1835)
+            self.assertEqual(game.lids[96, 9], 1836)
+            self.assertEqual(game.lids[96, 10], game.lids[76, 41])
             for key, header in game.headers.items():
                 lid = game.lids[key]
                 offset = pointer(rom, pointer(rom, header) + 12)
@@ -158,7 +160,7 @@ export function onMapOpened(name) {{
     if (name !== "{START}" || map.getWidth() !== 7 || map.getHeight() !== 31) return;
     const names = new Set(utility.getMapNames());
     if ({json.dumps(names)}.some(n => !names.has(n))) throw new Error("Mapa ausente");
-    if (utility.getLayoutNames().length !== 1760 || utility.getTilesetNames().length !== 189) return;
+    if (utility.getLayoutNames().length !== 1761 || utility.getTilesetNames().length !== 190) return;
     if (map.getNumPrimaryTilesetMetatiles() !== 512 || map.getMetatileBehavior(44) !== 21) return;
     if (map.getMetatileBehaviorName(44) !== "MB_OCEAN_WATER") return;
     if (map.getBlock(1,1).rawValue !== {old}) return;

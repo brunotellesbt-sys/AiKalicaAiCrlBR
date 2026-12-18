@@ -19,7 +19,7 @@ O mapa geral mede 224 × 112. O PNG amplia cada pixel cinco vezes, sem interpola
 
 ## Reproduzir
 
-Use Bash na raiz, Python 3.11 ou superior, Pillow, Porymap 6.3.1, binutils e GCC 12.2.1 para arm-none-eabi. O par de origem inclui o guia das 24 insígnias. Para apenas aplicar ou desfazer os BPS, as funções `install` e `parent` verificam o hash de entrada, do patch e da saída.
+Use Bash na raiz, Python 3.11 ou superior, Pillow, Porymap 6.3.1, binutils e GCC 12.2.1 para arm-none-eabi. O par de origem inclui o guia das 24 insígnias e o porto de Celadon (#282). A montagem preserva o canal em L até Vermilion e encadeia as rotinas de posição e de Continue do porto. Para apenas aplicar ou desfazer os BPS, as funções `install` e `parent` verificam o hash de entrada, do patch e da saída.
 
 ```bash
 set -e
@@ -27,7 +27,7 @@ tmp=$(mktemp -d)
 p=mods/hoenn/gen1-4-atlas-oeste
 mkdir "$tmp/base"
 for f in roms/Pokemon-Journey-Gen1-4-*.gba roms/SHA256SUMS; do
-    git show "4a6628c3:$f" > "$tmp/base/$(basename "$f")"
+    git show "d81ac1f2:$f" > "$tmp/base/$(basename "$f")"
 done
 python3 tools/porymap/instalar.py
 export PATH="$HOME/.local/bin:$PATH"

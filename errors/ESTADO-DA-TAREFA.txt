@@ -4,11 +4,11 @@ Pedido literal mais recente — “Continue”
 
 Última correção solicitada — “eu não quero blocos com branco dentro e você ultrapassou cavernas e outras coisas no mapa com esses blocos. deixando ilhas confusas, diminua nas ilhas, você fez besteira na ilha com duas cavernas lá embaixo, tirou uma faixa de terra em cima e deixou bugada, a ilha a direita dela e a de cima - direita também.”
 
-Concluído na montagem sobre `4a6628c3` — [Atlas](../mods/hoenn/gen1-4-atlas-oeste/mapa.png) nos dois níveis, posição em terra, portos e mar, faixa de terra entre Rustboro e Petalburg, foz curta e costa com ligação horizontal e retorno ao sul. As duas ROMs e o ZIP do Porymap pertencem à mesma versão. Os arquivos de origem da Gen 1–9 e TESTE foram preservados.
+Concluído na montagem sobre `d81ac1f2` — [Atlas](../mods/hoenn/gen1-4-atlas-oeste/mapa.png) nos dois níveis, posição em terra, portos e mar, faixa de terra entre Rustboro e Petalburg, foz curta e costa com ligação horizontal e retorno ao sul. As duas ROMs e o ZIP do Porymap pertencem à mesma versão. Os arquivos de origem da Gen 1–9 e TESTE foram preservados.
 
-- Normal `1bbc1e9d8be95ac20a11689f24ec03be882e635ed5f870d11bf8b6e92ff0b433`
-- Hard `c98757e00b8b13e417f96df36094131ea11cc101be91b67639558e0a93f4c401`
-- Atlas `0f87a54067ec752f3c5613d89bd6b100dec2fec15ea8f058374fbe57a5947034`
+- Normal `63fd8093885e7f08185357e743186842da66b0683ea13f771478e989809183ed`
+- Hard `295f0788d0a17fa3ec251b3a1fc71ed46ea15afd832d532c77335ed6e5d29a9f`
+- Atlas `1a25b7fa27dc71c9f04ef79879c5734b773415d9f16fb276cd9b9145f9eeae39`
 
 [Provas do mGBA](../Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) · [Montagem e BPS](../mods/hoenn/gen1-4-atlas-oeste/manifest.json) · [Downloads](../roms/README.md). Os percursos cobrem os trechos editados. O início de cada caso usa uma cópia de bateria preparada. A validação de publicação é separada. Após o merge, conferir o workflow Pages e comparar as duas ROMs e o Atlas publicados com esses hashes.
 

@@ -41,11 +41,11 @@ def browser_evidence(release):
     return ROOT / 'mods/hoenn/versions-validation/browser/browser-versions.json'
 
 
-def stage_lavender_chart(site, variants):
+def stage_gen1_4_chart(site, variants):
     from verify_atlas_approved_routes import sha
     chart = ROOT / 'mods/hoenn/gen1-4-atlas-oeste/mapa.png'
     digest = sha(chart.read_bytes())
-    if digest != json.loads((chart.parent/'manifest.json').read_text())['Normal']['atlas_sha256']:
+    if digest != json.loads((chart.parent / 'manifest.json').read_text())['Normal']['atlas_sha256']:
         raise ValueError('Unexpected Gen 1–4 west coast chart')
     filename = 'atlas-gen1-4.png'
     shutil.copyfile(chart, site / filename)
@@ -115,7 +115,7 @@ def stage_current_editions(site, release):
         for row in variants:
             row['sha256'] = profiles[row['file']]['rom_sha256']
         if scope == 'gen1-4-atlas-campaign':
-            stage_lavender_chart(site, variants)
+            stage_gen1_4_chart(site, variants)
         atlas = dict(file='atlas-atual.png', sha256=chart_hash)
         release = dict(validated=True, validation_scope=scope,
                        variants=variants, atlas=atlas)

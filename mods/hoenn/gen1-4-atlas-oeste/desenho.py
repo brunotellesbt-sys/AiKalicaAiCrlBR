@@ -13,6 +13,7 @@ PORTS = [(96, 40), (87, 6), (18, 96)]
 # estreitos, deixar folga para o desenho da caverna, inclusive em 2x.
 # Cada entrada contém esquerda, topo, largura e altura.
 LIMITS = {
+    (37, 6): (60, 25, 7, 4), (37, 5): (74, 37, 5, 5),
     (0, 0): (22, 93, 5, 4),
     (0, 1): (53, 97, 4, 6),
     (0, 2): (57, 84, 4, 3),
@@ -36,7 +37,7 @@ LIMITS = {
 
 def relocate(rom):
     start = pointer(rom, 0x17AA0C)
-    for i in range(1221):
+    for i in range(1223):
         p = start + i * 12
         k = divmod(unpack_from("<H", rom, p)[0], 256)
         if k in LIMITS:
@@ -65,7 +66,7 @@ def settlements(rom):
 
     start = pointer(rom, 0x17AA0C)
     found = set()
-    for i in range(1221):
+    for i in range(1223):
         m, x, y = unpack_from("<HxxBB", rom, start + 12 * i)
         key = divmod(m, 256)
         if key not in SETTLEMENTS:

@@ -1,4 +1,4 @@
-"""Aplicar a faixa costeira e o Atlas depois do guia de insígnias."""
+"""Aplicar a faixa costeira e o Atlas depois do porto de Celadon."""
 
 import argparse
 import json
@@ -21,7 +21,7 @@ ART = run_path(str(HERE / "desenho.py"))
 redraw, relocate = ART["redraw"], ART["relocate"]
 
 BASE = 0x46E000
-PARENT = json.loads((HERE.parent / "gen1-4-guia-insignias/manifest.json").read_bytes())
+PARENT = json.loads((HERE.parent / "gen1-4-porto-celadon/manifest.json").read_bytes())
 call = run_path(str(HERE.parent / "gen1-4-foz/hooks.py"))["call"]
 
 
@@ -91,7 +91,7 @@ def spatial(rom, bridge):
 
 def patch(source, edition):
     if not __debug__ or sha(source) != PARENT[edition]["rom_sha256"]:
-        raise ValueError("Use o par do guia de insígnias")
+        raise ValueError("Use o par de Celadon")
     rom = bytearray(source)
     end = BASE
 
@@ -105,7 +105,7 @@ def patch(source, edition):
 
     code, symbols = compile_hooks()
     assert store(code) == BASE
-    for site, old, name in [(0x151292, 0x4F3900, "resume"), (0x17AF96, 0x4F3B00, "gps")]:
+    for site, old, name in [(0x151292, 0x4E6C00, "resume"), (0x17AF96, 0x4E6F00, "gps")]:
         assert rom[site : site + 4] == call(old, site)
         rom[site : site + 4] = call(symbols[name], site)
     # O editor só participa da reconstrução. As provas de outras versões
@@ -159,7 +159,7 @@ def patch(source, edition):
     pack_into("<h", rom, npc + 6, 5)
     name = store(bytes(187 + ord(ch) - 65 if ch != " " else 0 for ch in "PETALBURG COAST") + b"\xff")
     origin = pointer(rom, 0x17AA0C)
-    for i in range(1221):
+    for i in range(1223):
         p = origin + 12 * i
         k = divmod(unpack_from("<H", rom, p)[0], 256)
         if k in BRIDGE or k in ((93, 93), (94, 16), (94, 30), (94, 28), (0, 13)):
