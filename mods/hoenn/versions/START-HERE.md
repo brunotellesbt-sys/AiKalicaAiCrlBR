@@ -1,5 +1,7 @@
 # Pokémon Journey — quatro edições GBA
 
+**[Guia de encontros por rota e porcentagens · Gen 1–4](../gen1-4-encontros/README.md)** · Normal e Hard têm 2 a 3 famílias na pesca, 4 a 6 na grama e 3 a 5 no Surf, conforme os métodos disponíveis. Veja também as [praias e a casa do barqueiro de Cerulean](../../../Aqui/alerta-visual-234/ia1/praias/README.md).
+
 **[Gen 1–4 · Porto de Pallet](../../../Aqui/ia6-kanto/pallet-lago/README.md).** Para jogar com a entrada em piso e a margem corrigida, use os [downloads atuais](../../../roms/README.md) e retome pelo Continue do jogo.
 
 **[Gen 1–4 · Percurso e saves das margens](../../../Aqui/ia6-kanto/margens/README.md).** Os arquivos atualizados ficam em [roms/](../../../roms/README.md). Para carregar a versão nova use Continue pelo menu. Os arquivos desta pasta continuam como bases da montagem.

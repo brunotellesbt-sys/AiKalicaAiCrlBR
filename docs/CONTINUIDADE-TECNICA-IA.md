@@ -1,3 +1,5 @@
+**18/12 · IA 1 · [Encontros por rota e porcentagens](../mods/hoenn/gen1-4-encontros/README.md).** Após o #290, aplique [praias e cais](../mods/hoenn/gen1-4-praias/README.md) e depois os encontros. Normal `55924f35` e Hard `1e87c087` usam a mesma distribuição. Preserve a retomada do cais e as [provas de Surf e divisas](../Aqui/alerta-visual-234/ia1/praias/README.md).
+
 ## 18/12/2026 · IA 5 · [Atlas, bases secretas e ledges](../Aqui/ia5-camaras-e-treino/sem-bases/README.md)
 
 > Ao abrir o mapa. Deixa eu te falar, apaga tudo do jogo relacionado a secret base, itens, lugares, e tudo mais, os tiles de secret base deverão ser iguais aos tiles ao lado pra evitar defeitos gráficos. Assim libera mais memória no jogo e remove coisas inúteis.

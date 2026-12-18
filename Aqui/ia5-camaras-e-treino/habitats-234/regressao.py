@@ -4,6 +4,7 @@ import argparse
 from copy import deepcopy
 import json
 from pathlib import Path
+from runpy import run_path
 from zipfile import ZipFile
 
 from habitats import HERE, ROOT, EDITIONS, TARGETS, summarize, validate, numbers, path_for
@@ -90,11 +91,25 @@ def main():
             verify(archive, a.candidatas, manifest)
             verified = label
             break
+    # O lote de encontros substituiu as tabelas. Conferir a nova distribuição
+    # por reconstrução exata e usar a anterior para as amostras arquivadas.
+    pack = ROOT / "mods/hoenn/gen1-4-encontros"
+    hashes = json.loads((pack / "manifest.json").read_bytes())
+    updated = all(observed[ed] == hashes[ed]["rom_sha256"] for ed in EDITIONS)
+    if updated:
+        build = run_path(str(pack / "montar.py"))
     for ed in EDITIONS:
         raw = (a.candidatas / path_for(ed)).read_bytes()
+        if updated:
+            before = build["parent"](raw, ed)
+            assert build["prepare"](before, ed) == raw
+            print(ed, "novos encontros recompilados. Amostras antigas conferidas no par anterior.")
+            raw = before
         data = summarize(raw)
         if a.mesmo_terreno:
             reference = (a.mesmo_terreno / path_for(ed)).read_bytes()
+            if updated and digest(reference) == hashes[ed]["rom_sha256"]:
+                reference = build["parent"](reference, ed)
             assert summarize(reference) == data, (ed, "tabelas ou amostras alteradas")
             for mid in PRIMARY:
                 assert cells(reference, mid) == cells(raw, mid), (ed, numbers(mid), "terreno ou conexão")

@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Guia de encontros por rota e porcentagens · Gen 1–4](mods/hoenn/gen1-4-encontros/README.md)** · Normal e Hard têm 2 a 3 famílias na pesca, 4 a 6 na grama e 3 a 5 no Surf, conforme os métodos disponíveis. Veja também as [praias e a casa do barqueiro de Cerulean](Aqui/alerta-visual-234/ia1/praias/README.md).
+
 **[Gen 1–4 · Mapa e caminhos](Aqui/ia5-camaras-e-treino/sem-bases/README.md).** O zoom usa memória reservada. As rotas perderam as entradas das bases secretas e os antigos desníveis de salto agora permitem a volta a pé. [Normal e Hard](roms/README.md).
 
 **[Gen 1–4 · Porto de Pallet](Aqui/ia6-kanto/pallet-lago/README.md).** Saia da água no lado oeste e caminhe pelas tábuas até a porta. O gramado contorna o prédio e as árvores ao sul têm copas inteiras.

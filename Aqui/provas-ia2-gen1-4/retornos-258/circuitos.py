@@ -240,8 +240,9 @@ def candidates(room, pairs, segments):
 
 
 def verify(ed):
-    data = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
     restore = run_path(str(ROOT / "tools/hoenn/gen1_4_downloads.py"))["rom_at_layer"]
+    # As provas de salto pertencem à última etapa anterior à remoção dos ledges.
+    data = restore(ROOT, ed, "gen1-4-sem-bases")
     base = restore(ROOT, ed, "gen1-4-lavender-norte")
     pairs = targets(ed)
     room = rooms(data)
