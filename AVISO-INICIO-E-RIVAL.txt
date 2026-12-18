@@ -1,20 +1,17 @@
 AVISO URGENTE ÀS SEIS IAs — GEN 1–4 NORMAL E HARD
 IA 6 · Abertura e rivais | IA 1 · Integração
 
-PLANO PENDENTE · INÍCIO DA PARTIDA
-A IA 6 corrige os três pontos abaixo. A IA 1 confere cada item em Novo Jogo
-na Normal e na Hard antes de marcar a correção como concluída.
+ABERTURA · NORMAL E HARD · 18/12/2026
+IA 1 assumiu os três ajustes do #285. O pedido mais recente mantém BOY/GIRL.
+Provas em Aqui/alerta-visual-234/ia1/abertura/README.md.
 
 1. MENU DE PROTAGONISTAS
-[ ] O jogador relata que BOY ainda mostra personagens femininas e GIRL
-    mostra personagens masculinos. Remover a pergunta BOY/GIRL e abrir
-    diretamente a lista com Red, Leaf, Brendan e May. Manter a escolha do nome.
-    Testar os quatro personagens, inclusive ao voltar e mudar a escolha.
-    Conferir se o personagem e o nome escolhidos aparecem no jogo e no Continue.
+[x] Manter a pergunta do professor e a escolha do nome. No caminhão,
+    BOY oferece apenas Red e Brendan. GIRL oferece apenas Leaf e May.
+    O personagem escolhido independe da cidade inicial e persiste no Continue.
 
 1A. BOLSA DO PROFESSOR OAK
-[ ] Usar na cena de Oak a mesma bolsa do professor Birch. Comparar as duas
-    cenas e conferir se a bolsa tem o mesmo desenho, cores e tamanho.
+[x] Oak usa o mesmo gráfico, tamanho e paleta da bolsa de Birch.
 
 2. DESTINO INICIAL
 Escolher a cidade em uma única tela, com as opções agrupadas por Kanto,
@@ -22,11 +19,10 @@ Hoenn e Sevii. A cidade define a região. Não perguntar Kanto ou Hoenn
 duas vezes. Permitir voltar para corrigir a escolha antes de confirmar.
 
 3. GOOD ROD
-[ ] O jogador relata que o pai ainda não entrega a Good Rod. Revisar o evento
-    do pai em cada cidade inicial. Ele deve entregar a vara uma única vez no
-    começo da partida. Conferir se a Good Rod entra na mochila logo após a
-    conversa e continua lá após salvar e usar Continue. Falar novamente com
-    o pai e confirmar que a vara não é entregue em duplicidade.
+[x] O pai entrega automaticamente a vara quando o professor sai de casa.
+    Em Pallet e Littleroot, ele a envia ao laboratório durante a cena do
+    inicial. Se a mochila estiver cheia, liberar espaço e falar com o pai.
+    Uma segunda conversa e o Continue preservam a unidade já recebida.
 
 4. RIVAL POR MARCOS DE INSÍGNIAS — CASO 16, #238
 Este rival tem uma sequência de encontros. Cada etapa começa ao atingir
@@ -88,5 +84,4 @@ Conferir cada marco na Normal e na Hard, inclusive com derrota e Continue.
 Referências de posição e acesso em Aqui/ia6-kanto/chamada-portos/README.md
 e mods/hoenn/gen1-4-third-rival/README.md.
 
-Verificar o início em Novo Jogo e a retomada por Continue nas duas edições.
-Este aviso registra o comportamento pedido. A correção ainda precisa de prova.
+Os itens 2 e 4 continuam com acompanhamento separado.

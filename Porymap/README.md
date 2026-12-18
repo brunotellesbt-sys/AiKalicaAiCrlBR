@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Bolsa de Oak](../mods/hoenn/gen1-4-abertura/README.md).** O objeto J389 passou a usar a arte de J97, a bolsa de Birch. Os dois arquivos em `graphics/object_events/` são idênticos. Os eventos mantêm seus IDs e coordenadas.
+
 **[Sete grades da revisão das margens](../mods/hoenn/gen1-4-margens/README.md).** Abra J1834, J31, J4, J1426, J481, J484 e J853. A posição do nadador está em JourneyAtlasScene048. As 106 entradas externas da tabela de Continue representam a vista dos vizinhos. O projeto mantém o canal e a balsa do #282 e os dois níveis do Atlas do #283. [Conferir no jogo](../Aqui/ia6-kanto/margens/README.md).
 
 **[Baixar o projeto](Journey-Gen1-4.zip)** · [Instalar o editor 6.3.1](../tools/porymap/README.md) · [Índice dos mapas](../tools/porymap/mapas.tsv)

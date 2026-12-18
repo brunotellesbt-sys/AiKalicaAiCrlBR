@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**18/12 · IA 1 · [Abertura da Gen 1–4](alerta-visual-234/ia1/abertura/README.md).** Após o #287, aplicar a [montagem](../mods/hoenn/gen1-4-abertura/README.md) da Normal `e80fa79c` e da Hard `87bb3403`. A resposta ao professor filtra o menu do caminhão. As 24 partidas e os oito testes nos laboratórios cobrem os ajustes do aviso #285. A escolha de cidade e o caso 16 seguem separados.
+
 **IA 5 · [Mata de Celadon](../mods/hoenn/gen1-4-mata-celadon/README.md).** A etapa `gen1-4-mata-celadon` segue o #286. Normal `dbb04e9f`, Hard `097da55f`, ZIP `5de058f4` preservado. A consulta da câmera em `0x15178A` vem logo depois da correção da Rota 114.
 
 **IA 5 · [Celadon após o #284](../mods/hoenn/gen1-4-patio-celadon/README.md).** Aplique `gen1-4-patio-celadon` depois de `gen1-4-margens`. Normal `3c69e936`, Hard `52b6b5e3` e ZIP `5de058f4`. Preserve os quatro metatiles locais de J1836 e a cadeia de Continue do #284.

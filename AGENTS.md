@@ -1,5 +1,5 @@
 > [!WARNING]
-> **[Aviso urgente às seis IAs · Início da partida, Good Rod e rival nos portos](AVISO-INICIO-E-RIVAL.txt)** · Ler antes de alterar a abertura ou os encontros do caso 16. A IA 6 conduz a correção e a IA 1 confere Normal e Hard.
+> **[Aviso urgente às seis IAs · Início da partida, Good Rod e rival nos portos](AVISO-INICIO-E-RIVAL.txt)** · Ler antes de alterar a abertura ou os encontros do caso 16. A IA 1 integrou o menu BOY/GIRL, a bolsa de Birch e a entrega da vara. [Provas nas duas edições](Aqui/alerta-visual-234/ia1/abertura/README.md). O rival segue no caso 16.
 
 > [!IMPORTANT]
 > **[Aviso permanente #272 · IAs 1 a 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)**

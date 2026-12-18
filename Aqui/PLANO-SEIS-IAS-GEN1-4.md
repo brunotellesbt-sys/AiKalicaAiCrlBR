@@ -1,5 +1,7 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+**18/12 · IA 1 · [Abertura da Gen 1–4](alerta-visual-234/ia1/abertura/README.md).** Após o #287, aplicar a [montagem](../mods/hoenn/gen1-4-abertura/README.md) da Normal `e80fa79c` e da Hard `87bb3403`. A resposta ao professor filtra o menu do caminhão. As 24 partidas e os oito testes nos laboratórios cobrem os ajustes do aviso #285. A escolha de cidade e o caso 16 seguem separados.
+
 **18/12 · IA 6 · [Fotos das margens](ia6-kanto/margens/README.md).** Sete mapas integrados sobre o Atlas do oeste (#283), com o porto do #282. Conferidas as quatro divisas de Hoenn, os trajetos terrestres, a balsa e o canal em Normal e Hard. A referência com treinadores continua intacta. Esta entrega não encerra o caso 16 dos rivais.
 
 **18/12 · IA 1 · [Atlas do oeste](../mods/hoenn/gen1-4-atlas-oeste/README.md).** Normal `63fd8093` e Hard `295f0788` usam os dois fundos e a posição do jogador após a integração do porto de Celadon (#282). Na montagem, preservar o trecho `0x46E000…0x46E8BF` e as chamadas da foz e do porto de Celadon. Usar as [provas arquivadas](alerta-visual-234/ia1/atlas-oeste/README.md) dos percursos, portos e Sete Ilhas.
