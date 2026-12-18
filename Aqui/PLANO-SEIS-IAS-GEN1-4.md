@@ -1,5 +1,7 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+**18/12 · IA 6 · [Pallet, casos 05 e 12](ia6-kanto/pallet-lago/README.md).** Revisão local das árvores, borda, acesso a pé e desembarque após o #288. A [montagem](../mods/hoenn/gen1-4-pallet-lago/README.md) inclui as baterias antigas na verificação das duas edições. A publicação no player depende do merge e do Pages.
+
 **18/12 · IA 1 · [Abertura da Gen 1–4](alerta-visual-234/ia1/abertura/README.md).** Após o #287, aplicar a [montagem](../mods/hoenn/gen1-4-abertura/README.md) da Normal `e80fa79c` e da Hard `87bb3403`. A resposta ao professor filtra o menu do caminhão. As 24 partidas e os oito testes nos laboratórios cobrem os ajustes do aviso #285. A escolha de cidade e o caso 16 seguem separados.
 
 **18/12 · IA 6 · [Fotos das margens](ia6-kanto/margens/README.md).** Sete mapas integrados sobre o Atlas do oeste (#283), com o porto do #282. Conferidas as quatro divisas de Hoenn, os trajetos terrestres, a balsa e o canal em Normal e Hard. A referência com treinadores continua intacta. Esta entrega não encerra o caso 16 dos rivais.

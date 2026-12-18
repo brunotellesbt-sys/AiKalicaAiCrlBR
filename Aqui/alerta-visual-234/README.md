@@ -1,5 +1,7 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
+**[18/12 · IA 6 · Casos 05 e 12](../ia6-kanto/pallet-lago/README.md).** Piso firme no lugar da ponte, desembarque pelo oeste e caminho entre as copas e o cais. As provas cobrem o trecho de Pallet até a cerca da Rota 21 Norte. O restante dos casos segue com os registros anteriores.
+
 **[18/12 · IA 6 · Casos 03, 05, 10, 12 e divisas do 14](../ia6-kanto/margens/README.md).** Novos limites na Rota 115 e na foz, acesso terrestre em Pallet e correção do Continue. Casos 01 e 02 preservados. Em Lavender Port só muda o piso do terminal, sem alteração de gatilhos do caso 16.
 
 > [!IMPORTANT]

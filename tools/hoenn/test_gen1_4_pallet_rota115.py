@@ -41,10 +41,13 @@ def verify(data):
     if struct.unpack_from("<I", data, M["deck_attribute"](data))[0] != 0x20000071:
         raise ValueError("Camada do tablado")
     for room, x, y, _, expected in M["edits"]():
+        # Em J481, as seis metades antes expostas viraram copas completas.
+        if room == (37, 0) and y == 29 and 18 <= x <= 23:
+            expected = 0x040e + x % 2
         if struct.unpack_from("<H", data, at(data, room, x, y))[0] != expected:
             raise ValueError((room, x, y))
-    if struct.unpack_from("<H", data, at(data, (37, 0), 18, 25))[0] != 0xF305:
-        raise ValueError("Perda da ponte em dois níveis")
+    if struct.unpack_from("<H", data, at(data, (37, 0), 18, 25))[0] != 0x32DA:
+        raise ValueError("Perda do piso sólido do porto")
     return audit
 
 
@@ -109,6 +112,8 @@ class Coast(unittest.TestCase):
             ((37, 0), 13, 27, 0x340F),
             ((37, 0), 18, 29, 0x3426),
             ((37, 0), 18, 25, 0x3305),
+            ((37, 0), 18, 25, 0xF305),
+            ((37, 0), 18, 29, 0x0416),
             ((37, 56), 15, 8, 0x11),
             ((37, 56), 18, 19, 0x09),
         ]:

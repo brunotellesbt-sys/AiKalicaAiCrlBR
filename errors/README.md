@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[18/12 · Água sobre o boné e Surf na grama em Pallet](../Aqui/ia6-kanto/pallet-lago/README.md).** A antiga ponte permitia Surf sob a entrada. O piso e o gramado agora ficam no nível 3. Ao retomar um save antigo na faixa seca, conferir se a montaria desaparece e se a posição se mantém.
+
 **18/12 · [Menu do caminhão e Good Rod](../Aqui/alerta-visual-234/ia1/abertura/README.md).** A lista ignorava a resposta ao professor e a entrega exigia procurar o pai. Agora o jogo filtra a lista e aciona o presente após o inicial. Ao testar os laboratórios, reler os endereços e a chave da mochila depois da troca de mapa.
 
 **[IA 5 · Água cortando a mata de Celadon](../Aqui/ia5-camaras-e-treino/mata-celadon/README.md).** Após a conexão do porto, a consulta de vizinhos retornava água em 413 posições externas. Reproduzir em (25, 37), (4, 37), (4, 31) e (4, 2). A câmera agora usa a borda nativa de J487 nas células sem terreno. Para detectar regressões, conferir a câmera junto ao limite, inclusive após Continue. Uma renderização só da grade não mostra a falha.
