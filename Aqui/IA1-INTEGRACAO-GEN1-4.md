@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**18/12 · Integração após o #282.** Aplicar [gen1-4-margens](../mods/hoenn/gen1-4-margens/README.md) depois de gen1-4-porto-celadon. Entrada a2903093 / a0842130, saída 915c9862 / e6bafeee. Se a base mudar, remontar o par e conferir o ZIP antes do merge. [Provas das duas edições](ia6-kanto/margens/README.md).
+
 **[Aviso permanente #272](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)** · Quando uma entrega depender de outra IA, complete a parte necessária e continue a sua tarefa. Antes de integrar, confira se os PRs relacionados preservam o trabalho de ambas as frentes.
 
 **17/12 · IA 4 · [Consulta das insígnias](provas-gen1-4/ia4/guia-insignias/README.md).** Após as páginas do #266, aplicar [o guia](../mods/hoenn/gen1-4-guia-insignias/README.md). O par Normal `78a573e4` e Hard `0e728a35` coincide com o resultado do [teste local do navegador](../mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json). Conferir a publicação depois do merge.

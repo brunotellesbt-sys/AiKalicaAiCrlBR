@@ -4,6 +4,8 @@
 
 ## Gen 1–4 desta revisão
 
+**[Correções nas margens e nos caminhos](../Aqui/ia6-kanto/margens/README.md).** As pedras bloqueiam os trechos sem saída na foz da Rota 114 e junto a Rustboro. Em Pallet e Cerulean, passe a pé ao lado do cais e do ginásio. Use Continue pelo menu se já tiver um save. [Montagem](../mods/hoenn/gen1-4-margens/README.md).
+
 **[Porto de Celadon e rota de Surf](../Aqui/ia5-camaras-e-treino/porto-celadon/README.md).** A entrada fica ao sul de Celadon, junto aos dois arbustos. Fale com o barqueiro dentro da casa vermelha para viajar. Para voltar de outro porto, escolha KANTO e CELADON PORT. Para usar Surf, siga pela ponte ou pela areia. Navegue ao sul e depois para leste para desembarcar no oeste de Vermilion. Use Continue com uma cópia da bateria salva pelo jogo.
 
 **[Guia das 24 insígnias](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** Abra o cartão do treinador. Use **← ou →** para consultar cada quadro da página. O cartão mostra o líder, o local e **OK** ou **FALTA**. [Patches para quem já tem o par do #266](../mods/hoenn/gen1-4-guia-insignias/README.md).
@@ -32,8 +34,8 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `a2903093` | Porto de Celadon e canal até Vermilion. Guia das 24 insígnias no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `a0842130` | Porto de Celadon e canal até Vermilion. Guia das 24 insígnias no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `915c9862` | Margens de Hoenn, Pallet e Cerulean. Porto de Celadon e canal até Vermilion. Guia das 24 insígnias no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `e6bafeee` | Margens de Hoenn, Pallet e Cerulean. Porto de Celadon e canal até Vermilion. Guia das 24 insígnias no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
 
 **[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
 

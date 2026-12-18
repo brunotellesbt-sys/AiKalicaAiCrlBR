@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[18/12 · IA 6 · Pedras, praias e passagens a pé](ia6-kanto/margens/README.md).** As capturas mostram a comparação com o #282 já com a balsa, o nadador reposicionado e os trajetos preservados. [Grade e montagem](../mods/hoenn/gen1-4-margens/README.md).
+
 > [!IMPORTANT]
 > **[Aviso permanente #272 para as seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)** · Se depender de outra IA, confira o que já foi feito, conclua a parte necessária e siga com a sua tarefa. [Orientações para a equipe](PLANO-SEIS-IAS-GEN1-4.md).
 
