@@ -12,12 +12,13 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path[:0] = [str(HERE), str(ROOT / "tools/hoenn"), str(ROOT / "tools/porymap")]
+sys.path[:0] = [str(ROOT / "tools/hoenn"), str(ROOT / "tools/porymap")]
 from build_gen1_4_good_rod import apply, bps, map_header, pointer, sha
 from atlas_surf_runtime import _chunks, _tables
 from atlas_journey import chart
-from terreno import ROOMS, BRIDGE
-from desenho import redraw, relocate
+
+ART = run_path(str(HERE / "desenho.py"))
+redraw, relocate = ART["redraw"], ART["relocate"]
 
 BASE = 0x46E000
 PARENT = json.loads((HERE.parent / "gen1-4-guia-insignias/manifest.json").read_bytes())
@@ -58,7 +59,7 @@ def mid(k):
     return k[0] * 256 + k[1]
 
 
-def spatial(rom):
+def spatial(rom, bridge):
     # Os três leitores compartilham a grade da campanha lunar. Recriar
     # também os índices das faixas de 32 casas usados nos limites de câmera.
     start = pointer(rom, 0x17B174)
@@ -68,12 +69,12 @@ def spatial(rom):
         p = start + i * 8
         k, x, y, w, h = unpack_from("<HhhBB", rom, p)
         key = divmod(k, 256)
-        if key in BRIDGE:
-            x, y, w, h = BRIDGE[key]
+        if key in bridge:
+            x, y, w, h = bridge[key]
             pack_into("<hhBB", rom, p + 2, x, y, w, h)
         lookup[key] = (x, y, w, h)
         records.append(dict(group=k >> 8, number=k & 255, origin=[x, y], width=w, height=h))
-    for key, (x, y, w, h) in BRIDGE.items():
+    for key, (x, y, w, h) in bridge.items():
         for k, (u, v, a, b) in lookup.items():
             assert k == key or x + w <= u or u + a <= x or y + h <= v or v + b <= y, (k, key)
     info = _tables(_chunks(dict(scale=8, chunks=records)))
@@ -107,7 +108,11 @@ def patch(source, edition):
     for site, old, name in [(0x151292, 0x4F3900, "resume"), (0x17AF96, 0x4F3B00, "gps")]:
         assert rom[site : site + 4] == call(old, site)
         rom[site : site + 4] = call(symbols[name], site)
-    geo = spatial(rom)
+    # O editor só participa da reconstrução. As provas de outras versões
+    # importam seu próprio terreno.py ao desfazer as camadas por BPS.
+    field = run_path(str(HERE / "terreno.py"))
+    ROOMS, BRIDGE = field["ROOMS"], field["BRIDGE"]
+    geo = spatial(rom, BRIDGE)
     headers = {k: map_header(rom, mid(k)) for k in ROOMS}
     links = {}
     for k, header in headers.items():

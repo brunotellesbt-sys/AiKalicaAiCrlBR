@@ -19,7 +19,9 @@ META = json.loads((PACK / "manifest.json").read_bytes())
 M = run_path(str(PACK / "montar.py"))
 Coast = run_path(str(ROOT / "Aqui/provas-gen1-4/ia3/rota114/costa.py"))["Coast"]
 from atlas_journey import read, palette
-from desenho import settlements, TOWNS, caves
+settlements = M["ART"]["settlements"]
+TOWNS = M["ART"]["TOWNS"]
+caves = M["ART"]["caves"]
 
 
 class West(unittest.TestCase):
