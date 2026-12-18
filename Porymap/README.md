@@ -36,15 +36,19 @@ python3 tools/porymap/migrar.py --roms .local/porymap/saida/roms --zip .local/po
 4. Integre os patches e o manifesto na [montagem acumulada](../tools/hoenn/verify_gen1_4_atlas_campaign.py). Atualize a [seleção dos downloads](../tools/hoenn/gen1_4_downloads.py) e as versões do player seguindo a [entrega do par](../roms/README.md#entrega-de-cada-pr). Copie as duas Gen 1–4 verificadas de `saida/roms/` para `roms/` e o ZIP de `saida/Porymap/` para `Porymap/`. Atualize as duas linhas de `roms/SHA256SUMS`, preservando a Gen 1–9. O arquivo de somas da saída contém apenas duas linhas.
 5. Rode `python3 tools/porymap/migrar.py conferir` na raiz novamente. No mGBA, teste **somente os trechos modificados** em Normal e Hard. Registre antes e depois, ida e volta, SAVE, reinício e Continue. Inclua os hashes e as provas no PR. Se a base avançar, repita a integração sobre a nova versão. A IA autora responde pela entrega e a IA 1 confere o par publicado.
 
+## Porto de Celadon
+
+Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonChannel` (96.9, J1836). A porta em (22, 12) abre `JourneyCeladonHarbor` (96.10), com o layout J870 e saídas próprias. A conexão a leste leva a `VermilionCity_Frlg`. [Montagem e validação](../mods/hoenn/gen1-4-porto-celadon/README.md).
+
 ## O que o projeto contém
 
 | Dados ativos compartilhados por Normal e Hard | Quantidade |
 | --- | ---: |
-| Mapas em 100 grupos | 2.050 |
-| Layouts distintos, com grades e bordas | 1.760 |
-| Conjuntos gráficos no editor | 189 |
-| Conexões entre mapas | 1.734 |
-| Objetos, portas, gatilhos de posição e eventos de cenário | 5.268 + 3.118 + 679 + 1.549 |
+| Mapas em 100 grupos | 2.052 |
+| Layouts distintos, com grades e bordas | 1.761 |
+| Conjuntos gráficos no editor | 190 |
+| Conexões entre mapas | 1.738 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 5.274 + 3.121 + 679 + 1.550 |
 | Pontos de retorno após derrota | 42 |
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |
@@ -71,6 +75,6 @@ Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4
 | Hard | `0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0` |
 | Journey-Gen1-4.zip | `c53fbe2a8e728efabcbab0fd8d5406fc769f8d8521d794bf5b2e53df4ea49e0a` |
 
-O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.050 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
+O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.052 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
 
-A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.658 arquivos da exportação inicial com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
+A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.683 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
