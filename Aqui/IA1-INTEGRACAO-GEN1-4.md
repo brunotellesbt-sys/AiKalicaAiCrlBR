@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**IA 5 · [Mata de Celadon](../mods/hoenn/gen1-4-mata-celadon/README.md).** A etapa `gen1-4-mata-celadon` segue o #286. Normal `dbb04e9f`, Hard `097da55f`, ZIP `5de058f4` preservado. A consulta da câmera em `0x15178A` vem logo depois da correção da Rota 114.
+
 **IA 5 · [Celadon após o #284](../mods/hoenn/gen1-4-patio-celadon/README.md).** Aplique `gen1-4-patio-celadon` depois de `gen1-4-margens`. Normal `3c69e936`, Hard `52b6b5e3` e ZIP `5de058f4`. Preserve os quatro metatiles locais de J1836 e a cadeia de Continue do #284.
 
 **18/12 · Integração após o #283.** Aplicar [gen1-4-margens](../mods/hoenn/gen1-4-margens/README.md) depois de gen1-4-atlas-oeste. Entrada 63fd8093 / 295f0788, saída cb4dae97 / 77a44a3f. Se a base mudar, remontar o par e conferir o ZIP antes do merge. [Provas das duas edições](ia6-kanto/margens/README.md).

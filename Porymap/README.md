@@ -46,6 +46,8 @@ python3 tools/porymap/migrar.py --roms .local/porymap/saida/roms --zip .local/po
 
 ## Porto de Celadon
 
+**[Borda de Celadon](../Aqui/ia5-camaras-e-treino/mata-celadon/README.md).** J487 usa uma borda de árvores de 2 × 2. A correção da câmera nas ROMs mantém o mesmo ZIP do #286. Para revisar a área fora da grade, compare a tela do jogo ao lado do ginásio com a do canto sudoeste.
+
 **[Pátio e rochas da praia](../mods/hoenn/gen1-4-patio-celadon/README.md).** Veja o cruzamento em J487, (46, 32), e a outra ponta do piso em J1836, (14, 1). As duas rochas de areia começam em (6, 12) e (30, 12). Cada uma usa os quatro metatiles locais 2A2 a 2A5. [Antes e depois](../Aqui/ia5-camaras-e-treino/patio-celadon/README.md).
 
 Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonChannel` (96.9, J1836). A porta em (22, 14) abre `JourneyCeladonHarbor` (96.10), com o layout J870, o barqueiro e saídas próprias. O barco fica no canal em (19, 19) e a rocha em (24, 16). Os dois ocupam 2 × 2 células cada. A conexão a leste leva a `VermilionCity_Frlg`. [Montagem e validação](../mods/hoenn/gen1-4-porto-celadon/README.md).

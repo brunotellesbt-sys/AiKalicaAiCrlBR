@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[IA 5 · Água cortando a mata de Celadon](../Aqui/ia5-camaras-e-treino/mata-celadon/README.md).** Após a conexão do porto, a consulta de vizinhos retornava água em 413 posições externas. Reproduzir em (25, 37), (4, 37), (4, 31) e (4, 2). A câmera agora usa a borda nativa de J487 nas células sem terreno. Para detectar regressões, conferir a câmera junto ao limite, inclusive após Continue. Uma renderização só da grade não mostra a falha.
+
 **[IA 5 · Linha verde e bloqueios invisíveis em Celadon](../Aqui/ia5-camaras-e-treino/patio-celadon/README.md).** Em (44, 33), cinco bordas superiores na linha 32 atravessavam o piso. A junção passou a usar duas bordas inferiores, os dois cantos internos e o centro. Em (8, 13) e (29, 12) do porto, a areia já bloqueava o jogador. As pedras agora identificam as duas barreiras, preservando os limites da grama e da água. O teste cobre as duas fileiras e a volta pelo Continue.
 
 **[18/12 · Frestas na água e passagens em terra](../Aqui/ia6-kanto/margens/README.md).** Ao cruzar de 0.30 para 0.3 em x=5, o chão com desenho de água permitia andar no mar. A altura de água e os recifes corrigem a divisa. Conferir também o retorno com uma bateria anterior, pois a janela salva pode conservar a colisão antiga.
