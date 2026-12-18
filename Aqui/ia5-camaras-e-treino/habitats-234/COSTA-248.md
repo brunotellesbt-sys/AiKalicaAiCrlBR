@@ -1,5 +1,7 @@
 # Como chegar aos encontros de Pallet, da Rota 115 e de Water Path
 
+**18/12 · [Canal de Pallet após o #288](../../ia6-kanto/pallet-lago/README.md).** O trecho horizontal do #248 agora é gramado. Para as edições com piso no porto, use o percurso vertical em x=10, de y=29 a y=23. A nova prova registra Pelipper, captura, Continue e retorno à Rota 21 Norte. Os percursos abaixo pertencem às versões indicadas.
+
 Em **Normal e Hard**, foi possível chegar aos seis trechos a partir do mapa vizinho, capturar, salvar, reiniciar, usar Continue e voltar pela mesma divisa. A prova usa as [duas ROMs do #248](../../../roms/README.md) com 24 insígnias. Cada linha representa uma partida por edição. As coordenadas começam em zero e indicam onde a batalha começou nessa execução.
 
 | Origem e acesso | Normal | Hard | Pino na AREA |

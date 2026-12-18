@@ -1,5 +1,7 @@
 # IA 5 · Onde ainda é possível capturar após o alerta #234
 
+**18/12 · [Canal de Pallet após o #288](../../ia6-kanto/pallet-lago/README.md).** O trecho horizontal do #248 agora é gramado. Para as edições com piso no porto, use o percurso vertical em x=10, de y=29 a y=23. A nova prova registra Pelipper, captura, Continue e retorno à Rota 21 Norte. Os percursos abaixo pertencem às versões indicadas.
+
 **15/12 · Par de [Nicolas](../golpes/nicolas/README.md) após o #252.** Repeti os [seis caminhos do #248](COSTA-248.md#repetir-no-mgba) em Pallet, na Rota 115 e em Water Path. O mGBA registrou seis capturas por edição, SAVE, reinício, Continue e retorno. Foram 616 passos na Normal e 606 na Hard. Também passaram as 11 fichas AREA e os 1.152 sorteios por edição. As 32 comparações de terreno e conexões por edição coincidiram com o #248. A revisão visual das margens continua separada.
 
 [Arquivo das duas edições](costa-nicolas.zip) · [Manifesto das ROMs](../../../mods/hoenn/gen1-4-nicolas/manifest.json). Para refazer a prova, use a preparação do #248 em uma pasta vazia e substitua o comando final de empacotamento pelo segundo comando abaixo. O primeiro confere o arquivo já guardado.

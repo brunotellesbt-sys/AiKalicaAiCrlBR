@@ -1,5 +1,7 @@
 # Pokémon Journey — documentação do jogo
 
+**[Porto de Pallet · acesso e desembarque](../Aqui/ia6-kanto/pallet-lago/README.md).** Veja a comparação das duas edições, as provas de Continue e a [montagem do projeto Porymap](../mods/hoenn/gen1-4-pallet-lago/README.md).
+
 **[Gen 1–4 · Pátio e praia de Celadon](../Aqui/ia5-camaras-e-treino/patio-celadon/README.md).** As três posições das fotos têm comparações no mGBA e testes com saves anteriores.
 
 **[Gen 1–4 · Localização das fotos](../Aqui/ia6-kanto/margens/README.md).** Consulte os pontos de Surf, caminhos a pé, posições de retomada e a [montagem das duas edições](../mods/hoenn/gen1-4-margens/README.md).

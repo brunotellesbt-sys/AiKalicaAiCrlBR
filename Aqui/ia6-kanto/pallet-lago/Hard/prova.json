@@ -1,0 +1,727 @@
+{
+ "edicao": "Hard",
+ "origem": "87bb3403332fbaa67fe517c126af293c7fa34bb2091cf3ca05e66d9fc353b1bb",
+ "rom": "bd1c6f7a62e6bf68f54221834c928ac47650c93f7636916e978dafb6dd3afdba",
+ "sul": {
+  "posicao": [
+   22,
+   27
+  ],
+  "bateria_antiga": "40c93179315665ccec4b28432889d599481ae41fd6e3c3e51821f8ff74b8d4be",
+  "bateria_nova": "2b7ee8aedae870c3cac33a768ffae83c467922e14e4bc2080a84015cd6e0f9d7"
+ },
+ "lago": {
+  "posicao": [
+   13,
+   26
+  ],
+  "bateria_antiga": "b0d7859863c7d9e2a69bec570dd9085898b6be8609089bd7d4b3e105c6ab03a4",
+  "bateria_nova": "8aab3273064ca49d8fae13976cdd88baed7ff1d2204cc2f6b9c2ce3213cc721f"
+ },
+ "leste": {
+  "posicao": [
+   24,
+   26
+  ],
+  "bateria_antiga": "9c48f0264f01c52ea0b06b920974a309a057d07a2ce3b4e201820ea58f86598d",
+  "bateria_nova": "c85075e0b8bbf5eaf33148a23a956ecf4ad15fde643747b5212bfb366e698805"
+ },
+ "tablado": {
+  "posicao": [
+   18,
+   25
+  ],
+  "bateria_antiga": "dedce21c0e4393a088e029f4f5e2dfe1f114e3a82c0a58ad178483f7c91e8b93",
+  "bateria_nova": "50b92a587232c5a705cb5a56c37a9de840bfd37fb49fd78c1c2c80bd8036c699",
+  "surf": [
+   true,
+   false
+  ]
+ },
+ "direita": {
+  "posicao": [
+   19,
+   25
+  ],
+  "bateria_antiga": "be311b7368fb3bc6359e66ffa16c8505bd237a42b2519afc6ffe8ab3419a5e06",
+  "bateria_nova": "f217ddecc731cc02dd772b5dfa57e2ef91c20e67cc636cdca708031f410c9d00",
+  "surf": [
+   true,
+   false
+  ]
+ },
+ "esquerda": {
+  "posicao": [
+   17,
+   25
+  ],
+  "bateria_antiga": "d71caf97f76d95bb82b2f6b91a490ff510adb574bdbb6abd6c3be8f2acec3377",
+  "bateria_nova": "7ff360d3a18ef2618eee188167ea3791246844064c6c8de6b6da111fa9f3d5f2",
+  "surf": [
+   true,
+   false
+  ]
+ },
+ "fundo": {
+  "posicao": [
+   22,
+   21
+  ],
+  "bateria_antiga": "01d95580a63d954e8906550e64efb747f459f25f6cc0d0d5dc7c439634045894",
+  "bateria_nova": "69fec9d8c3d636960a3f204a5b17ccf11b5b0c79865809f06679a5444885b7d0",
+  "surf": [
+   true,
+   false
+  ]
+ },
+ "ponta": {
+  "posicao": [
+   11,
+   24
+  ],
+  "bateria_antiga": "28caab447625ca082ca945a6611b94fc3d180f9e44e4846ecbf2dbe8c1f1feae",
+  "bateria_nova": "f8df47e3f4efa247b888bfc4277facb75dc6c7dc0498360e97122f5a82846735",
+  "surf": [
+   true,
+   false
+  ]
+ },
+ "margem": {
+  "origem": [
+   11,
+   26
+  ],
+  "surf": false,
+  "teclas": "RRRRRRRRRRRRRRLLLLLLLLLLLLLL",
+  "passos": [
+   [
+    12,
+    26
+   ],
+   [
+    13,
+    26
+   ],
+   [
+    14,
+    26
+   ],
+   [
+    15,
+    26
+   ],
+   [
+    16,
+    26
+   ],
+   [
+    17,
+    26
+   ],
+   [
+    18,
+    26
+   ],
+   [
+    19,
+    26
+   ],
+   [
+    20,
+    26
+   ],
+   [
+    21,
+    26
+   ],
+   [
+    22,
+    26
+   ],
+   [
+    23,
+    26
+   ],
+   [
+    24,
+    26
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    24,
+    26
+   ],
+   [
+    23,
+    26
+   ],
+   [
+    22,
+    26
+   ],
+   [
+    21,
+    26
+   ],
+   [
+    20,
+    26
+   ],
+   [
+    19,
+    26
+   ],
+   [
+    18,
+    26
+   ],
+   [
+    17,
+    26
+   ],
+   [
+    16,
+    26
+   ],
+   [
+    15,
+    26
+   ],
+   [
+    14,
+    26
+   ],
+   [
+    13,
+    26
+   ],
+   [
+    12,
+    26
+   ],
+   [
+    11,
+    26
+   ]
+  ]
+ },
+ "gramado": {
+  "origem": [
+   25,
+   24
+  ],
+  "surf": false,
+  "teclas": "DDDD!DLLLLLLLRRRRRRRUUUU",
+  "passos": [
+   [
+    25,
+    25
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    25,
+    27
+   ],
+   [
+    25,
+    28
+   ],
+   [
+    25,
+    28
+   ],
+   [
+    24,
+    28
+   ],
+   [
+    23,
+    28
+   ],
+   [
+    22,
+    28
+   ],
+   [
+    21,
+    28
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    19,
+    28
+   ],
+   [
+    18,
+    28
+   ],
+   [
+    19,
+    28
+   ],
+   [
+    20,
+    28
+   ],
+   [
+    21,
+    28
+   ],
+   [
+    22,
+    28
+   ],
+   [
+    23,
+    28
+   ],
+   [
+    24,
+    28
+   ],
+   [
+    25,
+    28
+   ],
+   [
+    25,
+    27
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    25,
+    24
+   ]
+  ]
+ },
+ "lateral": {
+  "origem": [
+   23,
+   26
+  ],
+  "surf": false,
+  "teclas": "UUUUDDDD",
+  "passos": [
+   [
+    23,
+    25
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    23,
+    22
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    23,
+    25
+   ],
+   [
+    23,
+    26
+   ]
+  ]
+ },
+ "acesso": {
+  "origem": [
+   18,
+   26
+  ],
+  "surf": false,
+  "teclas": "UUDD",
+  "passos": [
+   [
+    18,
+    25
+   ],
+   [
+    18,
+    24
+   ],
+   [
+    18,
+    25
+   ],
+   [
+    18,
+    26
+   ]
+  ]
+ },
+ "piso": {
+  "origem": [
+   11,
+   25
+  ],
+  "surf": false,
+  "teclas": "RRRRRRRRRRRRLLLLLLLLLLLL",
+  "passos": [
+   [
+    12,
+    25
+   ],
+   [
+    13,
+    25
+   ],
+   [
+    14,
+    25
+   ],
+   [
+    15,
+    25
+   ],
+   [
+    16,
+    25
+   ],
+   [
+    17,
+    25
+   ],
+   [
+    18,
+    25
+   ],
+   [
+    19,
+    25
+   ],
+   [
+    20,
+    25
+   ],
+   [
+    21,
+    25
+   ],
+   [
+    22,
+    25
+   ],
+   [
+    23,
+    25
+   ],
+   [
+    22,
+    25
+   ],
+   [
+    21,
+    25
+   ],
+   [
+    20,
+    25
+   ],
+   [
+    19,
+    25
+   ],
+   [
+    18,
+    25
+   ],
+   [
+    17,
+    25
+   ],
+   [
+    16,
+    25
+   ],
+   [
+    15,
+    25
+   ],
+   [
+    14,
+    25
+   ],
+   [
+    13,
+    25
+   ],
+   [
+    12,
+    25
+   ],
+   [
+    11,
+    25
+   ]
+  ]
+ },
+ "lado": {
+  "origem": [
+   22,
+   25
+  ],
+  "surf": false,
+  "teclas": "UUUUUUUULLLLLLLRRRRRRRDDDDDDDD",
+  "passos": [
+   [
+    22,
+    24
+   ],
+   [
+    22,
+    23
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    22,
+    21
+   ],
+   [
+    22,
+    20
+   ],
+   [
+    22,
+    19
+   ],
+   [
+    22,
+    18
+   ],
+   [
+    22,
+    17
+   ],
+   [
+    21,
+    17
+   ],
+   [
+    20,
+    17
+   ],
+   [
+    19,
+    17
+   ],
+   [
+    18,
+    17
+   ],
+   [
+    17,
+    17
+   ],
+   [
+    16,
+    17
+   ],
+   [
+    15,
+    17
+   ],
+   [
+    16,
+    17
+   ],
+   [
+    17,
+    17
+   ],
+   [
+    18,
+    17
+   ],
+   [
+    19,
+    17
+   ],
+   [
+    20,
+    17
+   ],
+   [
+    21,
+    17
+   ],
+   [
+    22,
+    17
+   ],
+   [
+    22,
+    18
+   ],
+   [
+    22,
+    19
+   ],
+   [
+    22,
+    20
+   ],
+   [
+    22,
+    21
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    22,
+    23
+   ],
+   [
+    22,
+    24
+   ],
+   [
+    22,
+    25
+   ]
+  ]
+ },
+ "canal": {
+  "origem": [
+   10,
+   23
+  ],
+  "surf": true,
+  "teclas": "DDDDDDUUUUUU",
+  "passos": [
+   [
+    10,
+    24
+   ],
+   [
+    10,
+    25
+   ],
+   [
+    10,
+    26
+   ],
+   [
+    10,
+    27
+   ],
+   [
+    10,
+    28
+   ],
+   [
+    10,
+    29
+   ],
+   [
+    10,
+    28
+   ],
+   [
+    10,
+    27
+   ],
+   [
+    10,
+    26
+   ],
+   [
+    10,
+    25
+   ],
+   [
+    10,
+    24
+   ],
+   [
+    10,
+    23
+   ]
+  ]
+ },
+ "referencia": {
+  "origem": [
+   14,
+   27
+  ],
+  "surf": false,
+  "teclas": "LR",
+  "passos": [
+   [
+    13,
+    27
+   ],
+   [
+    14,
+    27
+   ]
+  ]
+ },
+ "desembarque": {
+  "agua": [
+   10,
+   25
+  ],
+  "terra": [
+   11,
+   25
+  ]
+ },
+ "madeira": {
+  "agua": [
+   11,
+   23
+  ],
+  "terra": [
+   11,
+   24
+  ]
+ },
+ "porto": "ida e volta",
+ "cerca": {
+  "posicao": [
+   10,
+   0
+  ],
+  "bateria_antiga": "04e1d660efb3214e822278ee61ee70e9cbc44e1cc9f066e82d0f53d1d48a73a9",
+  "bateria_nova": "09b32df5f100219baa408e4143b9f4b33fe1fa1299edcbbba84ec95cc52a1018"
+ },
+ "rota21": "ida e volta",
+ "pixels_diferentes_antes_apos": [
+  0,
+  0
+ ]
+}

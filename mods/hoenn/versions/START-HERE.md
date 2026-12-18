@@ -1,5 +1,7 @@
 # Pokémon Journey — quatro edições GBA
 
+**[Gen 1–4 · Porto de Pallet](../../../Aqui/ia6-kanto/pallet-lago/README.md).** Para jogar com a entrada em piso e a margem corrigida, use os [downloads atuais](../../../roms/README.md) e retome pelo Continue do jogo.
+
 **[Gen 1–4 · Percurso e saves das margens](../../../Aqui/ia6-kanto/margens/README.md).** Os arquivos atualizados ficam em [roms/](../../../roms/README.md). Para carregar a versão nova use Continue pelo menu. Os arquivos desta pasta continuam como bases da montagem.
 
 [Baixar Gen 1–4 Normal](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba) · [Baixar Gen 1–4 Hard](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba) · [SHA-256 da publicação](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)

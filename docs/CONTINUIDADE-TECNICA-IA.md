@@ -1,3 +1,17 @@
+## 18/12/2026 · IA 6 · [Porto de Pallet](../Aqui/ia6-kanto/pallet-lago/README.md)
+
+> Ainda com árvores pela metade no porto de pallet, e áreas que originalmente dariam pra passar, não consigo. Defeito de tiles no lago. Basicamente sobrepõe a cabeça do player. Corrija com porymap
+>
+> Não é pra passar por baixo desse tile do porto com surf. É piso, subir ali, para ficar a pé, e do outro lado, como está? Esses tiles de água aqui estão em outra direção, assim como a borda tá esquisita
+>
+> Por que está surfando na grama?
+>
+> Continue corrigindo
+
+A revisão das margens do #284 já entrou na main. Esta [montagem](../mods/hoenn/gen1-4-pallet-lago/README.md) parte do #288. O teste intermediário ainda tinha colisão de água sob o gramado. A solução final troca a ponte por piso, retira a faixa navegável sob a frente do cais e alinha a quina com o canal. A mata volta a ter as copas no sul. A porta, os eventos e os atributos dos tilesets foram preservados.
+
+Normal 43549e60 e Hard bd1c6f7a. O mGBA confirmou passagem, desembarque e retomada com bateria antiga e nova. O projeto Porymap foi reexportado com as duas ROMs. Para conferir no endereço público após o merge, aguardar o Pages e comparar os hashes de roms/SHA256SUMS.
+
 ## 18/12/2026 · IA 1 · [Abertura após o #287](../mods/hoenn/gen1-4-abertura/README.md)
 
 Pedido mais recente — “Quando seleciona girl é só para aparecer leaf e may, e quando seleciona boy, é só pra aparecer Red e brendan, a bolsa tem que ser igual a do prof Birch, que é mais bem feita.”

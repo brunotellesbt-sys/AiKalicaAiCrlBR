@@ -33,6 +33,11 @@ PROBES = {
 }
 
 
+# O #248 usava a faixa horizontal sob o cais. Com piso, os sete
+# pontos de Surf ficam no canal, na vertical, sem alterar as provas antigas.
+PALLET_CANAL = [(10, y) for y in range(23, 30)]
+
+
 def digest(data):
     return sha256(data).hexdigest()
 
@@ -124,6 +129,8 @@ def summarize(raw, lunar=False):
         rows = [list(row) for row in points if row[1] == mid]
         hp = habitats.get(owner, [])
         focus = PROBES.get(mid, [])
+        if mid == 0x2500 and terrain[18, 25][0] == 0x32DA:
+            focus = focus + PALLET_CANAL
         if lunar:
             focus = [(34, 42)]
         relevant = LUNAR if lunar else LANES
@@ -191,7 +198,13 @@ def validate(data, lunar=False):
         ), (mid, "AREA")
     for name, (mid, water, x, y, end) in lanes.items():
         sample = {(a, b): trigger for a, b, word, bh, trigger in data["mapas"][str(mid)]["amostra"]}
-        assert all(sample[j, y] == (3 if water else 1) for j in range(x, end + 1)), (name, "corredor")
+        points = [(j, y) for j in range(x, end + 1)]
+        if mid == 0x2500 and PALLET_CANAL[0] in sample:
+            blocks = {(a, b): word for a, b, word, _, _ in data["mapas"][str(mid)]["amostra"]}
+            assert blocks[18, 25] == 0x32DA and sample[18, 25] == 0, "piso de Pallet"
+            assert all(blocks[p] == 0x3001 and sample[p] == 0 for p in points), "gramado de Pallet"
+            points = PALLET_CANAL
+        assert all(sample.get(p) == (3 if water else 1) for p in points), (name, "corredor")
     if not lunar:
         for mid in CONTROLS:
             row = data["mapas"][str(mid)]

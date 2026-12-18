@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[18/12 · IA 6 · Porto de Pallet](ia6-kanto/pallet-lago/README.md).** Compare os dois lados da entrada, a antiga faixa de Surf, a quina do canal e a linha de árvores na direção da Rota 21.
+
 **18/12 · IA 1 · [Abertura da Gen 1–4](alerta-visual-234/ia1/abertura/README.md).** Após o #287, aplicar a [montagem](../mods/hoenn/gen1-4-abertura/README.md) da Normal `e80fa79c` e da Hard `87bb3403`. A resposta ao professor filtra o menu do caminhão. As 24 partidas e os oito testes nos laboratórios cobrem os ajustes do aviso #285. A escolha de cidade e o caso 16 seguem separados.
 
 **[18/12 · IA 6 · Pedras, praias e passagens a pé](ia6-kanto/margens/README.md).** As capturas mostram a comparação com o #283 já com a balsa, o nadador reposicionado e os trajetos preservados. [Grade e montagem](../mods/hoenn/gen1-4-margens/README.md).

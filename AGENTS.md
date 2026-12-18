@@ -18,6 +18,8 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
+18/12 · IA 6 · [Pallet, J481](Aqui/ia6-kanto/pallet-lago/README.md). A [montagem](mods/hoenn/gen1-4-pallet-lago/README.md) após o #288 recompila o Continue do #284 em [0x4EF900,0x4F0000). Preservar o piso 0x32DA em (18,25) e a retomada a pé das baterias gravadas na água antiga.
+
 18/12 · IA 6 · [Margens](Aqui/ia6-kanto/margens/README.md). A [montagem](mods/hoenn/gen1-4-margens/README.md) vem após o Atlas do oeste do #283 e a balsa de Celadon do #282. Preservar a chamada em 0x151292 e as reservas [0x4E7920,0x4E8000), [0x4ECA40,0x4ED000) e [0x4EF900,0x4F0000) para as grades e o Continue.
 
 **18/12 · IA 1 · [Atlas do oeste](mods/hoenn/gen1-4-atlas-oeste/README.md).** Normal `63fd8093` e Hard `295f0788` usam os dois fundos e a posição do jogador após a integração do porto de Celadon (#282). Na montagem, preservar o trecho `0x46E000…0x46E8BF` e as chamadas da foz e do porto de Celadon. Usar as [provas arquivadas](Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) dos percursos, portos e Sete Ilhas.
