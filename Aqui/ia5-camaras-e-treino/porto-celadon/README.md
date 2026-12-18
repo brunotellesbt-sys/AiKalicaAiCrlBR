@@ -1,5 +1,7 @@
 # De Celadon a Vermilion por Surf
 
+**[Revisão do pátio e das duas laterais da praia](../patio-celadon/README.md).** As imagens abaixo registram a primeira entrega do porto no #282.
+
 [Abrir as ROMs](../../../roms/README.md) · [Canal inteiro](canal.png) · [Atlas](../../../mods/hoenn/gen1-4-porto-celadon/mapa.png) · [Projeto Porymap](../../../Porymap/Journey-Gen1-4.zip) · [Montagem](../../../mods/hoenn/gen1-4-porto-celadon/README.md)
 
 ![Porto com ponte única alinhada à casa e farol na água à direita](porto.png)

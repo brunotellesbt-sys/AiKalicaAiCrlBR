@@ -1,3 +1,11 @@
+## 18/12/2026 · IA 5 · [Pátio e praia de Celadon](../Aqui/ia5-camaras-e-treino/patio-celadon/README.md)
+
+> Faltou a pedra de 4 tiles tampando dos dois lados em frente aonde meu personagem está. Além disso, defeito de tile no pátio branco com intersecção com grama, e linha verde no meio do pátio branco.
+
+Concluídos os ajustes de J487 e J1836 sobre a main 1134b300. A [montagem](../mods/hoenn/gen1-4-patio-celadon/README.md) vem após o #284. [Normal e Hard](../roms/README.md) têm hashes 3c69e936 e 52b6b5e3. O [ZIP do Porymap](../Porymap/README.md) tem hash 5de058f4. O [registro no mGBA](../Aqui/ia5-camaras-e-treino/patio-celadon/mgba.zip) cobre os três pontos em cada edição, a travessia de ida e volta e o Continue de baterias anteriores e novas. Usei posição inicial preparada em cópias dos saves. O escopo se limita às duas grades e ao banco local do canal.
+
+Depois da integração na main, conferir os hashes publicados no Pages. Os avisos do #285 sobre o início da partida e os rivais continuam com seus responsáveis.
+
 ## 18/12/2026 · IA 6 · [Margens, praias e trajetos a pé](../Aqui/ia6-kanto/margens/README.md)
 
 > apenas em uma imagem está tudo certo, que é a rota ao lado de fallabor, onde tem trainers e as arvores estão corretas. o resto cheio de bizarrice pra ser corrigida no porymap. Espero que você seja muito melhor editando com ele. depois irei te pedir mais coisas, por ora, conserte coisas erradas e tampe lugares com pedrinhas que não deveriam ser acessados pela agua, fiquei um tile de distancia de locais assim. além do mais, tem lugares em terra onde eu deveria poder andar, fiquei a 1 tile de distancia também pra te mostrar. espero que seu desempenho de edição e junção pra rom com porymaps seja perfeito, econômico em questão de uso do seu limite também, já que I.A lida melhor com porymaps do que os outros programas.

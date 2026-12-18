@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Pátio e praia de Celadon](Aqui/ia5-camaras-e-treino/patio-celadon/README.md).** Veja o encontro do piso branco com a grama e as duas pedras que fecham as laterais da praia.
+
 **[Gen 1–4 · Margens, praias e caminhos](Aqui/ia6-kanto/margens/README.md).** A saída de Surf da Rota 114 continua aberta. Há pedras nas frestas que isolavam o jogador. A lateral do ginásio de Cerulean e o gramado do cais de Pallet estão livres.
 
 **[Gen 1–4 · Porto de Celadon](Aqui/ia5-camaras-e-treino/porto-celadon/README.md).** Siga a calçada entre as árvores ao sul de Celadon. Entre na casa vermelha para viajar de balsa. A ponte começa na porta, com o barco à esquerda e o farol à direita. Use Surf no fim da ponte, desça pelas ilhotas e vire para leste até a praia do lado oeste de Vermilion. [Mapa](mods/hoenn/gen1-4-atlas-oeste/mapa.png) · [Normal e Hard](roms/README.md).

@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[IA 5 · Linha verde e bloqueios invisíveis em Celadon](../Aqui/ia5-camaras-e-treino/patio-celadon/README.md).** Em (44, 33), cinco bordas superiores na linha 32 atravessavam o piso. A junção passou a usar duas bordas inferiores, os dois cantos internos e o centro. Em (8, 13) e (29, 12) do porto, a areia já bloqueava o jogador. As pedras agora identificam as duas barreiras, preservando os limites da grama e da água. O teste cobre as duas fileiras e a volta pelo Continue.
+
 **[18/12 · Frestas na água e passagens em terra](../Aqui/ia6-kanto/margens/README.md).** Ao cruzar de 0.30 para 0.3 em x=5, o chão com desenho de água permitia andar no mar. A altura de água e os recifes corrigem a divisa. Conferir também o retorno com uma bateria anterior, pois a janela salva pode conservar a colisão antiga.
 
 **IA 5 · Integração dos PRs #283 e #284.** Os dois ajustes partiam do #282 e trocavam a mesma chamada em `0x151292`. Manter apenas um deles deixaria saves antigos sem a correção da outra costa. As [margens](../mods/hoenn/gen1-4-margens/README.md) agora chamam o Atlas do oeste em `0x46E030`, que prossegue no porto de Celadon. O [teste](../tools/hoenn/test_gen1_4_margens.py) verifica a sequência nas duas edições.
