@@ -1,5 +1,7 @@
 # Pokémon Journey — quatro edições GBA
 
+**[Gen 1–4 · Percurso e saves das margens](../../../Aqui/ia6-kanto/margens/README.md).** Os arquivos atualizados ficam em [roms/](../../../roms/README.md). Para carregar a versão nova use Continue pelo menu. Os arquivos desta pasta continuam como bases da montagem.
+
 [Baixar Gen 1–4 Normal](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Normal.gba) · [Baixar Gen 1–4 Hard](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/Pokemon-Journey-Gen1-4-Hard.gba) · [SHA-256 da publicação](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/games/versions.json)
 
 Na pasta [roms/](../../../roms/README.md), a [Silph](../gen1-4-ocupacao-silph/README.md) sucede a [praia de Moon-Dream](../gen1-4-lavender-lunar/README.md) do #233. Após a Silph, a montagem aplica os [oito ginásios](../gen1-4-plantas/README.md). Em seguida entram [Pallet, Rota 115 e Water Path](../gen1-4-pallet-rota115/README.md) e [Torre Pokémon e Four Island](../gen1-4-rival-torre/README.md). Por fim, o [ajuste de Nicolas](../gen1-4-nicolas/README.md) limita Slam pelo nível do adversário. O par local atual é Normal `669a6326` e Hard `699ee8e2`. Os arquivos desta pasta continuam como bases 172. Confira o manifesto do Pages antes de usar os links públicos.

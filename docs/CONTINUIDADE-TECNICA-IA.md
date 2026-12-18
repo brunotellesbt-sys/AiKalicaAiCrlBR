@@ -1,3 +1,17 @@
+## 18/12/2026 · IA 6 · [Margens, praias e trajetos a pé](../Aqui/ia6-kanto/margens/README.md)
+
+> apenas em uma imagem está tudo certo, que é a rota ao lado de fallabor, onde tem trainers e as arvores estão corretas. o resto cheio de bizarrice pra ser corrigida no porymap. Espero que você seja muito melhor editando com ele. depois irei te pedir mais coisas, por ora, conserte coisas erradas e tampe lugares com pedrinhas que não deveriam ser acessados pela agua, fiquei um tile de distancia de locais assim. além do mais, tem lugares em terra onde eu deveria poder andar, fiquei a 1 tile de distancia também pra te mostrar. espero que seu desempenho de edição e junção pra rom com porymaps seja perfeito, econômico em questão de uso do seu limite também, já que I.A lida melhor com porymaps do que os outros programas.
+>
+> Continue
+>
+> No caso continue fazendo o que te pedi da última vez, use sim como base o pr 282 que está sendo editado, mas faça o que te pedo
+>
+> Pedi*
+
+A [montagem](../mods/hoenn/gen1-4-margens/README.md) parte de b4556e6f do #283, com o Atlas do oeste e o porto de Celadon. A IA 5 encadeou o Continue das margens ao do Atlas sem mudar o terreno do #283. Entregues sete grades, um nadador e o ajuste das janelas de Continue no [projeto do Porymap](../Porymap/README.md) e nas [duas ROMs](../roms/README.md). ZIP 4b51c618, Normal cb4dae97 e Hard 77a44a3f. Os hashes completos estão no [manifesto](../mods/hoenn/gen1-4-margens/manifest.json).
+
+Por edição, 14 posições com saves anteriores, 16 trajetos adicionais e 357 passos no ensaio da balsa e do canal. A rota de referência, os gatilhos de história e o Atlas foram preservados. Permanecem a revisão e o merge dos PRs antes da publicação pelo Pages. Se mudar a base do Atlas ou o par de downloads, reaplicar a grade sobre a nova base e repetir a conferência. A tarefa de abertura e rivais do AVISO-INICIO-E-RIVAL.txt continua separada.
+
 ## 18/12/2026 · IA 1 · [Atlas, costa de Petalburg e Sete Ilhas](../mods/hoenn/gen1-4-atlas-oeste/README.md)
 
 Pedido literal mais recente — “Continue”

@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Sete grades da revisão das margens](../mods/hoenn/gen1-4-margens/README.md).** Abra J1834, J31, J4, J1426, J481, J484 e J853. A posição do nadador está em JourneyAtlasScene048. As 106 entradas externas da tabela de Continue representam a vista dos vizinhos. O projeto mantém o canal e a balsa do #282 e os dois níveis do Atlas do #283. [Conferir no jogo](../Aqui/ia6-kanto/margens/README.md).
+
 **[Baixar o projeto](Journey-Gen1-4.zip)** · [Instalar o editor 6.3.1](../tools/porymap/README.md) · [Índice dos mapas](../tools/porymap/mapas.tsv)
 
 > [!IMPORTANT]
@@ -83,4 +85,4 @@ Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4
 
 O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.052 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
 
-A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.683 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
+A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.688 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.

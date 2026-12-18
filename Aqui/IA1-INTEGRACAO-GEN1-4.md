@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**18/12 · Integração após o #283.** Aplicar [gen1-4-margens](../mods/hoenn/gen1-4-margens/README.md) depois de gen1-4-atlas-oeste. Entrada 63fd8093 / 295f0788, saída cb4dae97 / 77a44a3f. Se a base mudar, remontar o par e conferir o ZIP antes do merge. [Provas das duas edições](ia6-kanto/margens/README.md).
+
 **18/12 · IA 1 · [Atlas do oeste](../mods/hoenn/gen1-4-atlas-oeste/README.md).** Normal `63fd8093` e Hard `295f0788` usam os dois fundos e a posição do jogador após a integração do porto de Celadon (#282). Na montagem, preservar o trecho `0x46E000…0x46E8BF` e as chamadas da foz e do porto de Celadon. Usar as [provas arquivadas](alerta-visual-234/ia1/atlas-oeste/README.md) dos percursos, portos e Sete Ilhas.
 
 **[Aviso permanente #272](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)** · Quando uma entrega depender de outra IA, complete a parte necessária e continue a sua tarefa. Antes de integrar, confira se os PRs relacionados preservam o trabalho de ambas as frentes.

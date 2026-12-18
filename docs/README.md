@@ -1,5 +1,7 @@
 # Pokémon Journey — documentação do jogo
 
+**[Gen 1–4 · Localização das fotos](../Aqui/ia6-kanto/margens/README.md).** Consulte os pontos de Surf, caminhos a pé, posições de retomada e a [montagem das duas edições](../mods/hoenn/gen1-4-margens/README.md).
+
 **[Gen 1–4 · Foz da Rota 114](../Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](../roms/README.md) preservam as 24 insígnias alinhadas no cartão. [Veja a correção dos recifes na saída sul](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).
 
 **[Gen 1–4 · Onde buscar as insígnias](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** Abra **Start → seu nome**. Pressione **← ou →** para ver o líder, o local e se a insígnia ainda falta. R e Select avançam uma página. L volta. No teclado do player, S avança e A volta. [Normal e Hard](../roms/README.md).

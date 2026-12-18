@@ -1,5 +1,7 @@
 # Progressão da campanha e atualizações costeiras
 
+**18/12 · [Margens Gen 1–4](gen1-4-margens/README.md).** A etapa posterior ao Atlas do oeste (#283) encadeia o Continue, mantém a balsa e corrige as posições antigas em água isolada. [Testes com as duas edições](../../Aqui/ia6-kanto/margens/README.md).
+
 **Gen 1–4 · [Pendências de mapas, ginásios, Saffron e rivais](../../Aqui/alerta-visual-234/README.md).** O [caso 13 da Rota 10](../../Aqui/alerta-visual-234/ia1/README.md) recebeu a correção do gráfico dos 17 NPCs na Normal e na Hard. A galeria do #230 preserva os 16 exemplos do alerta #234. O [caso 16 nos portos](../../Aqui/ia6-kanto/chamada-portos/README.md) recebeu a chamada por balsa. O [caso 15 em Saffron](../../Aqui/ia6-kanto/ocupacao-silph/README.md) recebeu o controle da ocupação. Na [Torre Pokémon e em Four Island](../../Aqui/ia6-kanto/torre-four/README.md), o rival aparece no duelo e liga na chegada à ilha. A revisão do #238 continua nas demais fases.
 
 ## Distribuição da Gen 1–4

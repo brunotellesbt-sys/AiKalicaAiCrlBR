@@ -1,5 +1,9 @@
 # Registro de erros
 
+**[18/12 · Frestas na água e passagens em terra](../Aqui/ia6-kanto/margens/README.md).** Ao cruzar de 0.30 para 0.3 em x=5, o chão com desenho de água permitia andar no mar. A altura de água e os recifes corrigem a divisa. Conferir também o retorno com uma bateria anterior, pois a janela salva pode conservar a colisão antiga.
+
+**IA 5 · Integração dos PRs #283 e #284.** Os dois ajustes partiam do #282 e trocavam a mesma chamada em `0x151292`. Manter apenas um deles deixaria saves antigos sem a correção da outra costa. As [margens](../mods/hoenn/gen1-4-margens/README.md) agora chamam o Atlas do oeste em `0x46E030`, que prossegue no porto de Celadon. O [teste](../tools/hoenn/test_gen1_4_margens.py) verifica a sequência nas duas edições.
+
 **18/12 · IA 1 · [Ícones sobre cavernas e posição no Atlas](../Aqui/alerta-visual-234/ia1/atlas-oeste/README.md).** As caixas grandes cobriam entradas e parte das ilhas. A entrada de One Island ainda usava o deslocamento da tabela antiga. A montagem agora protege os pixels das cavernas, limita cada símbolo à área disponível e lê o centro da cidade quando o jogador está em terra. A Rota 104 tem verificação própria de continuidade. No mGBA, espere o fim da rolagem e da placa de rota antes de conferir a posição. No Continue, teste as baterias gravadas nos antigos canais verticais.
 
 **17/12 · IA 2 · [Porymap e ROMs fora de sincronia](../Porymap/README.md)** · Ctrl+S salva os dados do projeto. A ROM continua na versão anterior até a montagem. No teste, salvar uma mudança de colisão em 96.8 faz a comparação com o ZIP anterior falhar em J1835. Depois da montagem a releitura confere nas duas edições. O teste também rejeita IDs de preenchimento entre os bancos gráficos. O par sem a edição experimental conserva Normal `78a573e4` e Hard `0e728a35`.

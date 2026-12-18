@@ -1,5 +1,7 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
+**[18/12 · IA 6 · Casos 03, 05, 10, 12 e divisas do 14](../ia6-kanto/margens/README.md).** Novos limites na Rota 115 e na foz, acesso terrestre em Pallet e correção do Continue. Casos 01 e 02 preservados. Em Lavender Port só muda o piso do terminal, sem alteração de gatilhos do caso 16.
+
 > [!IMPORTANT]
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > **[Caso 10 · Ligação integrada nas duas edições](../provas-ia2-gen1-4/foz/README.md).** A foz publicada termina em 92.69. Preservar as [quatro passagens com retorno](../provas-gen1-4/ia3/rota114/braco/README.md). Não instalar o ensaio de 92.74 na mesma ROM. Reprovar se o recife voltar a bloquear a passagem após Continue, houver uma pedra incompleta ou se o marcador sair do azul na nova faixa. As [162 posições fora da linha](../provas-ia2-gen1-4/piloto-rio-114/FAIXA.md) pertencem ao piloto antigo, que deve permanecer fora das ROMs.
