@@ -43,10 +43,10 @@ def browser_evidence(release):
 
 def stage_lavender_chart(site, variants):
     from verify_atlas_approved_routes import sha
-    chart = ROOT / 'mods/hoenn/gen1-4-lavender-lunar/mapa.png'
+    chart = ROOT / 'mods/hoenn/gen1-4-atlas-oeste/mapa.png'
     digest = sha(chart.read_bytes())
-    if digest != 'b906f34776341fe62d6e68da4d12ee7ba4a743a94a00213d919d5f3cd06a30c5':
-        raise ValueError('Unexpected Gen 1–4 v13 chart')
+    if digest != json.loads((chart.parent/'manifest.json').read_text())['Normal']['atlas_sha256']:
+        raise ValueError('Unexpected Gen 1–4 west coast chart')
     filename = 'atlas-gen1-4.png'
     shutil.copyfile(chart, site / filename)
     for row in variants:

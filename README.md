@@ -26,7 +26,7 @@
 
 Em Saffron, a Equipe Rocket só ocupa a cidade a partir da sexta insígnia de Kanto, com Celadon e as missões regionais concluídas. Os civis voltam após a vitória na Silph.
 
-Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia de Moon-Dream. [Ver o Atlas](mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Conferir o caminho e as capturas no mGBA](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
+Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia de Moon-Dream. [Ver o Atlas](mods/hoenn/gen1-4-atlas-oeste/mapa.png) · [Conferir o caminho e as capturas no mGBA](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
 
 **Six Island nas versões anteriores.** Se o personagem continuar surfando na grama ou andando no mar após carregar uma partida, veja [como desembarcar em Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md).
 

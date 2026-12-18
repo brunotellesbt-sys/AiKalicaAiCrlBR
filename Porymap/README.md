@@ -22,6 +22,12 @@ porymap .local/porymap/minha-copia
 
 O comando `conferir` verifica o SHA-256 de cada ROM, extrai os mapas das duas e compara os arquivos com o ZIP. O comando `exportar` cria uma nova pasta de trabalho. Concilie qualquer diferença com a versão atual antes de editar.
 
+## Mapa-múndi
+
+Em **Tools → Region Map Editor** (Ctrl+M), abra **Background Image**. O projeto contém **Journey 1x** (28 × 14 blocos) e **Journey 2x** (56 × 28 blocos). Cada bloco mede 8 × 8 pixels. Salve os dois níveis separadamente. A montagem interpreta as inversões horizontal e vertical e compara o fundo expandido com cada ROM. Use a paleta existente de 16 cores. O menu em 1× comporta 291 blocos distintos além do transparente.
+
+O World Map da Journey usa uma tabela própria de posições. Ao mover uma cidade ou mudar o traçado, confira também os centros e a projeção em [Atlas do oeste](../mods/hoenn/gen1-4-atlas-oeste/README.md). O campo Location de um mapa isolado não determina o percurso no mar.
+
 ## Levar uma edição para o jogo
 
 1. Confira a `main` e os PRs abertos. Identifique grupo, número, layout, recursos compartilhados e coordenadas. Salve no Porymap com **Ctrl+S** e feche o projeto.
@@ -43,7 +49,7 @@ python3 tools/porymap/migrar.py --roms .local/porymap/saida/roms --zip .local/po
 | Mapas em 100 grupos | 2.050 |
 | Layouts distintos, com grades e bordas | 1.760 |
 | Conjuntos gráficos no editor | 189 |
-| Conexões entre mapas | 1.734 |
+| Conexões entre mapas | 1.732 |
 | Objetos, portas, gatilhos de posição e eventos de cenário | 5.268 + 3.118 + 679 + 1.549 |
 | Pontos de retorno após derrota | 42 |
 | Tabelas nativas de encontros | 654 |

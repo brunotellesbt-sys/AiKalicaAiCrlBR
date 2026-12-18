@@ -4,6 +4,8 @@
 
 ## Gen 1–4 desta revisão
 
+**[Atlas e costa oeste](../mods/hoenn/gen1-4-atlas-oeste/README.md).** Normal `1bbc1e9d` e Hard `c98757e0`. As duas incluem a faixa terrestre da Rota 104, os três portos, a posição nas Sete Ilhas e a rota de Surf até Petalburg Coast. [Mapa em 1×](../mods/hoenn/gen1-4-atlas-oeste/mapa.png) · [Provas das duas edições](../Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) · [Projeto do Porymap](../Porymap/README.md).
+
 **[Guia das 24 insígnias](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md).** Abra o cartão do treinador. Use **← ou →** para consultar cada quadro da página. O cartão mostra o líder, o local e **OK** ou **FALTA**. [Patches para quem já tem o par do #266](../mods/hoenn/gen1-4-guia-insignias/README.md).
 
 **[Câmera da saída sul da Rota 114](../Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).** A água à esquerda do recife já aparece enquanto você desce pelo canal. O caminho continua igual. Para retomar a partida, use Continue com uma cópia do save de bateria.
@@ -30,8 +32,8 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 | Baixar o arquivo da pasta | Início do SHA-256 | O que mudou |
 | --- | --- | --- |
-| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `78a573e4` | Guia das 24 insígnias no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
-| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `0e728a35` | Guia das 24 insígnias no cartão. Foz da Rota 114 aberta, com a vista do mar corrigida. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
+| [Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) | `1bbc1e9d` | Atlas do oeste e passagem de Surf até Petalburg Coast. Guia das 24 insígnias e foz da Rota 114. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Fallarbor, cais de Cinnabar e cinco margens. Limite de Slam de Nicolas. Rival na Torre e chamada em Four Island. Preserva Pallet, Rota 115 e Water Path. Mantém os oito ginásios do #247, a missão da Silph, Moon-Dream e a chamada por balsa. |
+| [Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) | `c98757e0` | Atlas do oeste e passagem de Surf até Petalburg Coast. Guia das 24 insígnias e foz da Rota 114. Insígnias alinhadas no cartão. Recuo de Cinnabar, mata da Rota 104 e volta pelas Rotas 115 e 123. Cais norte de Lavender com 14 casas. Mesma calçada em Fallarbor, cais, margens e limite de Slam. Preserva a Torre e Four Island na dificuldade Hard. |
 
 **[Pallet, Rota 115 e Water Path](../Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama. Faça uma cópia da bateria antiga, abra pelo Continue e salve pelo menu. [Montagem e BPS a partir do #247](../mods/hoenn/gen1-4-pallet-rota115/README.md).
 
@@ -43,7 +45,7 @@ Se você salvou dentro de uma sala antiga, o primeiro Continue leva ao saguão d
 
 **Praia de Moon-Dream.** Guarde uma cópia do save, escolha Continue e salve pelo menu. Saia de Lavender em Surf e contorne os recifes ao norte em direção a leste. A praia leva a Cresselia e Darkrai. A antiga entrada próxima de Five Island leva a Shaymin. As capturas exigem 24 insígnias.
 
-[Atlas da v13](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Montagem sobre o #243](../mods/hoenn/gen1-4-lavender-lunar/README.md) · [Percursos no mGBA](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
+[Atlas atual](../mods/hoenn/gen1-4-atlas-oeste/mapa.png) · [Montagem sobre o #243](../mods/hoenn/gen1-4-lavender-lunar/README.md) · [Percursos no mGBA](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
 
 [Hashes completos](SHA256SUMS) · [BPS da chamada sobre o #240](../mods/hoenn/gen1-4-chamada-portos/README.md) · [BPS após o #230](../mods/hoenn/gen1-4-npc-117/README.md) · [Golpes dos treinadores e BPS](../mods/hoenn/gen1-4-golpes-manuais/README.md) · [Comparação com o #232](../Aqui/ia5-camaras-e-treino/golpes/manuais/README.md) · [Curvas de areia do #232](../mods/hoenn/gen1-4-curvas-praia/README.md) · [Harden e BPS](../mods/hoenn/gen1-4-golpes-iniciais/README.md) · [Retomadas e equipes](../Aqui/integracao-ia1-pos-221/README.md) · [Progressão](../mods/hoenn/gen1-4-rivais-golpes/README.md) · [96 duelos](../Aqui/ia6-kanto/golpes-rivais/README.md)
 

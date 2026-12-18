@@ -1,5 +1,7 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+**18/12 · IA 1 · [Atlas do oeste](../mods/hoenn/gen1-4-atlas-oeste/README.md).** Normal `1bbc1e9d` e Hard `c98757e0` usam os dois fundos e a posição do jogador após o guia das 24 insígnias. Na montagem, preservar o trecho `0x46E000…0x46E8BF` e as chamadas anteriores da foz. Usar as [provas arquivadas](alerta-visual-234/ia1/atlas-oeste/README.md) dos percursos, portos e Sete Ilhas.
+
 **[Editor padrão das seis IAs · Porymap 6.3.1](../tools/porymap/README.md).** Cada IA instala o kit no próprio ambiente. Use uma pasta por tarefa, confira as alterações da grade e teste somente o local editado.
 
 **[Aviso permanente #278 · IAs 1 a 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/278)** · Use o [projeto dos 2.050 mapas](../Porymap/README.md). Toda edição no Porymap exige, no mesmo PR, o ZIP atualizado, Normal e Hard `.gba` em `roms/`, montagem e provas. Confira o par com `python3 tools/porymap/migrar.py conferir`.
