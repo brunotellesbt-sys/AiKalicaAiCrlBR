@@ -1,0 +1,17 @@
+{
+  "arquivos": [
+    "journey/sJourneyGeneration4Pools.json"
+  ],
+  "Normal": {
+    "rom_sha256": "55924f356f99f66594f41062423459df07b4f852d027d353e7f8416d2560ecc8",
+    "parent_sha256": "86a17bac7c89684a352c7d0462f868a07cc63d1d33b2ea00ee003045e232fc7b",
+    "Normal_sha256": "14facf5952c6949230e07bfaea2a4e7b197c56864c9fafb2fe1e3c2c19907516",
+    "Normal-volta_sha256": "7e1e61fed09ae1af87509d234de28db9886500eeff6b924d91f4e43005a9fa4e"
+  },
+  "Hard": {
+    "rom_sha256": "1e87c08791f6470e10762dac406d50b6068aac74920b5a74d04013f1e404aa2d",
+    "parent_sha256": "db9e93e49c2c60e011d373266f17c41e8f34efd5ee44dfc5ec2e716c1a92e1e4",
+    "Hard_sha256": "885e4b2c0b4e558330d7ecfd9fc44c6fb8081c9415ef980bae4833844703ad35",
+    "Hard-volta_sha256": "6c29e76d488ab099de4e4c56015ba2edcf82f83aec0a3ae084bcd47e69b87e81"
+  }
+}

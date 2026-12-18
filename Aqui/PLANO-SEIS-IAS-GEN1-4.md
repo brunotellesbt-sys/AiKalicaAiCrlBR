@@ -1,5 +1,7 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+**18/12 · IA 1 · [Encontros por rota e porcentagens](../mods/hoenn/gen1-4-encontros/README.md).** Após o #290, aplique [praias e cais](../mods/hoenn/gen1-4-praias/README.md) e depois os encontros. Normal `55924f35` e Hard `1e87c087` usam a mesma distribuição. Preserve a retomada do cais e as [provas de Surf e divisas](alerta-visual-234/ia1/praias/README.md).
+
 **18/12 · IA 5 · [Atlas, bases e ledges](ia5-camaras-e-treino/sem-bases/README.md).** A montagem após Pallet inclui o zoom sem reserva dinâmica, as 13 rotas sem entradas de bases e a retirada dos desníveis. Nas próximas edições, partir do ZIP atualizado e manter a passagem nos dois sentidos. As provas anteriores dos casos 03 e 10 continuam sendo a referência para a costa das Rotas 115 e 114.
 
 **18/12 · IA 6 · [Pallet, casos 05 e 12](ia6-kanto/pallet-lago/README.md).** Revisão local das árvores, borda, acesso a pé e desembarque após o #288. A [montagem](../mods/hoenn/gen1-4-pallet-lago/README.md) inclui as baterias antigas na verificação das duas edições. A publicação no player depende do merge e do Pages.

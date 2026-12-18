@@ -6,6 +6,8 @@ import sys
 from struct import unpack_from
 import unittest
 
+from gen1_4_downloads import rom_at_layer
+
 ROOT = Path(__file__).resolve().parents[2]
 PROOF = ROOT / "Aqui/provas-ia2-gen1-4/retornos-258"
 # O verificador também funciona como CLI e importa os leitores do próprio lote.
@@ -19,12 +21,20 @@ finally:
 class ReturnPaths(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.rom = (ROOT / "roms/Pokemon-Journey-Gen1-4-Normal.gba").read_bytes()
+        cls.rom = rom_at_layer(ROOT, "Normal", "gen1-4-sem-bases")
         cls.pairs = C["targets"]("Normal")
         cls.routes = C["rows"]("desvios.tsv")
 
     def setUp(self):
         self.room = C["rooms"](self.rom)
+
+    def test_current_rooms_after_ledge_removal(self):
+        keys = set(self.pairs) | {(int(r["grupo"]), int(r["mapa"])) for r in self.routes}
+        for edition in ("Normal", "Hard"):
+            baseline = C["rooms"](rom_at_layer(ROOT, edition, "gen1-4-sem-ledges"))
+            current = C["rooms"](rom_at_layer(ROOT, edition, "gen1-4-encontros"))
+            for key in keys:
+                self.assertEqual(vars(baseline(key)), vars(current(key)), (edition, key))
 
     def test_recorded_transitions_and_planned_detours(self):
         recorded = {
