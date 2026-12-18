@@ -32,6 +32,7 @@ class Porto(TestCase):
     def test_two_editions_and_porymap(self):
         with ZipFile(ROOT / "Porymap/Journey-Gen1-4.zip") as project:
             for ed in META:
+                current = (ROOT / 'roms' / f'Pokemon-Journey-Gen1-4-{ed}.gba').read_bytes()
                 rom = rom_at_layer(ROOT, ed, PACK.name)
                 original = M["parent"](rom, ed)
                 self.assertEqual(M["install"](original, ed), rom)
@@ -51,7 +52,8 @@ class Porto(TestCase):
                         F[plan](expected)
                     self.assertEqual(grid(rom, key), expected)
                     layer = project.read(f"data/layouts/J{lid}/map.bin")
-                    for y, row in enumerate(expected):
+                    # O ZIP acompanha as ROMs atuais. A grade do #282 é verificada acima.
+                    for y, row in enumerate(grid(current, key)):
                         self.assertEqual(
                             tuple(row),
                             unpack_from(f"<{len(row)}H", layer, 2 * y * len(row)),
