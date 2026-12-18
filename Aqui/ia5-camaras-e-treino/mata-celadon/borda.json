@@ -1,0 +1,46 @@
+{
+  "Normal": {
+    "roms": {
+      "gen1-4-guia-insignias": "78a573e4783b41485178945c4736c6e485b198df27da4f798a9bab69c52e3d09",
+      "gen1-4-patio-celadon": "3c69e93617b6eb05459356d3a4c4e8663633794b64af72a532ed280caf79b750",
+      "gen1-4-mata-celadon": "dbb04e9fd24b8c69ae0c501cc1b7f763bb5c2c325662b56e0e69db66af1fcd51"
+    },
+    "consultas": 4050,
+    "borda": 1098,
+    "alteradas": 413,
+    "agua_anterior": {
+      "0x1d9": 189,
+      "0x12b": 224
+    },
+    "grade_identica": true,
+    "mata_original": true,
+    "blocos_finais": {
+      "0x15": 292,
+      "0x14": 275,
+      "0x1d": 274,
+      "0x1c": 257
+    }
+  },
+  "Hard": {
+    "roms": {
+      "gen1-4-guia-insignias": "0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0",
+      "gen1-4-patio-celadon": "52b6b5e3ac1981199318bb3f81a39457ae96558159f50a853f4eba3e1919e20a",
+      "gen1-4-mata-celadon": "097da55fa525eddb49f23219bc806dd38d4bb009e312d1562f524bd4ff52d06f"
+    },
+    "consultas": 4050,
+    "borda": 1098,
+    "alteradas": 413,
+    "agua_anterior": {
+      "0x1d9": 189,
+      "0x12b": 224
+    },
+    "grade_identica": true,
+    "mata_original": true,
+    "blocos_finais": {
+      "0x15": 292,
+      "0x14": 275,
+      "0x1d": 274,
+      "0x1c": 257
+    }
+  }
+}

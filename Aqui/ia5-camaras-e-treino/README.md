@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[Mata de Celadon](mata-celadon/README.md).** Quatro posições no mGBA, antes e depois, e comparação do limite de mapa com a versão anterior ao porto.
+
 **[Celadon · Pátio e praia](patio-celadon/README.md).** Três posições nas duas edições, com ida e volta e testes de Continue.
 
 **[15/12 · Equipe de Nicolas](golpes/nicolas/README.md).** O registro 3358 recebeu Knock Off antes do nível 47 nas duas edições. O mGBA confirmou os limites e a retomada pelo menu. Restam 384 sinalizações na amostra de treinadores. Os [percursos de costa](habitats-234/README.md) passaram novamente com as duas ROMs.

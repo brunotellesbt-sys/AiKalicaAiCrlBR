@@ -1,5 +1,7 @@
 # Celadon · encontro do pátio com a grama e pedras da praia
 
+**[Limite sul e oeste da cidade](../../Aqui/ia5-camaras-e-treino/mata-celadon/README.md).** A mata da cidade se repete além da última linha e à esquerda do ginásio. A ligação com o canal começa na coluna 32. A correção foi validada no mGBA e por comparação das 1.098 posições de borda com a versão anterior ao porto. A comparação do mapa interno por si só deixa esse trecho fora da imagem.
+
 [Ver as três posições no mGBA](../../Aqui/ia5-camaras-e-treino/patio-celadon/README.md) · [Grade e bancos](../../mods/hoenn/gen1-4-patio-celadon/README.md)
 
 Em [Celadon](../../Aqui/ia5-camaras-e-treino/patio-celadon/celadon.png), a rua vira para o sul em frente às flores. A faixa branca de três células usa cantos internos na entrada e na saída. Os blocos de borda acompanham a grama e o piso fica contínuo no meio do cruzamento.

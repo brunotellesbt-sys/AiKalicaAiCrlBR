@@ -1,3 +1,11 @@
+## 18/12/2026 · IA 5 · [Mata de Celadon](../Aqui/ia5-camaras-e-treino/mata-celadon/README.md)
+
+> Pq enfiou água aqui? Aqui é só árvore, limite de mapa, sem sentido isso. Essa área é inacessível, deve permanecer só árvore.
+
+A [correção da câmera](../mods/hoenn/gen1-4-mata-celadon/README.md) restaura a mata no sul e oeste de Celadon sobre o #286. Normal `dbb04e9f` e Hard `097da55f`. O projeto Porymap `5de058f4` manteve os mesmos bytes. As 413 posições externas com água voltaram a exibir árvores. A ligação real com o porto continua livre.
+
+O [teste no mGBA](../Aqui/ia5-camaras-e-treino/mata-celadon/mgba.zip) usa baterias preparadas, quatro pontos por edição e Continue antigo e novo. O [teste da câmera](../Aqui/ia5-camaras-e-treino/mata-celadon/borda.json) compara as versões antes do porto, do #286 e desta revisão. A validação de campo se limita à área da borda e à saída para o porto. Após o merge, conferir os downloads do Pages. As tarefas do aviso #285 seguem com seus responsáveis.
+
 ## 18/12/2026 · IA 5 · [Pátio e praia de Celadon](../Aqui/ia5-camaras-e-treino/patio-celadon/README.md)
 
 > Faltou a pedra de 4 tiles tampando dos dois lados em frente aonde meu personagem está. Além disso, defeito de tile no pátio branco com intersecção com grama, e linha verde no meio do pátio branco.
