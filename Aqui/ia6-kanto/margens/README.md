@@ -8,7 +8,7 @@ O recife fecha a fresta na foz da Rota 114 e o braço sem saída da Rota 115. Pa
 
 ## Comparação no mGBA
 
-As imagens da esquerda são do #282 em `acc0d6b2`. As da direita mostram a mesma bateria retomada na edição corrigida. Na foz, o jogo recoloca o jogador acima da barreira nova.
+As imagens da esquerda são do #283 em `b4556e6f`. As da direita mostram a mesma bateria retomada na edição corrigida. Na foz, o jogo recoloca o jogador acima da barreira nova.
 
 | Trecho | Antes | Depois |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Em cada edição, o [ensaio de campo](campo.py) prepara a posição na ROM anter
 
 Os 16 trajetos adicionais incluem quatro divisas de ida e volta com Surf ativo. Os arquivos `trajetos.json` usam `!` para a próxima tentativa bloqueada. O ensaio do porto sai de (46,36) em Celadon e retorna ao mesmo ponto. Inclui a casa, três viagens de balsa com retorno, as quatro batalhas, a praia, os dois níveis do Atlas e cinco retomadas. O ZIP guarda PNGs e registros JSON separados por edição e por etapa. Não inclui baterias.
 
-Com as ROMs do #282 em `$tmp/base`, como na [montagem](../../../mods/hoenn/gen1-4-margens/README.md), e a biblioteca de desenvolvimento do mGBA 0.10.5 instalada, execute na raiz do repositório.
+Com as ROMs do #283 em `$tmp/base`, como na [montagem](../../../mods/hoenn/gen1-4-margens/README.md), e a biblioteca de desenvolvimento do mGBA 0.10.5 instalada, execute na raiz do repositório.
 
 ```sh
 qa=Aqui/ia6-kanto/margens
@@ -58,4 +58,6 @@ done
 
 ## Resultado da montagem
 
-As duas ROMs abriram no player local e coincidem byte a byte com os arquivos de `roms/`. Passaram 95 testes da Gen 1–4 e 13 do Porymap. O conferidor leu 11.683 arquivos, 2.052 mapas, 1.761 layouts e 10.623 eventos. O ZIP do projeto tem SHA-256 `618f97aafdc10f77527bd6e38c218ca07db78b64605611eedf0fae88488ae85e`. A [lista de hashes das ROMs](../../../roms/SHA256SUMS) identifica as duas edições. Cada edição tem 124 capturas no arquivo de provas.
+A IA 5 refez o lote no Porymap 6.3.1 após integrar o Atlas do oeste do #283. As capturas desta página e os registros do mGBA correspondem à Normal `cb4dae97` e à Hard `77a44a3f`. O ensaio do canal usa uma bateria preparada com 24 insígnias, repelente e reforço temporário da equipe nas batalhas. As edições distribuídas não contêm esses recursos de teste.
+
+As duas ROMs abriram no player local e coincidem byte a byte com os arquivos de `roms/`. Passaram 100 testes da Gen 1–4 e 14 do Porymap. O conferidor leu 11.688 arquivos, 2.052 mapas, 1.761 layouts e 10.623 eventos. O ZIP do projeto tem SHA-256 `4b51c618d9e2b7f3587f80b2b205828dd6f83b9a5764e6522e835a80c132522d`. A [lista de hashes das ROMs](../../../roms/SHA256SUMS) identifica as duas edições. Cada edição tem 124 capturas no arquivo de provas.

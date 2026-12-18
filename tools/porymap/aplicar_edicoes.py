@@ -3,6 +3,7 @@
 import json
 from struct import pack_into, unpack_from
 
+from atlas_journey import patch_atlas
 from campanha import Campaign, EVENTS
 from mapa import edits, pointer, terrain
 
@@ -56,7 +57,7 @@ def patch(source, folder, changes):
     game = Campaign(source)
     data = bytearray(source)
     paths = {f"data/maps/{name}/map.json": k for k, name in game.names.items()}
-    for name in sorted(changes):
+    for name in sorted(changes - patch_atlas(data, folder, changes)):
         file = folder / name
         if name in paths:
             patch_events(data, game, paths[name], json.loads(file.read_bytes()))

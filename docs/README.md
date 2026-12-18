@@ -24,7 +24,7 @@
 
 **Saffron e a Silph.** Antes da missão é possível cruzar a cidade e visitar o saguão. A [progressão](badge-story.md) e os [testes nas duas edições](../Aqui/ia6-kanto/ocupacao-silph/README.md) mostram o acesso aos andares e a volta após uma derrota.
 
-**Cresselia, Darkrai e Shaymin na Gen 1–4.** Saia do porto de Lavender usando Surf, vá para o norte e vire a leste junto aos recifes. Desembarque na areia e entre na caverna para encontrar Cresselia e Darkrai. A entrada marítima perto de Five Island agora leva a Shaymin. Você precisa de 24 insígnias para as capturas. [Mapa](../mods/hoenn/gen1-4-lavender-lunar/mapa.png) · [Imagens do percurso](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
+**Cresselia, Darkrai e Shaymin na Gen 1–4.** Saia do porto de Lavender usando Surf, vá para o norte e vire a leste junto aos recifes. Desembarque na areia e entre na caverna para encontrar Cresselia e Darkrai. A entrada marítima perto de Five Island agora leva a Shaymin. Você precisa de 24 insígnias para as capturas. [Mapa](../mods/hoenn/gen1-4-atlas-oeste/mapa.png) · [Imagens do percurso](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
 
 [Resultados da publicação do #230 e dos saves](../Aqui/integracao-ia1-pos-228/README.md). Naquela versão, a entrada de Moon-Dream ainda ficava em Five Island. A [transferência para Lavender](design/ia4-transferencia-lunar-gen1-4.md) foi integrada na v13.
 

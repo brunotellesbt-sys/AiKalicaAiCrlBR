@@ -1,4 +1,4 @@
-"""Integração das margens depois do porto de Celadon."""
+"""Integração das margens depois do Atlas da costa oeste e do porto de Celadon."""
 from collections import defaultdict
 from hashlib import sha256
 import json
@@ -9,6 +9,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
+# O Atlas do #283 já encadeia o Continue do porto de Celadon.
+ATLAS_RESUME = 0x46E030
 
 
 def transform(source, edition, inverse):
@@ -54,8 +56,8 @@ def tables():
 def continue_patch(source, code):
     call = run_path(str(HERE / "hooks.py"))["call"]
     data = bytearray(source)
-    if data[0x151292:0x151296] != call(0x4e6c00):
-        raise ValueError("Conferir a cadeia de Continue do porto de Celadon")
+    if data[0x151292:0x151296] != call(ATLAS_RESUME):
+        raise ValueError("Conferir a cadeia de Continue do Atlas da costa oeste")
     data[0x151292:0x151296] = call(0x4ef900)
     first, second = tables()
     for start, end, body in [(0x4ef900, 0x4f0000, code),
@@ -75,7 +77,7 @@ def build(base, project, output):
     from zipfile import ZipFile
 
     source = migrar.pair(base)
-    code = run_path(str(HERE / "hooks.py"))["compile_hook"](0x4e7920)
+    code = run_path(str(HERE / "hooks.py"))["compile_hook"](0x4e7920, ATLAS_RESUME)
     with TemporaryDirectory() as tmp:
         ref, rebuilt, folder = (Path(tmp)/p for p in ("base", "leitura", "edicao"))
         with ZipFile(project) as z:

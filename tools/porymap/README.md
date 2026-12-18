@@ -42,6 +42,8 @@ python3 tools/porymap/editar.py .local/porymap/teste tools/porymap/exemplo.json 
 
 ### Integração com a Gen 1–4
 
+O [Region Map Editor](../../Porymap/README.md#mapa-múndi) inclui os fundos 1× e 2×. [atlas_journey.py](atlas_journey.py) exporta os blocos, remonta a imagem com as inversões salvas e compara os pixels nas duas edições. A posição do jogador continua a cargo da rotina de campo da Journey.
+
 A preparação verifica os hashes, a grade e a borda da Normal e da Hard. O índice de cabeçalhos detecta grades compartilhadas. A oficina extrai da Normal apenas o terreno solicitado, com paletas estáticas e bancos até o maior metatile usado na grade ou na borda. Há suporte a Emerald e FireRed. Se houver compartilhamento, isole o layout com a montagem do projeto antes de editar. Preserve as configurações e os eventos do projeto-fonte completo.
 
 O comando `alteracoes` produz JSON com as coordenadas e palavras antes e depois. Ele rejeita troca de base, dimensões ou borda. A oficina parcial serve para a grade, colisão e altura. Os campos de eventos da oficina ficam vazios. O relatório não importa mudanças de scripts, conexões, paletas, eventos ou tilesets. Para esses recursos, use o projeto-fonte completo e as ferramentas de integração da campanha.

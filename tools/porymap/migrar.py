@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from bancos import write_banks
+from atlas_journey import export_atlas, verify_atlas
 from campanha import Campaign, EVENTS, ROOT
 from projeto import project, write
 from objetos import frames, write_frames
@@ -97,6 +98,7 @@ metatile_attributes_size=4
         formats[lid] = "FRLG" if fr else "Emerald"
     write(root, "data/layouts/layouts.json", dict(layouts_table_label="gMapLayouts", layouts=layouts))
     write_banks(root, normal.resources)
+    export_atlas(root, roms, write)
     write(root, "include/constants/metatile_behaviors.h",
           Path(__file__).with_name("metatile_behaviors.h").read_bytes())
     sprites = same(dict(frames(normal)), dict(frames(hard)), "gráficos de campo")
@@ -224,7 +226,7 @@ def build(workspace, output, roms, archive=ARCHIVE):
         changes = differences(ref, workspace)
         final = {ed: patch(data, workspace, changes) for ed, data in roms.items()}
         export(rebuilt, final)
-        missing = differences(rebuilt, workspace)
+        missing = differences(rebuilt, workspace) - verify_atlas(workspace, rebuilt, final, changes)
         if missing:
             raise ValueError(f"Alteração sem correspondência na ROM em {min(missing)}")
         if changes and any(final[ed] == roms[ed] for ed in EDITS):

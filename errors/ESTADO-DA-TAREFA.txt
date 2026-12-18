@@ -8,9 +8,23 @@
 >
 > Pedi*
 
-A [montagem](../mods/hoenn/gen1-4-margens/README.md) parte de acc0d6b2 do #282, com a nova casa, a balsa e o canal. Entregues sete grades, um nadador e o ajuste das janelas de Continue no [projeto do Porymap](../Porymap/README.md) e nas [duas ROMs](../roms/README.md). ZIP 618f97aa, Normal 915c9862 e Hard e6bafeee. Os hashes completos estão no [manifesto](../mods/hoenn/gen1-4-margens/manifest.json).
+A [montagem](../mods/hoenn/gen1-4-margens/README.md) parte de b4556e6f do #283, com o Atlas do oeste e o porto de Celadon. A IA 5 encadeou o Continue das margens ao do Atlas sem mudar o terreno do #283. Entregues sete grades, um nadador e o ajuste das janelas de Continue no [projeto do Porymap](../Porymap/README.md) e nas [duas ROMs](../roms/README.md). ZIP 4b51c618, Normal cb4dae97 e Hard 77a44a3f. Os hashes completos estão no [manifesto](../mods/hoenn/gen1-4-margens/manifest.json).
 
-Por edição, 14 posições com saves anteriores, 16 trajetos adicionais e 357 passos no ensaio da balsa e do canal. A rota de referência, os gatilhos de história e o Atlas foram preservados. Permanecem a revisão e o merge dos PRs antes da publicação pelo Pages. Se mudar a base do porto ou o par de downloads, reaplicar a grade sobre a nova base e repetir a conferência. A tarefa de abertura e rivais do AVISO-INICIO-E-RIVAL.txt continua separada.
+Por edição, 14 posições com saves anteriores, 16 trajetos adicionais e 357 passos no ensaio da balsa e do canal. A rota de referência, os gatilhos de história e o Atlas foram preservados. Permanecem a revisão e o merge dos PRs antes da publicação pelo Pages. Se mudar a base do Atlas ou o par de downloads, reaplicar a grade sobre a nova base e repetir a conferência. A tarefa de abertura e rivais do AVISO-INICIO-E-RIVAL.txt continua separada.
+
+## 18/12/2026 · IA 1 · [Atlas, costa de Petalburg e Sete Ilhas](../mods/hoenn/gen1-4-atlas-oeste/README.md)
+
+Pedido literal mais recente — “Continue”
+
+Última correção solicitada — “eu não quero blocos com branco dentro e você ultrapassou cavernas e outras coisas no mapa com esses blocos. deixando ilhas confusas, diminua nas ilhas, você fez besteira na ilha com duas cavernas lá embaixo, tirou uma faixa de terra em cima e deixou bugada, a ilha a direita dela e a de cima - direita também.”
+
+Concluído na montagem sobre `d81ac1f2` — [Atlas](../mods/hoenn/gen1-4-atlas-oeste/mapa.png) nos dois níveis, posição em terra, portos e mar, faixa de terra entre Rustboro e Petalburg, foz curta e costa com ligação horizontal e retorno ao sul. As duas ROMs e o ZIP do Porymap pertencem à mesma versão. Os arquivos de origem da Gen 1–9 e TESTE foram preservados.
+
+- Normal `63fd8093885e7f08185357e743186842da66b0683ea13f771478e989809183ed`
+- Hard `295f0788d0a17fa3ec251b3a1fc71ed46ea15afd832d532c77335ed6e5d29a9f`
+- Atlas `1a25b7fa27dc71c9f04ef79879c5734b773415d9f16fb276cd9b9145f9eeae39`
+
+[Provas do mGBA](../Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) · [Montagem e BPS](../mods/hoenn/gen1-4-atlas-oeste/manifest.json) · [Downloads](../roms/README.md). Os percursos cobrem os trechos editados. O início de cada caso usa uma cópia de bateria preparada. A validação de publicação é separada. Após o merge, conferir o workflow Pages e comparar as duas ROMs e o Atlas publicados com esses hashes.
 
 ## 17/12/2026 · IA 4 · [Guia das 24 insígnias](../Aqui/provas-gen1-4/ia4/guia-insignias/README.md)
 

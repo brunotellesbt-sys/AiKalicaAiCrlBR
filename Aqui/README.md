@@ -1,6 +1,8 @@
 # Onde começar com as seis IAs da Gen 1–4
 
-**[18/12 · IA 6 · Pedras, praias e passagens a pé](ia6-kanto/margens/README.md).** As capturas mostram a comparação com o #282 já com a balsa, o nadador reposicionado e os trajetos preservados. [Grade e montagem](../mods/hoenn/gen1-4-margens/README.md).
+**[18/12 · IA 6 · Pedras, praias e passagens a pé](ia6-kanto/margens/README.md).** As capturas mostram a comparação com o #283 já com a balsa, o nadador reposicionado e os trajetos preservados. [Grade e montagem](../mods/hoenn/gen1-4-margens/README.md).
+
+**18/12 · IA 1 · [Atlas do oeste](../mods/hoenn/gen1-4-atlas-oeste/README.md).** Normal `63fd8093` e Hard `295f0788` usam os dois fundos e a posição do jogador após a integração do porto de Celadon (#282). Na montagem, preservar o trecho `0x46E000…0x46E8BF` e as chamadas da foz e do porto de Celadon. Usar as [provas arquivadas](alerta-visual-234/ia1/atlas-oeste/README.md) dos percursos, portos e Sete Ilhas.
 
 > [!IMPORTANT]
 > **[Aviso permanente #272 para as seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)** · Se depender de outra IA, confira o que já foi feito, conclua a parte necessária e siga com a sua tarefa. [Orientações para a equipe](PLANO-SEIS-IAS-GEN1-4.md).

@@ -51,6 +51,23 @@ class Margens(TestCase):
                                        "37.0":30, "37.3":3, "76.17":41, "93.9":44})
             self.assertEqual(windows, 106)
 
+    def test_continue_and_west_atlas(self):
+        call = run_path(str(PACK / "hooks.py"))["call"]
+        read = run_path(str(ROOT / "tools/porymap/atlas_journey.py"))["read"]
+        for ed in ("Normal", "Hard"):
+            rom = rom_at_layer(ROOT, ed, PACK.name)
+            base = M["parent"](rom, ed)
+            self.assertEqual(base, rom_at_layer(ROOT, ed, "gen1-4-atlas-oeste"))
+            self.assertEqual(base[0x151292:0x151296], call(0x46E030))
+            self.assertEqual(rom[0x151292:0x151296], call(0x4EF900))
+            # Os dois saltos Thumb seguem para o Atlas e depois para Celadon.
+            self.assertEqual(unpack_from("<I", rom, 0x4EF920)[0], 0x0846E031)
+            self.assertEqual(unpack_from("<I", rom, 0x46E048)[0], 0x084E6C01)
+            self.assertEqual(rom[0x46E000:0x46E8C0], base[0x46E000:0x46E8C0])
+            self.assertEqual(rom[0x17AF96:0x17AF9A], base[0x17AF96:0x17AF9A])
+            for scale in (1, 2):
+                self.assertEqual(read(rom, scale), read(base, scale))
+
     def test_mgba(self):
         with ZipFile(PROOF / "provas.zip") as z:
             for ed in ("Normal", "Hard"):

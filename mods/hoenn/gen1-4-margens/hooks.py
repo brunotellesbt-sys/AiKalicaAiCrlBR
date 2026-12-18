@@ -4,7 +4,7 @@ from subprocess import run
 from tempfile import TemporaryDirectory
 
 
-def compile_hook(data):
+def compile_hook(data, previous):
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
 
@@ -38,7 +38,7 @@ entry:
     pop {{r0-r3}}
     pop {{r3}}
     mov lr,r3
-    ldr r3,=0x084e6c01
+    ldr r3,={0x08000001 + previous}
     bx r3
 .ltorg
 """)
