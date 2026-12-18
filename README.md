@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Mapa e caminhos](Aqui/ia5-camaras-e-treino/sem-bases/README.md).** O zoom usa memória reservada. As rotas perderam as entradas das bases secretas e os antigos desníveis de salto agora permitem a volta a pé. [Normal e Hard](roms/README.md).
+
 **[Gen 1–4 · Porto de Pallet](Aqui/ia6-kanto/pallet-lago/README.md).** Saia da água no lado oeste e caminhe pelas tábuas até a porta. O gramado contorna o prédio e as árvores ao sul têm copas inteiras.
 
 **[Gen 1–4 · Novo Jogo](Aqui/alerta-visual-234/ia1/abertura/README.md).** Responda **BOY** para escolher Red ou Brendan e **GIRL** para escolher Leaf ou May. Oak usa a mesma bolsa de Birch. Depois do inicial, o pai entrega a Good Rod em casa ou a envia ao laboratório em Pallet e Littleroot.

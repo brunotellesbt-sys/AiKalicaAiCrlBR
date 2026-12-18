@@ -67,7 +67,11 @@ class CampaignProject(unittest.TestCase):
     def test_all_maps_and_aliases(self):
         for ed, rom in self.roms.items():
             game = Campaign(rom)
-            self.assertEqual((len(game.names), len(game.layouts)), (2052, 1761), ed)
+            self.assertEqual((len(game.names), len(game.layouts)), (2028, 1737), ed)
+            self.assertFalse(any(g == 25 and n < 24 for g, n in game.names))
+            self.assertEqual(game.names[25, 40], "InsideOfTruck")
+            self.assertEqual(sum(g == 25 for g, n in game.names), 37)
+            self.assertFalse(any(197 <= lid <= 220 for lid in game.layouts))
             self.assertEqual(game.lids[96, 8], 1835)
             self.assertEqual(game.lids[96, 9], 1836)
             self.assertEqual(game.lids[96, 10], game.lids[76, 41])
@@ -160,7 +164,7 @@ export function onMapOpened(name) {{
     if (name !== "{START}" || map.getWidth() !== 7 || map.getHeight() !== 31) return;
     const names = new Set(utility.getMapNames());
     if ({json.dumps(names)}.some(n => !names.has(n))) throw new Error("Mapa ausente");
-    if (utility.getLayoutNames().length !== 1761 || utility.getTilesetNames().length !== 190) return;
+    if (utility.getLayoutNames().length !== 1737 || utility.getTilesetNames().length !== 183) return;
     if (map.getNumPrimaryTilesetMetatiles() !== 512 || map.getMetatileBehavior(44) !== 21) return;
     if (map.getMetatileBehaviorName(44) !== "MB_OCEAN_WATER") return;
     if (map.getBlock(1,1).rawValue !== {old}) return;
