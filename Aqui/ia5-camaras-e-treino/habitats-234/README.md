@@ -1,5 +1,7 @@
 # IA 5 · Onde ainda é possível capturar após o alerta #234
 
+**19/12 · [Repelentes](../../../mods/hoenn/gen1-4-repel/README.md).** A regressão confere a distribuição do #291 e usa as tabelas históricas sobre o terreno da versão em teste. O par novo conserva os três conjuntos de dados de encontros, habitats e pontos da Pokédex.
+
 **18/12 · [Guia atual de encontros](../../../mods/hoenn/gen1-4-encontros/README.md).** Os pesos e habitats das rotas mudaram. Para o novo par, a regressão reconstrói a distribuição e confere as amostras antigas no par anterior. Os [sorteios das novas ROMs](../../../mods/hoenn/gen1-4-encontros/TECNICO.md) são registrados por método e fase.
 
 **18/12 · [Canal de Pallet após o #288](../../ia6-kanto/pallet-lago/README.md).** O trecho horizontal do #248 agora é gramado. Para as edições com piso no porto, use o percurso vertical em x=10, de y=29 a y=23. A nova prova registra Pelipper, captura, Continue e retorno à Rota 21 Norte. Os percursos abaixo pertencem às versões indicadas.
