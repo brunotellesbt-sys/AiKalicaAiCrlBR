@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**19/12 · IA 1 · [Contorno de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · Após o Atlas do #296, Normal `f522dab2` e Hard `88f16c2a`. O Porymap e o mGBA conferiram 11.504 blocos em 437 mapas. Preservar o canal de Petalburg, a borda da câmera em `0x477C00` e a tabela de Continue em `0x50C200`.
+
 **19/12 · IA 5 · [Atlas e acesso norte a Petalburg Coast](ia5-camaras-e-treino/atlas-petalburg/README.md)** · Depois do #295, aplicar [gen1-4-atlas-petalburg](../mods/hoenn/gen1-4-atlas-petalburg/README.md). Normal `caf547ce` e Hard `9c46c5d1`. Preservar J1514, J1537 e J1549, o código de `0x4EAE00` até antes de `0x4EB000` e as duas escalas do Atlas. O player usa a imagem desta etapa.
 
 **19/12 · IA 5 · [Museu de Fallarbor, Norman e Wally](ia5-camaras-e-treino/wally/README.md)** · Após o #294, aplicar [gen1-4-wally](../mods/hoenn/gen1-4-wally/README.md). Normal `aa9d0658` e Hard `8add2c81`. Preservar 96.11 (J871), a flag 0x1054, as equipes 1768 e 1761 e as seis grades do ZIP.

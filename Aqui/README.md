@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[Gen 1–4 · Rotas de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · O mar ficou livre de blocos de pedras repetidas. Na Rota 104, uma única fileira marca o limite junto ao barco. O canal norte de Petalburg Coast mantém cinco casas de largura.
+
 **[Pokémon Fire Emerald · Gen 1–4](../mods/hoenn/gen1-4-fire-emerald/README.md)** · Use A ou START na abertura. SELECT deixou de trocar a versão. Após escolher o inicial, fale com o pai em casa para receber a Good Rod. Em Littleroot, fale com a mãe.
 
 **[Gen 1–4 · Repelentes sem insígnias](../mods/hoenn/gen1-4-repel/README.md)** · Repel ₽200, Super Repel ₽350 e Max Repel ₽450. Ao terminar o efeito, “Use another?” permite repetir o mesmo tipo. No e B encerram o efeito sem gastar outra unidade.

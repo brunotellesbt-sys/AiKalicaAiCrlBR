@@ -1,3 +1,5 @@
+**19/12 · IA 1 · [Contorno de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · Após o Atlas do #296, Normal `f522dab2` e Hard `88f16c2a`. O Porymap e o mGBA conferiram 11.504 blocos em 437 mapas. Preservar o canal de Petalburg, a borda da câmera em `0x477C00` e a tabela de Continue em `0x50C200`.
+
 **19/12 · IA 5 · [Atlas e Petalburg Coast](../Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Gen 1–4 após o #295.
 
 > Tem conflitos, conserte essa parte do mapa, pacifidilog. Parece que a rota de surf tá cortada. Coloque borda preta em todos os blocos de cities e towns. E as cavernas coloque marrom e com formato de caverna. A petalburg coast também deve poder ser acessada pela rota horizontal ali ao lado, crie um acesso.

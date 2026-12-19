@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Rotas de Surf](mods/hoenn/gen1-4-mar-aberto/README.md)** · O mar ficou livre de blocos de pedras repetidas. Na Rota 104, uma única fileira marca o limite junto ao barco. O canal norte de Petalburg Coast mantém cinco casas de largura.
+
 **[Gen 1–4 · Atlas e Petalburg Coast](Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na rota horizontal ao norte da costa, passe entre os recifes e siga para o sul. [O Atlas](mods/hoenn/gen1-4-atlas-petalburg/atlas.png) liga o traço de Surf a Pacifidlog e mostra cidades e vilas com contorno preto e cavernas com arcos marrons.
 
 **[Gen 1–4 · Museu de Fallarbor e Wally](Aqui/ia5-camaras-e-treino/wally/README.md)** · À esquerda do ginásio, pague ₽100 e ouça a história de Scyther para ganhar a Black Augurite. Em Petalburg, Norman apresenta Wally para um duelo. Em Lilycove, Wally lidera o ginásio de Fada.
