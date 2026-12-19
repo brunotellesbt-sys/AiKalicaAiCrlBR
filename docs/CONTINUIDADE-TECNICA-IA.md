@@ -1,3 +1,11 @@
+**19/12 · IA 5 · [Atlas e Petalburg Coast](../Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Gen 1–4 após o #295.
+
+> Tem conflitos, conserte essa parte do mapa, pacifidilog. Parece que a rota de surf tá cortada. Coloque borda preta em todos os blocos de cities e towns. E as cavernas coloque marrom e com formato de caverna. A petalburg coast também deve poder ser acessada pela rota horizontal ali ao lado, crie um acesso.
+
+O #295 incorporou o #294, Seven Island e a Rota 115 e entrou na main em `bbe30bf3`. A [etapa seguinte](../mods/hoenn/gen1-4-atlas-petalburg/README.md) corrige as duas escalas do Atlas e cria a passagem de cinco tiles por J1514, J1537 e J1549. As conexões de Pacifidlog com as Rotas 131 e 132 já existiam. Na Normal `caf547ce` e na Hard `9c46c5d1`, o teste de campo percorreu o novo canal nos dois sentidos, com reinício e Continue no meio. Em Pacifidlog a revisão foi do Atlas. A imagem do player acompanha os cartuchos.
+
+Próximo passo da integração — conferir o PR complementar sobre o #295 antes de publicar no Pages. Preservar o espaço de `0x4EAE00` até antes de `0x4EB000`, os arquivos do Porymap, a abertura do #294 e as mudanças de Fallarbor e Wally. A Gen 1–9 e a TESTE permanecem nas versões anteriores.
+
 **19/12 · IA 5 · [Fallarbor, Norman e Wally](../Aqui/ia5-camaras-e-treino/wally/README.md)** · Gen 1–4 após o #294.
 
 > O líder do 5° gym não deverá mais ser chamado de Dad, sim de Norman, seu nome real. E a missão de Wally pra capturar deixa de ser obrigatória, em vez disso, será uma batalha contra ele. Tem algum gym criado que ele possa assumir? Qual da gen 1-4 está mais nada a ver? Me dê ideias antes de fazer essa parte.

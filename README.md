@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Atlas e Petalburg Coast](Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na rota horizontal ao norte da costa, passe entre os recifes e siga para o sul. [O Atlas](mods/hoenn/gen1-4-atlas-petalburg/atlas.png) liga o traço de Surf a Pacifidlog e mostra cidades e vilas com contorno preto e cavernas com arcos marrons.
+
 **[Gen 1–4 · Museu de Fallarbor e Wally](Aqui/ia5-camaras-e-treino/wally/README.md)** · À esquerda do ginásio, pague ₽100 e ouça a história de Scyther para ganhar a Black Augurite. Em Petalburg, Norman apresenta Wally para um duelo. Em Lilycove, Wally lidera o ginásio de Fada.
 
 **[Pokémon Fire Emerald · Gen 1–4](mods/hoenn/gen1-4-fire-emerald/README.md)** · Use A ou START na abertura. SELECT deixou de trocar a versão. Após escolher o inicial, fale com o pai em casa para receber a Good Rod. Em Littleroot, fale com a mãe.
@@ -18,7 +20,7 @@
 
 **[Gen 1–4 · Margens, praias e caminhos](Aqui/ia6-kanto/margens/README.md).** A saída de Surf da Rota 114 continua aberta. Há pedras nas frestas que isolavam o jogador. A lateral do ginásio de Cerulean e o gramado do cais de Pallet estão livres.
 
-**[Gen 1–4 · Porto de Celadon](Aqui/ia5-camaras-e-treino/porto-celadon/README.md).** Siga a calçada entre as árvores ao sul de Celadon. Entre na casa vermelha para viajar de balsa. A ponte começa na porta, com o barco à esquerda e o farol à direita. Use Surf no fim da ponte, desça pelas ilhotas e vire para leste até a praia do lado oeste de Vermilion. [Mapa](mods/hoenn/gen1-4-atlas-oeste/mapa.png) · [Normal e Hard](roms/README.md).
+**[Gen 1–4 · Porto de Celadon](Aqui/ia5-camaras-e-treino/porto-celadon/README.md).** Siga a calçada entre as árvores ao sul de Celadon. Entre na casa vermelha para viajar de balsa. A ponte começa na porta, com o barco à esquerda e o farol à direita. Use Surf no fim da ponte, desça pelas ilhotas e vire para leste até a praia do lado oeste de Vermilion. [Mapa](mods/hoenn/gen1-4-atlas-petalburg/atlas.png) · [Normal e Hard](roms/README.md).
 
 **[Gen 1–4 · Foz da Rota 114](Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](roms/README.md) preservam as 24 insígnias alinhadas no cartão. [Veja a correção dos recifes na saída sul](Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).
 
@@ -46,7 +48,7 @@
 
 Em Saffron, a Equipe Rocket só ocupa a cidade a partir da sexta insígnia de Kanto, com Celadon e as missões regionais concluídas. Os civis voltam após a vitória na Silph.
 
-Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia de Moon-Dream. [Ver o Atlas](mods/hoenn/gen1-4-atlas-oeste/mapa.png) · [Conferir o caminho e as capturas no mGBA](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
+Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia de Moon-Dream. [Ver o Atlas](mods/hoenn/gen1-4-atlas-petalburg/atlas.png) · [Conferir o caminho e as capturas no mGBA](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
 
 **Six Island nas versões anteriores.** Se o personagem continuar surfando na grama ou andando no mar após carregar uma partida, veja [como desembarcar em Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md).
 

@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Canal de Petalburg Coast e Atlas](../mods/hoenn/gen1-4-atlas-petalburg/README.md)** · Siga a água de J1514 (17,23) para o sul por J1537 (9,0) até J1549 (11,8). A passagem usa os mesmos cinco tiles de largura nos três mapas. Confira as duas escalas em `graphics/journey/atlas1` e `atlas2`.
+
 **[Museu de Fallarbor](../mods/hoenn/gen1-4-wally/README.md)** · Em J14, siga a calçada até a porta em (6,22). Ela leva a JourneyFallarborMuseum (96.11, J871). J30 e J29 completam a mata nas divisas. A orla da Rota 115 fica em J31, vista de J1835. A encosta ao lado do barco de Seven Island fica em J657.
 
 **19/12 · IA 1 · [Fire Emerald e entrega em casa](../mods/hoenn/gen1-4-fire-emerald/README.md).** Após o #293, Normal `8b368c49` e Hard `20790b3a`. O pai entrega a Good Rod em 30 casas, inclusive Pallet. Em Littleroot, a mãe entrega. Preservar os scripts de origem a partir de `0x472600` e o título em `0x472800`. SELECT sozinho mantém a tela de abertura. O ZIP sincroniza os endereços dos 20 pais de JourneyFamilyLiving e JourneyHoennLiving. A grade permanece igual.
