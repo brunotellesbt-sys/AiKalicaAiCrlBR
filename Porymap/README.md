@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**19/12 · IA 6 · [Portos, Good Rod e repelentes](../mods/hoenn/gen1-4-portos-vara/README.md).** Etapa após o #292. Normal `f271fe59`, Hard `9d182113`. [Grade e provas](../Aqui/ia6-kanto/portos-vara/README.md). A escada de Seven perde apenas o bloco (17,12) sobre o telhado. Preservar a encosta sobre a água animada em (17,13), o piso central de Pallet e a entrega pela mãe nas casas sem pai. Os três repelentes impedem encontros aleatórios de qualquer nível.
+
 **18/12 · IA 1 · [Encontros por rota e porcentagens](../mods/hoenn/gen1-4-encontros/README.md).** Após o #290, aplique [praias e cais](../mods/hoenn/gen1-4-praias/README.md) e depois os encontros. Normal `55924f35` e Hard `1e87c087` usam a mesma distribuição. Preserve a retomada do cais e as [provas de Surf e divisas](../Aqui/alerta-visual-234/ia1/praias/README.md).
 
 **[Caminhos sem salto](../mods/hoenn/gen1-4-sem-ledges/README.md) e [terrenos sem bases](../mods/hoenn/gen1-4-sem-bases/README.md).** As duas etapas atualizam o mesmo projeto. Os mapas ativos do grupo 25 começam em 25.24. Consulte `journey/origem.json` para obter os números originais da ROM. O índice histórico conserva os nomes necessários para ler versões anteriores.
