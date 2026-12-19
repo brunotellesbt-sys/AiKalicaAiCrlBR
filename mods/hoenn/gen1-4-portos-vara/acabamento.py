@@ -2,6 +2,50 @@
 from struct import pack_into, unpack_from
 
 
+def corner(rom, primary, secondary):
+    """Junta a rocha e a telha sobre a água animada no quadrante superior esquerdo."""
+    from build_gen1_4_good_rod import pointer
+    from smol import decode
+
+    bank = pointer(rom, secondary + 4)
+    chips = decode(rom, bank)
+    rock = decode(rom, pointer(rom, primary + 4))[0x8e*32:0x8f*32]
+    roof = chips[(0x38b-640)*32:(0x38c-640)*32]
+
+    # A paleta 12 das tábuas só usa as cores 0..8. Copiar exatamente os
+    # quatro tons da encosta e os três do telhado para as posições livres.
+    colors = pointer(rom, primary + 8)
+    palette = pointer(rom, secondary + 8) + 12*32
+    assert not any(rom[palette+18:palette+32])
+    shades = [(1, i) for i in (11, 12, 13, 14)] + [(2, i) for i in (6, 10, 11)]
+    for n, (pal, idx) in enumerate(shades, 9):
+        src = colors + 32*pal + 2*idx
+        rom[palette+2*n:palette+2*n+2] = rom[src:src+2]
+
+    merged = bytearray(32)
+    for i, (a, b) in enumerate(zip(rock, roof, strict=True)):
+        for shift in (0, 4):
+            stone, tile = (a >> shift) & 15, (b >> shift) & 15
+            if tile or stone:
+                source = (2, tile) if tile else (1, stone)
+                merged[i] |= (9 + shades.index(source)) << shift
+
+    # No banco Smol de Seven, o último comando preenche os nove tiles
+    # vazios 3F7..3FF. Gravar um literal e manter os oito restantes zerados.
+    header, meta = unpack_from("<II", rom, bank)
+    symbols = (header >> 18)*2
+    size = meta >> 19
+    start = bank + 8 + symbols
+    end = start + size
+    assert (bank, header & 15, symbols, size) == (0x4677b4, 1, 4278, 2188)
+    assert rom[end-3:end] == bytes([143, 1, 1]) and not any(rom[end:end+36])
+    assert not any(chips[-9*32:])
+    stream = rom[start:end-3] + bytes([0, 16, 127, 1])
+    rom[start-2:end+33] = merged + bytes(2) + stream
+    pack_into("<II", rom, bank, header + (16 << 18), meta + (1 << 19))
+    assert decode(rom, bank) == chips[:-9*32] + merged + bytes(8*32)
+
+
 def apply(source):
     from build_gen1_4_good_rod import pointer, map_header
     rom = bytearray(source)
@@ -89,6 +133,11 @@ def apply(source):
     # Seven usa mar nos dois cantos, inclusive na ponta junto à escada.
     for i in (0, 1, 2):
         roof(17, 0x3f0+i, 0x373+i, water)
+    corner(rom, pointer(rom, layout(17) + 16), bank(17))
+    # 3F0 é exclusivo desse canto. A metade direita segue o bloco vizinho.
+    edge = tile(17, 0x3f0)
+    rom[edge+2:edge+4] = shore[2:4]
+    pack_into("<H", rom, edge + 8, 0xc3f7)
     # A última coluna da escada terminava sobre o telhado.
     header = layout(17)
     pos = pointer(rom, header + 12) + 2*(12*24+17)

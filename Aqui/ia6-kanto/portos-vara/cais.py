@@ -15,6 +15,17 @@ sys.path.insert(0, str(ROOT / "mods/hoenn/gen1-4-dewford-ivs"))
 from test_services import Services
 
 
+def check_corner(path):
+    """A área descoberta da quina reproduz a mesma encosta e água a oeste."""
+    from PIL import Image
+    with Image.open(path) as frame:
+        for y, width in enumerate((16, 16, 6, 5, 4, 3, 2, 1), 72):
+            for dx in range(width):
+                assert frame.getpixel((128+dx, y)) == frame.getpixel((48+dx, y)), (dx, y)
+        red, green, blue = frame.getpixel((128, 76))[:3]
+        assert blue > green > red
+
+
 def run(lib, folder, edition):
     folder.mkdir(exist_ok=True, parents=True)
     c = ctypes.CDLL(str(lib))
@@ -76,6 +87,8 @@ def run(lib, folder, edition):
                             (59,9,6,'sevault')]:
             start(b,x,y)
             snap(name)
+            if name == "seven":
+                check_corner(folder / "seven.png")
         for b,x,y,key in [(12,10,17,'R'),(13,12,11,'L'),(16,10,16,'R'),
                           (17,13,17,'R'),(18,13,26,'L'),(46,18,3,'R'),
                           (49,14,17,'L'),(59,13,1,'R'),(15,12,31,'L')]:

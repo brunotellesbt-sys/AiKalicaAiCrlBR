@@ -18,6 +18,7 @@
     "data/tilesets/secondary/s10b81e0x10b8180/metatiles.bin",
     "data/tilesets/secondary/s10b81e0x10b81f8/metatile_attributes.bin",
     "data/tilesets/secondary/s10b81e0x10b81f8/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b81f8/palettes/12.pal",
     "data/tilesets/secondary/s10b81e0x10b81f8/tiles.png",
     "data/tilesets/secondary/s10b81e0x10b8210/metatile_attributes.bin",
     "data/tilesets/secondary/s10b81e0x10b8210/metatiles.bin",
@@ -31,15 +32,15 @@
     "data/tilesets/secondary/s10b8960x1fec374/metatile_attributes.bin"
   ],
   "Normal": {
-    "rom_sha256": "a7ae6778b314e587f315791830bc2380a452d276ad29fb5f41c420ef28147e8c",
+    "rom_sha256": "f271fe59d54353f8193d501698017295bfa58474fe2e46f2ba1e456d399eda66",
     "parent_sha256": "ed7311ca4d250a8446d003df0f8f956f96f0bf97760432a27628d6720bcba82d",
-    "Normal_sha256": "198640ab9d5268a41fb3d59021bd2e46ca74bff93c1eacbb16cfffedda22ddf3",
-    "Normal-volta_sha256": "e8b4672f5c3dddba82793edcf84663def9cf61a9c70e9cb1e46b9256d711b46f"
+    "Normal_sha256": "5136c757f770fc2767bcf1f74753e8e73180f88ef2adcedcae21f5106ee34f06",
+    "Normal-volta_sha256": "97e5a4bc8c496e889cca9461197493c062c595109a0be1a45eda6db3429e1cfc"
   },
   "Hard": {
-    "rom_sha256": "0c2e465a0a5026bbb1b6c87967dfad6a685b2c8e4c0d83b5a1ef6d081ba01add",
+    "rom_sha256": "9d1821139c9827a7c1d6d399bd459dfbfc94b8da98184a43d6655aa7f82dcf62",
     "parent_sha256": "1654d7ebf69f0f66efcaa2ff51700d9cef3fba315cea2136e7a2c9a60e01ef18",
-    "Hard_sha256": "abc5019a7fbe5bac74b8b047ef23f27ec7d604a4e8d72e49e54210e818b92575",
-    "Hard-volta_sha256": "ad1c933a67f14d397e326643b3769089b525644175d4adbf774f04dd9a318424"
+    "Hard_sha256": "c7d79a081bc421cf866ba8fd3eb4851a60929d950efb899cefda5abc3fe1c36a",
+    "Hard-volta_sha256": "4b8b5acd00f3fa86a043058978b02e96eb7d74378fd1d9683f280ec9e2ec611c"
   }
 }
