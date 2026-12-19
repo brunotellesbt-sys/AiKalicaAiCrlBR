@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[19/12 · Pacifidlog e Petalburg Coast](atlas-petalburg/README.md)** · Duas escalas do Atlas e 68 passos de Surf por edição, com Continue no novo canal.
+
 **[19/12 · Museu de Fallarbor, Norman e Wally](wally/README.md)** · Ingresso, história de Hisui, evolução de Scyther e equipes por insígnias.
 
 **[18/12 · Zoom, bases e ledges](sem-bases/README.md).** Inclui a reprodução do erro de 12.576 bytes e as três travessias a pé na Normal e na Hard.

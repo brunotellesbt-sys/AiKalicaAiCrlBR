@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[19/12 · Pacifidlog e Petalburg Coast](../Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na versão do #295 faltava o pixel (92,98) na linha de Surf a oeste de Pacifidlog. O editor desenhava bordas apenas nos blocos grandes. As duas escalas agora preservam o contorno dos 34 blocos, inclusive junto aos arcos de caverna. Dois trechos de recife fechavam a entrada norte de Petalburg Coast. O novo canal permite ida e volta e mantém a posição após Continue.
+
 **[19/12 · Fallarbor](../Aqui/ia5-camaras-e-treino/wally/README.md)** · Quatro metatiles de encosta cobriam o telhado. A mata terminava no meio das árvores. A correção fecha os contornos nas próprias grades e mantém a passagem até os dois prédios.
 
 **19/12 · IA 1 · [Fire Emerald e entrega em casa](../mods/hoenn/gen1-4-fire-emerald/README.md).** Após o #293, Normal `8b368c49` e Hard `20790b3a`. O pai entrega a Good Rod em 30 casas, inclusive Pallet. Em Littleroot, a mãe entrega. Preservar os scripts de origem a partir de `0x472600` e o título em `0x472800`. SELECT sozinho mantém a tela de abertura.
