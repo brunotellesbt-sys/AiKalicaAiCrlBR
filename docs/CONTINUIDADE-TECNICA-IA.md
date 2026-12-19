@@ -1,3 +1,9 @@
+**IA 6 · [Lavender e Rota 12](../Aqui/ia6-kanto/costa-lavender/README.md)** · Primeiro trecho da [lista do #297](../docs/AVISO-REVISAO-PORYMAP-SURF.md).
+
+> Comece a fazer o que tá na doc.
+
+Após o Atlas de Petalburg, a [montagem](../mods/hoenn/gen1-4-costa-lavender/README.md) atualiza J853 e a câmera das margens. Normal `2c428062` e Hard `230042a4`. O mGBA confirmou 11 divisas nos dois sentidos, três desembarques e Continue em cada edição. A próxima revisão começa nas Rotas 13 e 14, Coast 25 e 26. Manter os acabamentos do #293.
+
 **19/12 · IA 5 · [Atlas e Petalburg Coast](../Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Gen 1–4 após o #295.
 
 > Tem conflitos, conserte essa parte do mapa, pacifidilog. Parece que a rota de surf tá cortada. Coloque borda preta em todos os blocos de cities e towns. E as cavernas coloque marrom e com formato de caverna. A petalburg coast também deve poder ser acessada pela rota horizontal ali ao lado, crie um acesso.

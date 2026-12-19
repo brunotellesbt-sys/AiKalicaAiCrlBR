@@ -15,7 +15,7 @@ Os números de **Coast** são os sufixos de `JourneyAtlasCoast` no Porymap. Por 
 
 ### Kanto
 
-- [ ] **Lavender e Rota 12 · Coast 07, 08, 22 e 23** — Seguir a praia `96.6`, o canal `JourneyAtlasSea000` e o estaleiro `76.17`. Conferir a água ao redor das pontas do cais e as duas saídas da rota.
+- [x] **Lavender e Rota 12 · Coast 07, 08, 22 e 23** — Seguir a praia `96.6`, o canal `JourneyAtlasSea000` e o estaleiro `76.17`. Conferir a água ao redor das pontas do cais e as duas saídas da rota. [Revisão no Porymap e no mGBA · Normal e Hard](../Aqui/ia6-kanto/costa-lavender/README.md)
 - [ ] **Rotas 13 e 14 · Coast 25 e 26** — Conferir as curvas do recife e a passagem estreita de `JourneyAtlasSea091` nas emendas com os vizinhos.
 - [ ] **Fuchsia e Rota 19 · Coast 27** — Conferir a linha de pedra na saída para o mar e a faixa de areia ao lado do embarque.
 - [ ] **Cinnabar · Coast 02 e Rota 20** — Conferir a continuidade das pedras nos limites da ilha e o espaço de manobra junto ao barco. Preservar o caminho acima da casa do barqueiro.

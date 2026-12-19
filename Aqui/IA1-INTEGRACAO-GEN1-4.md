@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**IA 6 · [Lavender e Rota 12](ia6-kanto/costa-lavender/README.md)** · Após o Atlas de Petalburg, aplicar [gen1-4-costa-lavender](../mods/hoenn/gen1-4-costa-lavender/README.md). Normal `2c428062` e Hard `230042a4`. Preservar a chamada em `0x15178A`, o filtro em `0x1FE37B4` e a área de `0x50C200` até antes de `0x50C400`.
+
 **19/12 · IA 5 · [Atlas e acesso norte a Petalburg Coast](ia5-camaras-e-treino/atlas-petalburg/README.md)** · Depois do #295, aplicar [gen1-4-atlas-petalburg](../mods/hoenn/gen1-4-atlas-petalburg/README.md). Normal `caf547ce` e Hard `9c46c5d1`. Preservar J1514, J1537 e J1549, o código de `0x4EAE00` até antes de `0x4EB000` e as duas escalas do Atlas. O player usa a imagem desta etapa.
 
 **19/12 · IA 5 · [Museu de Fallarbor, Norman e Wally](ia5-camaras-e-treino/wally/README.md)** · Após o #294, aplicar [gen1-4-wally](../mods/hoenn/gen1-4-wally/README.md). Normal `aa9d0658` e Hard `8add2c81`. Preservar 96.11 (J871), a flag 0x1054, as equipes 1768 e 1761 e as seis grades do ZIP.

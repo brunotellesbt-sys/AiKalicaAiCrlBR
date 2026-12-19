@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Lavender e Rota 12](../mods/hoenn/gen1-4-costa-lavender/README.md)** · Em JourneyRoute12Shipyard (J853), confira a água atrás do recife em x=63, y=0–34. Preserve a curva em (63,35). Veja a [moldura da câmera no jogo](../Aqui/ia6-kanto/costa-lavender/README.md).
+
 **[Canal de Petalburg Coast e Atlas](../mods/hoenn/gen1-4-atlas-petalburg/README.md)** · Siga a água de J1514 (17,23) para o sul por J1537 (9,0) até J1549 (11,8). A passagem usa os mesmos cinco tiles de largura nos três mapas. Confira as duas escalas em `graphics/journey/atlas1` e `atlas2`.
 
 **[Museu de Fallarbor](../mods/hoenn/gen1-4-wally/README.md)** · Em J14, siga a calçada até a porta em (6,22). Ela leva a JourneyFallarborMuseum (96.11, J871). J30 e J29 completam a mata nas divisas. A orla da Rota 115 fica em J31, vista de J1835. A encosta ao lado do barco de Seven Island fica em J657.
