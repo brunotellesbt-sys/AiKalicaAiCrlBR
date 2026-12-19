@@ -2,6 +2,8 @@
 
 **[19/12 · Fallarbor](../Aqui/ia5-camaras-e-treino/wally/README.md)** · Quatro metatiles de encosta cobriam o telhado. A mata terminava no meio das árvores. A correção fecha os contornos nas próprias grades e mantém a passagem até os dois prédios.
 
+**19/12 · IA 1 · [Fire Emerald e entrega em casa](../mods/hoenn/gen1-4-fire-emerald/README.md).** Após o #293, Normal `8b368c49` e Hard `20790b3a`. O pai entrega a Good Rod em 30 casas, inclusive Pallet. Em Littleroot, a mãe entrega. Preservar os scripts de origem a partir de `0x472600` e o título em `0x472800`. SELECT sozinho mantém a tela de abertura.
+
 **19/12 · IA 1 · [Repelentes](../mods/hoenn/gen1-4-repel/README.md).** Após os encontros do #291, aplicar a etapa de lojas e renovação. Normal `ed7311ca` e Hard `1654d7eb` usam a variável `0x40DF` e a área de ROM de `0x472000` até antes de `0x472600`. Manter as compras sem insígnias e o Continue com Super Repel ativo.
 
 **18/12 · IA 1 · [Praias e cais de Cerulean](../Aqui/alerta-visual-234/ia1/praias/README.md).** Corrigidos cantos retos sobre a água, apoio incompleto da casa e posição isolada junto ao casco. Os [encontros de superfície](../mods/hoenn/gen1-4-encontros/README.md) agora usam várias famílias por método em vez de repetir uma única família na água.
@@ -10,7 +12,7 @@
 
 **[18/12 · Água sobre o boné e Surf na grama em Pallet](../Aqui/ia6-kanto/pallet-lago/README.md).** A antiga ponte permitia Surf sob a entrada. O piso e o gramado agora ficam no nível 3. Ao retomar um save antigo na faixa seca, conferir se a montaria desaparece e se a posição se mantém.
 
-**18/12 · [Menu do caminhão e Good Rod](../Aqui/alerta-visual-234/ia1/abertura/README.md).** A lista ignorava a resposta ao professor e a entrega exigia procurar o pai. Agora o jogo filtra a lista e aciona o presente após o inicial. Ao testar os laboratórios, reler os endereços e a chave da mochila depois da troca de mapa.
+**18/12 · [Menu do caminhão e Good Rod](../Aqui/alerta-visual-234/ia1/abertura/README.md).** A lista passou a respeitar a resposta ao professor. A entrega automática introduzida nessa etapa foi corrigida na atualização Fire Emerald. Ao testar os laboratórios, reler os endereços e a chave da mochila depois da troca de mapa.
 
 **[IA 5 · Água cortando a mata de Celadon](../Aqui/ia5-camaras-e-treino/mata-celadon/README.md).** Após a conexão do porto, a consulta de vizinhos retornava água em 413 posições externas. Reproduzir em (25, 37), (4, 37), (4, 31) e (4, 2). A câmera agora usa a borda nativa de J487 nas células sem terreno. Para detectar regressões, conferir a câmera junto ao limite, inclusive após Continue. Uma renderização só da grade não mostra a falha.
 

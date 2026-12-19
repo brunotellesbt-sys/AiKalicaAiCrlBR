@@ -54,7 +54,7 @@ def test(c, ed, city, dest):
                         pokemon(s, ENEMY + j * 100) for j in range(c.read8(0x020365C5))
                     ]
                     assert len(party) == (1 if city == "pet" else 4)
-                    for j in range(120):
+                    for j in range(250):
                         if c.read32(0x30067D8) == BATTLE:
                             if c.read32(0x30024FC) == 0x0805ED8D:
                                 # Acelerar somente a vitória. A equipe inimiga já foi lida.

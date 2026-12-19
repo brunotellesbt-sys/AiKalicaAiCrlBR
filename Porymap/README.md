@@ -1,6 +1,8 @@
 # Journey Gen 1–4 no Porymap
 
-**[Museu de Fallarbor](../mods/hoenn/gen1-4-wally/README.md)** · Em J14, siga a calçada até a porta em (6,22). Ela leva a JourneyFallarborMuseum (96.11, J871). J30 e J29 completam a mata nas divisas.
+**[Museu de Fallarbor](../mods/hoenn/gen1-4-wally/README.md)** · Em J14, siga a calçada até a porta em (6,22). Ela leva a JourneyFallarborMuseum (96.11, J871). J30 e J29 completam a mata nas divisas. A orla da Rota 115 fica em J31, vista de J1835. A encosta ao lado do barco de Seven Island fica em J657.
+
+**19/12 · IA 1 · [Fire Emerald e entrega em casa](../mods/hoenn/gen1-4-fire-emerald/README.md).** Após o #293, Normal `8b368c49` e Hard `20790b3a`. O pai entrega a Good Rod em 30 casas, inclusive Pallet. Em Littleroot, a mãe entrega. Preservar os scripts de origem a partir de `0x472600` e o título em `0x472800`. SELECT sozinho mantém a tela de abertura. O ZIP sincroniza os endereços dos 20 pais de JourneyFamilyLiving e JourneyHoennLiving. A grade permanece igual.
 
 **19/12 · IA 6 · [Portos, Good Rod e repelentes](../mods/hoenn/gen1-4-portos-vara/README.md).** Etapa após o #292. Normal `f271fe59`, Hard `9d182113`. [Grade e provas](../Aqui/ia6-kanto/portos-vara/README.md). A escada de Seven perde apenas o bloco (17,12) sobre o telhado. Preservar a encosta sobre a água animada em (17,13), o piso central de Pallet e a entrega pela mãe nas casas sem pai. Os três repelentes impedem encontros aleatórios de qualquer nível.
 

@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-BASE = HERE.parent / "gen1-4-portos-vara"
+BASE = HERE.parent / "gen1-4-fire-emerald"
 common = HERE.parent / "gen1-4-sem-bases"
 patches = run_path(str(common / "montar.py"))
 text = run_path(str(common / "conteudo.py"))
@@ -87,7 +87,7 @@ def encounters(buf, code):
     battle[5:17] = ref(0x2BF705) + ref(0x2BF764) + ref(win)
     battle[42:46] = ref(win)
     # Esconder o ator na cidade e pular o estado 2 (captura).
-    # Reentrar no ginásio em 4,108 para a despedida e a Good Rod.
+    # Reentrar no ginásio em 4,108 para a despedida.
     after = bytes.fromhex("""
         53 0a 00 29 d8 02 29 79 03 25 d6 00
         29 d6 02 2a 62 03 16 57 40 03 00
@@ -177,6 +177,7 @@ def build(base, output):
     from campanha import Campaign
 
     museum = run_path(str(HERE / "museu.py"))
+    coast = run_path(str(HERE / "orlas.py"))
     script = run_path(str(HERE / "oficina.py"))
     source = migrar.pair(base)
     metadata = json.loads((BASE / "manifest.json").read_bytes())
@@ -184,10 +185,11 @@ def build(base, output):
     staged = {}
     for ed, rom in source.items():
         if sha256(rom).hexdigest() != metadata[ed]["rom_sha256"]:
-            raise ValueError("Usar o par de gen1-4-portos-vara")
+            raise ValueError("Usar o par de gen1-4-fire-emerald")
         buf = bytearray(rom)
         encounters(buf, code)
         dialogue(buf, symbols)
+        coast["prepare"](buf, Campaign(rom))
         staged[ed] = museum["prepare"](buf, encode)
     with TemporaryDirectory() as tmp:
         original, editor, rebuilt = (

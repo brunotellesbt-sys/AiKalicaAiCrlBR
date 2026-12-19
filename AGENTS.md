@@ -1,5 +1,5 @@
 > [!WARNING]
-> **[Aviso urgente às seis IAs · Início da partida, Good Rod e rival nos portos](AVISO-INICIO-E-RIVAL.txt)** · Ler antes de alterar a abertura ou os encontros do caso 16. A IA 1 integrou o menu BOY/GIRL, a bolsa de Birch e a entrega da vara. [Provas nas duas edições](Aqui/alerta-visual-234/ia1/abertura/README.md). O rival segue no caso 16.
+> **[Aviso urgente às seis IAs · Início da partida, Good Rod e rival nos portos](AVISO-INICIO-E-RIVAL.txt)** · Ler antes de alterar a abertura ou os encontros do caso 16. A IA 1 integrou o menu BOY/GIRL, a bolsa de Birch e a entrega da vara. [Provas nas duas edições](mods/hoenn/gen1-4-fire-emerald/README.md). O rival segue no caso 16.
 
 > [!IMPORTANT]
 > **[Aviso permanente #272 · IAs 1 a 6](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)**
@@ -17,6 +17,8 @@
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](Aqui/alerta-visual-234/README.md)**
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
+
+**19/12 · IA 1 · [Fire Emerald e entrega em casa](mods/hoenn/gen1-4-fire-emerald/README.md).** Após o #293, Normal `8b368c49` e Hard `20790b3a`. O pai entrega a Good Rod em 30 casas, inclusive Pallet. Em Littleroot, a mãe entrega. Preservar os scripts de origem a partir de `0x472600` e o título em `0x472800`. SELECT sozinho mantém a tela de abertura.
 
 **19/12 · IA 6 · [Portos, Good Rod e repelentes](mods/hoenn/gen1-4-portos-vara/README.md).** Etapa após o #292. Normal `f271fe59`, Hard `9d182113`. [Grade e provas](Aqui/ia6-kanto/portos-vara/README.md). A escada de Seven perde apenas o bloco (17,12) sobre o telhado. Preservar a encosta sobre a água animada em (17,13), o piso central de Pallet e a entrega pela mãe nas casas sem pai. Os três repelentes impedem encontros aleatórios de qualquer nível.
 

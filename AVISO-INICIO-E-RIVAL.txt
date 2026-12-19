@@ -18,11 +18,17 @@ Escolher a cidade em uma única tela, com as opções agrupadas por Kanto,
 Hoenn e Sevii. A cidade define a região. Não perguntar Kanto ou Hoenn
 duas vezes. Permitir voltar para corrigir a escolha antes de confirmar.
 
-3. GOOD ROD
-[x] O pai entrega a vara se estiver em casa. Na ausência dele, a mãe entrega.
-    Em Pallet e Littleroot, fale com a mãe em casa depois do inicial.
-    O laboratório só avisa. Quem já recebeu a vara conserva a unidade.
-    Ver Aqui/ia6-kanto/portos-vara/README.md.
+3. GOOD ROD · ATUALIZAÇÃO DE 19/12
+[x] O professor não entrega a vara na sala ou no laboratório. Depois de
+    escolher o inicial, o jogador precisa falar com o responsável em casa.
+    Há 9 pais na tabela de parentes e 21 nos eventos dos mapas. Em Pallet,
+    o pai entrega. Só em Littleroot, sem pai na sala, a mãe entrega.
+    Preservar a vara de quem já a recebeu e impedir outra unidade.
+
+3A. TELA INICIAL
+[x] Pokémon Fire Emerald mostra Mega Charizard X contra Rayquaza shiny
+    na forma comum. SELECT sozinho mantém a abertura. A ou START abre o menu.
+    Montagem e provas em mods/hoenn/gen1-4-fire-emerald/README.md.
 
 4. RIVAL POR MARCOS DE INSÍGNIAS — CASO 16, #238
 Este rival tem uma sequência de encontros. Cada etapa começa ao atingir

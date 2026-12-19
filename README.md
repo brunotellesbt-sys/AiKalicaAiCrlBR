@@ -2,6 +2,8 @@
 
 **[Gen 1–4 · Museu de Fallarbor e Wally](Aqui/ia5-camaras-e-treino/wally/README.md)** · À esquerda do ginásio, pague ₽100 e ouça a história de Scyther para ganhar a Black Augurite. Em Petalburg, Norman apresenta Wally para um duelo. Em Lilycove, Wally lidera o ginásio de Fada.
 
+**[Pokémon Fire Emerald · Gen 1–4](mods/hoenn/gen1-4-fire-emerald/README.md)** · Use A ou START na abertura. SELECT deixou de trocar a versão. Após escolher o inicial, fale com o pai em casa para receber a Good Rod. Em Littleroot, fale com a mãe.
+
 **[Gen 1–4 · Repelentes sem insígnias](mods/hoenn/gen1-4-repel/README.md)** · Repel ₽200, Super Repel ₽350 e Max Repel ₽450. Os três bloqueiam encontros aleatórios de qualquer nível por 100, 200 e 250 passos, respectivamente. Ao terminar o efeito, “Use another?” permite repetir o mesmo tipo. No e B encerram o efeito sem gastar outra unidade.
 
 **[Guia de encontros por rota e porcentagens · Gen 1–4](mods/hoenn/gen1-4-encontros/README.md)** · Normal e Hard têm 2 a 3 famílias na pesca, 4 a 6 na grama e 3 a 5 no Surf, conforme os métodos disponíveis. Veja também as [praias e a casa do barqueiro de Cerulean](Aqui/alerta-visual-234/ia1/praias/README.md).
@@ -10,7 +12,7 @@
 
 **[Portos de Kanto e Sevii](Aqui/ia6-kanto/portos-vara/README.md)** · Em Pallet, desembarque por qualquer lado da passarela de um tile. A água continua na frente do porto. Em Seven Island, a escada termina no cais.
 
-**[Gen 1–4 · Novo Jogo](Aqui/alerta-visual-234/ia1/abertura/README.md).** Responda **BOY** para escolher Red ou Brendan e **GIRL** para escolher Leaf ou May. Oak usa a mesma bolsa de Birch. Depois do inicial, o pai entrega a Good Rod se estiver presente. Nas outras casas, a mãe entrega. Em Pallet e Littleroot, fale com ela em casa.
+**[Gen 1–4 · Novo Jogo](Aqui/alerta-visual-234/ia1/abertura/README.md).** Responda **BOY** para escolher Red ou Brendan e **GIRL** para escolher Leaf ou May. Oak usa a mesma bolsa de Birch. Em Pallet, Oak lembra o jogador de falar com o pai. Em Littleroot, Birch indica a mãe.
 
 **[Gen 1–4 · Pátio e praia de Celadon](Aqui/ia5-camaras-e-treino/patio-celadon/README.md).** Veja o encontro do piso branco com a grama e as duas pedras que fecham as laterais da praia.
 

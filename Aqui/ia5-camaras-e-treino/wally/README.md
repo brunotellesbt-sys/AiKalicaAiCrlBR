@@ -2,6 +2,16 @@
 
 [ROMs atuais](../../../roms/README.md) · [Montagem](../../../mods/hoenn/gen1-4-wally/README.md) · [Projeto Porymap](../../../Porymap/README.md)
 
+## Seven Island e canal da Rota 114
+
+| Posição do jogador | Normal | Hard |
+|---|---|---|
+| Entrada de Sevault Canyon (15,10) | [Encosta](Normal/sevault.png) | [Encosta](Hard/sevault.png) |
+| Surf junto ao barco (17,8) | [Passagem](Normal/barco.png) | [Passagem](Hard/barco.png) |
+| Canal 96.8 (5,4) olhando para a Rota 115 | [Praia](Normal/praia.png) | [Praia](Hard/praia.png) |
+
+O [teste das duas câmeras](orlas.py) posiciona o jogador, atravessa a escada e verifica que o movimento no barco e no canal continua em Surf.
+
 ## Museu de Fallarbor
 
 Siga a calçada para a esquerda do ginásio de Bugsy. O museu tem a fachada arredondada de Cinnabar e uma sala própria. Na entrada, aceite o ingresso de ₽100. O pesquisador de óculos fica junto à vitrine da direita. Se aceitar ouvir a história das marcas de machado em Hisui, você recebe uma **Black Augurite** para usar em Scyther. É possível recusar e voltar depois ou ouvir de novo. A pedra é um presente único.
@@ -48,6 +58,7 @@ for ed in Normal Hard
 do
     python3 "$h/desafios.py" "$tmp/estado.so" "$ed" "$tmp"
     python3 "$h/batalha.py" "$tmp/estado.so" "$ed" "$tmp/$ed"
+    python3 "$h/orlas.py" "$tmp/estado.so" "$ed" "$tmp/$ed"
     python3 "$h/museu.py" "$tmp/estado.so" "$ed" "$tmp/$ed"
 done
 ```

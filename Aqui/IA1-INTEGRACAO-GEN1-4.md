@@ -1,6 +1,8 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-**19/12 · IA 5 · [Museu de Fallarbor, Norman e Wally](ia5-camaras-e-treino/wally/README.md)** · Após o #293, aplicar [gen1-4-wally](../mods/hoenn/gen1-4-wally/README.md). Normal `92250687` e Hard `00a36c2d`. Preservar 96.11 (J871), a flag 0x1054, as equipes 1768 e 1761 e as quatro grades do ZIP.
+**19/12 · IA 5 · [Museu de Fallarbor, Norman e Wally](ia5-camaras-e-treino/wally/README.md)** · Após o #294, aplicar [gen1-4-wally](../mods/hoenn/gen1-4-wally/README.md). Normal `aa9d0658` e Hard `8add2c81`. Preservar 96.11 (J871), a flag 0x1054, as equipes 1768 e 1761 e as seis grades do ZIP.
+
+**19/12 · IA 1 · [Fire Emerald e entrega em casa](../mods/hoenn/gen1-4-fire-emerald/README.md).** Após o #293, Normal `8b368c49` e Hard `20790b3a`. O pai entrega a Good Rod em 30 casas, inclusive Pallet. Em Littleroot, a mãe entrega. Preservar os scripts de origem a partir de `0x472600` e o título em `0x472800`. SELECT sozinho mantém a tela de abertura.
 
 **19/12 · IA 1 · [Repelentes](../mods/hoenn/gen1-4-repel/README.md).** Após os encontros do #291, aplicar a etapa de lojas e renovação. Normal `ed7311ca` e Hard `1654d7eb` usam a variável `0x40DF` e a área de ROM de `0x472000` até antes de `0x472600`. Manter as compras sem insígnias e o Continue com Super Repel ativo.
 

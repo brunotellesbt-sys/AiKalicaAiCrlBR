@@ -1,4 +1,4 @@
-**19/12 · IA 5 · [Fallarbor, Norman e Wally](../Aqui/ia5-camaras-e-treino/wally/README.md)** · Gen 1–4 após o #293.
+**19/12 · IA 5 · [Fallarbor, Norman e Wally](../Aqui/ia5-camaras-e-treino/wally/README.md)** · Gen 1–4 após o #294.
 
 > O líder do 5° gym não deverá mais ser chamado de Dad, sim de Norman, seu nome real. E a missão de Wally pra capturar deixa de ser obrigatória, em vez disso, será uma batalha contra ele. Tem algum gym criado que ele possa assumir? Qual da gen 1-4 está mais nada a ver? Me dê ideias antes de fazer essa parte.
 >
@@ -8,7 +8,13 @@
 >
 > Árvores pela metade... Meu Deus, e isso aí no gym? que horror! Corrija isso e as árvores, perto dos dois treinadores as árvores estão certas.. Tem um espaço grande a esquerda do ginásio, coloque um museu aqui, no estilo do de cinnabar, esse museu paga 100 pra entrar, e dentro desse museu, um npc dará o item que evolui scyther pra kleavor, após conversar com você sobre o passado, sobre a história do scyther e do kleavor, ele perguntará ao interagir com ele se você quer ouvir uma história, se responder sim ele conta e depois te entrega o item.
 
-**[Montagem](../mods/hoenn/gen1-4-wally/README.md)** · Normal `92250687` e Hard `00a36c2d`. Manter a sala 96.11 no ZIP e os dois registros de Wally. A prova do mGBA cobre as duas vitórias, a entrada, a recusa e a entrega única. A função de uso do item devolveu Kleavor. A animação de evolução ficou fora da prova. O teste do cais passou a distinguir a água do #293 do gramado anterior.
+> Corrija isso no mesmo pr.
+
+As duas imagens indicam a parede no cais de Seven Island e a praia da Rota 115 vista do canal 96.8. O [registro no mGBA](../Aqui/ia5-camaras-e-treino/wally/README.md) cobre os dois lugares.
+
+**[Montagem](../mods/hoenn/gen1-4-wally/README.md)** · Normal `aa9d0658` e Hard `8add2c81`. Manter a sala 96.11 no ZIP e os dois registros de Wally. A prova do mGBA cobre as duas vitórias, a entrada, a recusa e a entrega única. A função de uso do item devolveu Kleavor. A animação de evolução ficou fora da prova. O teste do cais passou a distinguir a água do #294 do gramado anterior.
+
+**19/12 · IA 1 · [Fire Emerald e entrega em casa](../mods/hoenn/gen1-4-fire-emerald/README.md).** Após o #293, Normal `8b368c49` e Hard `20790b3a`. O pai entrega a Good Rod em 30 casas, inclusive Pallet. Em Littleroot, a mãe entrega. Preservar os scripts de origem a partir de `0x472600` e o título em `0x472800`. SELECT sozinho mantém a tela de abertura.
 
 **19/12 · IA 6 · [Portos, Good Rod e repelentes](../mods/hoenn/gen1-4-portos-vara/README.md).** Etapa após o #292. Normal `f271fe59`, Hard `9d182113`. [Grade e provas](../Aqui/ia6-kanto/portos-vara/README.md). A escada de Seven perde apenas o bloco (17,12) sobre o telhado. Preservar a encosta sobre a água animada em (17,13), o piso central de Pallet e a entrega pela mãe nas casas sem pai. Os três repelentes impedem encontros aleatórios de qualquer nível.
 
@@ -46,7 +52,7 @@ Normal 43549e60 e Hard bd1c6f7a. O mGBA confirmou passagem, desembarque e retoma
 
 Pedido mais recente — “Quando seleciona girl é só para aparecer leaf e may, e quando seleciona boy, é só pra aparecer Red e brendan, a bolsa tem que ser igual a do prof Birch, que é mais bem feita.”
 
-O pedido atual mantém a pergunta do professor. A lista usa dois nomes por resposta. J389 aponta para a bolsa de Birch. A Good Rod do pai entra no fim da visita ou no laboratório. A [validação local](../Aqui/alerta-visual-234/ia1/abertura/README.md) cobre 24 partidas novas com SAVE e Continue e oito testes com baterias preparadas nos laboratórios. O destino e o rival do aviso têm acompanhamento separado.
+O pedido atual mantém a pergunta do professor. A lista usa dois nomes por resposta. J389 aponta para a bolsa de Birch. A entrega automática desta etapa foi retirada na atualização Fire Emerald. A [validação local](../Aqui/alerta-visual-234/ia1/abertura/README.md) cobre 24 partidas novas com SAVE e Continue e oito testes com baterias preparadas nos laboratórios. O destino e o rival do aviso têm acompanhamento separado.
 
 - Normal `e80fa79c57a7f4e710847fe67abfaaba15cd56c4907cb91fe1429679889e7436`
 - Hard `87bb3403332fbaa67fe517c126af293c7fa34bb2091cf3ca05e66d9fc353b1bb`

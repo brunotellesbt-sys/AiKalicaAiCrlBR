@@ -2,15 +2,15 @@
 
 [Imagens e testes no mGBA](../../../Aqui/ia5-camaras-e-treino/wally/README.md) · [Hashes](manifest.json) · [Células no Porymap](grade.tsv)
 
-A base é o par de [portos e Good Rod](../gen1-4-portos-vara/README.md) do #293, commit `9b8f1c24`. Com Python, Pillow, binutils-arm-none-eabi e o ambiente do Porymap, execute na raiz. Use uma saída nova.
+A base é o par de [Fire Emerald](../gen1-4-fire-emerald/README.md) do #294, commit `f557a1e0`. Com Python, Pillow, binutils-arm-none-eabi e o ambiente do Porymap, execute na raiz. Use uma saída nova.
 
 ```sh
 python3 tools/porymap/instalar.py
 export PATH="$HOME/.local/bin:$PATH"
-python3 mods/hoenn/gen1-4-wally/montar.py /caminho/roms-293 /caminho/saida
+python3 mods/hoenn/gen1-4-wally/montar.py /caminho/roms-294 /caminho/saida
 ```
 
-O montador verifica os hashes, prepara eventos e bancos nas duas edições, aplica as quatro grades pela API do Porymap e compara a reexportação. A saída inclui os dois pares de patches BPS de ida e volta, as ROMs e o ZIP editável. A ordem de distribuição está em [gen1_4_downloads.py](../../../tools/hoenn/gen1_4_downloads.py).
+O montador verifica os hashes, prepara eventos e bancos nas duas edições, aplica as seis grades pela API do Porymap e compara a reexportação. A saída inclui os dois pares de patches BPS de ida e volta, as ROMs e o ZIP editável. A ordem de distribuição está em [gen1_4_downloads.py](../../../tools/hoenn/gen1_4_downloads.py).
 
 ## Fallarbor
 
@@ -18,6 +18,10 @@ O montador verifica os hashes, prepara eventos e bancos nas duas edições, apli
 - Fallarbor e a Rota 114 compartilham uma cópia do banco secundário em `0x11C0374…0x11C698B`. Os blocos 380–39B usam a fachada de Cinnabar sobre o chão local. Os blocos 39D–39F invertem a borda da água e mantêm a superfície animada. Os outros mapas conservam os bancos originais.
 - A porta (6,22) da cidade 0.13 leva à sala 96.11, J871. A nova tabela do grupo 96 começa em `0x38F4AC` e preserva os onze mapas anteriores. O ingresso usa uma variável temporária da visita. O evento só marca `0x1054` depois que a bolsa recebe o item 795.
 - A rotina de evolução em `0x1C931C` aceita a exceção Scyther (123) com Black Augurite (795) para Kleavor (900). O restante passa pelo filtro original. A exceção não acrescenta Kleavor às tabelas de encontros.
+
+## Costa
+
+Em J657, o porto de Seven Island ganha a faixa de pedra que faltava entre o mar e o paredão. As duas metades usam a encosta local. A fileira 8 conserva Surf, a 9 continua bloqueada e a escada não muda. Em J31, o trecho da Rota 115 visto de J1835 tem três curvas de espuma, topo de encosta sobre areia e sete palmeiras terminadas. Os blocos usados nos dois conjuntos gráficos estão em [orlas.py](orlas.py).
 
 ## Batalhas
 
