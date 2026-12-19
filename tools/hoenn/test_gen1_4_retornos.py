@@ -22,6 +22,7 @@ class ReturnPaths(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.rom = rom_at_layer(ROOT, "Normal", "gen1-4-sem-bases")
+        cls.flat = rom_at_layer(ROOT, "Normal", "gen1-4-sem-ledges")
         cls.pairs = C["targets"]("Normal")
         cls.routes = C["rows"]("desvios.tsv")
 
@@ -53,6 +54,14 @@ class ReturnPaths(unittest.TestCase):
         for edition in ("Normal", "Hard"):
             with self.subTest(edition=edition):
                 self.assertEqual(C["verify"](edition), (recorded, plans))
+
+    def test_unregistered_change_on_meteor_floor(self):
+        changed = bytearray(self.flat)
+        head = next(h for g, n, h in C["map_headers"](changed) if (g,n) == (24, 1))
+        start = C["pointer"](changed, C["pointer"](changed, head) + 12)
+        changed[start + 2 * 68 + 1] ^= 4
+        with self.assertRaisesRegex(AssertionError, "Grade divergente"):
+            C["level_paths"](changed, self.room, self.pairs)
 
     def test_no_inferred_return_or_coordinates_on_another_floor(self):
         a, b = (24, 1, 4, 14), (24, 1, 21, 22)

@@ -1,5 +1,7 @@
 # Oito ginásios extras · Gen 1–4
 
+**[Lilycove após o #293](../../../ia5-camaras-e-treino/wally/README.md)** · Wally assume a posição de Whitney. O caminho da planta 87.1 continua igual. As referências a Whitney abaixo identificam as provas anteriores.
+
 [Jogos e SHA-256](../../../../roms/README.md) · [Montagem a partir do #245](../../../../mods/hoenn/gen1-4-plantas/README.md) · [Provas completas no mGBA](provas.zip) · [Controle automatizado](../../../../tools/hoenn/test_gen1_4_plantas.py)
 
 ## Caso 11 de Fallarbor

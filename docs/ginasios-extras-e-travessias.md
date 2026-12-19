@@ -1,5 +1,7 @@
 # Circuito de 24 insígnias e revisão das travessias
 
+**[Wally na Gen 1–4](../Aqui/ia5-camaras-e-treino/wally/README.md).** O encontro com Norman em Petalburg inclui uma batalha com Wally. Em Lilycove ele lidera o ginásio de Fada com a família de Gardevoir. As fotos anteriores são históricas.
+
 **Gen 1–4 após o #245.** Consulte as [plantas, abordagens, arenas e entradas atuais](../Aqui/provas-gen1-4/ia4/plantas-235/README.md). O primeiro Continue dentro de uma sala antiga leva ao saguão dela. A equipe e as vitórias são preservadas. As fotos abaixo registram a implantação anterior dos ginásios.
 
 O circuito mantém os 16 ginásios originais e acrescenta oito. A [camada 164](badge-story.md) muda a admissão das duas Ligas: são necessárias **18 insígnias e a vitória na competição da Battle Frontier**. Os 24 ginásios continuam disponíveis; o capítulo Galactic passa para a 22ª insígnia.
@@ -7,7 +9,7 @@ O circuito mantém os 16 ginásios originais e acrescenta oito. A [camada 164](b
 | Local | Tipo | Líder |
 |---|---|---|
 | Lavender | Fantasma | Morty |
-| Lilycove | Fada | Whitney nas edições Gen 1–4; Valerie nas Gen 1–9 |
+| Lilycove | Fada | Wally na Gen 1–4 e Valerie na Gen 1–9 |
 | Ever Grande | Aço | Steven |
 | Fallarbor | Inseto | Bugsy |
 | Slateport | Gelo | Candice |
@@ -19,7 +21,7 @@ O circuito mantém os 16 ginásios originais e acrescenta oito. A [camada 164](b
 
 As fotos usam posições preparadas ao lado das fachadas, ao meio-dia e após sumir a faixa do nome da cidade. A câmera e os pixels são do emulador. As caminhadas, batalhas e portas têm provas funcionais separadas; os mapas inteiros aparecem na revisão visual abaixo.
 
-Oak usa os três iniciais evoluídos de Kanto como base. Whitney usa famílias de Pokémon Fada das gerações 1–4; Valerie tem sua equipe própria. Os líderes adaptam a quantidade de Pokémon ao progresso e as evoluções e golpes ao nível. Os oito novos líderes consideram o total de insígnias. Os 16 originais mantêm sua progressão regional. Cada novo ginásio tem quatro treinadores, guia, líder e uma TM; uma Bag cheia permite buscar a TM depois sem duplicar a insígnia.
+Oak usa os três iniciais evoluídos de Kanto como base. Wally usa famílias de Pokémon Fada das gerações 1–4. Valerie tem sua equipe própria. Os líderes adaptam a quantidade de Pokémon ao progresso e as evoluções e golpes ao nível. Os oito novos líderes consideram o total de insígnias. Os 16 originais mantêm sua progressão regional. Cada novo ginásio tem quatro treinadores, guia, líder e uma TM; uma Bag cheia permite buscar a TM depois sem duplicar a insígnia.
 
 Os interiores têm oito plantas próprias, sem repetir um S redimensionado: escadaria de pedra de Morty, estufa de Fada em ferradura, galerias metálicas deslocadas de Steven, viveiro em degraus de Bugsy, retornos na neve caminhável de Candice, santuário com ala lateral de Clair, espiral violeta de Karen e laboratório angular de Oak. As oito sequências de curvas são diferentes e conferidas no validador. Móveis, árvores e estátuas usam conjuntos nativos completos. Não há buracos, gelo deslizante ou portas internas. Os quatro treinadores de cada sala observam corredores livres a até seis tiles e caminham até o jogador nas edições normais. Os sprites dos líderes tiveram a transparência de índice zero restaurada; Candice usa um quadro nativo de 32 × 32 para conservar o corpo inteiro.
 

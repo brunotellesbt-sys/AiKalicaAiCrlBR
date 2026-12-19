@@ -50,6 +50,9 @@ class Campaign:
         if all(self.headers.get(k) == self.headers[0, 0] for k in legacy):
             for k in legacy:
                 del self.headers[k], self.names[k], self.ids[k]
+        if (96, 11) not in self.headers:
+            self.names.pop((96, 11), None)
+            self.ids.pop((96, 11), None)
         # A campanha da foz antecede a inclusão do canal de Celadon.
         if (96, 8) in self.headers and (96, 9) not in self.headers:
             self.names.pop((96, 9), None)

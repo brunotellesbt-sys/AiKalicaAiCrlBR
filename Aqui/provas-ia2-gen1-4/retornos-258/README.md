@@ -4,7 +4,13 @@
 
 A [triagem da IA 2](../recuo/README.md) encontrou 42 pares de áreas com entradas e sentido único local em 22 mapas. A [IA 4](../../provas-gen1-4/ia4/desniveis/README.md) verificou o retorno após saltar em posições individuais. Os critérios são diferentes. O jogador pode voltar por outro andar ou entrar na sala por outra porta.
 
-## Nove pares nos sete mapas com alterações de grade
+## Após o #290
+
+O [nivelamento](../../../mods/hoenn/gen1-4-sem-ledges/README.md) reuniu os patamares. Nas duas ROMs, o verificador compara as grades dos sete mapas com as mudanças registradas, preserva objetos, portas, gatilhos e conexões e exige um caminho em ambos os sentidos entre as nove duplas de coordenadas. A verificação usa o terreno, sem simular o movimento de personagens.
+
+Os trajetos abaixo são históricos. O verificador usa o par anterior ao nivelamento para validar as gravações do #258 e os quatro desvios.
+
+## Histórico dos nove pares nos sete mapas com alterações de grade
 
 A [comparação com a origem](origem-264/README.md) reduziu a análise a nove pares dos 42. Nas duas edições, os registros existentes mostram **cinco pares com passagens nos dois sentidos**. Os outros quatro têm desvios calculados. O [caso 14](../../alerta-visual-234/README.md) segue aberto. Nenhum salto foi removido.
 

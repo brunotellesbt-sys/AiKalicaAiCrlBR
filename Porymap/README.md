@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Museu de Fallarbor](../mods/hoenn/gen1-4-wally/README.md)** · Em J14, siga a calçada até a porta em (6,22). Ela leva a JourneyFallarborMuseum (96.11, J871). J30 e J29 completam a mata nas divisas. A orla da Rota 115 fica em J31, vista de J1835. A encosta ao lado do barco de Seven Island fica em J657.
+
 **19/12 · IA 1 · [Fire Emerald e entrega em casa](../mods/hoenn/gen1-4-fire-emerald/README.md).** Após o #293, Normal `8b368c49` e Hard `20790b3a`. O pai entrega a Good Rod em 30 casas, inclusive Pallet. Em Littleroot, a mãe entrega. Preservar os scripts de origem a partir de `0x472600` e o título em `0x472800`. SELECT sozinho mantém a tela de abertura. O ZIP sincroniza os endereços dos 20 pais de JourneyFamilyLiving e JourneyHoennLiving. A grade permanece igual.
 
 **19/12 · IA 6 · [Portos, Good Rod e repelentes](../mods/hoenn/gen1-4-portos-vara/README.md).** Etapa após o #292. Normal `f271fe59`, Hard `9d182113`. [Grade e provas](../Aqui/ia6-kanto/portos-vara/README.md). A escada de Seven perde apenas o bloco (17,12) sobre o telhado. Preservar a encosta sobre a água animada em (17,13), o piso central de Pallet e a entrega pela mãe nas casas sem pai. Os três repelentes impedem encontros aleatórios de qualquer nível.
@@ -68,11 +70,11 @@ Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonCha
 
 | Dados ativos compartilhados por Normal e Hard | Quantidade |
 | --- | ---: |
-| Mapas em 100 grupos | 2.028 |
-| Layouts distintos, com grades e bordas | 1.737 |
-| Conjuntos gráficos no editor | 183 |
+| Mapas em 100 grupos | 2.029 |
+| Layouts distintos, com grades e bordas | 1.738 |
+| Conjuntos gráficos no editor | 184 |
 | Conexões entre mapas | 1.736 |
-| Objetos, portas, gatilhos de posição e eventos de cenário | 4.889 + 3.097 + 679 + 1.475 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 4.891 + 3.101 + 679 + 1.475 |
 | Pontos de retorno após derrota | 42 |
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |
@@ -99,6 +101,6 @@ Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4
 | Hard | `0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0` |
 | Journey-Gen1-4.zip | `c53fbe2a8e728efabcbab0fd8d5406fc769f8d8521d794bf5b2e53df4ea49e0a` |
 
-O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.028 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
+O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.029 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
 
 A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.688 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.

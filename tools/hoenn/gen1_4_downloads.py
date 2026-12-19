@@ -10,7 +10,7 @@ LAYERS = ('gen1-4-lavender-norte', 'gen1-4-recuo', 'gen1-4-estojo',
           'gen1-4-foz', 'gen1-4-camera-114', 'gen1-4-paginas-estojo',
           'gen1-4-guia-insignias', 'gen1-4-porto-celadon', 'gen1-4-atlas-oeste',
           'gen1-4-margens', 'gen1-4-patio-celadon', 'gen1-4-mata-celadon', 'gen1-4-abertura',
-          'gen1-4-pallet-lago', 'gen1-4-sem-bases', 'gen1-4-sem-ledges', 'gen1-4-praias', 'gen1-4-encontros', 'gen1-4-repel', 'gen1-4-portos-vara', 'gen1-4-fire-emerald')
+          'gen1-4-pallet-lago', 'gen1-4-sem-bases', 'gen1-4-sem-ledges', 'gen1-4-praias', 'gen1-4-encontros', 'gen1-4-repel', 'gen1-4-portos-vara', 'gen1-4-fire-emerald', 'gen1-4-wally')
 CURRENT = f'mods/hoenn/{LAYERS[-1]}/manifest.json'
 
 

@@ -239,13 +239,38 @@ def candidates(room, pairs, segments):
     return paths
 
 
+def level_paths(data, previous, pairs):
+    """Comparar o piso liberado com a grade registrada e ligar as antigas âncoras a pé."""
+    plan = run_path(str(ROOT / "mods/hoenn/gen1-4-sem-ledges/oficina.py"))["plan"]()
+    headers = {(g, n): h for g, n, h in map_headers(data)}
+    current = rooms(data)
+    for key, anchors in pairs.items():
+        lid = unpack_from("<H", data, headers[key] + 18)[0]
+        before, after = previous(key), current(key)
+        expected = list(before.cells)
+        for x, y, old, new in plan[lid]:
+            i = y * before.w + x
+            assert expected[i] == old, (key, x, y)
+            expected[i] = new
+        assert tuple(expected) == after.cells, ("Grade divergente", key)
+        for field_name in ("w", "h", "objects", "warps", "triggers", "links"):
+            assert getattr(before, field_name) == getattr(after, field_name), (key, field_name)
+        assert not any(56 <= b <= 63 for b in after.attrs), ("Salto residual", key)
+        profile = ORIGIN["profile"](after.cells, after.attrs)
+        for a, b in anchors:
+            for start, end in ((a, b), (b, a)):
+                assert end in ORIGIN["reach"](after.w, after.h, profile, start), (key, start, end)
+
+
 def verify(ed):
     restore = run_path(str(ROOT / "tools/hoenn/gen1_4_downloads.py"))["rom_at_layer"]
     # As provas de salto pertencem à última etapa anterior à remoção dos ledges.
     data = restore(ROOT, ed, "gen1-4-sem-bases")
     base = restore(ROOT, ed, "gen1-4-lavender-norte")
     pairs = targets(ed)
+    # Os registros de salto só descrevem a versão anterior ao nivelamento.
     room = rooms(data)
+    level_paths(restore(ROOT, ed, "gen1-4-sem-ledges"), room, pairs)
     recorded = archived(ed, room, base, pairs)
     planned = candidates(room, pairs, rows("desvios.tsv"))
     assert not recorded.keys() & planned.keys()
