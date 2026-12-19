@@ -1,5 +1,7 @@
 # Fallarbor e a vista das Rotas 113 e 114
 
+**[Fallarbor após o #293](../../ia5-camaras-e-treino/wally/README.md)** · As imagens atuais mostram o museu, o telhado do ginásio e a mata nas divisas. As capturas abaixo antecedem a nova fachada.
+
 **[Alerta permanente #234](../../alerta-visual-234/README.md) · IA 2 · casos 01 e 02.** [Montagem e patches](../../../mods/hoenn/gen1-4-fallarbor/README.md) · [Normal `710ca620` e Hard `7078c669`](../../../roms/README.md) · [Saves, capturas e comandos](campo.zip) · [Regressões nas duas edições](regressoes.zip) · [Teste](../../../tools/hoenn/test_gen1_4_fallarbor.py)
 
 A calçada sai da loja, contorna o ginásio com duas casas de largura e chega à porta. A mata ao sul começa após a última linha onde o jogador pode andar. Na Rota 114, o barranco faz a curva por trás das árvores. A comparação usa a mesma partida antes e depois da montagem de Fallarbor. As imagens são novas capturas do mGBA.

@@ -56,6 +56,9 @@ def bank(data, addr, capacity, fr, count):
     if (name.startswith("gMetatiles_") and attr_name.startswith("gMetatileAttributes_")
             and length // 16 == attr_length // stride):
         count = max(count, length // 16)
+    # A oficina de Fallarbor exporta o telhado antes de desenhá-lo no mapa.
+    if blocks == 0x11C4374 and attrs == 0x11C6574:
+        count = max(count, 0x1A0)
     if count > capacity:
         raise ValueError(f"Banco 0x{addr:x} excede a capacidade")
     art = (unpack_tiles(data, graphics) if data[addr] & 1

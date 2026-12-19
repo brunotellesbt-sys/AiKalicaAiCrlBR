@@ -202,7 +202,11 @@ def validate(data, lunar=False):
         if mid == 0x2500 and PALLET_CANAL[0] in sample:
             blocks = {(a, b): word for a, b, word, _, _ in data["mapas"][str(mid)]["amostra"]}
             assert blocks[18, 25] == 0x32DA and sample[18, 25] == 0, "piso de Pallet"
-            assert all(blocks[p] == 0x3001 and sample[p] == 0 for p in points), "gramado de Pallet"
+            if blocks[10, 25] == 0x1304:
+                # A quina do #293 liga as duas faixas de Surf ao lado da passarela.
+                assert all(blocks[p] == 0x1300 and sample[p] == 3 for p in points), "cais de Pallet"
+            else:
+                assert all(blocks[p] == 0x3001 and sample[p] == 0 for p in points), "gramado de Pallet"
             points = PALLET_CANAL
         assert all(sample.get(p) == (3 if water else 1) for p in points), (name, "corredor")
     if not lunar:

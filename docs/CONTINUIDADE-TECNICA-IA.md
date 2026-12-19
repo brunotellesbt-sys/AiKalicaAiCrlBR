@@ -1,3 +1,15 @@
+**19/12 · IA 5 · [Fallarbor, Norman e Wally](../Aqui/ia5-camaras-e-treino/wally/README.md)** · Gen 1–4 após o #293.
+
+> O líder do 5° gym não deverá mais ser chamado de Dad, sim de Norman, seu nome real. E a missão de Wally pra capturar deixa de ser obrigatória, em vez disso, será uma batalha contra ele. Tem algum gym criado que ele possa assumir? Qual da gen 1-4 está mais nada a ver? Me dê ideias antes de fazer essa parte.
+>
+> Lilycove no lugar da Whitney, com Gardevoir e o ginásio de Fada
+>
+> A batalha contra ele, a quantidade de pokemon, estágio de evolução e lvl de evolução muda de acordo com a quantidade de insígnias. O nível de evolução do pokemon deve corresponder ao lvl que está sendo enfrentado, seguindo a regra de nivelamento das rom normal e Hard.
+>
+> Árvores pela metade... Meu Deus, e isso aí no gym? que horror! Corrija isso e as árvores, perto dos dois treinadores as árvores estão certas.. Tem um espaço grande a esquerda do ginásio, coloque um museu aqui, no estilo do de cinnabar, esse museu paga 100 pra entrar, e dentro desse museu, um npc dará o item que evolui scyther pra kleavor, após conversar com você sobre o passado, sobre a história do scyther e do kleavor, ele perguntará ao interagir com ele se você quer ouvir uma história, se responder sim ele conta e depois te entrega o item.
+
+**[Montagem](../mods/hoenn/gen1-4-wally/README.md)** · Normal `92250687` e Hard `00a36c2d`. Manter a sala 96.11 no ZIP e os dois registros de Wally. A prova do mGBA cobre as duas vitórias, a entrada, a recusa e a entrega única. A função de uso do item devolveu Kleavor. A animação de evolução ficou fora da prova. O teste do cais passou a distinguir a água do #293 do gramado anterior.
+
 **19/12 · IA 6 · [Portos, Good Rod e repelentes](../mods/hoenn/gen1-4-portos-vara/README.md).** Etapa após o #292. Normal `f271fe59`, Hard `9d182113`. [Grade e provas](../Aqui/ia6-kanto/portos-vara/README.md). A escada de Seven perde apenas o bloco (17,12) sobre o telhado. Preservar a encosta sobre a água animada em (17,13), o piso central de Pallet e a entrega pela mãe nas casas sem pai. Os três repelentes impedem encontros aleatórios de qualquer nível.
 
 **19/12 · IA 1 · [Repelentes](../mods/hoenn/gen1-4-repel/README.md).** Após os encontros do #291, aplicar a etapa de lojas e renovação. Normal `ed7311ca` e Hard `1654d7eb` usam a variável `0x40DF` e a área de ROM de `0x472000` até antes de `0x472600`. Manter as compras sem insígnias e o Continue com Super Repel ativo.

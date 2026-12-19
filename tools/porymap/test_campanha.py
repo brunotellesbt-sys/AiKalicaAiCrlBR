@@ -67,7 +67,7 @@ class CampaignProject(unittest.TestCase):
     def test_all_maps_and_aliases(self):
         for ed, rom in self.roms.items():
             game = Campaign(rom)
-            self.assertEqual((len(game.names), len(game.layouts)), (2028, 1737), ed)
+            self.assertEqual((len(game.names), len(game.layouts)), (2029, 1738), ed)
             self.assertFalse(any(g == 25 and n < 24 for g, n in game.names))
             self.assertEqual(game.names[25, 40], "InsideOfTruck")
             self.assertEqual(sum(g == 25 for g, n in game.names), 37)
@@ -75,6 +75,7 @@ class CampaignProject(unittest.TestCase):
             self.assertEqual(game.lids[96, 8], 1835)
             self.assertEqual(game.lids[96, 9], 1836)
             self.assertEqual(game.lids[96, 10], game.lids[76, 41])
+            self.assertEqual(game.lids[96, 11], 871)
             for key, header in game.headers.items():
                 lid = game.lids[key]
                 offset = pointer(rom, pointer(rom, header) + 12)
@@ -82,6 +83,32 @@ class CampaignProject(unittest.TestCase):
                 n = 2 * dims[0] * dims[1]
                 self.assertEqual((self.project / f"data/layouts/J{lid}/map.bin").read_bytes(),
                                  rom[offset:offset+n], (ed, key))
+
+    def test_fallarbor_museum_and_roof(self):
+        for edition, rom in self.roms.items():
+            game = Campaign(rom)
+
+            def exits(key):
+                events = pointer(rom, game.headers[key] + 4)
+                start = pointer(rom, events + 8)
+                return [unpack_from("<hhBBBB", rom, start + n * 8)
+                        for n in range(rom[events + 1])]
+
+            def strip(lid, x, y, count):
+                layout = game.layouts[lid]
+                width, = unpack_from("<I", rom, layout)
+                start = pointer(rom, layout + 12) + 2 * (y * width + x)
+                return unpack_from(f"<{count}H", rom, start)
+
+            with self.subTest(edition=edition):
+                self.assertEqual(exits((0, 13))[6], (6, 22, 0, 1, 11, 96))
+                self.assertEqual(exits((96, 11)), [(x, 9, 3, 6, 13, 0) for x in (3, 4, 5)])
+                self.assertEqual(strip(14, 12, 18, 4), (0x79C,) * 4)
+                self.assertEqual(strip(14, 6, 23, 9), (0x32E9,) * 9)
+                # O contorno da Rota 114 termina antes da divisa com Fallarbor.
+                for x, y in ((30, 20), (36, 19), (38, 27)):
+                    self.assertEqual(strip(30, x, y, 2), (0x3606, 0x3607))
+                    self.assertEqual(strip(30, x, y + 1, 2), (0x60E, 0x60F))
 
     def test_region_map_editor(self):
         # Trabalhar fora do projeto de referência usado pelos outros testes.
@@ -164,7 +191,7 @@ export function onMapOpened(name) {{
     if (name !== "{START}" || map.getWidth() !== 7 || map.getHeight() !== 31) return;
     const names = new Set(utility.getMapNames());
     if ({json.dumps(names)}.some(n => !names.has(n))) throw new Error("Mapa ausente");
-    if (utility.getLayoutNames().length !== 1737 || utility.getTilesetNames().length !== 183) return;
+    if (utility.getLayoutNames().length !== 1738 || utility.getTilesetNames().length !== 184) return;
     if (map.getNumPrimaryTilesetMetatiles() !== 512 || map.getMetatileBehavior(44) !== 21) return;
     if (map.getMetatileBehaviorName(44) !== "MB_OCEAN_WATER") return;
     if (map.getBlock(1,1).rawValue !== {old}) return;

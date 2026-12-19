@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[19/12 · Fallarbor](../Aqui/ia5-camaras-e-treino/wally/README.md)** · Quatro metatiles de encosta cobriam o telhado. A mata terminava no meio das árvores. A correção fecha os contornos nas próprias grades e mantém a passagem até os dois prédios.
+
 **19/12 · IA 1 · [Repelentes](../mods/hoenn/gen1-4-repel/README.md).** Após os encontros do #291, aplicar a etapa de lojas e renovação. Normal `ed7311ca` e Hard `1654d7eb` usam a variável `0x40DF` e a área de ROM de `0x472000` até antes de `0x472600`. Manter as compras sem insígnias e o Continue com Super Repel ativo.
 
 **18/12 · IA 1 · [Praias e cais de Cerulean](../Aqui/alerta-visual-234/ia1/praias/README.md).** Corrigidos cantos retos sobre a água, apoio incompleto da casa e posição isolada junto ao casco. Os [encontros de superfície](../mods/hoenn/gen1-4-encontros/README.md) agora usam várias famílias por método em vez de repetir uma única família na água.

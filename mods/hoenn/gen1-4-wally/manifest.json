@@ -1,0 +1,47 @@
+{
+  "arquivos": [
+    "data/layouts/J14/map.bin",
+    "data/layouts/J29/map.bin",
+    "data/layouts/J30/map.bin",
+    "data/layouts/J871/border.bin",
+    "data/layouts/J871/map.bin",
+    "data/layouts/layouts.json",
+    "data/maps/FallarborTown/map.json",
+    "data/maps/JourneyFallarborMuseum/map.json",
+    "data/maps/JourneyFallarborMuseum/scripts.inc",
+    "data/maps/map_groups.json",
+    "data/tilesets/secondary/s10b9050x11c6974/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b9050x11c6974/metatiles.bin",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/00.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/01.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/02.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/03.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/04.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/05.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/06.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/07.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/08.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/09.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/10.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/11.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/12.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/13.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/14.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/palettes/15.pal",
+    "data/tilesets/secondary/s10b9050x11c6974/tiles.png",
+    "journey/origem.json",
+    "src/data/tilesets/headers.h"
+  ],
+  "Normal": {
+    "rom_sha256": "922506876f11751b7025e75daee699625d623bb498dbf7fe11b3cadc61a139b5",
+    "parent_sha256": "f271fe59d54353f8193d501698017295bfa58474fe2e46f2ba1e456d399eda66",
+    "Normal_sha256": "a6bc687c049c27ef6d9b00b0e860b8475c669a5b30e5c8f05ffa6fd4e1d32eea",
+    "Normal-volta_sha256": "0b66a7f23373fe9c3959a4ca73a13cf5f2ed29968955cd5ccace46e3e0535d25"
+  },
+  "Hard": {
+    "rom_sha256": "00a36c2dd620009469e3ce6d427ec359522d15030a409666cc063583afbec2f7",
+    "parent_sha256": "9d1821139c9827a7c1d6d399bd459dfbfc94b8da98184a43d6655aa7f82dcf62",
+    "Hard_sha256": "d9175d813e47a6a9c277a628c6fa8d67b1bc85bd5b7f07bc1dc3a512fd2cc872",
+    "Hard-volta_sha256": "efc0be851d16728a46008e8669a7b7ce0eb257e2f1ccffd3bc43e6e47db94991"
+  }
+}
