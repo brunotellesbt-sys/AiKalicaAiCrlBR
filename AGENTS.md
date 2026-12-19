@@ -18,6 +18,12 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
+**19/12 · IA 6 · [Portos, Good Rod e repelentes](mods/hoenn/gen1-4-portos-vara/README.md).** Etapa após o #292. Normal `f271fe59`, Hard `9d182113`. [Grade e provas](Aqui/ia6-kanto/portos-vara/README.md). A escada de Seven perde apenas o bloco (17,12) sobre o telhado. Preservar a encosta sobre a água animada em (17,13), o piso central de Pallet e a entrega pela mãe nas casas sem pai. Os três repelentes impedem encontros aleatórios de qualquer nível.
+
+**19/12 · IA 1 · [Repelentes](mods/hoenn/gen1-4-repel/README.md).** Após os encontros do #291, aplicar a etapa de lojas e renovação. Normal `ed7311ca` e Hard `1654d7eb` usam a variável `0x40DF` e a área de ROM de `0x472000` até antes de `0x472600`. Manter as compras sem insígnias e o Continue com Super Repel ativo.
+
+**18/12 · IA 1 · [Encontros por rota e porcentagens](mods/hoenn/gen1-4-encontros/README.md).** Após o #290, aplique [praias e cais](mods/hoenn/gen1-4-praias/README.md) e depois os encontros. Normal `55924f35` e Hard `1e87c087` usam a mesma distribuição. Preserve a retomada do cais e as [provas de Surf e divisas](Aqui/alerta-visual-234/ia1/praias/README.md).
+
 18/12 · IA 6 · [Pallet, J481](Aqui/ia6-kanto/pallet-lago/README.md). A [montagem](mods/hoenn/gen1-4-pallet-lago/README.md) após o #288 recompila o Continue do #284 em [0x4EF900,0x4F0000). Preservar o piso 0x32DA em (18,25) e a retomada a pé das baterias gravadas na água antiga.
 
 18/12 · IA 6 · [Margens](Aqui/ia6-kanto/margens/README.md). A [montagem](mods/hoenn/gen1-4-margens/README.md) vem após o Atlas do oeste do #283 e a balsa de Celadon do #282. Preservar a chamada em 0x151292 e as reservas [0x4E7920,0x4E8000), [0x4ECA40,0x4ED000) e [0x4EF900,0x4F0000) para as grades e o Continue.

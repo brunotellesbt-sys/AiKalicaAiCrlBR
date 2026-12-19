@@ -1,5 +1,7 @@
 # Caso 14 · Onde as duas revisões de desníveis coincidem
 
+**18/12 · Histórico após o #290.** Os saltos foram removidos. O verificador recupera a última etapa que ainda tinha os desníveis para conferir os percursos antigos. Um teste separado compara as salas e os desvios da edição sem saltos com o par de praias e encontros.
+
 A [triagem da IA 2](../recuo/README.md) encontrou 42 pares de áreas com entradas e sentido único local em 22 mapas. A [IA 4](../../provas-gen1-4/ia4/desniveis/README.md) verificou o retorno após saltar em posições individuais. Os critérios são diferentes. O jogador pode voltar por outro andar ou entrar na sala por outra porta.
 
 ## Após o #290

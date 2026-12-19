@@ -1,5 +1,9 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**19/12 · IA 1 · [Repelentes](../mods/hoenn/gen1-4-repel/README.md).** Após os encontros do #291, aplicar a etapa de lojas e renovação. Normal `ed7311ca` e Hard `1654d7eb` usam a variável `0x40DF` e a área de ROM de `0x472000` até antes de `0x472600`. Manter as compras sem insígnias e o Continue com Super Repel ativo.
+
+**18/12 · IA 1 · [Encontros por rota e porcentagens](../mods/hoenn/gen1-4-encontros/README.md).** Após o #290, aplique [praias e cais](../mods/hoenn/gen1-4-praias/README.md) e depois os encontros. Normal `55924f35` e Hard `1e87c087` usam a mesma distribuição. Preserve a retomada do cais e as [provas de Surf e divisas](alerta-visual-234/ia1/praias/README.md).
+
 **18/12 · IA 5 · [Atlas e caminhos](ia5-camaras-e-treino/sem-bases/README.md).** Após o #289, aplicar [gen1-4-sem-bases](../mods/hoenn/gen1-4-sem-bases/README.md) e [gen1-4-sem-ledges](../mods/hoenn/gen1-4-sem-ledges/README.md). Distribuir Normal `f3eb25f7` e Hard `0f80dc79`. Preservar o código em `0x4E6F50…0x4E6FFF` e os buffers em `0x0203BF00…0x0203C717` e `0x0203C800…0x0203F91F`.
 
 **18/12 · Integração de Pallet.** Aplicar [gen1-4-pallet-lago](../mods/hoenn/gen1-4-pallet-lago/README.md) depois de gen1-4-abertura. Entradas e80fa79c e 87bb3403, saídas 43549e60 e bd1c6f7a. A rotina do #284 foi recompilada na mesma reserva, com os registros da J481. [Provas](ia6-kanto/pallet-lago/README.md).

@@ -29,6 +29,14 @@ class ReturnPaths(unittest.TestCase):
     def setUp(self):
         self.room = C["rooms"](self.rom)
 
+    def test_current_rooms_after_ledge_removal(self):
+        keys = set(self.pairs) | {(int(r["grupo"]), int(r["mapa"])) for r in self.routes}
+        for edition in ("Normal", "Hard"):
+            baseline = C["rooms"](rom_at_layer(ROOT, edition, "gen1-4-sem-ledges"))
+            current = C["rooms"](rom_at_layer(ROOT, edition, "gen1-4-encontros"))
+            for key in keys:
+                self.assertEqual(vars(baseline(key)), vars(current(key)), (edition, key))
+
     def test_recorded_transitions_and_planned_detours(self):
         recorded = {
             ((24, 1), 68, 469): (11, 11),

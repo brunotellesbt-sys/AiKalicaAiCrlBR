@@ -1,5 +1,9 @@
 # Registro de erros
 
+**19/12 · IA 1 · [Repelentes](../mods/hoenn/gen1-4-repel/README.md).** Após os encontros do #291, aplicar a etapa de lojas e renovação. Normal `ed7311ca` e Hard `1654d7eb` usam a variável `0x40DF` e a área de ROM de `0x472000` até antes de `0x472600`. Manter as compras sem insígnias e o Continue com Super Repel ativo.
+
+**18/12 · IA 1 · [Praias e cais de Cerulean](../Aqui/alerta-visual-234/ia1/praias/README.md).** Corrigidos cantos retos sobre a água, apoio incompleto da casa e posição isolada junto ao casco. Os [encontros de superfície](../mods/hoenn/gen1-4-encontros/README.md) agora usam várias famílias por método em vez de repetir uma única família na água.
+
 **[18/12 · Tela azul ao ampliar o Atlas](../Aqui/ia5-camaras-e-treino/sem-bases/README.md).** Com um limite de 12.288 bytes por bloco livre, R reproduziu o erro da linha 181 de `journey_world_map.c`. O zoom tentava reservar 12.576 bytes. A montagem passou a usar duas áreas fixas de EWRAM. Nas ROMs finais o mesmo ensaio abriu o zoom, fechou o mapa e devolveu o controle do jogador.
 
 **[18/12 · Água sobre o boné e Surf na grama em Pallet](../Aqui/ia6-kanto/pallet-lago/README.md).** A antiga ponte permitia Surf sob a entrada. O piso e o gramado agora ficam no nível 3. Ao retomar um save antigo na faixa seca, conferir se a montaria desaparece e se a posição se mantém.

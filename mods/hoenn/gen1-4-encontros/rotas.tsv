@@ -1,0 +1,356 @@
+mapa	nome	ambiente	grama	surf	pesca
+0.1	SlateportCity	Porto de Slateport	-	278:45 72:30 341:20 98:5	129:60 341:30 98:10
+0.6	MossdeepCity	Recife de Mossdeep	-	72:45 278:30 222:20 369:5	116:50 129:35 170:15
+0.8	EverGrandeCity	Costa insular	-	72:45 278:30 458:20 7:5	116:50 129:35 223:15
+0.16	Route101	Campo de Littleroot	263:35 261:25 265:20 276:15 425:5	-	-
+0.17	Route102	Bosque e lago	263:35 261:25 270:20 420:15 280:5	54:55 270:30 118:15	129:70 118:30
+0.18	Route103	Margem do rio	261:35 263:25 276:20 313:15 283:5	54:55 278:30 298:15	129:70 339:30
+0.19	Route104	Mata de Petalburg	276:35 263:25 316:20 46:15 48:5	278:45 72:30 98:20 170:5	98:50 129:35 170:15
+0.20	Route105	Costa de Petalburg	-	72:45 278:30 320:20 363:5	223:50 129:35 170:15
+0.21	Route106	Baía de Dewford	-	278:45 72:30 116:20 54:5	98:50 129:35 116:15
+0.22	Route107	Mar de Dewford	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+0.23	Route108	Naufrágio	-	72:40 278:25 79:20 90:10 170:5	223:50 129:35 90:15
+0.24	Route109	Praia de Slateport	-	278:45 72:30 98:20 86:5	98:50 129:35 116:15
+0.25	Route110	Ciclovia de Mauville	309:35 316:25 236:20 311:15 312:5	72:45 278:30 54:20 341:5	129:60 341:30 118:10
+0.26	Route111	Deserto e oásis	27:35 328:25 331:20 84:15 449:5	54:55 194:30 341:15	129:70 341:30
+0.27	Route112	Sopé vulcânico	322:45 66:30 324:20 240:5	-	-
+0.28	Route113	Cinzas e vento frio	327:30 276:25 109:20 227:10 361:10 459:5	-	-
+0.29	Route114	Foz de Fallarbor	333:35 273:25 270:20 335:15 175:5	54:55 418:30 170:15	129:70 339:30
+0.30	Route115	Costa de Meteor Falls	276:35 333:25 263:20 417:15 174:5	278:45 72:30 98:20 170:5	98:50 129:35 170:15
+0.31	Route116	Trilha do túnel	263:35 290:25 276:20 187:15 293:5	-	-
+0.32	Route117	Campos da creche	43:35 313:25 314:20 66:15 298:5	54:45 298:30 283:20 341:5	129:60 341:30 118:10
+0.33	Route118	Desembocadura	263:35 309:25 276:20 265:15 335:5	278:55 318:30 90:15	318:60 129:30 90:10
+0.34	Route119	Rio da floresta	43:35 357:25 336:20 352:15 359:5	278:45 418:30 318:20 283:5	318:65 129:30 349:5
+0.35	Route120	Lago de chuva	43:30 261:25 13:20 352:10 92:10 359:5	54:55 283:30 129:15	129:70 118:30
+0.36	Route121	Pântano de Lilycove	43:35 19:25 453:20 353:15 261:5	54:55 283:30 129:15	129:70 341:30
+0.37	Route122	Águas de Mt. Pyre	-	72:45 278:30 90:20 170:5	90:60 129:30 170:10
+0.38	Route123	Orla florestal	43:35 161:25 261:20 357:15 353:5	278:45 72:30 90:20 98:5	98:50 129:35 90:15
+0.39	Route124	Recife de Mossdeep	-	72:40 278:25 98:20 222:10 320:5	116:50 129:35 98:15
+0.40	Route125	Corrente da Shoal Cave	-	72:45 86:30 363:20 458:5	223:50 129:35 170:15
+0.41	Route126	Anel de Sootopolis	-	72:40 120:25 278:20 222:10 366:5	120:60 129:30 366:10
+0.42	Route127	Fossa oceânica	-	72:40 320:25 170:20 458:10 369:5	223:50 129:35 170:15
+0.43	Route128	Passagem submarina	-	72:45 211:30 320:20 170:5	211:60 129:30 223:10
+0.44	Route129	Mar aberto	-	72:45 320:30 458:20 393:5	223:50 129:35 170:15
+0.45	Route130	Mirage Island	333:45 276:30 187:20 352:5	72:45 320:30 278:20 131:5	223:50 129:35 116:15
+0.46	Route131	Coluna do céu	-	72:45 278:30 320:20 131:5	223:50 129:35 116:15
+0.47	Route132	Correntes de Pacifidlog	-	72:45 278:30 222:20 211:5	223:50 129:35 211:15
+0.48	Route133	Corredeiras	-	72:45 223:30 320:20 211:5	223:50 129:35 211:15
+0.49	Route134	Canal veloz	-	72:45 278:30 318:20 211:5	318:60 129:30 223:10
+36.56	BirthIsland_Exterior_Frlg	Costa de Birth Island	-	72:55 456:30 116:15	456:50 129:35 223:15
+37.8	CinnabarIsland_Frlg	Costa insular	-	72:45 278:30 98:20 258:5	116:50 129:35 98:15
+37.12	OneIsland_Frlg	Costa insular	16:45 43:30 357:20 114:5	456:45 72:30 278:20 116:5	456:50 129:35 116:15
+37.13	TwoIsland_Frlg	Costa insular	-	456:45 72:30 278:20 116:5	456:50 129:35 116:15
+37.15	FourIsland_Frlg	Costa insular	412:45 165:30 16:20 401:5	456:45 72:30 86:20 363:5	129:70 456:30
+37.16	FiveIsland_Frlg	Costa insular	16:45 81:30 100:20 179:5	72:55 370:30 116:15	370:60 129:30 116:10
+37.17	SevenIsland_Frlg	Costa insular	-	456:45 72:30 278:20 120:5	456:50 129:35 120:15
+37.18	SixIsland_Frlg	Costa insular	-	456:45 72:30 278:20 98:5	456:50 129:35 98:15
+37.19	Route1_Frlg	Campo de Pallet	16:45 19:30 21:20 427:5	-	-
+37.20	Route2_Frlg	Bosque de Viridian	10:30 13:25 16:20 165:10 174:10 296:5	-	-
+37.21	Route3_Frlg	Pé do Monte Lua	21:35 19:25 56:20 327:15 172:5	-	-
+37.22	Route4_Frlg	Riacho pedregoso	21:45 216:30 433:20 74:5	54:55 60:30 118:15	129:70 118:30
+37.23	Route5_Frlg	Pastos do norte	16:35 52:25 43:20 300:15 163:5	-	-
+37.24	Route6_Frlg	Prado e lago	19:45 16:30 191:20 399:5	54:55 118:30 283:15	129:60 118:30 341:10
+37.25	Route7_Frlg	Jardins de Celadon	52:35 16:25 415:20 58:15 390:5	-	-
+37.26	Route8_Frlg	Cerca viva	52:35 23:25 58:20 43:15 387:5	-	-
+37.27	Route9_Frlg	Encosta arborizada	21:35 23:25 204:20 352:15 56:5	-	-
+37.28	Route10_Frlg	Canal da usina	16:45 81:30 23:20 239:5	54:55 418:30 118:15	129:60 118:30 339:10
+37.29	Route11_Frlg	Campina costeira	19:35 21:25 96:20 193:15 23:5	72:55 278:30 98:15	129:70 98:30
+37.30	Route12_Frlg	Pontes de pesca	48:45 69:30 280:20 83:5	72:45 278:30 98:20 116:5	98:50 129:35 116:15
+37.31	Route13_Frlg	Capim e falésias	16:45 48:30 293:20 439:5	72:45 278:30 98:20 90:5	129:70 98:30
+37.32	Route14_Frlg	Colina costeira	43:45 37:30 307:20 16:5	72:55 278:30 90:15	129:70 90:30
+37.33	Route15_Frlg	Capim seco	16:35 43:25 48:20 331:15 23:5	-	-
+37.34	Route16_Frlg	Ciclovia norte	19:45 21:30 261:20 198:5	54:55 60:30 418:15	129:70 118:30
+37.35	Route17_Frlg	Ciclovia oeste	84:35 21:25 19:20 203:15 285:5	72:45 278:30 98:20 116:5	98:50 129:35 116:15
+37.36	Route18_Frlg	Saída da ciclovia	84:35 21:25 19:20 287:15 48:5	72:55 278:30 98:15	129:70 98:30
+37.37	Route19_Frlg	Mar de Fuchsia	-	72:45 278:30 116:20 320:5	116:50 129:35 90:15
+37.38	Route20_Frlg	Corrente das Seafoam	-	72:40 86:25 90:20 116:10 131:5	90:60 129:30 116:10
+37.39	Route21_North_Frlg	Canal de Pallet • norte	19:35 16:25 114:20 213:15 48:5	72:45 278:30 98:20 120:5	98:50 129:35 120:15
+37.40	Route21_South_Frlg	Canal de Pallet • sul	19:45 114:30 213:20 48:5	72:45 278:30 116:20 120:5	116:50 129:35 90:15
+37.41	Route22_Frlg	Lago de Viridian	19:35 56:25 21:20 165:15 455:5	54:55 60:30 158:15	129:70 60:30
+37.42	Route23_Frlg	Estrada para a Liga	21:35 56:25 314:20 431:15 111:5	54:55 79:30 118:15	129:70 118:30
+37.43	Route24_Frlg	Ponte do norte	69:45 10:30 396:20 447:5	54:55 418:30 118:15	129:60 118:30 339:10
+37.44	Route25_Frlg	Estuário de Cerulean	43:35 69:25 16:20 177:15 441:5	54:55 98:30 116:15	98:50 129:35 116:15
+37.45	OneIsland_KindleRoad_Frlg	Estrada vulcânica	21:45 27:30 299:20 218:5	72:45 278:30 456:20 98:5	456:50 129:35 98:15
+37.46	OneIsland_TreasureBeach_Frlg	Praia do tesouro	16:35 43:25 311:20 114:15 252:5	72:55 456:30 120:15	456:50 129:35 120:15
+37.47	TwoIsland_CapeBrink_Frlg	Cachoeira de Two	16:45 190:30 177:20 446:5	54:55 418:30 118:15	129:70 118:30
+37.48	ThreeIsland_BondBridge_Frlg	Ponte da mata	48:45 114:30 285:20 133:5	278:55 72:30 456:15	129:70 456:30
+37.49	ThreeIsland_Port_Frlg	Cais de Three	16:45 19:30 273:20 173:5	72:55 278:30 456:15	129:70 456:30
+37.50	FiveIsland_ResortGorgeous_Frlg	Baía do resort	-	72:45 116:30 370:20 120:5	116:50 129:35 370:15
+37.51	FiveIsland_WaterLabyrinth_Frlg	Labirinto de recifes	-	72:40 370:25 222:20 116:10 366:5	116:50 129:35 370:15
+37.52	FiveIsland_Meadow_Frlg	Prado de Five	77:45 16:30 161:20 179:5	72:45 278:30 370:20 116:5	116:50 129:35 370:15
+37.53	FiveIsland_MemorialPillar_Frlg	Pedra memorial	263:35 16:25 177:20 63:15 200:5	72:55 370:30 120:15	370:60 129:30 120:10
+37.54	SixIsland_OutcastIsland_Frlg	Ilha remota	-	72:45 456:30 278:20 320:5	456:50 129:35 223:15
+37.55	SixIsland_GreenPath_Frlg	Canal verde	-	60:45 54:30 283:20 194:5	129:60 60:30 118:10
+37.56	SixIsland_WaterPath_Frlg	Water Path	403:45 16:30 206:20 193:5	456:45 72:30 278:20 98:5	456:50 129:35 116:15
+37.57	SixIsland_RuinValley_Frlg	Vale das ruínas	56:45 312:30 177:20 343:5	60:45 54:30 194:20 283:5	129:60 60:30 339:10
+37.58	SevenIsland_TrainerTower_Frlg	Costão da torre	-	72:45 422:30 278:20 211:5	211:60 129:30 116:10
+37.59	SevenIsland_SevaultCanyon_Entrance_Frlg	Entrada do cânion	114:35 56:25 127:20 74:15 123:5	72:55 278:30 456:15	129:70 456:30
+37.60	SevenIsland_SevaultCanyon_Frlg	Sevault Canyon	74:35 56:25 83:20 115:15 111:5	278:55 456:30 98:15	98:50 129:35 456:15
+37.61	SevenIsland_TanobyRuins_Frlg	Ruínas de Tanoby	74:45 436:30 177:20 374:5	72:45 456:30 120:20 369:5	129:70 456:30
+76.0	JourneyWorldSea00	Ilhotas com vegetação	325:35 239:25 276:20 263:15 309:5	456:55 278:30 72:15	129:70 456:30
+76.1	JourneyWorldSea01	Ilhotas com vegetação	357:35 276:25 43:20 191:15 415:5	456:55 278:30 72:15	129:70 456:30
+76.2	JourneyWorldSea02	Ilhotas com vegetação	309:35 276:25 179:20 241:15 128:5	456:55 278:30 72:15	129:70 456:30
+76.3	JourneyWorldSea03	Ilhotas com vegetação	273:35 43:25 177:20 173:15 427:5	456:55 278:30 72:15	129:70 456:30
+76.4	JourneyWorldSea04	Ilhotas com vegetação	412:35 165:25 16:20 401:15 415:5	456:55 278:30 72:15	129:70 456:30
+76.5	JourneyWorldSea05	Ilhotas com vegetação	235:35 187:25 43:20 191:15 1:5	456:55 278:30 72:15	129:70 456:30
+76.6	JourneyWorldSea06	Ilhotas com vegetação	209:35 335:25 263:20 399:15 403:5	456:55 278:30 72:15	129:70 456:30
+76.7	JourneyWorldSea07	Ilhotas com vegetação	440:35 187:25 427:20 161:15 175:5	456:55 278:30 72:15	129:70 456:30
+76.8	JourneyWorldSea08	Ilhotas com vegetação	418:35 179:25 399:20 43:15 309:5	456:55 278:30 72:15	129:70 456:30
+76.9	JourneyWorldSea09	Ilhotas com vegetação	406:35 234:25 187:20 415:15 427:5	456:55 278:30 72:15	129:70 456:30
+76.10	JourneyWorldLane10	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+76.11	JourneyWorldLane20	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+76.12	JourneyWorldLane30	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+76.13	JourneyWorldLane11	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+76.14	JourneyWorldLane21	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+76.15	JourneyWorldLane31	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+76.16	JourneyPacifidlogSea	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+76.17	JourneyRoute12Shipyard	Cais e costões	-	278:45 72:30 98:20 456:5	98:50 129:35 456:15
+76.18	JourneyRoute12OuterSea	Cais e costões	-	278:45 72:30 98:20 456:5	98:50 129:35 456:15
+76.20	JourneyKantoSouthWestSea	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+76.21	JourneyKantoSouthSea	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+76.22	JourneyRoute13Coast	Cais e costões	-	278:45 72:30 98:20 456:5	98:50 129:35 456:15
+76.23	JourneyKantoCoastalBand	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+76.24	JourneyLavenderApproach	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+76.25	JourneyKantoEasternChannel	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+76.26	JourneyOneIslandChannel	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+76.27	JourneyFuchsiaInlet	Cais e costões	-	278:45 72:30 98:20 456:5	98:50 129:35 456:15
+76.28	JourneyLavenderApproachSouth	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+76.42	JourneyNorthHoennStrait	Cais e costões	-	278:45 72:30 98:20 456:5	98:50 129:35 456:15
+76.43	JourneyTwoThreePassage	Ilhas e recifes	-	456:40 72:25 116:20 370:10 222:5	456:50 129:35 116:15
+76.44	JourneyTanobyDawnSea	Ilhas e recifes	-	456:40 72:25 116:20 370:10 222:5	456:50 129:35 116:15
+76.58	JourneyDewfordPortIsland	Cais e costões	-	278:45 72:30 98:20 456:5	98:50 129:35 456:15
+76.60	JourneyLavenderOneSea	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+76.61	JourneyOneTwoPassage	Ilhas e recifes	-	456:40 72:25 116:20 370:10 222:5	456:50 129:35 116:15
+76.62	JourneyTwoThreeMouth	Ilhas e recifes	-	456:40 72:25 116:20 370:10 222:5	456:50 129:35 116:15
+76.63	JourneySootopolisSouthChannel	Recife raso	-	72:45 120:30 116:20 222:5	120:60 129:30 116:10
+76.64	JourneySouthwestSeviiPassage	Ilhas e recifes	-	456:40 72:25 116:20 370:10 222:5	456:50 129:35 116:15
+76.65	JourneyKantoSeviiJunction	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+76.66	JourneyKantoSeviiTransit	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+77.0	JourneyCinnabarSouthSea	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+77.1	JourneyWestRiver	Rio e foz	-	54:45 278:30 418:20 170:5	129:60 339:30 170:10
+77.2	JourneyRustboroCoast	Canal de maré	276:45 265:30 263:20 175:5	72:55 98:30 170:15	98:50 129:35 170:15
+77.3	JourneyRustboroGate	Canal de maré	-	72:45 278:30 98:20 170:5	98:50 129:35 170:15
+77.4	JourneyDewfordCoast	Corrente fria	276:45 278:30 263:20 175:5	72:60 363:30 458:10	129:70 170:30
+77.5	JourneyDewfordGate	Corrente fria	-	72:45 86:30 363:20 458:5	223:50 129:35 170:15
+78.0	JourneyHoennNorthSea	Mar de Hoenn	-	72:60 278:30 320:10	129:70 223:30
+78.1	JourneyHoennMiddleSea	Recife raso	-	72:45 120:30 116:20 222:5	120:60 129:30 116:10
+78.2	JourneyHoennSouthSea	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+78.3	JourneyFuchsiaSea	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+78.6	JourneyMossdeepOuterSea	Borda da fossa	-	72:45 170:30 320:20 369:5	129:60 170:30 223:10
+78.7	JourneyMossdeepOuterEastSea	Borda da fossa	-	72:45 170:30 320:20 369:5	129:60 170:30 223:10
+78.8	JourneyHoennMiddleEastSea	Borda da fossa	-	72:45 170:30 320:20 369:5	129:60 170:30 223:10
+78.9	JourneyHoennSouthEastSea	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+78.10	JourneyEverGrandeBackSea	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+78.11	JourneyEverGrandeBackSouthSea	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+78.12	JourneyWorldFill10Cap	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.13	JourneyWorldFill10Right	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.14	JourneyWorldFill11Cap	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.15	JourneyWorldFill11Right	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.16	JourneyWorldFill20Cap	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.17	JourneyWorldFill20Right	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.18	JourneyWorldFill21Cap	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.19	JourneyWorldFill21Right	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.20	JourneyWorldFill30Cap	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.21	JourneyWorldFill30Right	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.22	JourneyWorldFill31Cap	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+78.23	JourneyWorldFill31Right	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+85.0	JourneyFarolApproach	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+85.2	JourneyBrisaApproach	Entrada de gruta	-	456:45 72:30 90:20 170:5	456:50 129:35 90:15
+85.4	JourneyHorizonteApproach	Entrada de gruta	-	456:45 72:30 90:20 170:5	456:50 129:35 90:15
+85.7	JourneyAlvoradaApproach	Entrada de gruta	-	456:45 72:30 90:20 170:5	456:50 129:35 90:15
+85.9	JourneyEspumaApproach	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+85.11	JourneyOcasoApproach	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+85.13	JourneyMareApproach	Entrada de gruta	-	456:45 72:30 90:20 170:5	456:50 129:35 90:15
+85.15	JourneyArtisanApproach	Passagem profunda	-	72:45 320:30 458:20 131:5	223:50 129:35 170:15
+88.0	JourneySurfLink00000	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.1	JourneySurfLink00001	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.2	JourneySurfLink00100	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.3	JourneySurfLink00101	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.4	JourneySurfLink00102	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.5	JourneySurfLink00103	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.6	JourneySurfLink00104	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.7	JourneySurfLink00200	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.8	JourneySurfLink00201	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.9	JourneySurfLink00202	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.10	JourneySurfLink00203	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.11	JourneySurfLink00204	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.12	JourneySurfLink00205	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.13	JourneySurfLink00206	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.14	JourneySurfLink00300	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.15	JourneySurfLink00301	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.16	JourneySurfLink00302	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.17	JourneySurfLink00303	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.18	JourneySurfLink00304	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.19	JourneySurfLink00305	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.20	JourneySurfLink00400	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.21	JourneySurfLink00401	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.22	JourneySurfLink00402	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.23	JourneySurfLink00403	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.24	JourneySurfLink00404	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.25	JourneySurfLink00500	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.26	JourneySurfLink00501	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.27	JourneySurfLink00600	Corais tropicais	-	72:45 370:30 116:20 222:5	116:50 129:35 370:15
+88.28	JourneySurfLink00601	Corais tropicais	-	72:45 370:30 116:20 222:5	116:50 129:35 370:15
+88.29	JourneySurfLink00700	Corais tropicais	-	72:45 370:30 116:20 222:5	116:50 129:35 370:15
+88.30	JourneySurfLink00701	Corais tropicais	-	72:45 370:30 116:20 222:5	116:50 129:35 370:15
+88.31	JourneySurfLink00702	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.32	JourneySurfLink00703	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.33	JourneySurfLink00704	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.34	JourneySurfLink00800	Corais tropicais	-	72:45 370:30 116:20 222:5	116:50 129:35 370:15
+88.35	JourneySurfLink00801	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.36	JourneySurfLink00802	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.37	JourneySurfLink00803	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.38	JourneySurfLink00900	Corais tropicais	-	72:45 370:30 116:20 222:5	116:50 129:35 370:15
+88.39	JourneySurfLink00901	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.40	JourneySurfLink00902	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.41	JourneySurfLink00903	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.42	JourneySurfLink01000	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.43	JourneySurfLink01001	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.44	JourneySurfLink01100	Passagem profunda	-	72:45 320:30 458:20 131:5	223:50 129:35 170:15
+88.45	JourneySurfLink01101	Passagem profunda	-	72:45 320:30 458:20 131:5	223:50 129:35 170:15
+88.46	JourneySurfLink01200	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.47	JourneySurfLink01201	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.48	JourneySurfLink01202	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.49	JourneySurfLink01203	Canal de maré	-	72:45 278:30 98:20 170:5	98:50 129:35 170:15
+88.50	JourneySurfLink01300	Corrente fria	-	72:45 86:30 363:20 458:5	223:50 129:35 170:15
+88.51	JourneySurfLink01301	Corrente fria	-	72:45 86:30 363:20 458:5	223:50 129:35 170:15
+88.52	JourneySurfLink01400	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.53	JourneySurfLink01401	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.54	JourneySurfLink01500	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.55	JourneySurfLink01501	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.56	JourneySurfLink01600	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.57	JourneySurfLink01601	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.58	JourneySurfLink01700	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.59	JourneySurfLink01701	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.60	JourneySurfLink01800	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.61	JourneySurfLink01801	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.62	JourneySurfLink01900	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.63	JourneySurfLink01901	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.64	JourneySurfLink01902	Borda da fossa	-	72:45 170:30 320:20 369:5	129:60 170:30 223:10
+88.65	JourneySurfLink01903	Borda da fossa	-	72:45 170:30 320:20 369:5	129:60 170:30 223:10
+88.66	JourneySurfLink02000	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.67	JourneySurfLink02001	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.68	JourneySurfLink02100	Borda da fossa	-	72:45 170:30 320:20 369:5	129:60 170:30 223:10
+88.69	JourneySurfLink02101	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.70	JourneySurfLink02102	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.71	JourneySurfLink02103	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.72	JourneySurfLink02200	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.73	JourneySurfLink02201	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.74	JourneySurfLink02300	Borda da fossa	-	72:45 170:30 320:20 369:5	129:60 170:30 223:10
+88.75	JourneySurfLink02301	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.76	JourneySurfLink02400	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.77	JourneySurfLink02401	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.78	JourneySurfLink02500	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.79	JourneySurfLink02501	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+88.80	JourneySurfLink02600	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.81	JourneySurfLink02601	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.82	JourneySurfLink02602	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.83	JourneySurfLink02603	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.84	JourneySurfLink02604	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.85	JourneySurfLink02605	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.86	JourneySurfLink02700	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.87	JourneySurfLink02701	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.88	JourneySurfLink02702	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.89	JourneySurfLink02703	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.90	JourneySurfLink02704	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.91	JourneySurfLink02705	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.92	JourneySurfLink02800	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.93	JourneySurfLink02801	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.94	JourneySurfLink02802	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.95	JourneySurfLink02803	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+88.96	JourneySurfLink02900	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.97	JourneySurfLink02901	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.98	JourneySurfLink03000	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+88.99	JourneySurfLink03001	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+89.0	JourneySurfLink03002	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.1	JourneySurfLink03003	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.2	JourneySurfLink03004	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.3	JourneySurfLink03005	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.4	JourneySurfLink03006	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.5	JourneySurfLink03100	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+89.6	JourneySurfLink03101	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.7	JourneySurfLink03102	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.8	JourneySurfLink03103	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.9	JourneySurfLink03104	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.10	JourneySurfLink03200	Borda da fossa	-	72:45 170:30 320:20 369:5	129:60 170:30 223:10
+89.11	JourneySurfLink03201	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.12	JourneySurfLink03202	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.13	JourneySurfLink03203	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.14	JourneySurfLink03300	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.15	JourneySurfLink03301	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.16	JourneySurfLink03400	Costão rochoso	-	72:45 98:30 278:20 120:5	98:50 129:35 116:15
+89.17	JourneySurfLink03401	Costão rochoso	-	72:45 98:30 278:20 120:5	98:50 129:35 116:15
+89.18	JourneySurfLink03500	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+89.19	JourneySurfLink03501	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+89.20	JourneySurfLink03502	Mar aberto	-	72:45 278:30 320:20 458:5	223:50 129:35 116:15
+89.21	JourneySurfLink03503	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.22	JourneySurfLink03504	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.23	JourneySurfLink03505	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.24	JourneySurfLink03600	Corrente salgada	-	72:45 211:30 320:20 223:5	223:50 129:35 211:15
+89.25	JourneySurfLink03601	Borda da fossa	-	72:45 170:30 320:20 369:5	129:60 170:30 223:10
+89.26	JourneySurfLink03700	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.27	JourneySurfLink03701	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.28	JourneySurfLink03702	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.29	JourneySurfLink03703	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.30	JourneySurfLink03800	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.31	JourneySurfLink03801	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.32	JourneySurfLink03802	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.33	JourneySurfLink03803	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.34	JourneySurfLink03804	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.35	JourneySurfLink03900	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.36	JourneySurfLink03901	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.37	JourneySurfLink03902	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.38	JourneySurfLink03903	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.39	JourneySurfLink04000	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.40	JourneySurfLink04001	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.41	JourneySurfLink04002	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.42	JourneySurfLink04003	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.43	JourneySurfLink04100	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.44	JourneySurfLink04101	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.45	JourneySurfLink04102	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.46	JourneySurfLink04103	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.47	JourneySurfLink04104	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.48	JourneySurfLink04200	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.49	JourneySurfLink04201	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.50	JourneySurfLink04202	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.51	JourneySurfLink04203	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.52	JourneySurfLink04300	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.53	JourneySurfLink04301	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.54	JourneySurfLink04302	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.55	JourneySurfLink04303	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.56	JourneySurfLink04400	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.57	JourneySurfLink04401	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.58	JourneySurfLink04402	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.59	JourneySurfLink04403	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.60	JourneySurfLink04404	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.61	JourneySurfLink04500	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.62	JourneySurfLink04501	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.63	JourneySurfLink04502	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.64	JourneySurfLink04503	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.65	JourneySurfLink04504	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.66	JourneySurfLink04600	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.67	JourneySurfLink04601	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.68	JourneySurfLink04602	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.69	JourneySurfLink04603	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.70	JourneySurfLink04604	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.71	JourneySurfLink04700	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.72	JourneySurfLink04701	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.73	JourneySurfLink04702	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.74	JourneySurfLink04703	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.75	JourneySurfLink04800	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.76	JourneySurfLink04801	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.77	JourneySurfLink04802	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.78	JourneySurfLink04900	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.79	JourneySurfLink04901	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.80	JourneySurfLink04902	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.81	JourneySurfLink04903	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.82	JourneySurfLink05000	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.83	JourneySurfLink05001	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.84	JourneySurfLink05100	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.85	JourneySurfLink05101	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.86	JourneySurfLink05200	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.87	JourneySurfLink05201	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.88	JourneySurfLink05300	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.89	JourneySurfLink05301	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.90	JourneySurfLink05400	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
+89.91	JourneySurfLink05401	Travessia de Sevii	-	72:45 456:30 278:20 116:5	456:50 129:35 223:15
