@@ -1,5 +1,7 @@
 # Pokémon Journey — quatro edições GBA
 
+**[Pokémon Fire Emerald · Gen 1–4](../gen1-4-fire-emerald/README.md)** · Use A ou START na abertura. SELECT deixou de trocar a versão. Após escolher o inicial, fale com o pai em casa para receber a Good Rod. Em Littleroot, fale com a mãe.
+
 **[Gen 1–4 · Repelentes sem insígnias](../gen1-4-repel/README.md)** · Repel ₽200, Super Repel ₽350 e Max Repel ₽450. Ao terminar o efeito, “Use another?” permite repetir o mesmo tipo. No e B encerram o efeito sem gastar outra unidade.
 
 **[Guia de encontros por rota e porcentagens · Gen 1–4](../gen1-4-encontros/README.md)** · Normal e Hard têm 2 a 3 famílias na pesca, 4 a 6 na grama e 3 a 5 no Surf, conforme os métodos disponíveis. Veja também as [praias e a casa do barqueiro de Cerulean](../../../Aqui/alerta-visual-234/ia1/praias/README.md).
