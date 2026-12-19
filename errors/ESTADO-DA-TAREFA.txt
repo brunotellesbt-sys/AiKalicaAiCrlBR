@@ -1,3 +1,5 @@
+**19/12 · IA 1 · [Fire Emerald e entrega em casa](../mods/hoenn/gen1-4-fire-emerald/README.md).** Após o #293, Normal `8b368c49` e Hard `20790b3a`. O pai entrega a Good Rod em 30 casas, inclusive Pallet. Em Littleroot, a mãe entrega. Preservar os scripts de origem a partir de `0x472600` e o título em `0x472800`. SELECT sozinho mantém a tela de abertura.
+
 **19/12 · IA 6 · [Portos, Good Rod e repelentes](../mods/hoenn/gen1-4-portos-vara/README.md).** Etapa após o #292. Normal `f271fe59`, Hard `9d182113`. [Grade e provas](../Aqui/ia6-kanto/portos-vara/README.md). A escada de Seven perde apenas o bloco (17,12) sobre o telhado. Preservar a encosta sobre a água animada em (17,13), o piso central de Pallet e a entrega pela mãe nas casas sem pai. Os três repelentes impedem encontros aleatórios de qualquer nível.
 
 Pedido do jogador em Seven Island — “Diminui o tile de escada, em cima da casa do barqueiro, e bote a da encosta.” “1 tile só”. Repelentes — “Todos, repel, super repel e Max repel, repele tudo.” Porymap 6.3.1 e mGBA nas duas edições. O recorte da cabeça não foi reproduzido isoladamente.
@@ -36,7 +38,7 @@ Normal 43549e60 e Hard bd1c6f7a. O mGBA confirmou passagem, desembarque e retoma
 
 Pedido mais recente — “Quando seleciona girl é só para aparecer leaf e may, e quando seleciona boy, é só pra aparecer Red e brendan, a bolsa tem que ser igual a do prof Birch, que é mais bem feita.”
 
-O pedido atual mantém a pergunta do professor. A lista usa dois nomes por resposta. J389 aponta para a bolsa de Birch. A Good Rod do pai entra no fim da visita ou no laboratório. A [validação local](../Aqui/alerta-visual-234/ia1/abertura/README.md) cobre 24 partidas novas com SAVE e Continue e oito testes com baterias preparadas nos laboratórios. O destino e o rival do aviso têm acompanhamento separado.
+O pedido atual mantém a pergunta do professor. A lista usa dois nomes por resposta. J389 aponta para a bolsa de Birch. A entrega automática desta etapa foi retirada na atualização Fire Emerald. A [validação local](../Aqui/alerta-visual-234/ia1/abertura/README.md) cobre 24 partidas novas com SAVE e Continue e oito testes com baterias preparadas nos laboratórios. O destino e o rival do aviso têm acompanhamento separado.
 
 - Normal `e80fa79c57a7f4e710847fe67abfaaba15cd56c4907cb91fe1429679889e7436`
 - Hard `87bb3403332fbaa67fe517c126af293c7fa34bb2091cf3ca05e66d9fc353b1bb`
