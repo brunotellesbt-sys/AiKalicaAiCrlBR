@@ -1,5 +1,9 @@
 # Registro de erros
 
+**19/12 · IA 1 · [Contorno de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · Após Lavender e a Rota 12 do #298, Normal `4328ef3b` e Hard `e787bce8`. O Porymap e o mGBA conferiram 11.503 blocos em 437 mapas, incluindo o estaleiro. Preservar o canal de Petalburg, a borda da câmera em `0x477C00` e a tabela de Continue em `0x50C400`.
+
+**[Lavender e Rota 12](../Aqui/ia6-kanto/costa-lavender/README.md)** · Em 76.17 (61,19), a segunda coluna do recife e a repetição da borda enchiam a tela de pedras. Em 37.30 (23,60), a última linha de Coast 23 aparecia sobre a entrada navegável do estaleiro. A montagem corrige a grade e a câmera. Ao revisar, atravesse também em (23,59) e confira o bloqueio ao sul dentro do canal.
+
 **[19/12 · Pacifidlog e Petalburg Coast](../Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na versão do #295 faltava o pixel (92,98) na linha de Surf a oeste de Pacifidlog. O editor desenhava bordas apenas nos blocos grandes. As duas escalas agora preservam o contorno dos 34 blocos, inclusive junto aos arcos de caverna. Dois trechos de recife fechavam a entrada norte de Petalburg Coast. O novo canal permite ida e volta e mantém a posição após Continue.
 
 **[19/12 · Fallarbor](../Aqui/ia5-camaras-e-treino/wally/README.md)** · Quatro metatiles de encosta cobriam o telhado. A mata terminava no meio das árvores. A correção fecha os contornos nas próprias grades e mantém a passagem até os dois prédios.
