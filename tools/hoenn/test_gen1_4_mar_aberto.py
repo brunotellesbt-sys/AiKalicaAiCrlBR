@@ -37,8 +37,8 @@ def squares(game):
 
 class MarAberto(TestCase):
     def test_grade(self):
-        self.assertEqual(len(ENTRIES), 437)
-        self.assertEqual(sum(map(len, ENTRIES.values())), 11504)
+        self.assertEqual(len(ENTRIES), 436)
+        self.assertEqual(sum(map(len, ENTRIES.values())), 11468)
         for ed in ED:
             raw = rom_at_layer(ROOT, ed, P.name)
             parent = BUILD["parent"](raw, ed)
@@ -46,10 +46,10 @@ class MarAberto(TestCase):
             current, old = Campaign(raw), Campaign(parent)
             if ed == "Normal":
                 self.assertEqual(PLAN["grade"](old), (P / "grade.tsv").read_text())
-                self.assertEqual(squares(old), 6828)
+                self.assertEqual(squares(old), 6793)
             self.assertEqual(squares(current), 0)
             table = BUILD["tables"](ENTRIES, old)
-            self.assertEqual(raw[0x50C200 : 0x50C200 + len(table)], table)
+            self.assertEqual(raw[0x50C400 : 0x50C400 + len(table)], table)
             opened = 0
             for key, changes in ENTRIES.items():
                 lid = old.lids[key]
@@ -69,7 +69,7 @@ class MarAberto(TestCase):
                         opened += 1
                     pack_into("<H", after, i, b)
                 self.assertEqual(after, terrain(raw, current.layouts[lid])[2])
-            self.assertEqual(opened, 5043)
+            self.assertEqual(opened, 5008)
             for key, (left, right, start, end) in PLAN["CHANNEL"].items():
                 w, h, data, *_ = terrain(raw, current.layouts[current.lids[key]])
                 v = unpack(f"<{w*h}H", data)
@@ -85,8 +85,15 @@ class MarAberto(TestCase):
             self.assertEqual(report["rom"], rom)
             self.assertEqual(
                 {k: v[2] for k, v in report["mapas"].items()},
-                {"%d.%d" % key: len(rows) for key, rows in ENTRIES.items()},
+                {"%d.%d" % key: len(rows) for key, rows in ENTRIES.items()} | {"76.17": 35},
             )
+            lavender = json.loads((P / "provas" / f"lavender-{ed}.json").read_bytes())
+            self.assertEqual(lavender["rom"], rom)
+            self.assertEqual(len(lavender["travessias"]), 11)
+            self.assertEqual(len(lavender["cais"]), 3)
+            for label, src, key, dest, back in lavender["travessias"]:
+                self.assertEqual(src, back)
+                self.assertNotEqual(src[:2], dest[:2])
             with ZipFile(P / "provas" / (ed + ".zip")) as z:
                 doc = json.loads(z.read("campo.json"))
                 self.assertEqual(doc["rom"], rom)

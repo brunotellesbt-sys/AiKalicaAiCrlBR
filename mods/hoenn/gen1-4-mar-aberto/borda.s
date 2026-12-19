@@ -50,7 +50,7 @@ resume:
     push {r0-r3,lr}
     ldr r0,=0x030052cc
     ldr r0,[r0]
-    ldr r1,=0x0850c200
+    ldr r1,=0x0850c400
     bl refresh
     pop {r0-r3}
     pop {r3}

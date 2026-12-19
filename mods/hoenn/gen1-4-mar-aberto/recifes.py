@@ -156,6 +156,9 @@ def plans(game):
         if m["map_type"] not in ("MAP_TYPE_1", "MAP_TYPE_2", "MAP_TYPE_3", "MAP_TYPE_6"):
             continue
         events = {(e["x"], e["y"]) for kind in EVENTS for e in m[kind]}
+        # A curva do estaleiro separa as saídas adjacentes do PR 298.
+        if key == (76, 17):
+            events.update({(62, 35), (63, 35)})
         if key in CHANNEL:
             left, right, first, last = CHANNEL[key]
             events.update((x, y) for x in (left, right) for y in range(first, last + 1))

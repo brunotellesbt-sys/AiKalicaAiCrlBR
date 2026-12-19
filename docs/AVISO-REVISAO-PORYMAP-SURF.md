@@ -2,7 +2,7 @@
 
 > **Gen 1–4 · Normal e Hard** — As caixas indicam áreas a conferir no [projeto do Porymap](../Porymap/Journey-Gen1-4.zip). Preserve os [acabamentos aprovados no PR #293](../Aqui/ia6-kanto/portos-vara/README.md). Marque cada área depois de conferir os dois lados da divisa.
 
-**19/12 · [Revisão do Surf nas duas ROMs](../mods/hoenn/gen1-4-mar-aberto/README.md)** · A leitura no mGBA confirmou as alterações dos 437 mapas. A contagem de quadrados de 2×2 preenchidos por pedrinhas caiu de 6.828 para zero. Os itens de acabamento de praias, cavernas e construções continuam separados abaixo.
+**19/12 · [Revisão do Surf nas duas ROMs](../mods/hoenn/gen1-4-mar-aberto/README.md)** · A leitura no mGBA confirmou as alterações dos 437 mapas, incluindo o estaleiro. A contagem de quadrados de 2×2 preenchidos por pedrinhas caiu de 6.828 para zero. Os itens de acabamento de praias, cavernas e construções continuam separados abaixo.
 
 ## O que conferir em cada trecho
 
@@ -17,7 +17,7 @@ Os números de **Coast** são os sufixos de `JourneyAtlasCoast` no Porymap. Por 
 
 ### Kanto
 
-- [ ] **Lavender e Rota 12 · Coast 07, 08, 22 e 23** — Seguir a praia `96.6`, o canal `JourneyAtlasSea000` e o estaleiro `76.17`. Conferir a água ao redor das pontas do cais e as duas saídas da rota.
+- [x] **Lavender e Rota 12 · Coast 07, 08, 22 e 23** — Seguir a praia `96.6`, o canal `JourneyAtlasSea000` e o estaleiro `76.17`. Conferir a água ao redor das pontas do cais e as duas saídas da rota. [Revisão no Porymap e no mGBA · Normal e Hard](../Aqui/ia6-kanto/costa-lavender/README.md)
 - [ ] **Rotas 13 e 14 · Coast 25 e 26** — Conferir as curvas do recife e a passagem estreita de `JourneyAtlasSea091` nas emendas com os vizinhos.
 - [ ] **Fuchsia e Rota 19 · Coast 27** — Conferir a linha de pedra na saída para o mar e a faixa de areia ao lado do embarque.
 - [ ] **Cinnabar · Coast 02 e Rota 20** — Conferir a continuidade das pedras nos limites da ilha e o espaço de manobra junto ao barco. Preservar o caminho acima da casa do barqueiro.

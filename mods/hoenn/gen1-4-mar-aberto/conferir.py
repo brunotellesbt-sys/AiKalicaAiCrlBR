@@ -34,7 +34,10 @@ def scan(lib, rom, folder, ed):
 
     g = boot()
     verified = {}
-    for key, rows in entries().items():
+    pending = entries()
+    # Conferir também o estaleiro do PR 298 na versão integrada.
+    pending[76, 17] = [(63, y, 0x1643, 0x152B) for y in range(35)]
+    for key, rows in pending.items():
         w, h, b, *_ = terrain(game.data, game.layouts[game.lids[key]])
         data = unpack(f"<{w*h}H", b)
         m = game.map(key)
@@ -81,7 +84,7 @@ def scan(lib, rom, folder, ed):
     (folder / (ed + ".json")).write_text(
         json.dumps(dict(rom=sha256(game.data).hexdigest(), mapas=verified), separators=(",", ":")) + "\n"
     )
-    assert len(verified) == len(entries())
+    assert len(verified) == len(pending)
 
 
 if __name__ == "__main__":

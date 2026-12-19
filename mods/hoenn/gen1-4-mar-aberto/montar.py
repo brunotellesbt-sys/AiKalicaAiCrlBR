@@ -1,4 +1,4 @@
-"""Contorno de Surf sobre o Atlas de Petalburg do PR 296."""
+"""Contorno de Surf sobre o estaleiro de Lavender do PR 298."""
 
 from hashlib import sha256
 import json
@@ -108,7 +108,7 @@ def install_hooks(raw, code, table):
         if data[pos : pos + 4] != old:
             raise ValueError(f"Desvio anterior divergente em {pos:#x}")
         data[pos : pos + 4] = new
-    for start, end, body in [(0x477C00, 0x47BAAC, code), (0x50C200, 0x52441C, table)]:
+    for start, end, body in [(0x477C00, 0x47BAAC, code), (0x50C400, 0x52441C, table)]:
         if len(body) > end - start or any(data[start : start + len(body)]):
             raise ValueError(f"Área ocupada em {start:#x}")
         data[start : start + len(body)] = body
@@ -123,9 +123,9 @@ def build(base, folder, output):
     from struct import unpack_from, pack_into
 
     source = migrar.pair(base)
-    expected = json.loads((HERE.parent / "gen1-4-atlas-petalburg/manifest.json").read_bytes())
+    expected = json.loads((HERE.parent / "gen1-4-costa-lavender/manifest.json").read_bytes())
     if any(sha256(raw).hexdigest() != expected[ed]["rom_sha256"] for ed, raw in source.items()):
-        raise ValueError("Confira a base do PR 296")
+        raise ValueError("Confira a base do PR 298")
     game = Campaign(source["Normal"])
     entries = run_path(str(HERE / "oficina.py"))["entries"]()
     code = compile_hook()

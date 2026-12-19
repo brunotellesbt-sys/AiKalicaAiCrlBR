@@ -381,7 +381,6 @@
     "data/layouts/J849/map.bin",
     "data/layouts/J850/map.bin",
     "data/layouts/J852/map.bin",
-    "data/layouts/J853/map.bin",
     "data/layouts/J854/map.bin",
     "data/layouts/J855/map.bin",
     "data/layouts/J856/map.bin",
@@ -439,15 +438,15 @@
     "data/layouts/J998/map.bin"
   ],
   "Normal": {
-    "rom_sha256": "f522dab2018e00b11de4a69fb55114790849bd28ce8aa980cccff733c674d286",
-    "parent_sha256": "caf547ce2beb1ba0c95c57ccce00a04c23cd7032f664749eee41f280c9d1fb03",
-    "Normal_sha256": "cc6e6906371f99b2619abafa0a28b0d43192f83db1b25bfb4160652a40b70387",
-    "Normal-volta_sha256": "bd61d8bbde64411c920263035b2a33c83398f624aee03352fad9c998044405fa"
+    "rom_sha256": "4328ef3b57a304d3e4246b86b595b393a0138db25eee13affe1b4a825a7b0e68",
+    "parent_sha256": "2c428062ce9e65f910bf18c2c2782e46b909a2553aa9cb7966b396003ddfc9af",
+    "Normal_sha256": "01a5fa37505c843b21091d074de4da47b024c14d3925357e543ed709d86643ca",
+    "Normal-volta_sha256": "a1f8b5d82dacfe7b490ecc735600f192c188284124591a6e4e784dc226ccf8e6"
   },
   "Hard": {
-    "rom_sha256": "88f16c2a65b2c3b8181f6a75864cbbd0db17cca511e52d5e903c3aa31a67c817",
-    "parent_sha256": "9c46c5d17b99973a5ba42d3f7c07704d5c55b921afb443e24e72b9b5725cbc19",
-    "Hard_sha256": "9a5c2093f82d330f295a2063652d9f4207839dc410e57f6bfda9618432d32ef1",
-    "Hard-volta_sha256": "e6e962754d9e8b07890f7321cbf355e71abe12f5384ac406449bd198ec3fd479"
+    "rom_sha256": "e787bce8b19275d7274a00c017479e085d6ad9b56b5f45df29a5bfa71384fde4",
+    "parent_sha256": "230042a4ce0baecb27fcb3eb6579a1ad22f19b60c5bb80bd7b9f3e7ae39c5cfe",
+    "Hard_sha256": "68af129e594c7bf9bd52708812915f5937f44567d7b68a85df88ad6ca3845986",
+    "Hard-volta_sha256": "58da281650cfebf6f66aef4f00a5fb208ac6ba9c4301797d2f1538a2bfc8554d"
   }
 }

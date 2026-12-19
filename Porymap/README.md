@@ -1,6 +1,8 @@
 # Journey Gen 1–4 no Porymap
 
-**19/12 · IA 1 · [Contorno de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · Após o Atlas do #296, Normal `f522dab2` e Hard `88f16c2a`. O Porymap e o mGBA conferiram 11.504 blocos em 437 mapas. Preservar o canal de Petalburg, a borda da câmera em `0x477C00` e a tabela de Continue em `0x50C200`. O editor mostra a grade real. Para conferir a projeção da câmera, use a Rota 104 em (2,47) no emulador.
+**19/12 · IA 1 · [Contorno de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · Após Lavender e a Rota 12 do #298, Normal `4328ef3b` e Hard `e787bce8`. O Porymap e o mGBA conferiram 11.503 blocos em 437 mapas, incluindo o estaleiro. Preservar o canal de Petalburg, a borda da câmera em `0x477C00` e a tabela de Continue em `0x50C400`. O editor mostra a grade real. Para conferir a projeção da câmera, use a Rota 104 em (2,47) no emulador.
+
+**[Lavender e Rota 12](../mods/hoenn/gen1-4-costa-lavender/README.md)** · Em JourneyRoute12Shipyard (J853), confira a água atrás do recife em x=63, y=0–34. Preserve a curva em (63,35). Veja a [moldura da câmera no jogo](../Aqui/ia6-kanto/costa-lavender/README.md).
 
 **[Canal de Petalburg Coast e Atlas](../mods/hoenn/gen1-4-atlas-petalburg/README.md)** · Siga a água de J1514 (17,23) para o sul por J1537 (9,0) até J1549 (11,8). A passagem usa os mesmos cinco tiles de largura nos três mapas. Confira as duas escalas em `graphics/journey/atlas1` e `atlas2`.
 
