@@ -1,3 +1,5 @@
+**19/12 · IA 6 · [Portos, Good Rod e repelentes](../mods/hoenn/gen1-4-portos-vara/README.md).** Etapa após o #292. Normal `a7ae6778`, Hard `0c2e465a`. [Grade e provas](../Aqui/ia6-kanto/portos-vara/README.md). A escada de Seven perde apenas o bloco (17,12) sobre o telhado. Preservar a água em (17,13), o piso central de Pallet e a entrega pela mãe nas casas sem pai. Os três repelentes impedem encontros aleatórios de qualquer nível.
+
 **19/12 · IA 1 · [Repelentes](../mods/hoenn/gen1-4-repel/README.md).** Após os encontros do #291, aplicar a etapa de lojas e renovação. Normal `ed7311ca` e Hard `1654d7eb` usam a variável `0x40DF` e a área de ROM de `0x472000` até antes de `0x472600`. Manter as compras sem insígnias e o Continue com Super Repel ativo.
 
 **18/12 · IA 1 · [Encontros por rota e porcentagens](../mods/hoenn/gen1-4-encontros/README.md).** Após o #290, aplique [praias e cais](../mods/hoenn/gen1-4-praias/README.md) e depois os encontros. Normal `55924f35` e Hard `1e87c087` usam a mesma distribuição. Preserve a retomada do cais e as [provas de Surf e divisas](../Aqui/alerta-visual-234/ia1/praias/README.md).

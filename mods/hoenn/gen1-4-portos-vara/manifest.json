@@ -1,0 +1,45 @@
+{
+  "arquivos": [
+    "data/layouts/J481/map.bin",
+    "data/layouts/J489/map.bin",
+    "data/layouts/J516/map.bin",
+    "data/layouts/J632/map.bin",
+    "data/layouts/J633/map.bin",
+    "data/layouts/J635/map.bin",
+    "data/layouts/J636/map.bin",
+    "data/layouts/J637/map.bin",
+    "data/layouts/J638/map.bin",
+    "data/layouts/J640/map.bin",
+    "data/layouts/J643/map.bin",
+    "data/layouts/J657/map.bin",
+    "data/tilesets/secondary/s10b81e0x10b8168/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b81e0x10b8168/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b8180/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b81e0x10b8180/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b81f8/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b81e0x10b81f8/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b81f8/tiles.png",
+    "data/tilesets/secondary/s10b81e0x10b8210/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b81e0x10b8210/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b8210/tiles.png",
+    "data/tilesets/secondary/s10b81e0x10b8228/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b81e0x10b8228/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b8228/tiles.png",
+    "data/tilesets/secondary/s10b8960x10b8888/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b8960x10b8900/metatiles.bin",
+    "data/tilesets/secondary/s10b8960x10b8948/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b8960x1fec374/metatile_attributes.bin"
+  ],
+  "Normal": {
+    "rom_sha256": "a7ae6778b314e587f315791830bc2380a452d276ad29fb5f41c420ef28147e8c",
+    "parent_sha256": "ed7311ca4d250a8446d003df0f8f956f96f0bf97760432a27628d6720bcba82d",
+    "Normal_sha256": "198640ab9d5268a41fb3d59021bd2e46ca74bff93c1eacbb16cfffedda22ddf3",
+    "Normal-volta_sha256": "e8b4672f5c3dddba82793edcf84663def9cf61a9c70e9cb1e46b9256d711b46f"
+  },
+  "Hard": {
+    "rom_sha256": "0c2e465a0a5026bbb1b6c87967dfad6a685b2c8e4c0d83b5a1ef6d081ba01add",
+    "parent_sha256": "1654d7ebf69f0f66efcaa2ff51700d9cef3fba315cea2136e7a2c9a60e01ef18",
+    "Hard_sha256": "abc5019a7fbe5bac74b8b047ef23f27ec7d604a4e8d72e49e54210e818b92575",
+    "Hard-volta_sha256": "ad1c933a67f14d397e326643b3769089b525644175d4adbf774f04dd9a318424"
+  }
+}

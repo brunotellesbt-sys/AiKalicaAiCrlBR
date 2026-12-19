@@ -1,14 +1,14 @@
 # AiKalicaAiCrlBR
 
-**[Gen 1–4 · Repelentes sem insígnias](mods/hoenn/gen1-4-repel/README.md)** · Repel ₽200, Super Repel ₽350 e Max Repel ₽450. Ao terminar o efeito, “Use another?” permite repetir o mesmo tipo. No e B encerram o efeito sem gastar outra unidade.
+**[Gen 1–4 · Repelentes sem insígnias](mods/hoenn/gen1-4-repel/README.md)** · Repel ₽200, Super Repel ₽350 e Max Repel ₽450. Os três bloqueiam encontros aleatórios de qualquer nível por 100, 200 e 250 passos, respectivamente. Ao terminar o efeito, “Use another?” permite repetir o mesmo tipo. No e B encerram o efeito sem gastar outra unidade.
 
 **[Guia de encontros por rota e porcentagens · Gen 1–4](mods/hoenn/gen1-4-encontros/README.md)** · Normal e Hard têm 2 a 3 famílias na pesca, 4 a 6 na grama e 3 a 5 no Surf, conforme os métodos disponíveis. Veja também as [praias e a casa do barqueiro de Cerulean](Aqui/alerta-visual-234/ia1/praias/README.md).
 
 **[Gen 1–4 · Mapa e caminhos](Aqui/ia5-camaras-e-treino/sem-bases/README.md).** O zoom usa memória reservada. As rotas perderam as entradas das bases secretas e os antigos desníveis de salto agora permitem a volta a pé. [Normal e Hard](roms/README.md).
 
-**[Gen 1–4 · Porto de Pallet](Aqui/ia6-kanto/pallet-lago/README.md).** Saia da água no lado oeste e caminhe pelas tábuas até a porta. O gramado contorna o prédio e as árvores ao sul têm copas inteiras.
+**[Portos de Kanto e Sevii](Aqui/ia6-kanto/portos-vara/README.md)** · Em Pallet, desembarque por qualquer lado da passarela de um tile. A água continua na frente do porto. Em Seven Island, a escada termina no cais.
 
-**[Gen 1–4 · Novo Jogo](Aqui/alerta-visual-234/ia1/abertura/README.md).** Responda **BOY** para escolher Red ou Brendan e **GIRL** para escolher Leaf ou May. Oak usa a mesma bolsa de Birch. Depois do inicial, o pai entrega a Good Rod em casa ou a envia ao laboratório em Pallet e Littleroot.
+**[Gen 1–4 · Novo Jogo](Aqui/alerta-visual-234/ia1/abertura/README.md).** Responda **BOY** para escolher Red ou Brendan e **GIRL** para escolher Leaf ou May. Oak usa a mesma bolsa de Birch. Depois do inicial, o pai entrega a Good Rod se estiver presente. Nas outras casas, a mãe entrega. Em Pallet e Littleroot, fale com ela em casa.
 
 **[Gen 1–4 · Pátio e praia de Celadon](Aqui/ia5-camaras-e-treino/patio-celadon/README.md).** Veja o encontro do piso branco com a grama e as duas pedras que fecham as laterais da praia.
 
