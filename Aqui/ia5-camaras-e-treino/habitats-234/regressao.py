@@ -10,7 +10,7 @@ from zipfile import ZipFile
 from habitats import HERE, ROOT, EDITIONS, TARGETS, summarize, validate, numbers, path_for
 from conferir_234 import BUNDLE, evidence, rolls, walk
 from trechos import COAST, LANES, PRIMARY
-from habitats import cells, digest
+from habitats import cells, digest, AREA, HABITATS, POOLS
 from conferir_costa import ARCHIVE, MANIFEST, verify
 
 
@@ -95,21 +95,36 @@ def main():
     # por reconstrução exata e usar a anterior para as amostras arquivadas.
     pack = ROOT / "mods/hoenn/gen1-4-encontros"
     hashes = json.loads((pack / "manifest.json").read_bytes())
-    updated = all(observed[ed] == hashes[ed]["rom_sha256"] for ed in EDITIONS)
-    if updated:
-        build = run_path(str(pack / "montar.py"))
+    # As etapas posteriores mantêm os pesos do #291. A comparação histórica
+    # troca apenas as três tabelas, sem esconder alterações na grade atual.
+    layers = run_path(str(ROOT / "tools/hoenn/gen1_4_downloads.py"))["LAYERS"]
+    later = layers[layers.index(pack.name) + 1:]
+    builds = [(pack.parent / p, json.loads((pack.parent / p / "manifest.json").read_bytes()))
+              for p in reversed(later)]
+    build = run_path(str(pack / "montar.py"))
+
+    def historical(raw, ed):
+        candidate = raw
+        for folder, manifest in builds:
+            if digest(candidate) == manifest[ed]["rom_sha256"]:
+                candidate = run_path(str(folder / "montar.py"))["parent"](candidate, ed)
+        if digest(candidate) != hashes[ed]["rom_sha256"]:
+            return raw
+        before = build["parent"](candidate, ed)
+        assert build["prepare"](before, ed) == candidate
+        result = bytearray(raw)
+        for table in (POOLS, HABITATS, AREA):
+            assert raw[table] == candidate[table], (ed, "encontros mudaram desde o #291")
+            result[table] = before[table]
+        print(ed, "encontros conferidos. Amostras antigas com as tabelas anteriores e o terreno atual.")
+        return bytes(result)
+
     for ed in EDITIONS:
-        raw = (a.candidatas / path_for(ed)).read_bytes()
-        if updated:
-            before = build["parent"](raw, ed)
-            assert build["prepare"](before, ed) == raw
-            print(ed, "novos encontros recompilados. Amostras antigas conferidas no par anterior.")
-            raw = before
+        raw = historical((a.candidatas / path_for(ed)).read_bytes(), ed)
         data = summarize(raw)
         if a.mesmo_terreno:
             reference = (a.mesmo_terreno / path_for(ed)).read_bytes()
-            if updated and digest(reference) == hashes[ed]["rom_sha256"]:
-                reference = build["parent"](reference, ed)
+            reference = historical(reference, ed)
             assert summarize(reference) == data, (ed, "tabelas ou amostras alteradas")
             for mid in PRIMARY:
                 assert cells(reference, mid) == cells(raw, mid), (ed, numbers(mid), "terreno ou conexão")

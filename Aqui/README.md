@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[Gen 1–4 · Repelentes sem insígnias](../mods/hoenn/gen1-4-repel/README.md)** · Repel ₽200, Super Repel ₽350 e Max Repel ₽450. Ao terminar o efeito, “Use another?” permite repetir o mesmo tipo. No e B encerram o efeito sem gastar outra unidade.
+
 **[Guia de encontros por rota e porcentagens · Gen 1–4](../mods/hoenn/gen1-4-encontros/README.md)** · Normal e Hard têm 2 a 3 famílias na pesca, 4 a 6 na grama e 3 a 5 no Surf, conforme os métodos disponíveis. Veja também as [praias e a casa do barqueiro de Cerulean](alerta-visual-234/ia1/praias/README.md).
 
 **[18/12 · IA 6 · Porto de Pallet](ia6-kanto/pallet-lago/README.md).** Compare os dois lados da entrada, a antiga faixa de Surf, a quina do canal e a linha de árvores na direção da Rota 21.

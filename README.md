@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Repelentes sem insígnias](mods/hoenn/gen1-4-repel/README.md)** · Repel ₽200, Super Repel ₽350 e Max Repel ₽450. Ao terminar o efeito, “Use another?” permite repetir o mesmo tipo. No e B encerram o efeito sem gastar outra unidade.
+
 **[Guia de encontros por rota e porcentagens · Gen 1–4](mods/hoenn/gen1-4-encontros/README.md)** · Normal e Hard têm 2 a 3 famílias na pesca, 4 a 6 na grama e 3 a 5 no Surf, conforme os métodos disponíveis. Veja também as [praias e a casa do barqueiro de Cerulean](Aqui/alerta-visual-234/ia1/praias/README.md).
 
 **[Gen 1–4 · Mapa e caminhos](Aqui/ia5-camaras-e-treino/sem-bases/README.md).** O zoom usa memória reservada. As rotas perderam as entradas das bases secretas e os antigos desníveis de salto agora permitem a volta a pé. [Normal e Hard](roms/README.md).
