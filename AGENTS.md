@@ -27,6 +27,8 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
+**20/12 · IA 1 · [Água da Ilha 5 na entrada da Rota 69](mods/hoenn/gen1-4-agua-ilha5/README.md)** · Normal `a678d4f2` e Hard `0a861fca`. Em J636, manter `0x112B` em (0, 16–19) para que a água use a mesma paleta nos dois lados.
+
 **20/12 · IA 1 · [Porto da Ilha 5 e Five Isle Meadow](mods/hoenn/gen1-4-porto-ilha/README.md)** · Normal `f53e6175` e Hard `4d101b5d`. Preservar o banco secundário compartilhado por J636 e J650, a quina em (23, 20), a saída sul e o Continue em `0x47B900`.
 
 **20/12 · IA 1 · [Ilha 5 e ponte de Vermilion](mods/hoenn/gen1-4-ilha5/README.md)** · Normal `9ae76951` e Hard `10a5cb3a`. Preservar a conexão de Coast 05 na linha 12, o contorno em fileira única e a câmera e o Continue em `0x47AE00–0x47B9FF`.
