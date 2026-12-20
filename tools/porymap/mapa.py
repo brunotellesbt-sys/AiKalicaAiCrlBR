@@ -111,7 +111,9 @@ def terrain(data, layout):
     version, bw, bh = read(data, layout + 24, 3)
     if not version:
         bw = bh = 2
-    if version not in (0, 1) or not 0 < w * h <= 65536 or not 0 < bw * bh <= 255:
+    # O formato FRLG e o Porymap guardam um byte por dimensão da borda.
+    # A área é o produto de dois valores de 1 a 255.
+    if version not in (0, 1) or not 0 < w * h <= 65536 or not bw or not bh:
         raise ValueError("Layout incompatível")
     grid = read(data, pointer(data, layout + 12), 2 * w * h)
     border = read(data, pointer(data, layout + 8), 2 * bw * bh)

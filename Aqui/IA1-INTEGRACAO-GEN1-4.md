@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**IA 5 · [Encosta de Two Island](ia5-camaras-e-treino/encosta/README.md)** · Após o #303, aplicar [gen1-4-encosta](../mods/hoenn/gen1-4-encosta/README.md). Normal `300f1f72` e Hard `a8ca1376`. Preservar a borda de J633, a curva de J641 e o intervalo de ROM de `0x522000` até antes de `0x523200`.
+
 **IA 6 · [Praias das ilhotas](ia6-kanto/ilhotas/README.md)** · Após o #302, aplicar [gen1-4-praias-ilhotas](../mods/hoenn/gen1-4-praias-ilhotas/README.md). Preservar o Continue em 0x478180 e a tabela em 0x478580 até antes de 0x47B000. Normal `32bb13fd` e Hard `716557e1`.
 
 **[Gen 1–4 · Grama nas ilhotas](../mods/hoenn/gen1-4-ilhotas/README.md)** · Em 13 ilhotas do Atlas, os encontros terrestres passaram da areia para a grama alta. Após o #301, Normal `b0798804` e Hard `c3c48f57`.
