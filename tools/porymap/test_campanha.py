@@ -67,7 +67,7 @@ class CampaignProject(unittest.TestCase):
     def test_all_maps_and_aliases(self):
         for ed, rom in self.roms.items():
             game = Campaign(rom)
-            self.assertEqual((len(game.names), len(game.layouts)), (2030, 1739), ed)
+            self.assertEqual((len(game.names), len(game.layouts)), (2031, 1739), ed)
             self.assertFalse(any(g == 25 and n < 24 for g, n in game.names))
             self.assertEqual(game.names[25, 40], "InsideOfTruck")
             self.assertEqual(sum(g == 25 for g, n in game.names), 37)
@@ -77,6 +77,7 @@ class CampaignProject(unittest.TestCase):
             self.assertEqual(game.lids[96, 10], game.lids[76, 41])
             self.assertEqual(game.lids[96, 11], 871)
             self.assertEqual(game.lids[96, 12], 1837)
+            self.assertEqual(game.lids[96, 13], 450)
             for key, header in game.headers.items():
                 lid = game.lids[key]
                 offset = pointer(rom, pointer(rom, header) + 12)

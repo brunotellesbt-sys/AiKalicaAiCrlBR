@@ -31,10 +31,13 @@ def map_headers(data):
         # O protótipo da IA 3 tinha só 96.7. A versão publicada tem também 96.8.
         if start in (0x4E6420, 0x4E6500, 0x38F4AC, 0x51E080) or 0x9E8700 <= start < 0x9E8B00:
             count = {0x4E6420: 8, 0x4E6500: 11, 0x38F4AC: 12, 0x51E080: 13}.get(start, 9)
+            # O 14º slot da tabela estendida ficou zerado até a loja de Pallet.
+            if start == 0x51E080 and any(data[start + 52:start + 56]):
+                count = 14
             layouts = pointer(data, 0x9B5EC)
             for n in range(7, count):
                 head = pointer(data, start + n * 4)
-                layout = {10: 870, 11: 871, 12: 1837}.get(n, 1827 + n)
+                layout = {10: 870, 11: 871, 12: 1837, 13: 450}.get(n, 1827 + n)
                 if (struct.unpack_from("<H", data, head + 18)[0] != layout
                         or pointer(data, head) != pointer(data, layouts + 4 * (layout - 1))):
                     raise ValueError(f"Layout inesperado para o mapa 96.{n}")

@@ -1,0 +1,22 @@
+{
+  "arquivos": [
+    "data/layouts/J481/map.bin",
+    "data/maps/PalletTown_Frlg/map.json",
+    "data/maps/PalletTown_Mart_Frlg/map.json",
+    "data/maps/PalletTown_Mart_Frlg/scripts.inc",
+    "data/maps/map_groups.json",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "d7a7ff23ec999668de8fda8d22212b580ea5010428eec81433b549fbd89e36c2",
+    "parent_sha256": "3153433173c527e120cfc94ce7aac075a619ac0da76c52403a699f3b34c7d457",
+    "Normal_sha256": "c987507375be6b81bc0f75e3d1d7e5def71fb5e185e5ce2b939b90c78b561440",
+    "Normal-volta_sha256": "08489a1fdebb953af23b76ec4a1452f738bb2028a4e4aec5f018d8c3b14096f4"
+  },
+  "Hard": {
+    "rom_sha256": "02f14c70ff975fae06403640ab2a39b2b28690d705bcfa6d9c1da33c5e1fc57e",
+    "parent_sha256": "6c2a669d4086741e90b89828498fe2b084b5bbc81ad35514ce92340209a56706",
+    "Hard_sha256": "fe3270017e0c3fa64fbdb3de01d86dba69848a9d842ece44d185b24d84338ff9",
+    "Hard-volta_sha256": "5f712a4e4bb9f14cf96de1e8bfcdee450e3734031e95c529b3c1374169f1aeff"
+  }
+}

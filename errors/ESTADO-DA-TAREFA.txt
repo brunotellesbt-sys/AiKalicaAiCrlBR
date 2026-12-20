@@ -1,3 +1,11 @@
+**20/12/2026 · IA 2 · [Poké Mart de Pallet](../Aqui/provas-ia2-gen1-4/mart-pallet/README.md)** · Base #314, `b9f62b6`. Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`.
+
+> Crie um pokemart em pallet, acredito que agora temos um espaço pra ele, não?
+
+**Concluído na branch** · O Porymap 6.3.1 alterou a área a oeste do porto em J481. Loja com entrada independente, dez itens e retorno pelo tapete. [Montagem](../mods/hoenn/gen1-4-mart-pallet/README.md) com o projeto completo e as duas ROMs. Nenhuma alteração na Gen 1–9 ou TESTE.
+
+No mGBA, a única mudança assistida de posição foi preparar um save em Pallet no par anterior. Nas duas edições o Continue mostrou a loja. Red comprou uma Potion por 200, salvou, reiniciou e saiu pelo tapete. Revisão restrita a Pallet e ao novo interior. Passaram os 15 testes do editor, 15 de campanha e distribuição selecionados, os SHA-256 e a abertura das cinco versões no Chromium. A publicação no Pages depende do merge.
+
 **20/12/2026 · IA 5 · [Four Island e saídas de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Base #311, `1ca01a5b`. Gen 1–4 Normal `f86a3ed4` e Hard `d8f9f4db`.
 
 > Four island, em uma parte não devidamente tampada por pedrinhas, e se tem uma rota de surf pra baixo, por que ela não existe aqui? Tenho achado muitos erros sobre isso. Com porymap, revise as rotas pra ver se estão coerentes com o mapa mundi, elas devem estar da mesma forma que o mapa mundi, edite quando não estiver.
