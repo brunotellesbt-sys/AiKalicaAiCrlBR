@@ -1,3 +1,11 @@
+**20/12/2026 · IA 5 · [Diálogos em inglês](../Aqui/ia5-camaras-e-treino/dialogos-ingles/README.md)** · Base #316, `d6cc6be2`. Gen 1–4 Normal `8bc99789` e Hard `4a9bb72d`.
+
+> O jogo é todo em inglês. Não era pra ter diálogo em português, troque isso já.
+
+A [montagem](../mods/hoenn/gen1-4-dialogos-ingles/README.md) corrige 63 textos por edição na família, nos clubes de Mauville e Cerulean, nos encontros de Eren e Luffy, nas dicas da Pokédex e na Rota 26. Mantidos os endereços, os comandos, o projeto Porymap e a Gen 1–9. Quatro testes de idioma, rotas e ciclismo passaram. A amostra no mGBA cobre quatro conversas. A validação do navegador e a comparação dos arquivos locais do Pages passaram.
+
+A integração na main e a publicação no Pages ainda dependem do PR. Se a ordem de integração mudar com o #317, refazer a montagem sobre o par anterior e atualizar os dois downloads e as somas.
+
 **20/12/2026 · IA 2 · [Poké Mart de Pallet](../Aqui/provas-ia2-gen1-4/mart-pallet/README.md)** · Base #314, `b9f62b6`. Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`.
 
 > Crie um pokemart em pallet, acredito que agora temos um espaço pra ele, não?

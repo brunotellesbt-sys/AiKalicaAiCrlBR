@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Diálogos em inglês](Aqui/ia5-camaras-e-treino/dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. As falas da família, dos ciclistas, de Eren e Luffy, os textos da Rota 26 e as dicas da Pokédex foram traduzidos para o inglês.
+
 **[Gen 1–4 · Contorno de Surf e Ilha 5](mods/hoenn/gen1-4-divisas-mar/README.md)** · Normal `be328801` e Hard `bdc8e24e`. O contorno continua visível ao cruzar os canais. Five Isle Meadow e Memorial Pillar agora mostram o limite de Surf.
 
 **[Gen 1–4 · Celadon e Vermilion](mods/hoenn/gen1-4-trava-celadon/README.md)** · Normal `31534331` e Hard `6c2a669d`. Corrigimos o travamento ao cruzar o canal de Celadon e prolongamos o piso do cais de Vermilion. Carregue a partida pelo Continue.
