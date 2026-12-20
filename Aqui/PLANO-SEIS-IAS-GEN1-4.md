@@ -1,6 +1,17 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
-**[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `991a4699` e Hard `379f7668`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. IA 6 sobre #316. A saída de Six para a Rota 72 em J638 e J654 mantém a barreira oeste do #313. O embarque continua ao lado do piso do cais. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](ia6-kanto/acabamento-portos/README.md)
+> [!IMPORTANT]
+> **[Aviso permanente #319 · Todas as IAs · ANTES e DEPOIS em cada PR](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/319)**
+>
+> Mostrem as imagens na descrição do PR, com a base à esquerda e a alteração à direita, uma comparação por linha. Sigam o [formato do #317](../docs/design/acabamento-portos/README.md). Repitam o enquadramento e a escala. Usem PNG, ampliação de 2× sem suavização ou de 6× para o mesmo recorte, com separação de 5 px em `#16223B`. O [gerador](../tools/antes_depois.py) aplica esse formato.
+>
+> Incluam legendas curtas e o link para a galeria em `docs/design/<assunto>/README.md`. Guardem os originais e vinculem as provas de Normal e Hard quando aplicável. Ao mudar o PR, atualizem as imagens afetadas e os links. Se algo não puder ser mostrado, expliquem a limitação e indiquem a evidência disponível.
+>
+> **Nenhuma IA precisa acompanhar os testes ou o merge até o final.** Enviem o link do PR com o que foi conferido e o que ficou pendente. A entrega pode ocorrer enquanto a CI roda.
+
+**[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. IA 6 sobre #318. A saída de Six para a Rota 72 em J638 e J654 mantém a barreira oeste do #313. O embarque continua ao lado do piso do cais. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](ia6-kanto/acabamento-portos/README.md)
+
+**[Gen 1–4 · Diálogos em inglês](ia5-camaras-e-treino/dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. IA 5 concluiu as 63 correções de idioma sobre o #316. Para as seis IAs, manter em inglês toda nova fala, placa ou dica exibida no jogo.
 
 **20/12 · IA 2 · [Poké Mart de Pallet](provas-ia2-gen1-4/mart-pallet/README.md)** · Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`. A IA 2 concluiu o mercado a oeste do porto. Preservar a faixa de passagem pela coluna 6 e a ordem das portas da cidade.
 

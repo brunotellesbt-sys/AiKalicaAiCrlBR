@@ -1,6 +1,6 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
-**[Portos e rival por insígnias](../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `991a4699` e Hard `379f7668`. IA 6 · Casos 05, 06, 10, 12, 13 e 14 nos trechos afetados de Kanto e Sevii. No caso 16, a regra por marcos substitui a chamada do #243. O teste confirma a ausência de colisão nos quatro pontos inativos e o retorno após derrota. Mantida a revisão independente das demais cenas de missão e dos oito extras. [Montagem](../../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../ia6-kanto/acabamento-portos/README.md)
+**[Portos e rival por insígnias](../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. IA 6 · Casos 05, 06, 10, 12, 13 e 14 nos trechos afetados de Kanto e Sevii. No caso 16, a regra por marcos substitui a chamada do #243. O teste confirma a ausência de colisão nos quatro pontos inativos e o retorno após derrota. Mantida a revisão independente das demais cenas de missão e dos oito extras. [Montagem](../../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../ia6-kanto/acabamento-portos/README.md)
 
 **18/12 · IA 1 · [Praias e cais de Cerulean](ia1/praias/README.md).** Corrigidos cantos retos sobre a água, apoio incompleto da casa e posição isolada junto ao casco. Os [encontros de superfície](../../mods/hoenn/gen1-4-encontros/README.md) agora usam várias famílias por método em vez de repetir uma única família na água.
 

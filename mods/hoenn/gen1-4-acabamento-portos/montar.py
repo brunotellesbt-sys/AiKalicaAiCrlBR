@@ -1,4 +1,4 @@
-"""Acabamento das casas de barco e margens de Sevii sobre o par do #316."""
+"""Acabamento das casas de barco e margens de Sevii sobre o par do #318."""
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -197,9 +197,9 @@ def build(base, out):
     from aplicar_edicoes import patch
 
     source = migrar.pair(base)
-    ref = json.loads((HERE.parent / "gen1-4-divisas-mar/manifest.json").read_bytes())
+    ref = json.loads((HERE.parent / "gen1-4-dialogos-ingles/manifest.json").read_bytes())
     if any(sha256(raw).hexdigest() != ref[ed]["rom_sha256"] for ed, raw in source.items()):
-        raise ValueError("Usar o par do #316")
+        raise ValueError("Usar o par do #318")
     compiled = rival["compile_rival"]()
     code = compile_code(compiled)
     prepared = {ed: prepare(raw, code, compiled) for ed, raw in source.items()}

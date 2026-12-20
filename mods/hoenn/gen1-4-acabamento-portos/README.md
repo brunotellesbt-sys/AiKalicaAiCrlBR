@@ -4,11 +4,11 @@
 
 ## Montagem
 
-Use os dois arquivos Gen 1–4 e o SHA256SUMS de roms/ do #316 em uma pasta de entrada. A base de referência é d6cc6be2. Com Python, Pillow e a cadeia ARM GCC disponíveis, execute na raiz do projeto e indique uma pasta de saída nova.
+Use os dois arquivos Gen 1–4 e o SHA256SUMS de roms/ do #318 em uma pasta de entrada. A base de referência é 9bb9ed08. Com Python, Pillow e a cadeia ARM GCC disponíveis, execute na raiz do projeto e indique uma pasta de saída nova.
 
 ```sh
 python3 tools/porymap/instalar.py
-python3 -B mods/hoenn/gen1-4-acabamento-portos/montar.py /tmp/base316 /tmp/portos
+python3 -B mods/hoenn/gen1-4-acabamento-portos/montar.py /tmp/base318 /tmp/portos
 python3 -B tools/porymap/migrar.py conferir
 python3 -B tools/hoenn/gen1_4_downloads.py
 ```
@@ -34,5 +34,5 @@ A criação do objeto em 0x12A0AC e a busca por ID em 0x12781E verificam o gráf
 
 | Edição | Entrada | SHA-256 final |
 | --- | --- | --- |
-| Normal | be328801 | 991a4699fe79d7991ee4f837cb5cd2193c72393790a04e7ac37ff33e535c607f |
-| Hard | bdc8e24e | 379f766897410bb347d2a1ff3bec855c4a18e301715513319e736c33780e4cc3 |
+| Normal | 8bc99789 | 490ac6d5b1c8a345e44729b5c6190bf6c543902c7cc4033bf55bf0220830c3f5 |
+| Hard | 4a9bb72d | 2fb787fb6aefaa445d9f7b039ed38fe1efdf57503440ead18997322560ad2c14 |

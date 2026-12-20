@@ -1,6 +1,6 @@
 # IA 6 · Um chamado de cada vez nos portos
 
-**[Portos e rival por insígnias](../../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `991a4699` e Hard `379f7668`. O procedimento do #243 abaixo é histórico. Na versão atual, fale diretamente com o rival no destino que o ginásio indicar. [Montagem](../../../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../acabamento-portos/README.md)
+**[Portos e rival por insígnias](../../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O procedimento do #243 abaixo é histórico. Na versão atual, fale diretamente com o rival no destino que o ginásio indicar. [Montagem](../../../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../acabamento-portos/README.md)
 
 **Histórico do #243.** A [etapa da Silph](../ocupacao-silph/README.md) resolve a antecipação registrada abaixo e mantém os testes antigos como controle. Para auditar os ZIPs dos portos, use `conferir.py --roms /tmp/par243` com o par desse PR.
 

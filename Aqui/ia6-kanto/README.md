@@ -1,6 +1,6 @@
 # IA 6 · Diário da Normal em Kanto
 
-**[Portos e rival por insígnias](../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `991a4699` e Hard `379f7668`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](../../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](acabamento-portos/README.md)
+**[Portos e rival por insígnias](../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](../../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](acabamento-portos/README.md)
 
 **[Ilhotas do Atlas](ilhotas/README.md)** · Seis ilhotas menores ficaram só com areia. Nas maiores, a relva baixa separa a grama alta da praia. Normal `32bb13fd` e Hard `716557e1`.
 

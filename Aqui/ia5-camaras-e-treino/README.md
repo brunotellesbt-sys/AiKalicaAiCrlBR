@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[Gen 1–4 · Diálogos em inglês](dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. Foram corrigidos 63 textos por edição. As provas mostram o pai, a mãe e os dois clubes de ciclismo no mGBA.
+
 **[Four Island e mais 15 passagens de Surf](../../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `f86a3ed4` e Hard `d8f9f4db`. Desça entre o iate e o barco menor para entrar na Rota 66. [Montagem](../../mods/hoenn/gen1-4-saidas-surf/README.md)
 
 **[Guia das Rotas 26 a 96](rotas-surf/README.md)** · Lista dos 71 trechos de Surf e provas do Atlas, da placa de Celadon e das travessias nas Rotas 26, 38 e 56.

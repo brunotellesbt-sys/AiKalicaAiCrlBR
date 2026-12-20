@@ -1,4 +1,10 @@
-**IA 6 · Portos e rival por insígnias · [Imagens](../docs/design/acabamento-portos/README.md)** · Base #316, `d6cc6be2`. Gen 1–4 Normal `991a4699` e Hard `379f7668`.
+**IA 6 · PR #317 sobre o #318 · [Aviso permanente #319](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/319)**
+
+> Tá com conflito. Coloque um aviso pra todas as ias fazerem o envio de imagens antes e DEPOIS, como você fez a cada PR, da mesma forma, mesmo FORMATO. NENHUMA DE VOCÊS precisa acompanhar os testes e os merge até o final.
+
+A ordem de montagem é diálogos em inglês e depois portos. O aviso está no AGENTS.md, no plano das seis IAs e no modelo de PR. O [gerador de comparações](../tools/antes_depois.py) reproduz o formato do #317. A entrega do PR independe do fim da CI e do merge.
+
+**IA 6 · Portos e rival por insígnias · [Imagens](../docs/design/acabamento-portos/README.md)** · Base #318, `9bb9ed08`. Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`.
 
 > Ligue essa parte aqui a essa rota ao lado com uma nova rota de surf por favor
 
@@ -11,6 +17,14 @@
 O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco.
 
 [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Campo e combates](../Aqui/ia6-kanto/acabamento-portos/README.md). Preservar J638, J654 e J657, a janela 0x47A400–0x47AFFF e o código que substitui os atendentes do #243. Conferidos no mGBA os quatro marcos por edição, a derrota e a revanche, o Continue antigo e novo, o trajeto nos dois sentidos e o desembarque. Os ensaios partem de baterias preparadas. A revisão de todas as demais cenas do caso 16 continua separada. Mantidos o fechamento oeste do #313 e as 422 projeções do #316, com mais três na câmera de Coast 30. A publicação no Pages depende da integração.
+
+**20/12/2026 · IA 5 · [Diálogos em inglês](../Aqui/ia5-camaras-e-treino/dialogos-ingles/README.md)** · Base #316, `d6cc6be2`. Gen 1–4 Normal `8bc99789` e Hard `4a9bb72d`.
+
+> O jogo é todo em inglês. Não era pra ter diálogo em português, troque isso já.
+
+A [montagem](../mods/hoenn/gen1-4-dialogos-ingles/README.md) corrige 63 textos por edição na família, nos clubes de Mauville e Cerulean, nos encontros de Eren e Luffy, nas dicas da Pokédex e na Rota 26. Mantidos os endereços, os comandos, o projeto Porymap e a Gen 1–9. Quatro testes de idioma, rotas e ciclismo passaram. A amostra no mGBA cobre quatro conversas. A validação do navegador e a comparação dos arquivos locais do Pages passaram.
+
+O #318 entrou na main antes do #317. O par dos portos foi remontado sobre os 63 textos traduzidos.
 
 **20/12/2026 · IA 2 · [Poké Mart de Pallet](../Aqui/provas-ia2-gen1-4/mart-pallet/README.md)** · Base #314, `b9f62b6`. Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`.
 

@@ -6,8 +6,8 @@ Em cada ZIP, a raiz tem 66 capturas e campo.json. A pasta rival/ tem as quatro e
 
 ## Percurso e acabamento
 
-- O mGBA compara as paredes em Pallet, Cinnabar, Two, Four, Five, Seven, Six, Fuchsia, Cerulean, One, Three, Lavender e Celadon. O teste mede a mesma coluna da parede no par do #316 e no par novo, inclusive a base, sem alterar o contorno ao lado.
-- No cais de Six Island, uma bateria do #316 em (15,28) retomou em Surf. Foram 116 passos até (4,12) na Rota 72 e 116 de volta. Uma segunda gravação no trecho ampliado foi reaberta em (15,38). Desembarque a pé em (12,28) e novo embarque em (13,28). A ponte também foi atravessada a pé nos dois sentidos.
+- O mGBA compara as paredes em Pallet, Cinnabar, Two, Four, Five, Seven, Six, Fuchsia, Cerulean, One, Three, Lavender e Celadon. O teste mede a mesma coluna da parede no par do #318 e no par novo, inclusive a base, sem alterar o contorno ao lado.
+- No cais de Six Island, uma bateria do #318 em (15,28) retomou em Surf. Foram 116 passos até (4,12) na Rota 72 e 116 de volta. Uma segunda gravação no trecho ampliado foi reaberta em (15,38). Desembarque a pé em (12,28) e novo embarque em (13,28). A ponte também foi atravessada a pé nos dois sentidos.
 - Na entrada de Sevault Canyon, em Seven Island, SAVE, reinício e Continue conferiram a treinadora em terra com bateria antiga e nova. O teste tenta avançar pela face da encosta e pelo fechamento do recife.
 - O percurso a pé usa uma bateria de teste com o treinador 0x524 de Water Path já vencido, para evitar uma interrupção durante a medição. Essa preparação e o reposicionamento das câmeras só ocorrem no ensaio.
 
@@ -15,7 +15,7 @@ Em cada ZIP, a raiz tem 66 capturas e campo.json. A pasta rival/ tem as quatro e
 
 As baterias de Red do #226 fornecem a equipe para os combates. Cada caso prepara insígnias e vitórias anteriores e usa a entrada do ginásio de Slateport. As visitas aos pontos de interesse são preparadas por reposicionamento. A conversa, a luta, a gravação e o Continue usam os controles do jogo.
 
-1. Gravar um passo antes do marco, diante do atendente na ROM do #316. Abrir a bateria na nova edição e andar sobre a antiga posição. Conferir a ausência nos quatro portos.
+1. Gravar um passo antes do marco, diante do atendente na ROM do #318. Abrir a bateria na nova edição e andar sobre a antiga posição. Conferir a ausência nos quatro portos.
 2. Atingir o marco na bateria de ensaio e conferir uma única presença. Falar com o próprio rival, recusar, salvar, reiniciar e verificar a permanência.
 3. Conferir destino e ponto de referência na porta do ginásio. Reproduzir a derrota com Infernape a 1 PS e Flare Blitz. Repetir a trava, voltar, salvar e retomar a revanche.
 4. Vencer com a equipe recuperada, salvar e retomar. Verificar o registro, a ausência nos quatro pontos, a passagem livre e a entrada no ginásio.
@@ -25,17 +25,17 @@ Os quatro casos passaram em cada edição. A prova cobre esses encontros, a port
 
 ## Reprodução
 
-Use a biblioteca de testes do mGBA com a interface de campo empregada em gen1-4-sea31. Ajuste a variável LIB para a biblioteca compilada. A pasta base316 deve conter os dois downloads anteriores.
+Use a biblioteca de testes do mGBA com a interface de campo empregada em gen1-4-sea31. Ajuste a variável LIB para a biblioteca compilada. A pasta base318 deve conter os dois downloads anteriores.
 
 ```sh
 export TZ=UTC
 frente=Aqui/ia6-kanto/acabamento-portos
 for ed in Normal Hard
 do
-  python3 -B "$frente/campo.py" "$LIB" /tmp/base316 roms /tmp/campo "$ed"
+  python3 -B "$frente/campo.py" "$LIB" /tmp/base318 roms /tmp/campo "$ed"
   for marco in 0 1 2 3 4
   do
-    python3 -B "$frente/rival.py" "$LIB" /tmp/base316 roms /tmp/marcos "$ed" "$marco"
+    python3 -B "$frente/rival.py" "$LIB" /tmp/base318 roms /tmp/marcos "$ed" "$marco"
   done
 done
 python3 -B -m unittest discover -s tools/hoenn -p 'test_gen1_4_acabamento_portos.py'
