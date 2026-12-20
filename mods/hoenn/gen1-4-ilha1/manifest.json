@@ -1,0 +1,28 @@
+{
+  "arquivos": [
+    "data/layouts/J632/map.bin",
+    "data/layouts/J633/map.bin",
+    "data/layouts/J635/map.bin",
+    "data/layouts/J638/map.bin",
+    "data/layouts/J640/map.bin",
+    "data/layouts/J654/map.bin",
+    "data/maps/OneIsland_KindleRoad_Frlg/map.json",
+    "data/maps/OneIsland_TreasureBeach_Frlg/map.json",
+    "graphics/journey/atlas1.png",
+    "graphics/journey/atlas2.bin",
+    "graphics/journey/atlas2.png",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "e13b3d00b371cc42124a24b39307cafe048382bfcf5bfcd5460acbe53a1e5238",
+    "parent_sha256": "f86a3ed408b38ee3c0531b971048b50a28f0c905d2ab98e31e8480226b8f3359",
+    "Normal_sha256": "ca36e29b87c2c1fb86201fd6463314966da063a1a5f723db2918596adfba6395",
+    "Normal-volta_sha256": "a98e118b7c0945415a74ff33dadc12babcd95e096354d150c0262a1121e94362"
+  },
+  "Hard": {
+    "rom_sha256": "daa9ed1ae1e6190332665d2572c493ce37eefaf420816347ab0409c4aa92c621",
+    "parent_sha256": "d8f9f4dbc90fe77dae776c632300d07fb2685dafcf97f74d974209764aac9408",
+    "Hard_sha256": "76f36a0fb94c114162e79646299916578e117e48a40eb66d0921876c5b7b75a4",
+    "Hard-volta_sha256": "1e69f8ff8de2c975e1b785e5102b078f8da024ad78cf273c4f48aa64567ed4a4"
+  }
+}

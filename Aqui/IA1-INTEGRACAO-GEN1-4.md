@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**20/12 · IA 1 · [Portos e encostas de Sevii](../mods/hoenn/gen1-4-ilha1/README.md)** · Após o #312, Normal `e13b3d00` e Hard `daa9ed1a`. Manter a projeção de Kindle Road sobre Treasure Beach, a saída para a Rota 66 em x=9–14 e a barreira de Water Path em y=89. Icefall Cave não tem acesso pelo norte.
+
 **[Four Island e mais 15 passagens de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `f86a3ed4` e Hard `d8f9f4db`. Desça entre o iate e o barco menor para entrar na Rota 66. Após o #311, reservar as faixas de 0x51A400 até antes de 0x51B000, de 0x51E200 até antes de 0x51EB00 e de 0x520000 até antes de 0x522000. [Montagem](../mods/hoenn/gen1-4-saidas-surf/README.md)
 
 **[Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · IA 2 · Aplicar `gen1-4-encostas-mata` depois de `gen1-4-margens-naturais` (#310). Normal `d6485cb9` e Hard `be657b92`. Preservar a arte compartilhada em `[0x153C000,0x153F000)`, os blocos `0x22B–0x23F` e o Continue em `0x51EF00`. [Montagem](../mods/hoenn/gen1-4-encostas-mata/README.md) · [Provas no mGBA](provas-ia2-gen1-4/encostas-mata/README.md)

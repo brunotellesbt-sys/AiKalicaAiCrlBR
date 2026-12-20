@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Portos e encostas de Sevii](mods/hoenn/gen1-4-ilha1/README.md)** · Normal `e13b3d00` e Hard `daa9ed1a`. Corrigimos o contorno das Ilhas 1, 2, 4 e 6 e retiramos o ramal acima de Icefall Cave do mapa. Se salvou atrás das pedras, use Continue pelo menu do jogo.
+
 **[Four Island e mais 15 passagens de Surf](Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `f86a3ed4` e Hard `d8f9f4db`. Desça entre o iate e o barco menor para entrar na Rota 66. [Montagem](mods/hoenn/gen1-4-saidas-surf/README.md)
 
 **[Rota 97 · Encostas e mata menor](docs/design/encostas-mata/README.md)** · Três árvores fecham o alto da margem leste. Os barrancos acompanham a água e as oito colunas de Surf continuam abertas. [Montagem](mods/hoenn/gen1-4-encostas-mata/README.md)

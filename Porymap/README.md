@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**20/12 · IA 1 · [Portos e encostas de Sevii](../mods/hoenn/gen1-4-ilha1/README.md)** · Após o #312, Normal `e13b3d00` e Hard `daa9ed1a`. Manter a projeção de Kindle Road sobre Treasure Beach, a saída para a Rota 66 em x=9–14 e a barreira de Water Path em y=89. Icefall Cave não tem acesso pelo norte.
+
 **[Four Island e mais 15 passagens de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `f86a3ed4` e Hard `d8f9f4db`. Desça entre o iate e o barco menor para entrar na Rota 66. No editor, abra FourIsland_Frlg (J635) em (11,39) e siga para JourneyAtlasSea224 (J1345). [Montagem](../mods/hoenn/gen1-4-saidas-surf/README.md)
 
 **[Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · Abra `JourneyCyclingChannel` no ponto (23,75). As copas de (27,73) e (31,73) ficam ao lado da árvore de (29,73). A grade J1837 e os bancos do ZIP correspondem às ROMs Normal `d6485cb9` e Hard `be657b92`. [Montagem](../mods/hoenn/gen1-4-encostas-mata/README.md)
