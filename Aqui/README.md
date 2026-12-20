@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[Gen 1–4 · Diálogos em inglês](ia5-camaras-e-treino/dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. As falas, placas e dicas exibidas durante o jogo devem ser escritas em inglês.
+
 **[Gen 1–4 · Contorno de Surf e Ilha 5](../mods/hoenn/gen1-4-divisas-mar/README.md)** · Normal `be328801` e Hard `bdc8e24e`. O contorno continua visível ao cruzar os canais. Five Isle Meadow e Memorial Pillar agora mostram o limite de Surf.
 
 **20/12 · IA 2 · [Poké Mart de Pallet](provas-ia2-gen1-4/mart-pallet/README.md)** · Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`. O novo mercado fica a oeste do porto, ao sul do jardim. O acesso a pé, a compra e o Continue passaram no mGBA.

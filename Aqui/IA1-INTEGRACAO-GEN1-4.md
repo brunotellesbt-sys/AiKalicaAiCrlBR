@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[Gen 1–4 · Diálogos em inglês](../mods/hoenn/gen1-4-dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. Aplicar gen1-4-dialogos-ingles após gen1-4-divisas-mar. Os textos ocupam os endereços anteriores e o projeto Porymap permanece igual.
+
 **20/12 · IA 1 · [Divisas de Surf e Ilha 5](../mods/hoenn/gen1-4-divisas-mar/README.md)** · Após o #315, Normal `be328801` e Hard `bdc8e24e`. Preservar as bordas de J650 e J651 e a leitura em `0x151786` com a tabela em `0x479B00`.
 
 **20/12 · IA 2 · [Poké Mart de Pallet](../mods/hoenn/gen1-4-mart-pallet/README.md)** · Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`. Sobre o #314. A camada `gen1-4-mart-pallet` acrescenta 96.13, usa a faixa `0x524300–0x5243FF` e amplia a tabela de Continue de `0x520000`. Manter o índice 3 do porto em 37.0.

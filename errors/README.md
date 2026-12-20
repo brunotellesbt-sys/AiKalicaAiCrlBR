@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Idioma das falas da Gen 1–4](../Aqui/ia5-camaras-e-treino/dialogos-ingles/README.md)** · No #316, fale com os pais antes da escolha do parceiro ou com o vendedor em Mauville ou Cerulean. Algumas etapas anteriores gravavam falas em português nas duas ROMs. A [nova montagem](../mods/hoenn/gen1-4-dialogos-ingles/README.md) substitui 63 registros, incluindo os destinos dos viajantes, as dicas da Pokédex e as mensagens da Rota 26. O [teste](../tools/hoenn/test_gen1_4_dialogos_ingles.py) verifica a ausência das mensagens antigas, as novas linhas e a integridade dos demais bytes.
+
 **[Two Island · Encosta na Rota 54](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · A conexão sul ocupou as linhas 20–23, onde a borda de J633 completava a península. As quatro linhas agora fazem parte da grade. As duas metades da Rota 54 carregam os mesmos bancos da ilha. O teste compara os patamares com a borda original e cruza a divisa abaixo da rocha nas duas versões.
 
 **[Four Island · Rota 66 e outras divisas de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Na base #311, seguir para o sul ao lado do iate terminava em água bloqueada. J635 só se conectava a oeste e a entrada de J1345 estava fechada. As duas faixas agora coincidem. A linha de pedra fecha os vãos sob o iate e junto ao gelo. A regressão lê a grade ativa do vizinho e cruza os dois limites da ilha no mGBA. [Correção e hashes](../mods/hoenn/gen1-4-saidas-surf/README.md)
