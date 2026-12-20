@@ -1,3 +1,5 @@
+**IAs 1 a 6 · [Triagem de tiles](tools/porymap/README.md#revisar-tiles)** · No recorte em edição, compare a colisão e a altura com a arte. Registre exemplos recorrentes no mesmo banco. Preserve a conferência no mGBA em ambos os sentidos. [Exemplo da Ilha 2 e Atlas](mods/hoenn/gen1-4-surf-ilha2/README.md).
+
 > [!IMPORTANT]
 > **[Aviso permanente #319 · Todas as IAs · ANTES e DEPOIS em cada PR](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/319)**
 >

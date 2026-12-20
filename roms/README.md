@@ -1,5 +1,7 @@
 # ROMs de Pokémon Journey
 
+**[Gen 1–4 · Desembarque na Ilha 2](../mods/hoenn/gen1-4-surf-ilha2/README.md)** · Normal `9dac2f76` e Hard `e130a0d0`. Na margem ao lado do píer, suba na grama e use A para voltar à água. O [Atlas](../mods/hoenn/gen1-4-surf-ilha2/atlas.png) mostra a curva da Rota 97 e o mar entre as praias de Kindle Road.
+
 **[Água da Ilha 5 na entrada da Rota 69](../docs/design/agua-ilha5/README.md)** · Gen 1–4 Normal `a678d4f2` e Hard `0a861fca`. A água mantém a mesma cor ao passar pelo barco.
 
 **[Porto da Ilha 5 e Five Isle Meadow](../docs/design/porto-ilha5/README.md)** · Gen 1–4 Normal `f53e6175` e Hard `4d101b5d`. O porto permanece inteiro na divisa e a passagem de Surf ao sul está aberta.
@@ -48,7 +50,7 @@ A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao ch
 
 **[Gen 1–4 · Lavender e Rota 12](../Aqui/ia6-kanto/costa-lavender/README.md)** · O recife marca o limite do Surf em uma só fileira. Na Rota 12, a saída de cima leva ao canal e a de baixo ao estaleiro.
 
-**[Gen 1–4 · Atlas e Petalburg Coast](../Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na rota horizontal ao norte da costa, passe entre os recifes e siga para o sul. [O Atlas](../mods/hoenn/gen1-4-atlas-petalburg/atlas.png) liga o traço de Surf a Pacifidlog e mostra cidades e vilas com contorno preto e cavernas com arcos marrons.
+**[Gen 1–4 · Atlas e Petalburg Coast](../Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na rota horizontal ao norte da costa, passe entre os recifes e siga para o sul. [O Atlas](../mods/hoenn/gen1-4-surf-ilha2/atlas.png) liga o traço de Surf a Pacifidlog e mostra cidades e vilas com contorno preto e cavernas com arcos marrons.
 
 **[Gen 1–4 · Museu de Fallarbor e Wally](../Aqui/ia5-camaras-e-treino/wally/README.md)** · À esquerda do ginásio, pague ₽100 e ouça a história de Scyther para ganhar a Black Augurite. Em Petalburg, Norman apresenta Wally para um duelo. Em Lilycove, Wally lidera o ginásio de Fada.
 
@@ -74,7 +76,7 @@ A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao ch
 
 **[Correções nas margens e nos caminhos](../Aqui/ia6-kanto/margens/README.md).** As pedras bloqueiam os trechos sem saída na foz da Rota 114 e junto a Rustboro. Em Pallet e Cerulean, passe a pé ao lado do cais e do ginásio. Use Continue pelo menu se já tiver um save. [Montagem](../mods/hoenn/gen1-4-margens/README.md).
 
-**[Atlas e costa oeste](../mods/hoenn/gen1-4-atlas-oeste/README.md).** As duas edições incluem a faixa terrestre da Rota 104, os três portos, a posição nas Sete Ilhas e a rota de Surf até Petalburg Coast. [Mapa em 1×](../mods/hoenn/gen1-4-atlas-petalburg/atlas.png) · [Provas das duas edições](../Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) · [Projeto do Porymap](../Porymap/README.md).
+**[Atlas e costa oeste](../mods/hoenn/gen1-4-atlas-oeste/README.md).** As duas edições incluem a faixa terrestre da Rota 104, os três portos, a posição nas Sete Ilhas e a rota de Surf até Petalburg Coast. [Mapa em 1×](../mods/hoenn/gen1-4-surf-ilha2/atlas.png) · [Provas das duas edições](../Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) · [Projeto do Porymap](../Porymap/README.md).
 
 **[Porto de Celadon e rota de Surf](../Aqui/ia5-camaras-e-treino/porto-celadon/README.md).** A entrada fica ao sul de Celadon, junto aos dois arbustos. Fale com o barqueiro dentro da casa vermelha para viajar. Para voltar de outro porto, escolha KANTO e CELADON PORT. Para usar Surf, siga pela ponte ou pela areia. Navegue ao sul e depois para leste para desembarcar no oeste de Vermilion. Use Continue com uma cópia da bateria salva pelo jogo.
 
