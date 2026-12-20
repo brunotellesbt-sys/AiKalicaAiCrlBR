@@ -1,6 +1,8 @@
 # Onde começar com as seis IAs da Gen 1–4
 
-**[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](ia6-kanto/acabamento-portos/README.md)
+**[Six Island e Water Path](../docs/design/water-path-original/README.md)** · Gen 1–4 Normal `744b04d1` e Hard `b9ac0728`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.
+
+**[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](ia6-kanto/acabamento-portos/README.md)
 
 **[Gen 1–4 · Diálogos em inglês](ia5-camaras-e-treino/dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. As falas, placas e dicas exibidas durante o jogo devem ser escritas em inglês.
 

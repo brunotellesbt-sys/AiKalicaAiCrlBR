@@ -1,5 +1,7 @@
 # Portos de Kanto, Hoenn e Sevii
 
+> **Histórico do #317.** A [restauração de Six Island e Water Path](../water-path-original/README.md) retirou a extensão do cais, o canal e a ponte descritos abaixo. O traço do Big Map permanece.
+
 Capturas do mGBA na Normal, com [registros nas duas edições](../../../Aqui/ia6-kanto/acabamento-portos/README.md). A [montagem](../../../mods/hoenn/gen1-4-acabamento-portos/README.md) parte do #318.
 
 ## O rival aparece por conta própria

@@ -1,5 +1,7 @@
 # IA 6 · Provas dos portos e do rival
 
+> **Histórico do #317.** A [restauração de Six Island e Water Path](../../../docs/design/water-path-original/README.md) retirou a extensão do cais, o canal e a ponte descritos abaixo. O traço do Big Map permanece.
+
 [Galeria](../../../docs/design/acabamento-portos/README.md) · [Normal](Normal.zip) · [Hard](Hard.zip) · [Montagem e hashes](../../../mods/hoenn/gen1-4-acabamento-portos/README.md)
 
 Em cada ZIP, a raiz tem 66 capturas e campo.json. A pasta rival/ tem as quatro etapas em ordem, de 0 a 3. Cada uma inclui marco.json, resultado.json e imagens do jogo. A pasta 4 mostra quem aparece para cada protagonista em One Island. Os arquivos de bateria usados no ensaio ficam fora dos ZIPs.
