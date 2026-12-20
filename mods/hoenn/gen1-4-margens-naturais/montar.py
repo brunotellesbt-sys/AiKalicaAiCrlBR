@@ -25,55 +25,15 @@ def parent(data, edition):
     return common["transform"](data, edition, True, HERE)
 
 
-# Blocos nativos do banco primário, legíveis também do outro lado da conexão.
-# O ponto final preserva o tile original. Cada letra tem largura de um metatile.
-TILES = {
-    "<": 0x10C,
-    "-": 0x10D,
-    ">": 0x10E,  # espuma norte
-    "s": 0x115,
-    "]": 0x116,  # areia
-    "L": 0x125,
-    "R": 0x126,  # curvas internas da espuma
-    "(": 0x1EB,
-    "=": 0x1E6,
-    ")": 0x1EA,  # areia para grama
-    "g": 0x001,
-    ",": 0x008,
-    "'": 0x009,
-    "o": 0x005,
-    "a": 0xBD,
-    "b": 0xBE,
-    "c": 0xBF,  # início da clareira a leste
-    "/": 0x00E,
-    "\\": 0x00F,  # topo em terra
-    "A": 0x014,
-    "B": 0x015,
-    "C": 0x01C,
-    "D": 0x01D,
+# Banco primário comum. A grama fica sob as copas, e a terra afina
+# nas diagonais entre a mata e a água. Não abrir praia ou desembarque.
+RIM = {
+    # Só o contorno gráfico muda nos três blocos navegáveis. Todos os
+    # blocos da família 128..12C mantêm o comportamento de Surf 0x15.
+    (18, 75): (0x112B, 0x1129),
+    (18, 76): (0x112B, 0x112A),
+    (25, 75): (0x112C, 0x1128),
 }
-WEST = (
-    ".....<--->........",
-    "...<-LssssR---->..",
-    "..<Ls(======)ssR>.",
-    "--Ls('/\\/\\/\\,)ssR>",
-    "s(==o'ABABABg'=)s]",
-    "='/\\/\\CDCDCD/\\/\\(]",
-    ",'ABABABABABABABo)",
-    "/\\CDCDCDCDCDCDCD/\\",
-    "ABABABABABABABABAB",
-)
-EAST = (
-    ".........",
-    ".........",
-    "..<->....",
-    "<-LsR>...",
-    "(=)ssR->.",
-    "/\\g)sssR>",
-    "AB,'==)s]",
-    "CD/\\'g,)]",
-    "ABABabcg]",
-)
 
 
 def cells(game):
@@ -81,19 +41,57 @@ def cells(game):
     if game.lids[ROUTE] != LAYOUT or (desc["width"], desc["height"]) != (76, 80):
         raise ValueError("A conexão da Rota 97 mudou")
     rows = []
-    for start, lines in [(0, WEST), (26, EAST)]:
-        for y, line in enumerate(lines, 71):
-            for x, symbol in enumerate(line, start):
-                if symbol == ".":
-                    continue
-                (old,) = unpack_from("<H", grid, 2 * (76 * y + x))
-                # Manter a colisão e usar a altura das árvores inacessíveis.
-                new = 0x400 | TILES[symbol]
-                if old & 0xC00 != 0x400 or 18 <= x <= 25:
-                    raise ValueError(f"Margem invadiu o Surf em {x},{y}")
-                if old != new:
-                    rows.append((x, y, old, new))
-    return rows
+
+    def place(x, y, old_mask, tile):
+        (old,) = unpack_from("<H", grid, 2 * (76 * y + x))
+        if old & 0xC00 != old_mask or (
+            18 <= x <= 25 and RIM.get((x, y)) != (old, tile)
+        ):
+            raise ValueError(f"Margem invadiu o Surf em {x},{y}")
+        if old != tile:
+            rows.append((x, y, old, tile))
+
+    def bank(x, y, *tiles):
+        for i, tile in enumerate(tiles):
+            place(x + i, y, 0x400, 0x400 | tile)
+
+    def trees(x, top, finish=False):
+        # Fechar as duas últimas árvores orientais antes da borda do mapa.
+        # Os demais troncos continuam com a fase das árvores da Rota 18.
+        bank(x, top, 0xE, 0xF)
+        for y in range(top + 1, 79 if finish else 80):
+            half = 0x14 if (y - top) % 2 else 0x1C
+            bank(x, y, half, half + 1)
+        if finish:
+            bank(x, 79, 0x24, 0x25)
+
+    # Oeste. A curva desce uma coluna por vez até o barranco do canal.
+    for i, y in enumerate((74, 74, 74, 72, 72, 72, 72, 74, 76)):
+        trees(2 * i, y)
+    bank(0, 73, *([0x133] * 5), 0x132)
+    bank(5, 72, 0x27A)
+    bank(6, 71, 0x132, *([0x133] * 6), 0x134, 0x27C)
+    bank(14, 72, 0x134, 0x27C)
+    bank(14, 73, 0x008, 0x134, 0x27C)
+    bank(16, 74, 0x134, 0x27C)
+    bank(16, 75, 0x001, 0x134)
+
+    # Leste. As copas fecham a curva até a diagonal vista da Rota 18.
+    trees(26, 76)
+    trees(28, 74)
+    trees(30, 75, finish=True)
+    trees(32, 77, finish=True)
+    bank(26, 75, 0x132, 0x008)
+    bank(26, 74, 0x27A, 0x132)
+    bank(28, 73, 0x27A, 0x132, 0x134, 0x27C)
+    bank(30, 74, 0x001, 0x134, 0x27C)
+    bank(32, 75, 0x134, 0x27C)
+    bank(32, 76, 0x008, 0x134, 0x129)
+    for y in range(77, 80):
+        bank(34, y, 0x12A)
+    for (x, y), (_, tile) in RIM.items():
+        place(x, y, 0, tile)
+    return sorted(rows, key=lambda cell: (cell[1], cell[0]))
 
 
 def extend_view(rom, extra):

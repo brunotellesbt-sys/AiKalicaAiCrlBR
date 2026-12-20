@@ -4,9 +4,9 @@
 
 ## Terreno
 
-No Porymap 6.3.1, a montagem abre o projeto completo do #308, grava pelo editor e relê as 128 mudanças em `JourneyCyclingChannel` (96.12, J1837). O único arquivo de mapa alterado é `data/layouts/J1837/map.bin`. As duas margens usam peças nativas do banco primário. As copas começam em terra, em alturas diferentes, e o desenho continua na fileira de árvores visível ao sul. A espuma acompanha a areia até os barrancos.
+No Porymap 6.3.1, a montagem abre o projeto completo do #308, grava pelo editor e relê as 93 mudanças em `JourneyCyclingChannel` (96.12, J1837). O único arquivo de mapa alterado é `data/layouts/J1837/map.bin`. As duas margens usam peças nativas do banco primário. As copas começam em terra, em alturas diferentes, e o desenho continua na fileira de árvores visível ao sul. Uma borda estreita de terra acompanha as diagonais da água até as laterais do canal.
 
-As células alteradas estavam bloqueadas e continuam com colisão 1. As oito colunas navegáveis de x=18 até x=25 permanecem idênticas. A Rota 18 mantém sua grade original, assim como os eventos, encontros e conexões.
+As 90 casas alteradas nas margens continuam bloqueadas. Nas casas (18, 75), (18, 76) e (25, 75), o contorno muda e o comportamento da água continua em `0x15`, com a mesma altura e colisão. As oito colunas de x=18 até x=25 permanecem navegáveis. A Rota 18 mantém sua grade original, assim como os eventos, encontros e conexões.
 
 ## Dois problemas reproduzidos na divisa
 

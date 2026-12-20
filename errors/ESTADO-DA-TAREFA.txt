@@ -1,8 +1,8 @@
-**IA 4 · [Margens da Rota 97](../docs/design/margens-naturais/README.md) · 20/12/2026** · Base #309, `6b75522`. Normal `c50adebf` e Hard `5da3fd99`.
+**IA 4 · [Margens da Rota 97](../docs/design/margens-naturais/README.md) · 20/12/2026** · Base #309, `6b75522`. Normal `bc8f610f` e Hard `dd165300`.
 
-> Pois é , faça ficar natural com porymap, é uma área inacessível, mas tem que ficar natural.
+> Não, era pra ser cheio de árvore fechando, mas com transição natural pra água. Só isso.
 
-Concluído no trecho da foto junto à Rota 18. No Porymap 6.3.1, abra `JourneyCyclingChannel` em (23, 75). As copas ficam sobre grama, com areia e espuma nas duas margens. As oito colunas de Surf permanecem livres. 128 mudanças apenas em células bloqueadas de J1837. A câmera do Continue inclui a diagonal nordeste da Rota 18. A travessia reaproveita os gráficos primários comuns e mantém a troca das paletas e do banco secundário. O mGBA abriu baterias do #307 e do #308 dos dois lados, confirmou dez bloqueios, 16 travessias seguidas com zero buffers pendentes por edição e o retorno pelo menu em Surf.
+Concluído no trecho da foto junto à Rota 18. No Porymap 6.3.1, abra `JourneyCyclingChannel` em (23, 75). A mata fecha as duas margens e o barranco acompanha a curva do canal. As oito colunas de Surf permanecem livres. J1837 tem 90 mudanças em terreno bloqueado e três de contorno na água. As colisões e o comportamento de Surf foram preservados. A câmera do Continue inclui a diagonal nordeste da Rota 18. A travessia reaproveita os gráficos primários comuns e mantém a troca das paletas e do banco secundário. O mGBA abriu baterias do #307 e do #308 dos dois lados, confirmou dez bloqueios, 16 travessias seguidas com zero buffers pendentes por edição e o retorno pelo menu em Surf.
 
 [Montagem, hashes e provas](../mods/hoenn/gen1-4-margens-naturais/README.md) · [Regressão](../tools/hoenn/test_gen1_4_margens_naturais.py). O percurso ficou na área editada e na primeira fileira da conexão. Sem mudança nas ROMs Gen 1–9. Para integrar, manter o ZIP do Porymap, o par de ROMs, os BPS e as somas juntos. A publicação depende do merge e do Pages.
 
