@@ -11,8 +11,9 @@ from tempfile import TemporaryDirectory
 from zipfile import BadZipFile, ZipFile
 
 from bancos import write_banks
+import divisas_tiles as coast
 from mapa import ROOT, edits, pointer
-from migrar import common, equivalent, pair, same
+from migrar import EDITS, common, equivalent, pair, same
 from padroes import RULES, Grid, check, example, matches
 from PIL import Image
 
@@ -21,7 +22,7 @@ def digest(data):
     return sha256(data).hexdigest()
 
 
-def read_project(read, desc, banks, name):
+def read_project(read, desc, banks, name, context=None):
     """Aceitar só um mapa do mesmo projeto. Não aplicar o banco da ROM a arte editada."""
     (layout,) = [
         d
@@ -32,6 +33,16 @@ def read_project(read, desc, banks, name):
         raise ValueError("O layout, banco ou tamanho do projeto mudou")
     if json.loads(read(f"data/maps/{name}/map.json"))["layout"] != desc["id"]:
         raise ValueError("O mapa do projeto aponta para outro layout")
+    if context is not None:
+        expected, border = context
+        row = json.loads(read(f"data/maps/{name}/map.json"))
+        for key in ("connections", "object_events"):
+            if row.get(key) != expected.get(key):
+                raise ValueError(
+                    f"{name} diverge das ROMs em {key}. Monte o par antes de comparar câmeras"
+                )
+        if read(desc["border_filepath"]) != border:
+            raise ValueError(f"Borda divergente em {name}")
     with TemporaryDirectory() as tmp:
         root = Path(tmp)
         write_banks(root, banks)
@@ -45,19 +56,22 @@ def read_project(read, desc, banks, name):
     return read(desc["blockdata_filepath"])
 
 
-def project_grid(path, desc, banks, name):
+def project_grid(path, desc, banks, name, context=None):
     if path.is_dir():
-        return read_project(lambda f: (path / f).read_bytes(), desc, banks, name)
+        return read_project(
+            lambda f: (path / f).read_bytes(), desc, banks, name, context
+        )
     with ZipFile(path) as z:
         if len(set(z.namelist())) != len(z.namelist()):
             raise ValueError("ZIP com caminhos duplicados")
-        return read_project(z.read, desc, banks, name)
+        return read_project(z.read, desc, banks, name, context)
 
 
 class Art:
     """Decodificação dos oito words do metatile após a divisão do Porymap."""
 
-    def __init__(self, banks, callbacks, addresses):
+    def __init__(self, banks, callbacks, addresses, limits):
+        self.limits = limits
         self.banks = banks
         self.callbacks = callbacks
         self.identity = digest(
@@ -68,6 +82,10 @@ class Art:
                 for block in (art, tiles, attrs, *palettes)
             )
         )
+
+    def contains(self, mid):
+        cut, primary, secondary = self.limits
+        return 0 <= mid < primary or cut <= mid < cut + secondary
 
     def attr(self, mid):
         return unpack_from("<I", self.banks[mid // 512][2], 4 * (mid % 512))[0]
@@ -98,10 +116,13 @@ class Art:
 
 
 def load(roms, key, project=None):
-    games = common(roms)
+    return read_map(common(roms), key, project)[:4]
+
+
+def read_map(games, key, project, with_context=False):
     first, second = games
     lid = same(first.lids[key], second.lids[key], "layout ativo")
-    desc, raw, _, frlg = same(first.layout(lid), second.layout(lid), "terreno")
+    desc, raw, border, frlg = same(first.layout(lid), second.layout(lid), "terreno")
     selected = [desc[k][9:] for k in ("primary_tileset", "secondary_tileset")]
     banks = {k: first.resources[k] for k in selected}
 
@@ -112,8 +133,14 @@ def load(roms, key, project=None):
     pair_addr, callbacks = same(*(addresses(g) for g in games), "ponteiros dos bancos")
     width, height = desc["width"], desc["height"]
     name = first.names[key]
-    art = Art(tuple(banks.values()), callbacks, pair_addr)
-    source = raw if project is None else project_grid(project, desc, banks, name)
+    art = Art(tuple(banks.values()), callbacks, pair_addr, first.limits[lid])
+    context = None
+    if with_context:
+        events = same(first.map(key), second.map(key), name)
+        context = events, border
+    source = (
+        raw if project is None else project_grid(project, desc, banks, name, context)
+    )
     cut, primary, secondary = first.limits[lid]
     changes = list(edits(raw, source, width, cut, (primary, secondary)))
     grid = Grid(
@@ -127,7 +154,9 @@ def load(roms, key, project=None):
         "mapa": f"{key[0]}.{key[1]}",
         "nome": name,
         "layout": lid,
-        "edicoes": {k: digest(v) for k, v in roms.items()},
+        "edicoes": {
+            ed: digest(game.data) for ed, game in zip(EDITS, games, strict=True)
+        },
         "origem": "ROMs" if project is None else "Porymap",
         "grade": digest(source),
         "grade_rom": digest(raw),
@@ -135,12 +164,89 @@ def load(roms, key, project=None):
         "assinatura": art.identity,
         "animacoes": [f"0x{v:08X}" for v in callbacks],
     }
-    return grid, art, info, changes
+    view = None
+    if with_context:
+        ids = {name: key for key, name in first.ids.items()}
+        links = []
+        for row in events["connections"] or ():
+            if row["direction"] not in coast.OPPOSITE:
+                continue
+            target = ids[row["map"]]
+
+            def dimensions(game):
+                return unpack_from("<II", game.data, game.layouts[game.lids[target]])
+
+            width, height = same(
+                dimensions(first), dimensions(second), "tamanho do vizinho"
+            )
+            links.append(
+                coast.Link(target, row["direction"], row["offset"], width, height)
+            )
+        boats = tuple(
+            (obj["x"], obj["y"])
+            for obj in events["object_events"]
+            if obj["type"] == "object" and obj["graphics_id"] in coast.BOATS
+        )
+        view = coast.View(key, grid, art, tuple(links), border, boats)
+    return grid, art, info, changes, view
 
 
-def analyze(grid, art, rect, info, changes, samples, lanes=()):
+def load_comparison(games, key, camera, via=None, project=None):
+    route = [key, camera] + ([via] if via else [])
+    if len(set(route)) != len(route):
+        raise ValueError("Escolha mapas distintos para a origem, a câmera e o caminho")
+    grid, art, info, changes, source = read_map(games, key, project, True)
+    target = read_map(games, camera, project, True)[-1]
+    through = read_map(games, via, project, True)[-1] if via else None
+    extended = same(
+        *(coast.projections(game.data, camera) for game in games), "prolongamentos"
+    )
+    return grid, art, info, changes, (source, target, extended, through)
+
+
+def analyze(
+    grid, art, rect, info, changes, samples, lanes=(), comparison=None, rim=None
+):
     hits, active = check(grid, rect, art)
     rules = RULES.copy()
+    limits = [
+        "Triagem estática. Animações, scripts, movimento e retorno após Continue exigem conferência no jogo."
+    ]
+    if rim:
+        active.append("orla")
+        rules["orla"] = coast.RULES["orla"]
+        info = dict(info, borda=rim.border.hex())
+        open_cells = coast.open_rim(rim, rect)
+        if open_cells:
+            hits["orla"] = open_cells
+        limits.append(
+            "Limite declarado. Só verifica mar liso em bordas uniformes de água sem conexão física."
+        )
+    if comparison is not None:
+        source, target, extended, through = comparison
+        extra, applied, camera = coast.compare(source, target, rect, extended, through)
+        info = dict(info, camera=camera)
+        rules.update(coast.RULES)
+        hits.update(extra)
+        active.extend(applied)
+        limits.extend(
+            [
+                "A grade mostra a origem. A comparação usa até sete colunas e cinco linhas externas. Casas cobertas por outra conexão ficam fora da análise de bancos.",
+                "O teste de barcos verifica os centros dos dois modelos da Ilha 5. Não simula clones.",
+            ]
+        )
+        if through:
+            limits.append(
+                "A projeção pela quina usa dois deslocamentos. A rotina de borda pode substituir peças."
+            )
+        if "prolongamento" in active:
+            limits.append(
+                "O prolongamento usa a tabela do #316. Filtros adicionais de câmera podem mudar o contorno."
+            )
+    else:
+        limits.append(
+            "Sem segunda câmera. Bancos vizinhos e sobreposição de barcos não foram comparados."
+        )
     if lanes:
         active.append("saida")
         bad = set()
@@ -198,6 +304,7 @@ def analyze(grid, art, rect, info, changes, samples, lanes=()):
         verificacoes=active,
         alertas=alerts,
         alteracoes=[d for d in changes if x0 <= d["x"] <= x1 and y0 <= d["y"] <= y1],
+        limites=limits,
         blocos=blocks,
         atributos=attrs,
         pecas={m: art.words(m) for m in attrs},
@@ -250,6 +357,15 @@ def main():
         default=[],
         help="Exigir uma abertura reta de mar comum livre na altura 1. Pode repetir.",
     )
+    scan.add_argument(
+        "--limite",
+        action="store_true",
+        help="Verificar o contorno externo sem vizinho na área declarada",
+    )
+    scan.add_argument(
+        "--camera", help="Mapa vizinho que enxerga o recorte, por exemplo 37.52"
+    )
+    scan.add_argument("--via", help="Mapa intermediário na quina de duas conexões")
     scan.add_argument("--exemplo", type=Path, action="append", default=[])
     scan.add_argument(
         "--exigir-limpo",
@@ -262,8 +378,31 @@ def main():
     )
     args = parser.parse_args()
     try:
-        group, number = map(int, args.mapa.split("."))
-        grid, art, info, changes = load(pair(args.roms), (group, number), args.projeto)
+
+        def key(label):
+            group, number = map(int, label.split("."))
+            return group, number
+
+        comparison = rim = None
+        roms = pair(args.roms)
+        if args.acao == "conferir" and args.via and not args.camera:
+            parser.error("--via requer --camera")
+        if args.acao == "conferir" and args.camera:
+            grid, art, info, changes, comparison = load_comparison(
+                common(roms),
+                key(args.mapa),
+                key(args.camera),
+                key(args.via) if args.via else None,
+                args.projeto,
+            )
+            if args.limite:
+                rim = comparison[0]
+        elif args.acao == "conferir" and args.limite:
+            grid, art, info, changes, rim = read_map(
+                common(roms), key(args.mapa), args.projeto, True
+            )
+        else:
+            grid, art, info, changes = load(roms, key(args.mapa), args.projeto)
         if args.acao == "registrar":
             source = f"{info['nome']} {args.area} · {info['origem']} · {info['grade']}"
             stamp = example(
@@ -274,7 +413,17 @@ def main():
             print("Exemplo salvo em", args.saida)
         else:
             samples = [json.loads(path.read_bytes()) for path in args.exemplo]
-            report = analyze(grid, art, args.area, info, changes, samples, args.faixa)
+            report = analyze(
+                grid,
+                art,
+                args.area,
+                info,
+                changes,
+                samples,
+                args.faixa,
+                comparison,
+                rim,
+            )
             save_report(args.saida, report, art)
             for alert in report["alertas"]:
                 print(
@@ -290,7 +439,9 @@ def main():
                 info["nome"],
                 "·",
                 len(report["alertas"]),
-                "tipos de alerta ·",
+                "tipo de alerta ·"
+                if len(report["alertas"]) == 1
+                else "tipos de alerta ·",
                 args.saida / "index.html",
             )
             return int(args.exigir_limpo and bool(report["alertas"]))

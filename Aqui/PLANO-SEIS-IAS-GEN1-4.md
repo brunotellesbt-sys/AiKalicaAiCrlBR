@@ -1,6 +1,6 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
-**[IA 3 · Ilha 2 e Atlas](../mods/hoenn/gen1-4-surf-ilha2/README.md)** · #324, parte 1 com a IA 3. Integrar as duas ROMs sobre o #323 e verificar Surf, Continue e Atlas no jogo e no navegador. Parte 2 para a segunda IA. Ampliar o [detector](../tools/porymap/README.md#revisar-tiles) com os casos de portos, barcos, pontes e divisas dos PRs #315 a #323 e seguintes. Usar recortes arquivados e controles sem defeito.
+**[IA 3 · Ilha 2 e Atlas](../mods/hoenn/gen1-4-surf-ilha2/README.md)** · #324, parte 1 com a IA 3. Integrar as duas ROMs sobre o #323 e verificar Surf, Continue e Atlas no jogo e no navegador. **[Parte 2 · IA 5](../docs/design/detector-portos/README.md)** · O [detector](../tools/porymap/README.md#revisar-tiles) agora compara a câmera vizinha em portos e divisas. A série tem dez pares de defeitos corrigidos e dois controles sem alerta.
 
 > [!IMPORTANT]
 > **[Aviso permanente #319 · Todas as IAs · ANTES e DEPOIS em cada PR](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/319)**

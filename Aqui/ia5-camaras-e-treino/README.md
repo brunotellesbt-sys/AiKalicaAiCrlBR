@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[Parte 2 do #324 · Revisão de portos e divisas](../../docs/design/detector-portos/README.md)** · Oito regras novas no [detector](../../tools/porymap/README.md#revisar-tiles). Os 24 relatórios comparam as duas edições antes e depois das correções arquivadas. Nenhum mapa mudou.
+
 **[Gen 1–4 · Diálogos em inglês](dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. Foram corrigidos 63 textos por edição. As provas mostram o pai, a mãe e os dois clubes de ciclismo no mGBA.
 
 **[Four Island e mais 15 passagens de Surf](../../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `f86a3ed4` e Hard `d8f9f4db`. Desça entre o iate e o barco menor para entrar na Rota 66. [Montagem](../../mods/hoenn/gen1-4-saidas-surf/README.md)

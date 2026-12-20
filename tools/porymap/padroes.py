@@ -5,9 +5,23 @@ from dataclasses import dataclass
 
 # Endereços dos bancos nativos da campanha, antes da divisão 512/512 do editor.
 KANTO = 0x10B81E0
+PALLET = 0x10B8168
+KANTO_SEA = 0x10B8960
+# Banco secundário e peça do canto inferior direito das casas de barco.
+# Os vãos de Slateport, Rota 104 e Sootopolis têm outros fundos legítimos.
+PORT_CORNERS = {
+    PALLET: 0x2F9,
+    0x10B8180: 0x3F1,
+    0x10B8228: 0x3B1,
+    0x10B8210: 0x327,
+    0x10B81F8: 0x380,
+    0x10B88A0: 0x3F1,
+    0x10B8900: 0x318,
+    0x10B8150: 0x3F1,
+    0x4E6584: 0x297,
+}
 HOENN = 0x10B9050
 METEOR = 0x10B8FA8
-PALLET = 0x10B8168
 VERMILION = 0x10B8138
 DIRS = ((1, 0), (0, 1), (-1, 0), (0, -1))
 GRASS = {8, 9, 16, 17, 0xE7}
@@ -49,6 +63,21 @@ class Grid:
 
 # Código, fonte, diagnóstico e conferência sugerida. Nenhum alerta autoriza reparo automático.
 RULES = {
+    "rodape": (
+        317,
+        "Faixa no rodapé do porto",
+        "O fundo à direita da fachada muda entre a parede e a base. Compare a sombra, a areia ou a madeira nas duas peças de fundo.",
+    ),
+    "ponte": (
+        320,
+        "Encaixe interrompido na ponte",
+        "Água bloqueada interrompe a borda de madeira sob o piso contínuo. Preserve a colisão sob o barco ao conferir o encaixe.",
+    ),
+    "pedra": (
+        322,
+        "Meia pedra na encosta",
+        "A metade direita junto à encosta tem mar liso à esquerda. A metade sobre água e a variante com espuma são encaixes válidos.",
+    ),
     "saida": (
         312,
         "Faixa de Surf interrompida",
@@ -186,12 +215,28 @@ def wave_inside(grid, x, y, words):
     return False
 
 
+def broken_deck(grid, x, y):
+    """Distinguir falhas de uma ou duas casas de uma ponta ou boca de Surf."""
+    for left, right in ((1, 1), (1, 2), (2, 1)):
+        if (grid.tile(x - left, y), grid.tile(x + right, y)) != (0x1CE, 0x1CE):
+            continue
+        if all(
+            grid.word(i, y) == 0x152B for i in range(x - left + 1, x + right)
+        ) and all(grid.tile(i, y - 1) == 0x1C6 for i in range(x - left, x + right + 1)):
+            return True
+    return False
+
+
 def check(grid, rect, artwork=None):
     """Só abrir ocorrências dentro do recorte. Usar até duas casas de contexto."""
     hits = defaultdict(set)
     flags = set()
     tile, word = grid.tile, grid.word
     kanto = grid.frlg and grid.primary == KANTO
+    coastal = grid.frlg and grid.primary in (KANTO, KANTO_SEA)
+    corner = (
+        PORT_CORNERS.get(grid.secondary) if coastal and artwork is not None else None
+    )
     hoenn = not grid.frlg and grid.primary == HOENN
     rocks = ROCK_K if kanto else ROCK_H if hoenn and grid.secondary == METEOR else ()
     reef, sea = (0x243, 0x12B) if kanto else (0x1F9, 0x170)
@@ -207,6 +252,17 @@ def check(grid, rect, artwork=None):
                 hits["divisa"].add(p)
             elif actual != rocks:
                 hits["rocha"].update(pieces)
+        if corner is not None and m == corner and tile(x, y - 1) == m - 3:
+            if artwork.words(m)[1:4:2] != artwork.words(m - 3)[1:4:2]:
+                hits["rodape"].add(p)
+        if coastal and m in (0x113, 0x11B):
+            top = y - int(m == 0x11B)
+            if (tile(x, top), tile(x, top + 1)) == (0x113, 0x11B) and all(
+                tile(x - 1, row) in (0x12B, 0x1D9) for row in (top, top + 1)
+            ):
+                hits["pedra"].add(p)
+        if coastal and word(x, y) == 0x152B and broken_deck(grid, x, y):
+            hits["ponte"].add(p)
         if not (kanto or hoenn):
             continue
         if m == reef:
@@ -289,6 +345,10 @@ def check(grid, rect, artwork=None):
                 if (u + dx, v + dy) not in cells
             ):
                 hits["areia"].update(cells)
+    if corner is not None:
+        flags.add("rodape")
+    if coastal:
+        flags.update(("ponte", "pedra"))
     if kanto or hoenn:
         flags.update(("pilha", "curva", "passagem"))
     if rocks:
