@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**19/12 · IA 1 · [Saída sul de Three Isle Port](../mods/hoenn/gen1-4-sea31/README.md)** · Após o #299, Normal `27807410` e Hard `f9b66197`. Manter as conexões recíprocas 37.49 ↔ 90.66, as grades J643 e J1182, a faixa navegável no Atlas e o código em `[0x477F00, 0x478080)`. A travessia reutiliza os gráficos primários para evitar o acúmulo de 20 KiB por passagem.
+
 **19/12 · IA 1 · [Contorno de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · Após Lavender e a Rota 12 do #298, Normal `4328ef3b` e Hard `e787bce8`. O Porymap e o mGBA conferiram 11.503 blocos em 437 mapas, incluindo o estaleiro. Preservar o canal de Petalburg, a borda da câmera em `0x477C00` e a tabela de Continue em `0x50C400`.
 
 **IA 6 · [Lavender e Rota 12](ia6-kanto/costa-lavender/README.md)** · Após o Atlas de Petalburg, aplicar [gen1-4-costa-lavender](../mods/hoenn/gen1-4-costa-lavender/README.md). Normal `2c428062` e Hard `230042a4`. Preservar a chamada em `0x15178A`, o filtro em `0x1FE37B4` e a área de `0x50C200` até antes de `0x50C400`.
