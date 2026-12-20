@@ -1,3 +1,11 @@
+**20/12/2026 · IA 5 · [Four Island e saídas de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Base #311, `1ca01a5b`. Gen 1–4 Normal `f86a3ed4` e Hard `d8f9f4db`.
+
+> Four island, em uma parte não devidamente tampada por pedrinhas, e se tem uma rota de surf pra baixo, por que ela não existe aqui? Tenho achado muitos erros sobre isso. Com porymap, revise as rotas pra ver se estão coerentes com o mapa mundi, elas devem estar da mesma forma que o mapa mundi, edite quando não estiver.
+
+**Concluído** · A ilha só tinha ligação oeste e o início do canal sul estava fechado. Foram corrigidos os dois pontos das fotos e ligadas as grades J635 e J1345. A passagem de seis casas leva à Rota 66. Com as demais margens, são 586 blocos em 29 grades, 16 travessias e seus retornos. O mGBA conferiu os dois sentidos nas duas ROMs, incluindo o trecho seguinte da Rota 66 e a saída oeste de Four. A auditoria das grades encontrou caminho local nos nove pares do Atlas que dependiam de mapas nativos. O ZIP foi conferido com as duas ROMs. A montagem local do player entregou arquivos idênticos.
+
+**Integração e limites** · Aplicar [saídas de Surf](../mods/hoenn/gen1-4-saidas-surf/README.md) depois de encostas-mata. Preservar `0x51A400..0x51AFFF`, `0x51E200..0x51EAFF`, `0x520000..0x521FFF` e os adaptadores de câmera e gráficos. Os [79 pixels fora da projeção direta](../Aqui/ia5-camaras-e-treino/saidas-surf/atlas.json) ficam discriminados para conferência. O emulador cobriu as áreas editadas. Falta integrar o PR e publicar pelo fluxo normal do projeto.
+
 **20/12/2026 · IA 2 · [Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · Base #310, `607ee34`. Normal `d6485cb9` e Hard `be657b92`.
 
 > O primeiro círculo amarelo não faz sentido, tá certo. mas os dois da parte menor sim, corrija pois falta árvore ali  e o que você circulou em vermelho das e costas,  corrige também pfvr
