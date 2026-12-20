@@ -18,6 +18,8 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
+**19/12 · IA 1 · [Nadador de Sea 31](mods/hoenn/gen1-4-nadador/README.md)** · Após o #300, Normal `beb939fb` e Hard `7ea78ebd`. Em 90.66, preservar o evento 1 em (5,9), o acesso pela direita em x=6, y=10–16 e a migração de saves em `0x478080`. O Continue mantém o jogador na posição salva.
+
 **19/12 · IA 1 · [Saída sul de Three Isle Port](mods/hoenn/gen1-4-sea31/README.md)** · Após o #299, Normal `27807410` e Hard `f9b66197`. Manter as conexões recíprocas 37.49 ↔ 90.66, as grades J643 e J1182, a faixa navegável no Atlas e o código em `[0x477F00, 0x478080)`. A travessia reutiliza os gráficos primários para evitar o acúmulo de 20 KiB por passagem.
 
 **19/12 · IA 1 · [Contorno de Surf](mods/hoenn/gen1-4-mar-aberto/README.md)** · Após Lavender e a Rota 12 do #298, Normal `4328ef3b` e Hard `e787bce8`. O Porymap e o mGBA conferiram 11.503 blocos em 437 mapas, incluindo o estaleiro. Preservar o canal de Petalburg, a borda da câmera em `0x477C00` e a tabela de Continue em `0x50C400`.

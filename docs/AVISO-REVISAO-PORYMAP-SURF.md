@@ -30,6 +30,7 @@ Os números de **Coast** são os sufixos de `JourneyAtlasCoast` no Porymap. Por 
 - [ ] **One Island e Treasure Beach · Coast 12 e 13** — Conferir as junções entre escada, areia e rocha e o canal ao sul da praia.
 - [ ] **Two Island · Coast 33** — Seguir o contorno da península até o pé da montanha perto do barco.
 - [x] **[Three Isle Port · saída sul](../mods/hoenn/gen1-4-sea31/README.md)** — Canal de cinco casas aberto nas duas edições. O teste sai do cais, atravessa as cinco colunas nos dois sentidos e confirma a ligação com a rota oeste e com o cruzamento ao sul.
+- [x] **[Nadador de Sea 31 · 90.66](../mods/hoenn/gen1-4-nadador/README.md)** — Evento 1 dentro do canal. Retiradas as sete pedras que separavam a água à direita. A prova inclui Continue antigo e início da batalha em Surf.
 - [ ] **Three Island Port · Coast 32** — Conferir a mudança de água para areia atrás do telhado e as duas extremidades do tablado.
 - [ ] **Four e Five Island · Coast 06 e 05** — Comparar o fundo dos telhados. Em Four há água e em Five há areia. Conferir os recifes de aproximação.
 - [ ] **Six Island · Coast 30** — Conferir a margem sob a cerca, o fim da escada e a faixa navegável junto ao embarque.

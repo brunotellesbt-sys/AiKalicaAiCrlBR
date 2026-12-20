@@ -1,0 +1,18 @@
+{
+  "arquivos": [
+    "data/layouts/J1182/map.bin",
+    "data/maps/JourneyAtlasScene014/map.json"
+  ],
+  "Normal": {
+    "rom_sha256": "beb939fb17b65cb7a0bff8e525beb6ed7866ea3c3c135e33b9092597368c3b05",
+    "parent_sha256": "27807410078e5a9dd128295e3d306d6c69c98aaa5d5f223793ab573bee9d3654",
+    "Normal_sha256": "22bd8c6b355f7391ed7ce3341313db8aa9427b3416ba1ce907583b191010c909",
+    "Normal-volta_sha256": "476af7f141e5dd3e5a2d15f3e033d37fcfb2e346a5e364f711246e10b10b8975"
+  },
+  "Hard": {
+    "rom_sha256": "7ea78ebdbf323134cefc17e09b4829ce758ed66ffdf443a5eacae37a813bd12e",
+    "parent_sha256": "f9b6619789713011109dbff5e2ff5709f645a96d1eab70b72a9c2046732ac61c",
+    "Hard_sha256": "f1a2bf8b0b0649dc43dac64a42fb9fc1fd3de1d77eaa609bae7ff69210e804a0",
+    "Hard-volta_sha256": "cb68e761fa2b091a8535aa7514519c81d68b465b316467bc491d1294b208eab5"
+  }
+}

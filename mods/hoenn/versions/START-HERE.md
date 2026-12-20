@@ -1,5 +1,7 @@
 # Pokémon Journey — quatro edições GBA
 
+**[Gen 1–4 · Nadador de Sea 31](../gen1-4-nadador/README.md)** · O nadador agora está dentro do canal ao sul de Three Isle Port. A passagem à direita dá acesso à água da enseada. Para reencontrá-lo com um save antigo, use Continue no menu do jogo.
+
 **[Gen 1–4 · Saída sul de Three Isle Port](../gen1-4-sea31/README.md)** · Use Surf na ponta direita do píer e desça pelo canal de cinco casas até o cruzamento indicado no mapa. Para retomar um save antigo diante das pedras, abra Continue pelo menu do jogo.
 
 **[Gen 1–4 · Rotas de Surf](../gen1-4-mar-aberto/README.md)** · O mar ficou livre de blocos de pedras repetidas. Na Rota 104, uma única fileira marca o limite junto ao barco. O canal norte de Petalburg Coast mantém cinco casas de largura.
