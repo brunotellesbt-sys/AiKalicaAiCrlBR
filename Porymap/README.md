@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Água da Ilha 5 na entrada da Rota 69](../docs/design/agua-ilha5/README.md)** · Gen 1–4 Normal `a678d4f2` e Hard `0a861fca`. A água mantém a mesma cor ao passar pelo barco.
+
 **[Porto da Ilha 5 e Five Isle Meadow](../docs/design/porto-ilha5/README.md)** · Gen 1–4 Normal `f53e6175` e Hard `4d101b5d`. O porto permanece inteiro na divisa e a passagem de Surf ao sul está aberta.
 
 **[Ilha 5 e ponte de Vermilion](../docs/design/ilha5/README.md)** · Gen 1–4 Normal `9ae76951` e Hard `10a5cb3a`. As pedras seguem o contorno em uma fileira e os barcos permanecem visíveis na travessia.
