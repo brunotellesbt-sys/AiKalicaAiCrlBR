@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Identificação das rotas de Surf](../Aqui/ia5-camaras-e-treino/rotas-surf/README.md)** · A janela de entrada e o Atlas usam os mesmos números. Uma divisa entre mapas da mesma rota não repete o aviso.
+
 **[Corte na montanha de Two Island](../Aqui/ia5-camaras-e-treino/encosta/README.md)** · O filtro de mar aberto cobria a montanha abaixo da linha 19. A borda de J633 agora desenha os três patamares até a água.
 
 **[Ilhotas do Atlas](../Aqui/ia6-kanto/ilhotas/README.md)** · Em 93.20 (11,11), o canto externo 0x1AC desenhava água dentro da areia. Usar 0x1AD quando só a diagonal toca a água. Em 90.64, pintar todo o miolo disponível deixava uma faixa de três casas. A ilha agora comporta uma moita com praia em volta. O mGBA confirmou o desembarque e a retomada nas duas ROMs.
