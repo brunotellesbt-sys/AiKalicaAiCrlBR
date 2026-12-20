@@ -1,0 +1,30 @@
+{
+  "arquivos": [
+    "data/layouts/J1406/map.bin",
+    "data/layouts/J1407/map.bin",
+    "data/layouts/J1421/map.bin",
+    "data/layouts/J486/map.bin",
+    "data/layouts/J636/map.bin",
+    "data/layouts/J648/border.bin",
+    "data/layouts/J649/border.bin",
+    "data/maps/FiveIsland_Frlg/map.json",
+    "data/maps/JourneyAtlasCoast05/map.json",
+    "data/maps/JourneyAtlasScene040/map.json",
+    "data/maps/JourneyAtlasSea300/map.json",
+    "data/maps/JourneyAtlasSea301/map.json",
+    "data/maps/JourneyAtlasSea304/map.json",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "9ae76951c23e9ce6362717eb84c7e1119f5910f4a7d9d882a1cc730b47c9bf01",
+    "parent_sha256": "490ac6d5b1c8a345e44729b5c6190bf6c543902c7cc4033bf55bf0220830c3f5",
+    "Normal_sha256": "a5473b4696ed191d5cd6d86d04cef74630035453c6fe72c182e697c6a141d357",
+    "Normal-volta_sha256": "b4147fd254dae7e9f657224b9a32c9ab9daa898d866092ed54d07fc768f0b1cd"
+  },
+  "Hard": {
+    "rom_sha256": "10a5cb3acf145594ae74d49f22b4776fae62c58f6f514ef562920df05cf206e0",
+    "parent_sha256": "2fb787fb6aefaa445d9f7b039ed38fe1efdf57503440ead18997322560ad2c14",
+    "Hard_sha256": "7431b288f0bd93ce877663681142b10eef1536ca20f452926fb2bc9499ac3a73",
+    "Hard-volta_sha256": "2074f5918f33426cde52dbca5cd99ea6f3554930dcf3473e7592ee833f70b817"
+  }
+}
