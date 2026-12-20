@@ -1,6 +1,6 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
-**[Rota 97 · Margens do canal](../docs/design/margens-naturais/README.md)** · IA 4 · Concluída a revisão local da foto junto à Rota 18. Preservar as margens fechadas e as oito colunas navegáveis. [Montagem](../mods/hoenn/gen1-4-margens-naturais/README.md)
+**[Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · IA 2 · Revisão da referência do #310 concluída no trecho da foto. Manter os três troncos visíveis na mata direita, as copas da mata maior e os oito retornos de Surf na divisa. [Provas no mGBA](provas-ia2-gen1-4/encostas-mata/README.md)
 
 **IA 3 · [Rota 104 e Rota 38](provas-gen1-4/ia3/saida-104/README.md) · [Rota 97 e Vermilion](provas-gen1-4/ia3/recifes-vermilion/README.md)** · Sobre o #307, aplicar [gen1-4-saida-104](../mods/hoenn/gen1-4-saida-104/README.md) após `gen1-4-ciclismo`. Normal `dd6fbadf` e Hard `28f81109`. Preservar a ligação J20 ↔ J1514, o contorno de J1837 e o limite de J486 em y=33. O Atlas mantém o traçado existente.
 
