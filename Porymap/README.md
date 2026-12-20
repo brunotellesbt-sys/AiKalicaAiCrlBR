@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Porto da Ilha 5 e Five Isle Meadow](../docs/design/porto-ilha5/README.md)** · Gen 1–4 Normal `f53e6175` e Hard `4d101b5d`. O porto permanece inteiro na divisa e a passagem de Surf ao sul está aberta.
+
 **[Ilha 5 e ponte de Vermilion](../docs/design/ilha5/README.md)** · Gen 1–4 Normal `9ae76951` e Hard `10a5cb3a`. As pedras seguem o contorno em uma fileira e os barcos permanecem visíveis na travessia.
 
 **[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O ZIP inclui a ampliação de J638, a ponte de J654, J657 com o evento 1 em (9,6) e os fundos de 13 fachadas. O editor 6.3.1 e as duas ROMs conferem em 11.487 arquivos. As condições do rival ficam no código da ROM. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../Aqui/ia6-kanto/acabamento-portos/README.md)
