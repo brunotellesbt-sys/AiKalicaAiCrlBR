@@ -3,8 +3,8 @@
   "checks": [
     {
       "file": "Pokemon-Journey-Gen1-4-Normal.gba",
-      "rom_sha256": "e04c432f6799d8f9762a6e356dff2e8dc0a8dda901ad75917877c6a6c4ea02cd",
-      "download_sha256": "e04c432f6799d8f9762a6e356dff2e8dc0a8dda901ad75917877c6a6c4ea02cd",
+      "rom_sha256": "67a2208abd11ab203fee919ae85dc887973a569b01fe9885df7da89b6ac009bf",
+      "download_sha256": "67a2208abd11ab203fee919ae85dc887973a569b01fe9885df7da89b6ac009bf",
       "atlas": {
         "file": "atlas-gen1-4.png",
         "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
@@ -17,8 +17,8 @@
     },
     {
       "file": "Pokemon-Journey-Gen1-4-Hard.gba",
-      "rom_sha256": "9144a794fe4f55054b506c3ca87b14f8f279ab666058886c84cb8037f945775a",
-      "download_sha256": "9144a794fe4f55054b506c3ca87b14f8f279ab666058886c84cb8037f945775a",
+      "rom_sha256": "3aa44ee6860096df9c98578dfb8d3fd90fff8f381a3f99af50b3d65811e98097",
+      "download_sha256": "3aa44ee6860096df9c98578dfb8d3fd90fff8f381a3f99af50b3d65811e98097",
       "atlas": {
         "file": "atlas-gen1-4.png",
         "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
@@ -31,7 +31,7 @@
     },
     {
       "file": "Pokemon-Journey-Gen1-9-Normal.gba",
-      "rom_sha256": "19028b334d1d038712280144919079c48e3a5fa7cb7f0e1b3d8d9b1a42ec2420",
+      "rom_sha256": "cc0825e070022445568080fea831f8b52f22b281ed33e2d3988dca87eed44c35",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-9-Normal.gba",
       "native_frames": 362,
@@ -40,7 +40,7 @@
     },
     {
       "file": "Pokemon-Journey-Gen1-9-Hard.gba",
-      "rom_sha256": "d24210c122c8adbe2dc44d5a8292552dcd8e1056c244894542cc0817d4cef523",
+      "rom_sha256": "2e144445b4f4cde3c6103d7aa0a7ac6feec067cca850c9723ff9d7f216b2f9b8",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-9-Hard.gba",
       "native_frames": 362,
@@ -49,7 +49,7 @@
     },
     {
       "file": "Pokemon-Journey-TESTE.gba",
-      "rom_sha256": "d394be6a535ce8882a4b2fbe05212b8ec981e6a35e2072280e1d5e6946ee3b53",
+      "rom_sha256": "83a8c566fffa287200c54ac4a963960de1e4d5add9ff832ebe253e2bad4d6340",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-TESTE.gba",
       "native_frames": 362,
