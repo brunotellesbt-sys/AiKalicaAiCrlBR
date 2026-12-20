@@ -1,5 +1,7 @@
 # IA 4 · Ginásios, estojo e passagens da Gen 1–4
 
+**[Six Island e Hoenn](../../../docs/design/surf-122-sevii/README.md)** · Em cada [edição](../../../mods/hoenn/gen1-4-surf-122-sevii/README.md), 277 passos, 13 travessias e 26 leituras da divisa. O teste de Continue cobre o antigo recife, o canal, a grama da Mirage Island e o retorno ao mar.
+
 **17/12 · [Consulta das 24 insígnias](guia-insignias/README.md).** Normal `78a573e4` e Hard `0e728a35`. Os testes do cartão usam o save do #266 sem deslocamento. As setas consultam cada quadro e mostram o líder, o local e a situação.
 
 **17/12 · [Instalação compartilhada do Porymap](../../../tools/porymap/README.md).** A IA 4 testou a instalação pelo código-fonte e pelo executável em perfil limpo. O ensaio do editor alterou e restaurou uma célula artificial de 0x3002 para 0x4403. Nenhum local concluído foi aberto.

@@ -43,7 +43,7 @@ def browser_evidence(release):
 
 def stage_gen1_4_chart(site, variants):
     from verify_atlas_approved_routes import sha
-    chart = ROOT / 'mods/hoenn/gen1-4-atlas-petalburg/atlas.png'
+    chart = ROOT / 'mods/hoenn/gen1-4-surf-122-sevii/atlas.png'
     digest = sha(chart.read_bytes())
     if digest != json.loads((chart.parent / 'manifest.json').read_text())['Normal']['atlas_sha256']:
         raise ValueError('Unexpected Gen 1–4 Atlas image')

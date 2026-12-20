@@ -1,3 +1,11 @@
+**IA 4 · [Surf e Mirage Island](../mods/hoenn/gen1-4-surf-122-sevii/README.md)** · Base #305, `7b6b476`.
+
+> Esse pedaço aqui onde tá o cursor, esse quadrado, é uma rota de surf. Por que não está marcado? Deve ter uma rota de surf também, onde tá o outro cursor na segunda foto, naquela seevii island, ligando a rota de surf principal ao lado, faça nos novos moldes estabelecidos com porymap.
+>
+> A mirage island deve estar disponível sempre e deve ser especificada no mapa.
+
+Concluído o traçado da Rota 122 e a ligação de Water Path à Rota 72. A Mirage Island aparece todos os dias na Rota 130, com nome no Atlas em 1× e 2×. [Provas](design/surf-122-sevii/README.md) nas ROMs Normal `800ee7cd` e Hard `9ad47235`. O projeto `Porymap/Journey-Gen1-4.zip` começa por `e2228e13`. A verificação abrange as baterias de jogo das áreas editadas. Estados instantâneos do emulador ficam fora da prova. A integração na main e a publicação do player dependem do merge.
+
 **IA 5 · [Numeração das rotas de Surf](../Aqui/ia5-camaras-e-treino/rotas-surf/README.md)** · Revisão após o #304, em `ed6e5506`.
 
 > Nome com número das rotas de surf inventadas, assim como as rotas já existentes, complete com números que ainda não existem a partir da última numeração de kanto. Mude o nome onde aplicável, seja no big map ou ao entrar nas rotas.. E em diálogos que referenciam a rota.

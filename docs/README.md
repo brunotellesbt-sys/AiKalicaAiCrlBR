@@ -1,5 +1,7 @@
 # Pokémon Journey — documentação do jogo
 
+**[Mirage Island e os novos traços de Surf](design/surf-122-sevii/README.md)** · Veja a localização da ilha, os dois lados da Rota 122 e a abertura do canal de Six Island nas capturas do mGBA.
+
 **[Porto de Pallet · acesso e desembarque](../Aqui/ia6-kanto/pallet-lago/README.md).** Veja a comparação das duas edições, as provas de Continue e a [montagem do projeto Porymap](../mods/hoenn/gen1-4-pallet-lago/README.md).
 
 **[Gen 1–4 · Pátio e praia de Celadon](../Aqui/ia5-camaras-e-treino/patio-celadon/README.md).** As três posições das fotos têm comparações no mGBA e testes com saves anteriores.
