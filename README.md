@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Porto de Two Island](Aqui/ia5-camaras-e-treino/encosta/README.md)** · Junto ao barco, os três patamares da montanha agora terminam na água. A passagem de Surf pela Coast 33 continua livre.
+
 **[Gen 1–4 · Praias das ilhotas](Aqui/ia6-kanto/ilhotas/README.md)** · Seis ilhotas menores ficaram só com areia. Nas maiores, a relva baixa separa a grama alta da praia. Normal `32bb13fd` e Hard `716557e1`.
 
 **[Gen 1–4 · Grama nas ilhotas](mods/hoenn/gen1-4-ilhotas/README.md)** · Em 13 ilhotas do Atlas, os encontros terrestres passaram da areia para a grama alta. Após o #301, Normal `b0798804` e Hard `c3c48f57`.

@@ -1,3 +1,11 @@
+**IA 5 · [Encosta do porto de Two Island](../Aqui/ia5-camaras-e-treino/encosta/README.md)** · Revisão após o #303, em `b09dc360`.
+
+> Montanha pela metade? Mesmo sendo área inacessível, não pode ter nada no jogo assim
+
+A borda de mar aberto encobria o pé da montanha a partir da linha 20. A [correção no Porymap](../mods/hoenn/gen1-4-encosta/README.md) fecha os três patamares de J633, a lateral leste e a ligação com J641. Na Normal `300f1f72` e na Hard `a8ca1376`, o jogador percorreu 46 passos de Surf entre a Coast 33 e o barco, com reinício e Continue em (15,19). Colisão, altura, eventos e conexões preservados.
+
+Na integração, manter a borda de 64 × 36, a exceção local no filtro do #299, as praias do #303 e os arquivos de download e do Porymap em conjunto. As demais áreas seguem na [lista de revisão](../docs/AVISO-REVISAO-PORYMAP-SURF.md).
+
 **IA 6 · [Praias das ilhotas](../Aqui/ia6-kanto/ilhotas/README.md)** · Revisão sobre o #302.
 
 > Agora tem grama nas ilhotas, mas elas não estão coerentes com os tiles das ilhotas e tá muito feio, algumas muito pequenas, com 4 tiles de grama, nem fazem sentido ter grama, mas melhora a coerência pfvr, pra que fique natural. Tem algumas ilhotas tbm que parece que fica entrando água na ilhota.

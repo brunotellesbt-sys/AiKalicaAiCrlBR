@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Two Island · Encosta do porto](../mods/hoenn/gen1-4-encosta/README.md)** · J633 conserva a área jogável de 48 × 20 e usa uma borda de 64 × 36. Ao editar, confira a curva abaixo do barco e a ligação com J641.
+
 **[Gen 1–4 · Praias das ilhotas](../Aqui/ia6-kanto/ilhotas/README.md)** · Seis ilhotas menores ficaram só com areia. Nas maiores, a relva baixa separa a grama alta da praia. Normal `32bb13fd` e Hard `716557e1`.
 
 **[Gen 1–4 · Grama nas ilhotas](../mods/hoenn/gen1-4-ilhotas/README.md)** · Em 13 ilhotas do Atlas, os encontros terrestres passaram da areia para a grama alta. Após o #301, Normal `b0798804` e Hard `c3c48f57`.

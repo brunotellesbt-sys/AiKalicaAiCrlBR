@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[Two Island · Montanha do porto](encosta/README.md)** · Comparação em (15,19), percurso de Surf com retorno pela Coast 33 e vistas dos limites norte e leste.
+
 **[19/12 · Pacifidlog e Petalburg Coast](atlas-petalburg/README.md)** · Duas escalas do Atlas e 68 passos de Surf por edição, com Continue no novo canal.
 
 **[19/12 · Museu de Fallarbor, Norman e Wally](wally/README.md)** · Ingresso, história de Hisui, evolução de Scyther e equipes por insígnias.
