@@ -18,6 +18,8 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
+**20/12 · IA 3 · [Rota 104, Rota 97 e faróis](mods/hoenn/gen1-4-saida-104/README.md)** · Aplicar após o #307. Normal `dd6fbadf`, Hard `28f81109`. Preservar os cinco pares de saídas 0.19 ↔ 93.93, o GPS (19,94), o contorno de 96.12 e o Continue junto aos faróis de 37.5. Antes de reutilizar espaço, conferir tabelas, código e janela de visão a partir de `0x51ec00`. Provas em [Hoenn](Aqui/provas-gen1-4/ia3/saida-104/README.md) e [Kanto](Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md).
+
 **[Gen 1–4 · Grama nas ilhotas](mods/hoenn/gen1-4-ilhotas/README.md)** · Em 13 ilhotas do Atlas, os encontros terrestres passaram da areia para a grama alta. Após o #301, Normal `b0798804` e Hard `c3c48f57`.
 
 **19/12 · IA 1 · [Nadador de Sea 31](mods/hoenn/gen1-4-nadador/README.md)** · Após o #300, Normal `beb939fb` e Hard `7ea78ebd`. Em 90.66, preservar o evento 1 em (5,9), o acesso pela direita em x=6, y=10–16 e a migração de saves em `0x478080`. O Continue mantém o jogador na posição salva.

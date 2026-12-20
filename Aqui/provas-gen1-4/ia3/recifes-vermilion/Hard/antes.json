@@ -1,0 +1,225 @@
+{
+ "rom": "9144a794fe4f55054b506c3ca87b14f8f279ab666058886c84cb8037f945775a",
+ "seed": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+ "cases": {
+  "mata": {
+   "start": [
+    24588,
+    23,
+    75,
+    8
+   ],
+   "steps": [],
+   "screens": {
+    "mata-antes": [
+     [
+      24588,
+      23,
+      75,
+      8
+     ],
+     "c59cb9dad3d1354c74ebe5775c61063005b3c6ebf8be4f26e75d82a46506723d"
+    ]
+   },
+   "saves": {
+    "antes": [
+     [
+      24588,
+      23,
+      75,
+      8
+     ],
+     "3268a8914e9a88aa1b7949d05b58121cc61a309dec6fd8d368b0fdb317e85ca4"
+    ]
+   }
+  },
+  "areia": {
+   "start": [
+    24588,
+    28,
+    58,
+    1
+   ],
+   "steps": [],
+   "screens": {
+    "areia-antes": [
+     [
+      24588,
+      28,
+      58,
+      1
+     ],
+     "8bbd2efb78550043f873a1b8275fba2a75d93b551636e9322ae9754f52a7a138"
+    ]
+   },
+   "saves": {
+    "antes": [
+     [
+      24588,
+      28,
+      58,
+      1
+     ],
+     "f16c04b0ff30d36df28baa2827e6e708d89f8ad7bd1bf66e40a52d81ff3be555"
+    ]
+   }
+  },
+  "diagonal": {
+   "start": [
+    24588,
+    31,
+    62,
+    8
+   ],
+   "steps": [],
+   "screens": {
+    "diagonal-antes": [
+     [
+      24588,
+      31,
+      62,
+      8
+     ],
+     "e55e2dc10355a8631301f09529d612dede0098b34efcc433bf5e292c174598a9"
+    ]
+   },
+   "saves": {
+    "antes": [
+     [
+      24588,
+      31,
+      62,
+      8
+     ],
+     "4ae1238796a5616cae4ebb6fbb6fe537e23390483873e96340d9c1c8fa84810e"
+    ]
+   }
+  },
+  "farol": {
+   "start": [
+    9477,
+    19,
+    32,
+    8
+   ],
+   "steps": [
+    [
+     [
+      9477,
+      19,
+      32,
+      8
+     ],
+     "D",
+     [
+      9477,
+      19,
+      33,
+      8
+     ],
+     false
+    ],
+    [
+     [
+      9477,
+      19,
+      33,
+      8
+     ],
+     "U",
+     [
+      9477,
+      19,
+      32,
+      8
+     ],
+     false
+    ]
+   ],
+   "screens": {
+    "farol-antes": [
+     [
+      9477,
+      19,
+      32,
+      8
+     ],
+     "ff7bad130cea38b88123c936663583e016555a344139ceb483ad32a3e19ccdbc"
+    ]
+   },
+   "saves": {
+    "antes": [
+     [
+      9477,
+      19,
+      32,
+      8
+     ],
+     "d28a9a4a36dc181658af3ec74ec38bb243b51f3d28f501d37cf0579724e63e3c"
+    ]
+   }
+  },
+  "antigo": {
+   "start": [
+    9477,
+    19,
+    33,
+    8
+   ],
+   "steps": [],
+   "screens": {
+    "antigo-antes": [
+     [
+      9477,
+      19,
+      33,
+      8
+     ],
+     "ea3d8ca1bcea29ff01e9b7f81ab62e409b3462da3a2d5e34f4a4ee649f3909ac"
+    ]
+   },
+   "saves": {
+    "antes": [
+     [
+      9477,
+      19,
+      33,
+      8
+     ],
+     "dd4f562ab23abd190c286c2e2c4ea736152fceea21dcb5e6d6e4e8372a21b741"
+    ]
+   }
+  },
+  "sul": {
+   "start": [
+    9477,
+    34,
+    38,
+    8
+   ],
+   "steps": [],
+   "screens": {
+    "sul-antes": [
+     [
+      9477,
+      34,
+      38,
+      8
+     ],
+     "4e39833bc1a794c82e061a444a2bf9543106e62b34b9b9690aaa04e93c934ca5"
+    ]
+   },
+   "saves": {
+    "antes": [
+     [
+      9477,
+      34,
+      38,
+      8
+     ],
+     "aada99c0d34b397cf5f7ace6d2ad28dc14954dac6975f95da89e12eb6f72992a"
+    ]
+   }
+  }
+ }
+}

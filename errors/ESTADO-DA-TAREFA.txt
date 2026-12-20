@@ -1,3 +1,13 @@
+**20/12/2026 · IA 3 · [Rota 104, Rota 97 e faróis](../mods/hoenn/gen1-4-saida-104/README.md)** · Base #307, `02b3b35506d2121a4916e8cbe9d3e4a676e202fc`.
+
+> Quero uma saída aqui pra rota principal de surf ao lado, o projeto avançou muito com porymap, faça com porymap por favor.
+>
+> Já tem um braço de rota de surf ali no mapa, localize
+>
+> Isso aqui não tá nada natural. Sobre as pedrinhas, não está fechando direito nessa nova rota de surf perto de vermilion. E por último, a sequência de pedrinhas tampando em vermilion deveria ser ali, do lado do farol. Termine o que te pedi antes e termine tudo que te pedi agora.
+
+Aplicar `gen1-4-saida-104` após `gen1-4-ciclismo`. A [saída oeste](../Aqui/provas-gen1-4/ia3/saida-104/README.md) aproveita o braço da Rota 38 e mantém a arte do Atlas. A [correção em Kanto](../Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md) preserva a largura da Rota 97 e recupera nadadores que ficaram ao sul dos faróis. O Porymap conferiu 11.485 arquivos. As provas de controle e SAVE no mGBA correspondem a Normal `dd6fbadf` e Hard `28f81109`. Não extrapolar as provas dos quatro mapas para as outras áreas. Gen 1–9 e TESTE sem alterações.
+
 **IA 2 · [Rota 97 e Casa dos Ciclistas](../mods/hoenn/gen1-4-ciclismo/README.md) · 20/12/2026** · Integração sobre o PR #306, `4ece702`.
 
 > Aqui deve ter uma nova rota de surf ligando a rota em L que liga celadon a vermilion. Essa rota de surf deve ser feita nos novos moldes, com porymap. Além disso, aí tem a ciclying road né? Pra melhorar, o pai do personagem dará a bicicleta junto com a vara de pesca, assim, o jogo não tá especificando quando interage com o pai, que é o pai que tá falando, não tem Dad também..  Como a loja de bicicleta fica inútil com isso, faça essas lojas de bike serem uma casa de batalhas contra ciclistas, 6 ciclistas após concordar com o desafio, e o 7° que é o vendedor te dará 5 star piece se chegar até ele e ganhar dele. Esse desafio só está liberado após ganhar 6 insígnias. Cuidado que tem outra ia, fazendo outras coisas de mapa.
