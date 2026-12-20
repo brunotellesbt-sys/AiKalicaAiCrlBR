@@ -1,6 +1,6 @@
 # AiKalicaAiCrlBR
 
-**[Rota 97 · Margens do canal](docs/design/margens-naturais/README.md)** · As árvores fecham as duas margens até o barranco. As oito passagens de Surf continuam abertas. [Montagem](mods/hoenn/gen1-4-margens-naturais/README.md)
+**[Rota 97 · Encostas e mata menor](docs/design/encostas-mata/README.md)** · Duas árvores preenchem a margem leste. Os barrancos acompanham a água e as oito colunas de Surf continuam abertas. [Montagem](mods/hoenn/gen1-4-encostas-mata/README.md)
 
 **Gen 1–4 · [Saída da Rota 104](Aqui/provas-gen1-4/ia3/saida-104/README.md) e [costa de Vermilion](Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md)**
 

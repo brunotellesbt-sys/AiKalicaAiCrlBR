@@ -1,6 +1,6 @@
 # Pokémon Journey — documentação do jogo
 
-**[Rota 97 · Margens do canal](design/margens-naturais/README.md)** · Comparação no mesmo ponto e arquivos de teste para retomar o jogo nas duas margens do canal. [Montagem](../mods/hoenn/gen1-4-margens-naturais/README.md)
+**[Rota 97 · Encostas e mata menor](design/encostas-mata/README.md)** · Referência, panorama extraído das ROMs e capturas da travessia no mGBA. [Montagem](../mods/hoenn/gen1-4-encostas-mata/README.md)
 
 **Gen 1–4 · [Saída da Rota 104](../Aqui/provas-gen1-4/ia3/saida-104/README.md) e [costa de Vermilion](../Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md)**
 

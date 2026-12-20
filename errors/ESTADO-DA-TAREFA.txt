@@ -1,3 +1,11 @@
+**20/12/2026 · IA 2 · [Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · Base #310, `607ee34`. Normal `8a9aa98a` e Hard `f879ba74`.
+
+> O primeiro círculo amarelo não faz sentido, tá certo. mas os dois da parte menor sim, corrija pois falta árvore ali  e o que você circulou em vermelho das e costas,  corrige também pfvr
+
+Concluída a correção da foto junto à Rota 18. A prévia do #310 era a referência de copas. A área amarela maior permanece igual à referência. Na mata menor, duas árvores novas em (27,74) e (32,75) acompanham a existente de (29,73). A encosta oeste e as duas diagonais foram refeitas. O Porymap 6.3.1 leu de volta as 83 alterações em J1837. Altura, colisão e passagens de Surf permanecem iguais. Só o trecho editado e a primeira fileira da conexão entraram no percurso do emulador. Cada edição passou por seis retomadas das versões #307, #308 e #310, 16 travessias, dez bloqueios e um novo SAVE com reinício.
+
+[Montagem](../mods/hoenn/gen1-4-encostas-mata/README.md) · [Provas](../Aqui/provas-ia2-gen1-4/encostas-mata/README.md) · [Regressão](../tools/hoenn/test_gen1_4_encostas_mata.py). Entregar ZIP, ROMs, BPS e SHA256SUMS juntos. Sem alterações nas edições Gen 1–9 ou TESTE. A montagem local do player confirmou os hashes das duas ROMs e a abertura das cinco edições no Chromium. Passaram os 15 testes do Porymap e os 11 de regressão. Próximos passos de entrega são a revisão do PR, o merge e a publicação pelo Pages.
+
 **IA 4 · [Margens da Rota 97](../docs/design/margens-naturais/README.md) · 20/12/2026** · Base #309, `6b75522`. Normal `bc8f610f` e Hard `dd165300`.
 
 > Não, era pra ser cheio de árvore fechando, mas com transição natural pra água. Só isso.

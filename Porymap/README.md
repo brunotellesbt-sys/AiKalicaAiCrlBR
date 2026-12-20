@@ -1,6 +1,6 @@
 # Journey Gen 1–4 no Porymap
 
-**[Rota 97 · Margens do canal](../docs/design/margens-naturais/README.md)** · No Porymap 6.3.1, abra `JourneyCyclingChannel` em (23, 75). A mata fecha as duas margens e o barranco acompanha a curva do canal. As oito colunas de Surf permanecem livres. O ZIP e as duas ROMs contêm a mesma grade. [Montagem](../mods/hoenn/gen1-4-margens-naturais/README.md)
+**[Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · Abra `JourneyCyclingChannel` no ponto (23,75). As duas árvores novas começam em (27,74) e (32,75). A grade J1837 e os bancos do ZIP correspondem às ROMs Normal `8a9aa98a` e Hard `f879ba74`. [Montagem](../mods/hoenn/gen1-4-encostas-mata/README.md)
 
 **[Passagem entre as Rotas 104 e 38 e acabamento de Kanto](../mods/hoenn/gen1-4-saida-104/README.md)** · Abra Route104 em (0,47) e JourneyAtlasSea393 em (31,20). A conexão oeste usa +27 e a volta usa −27. Em JourneyCyclingChannel confira a praia em (26,58), o recife em (33,62) e as copas na saída sul. Em VermilionCity_Frlg, a linha 33 encosta nos faróis e mantém o acesso ao terminal.
 
