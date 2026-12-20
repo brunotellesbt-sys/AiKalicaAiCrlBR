@@ -24,6 +24,11 @@ button:disabled{opacity:.4;cursor:default}
 canvas{display:block;image-rendering:pixelated;cursor:crosshair;margin:auto}
 #cell,#parts,pre{font:13px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
 #cell{font-weight:700}
+#camera,#projection{background:#e5f2ef;color:#13493f;border-left:3px solid #317168;padding:8px 12px;margin-top:9px}
+#projection{font-size:14px}
+#limits{padding-left:18px;font-size:14px}
+#limits li+li{margin-top:6px}
+#context,#camera,#projection{overflow-wrap:anywhere}
 #parts,p{color:#4c665e;margin:6px 0 0}
 #rules button{display:flex;width:100%;justify-content:space-between;align-items:center;gap:6px;text-align:left;margin:8px 0;overflow-wrap:anywhere}
 #rules span{border-radius:5px;background:#ffdf83;color:#3a3216;font:700 14px monospace;padding:1px 6px}
@@ -38,7 +43,7 @@ summary{cursor:pointer;font-weight:650}
 <main>
 <header>
 <small>JOURNEY · REVISÃO DE TERRENO</small>
-<h1 id="name"></h1><div id="context"></div>
+<h1 id="name"></h1><div id="context"></div><div id="camera" hidden></div>
 </header>
 <section>
 <article class="panel">
@@ -49,7 +54,7 @@ summary{cursor:pointer;font-weight:650}
 <div id="zoom" class="row"></div>
 </div>
 <div id="viewport"><canvas id="view" aria-label="Grade de terreno com indicações sobre os blocos"></canvas></div>
-<div id="cell" aria-live="polite"></div><div id="parts"></div>
+<div id="cell" aria-live="polite"></div><div id="parts"></div><div id="projection" aria-live="polite" hidden></div>
 <p>Selecione uma casa para conferir a palavra do mapa e as oito peças gráficas. As coordenadas começam em zero.</p>
 </article>
 <aside>
@@ -61,7 +66,7 @@ summary{cursor:pointer;font-weight:650}
 <div class="panel">
 <h2>Como interpretar</h2>
 <p>As marcações amarelas indicam padrões para revisar. O contorno branco mostra a casa selecionada.</p>
-<p>Esta leitura estática não reproduz a câmera, as animações, os objetos ou os scripts. Confira as divisas e o retorno após Continue no mGBA.</p>
+<ul id="limits"></ul>
 </div>
 </aside>
 </section>
@@ -75,12 +80,39 @@ const hex=(n,d=4)=>"0x"+n.toString(16).toUpperCase().padStart(d,"0");
 const image=new Image(), alerts=report.alertas;
 let group=0, index=0, scale=1, point=[x0,y0];
 el("name").textContent=report.nome+" · "+report.mapa;
-el("context").textContent="J"+report.layout+" · "+report.origem+" · ("+x0+", "+y0+") a ("+x1+", "+y1+") · "+report.alteracoes.length+" alterações frente às ROMs";
+el("context").textContent="J"+report.layout+" · "+report.origem+" · ("+x0+", "+y0+") a ("+x1+", "+y1+")";
+if(report.origem==="Porymap")el("context").textContent+=" · "+report.alteracoes.length+" alterações frente às ROMs";
+const camera=report.camera;
+if(camera){
+  el("camera").hidden=false;
+  el("camera").textContent="Câmera "+camera.mapa+(camera.via?" via "+camera.via:"")+
+    " · "+camera.alcance+" de "+(w*h)+" casas no alcance · "+camera.sobrepostas.length+" sobrepostas";
+}
+for(const text of report.limites){
+  const item=document.createElement("li");
+  item.textContent=text; el("limits").append(item);
+}
 el("count").textContent=alerts.length ? "Padrões para revisar" : "Nenhum padrão sinalizado";
 el("info").textContent=[...report.bancos,...report.faixas.map(f=>"Faixa de mar livre · "+f.join(", ")),"Animações · "+report.animacoes.join(" / "),"Regras · "+report.verificacoes.join(", "),"SHA-256 da grade · "+report.grade,...Object.entries(report.edicoes).map(([k,v])=>k+" · "+v)].join("\n");
+if(camera)el("info").textContent+="\nBanco da câmera · "+camera.assinatura+"\nDeslocamento · "+camera.deslocamento.join(", ");
+if(report.borda)el("info").textContent+="\nBorda · "+report.borda;
+function showProjection(x,y,m){
+  if(!camera)return;
+  const [dx,dy]=camera.deslocamento, [width,height]=camera.tamanho;
+  const u=x+dx,v=y+dy,[cut,first,second]=camera.limites;
+  let message="Na câmera "+camera.mapa+" ("+u+", "+v+") · ";
+  if(u < -7 || v < -5 || u >= width+7 || v >= height+5)message+="fora do alcance";
+  else if(camera.sobrepostas.some(([i,j])=>x===i&&y===j))message+="outra grade ocupa esta posição";
+  else if(m<cut ? m>=first : m>=cut+second)message+="bloco ausente no banco vizinho";
+  else if(camera.paletas[m])message+="paleta da água "+camera.paletas[m].join("\u00a0→\u00a0");
+  else message+="bloco disponível no banco vizinho";
+  el("projection").textContent=message;
+  el("projection").hidden=false;
+}
 function inspect(x,y){
   point=[x,y];
   const word=report.blocos[(y-y0)*w+x-x0], m=word&1023, a=report.atributos[m];
+  showProjection(x,y,m);
   const diff=report.alteracoes.find(v=>v.x===x&&v.y===y);
   el("cell").textContent="("+x+", "+y+") · "+(diff?hex(diff.antes)+" → ":"")+hex(word)+" · ID "+hex(m,3)+" · colisão "+(word>>10&3)+" · altura "+(word>>12);
   el("parts").textContent="Comportamento "+hex(a&511,2)+" · camada "+(a>>>29)+"\n"+report.pecas[m].map(v=>hex(v)).join(" ");

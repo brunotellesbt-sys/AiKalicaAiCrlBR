@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Paleta na divisa da Ilha 5](../docs/design/detector-portos/README.md)** · Na base do #322, ler só 37.16 ocultava a mudança de cor em (0, 16) a (0, 19). Use `conferir 37.16 --area 0 16 4 19 --camera 93.0 --via 92.90 --saida revisao-agua`. O detector aponta as quatro casas no #322 e nenhuma no #323.
+
 **[Six Island e Water Path](../docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.
 
 **[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O fundo de grama aparecia na margem de 13 fachadas. Em Seven, o relevo ocupava a água, o evento 1 ficava no mar e uma abertura no recife permitia contornar o barco. No caso 16, o código do #243 ainda criava atendentes. O novo teste rejeita o convite e confere a passagem livre nos pontos inativos. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../Aqui/ia6-kanto/acabamento-portos/README.md)

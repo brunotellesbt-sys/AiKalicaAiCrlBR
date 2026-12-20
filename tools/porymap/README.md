@@ -17,6 +17,25 @@ python3 tools/porymap/revisar_tiles.py conferir 37.13 --area 10 5 18 16 \
 
 Abra `revisao-ilha2/index.html`. O painel permite aproximar a grade e inspecionar as casas. A pasta nova também recebe `grade.png` e `diagnostico.json`. As coordenadas começam em zero e incluem os dois extremos. As regras leem o entorno, mas só apontam casas do recorte. Use `--faixa` para cada segmento reto que precisa ser mar livre de altura 1 e comportamento 0x15. Correntezas e passagens de outra altura pedem uma verificação própria. Com `--exigir-limpo`, alertas geram código 1 após gravar o relatório. Entrada inválida gera código 2.
 
+### Conferir um porto na câmera vizinha
+
+Informe o mapa que contém as peças e use `--camera` para indicar de qual lado o jogador olha. O painel mostra a grade de origem. Clique numa casa para ver a posição projetada, a possível sobreposição e a mudança de paleta. Compare a Ilha 5 vista de Meadow e a água da ilha vista da Rota 69 com estes comandos na raiz do repositório.
+
+```sh
+python3 tools/porymap/revisar_tiles.py conferir 37.16 --area 17 13 23 19 \
+  --camera 37.52 --saida revisao-porto
+python3 tools/porymap/revisar_tiles.py conferir 37.16 --area 0 16 4 19 \
+  --camera 93.0 --via 92.90 --projeto Porymap/Journey-Gen1-4.zip \
+  --saida revisao-agua --exigir-limpo
+```
+
+- O encaixe de ponte, a meia pedra e o rodapé da casa entram na revisão local dos bancos conhecidos. A segunda câmera acrescenta as verificações de banco, paleta, barco e, nos canais compatíveis, prolongamento de recife.
+- Use `--via` só quando houver uma quina com um mapa intermediário. Cada ligação precisa de uma volta com deslocamento simétrico. O alcance considerado vai até sete colunas e cinco linhas fora da câmera.
+- Use `--limite` apenas numa borda externa que deveria estar fechada. Por exemplo, `conferir 37.52 --area 0 32 2 38 --limite --saida revisao-orla`. Para uma passagem que precisa ficar aberta, use `--faixa`.
+- A comparação entre mapas usa bancos costeiros de Kanto e Sevii. Com `--projeto`, a ferramenta aceita edições da grade e verifica se os bancos, objetos e conexões usados continuam compatíveis com as ROMs. Confira as limitações no relatório e teste no mGBA os dois sentidos de cada passagem que editar.
+
+[Ver os 12 pares arquivados, os controles e o comando para reproduzir a comparação](../../docs/design/detector-portos/README.md).
+
 ### Registrar uma reclamação para procurar repetições
 
 Selecione de 2 a 256 casas da versão com o defeito, até 16 por lado. Neste exemplo, `BASE` aponta para o par do #314. Passe o arquivo gerado a `conferir --exemplo`. É possível comparar vários exemplos de uma vez.

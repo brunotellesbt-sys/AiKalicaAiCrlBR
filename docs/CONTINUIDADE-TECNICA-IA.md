@@ -1,3 +1,9 @@
+**IA 5 · [Parte 2 do #324 · Portos e divisas](design/detector-portos/README.md)**
+
+> Tem um aviso, você é a responsável pela parte 2, comece
+
+Sobre o #325, acrescentei oito regras ao revisor de tiles e comparei 12 pares de recortes arquivados. Os dez defeitos foram detectados antes e ficaram sem alerta depois. Pallet e Water Path serviram de controles. Use `--camera` para conferir o banco vizinho e `--limite` apenas em bordas fechadas. Normal `41fb9713`, Hard `2c00bbce` e ZIP do Porymap preservados. Sem nova camada de jogo.
+
 **IA 6 · Six Island e Water Path após o #324 · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`**
 
 > Eu pedi no big map a rota de surf porque esse caminho existe. Não pra alterar nada ali. O caminho já existe. Desfaz isso e volte essa parte ao que era antes, se vira
