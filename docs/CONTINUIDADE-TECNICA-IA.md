@@ -1,3 +1,5 @@
+**20/12/2026 · IA 3 · Testes de Hoenn após o #308.** A suíte padrão mantém as verificações reproduzíveis com os arquivos do projeto. As [comparações históricas das revisões 165, 170 e 171](../tools/hoenn/historico/README.md) têm execução separada por fonte. Essa mudança mantém as ROMs, o ZIP do Porymap e as evidências do #308.
+
 **20/12/2026 · IA 3 · [Rota 104, Rota 97 e faróis](../mods/hoenn/gen1-4-saida-104/README.md)** · Base #307, `02b3b35506d2121a4916e8cbe9d3e4a676e202fc`.
 
 > Quero uma saída aqui pra rota principal de surf ao lado, o projeto avançou muito com porymap, faça com porymap por favor.

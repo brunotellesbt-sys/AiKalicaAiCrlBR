@@ -28,16 +28,21 @@ class MemorySource:
         return self.values[name]
 
 
+def portable_fixture():
+    fixture = json.loads((ROOT/'tools/hoenn/fixtures/atlas-cave-underlay-171.json').read_bytes())
+    header = zlib.decompress(base64.b64decode(fixture['header_zlib_base64']))
+    assert hashlib.sha256(header).hexdigest() == fixture['header_sha256']
+    assert fixture['branch_evidence_sha256'] == BRANCH_EVIDENCE_SHA256
+    original = {HEADER: header, MARKER: json.dumps(fixture['marker']).encode()}
+    truth = decode_atlas(header.decode())
+    pixels, proof = extract_occluded_routes(MemorySource(original), truth)
+    return original, truth, pixels, proof
+
+
 class OccludedRoutesTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        fixture = json.loads((ROOT/'tools/hoenn/fixtures/atlas-cave-underlay-171.json').read_bytes())
-        header = zlib.decompress(base64.b64decode(fixture['header_zlib_base64']))
-        assert hashlib.sha256(header).hexdigest() == fixture['header_sha256']
-        assert fixture['branch_evidence_sha256'] == BRANCH_EVIDENCE_SHA256
-        cls.original = {HEADER: header, MARKER: json.dumps(fixture['marker']).encode()}
-        cls.truth = decode_atlas(header.decode())
-        cls.pixels, cls.proof = extract_occluded_routes(MemorySource(cls.original), cls.truth)
+        cls.original, cls.truth, cls.pixels, cls.proof = portable_fixture()
 
     def test_exact_historical_underlay_and_immutable_art(self):
         self.assertEqual(self.pixels, EXPECTED)
@@ -77,15 +82,6 @@ class OccludedRoutesTests(unittest.TestCase):
         marker = json.loads(changed[MARKER])
         changed[MARKER] = json.dumps(marker, sort_keys=True, indent=4).encode()
         self.assertEqual(extract_occluded_routes(MemorySource(changed))[0], EXPECTED)
-
-    def test_actual_restored_source_matches_portable_historical_fixture(self):
-        if not (SOURCE/HEADER).exists():
-            self.skipTest('Optional full source171 reconstruction is not installed')
-        original = {p: (SOURCE/p).read_bytes() for p in (HEADER, MARKER)}
-        pixels, proof = extract_occluded_routes(MemorySource(original))
-        self.assertEqual(pixels, EXPECTED)
-        self.assertEqual(proof['branches'], self.proof['branches'])
-        self.assertEqual({p: (SOURCE/p).read_bytes() for p in original}, original)
 
     def test_concurrent_input_replacement_is_rejected(self):
         reads = 0

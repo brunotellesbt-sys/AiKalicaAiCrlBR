@@ -1,7 +1,6 @@
 """Exercise the complete staged source against immutable native revision171."""
 import gzip
 import json
-from pathlib import Path
 import unittest
 
 from atlas_surf_overlay import OverlaySource

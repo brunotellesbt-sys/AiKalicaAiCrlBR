@@ -6,7 +6,7 @@ from atlas_neighbor_layouts import load,stage,refresh_saved_view
 from atlas_surf_overlay import OverlaySource
 from audit_neighbor_layouts import audit
 
-PARENT=Path(__file__).resolve().parents[2]/'.local/generated-area-review-src'
+PARENT=Path(__file__).resolve().parents[3]/'.local/generated-area-review-src'
 
 @unittest.skipUnless((PARENT/'.journey-generated-area-review').exists(),'Immutable source fixture required')
 class NeighborLayouts(unittest.TestCase):

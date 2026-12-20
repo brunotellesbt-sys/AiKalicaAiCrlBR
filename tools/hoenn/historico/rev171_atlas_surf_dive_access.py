@@ -8,7 +8,7 @@ from atlas_surf_geometry import rasterize
 from atlas_surf_truth import read_atlas
 
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[3]
 
 
 @unittest.skipUnless((ROOT/'.local/generated-area-review-src/src/data/journey_world_map.h').exists(),
