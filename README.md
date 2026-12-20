@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Portos e rival por insígnias](docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](Aqui/ia6-kanto/acabamento-portos/README.md)
+
 **[Gen 1–4 · Diálogos em inglês](Aqui/ia5-camaras-e-treino/dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. As falas da família, dos ciclistas, de Eren e Luffy, os textos da Rota 26 e as dicas da Pokédex foram traduzidos para o inglês.
 
 **[Gen 1–4 · Contorno de Surf e Ilha 5](mods/hoenn/gen1-4-divisas-mar/README.md)** · Normal `be328801` e Hard `bdc8e24e`. O contorno continua visível ao cruzar os canais. Five Isle Meadow e Memorial Pillar agora mostram o limite de Surf.

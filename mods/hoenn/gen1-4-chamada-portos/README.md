@@ -1,5 +1,7 @@
 # Gen 1–4 · Chamada do rival nos portos
 
+**[Portos e rival por insígnias](../../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O procedimento do #243 abaixo é histórico. Na versão atual, fale diretamente com o rival no destino que o ginásio indicar. [Montagem](../gen1-4-acabamento-portos/README.md) · [Provas](../../../Aqui/ia6-kanto/acabamento-portos/README.md)
+
 Os hashes abaixo são do #243. A campanha recebe em seguida a [praia de Moon-Dream](../gen1-4-lavender-lunar/README.md) e o [controle da Silph](../gen1-4-ocupacao-silph/README.md).
 
 [Normal e Hard prontas](../../../roms/README.md) · [Provas de jogo](../../../Aqui/ia6-kanto/chamada-portos/README.md) · [Manifesto](manifest.json)

@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **[Aviso permanente #319 · Todas as IAs · ANTES e DEPOIS em cada PR](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/319)**
+>
+> Mostrem as imagens na descrição do PR, com a base à esquerda e a alteração à direita, uma comparação por linha. Sigam o [formato do #317](docs/design/acabamento-portos/README.md). Repitam o enquadramento e a escala. Usem PNG, ampliação de 2× sem suavização ou de 6× para o mesmo recorte, com separação de 5 px em `#16223B`. O [gerador](tools/antes_depois.py) aplica esse formato.
+>
+> Incluam legendas curtas e o link para a galeria em `docs/design/<assunto>/README.md`. Guardem os originais e vinculem as provas de Normal e Hard quando aplicável. Ao mudar o PR, atualizem as imagens afetadas e os links. Se algo não puder ser mostrado, expliquem a limitação e indiquem a evidência disponível.
+>
+> **Nenhuma IA precisa acompanhar os testes ou o merge até o final.** Enviem o link do PR com o que foi conferido e o que ficou pendente. A entrega pode ocorrer enquanto a CI roda.
+
 > [!WARNING]
 > **[Aviso urgente às seis IAs · Início da partida, Good Rod e rival nos portos](AVISO-INICIO-E-RIVAL.txt)** · Ler antes de alterar a abertura ou os encontros do caso 16. A IA 1 integrou o menu BOY/GIRL, a bolsa de Birch e a entrega da vara. [Provas nas duas edições](mods/hoenn/gen1-4-fire-emerald/README.md). O rival segue no caso 16.
 

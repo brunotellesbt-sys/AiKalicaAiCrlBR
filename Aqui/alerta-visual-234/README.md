@@ -1,5 +1,7 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
+**[Portos e rival por insígnias](../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. IA 6 · Casos 05, 06, 10, 12, 13 e 14 nos trechos afetados de Kanto e Sevii. No caso 16, a regra por marcos substitui a chamada do #243. O teste confirma a ausência de colisão nos quatro pontos inativos e o retorno após derrota. Mantida a revisão independente das demais cenas de missão e dos oito extras. [Montagem](../../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../ia6-kanto/acabamento-portos/README.md)
+
 **18/12 · IA 1 · [Praias e cais de Cerulean](ia1/praias/README.md).** Corrigidos cantos retos sobre a água, apoio incompleto da casa e posição isolada junto ao casco. Os [encontros de superfície](../../mods/hoenn/gen1-4-encontros/README.md) agora usam várias famílias por método em vez de repetir uma única família na água.
 
 **[18/12 · IA 6 · Casos 05 e 12](../ia6-kanto/pallet-lago/README.md).** Piso firme no lugar da ponte, desembarque pelo oeste e caminho entre as copas e o cais. As provas cobrem o trecho de Pallet até a cerca da Rota 21 Norte. O restante dos casos segue com os registros anteriores.
@@ -178,7 +180,7 @@ A [preparação de acesso livre](../../tools/hoenn/prepare_free_access.py) deslo
 
 Separar visibilidade de conclusão. Nunca ligar `FLAG_HIDE_SAFFRON_ROCKETS` cedo para esconder a equipe, pois isso adiantaria a campanha. Conferir os civis 9–14 (`0x181C`), as duas ordens regionais, saves antigos e uma partida retomada em cada fase. Preservar o [teste de vitória e aliança](../../tools/hoenn/validate_silph_connection.py).
 
-**Caso 16.** A [chamada por balsa](../ia6-kanto/chamada-portos/README.md) retirou o convite simultâneo dos quatro portos. O rival da Silph fica restrito à ocupação. A [Torre e Four Island](../ia6-kanto/torre-four/README.md) passaram nas duas aproximações do duelo e nas três entradas da ilha, inclusive no Continue de saves do #248. O #238 continua aberto nas demais fases de missão e reencontros.
+**Histórico do caso 16 até o #312.** A [chamada por balsa](../ia6-kanto/chamada-portos/README.md) retirou o convite simultâneo dos quatro portos. O rival da Silph fica restrito à ocupação. A [Torre e Four Island](../ia6-kanto/torre-four/README.md) passaram nas duas aproximações do duelo e nas três entradas da ilha, inclusive no Continue de saves do #248. O #238 continua aberto nas demais fases de missão e reencontros.
 
 ### 16 · Rival em vários lugares com Leaf
 

@@ -1,0 +1,37 @@
+{
+  "arquivos": [
+    "data/layouts/J638/map.bin",
+    "data/layouts/J654/map.bin",
+    "data/layouts/J657/map.bin",
+    "data/layouts/layouts.json",
+    "data/maps/SevenIsland_SevaultCanyon_Entrance_Frlg/map.json",
+    "data/tilesets/secondary/s10b81e0x04e6584/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b8150/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b8168/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b8180/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b8198/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b81e0x10b8198/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b81f8/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b81e0x10b81f8/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b8210/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b8228/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x10b83f0/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b81e0x10b88a0/metatiles.bin",
+    "data/tilesets/secondary/s10b81e0x1feee20/metatiles.bin",
+    "data/tilesets/secondary/s10b8960x10b83f0/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b8960x10b88a0/metatiles.bin",
+    "data/tilesets/secondary/s10b8960x10b8900/metatiles.bin"
+  ],
+  "Normal": {
+    "rom_sha256": "490ac6d5b1c8a345e44729b5c6190bf6c543902c7cc4033bf55bf0220830c3f5",
+    "parent_sha256": "8bc99789dffd2e4897068e34c42ca2ef1613d20b962b6f27463f0f1add2897fb",
+    "Normal_sha256": "a0e631413ca5db0331a4cc9676b63d79708e2e94d7b36d1373e01aadfafdfded",
+    "Normal-volta_sha256": "c031c7fbac87aa4801b790fc842ec0313e48427a3826cc7a89c9e9543cea2522"
+  },
+  "Hard": {
+    "rom_sha256": "2fb787fb6aefaa445d9f7b039ed38fe1efdf57503440ead18997322560ad2c14",
+    "parent_sha256": "4a9bb72d4b14b9523f833ea7e5af9b54657d6569dcf70a7b8fed708377696d8a",
+    "Hard_sha256": "6815f2c9b7b3c19032b716ef4d610b8da0455a872154bc2a19329aecc2cbd851",
+    "Hard-volta_sha256": "1d1089a5702ead7711a7c2fcdd0be901f49cbb7a38f8de03897dc6a09369d67e"
+  }
+}

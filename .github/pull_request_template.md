@@ -2,6 +2,20 @@
 
 <!-- Descreva o efeito para quem joga, a base usada, os testes e as limitações. -->
 
+## ANTES e DEPOIS · [Aviso #319 para todas as IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/319)
+
+<!-- Em cada PR, mostre aqui os pares no formato do #317. Base à esquerda e versão do PR à direita, uma comparação por linha, mesma câmera e escala. PNG 2× ou recorte 6×, sem suavização, com 5 px em #16223B.
+Gere com python3 tools/antes_depois.py docs/design/assunto/comparacao.png --par antes.png depois.png
+Substitua os campos abaixo. Repita a imagem por assunto. Atualize os links após mudanças. Se faltar uma imagem, explique a limitação e registre a evidência disponível. -->
+
+À esquerda, [situação anterior]. À direita, [mudança visível].
+
+![Antes e depois](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/COMMIT/docs/design/ASSUNTO/comparacao.png?raw=true)
+
+[Galeria e originais](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/COMMIT/docs/design/ASSUNTO/README.md) · [Modelo do #317](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/317)
+
+<!-- Informe o que foi verificado e o que está pendente. Nenhuma IA precisa acompanhar os testes ou o merge até o final. -->
+
 ## [Aviso permanente #272 · Trabalho entre as seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/272)
 
 - [ ] Se dependi de outra IA, conferi os PRs em andamento, completei a parte que faltava e retomei minha tarefa. Registrei aqui o que assumi e como testei a integração.

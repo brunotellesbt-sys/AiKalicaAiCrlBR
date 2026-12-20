@@ -1,8 +1,10 @@
 # IA 6 · Um chamado de cada vez nos portos
 
+**[Portos e rival por insígnias](../../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O procedimento do #243 abaixo é histórico. Na versão atual, fale diretamente com o rival no destino que o ginásio indicar. [Montagem](../../../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../acabamento-portos/README.md)
+
 **Histórico do #243.** A [etapa da Silph](../ocupacao-silph/README.md) resolve a antecipação registrada abaixo e mantém os testes antigos como controle. Para auditar os ZIPs dos portos, use `conferir.py --roms /tmp/par243` com o par desse PR.
 
-**O caso 16 foi corrigido nos quatro portos. A revisão das cenas nativas continua aberta.** Em cada cidade, fale com o atendente da balsa. A primeira confirmação chama o rival àquele cais. A segunda inicia o duelo. Se desistir, o rival volta para a balsa. É possível chamá-lo em outro porto. O jogador conserva as vitórias anteriores e cada porto vale uma vitória.
+**No #243**, a primeira conversa era com o atendente da balsa. A primeira confirmação chama o rival àquele cais. A segunda inicia o duelo. Se desistir, o rival volta para a balsa. É possível chamá-lo em outro porto. O jogador conserva as vitórias anteriores e cada porto vale uma vitória.
 
 [ROMs](../../../roms/README.md) · [Montagem e SHA-256](../../../mods/hoenn/gen1-4-chamada-portos/README.md) · [Reprodução original com Leaf](../../alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf)
 
