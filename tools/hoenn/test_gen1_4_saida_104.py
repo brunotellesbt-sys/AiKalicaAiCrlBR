@@ -191,6 +191,28 @@ class Saida104(TestCase):
                     with Image.open(png) as frame:
                         self.assertEqual(frame.size, (240, 160))
 
+    def test_return_scroll_keeps_the_departing_sea_column(self):
+        # During a rightward crossing the six remaining pixels at the west
+        # edge still belong to Route 38. Keep the map-name panel out of the crop.
+        water = {(33, 41, 123), (41, 57, 123), (66, 74, 132)}
+        reef = {
+            (16, 24, 82),
+            (24, 33, 90),
+            (74, 74, 115),
+            (82, 82, 140),
+            (107, 107, 140),
+        }
+        for ed in ("Normal", "Hard"):
+            folder = PROOF / ed
+            for row in range(45, 50):
+                with self.subTest(ed=ed, row=row):
+                    with Image.open(folder / f"R{row}-durante.png") as frame:
+                        strip = frame.convert("RGB").crop((0, 32, 6, 160))
+                        colors = {rgb for _, rgb in strip.getcolors(6 * 128)}
+                        self.assertLessEqual(colors, water | reef)
+                        self.assertTrue(water & colors)
+                        self.assertTrue(reef & colors)
+
     def check_steps(self, report):
         position = BOAT
         seen, blocked, buttons = [], [], []

@@ -8,7 +8,7 @@ from PIL import Image
 from gen1_4_downloads import rom_at_layer
 from test_gen1_4_saida_104 import BUILD, PACK, ROOT
 from campanha import Campaign
-from water_path_saves import PAYLOAD, slots
+from water_path_saves import FLAGS, PAYLOAD, slots
 
 PROOF = ROOT / "Aqui/provas-gen1-4/ia3/recifes-vermilion"
 REEF = 0x1643
@@ -136,6 +136,18 @@ class Recifes(TestCase):
                                 self.assertEqual(im.size, (240, 160))
                                 im.verify()
                     self.assertEqual(saved[0][1], saved[1][0])
+                    prior, current = [pair[1][1][PAYLOAD:] for pair in saved]
+                    self.assertEqual(prior[0x234], 6)
+                    self.assertEqual(current[0x234:0x490], prior[0x234:0x490])
+                    self.assertEqual(current[FLAGS], prior[FLAGS])
+                    self.assertEqual(
+                        unpack_from("<HH", current, 0x1600),
+                        (target[1] + 7, target[2] + 7),
+                    )
+                    self.assertEqual(
+                        (current[0x15F5], current[0x15FB] & 15),
+                        (243, 3) if case == "areia" else (245, 1),
+                    )
                     self.assertEqual(
                         after[case]["screens"][case + "-depois"][0], target
                     )
@@ -157,3 +169,47 @@ class Recifes(TestCase):
                         self.assertEqual(end, loc if wall else dest)
                         loc = end
                     self.assertEqual(loc, target)
+
+    def test_reef_pixels_in_the_bend_and_beside_the_lighthouse(self):
+        # #307 and the final pair were captured at different in-game times.
+        # Pin both RGB palettes. The intact stone at (9, 4) must match the
+        # original in all 48 positions, including shading, before checking
+        # new stones. Water animation is outside these five colors.
+        before_to_after = {
+            (90, 99, 140): (99, 107, 140),
+            (33, 33, 66): (33, 33, 66),
+            (74, 82, 123): (82, 82, 123),
+            (49, 49, 74): (57, 49, 74),
+            (99, 107, 156): (115, 115, 156),
+        }
+        colors = set(before_to_after) | set(before_to_after.values())
+        for ed in ("Normal", "Hard"):
+
+            def rock(name, x, y):
+                with Image.open(PROOF / ed / (name + ".png")) as img:
+                    tile = img.convert("RGB").crop(
+                        (16 * x, 16 * y + 8, 16 * x + 16, 16 * y + 24)
+                    )
+                    return {
+                        (i, j): tile.getpixel((i, j))
+                        for j in range(16)
+                        for i in range(16)
+                        if tile.getpixel((i, j)) in colors
+                    }
+
+            # Use an intact rock visible on #307 as the reference.
+            original = rock("diagonal-antes", 9, 4)
+            self.assertEqual(len(original), 48)
+            self.assertEqual(set(original.values()), set(before_to_after))
+            reference = {p: before_to_after[rgb] for p, rgb in original.items()}
+            self.assertFalse(rock("diagonal-antes", 10, 4))
+            for x, y in ((9, 4), (10, 4), (10, 3)):
+                self.assertEqual(rock("diagonal-depois", x, y), reference)
+            for x in range(7):
+                self.assertFalse(rock("farol-antes", x, 5))
+                for name in ("farol-depois", "antigo-depois", "sul-depois"):
+                    self.assertEqual(rock(name, x, 5), reference)
+            # The Surf sprite covers part of the last rock by the west tower.
+            last = rock("farol-depois", 7, 5)
+            self.assertEqual(len(last), 40)
+            self.assertLess(last.items(), reference.items())

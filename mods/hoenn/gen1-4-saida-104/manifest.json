@@ -9,15 +9,15 @@
     "journey/origem.json"
   ],
   "Normal": {
-    "rom_sha256": "67a2208abd11ab203fee919ae85dc887973a569b01fe9885df7da89b6ac009bf",
+    "rom_sha256": "dd6fbadf80750fecf74072a92727f2e3f6f9db8c4636e305932b4567ee7c9844",
     "parent_sha256": "e04c432f6799d8f9762a6e356dff2e8dc0a8dda901ad75917877c6a6c4ea02cd",
-    "Normal_sha256": "035374b1e8d7b8958cc43de5c0a0ae9d358a51bfc13fc9f9858b8f99cf3a9cb3",
-    "Normal-volta_sha256": "afb27aa471b61249c6176f1950c7746cdc7b6324c5c0a172d9db0624cd33d4a2"
+    "Normal_sha256": "a95b26abc1ad5580705c71dbf5a7681e6be661df3483af96dfea70269ee2e47f",
+    "Normal-volta_sha256": "c26e5eabb46e8d4b46bf98dfc20605af70faee53e10626bbde8dfdc78d61053c"
   },
   "Hard": {
-    "rom_sha256": "3aa44ee6860096df9c98578dfb8d3fd90fff8f381a3f99af50b3d65811e98097",
+    "rom_sha256": "28f81109d89166a5f5ea367c4e024cbcd697f6e601de4d32802d021a2994bfa7",
     "parent_sha256": "9144a794fe4f55054b506c3ca87b14f8f279ab666058886c84cb8037f945775a",
-    "Hard_sha256": "381bccf2fdedd34cca492b05b2e35b7a00b77c008e2a8985c41ea3e5297c01e7",
-    "Hard-volta_sha256": "f0f601e948024081ef913a10ac4a6bd13f6371b139c89bfd7883b8ef20fce5d9"
+    "Hard_sha256": "fe14699ad790491d0a24f6bc3149a6be89494810158293e9c1bc3aef6dec8f9c",
+    "Hard-volta_sha256": "bbfef2bbce36c823a717343f0d9c57c41175e5c823316a08e0ee34ecb39b7521"
   }
 }

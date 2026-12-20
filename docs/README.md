@@ -1,5 +1,9 @@
 # Pokémon Journey — documentação do jogo
 
+**Gen 1–4 · [Saída da Rota 104](../Aqui/provas-gen1-4/ia3/saida-104/README.md) e [costa de Vermilion](../Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md)**
+
+Use Surf à esquerda do barco do Sr. Briney. A abertura de cinco casas leva à Rota 38 pelo braço já desenhado no Atlas. Na Rota 97, as pedras acompanham a curva da praia e a mata tem copas sobre a água. Em Vermilion, o limite do mar encosta nos faróis do cais.
+
 **Gen 1–4 · [Rota 97 e Casa dos Ciclistas](../Aqui/provas-ia2-gen1-4/ciclismo/README.md)**
 
 A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao chegar à curva da Rota 26, siga ao norte para Celadon ou a leste para Vermilion. Depois de escolher o inicial, fale com seu pai em casa para receber a Good Rod e a Mach Bike. Em Littleroot, fale com sua mãe. Com seis insígnias, as antigas lojas de Mauville e Cerulean oferecem desafios independentes. Vença os seis ciclistas e o vendedor para ganhar cinco Star Pieces por casa.

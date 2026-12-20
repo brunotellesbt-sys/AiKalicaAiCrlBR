@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**IA 3 · [Rota 104 e Rota 38](provas-gen1-4/ia3/saida-104/README.md) · [Rota 97 e Vermilion](provas-gen1-4/ia3/recifes-vermilion/README.md)** · Sobre o #307, aplicar [gen1-4-saida-104](../mods/hoenn/gen1-4-saida-104/README.md) após `gen1-4-ciclismo`. Normal `dd6fbadf` e Hard `28f81109`. Preservar a ligação J20 ↔ J1514, o contorno de J1837 e o limite de J486 em y=33. O Atlas mantém o traçado existente.
+
 **IA 2 · [Rota 97, família e ciclistas](provas-ia2-gen1-4/ciclismo/README.md)** · Sobre o #306, aplicar [gen1-4-ciclismo](../mods/hoenn/gen1-4-ciclismo/README.md). Normal `e04c432f` e Hard `9144a794`. Preservar 96.12, as duas saídas ao norte da Rota 18, o acesso ao balcão de Cerulean, as variáveis `0x409D` e `0x40A1` e a entrega em casa. Reexportar o ZIP e as duas ROMs juntas.
 
 **[IA 4 · Surf de Six Island e Hoenn](../docs/design/surf-122-sevii/README.md)** · Na Gen 1–4, Water Path alcança a Rota 72. A Rota 122 tem dois braços no Atlas e a Mirage Island aparece sempre na Rota 130.
@@ -8,7 +10,7 @@
 
 **[Gen 1–4 · Saída sul de Three Isle Port](../mods/hoenn/gen1-4-sea31/README.md)** · Use Surf na ponta direita do píer e desça pelo canal de cinco casas até o cruzamento indicado no mapa. Para retomar um save antigo diante das pedras, abra Continue pelo menu do jogo.
 
-**[Gen 1–4 · Rotas de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · O mar ficou livre de blocos de pedras repetidas. Na Rota 104, uma única fileira marca o limite junto ao barco. O canal norte de Petalburg Coast mantém cinco casas de largura.
+**[Gen 1–4 · Rotas de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · O mar ficou livre de blocos de pedras repetidas. Na Rota 104, a fileira junto ao barco tem uma abertura para a Rota 38. O canal norte de Petalburg Coast mantém cinco casas de largura.
 
 **[Pokémon Fire Emerald · Gen 1–4](../mods/hoenn/gen1-4-fire-emerald/README.md)** · Use A ou START na abertura. SELECT deixou de trocar a versão. Após escolher o inicial, fale com o pai em casa para receber a Good Rod. Em Littleroot, fale com a mãe.
 

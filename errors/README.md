@@ -1,5 +1,7 @@
 # Registro de erros
 
+**20/12 · IA 3 · [Boca de Surf e faróis](../mods/hoenn/gen1-4-saida-104/README.md)** · O braço da Rota 38 tinha dois recifes de ponta sem conexão nativa. Na Rota 97 a interpolação deixava degraus sem pedra, uma sobra de grama e a mata terminava em linha reta. Em Vermilion o limite ficava seis linhas abaixo das bases dos faróis. Na volta da Rota 38, a 16ª coluna da câmera sobrescrevia a água ainda visível à esquerda. Preservar a coluna que está saindo apenas nesse passo para leste. Nos testes, limpar a janela do SAVE após mover o nadador ainda produziu uma tela incorreta e permitiu descer. A versão final recompõe a janela da grade J486 no destino e evita o barco. [Antes e depois, colisões e reinícios](../Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md).
+
 **IA 2 · [Rota 97, família e ciclistas](../Aqui/provas-ia2-gen1-4/ciclismo/README.md)** · Sobre o #306, aplicar [gen1-4-ciclismo](../mods/hoenn/gen1-4-ciclismo/README.md). Normal `e04c432f` e Hard `9144a794`. Preservar 96.12, as duas saídas ao norte da Rota 18, o acesso ao balcão de Cerulean, as variáveis `0x409D` e `0x40A1` e a entrega em casa. Reexportar o ZIP e as duas ROMs juntas.
 
 **[Traço ausente na Rota 122 e passagem a leste de Six Island](../docs/design/surf-122-sevii/README.md)** · O cursor reconhecia a Rota 122 sem um traço entre as margens. Em Water Path faltavam a conexão leste e uma abertura no recife. Verificar os dois níveis do Atlas e comparar as mesmas 77 casas dos dois lados da divisa. A Rota 130 usa a ilha permanente, inclusive após Continue.

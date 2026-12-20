@@ -110,6 +110,15 @@ def patch(data, folder, entries):
         rom[cursor : cursor + len(block)] = block
         cursor += len(block)
     call = run_path(str(HERE.parent / "gen1-4-repel/montar.py"))["call"]
+    # O ajuste de rolagem depende da pilha e do ponto de chamada deste motor.
+    if (
+        data[0x135CBC:0x135CC8] != bytes.fromhex("f0b54546de464e465746e0b5")
+        or data[0x136324:0x136328] != call(0x136324, 0x135CBC)
+        or data[0x135D28:0x135D2C] != bytes.fromhex("202fe8d1")
+        or game.layouts[20] != 0x12DF210
+        or game.layouts[1514] != 0x14CBACC
+    ):
+        raise ValueError("Desenho ou layouts da divisa diferentes")
     code = assemble()
     legacy = run_path(str(HERE.parent / "gen1-4-mar-aberto/montar.py"))
     view = legacy["tables"]({k: v for k, v in entries.items() if k not in EDGES}, game)
@@ -117,6 +126,7 @@ def patch(data, folder, entries):
         raise ValueError((cursor, len(code), len(view)))
     for at, old, new in [
         (CODE, bytes(len(code)), code),
+        (0x135D24, bytes.fromhex("1b061f0e"), call(0x135D24, CODE + 0x180)),
         (0x51EF00, bytes(len(view)), view),
         (0x46E010, call(0x46E010, 0x516000), call(0x46E010, CODE)),
         (0x4EF920, pack("<I", 0x08477C81), pack("<I", 0x08000000 + CODE + 0x21)),

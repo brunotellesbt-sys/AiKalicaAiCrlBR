@@ -189,3 +189,32 @@ advance:
     subs r5,#1
     bne object
     bx lr
+
+.org 0x180
+@ DrawWholeMapView usa 16 colunas para uma tela de 15 metatiles.
+@ No passo para leste, a 16a coluna nova ocupa no buffer circular
+@ a mesma posição da coluna oeste que ainda está saindo de cena.
+@ Deixar essa coluna da Rota 38 intacta até o passo normal seguinte.
+@ Neste ponto r3 = j+2, r8 = layout atual. A pilha guarda o fp antigo
+@ (+12) e o retorno de DrawWholeMapView (+32) antes da chamada.
+.thumb_func
+next_column:
+    lsls r3,r3,#24
+    lsrs r7,r3,#24
+    cmp r7,#30
+    bne done
+    ldr r3,=0x092df210
+    cmp r8,r3
+    bne done
+    ldr r3,[sp,#32]
+    ldr r2,=0x08136329      @ CameraUpdate, logo após a chamada de desenho
+    cmp r3,r2
+    bne done
+    ldr r3,[sp,#12]
+    ldr r2,=0x094cbacc      @ apenas ao sair de J1514
+    cmp r3,r2
+    bne done
+    movs r7,#32
+done:
+    bx lr
+.ltorg

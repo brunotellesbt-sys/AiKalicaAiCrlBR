@@ -1,5 +1,9 @@
 # AiKalicaAiCrlBR
 
+**Gen 1–4 · [Saída da Rota 104](Aqui/provas-gen1-4/ia3/saida-104/README.md) e [costa de Vermilion](Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md)**
+
+Use Surf à esquerda do barco do Sr. Briney. A abertura de cinco casas leva à Rota 38 pelo braço já desenhado no Atlas. Na Rota 97, as pedras acompanham a curva da praia e a mata tem copas sobre a água. Em Vermilion, o limite do mar encosta nos faróis do cais.
+
 **Gen 1–4 · [Rota 97 e Casa dos Ciclistas](Aqui/provas-ia2-gen1-4/ciclismo/README.md)**
 
 A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao chegar à curva da Rota 26, siga ao norte para Celadon ou a leste para Vermilion. Depois de escolher o inicial, fale com seu pai em casa para receber a Good Rod e a Mach Bike. Em Littleroot, fale com sua mãe. Com seis insígnias, as antigas lojas de Mauville e Cerulean oferecem desafios independentes. Vença os seis ciclistas e o vendedor para ganhar cinco Star Pieces por casa.
@@ -18,7 +22,7 @@ A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao ch
 
 **[Gen 1–4 · Saída sul de Three Isle Port](mods/hoenn/gen1-4-sea31/README.md)** · Use Surf na ponta direita do píer e desça pelo canal de cinco casas até o cruzamento indicado no mapa. Para retomar um save antigo diante das pedras, abra Continue pelo menu do jogo.
 
-**[Gen 1–4 · Rotas de Surf](mods/hoenn/gen1-4-mar-aberto/README.md)** · O mar ficou livre de blocos de pedras repetidas. Na Rota 104, uma única fileira marca o limite junto ao barco. O canal norte de Petalburg Coast mantém cinco casas de largura.
+**[Gen 1–4 · Rotas de Surf](mods/hoenn/gen1-4-mar-aberto/README.md)** · O mar ficou livre de blocos de pedras repetidas. Na Rota 104, a fileira junto ao barco tem uma abertura para a Rota 38. O canal norte de Petalburg Coast mantém cinco casas de largura.
 
 **[Gen 1–4 · Atlas e Petalburg Coast](Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na rota horizontal ao norte da costa, passe entre os recifes e siga para o sul. [O Atlas](mods/hoenn/gen1-4-atlas-petalburg/atlas.png) liga o traço de Surf a Pacifidlog e mostra cidades e vilas com contorno preto e cavernas com arcos marrons.
 

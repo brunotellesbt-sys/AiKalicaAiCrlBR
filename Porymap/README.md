@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Passagem entre as Rotas 104 e 38 e acabamento de Kanto](../mods/hoenn/gen1-4-saida-104/README.md)** · Abra Route104 em (0,47) e JourneyAtlasSea393 em (31,20). A conexão oeste usa +27 e a volta usa −27. Em JourneyCyclingChannel confira a praia em (26,58), o recife em (33,62) e as copas na saída sul. Em VermilionCity_Frlg, a linha 33 encosta nos faróis e mantém o acesso ao terminal.
+
 **[Rota 97 e Casa dos Ciclistas](../mods/hoenn/gen1-4-ciclismo/README.md)** · Abra `JourneyCyclingChannel` (96.12, J1837) entre `JourneyCeladonChannel` (96.9, J1836) e `Route18_Frlg` (37.36, J509). A outra saída norte da Rota 18 leva à Cycling Road. Nas duas lojas, o vendedor tem ID local 1 e os ciclistas usam 2 a 7. O projeto inclui as conexões, os eventos e os dois níveis de zoom do Atlas.
 
 **[Rota 122, Six Island e Mirage Island](../mods/hoenn/gen1-4-surf-122-sevii/README.md)** · O projeto inclui os dois níveis do Atlas, J654 ampliado para leste, a passagem de cinco casas em J1545 e a ilha em J263. Conserve as conexões de Water Path e Rota 72 com deslocamentos +31 e −31.
@@ -95,7 +97,7 @@ Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonCha
 | Mapas em 100 grupos | 2.030 |
 | Layouts distintos, com grades e bordas | 1.739 |
 | Conjuntos gráficos no editor | 184 |
-| Conexões entre mapas | 1.744 |
+| Conexões entre mapas | 1.746 |
 | Objetos, portas, gatilhos de posição e eventos de cenário | 4.900 + 3.101 + 679 + 1.475 |
 | Pontos de retorno após derrota | 42 |
 | Tabelas nativas de encontros | 654 |

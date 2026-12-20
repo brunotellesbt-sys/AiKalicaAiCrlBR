@@ -27,3 +27,13 @@ A segunda partida parte desse SAVE da costa e recua até (22,20). Assim o recife
 Os nomes L45 a L49 indicam a ida e R45 a R49, a volta. O trecho muda o cabeçalho antes de trocar as coordenadas. O registro `crossings` guarda o quadro em que a posição passa a pertencer ao destino. A captura intermediária ocorre sete quadros depois, durante a rolagem. O teste exige três imagens distintas em cada uma das dez travessias.
 
 As capturas e baterias correspondem ao [par Gen 1–4 desta montagem](../../../../mods/hoenn/gen1-4-saida-104/README.md). A inspeção se restringiu à saída da foto e ao trecho de conexão. A mata do caso 04 em (38,15), do lado oposto da Rota 104, continua coberta pelas provas anteriores.
+
+## Câmera na volta à Rota 104
+
+Na primeira montagem, a 16ª coluna da janela de desenho substituía os últimos pixels da Rota 38 antes de o jogador terminar o passo. A mata da direita aparecia no limite esquerdo da tela. A comparação abaixo usa a mesma fileira, sete quadros após a mudança de coordenadas.
+
+| [Primeira montagem](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/8bf14f1f88f87aa4c50967070bf56db7a65f86ee) | Versão corrigida |
+|---|---|
+| ![Mata à esquerda](https://raw.githubusercontent.com/brunotellesbt-sys/AiKalicaAiCrlBR/8bf14f1f88f87aa4c50967070bf56db7a65f86ee/Aqui/provas-gen1-4/ia3/saida-104/Normal/R47-durante.png) | ![Mar preservado durante a rolagem](Normal/R47-durante.png) |
+
+O teste `test_return_scroll_keeps_the_departing_sea_column` compara as cores das seis colunas de pixels à esquerda abaixo da placa nas fileiras 45 a 49. Ele rejeitou os dez retornos anteriores, inclusive na Hard. Agora a faixa contém somente as cores da água e dos recifes.

@@ -13,6 +13,8 @@ O editor gravou e releu 15 células de água livre `0x1170`. A [montagem](montar
 
 [O código Thumb](passagem.s) mantém o GPS em (19,94) nas três colunas da boca da Rota 104. Fora desse retângulo chama a projeção anterior. As conexões ocupam a área livre a partir de `0x51ec00` e as rotinas, de `0x51ed00`. O instalador confere o conteúdo de origem antes de gravar. No Continue, se a janela salva de 15×14 ainda guarda o recife antigo em x=1, y=45 a 49 da Rota 104, o jogo descarta apenas o cache de visão e recompõe o cenário. O jogador mantém sua posição e o fluxo anterior de restauração continua ativo. A prova do lado de Petalburg também cobre o carregamento do SAVE do #307.
 
+Na [volta da Rota 38](../../../Aqui/provas-gen1-4/ia3/saida-104/README.md), o motor usa um buffer circular de 16 colunas para uma tela de 15. Durante o passo para a direita, ainda há pixels da coluna antiga na tela. A rotina em `0x51ee80`, chamada em `0x135d24`, preserva essa coluna ao passar de J1514 para J20. Ela identifica o layout anterior e o atual e o ponto de retorno de CameraUpdate. A atualização normal da próxima coluna permanece ativa, sem gravar na VRAM ou na grade de colisão.
+
 ## [Rota 97 e Vermilion](../../../Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md)
 
 A [edição da costa](recifes.py) muda outras duas grades no mesmo projeto do Porymap. Em J1837 são 154 alterações, incluindo 94 pedras no lado externo da curva, a praia e a mata ao sul. O desenho das pedras saltava até duas colunas de uma linha para outra. Agora cada degrau da curva toca o seguinte por uma face. Nenhuma célula navegável da Rota 97 foi fechada.
@@ -23,8 +25,8 @@ Para um SAVE anterior em Surf no trecho fechado, o Continue escolhe água livre 
 
 | Edição | SHA-256 da ROM |
 |---|---|
-| [Normal](../../../roms/Pokemon-Journey-Gen1-4-Normal.gba) | `67a2208abd11ab203fee919ae85dc887973a569b01fe9885df7da89b6ac009bf` |
-| [Hard](../../../roms/Pokemon-Journey-Gen1-4-Hard.gba) | `3aa44ee6860096df9c98578dfb8d3fd90fff8f381a3f99af50b3d65811e98097` |
+| [Normal](../../../roms/Pokemon-Journey-Gen1-4-Normal.gba) | `dd6fbadf80750fecf74072a92727f2e3f6f9db8c4636e305932b4567ee7c9844` |
+| [Hard](../../../roms/Pokemon-Journey-Gen1-4-Hard.gba) | `28f81109d89166a5f5ea367c4e024cbcd697f6e601de4d32802d021a2994bfa7` |
 
 ## Reprodução a partir do #307
 

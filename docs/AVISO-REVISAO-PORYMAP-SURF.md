@@ -2,6 +2,8 @@
 
 > **Gen 1–4 · Normal e Hard** — As caixas indicam áreas a conferir no [projeto do Porymap](../Porymap/Journey-Gen1-4.zip). Preserve os [acabamentos aprovados no PR #293](../Aqui/ia6-kanto/portos-vara/README.md). Marque cada área depois de conferir os dois lados da divisa.
 
+**20/12 · IA 3** · Em Hoenn, manter a [saída para a Rota 38](../Aqui/provas-gen1-4/ia3/saida-104/README.md) no intervalo y=45 a 49 da Rota 104. Em Kanto, conferir as [imagens da Rota 97 e dos faróis](../Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md) antes de mexer na costa. Esta revisão não cobre a extensão de JourneyCeladonChannel nem encerra o item de Celadon.
+
 **19/12 · [Revisão do Surf nas duas ROMs](../mods/hoenn/gen1-4-mar-aberto/README.md)** · A leitura no mGBA confirmou as alterações dos 437 mapas, incluindo o estaleiro. A contagem de quadrados de 2×2 preenchidos por pedrinhas caiu de 6.828 para zero. Os itens de acabamento de praias, cavernas e construções continuam separados abaixo.
 
 ## O que conferir em cada trecho

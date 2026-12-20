@@ -1,5 +1,7 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
+**20/12 · [Rota 104 e Rota 38](saida-104/README.md) · [Rota 97 e Vermilion](recifes-vermilion/README.md)** · Normal `dd6fbadf`, Hard `28f81109`. Testes no mGBA com as baterias do #307. Cinco passagens nos dois sentidos junto ao barco, GPS nos dois níveis de zoom e seis casos em Kanto por edição. O percurso de ligação com a Rota 18 se limita à primeira casa da divisa. O caso 04 da mata a leste da Rota 104 permanece com a prova anterior.
+
 **17/12 · [Cinnabar, ponta oeste após o #268](cinnabar-268/README.md).** As quatro baterias do #256 e os dez novos SAVEs preservam o nível e a equipe. A cobertura se limita à coluna de água restaurada e à primeira tábua. A conferência usa as ROMs do cartão do #266. O total de mapas continua igual.
 
 **17/12 · [Rota 114 · Antes e depois da câmera](rota114/divisas/README.md).** O par Gen 1–4 preserva a ligação da IA 2. A água que aparece no canto inferior esquerdo do canal acompanha a travessia sem trocar por recifes. As novas provas usam 24 insígnias em Normal e Hard.
