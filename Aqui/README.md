@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[IA 4 · Surf de Six Island e Hoenn](../docs/design/surf-122-sevii/README.md)** · Na Gen 1–4, Water Path alcança a Rota 72. A Rota 122 tem dois braços no Atlas e a Mirage Island aparece sempre na Rota 130.
+
 **[Gen 1–4 · Nadador de Sea 31](../mods/hoenn/gen1-4-nadador/README.md)** · O nadador agora está dentro do canal ao sul de Three Isle Port. A passagem à direita dá acesso à água da enseada. Para reencontrá-lo com um save antigo, use Continue no menu do jogo.
 
 **[Gen 1–4 · Saída sul de Three Isle Port](../mods/hoenn/gen1-4-sea31/README.md)** · Use Surf na ponta direita do píer e desça pelo canal de cinco casas até o cruzamento indicado no mapa. Para retomar um save antigo diante das pedras, abra Continue pelo menu do jogo.

@@ -1,0 +1,28 @@
+{
+  "arquivos": [
+    "data/layouts/J1545/map.bin",
+    "data/layouts/J263/map.bin",
+    "data/layouts/J654/map.bin",
+    "data/layouts/layouts.json",
+    "data/maps/JourneyAtlasSea424/map.json",
+    "data/maps/SixIsland_WaterPath_Frlg/map.json",
+    "graphics/journey/atlas1.png",
+    "graphics/journey/atlas2.bin",
+    "graphics/journey/atlas2.png",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "800ee7cd1a4090ddb6b5ef28190b5b1c0dc720eebfac17bf897d1deaa227e101",
+    "parent_sha256": "e27407588097a76db97dc232ec7e7475d0dad3dfe89069668d5dacf4f6afe7c5",
+    "Normal_sha256": "3d637be1f27c0b7b93d2f0436ca4983c7f3b53e2b5b23b85c836eb06389fe8b9",
+    "Normal-volta_sha256": "12ba56a2171e3a2efbdf06699f3c4a318634c9b938b979a93f6c1ae33765741a",
+    "atlas_sha256": "1a9e5e43d9d197891d18cc7039c508d2f1f3c2f6a7e5efe268c28dae3303fb5d"
+  },
+  "Hard": {
+    "rom_sha256": "9ad47235ff90b2b1431da4a6ce85a209a9dbad1b06b83c4a56d3b2c5e4efd67c",
+    "parent_sha256": "49f3a8dfc6dc75dd86aa73572d5593795a60b52b9fe9dedbabe5828d7f0ee255",
+    "Hard_sha256": "c050a8ee92001cef3d2b63e2c4cff6caf45108aa23425a200abc679bab264b54",
+    "Hard-volta_sha256": "fb7254de3e170e85d8df1b9912766c6f3a4ed0f06369736ab57ecb9c1810b7aa",
+    "atlas_sha256": "1a9e5e43d9d197891d18cc7039c508d2f1f3c2f6a7e5efe268c28dae3303fb5d"
+  }
+}

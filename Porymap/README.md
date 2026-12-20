@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Rota 122, Six Island e Mirage Island](../mods/hoenn/gen1-4-surf-122-sevii/README.md)** · O projeto inclui os dois níveis do Atlas, J654 ampliado para leste, a passagem de cinco casas em J1545 e a ilha em J263. Conserve as conexões de Water Path e Rota 72 com deslocamentos +31 e −31.
+
 **[Gen 1–4 · Nomes das rotas de Surf](../mods/hoenn/gen1-4-rotas-surf/README.md)** · A opção de exibir o nome está ativa nos 499 mapas das Rotas 26 a 96. Ao dividir um trecho, atualize também o [cadastro](../mods/hoenn/gen1-4-rotas-surf/rotas.tsv) para manter o mesmo número na superfície e no mergulho.
 
 **[Two Island · Encosta do porto](../mods/hoenn/gen1-4-encosta/README.md)** · J633 conserva a área jogável de 48 × 20 e usa uma borda de 64 × 36. Ao editar, confira a curva abaixo do barco e a ligação com J641.

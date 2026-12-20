@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Mirage Island e rotas de Surf](docs/design/surf-122-sevii/README.md)** · A Mirage Island está sempre disponível na Rota 130. O Atlas mostra o caminho em volta do Monte Pira e a ligação de Six Island com a Rota 72.
+
 **[Gen 1–4 · Guia das Rotas 26 a 96](Aqui/ia5-camaras-e-treino/rotas-surf/README.md)** · O mapa, os avisos de entrada, as placas e os diálogos usam os números das rotas de Surf. A Rota 26 liga Celadon e Vermilion. A Rota 38 passa por Petalburg.
 
 **[Gen 1–4 · Porto de Two Island](Aqui/ia5-camaras-e-treino/encosta/README.md)** · Junto ao barco, os três patamares da montanha agora terminam na água. A passagem de Surf pela Coast 33 continua livre.

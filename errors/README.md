@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Traço ausente na Rota 122 e passagem a leste de Six Island](../docs/design/surf-122-sevii/README.md)** · O cursor reconhecia a Rota 122 sem um traço entre as margens. Em Water Path faltavam a conexão leste e uma abertura no recife. Verificar os dois níveis do Atlas e comparar as mesmas 77 casas dos dois lados da divisa. A Rota 130 usa a ilha permanente, inclusive após Continue.
+
 **[Identificação das rotas de Surf](../Aqui/ia5-camaras-e-treino/rotas-surf/README.md)** · A janela de entrada e o Atlas usam os mesmos números. Uma divisa entre mapas da mesma rota não repete o aviso.
 
 **[Corte na montanha de Two Island](../Aqui/ia5-camaras-e-treino/encosta/README.md)** · O filtro de mar aberto cobria a montanha abaixo da linha 19. A borda de J633 agora desenha os três patamares até a água.
