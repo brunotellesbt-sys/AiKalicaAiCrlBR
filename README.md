@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Saída sul de Three Isle Port](mods/hoenn/gen1-4-sea31/README.md)** · Use Surf na ponta direita do píer e desça pelo canal de cinco casas até o cruzamento indicado no mapa. Para retomar um save antigo diante das pedras, abra Continue pelo menu do jogo.
+
 **[Gen 1–4 · Rotas de Surf](mods/hoenn/gen1-4-mar-aberto/README.md)** · O mar ficou livre de blocos de pedras repetidas. Na Rota 104, uma única fileira marca o limite junto ao barco. O canal norte de Petalburg Coast mantém cinco casas de largura.
 
 **[Gen 1–4 · Atlas e Petalburg Coast](Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na rota horizontal ao norte da costa, passe entre os recifes e siga para o sul. [O Atlas](mods/hoenn/gen1-4-atlas-petalburg/atlas.png) liga o traço de Surf a Pacifidlog e mostra cidades e vilas com contorno preto e cavernas com arcos marrons.

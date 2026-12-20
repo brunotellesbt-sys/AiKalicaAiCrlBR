@@ -1,0 +1,21 @@
+{
+  "arquivos": [
+    "data/layouts/J1182/map.bin",
+    "data/layouts/J643/map.bin",
+    "data/maps/JourneyAtlasScene014/map.json",
+    "data/maps/ThreeIsland_Port_Frlg/map.json",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "27807410078e5a9dd128295e3d306d6c69c98aaa5d5f223793ab573bee9d3654",
+    "parent_sha256": "4328ef3b57a304d3e4246b86b595b393a0138db25eee13affe1b4a825a7b0e68",
+    "Normal_sha256": "6fc9240e4ac6a38c274c360a67a71a4fa5dc029ca92b39ddc08278728cdc3549",
+    "Normal-volta_sha256": "42b4a7694bc903c9e91dc116fe41df48cf5a4b8bed35f0a67f2e8e8d421ba246"
+  },
+  "Hard": {
+    "rom_sha256": "f9b6619789713011109dbff5e2ff5709f645a96d1eab70b72a9c2046732ac61c",
+    "parent_sha256": "e787bce8b19275d7274a00c017479e085d6ad9b56b5f45df29a5bfa71384fde4",
+    "Hard_sha256": "abd6ed5f8975805ef4333c1ddcad79cd025c448ace1d908bb72d4d8f31f1a239",
+    "Hard-volta_sha256": "8de08602d43f53ae2dba172218ec60566403772570335ef7e6648f991bade72c"
+  }
+}

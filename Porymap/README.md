@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**19/12 · IA 1 · [Saída sul de Three Isle Port](../mods/hoenn/gen1-4-sea31/README.md)** · Após o #299, Normal `27807410` e Hard `f9b66197`. Manter as conexões recíprocas 37.49 ↔ 90.66, as grades J643 e J1182, a faixa navegável no Atlas e o código em `[0x477F00, 0x478080)`. A travessia reutiliza os gráficos primários para evitar o acúmulo de 20 KiB por passagem.
+
 **19/12 · IA 1 · [Contorno de Surf](../mods/hoenn/gen1-4-mar-aberto/README.md)** · Após Lavender e a Rota 12 do #298, Normal `4328ef3b` e Hard `e787bce8`. O Porymap e o mGBA conferiram 11.503 blocos em 437 mapas, incluindo o estaleiro. Preservar o canal de Petalburg, a borda da câmera em `0x477C00` e a tabela de Continue em `0x50C400`. O editor mostra a grade real. Para conferir a projeção da câmera, use a Rota 104 em (2,47) no emulador.
 
 **[Lavender e Rota 12](../mods/hoenn/gen1-4-costa-lavender/README.md)** · Em JourneyRoute12Shipyard (J853), confira a água atrás do recife em x=63, y=0–34. Preserve a curva em (63,35). Veja a [moldura da câmera no jogo](../Aqui/ia6-kanto/costa-lavender/README.md).
