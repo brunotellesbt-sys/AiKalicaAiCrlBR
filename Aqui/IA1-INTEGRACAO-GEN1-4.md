@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[Rota 97 · Margens do canal](../docs/design/margens-naturais/README.md)** · IA 4 · Aplicar após a camada gen1-4-saida-104. Normal `bc8f610f` e Hard `dd165300`. J1837 tem 90 mudanças em terreno bloqueado e três de contorno na água. As colisões e o comportamento de Surf foram preservados. A câmera do Continue inclui a diagonal nordeste da Rota 18. A travessia reaproveita os gráficos primários comuns e mantém a troca das paletas e do banco secundário. [Montagem](../mods/hoenn/gen1-4-margens-naturais/README.md)
+
 **IA 3 · [Rota 104 e Rota 38](provas-gen1-4/ia3/saida-104/README.md) · [Rota 97 e Vermilion](provas-gen1-4/ia3/recifes-vermilion/README.md)** · Sobre o #307, aplicar [gen1-4-saida-104](../mods/hoenn/gen1-4-saida-104/README.md) após `gen1-4-ciclismo`. Normal `dd6fbadf` e Hard `28f81109`. Preservar a ligação J20 ↔ J1514, o contorno de J1837 e o limite de J486 em y=33. O Atlas mantém o traçado existente.
 
 **IA 2 · [Rota 97, família e ciclistas](provas-ia2-gen1-4/ciclismo/README.md)** · Sobre o #306, aplicar [gen1-4-ciclismo](../mods/hoenn/gen1-4-ciclismo/README.md). Normal `e04c432f` e Hard `9144a794`. Preservar 96.12, as duas saídas ao norte da Rota 18, o acesso ao balcão de Cerulean, as variáveis `0x409D` e `0x40A1` e a entrega em casa. Reexportar o ZIP e as duas ROMs juntas.

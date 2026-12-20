@@ -3,8 +3,8 @@
   "checks": [
     {
       "file": "Pokemon-Journey-Gen1-4-Normal.gba",
-      "rom_sha256": "dd6fbadf80750fecf74072a92727f2e3f6f9db8c4636e305932b4567ee7c9844",
-      "download_sha256": "dd6fbadf80750fecf74072a92727f2e3f6f9db8c4636e305932b4567ee7c9844",
+      "rom_sha256": "bc8f610faf950b7ab825ece6fbc2999207ae9ab49804b0b6543663bb069f53ed",
+      "download_sha256": "bc8f610faf950b7ab825ece6fbc2999207ae9ab49804b0b6543663bb069f53ed",
       "atlas": {
         "file": "atlas-gen1-4.png",
         "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
@@ -17,8 +17,8 @@
     },
     {
       "file": "Pokemon-Journey-Gen1-4-Hard.gba",
-      "rom_sha256": "28f81109d89166a5f5ea367c4e024cbcd697f6e601de4d32802d021a2994bfa7",
-      "download_sha256": "28f81109d89166a5f5ea367c4e024cbcd697f6e601de4d32802d021a2994bfa7",
+      "rom_sha256": "dd1653000ba326bca582bf5e609f771549d3cc948ead555a3e4c1288b0f1d239",
+      "download_sha256": "dd1653000ba326bca582bf5e609f771549d3cc948ead555a3e4c1288b0f1d239",
       "atlas": {
         "file": "atlas-gen1-4.png",
         "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
@@ -34,7 +34,7 @@
       "rom_sha256": "cc0825e070022445568080fea831f8b52f22b281ed33e2d3988dca87eed44c35",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-9-Normal.gba",
-      "native_frames": 363,
+      "native_frames": 362,
       "exported_native_state_bytes": 528472,
       "distinct_save_identity": true
     },
@@ -43,7 +43,7 @@
       "rom_sha256": "2e144445b4f4cde3c6103d7aa0a7ac6feec067cca850c9723ff9d7f216b2f9b8",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-9-Hard.gba",
-      "native_frames": 363,
+      "native_frames": 362,
       "exported_native_state_bytes": 528472,
       "distinct_save_identity": true
     },
@@ -52,7 +52,7 @@
       "rom_sha256": "83a8c566fffa287200c54ac4a963960de1e4d5add9ff832ebe253e2bad4d6340",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-TESTE.gba",
-      "native_frames": 364,
+      "native_frames": 362,
       "exported_native_state_bytes": 528472,
       "distinct_save_identity": true
     }

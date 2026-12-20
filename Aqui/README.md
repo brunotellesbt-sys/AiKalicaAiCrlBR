@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[Rota 97 · Margens do canal](../docs/design/margens-naturais/README.md)** · IA 4 · Normal `bc8f610f` e Hard `dd165300`. No Porymap 6.3.1, abra `JourneyCyclingChannel` em (23, 75). A mata fecha as duas margens e o barranco acompanha a curva do canal. As oito colunas de Surf permanecem livres. [Montagem](../mods/hoenn/gen1-4-margens-naturais/README.md)
+
 **IA 3 · [Rota 104 e Rota 38](provas-gen1-4/ia3/saida-104/README.md) · [Rota 97 e Vermilion](provas-gen1-4/ia3/recifes-vermilion/README.md)** · Sobre o #307, aplicar [gen1-4-saida-104](../mods/hoenn/gen1-4-saida-104/README.md) após `gen1-4-ciclismo`. Normal `dd6fbadf` e Hard `28f81109`. Preservar a ligação J20 ↔ J1514, o contorno de J1837 e o limite de J486 em y=33. O Atlas mantém o traçado existente.
 
 **IA 2 · [Rota 97, família e ciclistas](provas-ia2-gen1-4/ciclismo/README.md)** · Sobre o #306, aplicar [gen1-4-ciclismo](../mods/hoenn/gen1-4-ciclismo/README.md). Normal `e04c432f` e Hard `9144a794`. Preservar 96.12, as duas saídas ao norte da Rota 18, o acesso ao balcão de Cerulean, as variáveis `0x409D` e `0x40A1` e a entrega em casa. Reexportar o ZIP e as duas ROMs juntas.
