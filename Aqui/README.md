@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[Gen 1–4 · Celadon e Vermilion](../mods/hoenn/gen1-4-trava-celadon/README.md)** · Normal `31534331` e Hard `6c2a669d`. Corrigimos o travamento ao cruzar o canal de Celadon e prolongamos o piso do cais de Vermilion. Carregue a partida pelo Continue.
+
 **[Gen 1–4 · Portos e encostas de Sevii](../mods/hoenn/gen1-4-ilha1/README.md)** · Normal `e13b3d00` e Hard `daa9ed1a`. Corrigimos o contorno das Ilhas 1, 2, 4 e 6 e retiramos o ramal acima de Icefall Cave do mapa. Se salvou atrás das pedras, use Continue pelo menu do jogo.
 
 **[Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · IA 2 · Normal `d6485cb9` e Hard `be657b92`. As encostas acompanham o canal. A mata maior conserva a composição aprovada pelo autor. [Provas no mGBA](provas-ia2-gen1-4/encostas-mata/README.md)
