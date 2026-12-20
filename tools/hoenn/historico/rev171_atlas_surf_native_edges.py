@@ -6,7 +6,7 @@ import unittest
 from atlas_surf_native_edges import derive,authenticate,donor,CONTACTS
 from atlas_surf_source import Source
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[3]
 
 
 @unittest.skipUnless((ROOT/'.local/generated-area-review-src/.journey-generated-area-review').is_file(),

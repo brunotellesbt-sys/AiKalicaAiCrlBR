@@ -9,7 +9,7 @@ from atlas_surf_redesign_overlay import load
 from atlas_surf_rock_repairs import stage,PLAN,bank_paths
 from audit_atlas_rock_fragments import with_layout
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[3]
 SOURCE=ROOT/'.local/generated-area-review-src'
 
 

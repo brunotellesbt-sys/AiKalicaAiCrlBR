@@ -8,7 +8,7 @@ import unittest
 
 from atlas_surf_build_inputs import BODY
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[3]
 NATIVE=ROOT/'.local/generated-area-review-src/tools/mapjson'
 
 

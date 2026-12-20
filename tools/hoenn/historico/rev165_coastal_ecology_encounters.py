@@ -1,8 +1,4 @@
-"""Regression checks for aquatic coverage without erasing unrelated ecology.
-
-These integration checks use the locally acquired immutable layer-165 source;
-CI without that source skips them rather than fabricating encounter fixtures.
-"""
+"""Compare aquatic coverage with the frozen layer 165 source."""
 import hashlib
 import json
 from pathlib import Path
@@ -13,7 +9,7 @@ from candidate_layer import Layer
 from coastal_ecology_encounters import repair, parse_pools, parse_habitats
 from prepare_coastal_ecology import PRIOR, LAYER
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 SOURCE = ROOT / '.local/generated-world-audit-src'
 
 
