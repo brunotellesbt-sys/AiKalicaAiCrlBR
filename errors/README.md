@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `991a4699` e Hard `379f7668`. O fundo de grama aparecia na margem de 13 fachadas. Em Seven, o relevo ocupava a água, o evento 1 ficava no mar e uma abertura no recife permitia contornar o barco. No caso 16, o código do #243 ainda criava atendentes. O novo teste rejeita o convite e confere a passagem livre nos pontos inativos. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../Aqui/ia6-kanto/acabamento-portos/README.md)
+
 **[Two Island · Encosta na Rota 54](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · A conexão sul ocupou as linhas 20–23, onde a borda de J633 completava a península. As quatro linhas agora fazem parte da grade. As duas metades da Rota 54 carregam os mesmos bancos da ilha. O teste compara os patamares com a borda original e cruza a divisa abaixo da rocha nas duas versões.
 
 **[Four Island · Rota 66 e outras divisas de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Na base #311, seguir para o sul ao lado do iate terminava em água bloqueada. J635 só se conectava a oeste e a entrada de J1345 estava fechada. As duas faixas agora coincidem. A linha de pedra fecha os vãos sob o iate e junto ao gelo. A regressão lê a grade ativa do vizinho e cruza os dois limites da ilha no mGBA. [Correção e hashes](../mods/hoenn/gen1-4-saidas-surf/README.md)

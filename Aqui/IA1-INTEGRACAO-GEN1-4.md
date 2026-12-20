@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `991a4699` e Hard `379f7668`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. IA 6 sobre #316. A saída de Six para a Rota 72 em J638 e J654 mantém a barreira oeste do #313. O embarque continua ao lado do piso do cais. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](ia6-kanto/acabamento-portos/README.md)
+
 **20/12 · IA 1 · [Divisas de Surf e Ilha 5](../mods/hoenn/gen1-4-divisas-mar/README.md)** · Após o #315, Normal `be328801` e Hard `bdc8e24e`. Preservar as bordas de J650 e J651 e a leitura em `0x151786` com a tabela em `0x479B00`.
 
 **20/12 · IA 2 · [Poké Mart de Pallet](../mods/hoenn/gen1-4-mart-pallet/README.md)** · Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`. Sobre o #314. A camada `gen1-4-mart-pallet` acrescenta 96.13, usa a faixa `0x524300–0x5243FF` e amplia a tabela de Continue de `0x520000`. Manter o índice 3 do porto em 37.0.

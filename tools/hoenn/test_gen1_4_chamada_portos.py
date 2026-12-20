@@ -7,7 +7,7 @@ import sys
 from tempfile import TemporaryDirectory
 import unittest
 
-from gen1_4_downloads import CURRENT
+from gen1_4_downloads import CURRENT, rom_at_layer
 from verify_gen1_4_atlas_campaign import DIRECTORY, PACKS, build_port_campaign
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -17,12 +17,13 @@ MODULE = run_path(str(PACK/'montar.py'))
 
 
 class PortCalls(unittest.TestCase):
-    def test_arrival_requires_call(self):
+    def test_historical_243_arrival_requires_call(self):
         manifest = json.loads((PACK/'manifest.json').read_bytes())
         pointer, header = MODULE['pointer'], MODULE['map_header']
         begin, hook = MODULE['START'], MODULE['HOOK']
         for ed, row in manifest.items():
-            data = (ROOT/'roms'/f'Pokemon-Journey-Gen1-4-{ed}.gba').read_bytes()
+            # O #316 é o último par com o atendente instalado.
+            data = rom_at_layer(ROOT, ed, 'gen1-4-divisas-mar')
             self.assertEqual(data[hook:hook+4], MODULE['thumb_bl'](hook,begin))
             pos = begin + row['code_size']
             self.assertEqual(MODULE['sha'](data[begin:pos]), row['code_sha256'])

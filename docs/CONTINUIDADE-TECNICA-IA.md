@@ -1,3 +1,17 @@
+**IA 6 · Portos e rival por insígnias · [Imagens](../docs/design/acabamento-portos/README.md)** · Base #316, `d6cc6be2`. Gen 1–4 Normal `991a4699` e Hard `379f7668`.
+
+> Ligue essa parte aqui a essa rota ao lado com uma nova rota de surf por favor
+
+> Isso aqui tá horrível. Corrija tudo isso pelo amor de Deus. Montanha pela metade, mulher que não devia tá na água. As pedrinhas não estão fechando ali depois do barco, e mais montanha pela metade.
+
+> Todas as casas de barco, em todos os lugares, estão com tiles defeituosos de acabamento na lateral direita, com pedaço verde que não existe, corrija onde aplicável.
+
+> E essa papagaiada do rival que já especifiquei como era e vocês tão insistindo em fazer com um cara no porto
+
+O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco.
+
+[Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Campo e combates](../Aqui/ia6-kanto/acabamento-portos/README.md). Preservar J638, J654 e J657, a janela 0x47A400–0x47AFFF e o código que substitui os atendentes do #243. Conferidos no mGBA os quatro marcos por edição, a derrota e a revanche, o Continue antigo e novo, o trajeto nos dois sentidos e o desembarque. Os ensaios partem de baterias preparadas. A revisão de todas as demais cenas do caso 16 continua separada. Mantidos o fechamento oeste do #313 e as 422 projeções do #316, com mais três na câmera de Coast 30. A publicação no Pages depende da integração.
+
 **20/12/2026 · IA 2 · [Poké Mart de Pallet](../Aqui/provas-ia2-gen1-4/mart-pallet/README.md)** · Base #314, `b9f62b6`. Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`.
 
 > Crie um pokemart em pallet, acredito que agora temos um espaço pra ele, não?

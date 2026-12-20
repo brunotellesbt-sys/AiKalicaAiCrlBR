@@ -1,5 +1,7 @@
 # Pokémon Journey — documentação do jogo
 
+**[Portos e rival por insígnias](design/acabamento-portos/README.md)** · Gen 1–4 Normal `991a4699` e Hard `379f7668`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../Aqui/ia6-kanto/acabamento-portos/README.md)
+
 **[Rota 97 · Encostas e mata menor](design/encostas-mata/README.md)** · Referência, panorama extraído das ROMs e capturas da travessia no mGBA. [Montagem](../mods/hoenn/gen1-4-encostas-mata/README.md)
 
 **Gen 1–4 · [Saída da Rota 104](../Aqui/provas-gen1-4/ia3/saida-104/README.md) e [costa de Vermilion](../Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md)**

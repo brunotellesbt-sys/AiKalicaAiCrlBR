@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `991a4699` e Hard `379f7668`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](ia6-kanto/acabamento-portos/README.md)
+
 **[Gen 1–4 · Contorno de Surf e Ilha 5](../mods/hoenn/gen1-4-divisas-mar/README.md)** · Normal `be328801` e Hard `bdc8e24e`. O contorno continua visível ao cruzar os canais. Five Isle Meadow e Memorial Pillar agora mostram o limite de Surf.
 
 **20/12 · IA 2 · [Poké Mart de Pallet](provas-ia2-gen1-4/mart-pallet/README.md)** · Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`. O novo mercado fica a oeste do porto, ao sul do jardim. O acesso a pé, a compra e o Continue passaram no mGBA.

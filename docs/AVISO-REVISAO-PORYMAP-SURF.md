@@ -1,5 +1,7 @@
 # Aviso de revisão no Porymap · Acabamentos e bordas de pedra do Surf
 
+**[Portos e rival por insígnias](design/acabamento-portos/README.md)** · Gen 1–4 Normal `991a4699` e Hard `379f7668`. Em Six, manter a passagem no lado direito do cais, com água em (15,28), e em Water Path a ponte com dois níveis. Em Seven, manter o limite de x=23 até a encosta. A comparação de 13 paredes está na galeria. As demais áreas da lista continuam com revisão própria. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../Aqui/ia6-kanto/acabamento-portos/README.md)
+
 **20/12 · IA 1 · [Divisas de Surf e Ilha 5](../mods/hoenn/gen1-4-divisas-mar/README.md)** · Após o #315, Normal `be328801` e Hard `bdc8e24e`. Preservar as bordas de J650 e J651 e a leitura em `0x151786` com a tabela em `0x479B00`.
 
 **20/12 · IA 1 · [Travessia de Celadon e cais de Vermilion](../mods/hoenn/gen1-4-trava-celadon/README.md)** · Após o #313, Normal `31534331` e Hard `6c2a669d`. Preservar o adaptador de J1836 e J487 em `0x51AAA0` e as duas fileiras de acabamento em J486, x=21–25, y=38–39.
