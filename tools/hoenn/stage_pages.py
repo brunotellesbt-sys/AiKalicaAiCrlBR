@@ -42,16 +42,39 @@ def browser_evidence(release):
 
 
 def stage_gen1_4_chart(site, variants):
+    from io import BytesIO
+    from runpy import run_path
+
+    from PIL import Image
+
+    from gen1_4_downloads import LAYERS
     from verify_atlas_approved_routes import sha
-    chart = ROOT / 'mods/hoenn/gen1-4-ciclismo/atlas.png'
-    digest = sha(chart.read_bytes())
-    if digest != json.loads((chart.parent / 'manifest.json').read_text())['Normal']['atlas_sha256']:
+
+    # Uma camada sem mudança no Atlas herda a última exportação. Validar também
+    # os pixels nos dois cartuchos que serão entregues pelo navegador.
+    folder = next(ROOT / 'mods/hoenn' / name for name in reversed(LAYERS)
+                  if (ROOT / 'mods/hoenn' / name / 'atlas.png').is_file())
+    data = (folder / 'atlas.png').read_bytes()
+    manifest = json.loads((folder / 'manifest.json').read_bytes())
+    digest = sha(data)
+    if digest != manifest['atlas_sha256']:
         raise ValueError('Unexpected Gen 1–4 Atlas image')
+    render = run_path(str(ROOT / 'tools/porymap/atlas_journey.py'))['chart']
+    editions = [row for row in variants if row['max_national'] == 493]
+    if {row['file'] for row in editions} != {f'Pokemon-Journey-Gen1-4-{ed}.gba' for ed in ('Normal','Hard')} or len(editions)!=2:
+        raise ValueError('O mapa requer as duas edições da Gen 1–4')
+    with Image.open(BytesIO(data)) as chart:
+        for row in editions:
+            rom = (site / 'games' / row['file']).read_bytes()
+            if sha(rom) != row['sha256']:
+                raise ValueError('A ROM do site mudou')
+            with Image.open(BytesIO(render(rom))) as actual:
+                if chart.size != actual.size or chart.convert('RGBA').tobytes() != actual.convert('RGBA').tobytes():
+                    raise ValueError(f"Atlas divergente de {row['file']}")
     filename = 'atlas-gen1-4.png'
-    shutil.copyfile(chart, site / filename)
-    for row in variants:
-        if row['max_national'] == 493:
-            row['atlas'] = dict(file=filename, sha256=digest)
+    (site / filename).write_bytes(data)
+    for row in editions:
+        row['atlas'] = dict(file=filename, sha256=digest)
 
 
 def stage_current_editions(site, release):
