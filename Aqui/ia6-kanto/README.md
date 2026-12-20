@@ -1,5 +1,7 @@
 # IA 6 · Diário da Normal em Kanto
 
+**[Ilhotas do Atlas](ilhotas/README.md)** · Seis ilhotas menores ficaram só com areia. Nas maiores, a relva baixa separa a grama alta da praia. Normal `32bb13fd` e Hard `716557e1`.
+
 **[Lavender e Rota 12](costa-lavender/README.md)** · Primeira área da [lista do Porymap](../../docs/AVISO-REVISAO-PORYMAP-SURF.md). Conferi 11 divisas nos dois sentidos, os três desembarques e o Continue nas duas edições. Próxima área da lista — Rotas 13 e 14.
 
 **[18/12 · Porto de Pallet](pallet-lago/README.md).** O acesso em (18,25) passou a ser piso. Quem salvou ali em Surf volta a pé. A [montagem](../../mods/hoenn/gen1-4-pallet-lago/README.md) inclui o projeto Porymap e as duas ROMs.

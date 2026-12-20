@@ -4,14 +4,14 @@ from subprocess import run
 from tempfile import TemporaryDirectory
 
 
-def compile_hook(data, previous):
+def compile_hook(data, previous, src=None):
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
 
         def build(*cmd):
             run(["arm-none-eabi-" + cmd[0], *cmd[1:]], cwd=tmp, check=True)
 
-        src = Path(__file__).resolve().with_name("continuar.c")
+        src = src or Path(__file__).resolve().with_name("continuar.c")
         build(
             "gcc",
             "-Os",
