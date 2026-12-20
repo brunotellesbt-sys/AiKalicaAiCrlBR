@@ -18,6 +18,8 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
+**20/12 · IA 1 · [Portos e encostas de Sevii](mods/hoenn/gen1-4-ilha1/README.md)** · Após o #312, Normal `e13b3d00` e Hard `daa9ed1a`. Manter a projeção de Kindle Road sobre Treasure Beach, a saída para a Rota 66 em x=9–14 e a barreira de Water Path em y=89. Icefall Cave não tem acesso pelo norte.
+
 **20/12 · IA 2 · [Rota 97 · Encostas e mata menor](docs/design/encostas-mata/README.md)** · Após o #310, Normal `d6485cb9` e Hard `be657b92`. Em J1837 preservar a mata maior, os três troncos visíveis no alto da margem direita, as diagonais do barranco e as oito passagens. [Montagem](mods/hoenn/gen1-4-encostas-mata/README.md)
 
 **20/12 · IA 3 · [Rota 104, Rota 97 e faróis](mods/hoenn/gen1-4-saida-104/README.md)** · Aplicar após o #307. Normal `dd6fbadf`, Hard `28f81109`. Preservar os cinco pares de saídas 0.19 ↔ 93.93, o GPS (19,94), o contorno de 96.12 e o Continue junto aos faróis de 37.5. Antes de reutilizar espaço, conferir tabelas, código e janela de visão a partir de `0x51ec00`. Provas em [Hoenn](Aqui/provas-gen1-4/ia3/saida-104/README.md) e [Kanto](Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md).
