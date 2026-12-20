@@ -3,11 +3,11 @@
   "checks": [
     {
       "file": "Pokemon-Journey-Gen1-4-Normal.gba",
-      "rom_sha256": "800ee7cd1a4090ddb6b5ef28190b5b1c0dc720eebfac17bf897d1deaa227e101",
-      "download_sha256": "800ee7cd1a4090ddb6b5ef28190b5b1c0dc720eebfac17bf897d1deaa227e101",
+      "rom_sha256": "e04c432f6799d8f9762a6e356dff2e8dc0a8dda901ad75917877c6a6c4ea02cd",
+      "download_sha256": "e04c432f6799d8f9762a6e356dff2e8dc0a8dda901ad75917877c6a6c4ea02cd",
       "atlas": {
         "file": "atlas-gen1-4.png",
-        "sha256": "1a9e5e43d9d197891d18cc7039c508d2f1f3c2f6a7e5efe268c28dae3303fb5d"
+        "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
       },
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-4-Normal.gba",
@@ -17,11 +17,11 @@
     },
     {
       "file": "Pokemon-Journey-Gen1-4-Hard.gba",
-      "rom_sha256": "9ad47235ff90b2b1431da4a6ce85a209a9dbad1b06b83c4a56d3b2c5e4efd67c",
-      "download_sha256": "9ad47235ff90b2b1431da4a6ce85a209a9dbad1b06b83c4a56d3b2c5e4efd67c",
+      "rom_sha256": "9144a794fe4f55054b506c3ca87b14f8f279ab666058886c84cb8037f945775a",
+      "download_sha256": "9144a794fe4f55054b506c3ca87b14f8f279ab666058886c84cb8037f945775a",
       "atlas": {
         "file": "atlas-gen1-4.png",
-        "sha256": "1a9e5e43d9d197891d18cc7039c508d2f1f3c2f6a7e5efe268c28dae3303fb5d"
+        "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
       },
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-4-Hard.gba",
@@ -31,7 +31,7 @@
     },
     {
       "file": "Pokemon-Journey-Gen1-9-Normal.gba",
-      "rom_sha256": "cc0825e070022445568080fea831f8b52f22b281ed33e2d3988dca87eed44c35",
+      "rom_sha256": "19028b334d1d038712280144919079c48e3a5fa7cb7f0e1b3d8d9b1a42ec2420",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-9-Normal.gba",
       "native_frames": 362,
@@ -40,7 +40,7 @@
     },
     {
       "file": "Pokemon-Journey-Gen1-9-Hard.gba",
-      "rom_sha256": "2e144445b4f4cde3c6103d7aa0a7ac6feec067cca850c9723ff9d7f216b2f9b8",
+      "rom_sha256": "d24210c122c8adbe2dc44d5a8292552dcd8e1056c244894542cc0817d4cef523",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-9-Hard.gba",
       "native_frames": 362,
@@ -49,7 +49,7 @@
     },
     {
       "file": "Pokemon-Journey-TESTE.gba",
-      "rom_sha256": "83a8c566fffa287200c54ac4a963960de1e4d5add9ff832ebe253e2bad4d6340",
+      "rom_sha256": "d394be6a535ce8882a4b2fbe05212b8ec981e6a35e2072280e1d5e6946ee3b53",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-TESTE.gba",
       "native_frames": 362,

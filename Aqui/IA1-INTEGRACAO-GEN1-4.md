@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**IA 2 · [Rota 97, família e ciclistas](provas-ia2-gen1-4/ciclismo/README.md)** · Sobre o #306, aplicar [gen1-4-ciclismo](../mods/hoenn/gen1-4-ciclismo/README.md). Normal `e04c432f` e Hard `9144a794`. Preservar 96.12, as duas saídas ao norte da Rota 18, o acesso ao balcão de Cerulean, as variáveis `0x409D` e `0x40A1` e a entrega em casa. Reexportar o ZIP e as duas ROMs juntas.
+
 **IA 4 · [Surf de Six Island e Hoenn](../mods/hoenn/gen1-4-surf-122-sevii/README.md)** · Depois do #305, aplicar `gen1-4-surf-122-sevii`. Normal `800ee7cd` e Hard `9ad47235`. O player lê o novo Atlas da mesma etapa. Incluir o ZIP do Porymap `e2228e13` junto com o par.
 
 **IA 5 · [Rotas 26 a 96](ia5-camaras-e-treino/rotas-surf/README.md)** · Após o #304, aplicar [gen1-4-rotas-surf](../mods/hoenn/gen1-4-rotas-surf/README.md). Normal `e2740758` e Hard `49f3a8df`. Preservar a chamada em `0x1A6FAE`, a faixa de `0x523200` até antes de `0x524400` e os nomes do Atlas em `0x4E24C8`.

@@ -1,5 +1,9 @@
 # AiKalicaAiCrlBR
 
+**Gen 1–4 · [Rota 97 e Casa dos Ciclistas](Aqui/provas-ia2-gen1-4/ciclismo/README.md)**
+
+A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao chegar à curva da Rota 26, siga ao norte para Celadon ou a leste para Vermilion. Depois de escolher o inicial, fale com seu pai em casa para receber a Good Rod e a Mach Bike. Em Littleroot, fale com sua mãe. Com seis insígnias, as antigas lojas de Mauville e Cerulean oferecem desafios independentes. Vença os seis ciclistas e o vendedor para ganhar cinco Star Pieces por casa.
+
 **[Gen 1–4 · Mirage Island e rotas de Surf](docs/design/surf-122-sevii/README.md)** · A Mirage Island está sempre disponível na Rota 130. O Atlas mostra o caminho em volta do Monte Pira e a ligação de Six Island com a Rota 72.
 
 **[Gen 1–4 · Guia das Rotas 26 a 96](Aqui/ia5-camaras-e-treino/rotas-surf/README.md)** · O mapa, os avisos de entrada, as placas e os diálogos usam os números das rotas de Surf. A Rota 26 liga Celadon e Vermilion. A Rota 38 passa por Petalburg.

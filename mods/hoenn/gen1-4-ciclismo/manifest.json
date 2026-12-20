@@ -1,0 +1,36 @@
+{
+  "arquivos": [
+    "data/layouts/J1836/map.bin",
+    "data/layouts/J1837/border.bin",
+    "data/layouts/J1837/map.bin",
+    "data/layouts/J509/map.bin",
+    "data/layouts/layouts.json",
+    "data/maps/CeruleanCity_BikeShop_Frlg/map.json",
+    "data/maps/CeruleanCity_BikeShop_Frlg/scripts.inc",
+    "data/maps/JourneyCeladonChannel/map.json",
+    "data/maps/JourneyCyclingChannel/map.json",
+    "data/maps/JourneyCyclingChannel/scripts.inc",
+    "data/maps/MauvilleCity_BikeShop/map.json",
+    "data/maps/MauvilleCity_BikeShop/scripts.inc",
+    "data/maps/Route18_Frlg/map.json",
+    "data/maps/map_groups.json",
+    "graphics/journey/atlas1.png",
+    "graphics/journey/atlas2.bin",
+    "graphics/journey/atlas2.png",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "e04c432f6799d8f9762a6e356dff2e8dc0a8dda901ad75917877c6a6c4ea02cd",
+    "parent_sha256": "800ee7cd1a4090ddb6b5ef28190b5b1c0dc720eebfac17bf897d1deaa227e101",
+    "Normal_sha256": "65d134d67f09d5bb8cb0fd87c43ec0609c5df2c1911e6c02c20a4f528da78393",
+    "Normal-volta_sha256": "480323e03329c4251b313b86a6009c75123bb991fe66debc78e0128f5592b6d2",
+    "atlas_sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
+  },
+  "Hard": {
+    "rom_sha256": "9144a794fe4f55054b506c3ca87b14f8f279ab666058886c84cb8037f945775a",
+    "parent_sha256": "9ad47235ff90b2b1431da4a6ce85a209a9dbad1b06b83c4a56d3b2c5e4efd67c",
+    "Hard_sha256": "fdf00582c8f670b11eadaa9fe205881b3012d2dab6e13b223ef4ce4a5c5d195c",
+    "Hard-volta_sha256": "f48be74bd60539fed3f41f10272f4ee3236cd6a96a9b2ea07b1e381d25bb85bc",
+    "atlas_sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
+  }
+}

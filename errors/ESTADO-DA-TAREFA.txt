@@ -1,3 +1,11 @@
+**IA 2 · [Rota 97 e Casa dos Ciclistas](../mods/hoenn/gen1-4-ciclismo/README.md) · 20/12/2026** · Integração sobre o PR #306, `4ece702`.
+
+> Aqui deve ter uma nova rota de surf ligando a rota em L que liga celadon a vermilion. Essa rota de surf deve ser feita nos novos moldes, com porymap. Além disso, aí tem a ciclying road né? Pra melhorar, o pai do personagem dará a bicicleta junto com a vara de pesca, assim, o jogo não tá especificando quando interage com o pai, que é o pai que tá falando, não tem Dad também..  Como a loja de bicicleta fica inútil com isso, faça essas lojas de bike serem uma casa de batalhas contra ciclistas, 6 ciclistas após concordar com o desafio, e o 7° que é o vendedor te dará 5 star piece se chegar até ele e ganhar dele. Esse desafio só está liberado após ganhar 6 insígnias. Cuidado que tem outra ia, fazendo outras coisas de mapa.
+
+A marca do Atlas foi interpretada como a margem da Rota 18 junto a Fuchsia. O Porymap editou J509, J1836 e J1837. [Provas no mGBA](../Aqui/provas-ia2-gen1-4/ciclismo/README.md) e [hashes das ROMs e do Atlas](../mods/hoenn/gen1-4-ciclismo/manifest.json) cobrem a Normal `e04c432f` e a Hard `9144a794`. Preservar a Mirage Island e as passagens da IA 4. O pai entrega a bicicleta e a vara, com a exceção de Littleroot. A sexta insígnia libera os dois circuitos. A vitória sobre o vendedor vale cinco Star Pieces por loja.
+
+O teste acelerado verifica a progressão e o pagamento. A dificuldade com equipes comuns continua em avaliação. A próxima integração deve partir deste par após o merge, atualizar também o projeto Porymap e conferir a publicação no Pages.
+
 **IA 4 · [Surf e Mirage Island](../mods/hoenn/gen1-4-surf-122-sevii/README.md)** · Base #305, `7b6b476`.
 
 > Esse pedaço aqui onde tá o cursor, esse quadrado, é uma rota de surf. Por que não está marcado? Deve ter uma rota de surf também, onde tá o outro cursor na segunda foto, naquela seevii island, ligando a rota de surf principal ao lado, faça nos novos moldes estabelecidos com porymap.
