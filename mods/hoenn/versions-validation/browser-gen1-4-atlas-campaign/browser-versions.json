@@ -3,8 +3,8 @@
   "checks": [
     {
       "file": "Pokemon-Journey-Gen1-4-Normal.gba",
-      "rom_sha256": "e13b3d00b371cc42124a24b39307cafe048382bfcf5bfcd5460acbe53a1e5238",
-      "download_sha256": "e13b3d00b371cc42124a24b39307cafe048382bfcf5bfcd5460acbe53a1e5238",
+      "rom_sha256": "3153433173c527e120cfc94ce7aac075a619ac0da76c52403a699f3b34c7d457",
+      "download_sha256": "3153433173c527e120cfc94ce7aac075a619ac0da76c52403a699f3b34c7d457",
       "atlas": {
         "file": "atlas-gen1-4.png",
         "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
@@ -17,15 +17,15 @@
     },
     {
       "file": "Pokemon-Journey-Gen1-4-Hard.gba",
-      "rom_sha256": "daa9ed1ae1e6190332665d2572c493ce37eefaf420816347ab0409c4aa92c621",
-      "download_sha256": "daa9ed1ae1e6190332665d2572c493ce37eefaf420816347ab0409c4aa92c621",
+      "rom_sha256": "6c2a669d4086741e90b89828498fe2b084b5bbc81ad35514ce92340209a56706",
+      "download_sha256": "6c2a669d4086741e90b89828498fe2b084b5bbc81ad35514ce92340209a56706",
       "atlas": {
         "file": "atlas-gen1-4.png",
         "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
       },
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-4-Hard.gba",
-      "native_frames": 362,
+      "native_frames": 363,
       "exported_native_state_bytes": 528472,
       "distinct_save_identity": true
     },
@@ -43,7 +43,7 @@
       "rom_sha256": "2e144445b4f4cde3c6103d7aa0a7ac6feec067cca850c9723ff9d7f216b2f9b8",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-9-Hard.gba",
-      "native_frames": 363,
+      "native_frames": 362,
       "exported_native_state_bytes": 528472,
       "distinct_save_identity": true
     },
@@ -52,7 +52,7 @@
       "rom_sha256": "83a8c566fffa287200c54ac4a963960de1e4d5add9ff832ebe253e2bad4d6340",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-TESTE.gba",
-      "native_frames": 362,
+      "native_frames": 364,
       "exported_native_state_bytes": 528472,
       "distinct_save_identity": true
     }
