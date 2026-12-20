@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Rota 97 · Margens do canal](docs/design/margens-naturais/README.md)** · A mata agora tem chão e praia nas duas margens. As oito passagens de Surf continuam abertas. [Montagem](mods/hoenn/gen1-4-margens-naturais/README.md)
+
 **Gen 1–4 · [Saída da Rota 104](Aqui/provas-gen1-4/ia3/saida-104/README.md) e [costa de Vermilion](Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md)**
 
 Use Surf à esquerda do barco do Sr. Briney. A abertura de cinco casas leva à Rota 38 pelo braço já desenhado no Atlas. Na Rota 97, as pedras acompanham a curva da praia e a mata tem copas sobre a água. Em Vermilion, o limite do mar encosta nos faróis do cais.

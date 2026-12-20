@@ -1,5 +1,7 @@
 # IA 4 · Ginásios, estojo e passagens da Gen 1–4
 
+**[Rota 97 · Margens do canal](../../../docs/design/margens-naturais/README.md)** · O mGBA abriu baterias do #307 e do #308 dos dois lados, confirmou dez bloqueios, 16 travessias seguidas com zero buffers pendentes por edição e o retorno pelo menu em Surf. [Montagem](../../../mods/hoenn/gen1-4-margens-naturais/README.md)
+
 **[Six Island e Hoenn](../../../docs/design/surf-122-sevii/README.md)** · Em cada [edição](../../../mods/hoenn/gen1-4-surf-122-sevii/README.md), 277 passos, 13 travessias e 26 leituras da divisa. O teste de Continue cobre o antigo recife, o canal, a grama da Mirage Island e o retorno ao mar.
 
 **17/12 · [Consulta das 24 insígnias](guia-insignias/README.md).** Normal `78a573e4` e Hard `0e728a35`. Os testes do cartão usam o save do #266 sem deslocamento. As setas consultam cada quadro e mostram o líder, o local e a situação.

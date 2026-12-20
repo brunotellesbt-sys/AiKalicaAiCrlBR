@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Rota 97 · Margens do canal](../docs/design/margens-naturais/README.md)** · No Porymap 6.3.1, abra `JourneyCyclingChannel` em (23, 75). As copas ficam sobre grama, com areia e espuma nas duas margens. As oito colunas de Surf permanecem livres. O ZIP e as duas ROMs contêm a mesma grade. [Montagem](../mods/hoenn/gen1-4-margens-naturais/README.md)
+
 **[Passagem entre as Rotas 104 e 38 e acabamento de Kanto](../mods/hoenn/gen1-4-saida-104/README.md)** · Abra Route104 em (0,47) e JourneyAtlasSea393 em (31,20). A conexão oeste usa +27 e a volta usa −27. Em JourneyCyclingChannel confira a praia em (26,58), o recife em (33,62) e as copas na saída sul. Em VermilionCity_Frlg, a linha 33 encosta nos faróis e mantém o acesso ao terminal.
 
 **[Rota 97 e Casa dos Ciclistas](../mods/hoenn/gen1-4-ciclismo/README.md)** · Abra `JourneyCyclingChannel` (96.12, J1837) entre `JourneyCeladonChannel` (96.9, J1836) e `Route18_Frlg` (37.36, J509). A outra saída norte da Rota 18 leva à Cycling Road. Nas duas lojas, o vendedor tem ID local 1 e os ciclistas usam 2 a 7. O projeto inclui as conexões, os eventos e os dois níveis de zoom do Atlas.
