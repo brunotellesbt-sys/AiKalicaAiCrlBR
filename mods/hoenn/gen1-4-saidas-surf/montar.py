@@ -263,12 +263,12 @@ def edit(folder, game, entries):
             common["edit"](folder, game.lids[key], game.names[key], rows)
 
 
-def refresh_view(rom, entries, game):
+def refresh_view(rom, entries, game, source=0x51EF00):
     # Reaproveita o leitor de Continue do #308 e as linhas já instaladas.
     # A janela de câmera inclui sete casas dos mapas vizinhos.
     pointer = 0x51EE24
     table = 0x520000
-    if unpack_from("<I", rom, pointer)[0] != ROM + 0x51EF00:
+    if unpack_from("<I", rom, pointer)[0] != ROM + source:
         raise ValueError("Tabela de câmera diferente")
     extra = run_path(str(HERE.parent / "gen1-4-mar-aberto/montar.py"))["tables"](
         entries, game
@@ -287,7 +287,7 @@ def refresh_view(rom, entries, game):
         while True:
             (key,) = unpack_from("<H", src, pos)
             if key == 0xFFFF:
-                break
+                return pos + 2
             (size,) = unpack_from("<H", src, pos + 2)
             pos += 4
             for _ in range(size):
@@ -296,7 +296,7 @@ def refresh_view(rom, entries, game):
                 pos += 3
             pos += size % 2
 
-    append(rom, 0x51EF00)
+    old_end = append(rom, source)
     append(extra, 0)
     out = bytearray(pack("<H", len(pairs)))
     for pair in pairs:
@@ -304,7 +304,9 @@ def refresh_view(rom, entries, game):
     for key, stream in maps.items():
         out += pack("<HH", key, len(stream) // 3) + stream + bytes(len(stream) % 2)
     out += b"\xff\xff"
-    if table + len(out) > 0x522000 or any(rom[table : table + len(out)]):
+    # A partir do #312 a tabela já ocupa o destino. Só a extensão precisa estar livre.
+    free = old_end if source == table else table
+    if not free <= table + len(out) <= 0x522000 or any(rom[free : table + len(out)]):
         raise ValueError("Sem espaço na reserva de câmera")
     rom[table : table + len(out)] = out
     pack_into("<I", rom, pointer, ROM + table)
