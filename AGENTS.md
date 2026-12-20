@@ -18,6 +18,8 @@
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 
+**20/12 · IA 1 · [Divisas de Surf e Ilha 5](mods/hoenn/gen1-4-divisas-mar/README.md)** · Após o #315, Normal `be328801` e Hard `bdc8e24e`. Preservar as bordas de J650 e J651 e a leitura em `0x151786` com a tabela em `0x479B00`.
+
 **20/12 · IA 2 · [Poké Mart de Pallet](mods/hoenn/gen1-4-mart-pallet/README.md)** · Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`. Após o #314, manter a quinta porta de Pallet (37.0), o interior 96.13, o ponteiro em `0x51E0B4` e a reserva `0x524300–0x5243FF`. O porto continua na quarta porta.
 
 **20/12 · IA 1 · [Travessia de Celadon e cais de Vermilion](mods/hoenn/gen1-4-trava-celadon/README.md)** · Após o #313, Normal `31534331` e Hard `6c2a669d`. Preservar o adaptador de J1836 e J487 em `0x51AAA0` e as duas fileiras de acabamento em J486, x=21–25, y=38–39.

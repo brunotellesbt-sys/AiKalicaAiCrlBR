@@ -1,0 +1,18 @@
+{
+  "arquivos": [
+    "data/layouts/J650/border.bin",
+    "data/layouts/J651/border.bin"
+  ],
+  "Normal": {
+    "rom_sha256": "be3288010c7d3d8db82e64e884662e7235af75f1f667356ba9a1679414337858",
+    "parent_sha256": "d7a7ff23ec999668de8fda8d22212b580ea5010428eec81433b549fbd89e36c2",
+    "Normal_sha256": "e41999cc39ae0c2aa781c71c3ceb33754293b35f4fc11ce9c7056ef37bb9303d",
+    "Normal-volta_sha256": "098028bd282cbdad8c9ba783e5f619ae7d3f8ce105bd9bb6ed08f5a6a5f39463"
+  },
+  "Hard": {
+    "rom_sha256": "bdc8e24e8d86c561f33feb5ebcd035d9f6faec44ce68bc3a5f00d1e1bd0f5acc",
+    "parent_sha256": "02f14c70ff975fae06403640ab2a39b2b28690d705bcfa6d9c1da33c5e1fc57e",
+    "Hard_sha256": "063372a20c6a026cc0f5e9acc88dd6a6775d3362b769560b7b8c3e5710208007",
+    "Hard-volta_sha256": "774972e0544a8f234a270b305eb7f6723359da6ef97e4984fde141efcb478d6a"
+  }
+}

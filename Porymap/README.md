@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**20/12 · IA 1 · [Divisas de Surf e Ilha 5](../mods/hoenn/gen1-4-divisas-mar/README.md)** · Após o #315, Normal `be328801` e Hard `bdc8e24e`. Preservar as bordas de J650 e J651 e a leitura em `0x151786` com a tabela em `0x479B00`.
+
 **20/12 · IA 2 · [Poké Mart de Pallet](../mods/hoenn/gen1-4-mart-pallet/README.md)** · Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`. A fachada altera 26 casas de J481. A quinta porta de PalletTown_Frlg leva a PalletTown_Mart_Frlg (96.13). O interior usa J450 sem alterações nas demais lojas.
 
 **20/12 · IA 1 · [Travessia de Celadon e cais de Vermilion](../mods/hoenn/gen1-4-trava-celadon/README.md)** · Após o #313, Normal `31534331` e Hard `6c2a669d`. Preservar o adaptador de J1836 e J487 em `0x51AAA0` e as duas fileiras de acabamento em J486, x=21–25, y=38–39.

@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Contorno de Surf e Ilha 5](mods/hoenn/gen1-4-divisas-mar/README.md)** · Normal `be328801` e Hard `bdc8e24e`. O contorno continua visível ao cruzar os canais. Five Isle Meadow e Memorial Pillar agora mostram o limite de Surf.
+
 **[Gen 1–4 · Celadon e Vermilion](mods/hoenn/gen1-4-trava-celadon/README.md)** · Normal `31534331` e Hard `6c2a669d`. Corrigimos o travamento ao cruzar o canal de Celadon e prolongamos o piso do cais de Vermilion. Carregue a partida pelo Continue.
 
 **[Gen 1–4 · Portos e encostas de Sevii](mods/hoenn/gen1-4-ilha1/README.md)** · Normal `e13b3d00` e Hard `daa9ed1a`. Corrigimos o contorno das Ilhas 1, 2, 4 e 6 e retiramos o ramal acima de Icefall Cave do mapa. Se salvou atrás das pedras, use Continue pelo menu do jogo.
