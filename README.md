@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Praias das ilhotas](Aqui/ia6-kanto/ilhotas/README.md)** · Seis ilhotas menores ficaram só com areia. Nas maiores, a relva baixa separa a grama alta da praia. Normal `32bb13fd` e Hard `716557e1`.
+
 **[Gen 1–4 · Grama nas ilhotas](mods/hoenn/gen1-4-ilhotas/README.md)** · Em 13 ilhotas do Atlas, os encontros terrestres passaram da areia para a grama alta. Após o #301, Normal `b0798804` e Hard `c3c48f57`.
 
 **[Gen 1–4 · Nadador de Sea 31](mods/hoenn/gen1-4-nadador/README.md)** · O nadador agora está dentro do canal ao sul de Three Isle Port. A passagem à direita dá acesso à água da enseada. Para reencontrá-lo com um save antigo, use Continue no menu do jogo.

@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Ilhotas do Atlas](../Aqui/ia6-kanto/ilhotas/README.md)** · Em 93.20 (11,11), o canto externo 0x1AC desenhava água dentro da areia. Usar 0x1AD quando só a diagonal toca a água. Em 90.64, pintar todo o miolo disponível deixava uma faixa de três casas. A ilha agora comporta uma moita com praia em volta. O mGBA confirmou o desembarque e a retomada nas duas ROMs.
+
 **19/12 · IA 1 · [Nadador de Sea 31](../mods/hoenn/gen1-4-nadador/README.md)** · Após o #300, Normal `beb939fb` e Hard `7ea78ebd`. Em 90.66, preservar o evento 1 em (5,9), o acesso pela direita em x=6, y=10–16 e a migração de saves em `0x478080`. O Continue mantém o jogador na posição salva.
 
 **19/12 · IA 1 · [Saída sul de Three Isle Port](../mods/hoenn/gen1-4-sea31/README.md)** · Após o #299, Normal `27807410` e Hard `f9b66197`. Manter as conexões recíprocas 37.49 ↔ 90.66, as grades J643 e J1182, a faixa navegável no Atlas e o código em `[0x477F00, 0x478080)`. A travessia reutiliza os gráficos primários para evitar o acúmulo de 20 KiB por passagem.

@@ -1,3 +1,9 @@
+**IA 6 · [Praias das ilhotas](../Aqui/ia6-kanto/ilhotas/README.md)** · Revisão sobre o #302.
+
+> Agora tem grama nas ilhotas, mas elas não estão coerentes com os tiles das ilhotas e tá muito feio, algumas muito pequenas, com 4 tiles de grama, nem fazem sentido ter grama, mas melhora a coerência pfvr, pra que fique natural. Tem algumas ilhotas tbm que parece que fica entrando água na ilhota.
+
+Concluídas as moitas, a areia e as curvas de espuma nas [18 grades](../docs/design/ilhotas/README.md). [Montagem](../mods/hoenn/gen1-4-praias-ilhotas/README.md) após o #302, Normal `32bb13fd` e Hard `716557e1`. O mGBA confirmou 379 células, 33 trajetos de ida e volta por edição e o Continue em 90.60 e 90.64. A [lista de revisão](../docs/AVISO-REVISAO-PORYMAP-SURF.md) permanece parcial. Retomar as Rotas 13 a 15 no próximo lote, preservando os trechos aprovados.
+
 **[Gen 1–4 · Grama nas ilhotas](../mods/hoenn/gen1-4-ilhotas/README.md)** · Em 13 ilhotas do Atlas, os encontros terrestres passaram da areia para a grama alta. Após o #301, Normal `b0798804` e Hard `c3c48f57`.
 
 **19/12 · IA 1 · [Nadador de Sea 31](../mods/hoenn/gen1-4-nadador/README.md)** · Após o #300, Normal `beb939fb` e Hard `7ea78ebd`. Em 90.66, preservar o evento 1 em (5,9), o acesso pela direita em x=6, y=10–16 e a migração de saves em `0x478080`. O Continue mantém o jogador na posição salva.
