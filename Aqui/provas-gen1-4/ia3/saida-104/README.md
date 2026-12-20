@@ -37,3 +37,14 @@ Na primeira montagem, a 16ª coluna da janela de desenho substituía os últimos
 | ![Mata à esquerda](https://raw.githubusercontent.com/brunotellesbt-sys/AiKalicaAiCrlBR/8bf14f1f88f87aa4c50967070bf56db7a65f86ee/Aqui/provas-gen1-4/ia3/saida-104/Normal/R47-durante.png) | ![Mar preservado durante a rolagem](Normal/R47-durante.png) |
 
 O teste `test_return_scroll_keeps_the_departing_sea_column` compara as cores das seis colunas de pixels à esquerda abaixo da placa nas fileiras 45 a 49. Ele rejeitou os dez retornos anteriores, inclusive na Hard. Agora a faixa contém somente as cores da água e dos recifes.
+
+## Ensaio adicional da rotina de Continue
+
+O [ensaio em ARM](ensaio_continue.py) executa as instruções da ROM até a entrada da rotina anterior de Continue. Para testar os limites da correção, ele varia coordenadas, altura e janela de visão em cópias na memória. Os arquivos de SAVE permanecem intactos. Os números abaixo contam cenários sintéticos por edição, inclusive combinações de controle fora da água. As partidas com reinício completo estão nas tabelas do mGBA.
+
+| Trecho | Cenários por edição | Resultado em Normal e Hard |
+|---|---:|---|
+| [Vermilion](../recifes-vermilion/README.md), todas as colunas de y=32 a 39, alturas 1 e 3 | 768 | 288 resgates para água livre no mesmo lado do cais. A segunda chamada manteve a posição, os objetos e a janela de visão. Os outros 480 cenários mantiveram a posição inicial. |
+| Rota 104, x=0 a 10, y=36 a 59, com e sem recife antigo | 528 | 162 janelas ainda continham a barreira na posição da abertura. Só essas foram descartadas. O jogador permaneceu no mesmo lugar em todos os casos. |
+
+Para reproduzir em um ambiente Python com Unicorn 2.1.4, a partir da raiz do projeto, execute `python3 Aqui/provas-gen1-4/ia3/saida-104/ensaio_continue.py`.

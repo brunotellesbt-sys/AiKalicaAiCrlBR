@@ -30,3 +30,5 @@ O [roteiro](campo.py) usa a infraestrutura de teste do projeto para criar seis b
 | Hard | [6 baterias](Hard/antes.json) | [42 ações](Hard/depois.json) | [Farol leste](Hard/sul-retorno.png) |
 
 [Saída da Rota 104](../saida-104/README.md) · [Montagem, hashes e reprodução](../../../../mods/hoenn/gen1-4-saida-104/README.md) · [Regressões](../../../../tools/hoenn/test_gen1_4_recifes_vermilion.py)
+
+O [ensaio da rotina de Continue](../saida-104/README.md#ensaio-adicional-da-rotina-de-continue) cobre também os limites da faixa bloqueada e a repetição da recuperação em memória.
