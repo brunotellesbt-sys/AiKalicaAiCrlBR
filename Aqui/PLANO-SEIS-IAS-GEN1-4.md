@@ -11,7 +11,9 @@
 >
 > **Nenhuma IA precisa acompanhar os testes ou o merge até o final.** Enviem o link do PR com o que foi conferido e o que ficou pendente. A entrega pode ocorrer enquanto a CI roda.
 
-**[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. IA 6 sobre #318. A saída de Six para a Rota 72 em J638 e J654 mantém a barreira oeste do #313. O embarque continua ao lado do piso do cais. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](ia6-kanto/acabamento-portos/README.md)
+**[Six Island e Water Path](../docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.
+
+**[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. IA 6 sobre #318. A saída de Six para a Rota 72 em J638 e J654 mantém a barreira oeste do #313. O embarque continua ao lado do piso do cais. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](ia6-kanto/acabamento-portos/README.md)
 
 **[Gen 1–4 · Diálogos em inglês](ia5-camaras-e-treino/dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. IA 5 concluiu as 63 correções de idioma sobre o #316. Para as seis IAs, manter em inglês toda nova fala, placa ou dica exibida no jogo.
 

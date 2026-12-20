@@ -1,4 +1,8 @@
-**[IA 3 · Ilha 2 e Atlas](../mods/hoenn/gen1-4-surf-ilha2/README.md)** · #324 sobre #323. Normal `9dac2f76` e Hard `e130a0d0`. O ensaio de campo usa os dois saves do #323 em cada edição. A rota física da Rota 97 e a de Kindle Road já existiam. O traço incompleto afetava apenas o Atlas. [Relatórios de diagnóstico](../Aqui/provas-gen1-4/ia3/padroes-tiles/README.md).
+**IA 6 · Six Island e Water Path após o #324 · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`**
+
+> Eu pedi no big map a rota de surf porque esse caminho existe. Não pra alterar nada ali. O caminho já existe. Desfaz isso e volte essa parte ao que era antes, se vira
+
+As duas grades voltaram à versão anterior ao #317. A rota do #306 no Big Map continua em 1× e 2×. Preservar a trilha de terra, o limite do porto e as encostas. Os demais ajustes do #317 e do #320 continuam em vigor. O Continue usa `0x47AA00–0x47ABFF` na área liberada de J638 e chama o código do #320. [Antes e depois](design/water-path-original/README.md) · [Montagem](../mods/hoenn/gen1-4-water-path-original/README.md) · [mGBA](../Aqui/ia6-kanto/water-path-original/README.md)
 
 **IA 6 · PR #317 sobre o #318 · [Aviso permanente #319](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/319)**
 

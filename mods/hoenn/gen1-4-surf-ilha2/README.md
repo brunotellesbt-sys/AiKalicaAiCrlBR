@@ -41,3 +41,5 @@ python3 tools/porymap/migrar.py conferir
 O ensaio prepara duas partidas na versão anterior, com posicionamento inicial, texto rápido e repelente. Reproduz o bloqueio em Surf em (14,15) e a falta de resposta na grama em (15,13). Em seguida usa os saves antigos nas duas edições novas. Verifica os 11 blocos carregados, os passos sob controle, os dois desembarques, as duas direções de embarque, o salvamento no menu e o retorno pelo Continue. A prova guarda os hashes de cada bateria gerada na execução. Uma nova execução pode produzir bytes de save diferentes.
 
 O percurso no emulador fica restrito à Ilha 2. Para as rotas que tiveram só o desenho alterado, conferimos a grade das ROMs e o mapa aberto no menu. Os [relatórios da ferramenta](../../../Aqui/provas-gen1-4/ia3/padroes-tiles/README.md) incluem o ensaio histórico sobre o #314. As capturas desta pasta usam o #323 e a nova montagem.
+
+O [relatório de navegador do #324](provas/browser-324.json) corresponde às ROMs desta camada. O #321 acrescentou a restauração de Water Path depois dela. Para testar o #324 isoladamente, use as ROMs em OUT/roms geradas pelo comando de montagem acima.

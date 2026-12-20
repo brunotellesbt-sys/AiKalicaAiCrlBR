@@ -1,6 +1,6 @@
 # AiKalicaAiCrlBR
 
-**[Gen 1–4 · Desembarque na Ilha 2](mods/hoenn/gen1-4-surf-ilha2/README.md)** · Normal `9dac2f76` e Hard `e130a0d0`. Na margem ao lado do píer, suba na grama e use A para voltar à água. O [Atlas](mods/hoenn/gen1-4-surf-ilha2/atlas.png) mostra a curva da Rota 97 e o mar entre as praias de Kindle Road.
+**[Six Island e Water Path](docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.
 
 **[Água da Ilha 5 na entrada da Rota 69](docs/design/agua-ilha5/README.md)** · Gen 1–4 Normal `a678d4f2` e Hard `0a861fca`. A água mantém a mesma cor ao passar pelo barco.
 
@@ -8,7 +8,7 @@
 
 **[Ilha 5 e ponte de Vermilion](docs/design/ilha5/README.md)** · Gen 1–4 Normal `9ae76951` e Hard `10a5cb3a`. As pedras seguem o contorno em uma fileira e os barcos permanecem visíveis na travessia.
 
-**[Portos e rival por insígnias](docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](Aqui/ia6-kanto/acabamento-portos/README.md)
+**[Portos e rival por insígnias](docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](Aqui/ia6-kanto/acabamento-portos/README.md)
 
 **[Gen 1–4 · Diálogos em inglês](Aqui/ia5-camaras-e-treino/dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. As falas da família, dos ciclistas, de Eren e Luffy, os textos da Rota 26 e as dicas da Pokédex foram traduzidos para o inglês.
 

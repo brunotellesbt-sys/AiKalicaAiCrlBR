@@ -1,5 +1,7 @@
 # Gen 1–4 · Portos, ilhas e marcos do rival
 
+> **Histórico do #317.** A [restauração de Six Island e Water Path](../../../docs/design/water-path-original/README.md) retirou a extensão do cais, o canal e a ponte descritos abaixo. O traço do Big Map permanece.
+
 [Antes e depois](../../../docs/design/acabamento-portos/README.md) · [mGBA e regressões](../../../Aqui/ia6-kanto/acabamento-portos/README.md) · [Manifesto e somas](manifest.json) · [Porymap](../../../Porymap/README.md)
 
 ## Montagem
