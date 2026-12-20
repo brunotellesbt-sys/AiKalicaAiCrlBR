@@ -23,7 +23,7 @@ FireRun = run_path(str(FIRE / "provar.py"))["FireRun"]
 PROOF = ROOT / "Aqui/provas-gen1-4/ia3/recifes-vermilion"
 
 
-def prove(bridge, roms, out, ed):
+def prove(bridge, roms, out, early, ed):
     c = ctypes.CDLL(str(bridge.resolve()))
     c.image.restype = ctypes.c_void_p
     c.read32.restype = ctypes.c_uint32
@@ -97,32 +97,40 @@ def prove(bridge, roms, out, ed):
                 c.stop()
             last = folder / "anterior.sav"
             last.write_bytes(previous.read("retorno.sav"))
-        # No #310, salvar de novo com a câmera já voltada para a Rota 97.
+        # Também cobrir saves do primeiro par do PR, commit 22ae8ed.
         prior = folder / "anterior.gba"
         prior.write_bytes(build["parent"](data, ed))
-        g = FireRun(c, prior, last, folder, 0x081A7A31)
-        c.write16(c.read32(0x030052CC) + 0x2198 + 2 * 0x21, 500)
-        for x, y, key in [(24, 75, 16), (25, 75, 16)] + [
-            (25, y, 128) for y in range(76, 81)
-        ]:
-            start = g.location(), g.position()
-            g.press(key, 7, 44)
-            if start == (g.location(), g.position()):
+        first = early / rom.name
+        intermediate = folder / "primeira.sav"
+        report["primeira_rom"] = sha256(first.read_bytes()).hexdigest()
+        for version, source in (("310", prior), ("311", first)):
+            g = FireRun(c, source.resolve(), last, folder, 0x081A7A31)
+            if version == "311":
+                assert (*g.location(), *g.position()) == (96, 12, 23, 75)
+                g.save_continue(intermediate)
+            c.write16(c.read32(0x030052CC) + 0x2198 + 2 * 0x21, 500)
+            for x, y, key in [(24, 75, 16), (25, 75, 16)] + [
+                (25, y, 128) for y in range(76, 81)
+            ]:
+                start = g.location(), g.position()
                 g.press(key, 7, 44)
-            assert (*g.location(), *g.position()) == (
-                (96, 12, x, y) if y < 80 else (37, 36, 57, 0)
-            )
-        save = folder / "divisa-310.sav"
-        report["baterias"]["divisa-310"] = g.save_continue(save)
-        c.stop()
+                if start == (g.location(), g.position()):
+                    g.press(key, 7, 44)
+                assert (*g.location(), *g.position()) == (
+                    (96, 12, x, y) if y < 80 else (37, 36, 57, 0)
+                )
+            save = folder / f"divisa-{version}.sav"
+            report["baterias"]["divisa-" + version] = g.save_continue(save)
+            c.stop()
+            g = FireRun(c, rom.resolve(), save, folder, 0x081A7A31)
+            verify(25, 80)
+            photo("canto-" + version)
+            c.stop()
         prior.unlink()
-        g = FireRun(c, rom.resolve(), save, folder, 0x081A7A31)
-        verify(25, 80)
-        photo("canto-310")
-        c.stop()
         for version, old in (
             ("307", PROOF / ed / "mata-antes.sav"),
             ("308", PROOF / ed / "mata-retorno.sav"),
+            ("311", intermediate),
             ("310", last),
         ):
             g = FireRun(c, rom.resolve(), old, folder, 0x081A7A31)

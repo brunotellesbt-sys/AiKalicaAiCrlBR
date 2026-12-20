@@ -1,6 +1,6 @@
 # Onde começar com as seis IAs da Gen 1–4
 
-**[Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · IA 2 · Normal `8a9aa98a` e Hard `f879ba74`. As encostas acompanham o canal. A mata maior conserva a composição aprovada pelo autor. [Provas no mGBA](provas-ia2-gen1-4/encostas-mata/README.md)
+**[Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · IA 2 · Normal `d6485cb9` e Hard `be657b92`. As encostas acompanham o canal. A mata maior conserva a composição aprovada pelo autor. [Provas no mGBA](provas-ia2-gen1-4/encostas-mata/README.md)
 
 **IA 3 · [Rota 104 e Rota 38](provas-gen1-4/ia3/saida-104/README.md) · [Rota 97 e Vermilion](provas-gen1-4/ia3/recifes-vermilion/README.md)** · Sobre o #307, aplicar [gen1-4-saida-104](../mods/hoenn/gen1-4-saida-104/README.md) após `gen1-4-ciclismo`. Normal `dd6fbadf` e Hard `28f81109`. Preservar a ligação J20 ↔ J1514, o contorno de J1837 e o limite de J486 em y=33. O Atlas mantém o traçado existente.
 

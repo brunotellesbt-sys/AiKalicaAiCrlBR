@@ -9,7 +9,7 @@ from struct import unpack_from
 from unittest import TestCase
 from zipfile import ZipFile
 
-from PIL import Image
+from PIL import Image, ImageChops
 from gen1_4_downloads import rom_at_layer
 from water_path_saves import FLAGS, PAYLOAD, slots
 
@@ -47,11 +47,11 @@ class Encostas(TestCase):
                     for x, (t, u) in enumerate(zip(a, b))
                     if t != u
                 ]
-                self.assertEqual(len(changes), 83)
+                self.assertEqual(len(changes), 84)
                 self.assertEqual(changes, BUILD["cells"](old))
                 self.assertEqual(
                     [item for item in changes if not item[2] & 0xC00],
-                    [(27, 73, 0x112B, 0x1239)],
+                    [(27, 73, 0x112B, 0x123E)],
                 )
                 for x, y, t, u in changes:
                     self.assertEqual(t & 0xFC00, u & 0xFC00)
@@ -59,19 +59,20 @@ class Encostas(TestCase):
                 for addr in ART["PRIMARY"]:
                     a = pointer(rom, addr + 16)
                     self.assertEqual(
-                        rom[a + 4 * 0x239 : a + 4 * 0x23A],
+                        rom[a + 4 * 0x23E : a + 4 * 0x23F],
                         prior[a + 4 * 0x12B : a + 4 * 0x12C],
                     )
-                    self.assertEqual(rom[a + 4 * 0x239], 0x15)
+                    self.assertEqual(rom[a + 4 * 0x23E], 0x15)
                 for lid in (509, 1837):
                     name = new.banks[lid, 0].split("_")[1]
                     a, b = (game.resources[name][0] for game in (old, new))
                     self.assertEqual(a[: 0x1E6 * 32], b[: 0x1E6 * 32])
-                    self.assertEqual(a[0x1F0 * 32 :], b[0x1F0 * 32 :])
+                    self.assertEqual(a[0x1EF * 32 :], b[0x1EF * 32 :])
 
     def test_copas_e_encostas(self):
         with (
             Image.open(DOCS / "depois.png") as expected,
+            Image.open(DOCS / "primeira.png") as first,
             Image.open(DOCS.parent / "margens-naturais/previa.png") as reference,
         ):
             for ed in ("Normal", "Hard"):
@@ -99,13 +100,30 @@ class Encostas(TestCase):
                                     old.crop(region).tobytes(),
                                     image.crop(region).tobytes(),
                                 )
-                    # Leitura dos dois centros amarelos e da árvore original.
-                    self.assertEqual(current[73][28:32], [0x63C, 0x62B, 0x62C, 0x533])
-                    self.assertEqual(current[74][27:31], [0x63D, 0x40F, 0x41E, 0x41F])
+                    # A correção do #311 só pode ocupar duas faixas de
+                    # 2 × 3 casas à direita. A árvore do meio é a referência.
+                    diff = ImageChops.difference(image, first.convert("RGB"))
+                    self.assertEqual(diff.getbbox(), (864, 144, 1056, 224))
+                    self.assertIsNone(diff.crop((928, 128, 992, 224)).getbbox())
                     self.assertEqual(
-                        current[75][26:34],
-                        [0x637, 0x63E, 0x63F, 0x630, 0x631, 0x40F, 0x40E, 0x635],
+                        current[73][27:33], [0x123E, 0x63C, 0x62B, 0x62C, 0x62D, 0x162E]
                     )
+                    self.assertEqual(
+                        current[74][27:33], [0x63D, 0x63A, 0x41E, 0x41F, 0x63F, 0x63A]
+                    )
+                    self.assertEqual(current[75][27:33], [0x630, 0x631] * 3)
+                    for x in (896, 1024):
+                        # Ponta e miolo da copa, seguidos do tronco visível.
+                        for y, ref, height, half in (
+                            (150, 134, 8, 2),
+                            (158, 142, 34, 10),
+                            (192, 192, 32, 10),
+                        ):
+                            actual = image.crop((x - half, y, x + half, y + height))
+                            source = old.crop(
+                                (960 - half, ref, 960 + half, ref + height)
+                            )
+                            self.assertEqual(actual.tobytes(), source.tobytes())
                     self.assertEqual(current[76][32:34], [0x41E, 0x41F])
                     box = (48, 178, 432, 326)
                     self.assertEqual(old.crop(box).tobytes(), image.crop(box).tobytes())
@@ -119,7 +137,6 @@ class Encostas(TestCase):
                         (15, 72),
                         (16, 73),
                         (17, 74),
-                        (32, 73),
                         (33, 74),
                     ):
                         self.assertEqual(current[y][x] & 1023, 0x232)
@@ -136,7 +153,7 @@ class Encostas(TestCase):
                 self.assertEqual(
                     info["rom"], sha256(rom_at_layer(ROOT, ed, PACK.name)).hexdigest()
                 )
-                self.assertEqual(info["celulas"], 83)
+                self.assertEqual(info["celulas"], 84)
                 self.assertEqual(info["buffers"], [0] * 16)
                 self.assertEqual(
                     info["travessias"], [[i, i + 32] for i in range(18, 26)]
@@ -144,7 +161,17 @@ class Encostas(TestCase):
                 self.assertCountEqual(
                     info["bloqueios"], [[i, j] for i in (18, 25) for j in range(75, 80)]
                 )
-                for v in ("307", "308", "310"):
+                self.assertEqual(
+                    info["baterias"]["311"], sha256(z.read("primeira.sav")).hexdigest()
+                )
+                self.assertEqual(
+                    info["primeira_rom"],
+                    {
+                        "Normal": "8a9aa98ab2ec799ae8da1d5ee909b37caf988ab069755c3662ebb98a47eb6162",
+                        "Hard": "f879ba742345f1315d84c5fcdee865a27d709c014912fb52313e4c59b8d8498a",
+                    }[ed],
+                )
+                for v in ("307", "308", "310", "311"):
                     save = z.read(f"divisa-{v}.sav")
                     self.assertEqual(
                         sha256(save).hexdigest(), info["baterias"]["divisa-" + v]

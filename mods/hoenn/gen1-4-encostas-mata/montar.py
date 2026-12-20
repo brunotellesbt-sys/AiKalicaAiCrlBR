@@ -58,13 +58,31 @@ def build(base, out):
         if changes != {"data/layouts/J1837/map.bin"}:
             raise ValueError(changes)
         tables = run_path(str(HERE.parent / "gen1-4-mar-aberto/montar.py"))["tables"]
-        extra = tables({ROUTE: rows}, game)
+        # O primeiro par publicado no PR (22ae8ed) também pode ter
+        # deixado a janela da mata no save. Só trocar IDs daquela janela.
+        early = {
+            (27, 73): 0x1239,
+            (31, 73): 0x533,
+            (32, 73): 0x1632,
+            (28, 74): 0x40F,
+            (31, 74): 0x401,
+            (32, 74): 0x634,
+            (27, 75): 0x63E,
+            (28, 75): 0x63F,
+            (31, 75): 0x40F,
+            (32, 75): 0x40E,
+        }
+        restore = [(x, y, early[x, y], new) for x, y, _, new in rows if (x, y) in early]
+        if len(restore) != len(early):
+            raise ValueError("Janela do primeiro par do #311 divergente")
+        additions = [tables({ROUTE: group}, game) for group in (rows, restore)]
         final = {}
         for ed, rom in prepared.items():
-            table = previous["extend_view"](rom, extra)
             data = bytearray(patch(rom, folder, changes))
             view = previous["VIEW"]
-            data[view : view + len(table)] = table
+            for extra in additions:
+                table = previous["extend_view"](data, extra)
+                data[view : view + len(table)] = table
             final[ed] = bytes(data)
         migrar.export(rebuilt, final)
         if migrar.differences(rebuilt, folder):

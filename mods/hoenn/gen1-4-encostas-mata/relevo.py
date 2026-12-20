@@ -27,14 +27,14 @@ def check_slots(game):
         keys.update(game.banks[lid, i].split("_")[1] for i in (0, 1))
     for key in keys:
         if any(
-            FIRST <= n & 1023 < FIRST + 10
+            FIRST <= n & 1023 < FIRST + 9
             for (n,) in iter_unpack("<H", game.resources[key][1])
         ):
             raise ValueError(f"Gráfico em uso em {key}")
 
 
 def bank(source):
-    rom = bytearray(preview["prepare"](source))
+    rom = bytearray(source)
     art = bytearray(unpack_tiles(source, 0x1169F64))
     assert len(art) == 640 * 32
 
@@ -82,15 +82,16 @@ def bank(source):
         FIRST + 7,
         lambda x, y: (11, 11, 15, 15, 15, 15, 15, 15)[y] if x < 2 else slope(-x - 1, y),
     )
-    # A copa de trás usa o plano inferior. Onde a folha original era
-    # transparente, manter grama (cor 13) em vez de revelar o fundo preto.
-    for index, original in enumerate((0x26, 0x36), FIRST + 8):
 
-        def leaf(x, y):
-            pixel = art[32 * original + 4 * y + x // 2] >> (4 * (x % 2)) & 15
-            return pixel or 13
+    # O canto navegável usa duas camadas. Na de cima, combinar a
+    # ponta da copa com a rocha na paleta da árvore. Só o fundo é água.
+    def corner(x, y):
+        leaf = art[32 * 7 + 4 * y + x // 2] >> (4 * (x % 2)) & 15
+        return (
+            leaf or {14: 6, 13: 6, 12: 5, 11: 5, 10: 12, 15: 13, 0: 0}[slope(7 - x, y)]
+        )
 
-        tile(index, leaf)
+    tile(FIRST + 8, corner)
     packed = lz77(art)
     if len(packed) > 0x3000 or any(rom[ART : ART + len(packed)]):
         raise ValueError("Reserva de arte ocupada")
@@ -111,6 +112,11 @@ def bank(source):
                 raise ValueError(hex(idx))
             pack_into("<8H", rom, p, *ground, *overlay)
 
+        # Os pares 22D e 22E da prévia não são usados na mata oeste.
+        # Guardar ali os dois cantos da árvore oriental.
+        for idx, (base, top) in enumerate(preview["CROWNS"], preview["FIRST"]):
+            if idx not in (0x22D, 0x22E):
+                put(idx, block(base)[:4], block(top)[4:])
         ground = block(1)[:4]
         sea = block(0x12B)[:4]
         diag = tuple(0x1000 + FIRST + i for i in range(4))
@@ -123,21 +129,27 @@ def bank(source):
             (0x1400 + FIRST, *block(14)[5:]),
         )
         put(0x239, sea, (0, 0, 0, 0x1400 + FIRST))
-        put(0x23A, (rim[0], 0x1000 + FIRST + 7, *rim[2:4]), [0] * 4)
         put(
             0x23B,
             (sea[0], 0x1400 + FIRST + 4, sea[2], ground[3]),
             (0x1000 + FIRST + 5, 0, 0x1000 + FIRST + 6, 0),
         )
-        put(0x23C, block(0x236)[:4], (0x1400 + FIRST, 0, 0, 0))
-        put(0x23D, block(0x23A)[:4], block(14)[4:])
-        for idx, body, crown in ((0x23E, 0x1E, 15), (0x23F, 0x1F, 14)):
-            # Conservar os bits de espelhamento das metades direita/esquerda.
-            lower = [
-                (t & ~1023) | {0x26: FIRST + 8, 0x36: FIRST + 9}.get(t & 1023, t & 1023)
-                for t in block(body)[4:]
-            ]
-            put(idx, lower, block(crown)[4:])
+        # As copas laterais começam 8 px abaixo da central. As três bases
+        # ficam na mesma linha, com troncos inteiros entre as árvores da frente.
+        left, right = block(14)[4:], block(15)[4:]
+        put(0x23E, sea, (0, 0, 0, FIRST + 8))
+        put(0x23C, block(0x236)[:4], (0x1400 + FIRST, 0, right[0], 0))
+        put(0x22D, rim[:4], (0, 0, 0, left[1]))
+        put(
+            0x22E,
+            (sea[0], sea[1], diag[2], sea[3]),
+            (diag[0], diag[1], right[0], diag[3]),
+        )
+        west = (*left[2:], *block(0x1E)[4:6])
+        east = (*right[2:], *block(0x1F)[4:6])
+        put(0x23D, (rim[0], 0x1000 + FIRST + 7, *rim[2:4]), west)
+        put(0x23F, block(0x1E)[:4], west)
+        put(0x23A, block(0x1F)[:4], east)
         put(0x237, (0x1400 + FIRST + 4, *ground[1:]), block(14)[4:])
         put(0x238, (0x1400 + FIRST + 4, *ground[1:]), block(15)[4:])
         for idx, top in ((0x234, 0), (0x235, 0xF)):
@@ -150,9 +162,10 @@ def bank(source):
     # mantém *todos* os atributos de água, inclusive animação e Surf.
     if pointer(rom, PRIMARY[0] + 16) != attrs:
         raise ValueError("Tabela de atributos divergente")
-    rom[attrs + 4 * 0x239 : attrs + 4 * 0x23A] = rom[
-        attrs + 4 * 0x12B : attrs + 4 * 0x12C
-    ]
+    for idx in (0x239, 0x23E):
+        rom[attrs + 4 * idx : attrs + 4 * (idx + 1)] = rom[
+            attrs + 4 * 0x12B : attrs + 4 * 0x12C
+        ]
     return bytes(rom)
 
 
@@ -168,13 +181,11 @@ def forest(game):
     for x, y in ((14, 71), (15, 72), (16, 73), (17, 74), (32, 73), (33, 74)):
         a[y][x] = 0x1632 if x >= 32 else 0x632
         a[y + 1][x] = 0x635 if x in (15, 17, 33) else 0x634
-    # Conservar a árvore isolada (29,73). A primeira nova copa fica
-    # atrás das duas da frente, a segunda começa em (32,75).
-    a[73][27:32] = [0x1239, 0x63C, 0x62B, 0x62C, 0x533]
-    a[74][26:29] = [0x633, 0x63D, 0x40F]
-    a[74][31] = 0x401
-    a[75][26:29] = [0x637, 0x63E, 0x63F]
-    a[75][32:34] = [0x40E, 0x635]
+    # A árvore central de (29,73) continua entre as de (27,73) e (31,73).
+    a[73][27:33] = [0x123E, 0x63C, 0x62B, 0x62C, 0x62D, 0x162E]
+    a[74][26:29] = [0x633, 0x63D, 0x63A]
+    a[74][31:33] = [0x63F, 0x63A]
+    a[75][26:34] = [0x637, *([0x630, 0x631] * 3), 0x635]
     a[76][32:34] = [0x41E, 0x41F]
     a[77][32:34] = [0x414, 0x415]
     a[78][32:34] = [0x41C, 0x41D]
@@ -192,7 +203,7 @@ def forest(game):
         if (
             (t ^ u) & 0xFC00
             or 18 <= x <= 25
-            or (not t & 0xC00 and (x, y, t, u) != (27, 73, 0x112B, 0x1239))
+            or (not t & 0xC00 and (x, y, t, u) != (27, 73, 0x112B, 0x123E))
         ):
             raise ValueError(f"Surf, colisão ou altura alterados em {(x, y)}")
     return rows
