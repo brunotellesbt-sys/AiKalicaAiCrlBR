@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Rota 97 e Casa dos Ciclistas](../mods/hoenn/gen1-4-ciclismo/README.md)** · Abra `JourneyCyclingChannel` (96.12, J1837) entre `JourneyCeladonChannel` (96.9, J1836) e `Route18_Frlg` (37.36, J509). A outra saída norte da Rota 18 leva à Cycling Road. Nas duas lojas, o vendedor tem ID local 1 e os ciclistas usam 2 a 7. O projeto inclui as conexões, os eventos e os dois níveis de zoom do Atlas.
+
 **[Rota 122, Six Island e Mirage Island](../mods/hoenn/gen1-4-surf-122-sevii/README.md)** · O projeto inclui os dois níveis do Atlas, J654 ampliado para leste, a passagem de cinco casas em J1545 e a ilha em J263. Conserve as conexões de Water Path e Rota 72 com deslocamentos +31 e −31.
 
 **[Gen 1–4 · Nomes das rotas de Surf](../mods/hoenn/gen1-4-rotas-surf/README.md)** · A opção de exibir o nome está ativa nos 499 mapas das Rotas 26 a 96. Ao dividir um trecho, atualize também o [cadastro](../mods/hoenn/gen1-4-rotas-surf/rotas.tsv) para manter o mesmo número na superfície e no mergulho.
@@ -90,11 +92,11 @@ Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonCha
 
 | Dados ativos compartilhados por Normal e Hard | Quantidade |
 | --- | ---: |
-| Mapas em 100 grupos | 2.029 |
-| Layouts distintos, com grades e bordas | 1.738 |
+| Mapas em 100 grupos | 2.030 |
+| Layouts distintos, com grades e bordas | 1.739 |
 | Conjuntos gráficos no editor | 184 |
-| Conexões entre mapas | 1.736 |
-| Objetos, portas, gatilhos de posição e eventos de cenário | 4.891 + 3.101 + 679 + 1.475 |
+| Conexões entre mapas | 1.744 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 4.900 + 3.101 + 679 + 1.475 |
 | Pontos de retorno após derrota | 42 |
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |
@@ -121,6 +123,6 @@ Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4
 | Hard | `0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0` |
 | Journey-Gen1-4.zip | `c53fbe2a8e728efabcbab0fd8d5406fc769f8d8521d794bf5b2e53df4ea49e0a` |
 
-O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.029 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
+O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.030 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
 
 A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.688 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.

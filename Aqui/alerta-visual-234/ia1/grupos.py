@@ -29,12 +29,12 @@ def map_headers(data):
             raise ValueError("Layout inesperado para a praia 96.6")
         ends[95], ends[96] = ORIGINAL_96, start + 28
         # O protótipo da IA 3 tinha só 96.7. A versão publicada tem também 96.8.
-        if start in (0x4E6420, 0x4E6500, 0x38F4AC) or 0x9E8700 <= start < 0x9E8B00:
-            count = {0x4E6420: 8, 0x4E6500: 11, 0x38F4AC: 12}.get(start, 9)
+        if start in (0x4E6420, 0x4E6500, 0x38F4AC, 0x51E080) or 0x9E8700 <= start < 0x9E8B00:
+            count = {0x4E6420: 8, 0x4E6500: 11, 0x38F4AC: 12, 0x51E080: 13}.get(start, 9)
             layouts = pointer(data, 0x9B5EC)
             for n in range(7, count):
                 head = pointer(data, start + n * 4)
-                layout = {10: 870, 11: 871}.get(n, 1827 + n)
+                layout = {10: 870, 11: 871, 12: 1837}.get(n, 1827 + n)
                 if (struct.unpack_from("<H", data, head + 18)[0] != layout
                         or pointer(data, head) != pointer(data, layouts + 4 * (layout - 1))):
                     raise ValueError(f"Layout inesperado para o mapa 96.{n}")

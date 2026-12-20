@@ -111,7 +111,7 @@ class Porto(TestCase):
             )
             self.assertEqual(
                 {(c["direction"], c["offset"]) for c in channel["connections"]},
-                {("up", -32), ("right", 40)},
+                {("up", -32), ("right", 40), ("down", -48)},
             )
 
     def test_world_ticket_and_returns(self):

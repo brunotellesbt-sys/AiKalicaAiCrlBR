@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**IA 2 · [Rota 97, família e ciclistas](provas-ia2-gen1-4/ciclismo/README.md)** · Sobre o #306, aplicar [gen1-4-ciclismo](../mods/hoenn/gen1-4-ciclismo/README.md). Normal `e04c432f` e Hard `9144a794`. Preservar 96.12, as duas saídas ao norte da Rota 18, o acesso ao balcão de Cerulean, as variáveis `0x409D` e `0x40A1` e a entrega em casa. Reexportar o ZIP e as duas ROMs juntas.
+
 **[IA 4 · Surf de Six Island e Hoenn](../docs/design/surf-122-sevii/README.md)** · Na Gen 1–4, Water Path alcança a Rota 72. A Rota 122 tem dois braços no Atlas e a Mirage Island aparece sempre na Rota 130.
 
 **[Gen 1–4 · Nadador de Sea 31](../mods/hoenn/gen1-4-nadador/README.md)** · O nadador agora está dentro do canal ao sul de Three Isle Port. A passagem à direita dá acesso à água da enseada. Para reencontrá-lo com um save antigo, use Continue no menu do jogo.

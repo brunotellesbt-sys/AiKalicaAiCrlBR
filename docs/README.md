@@ -1,5 +1,9 @@
 # Pokémon Journey — documentação do jogo
 
+**Gen 1–4 · [Rota 97 e Casa dos Ciclistas](../Aqui/provas-ia2-gen1-4/ciclismo/README.md)**
+
+A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao chegar à curva da Rota 26, siga ao norte para Celadon ou a leste para Vermilion. Depois de escolher o inicial, fale com seu pai em casa para receber a Good Rod e a Mach Bike. Em Littleroot, fale com sua mãe. Com seis insígnias, as antigas lojas de Mauville e Cerulean oferecem desafios independentes. Vença os seis ciclistas e o vendedor para ganhar cinco Star Pieces por casa.
+
 **[Mirage Island e os novos traços de Surf](design/surf-122-sevii/README.md)** · Veja a localização da ilha, os dois lados da Rota 122 e a abertura do canal de Six Island nas capturas do mGBA.
 
 **[Porto de Pallet · acesso e desembarque](../Aqui/ia6-kanto/pallet-lago/README.md).** Veja a comparação das duas edições, as provas de Continue e a [montagem do projeto Porymap](../mods/hoenn/gen1-4-pallet-lago/README.md).
