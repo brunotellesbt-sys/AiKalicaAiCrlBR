@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[IA 3 · Ilha 2 e Atlas](../mods/hoenn/gen1-4-surf-ilha2/README.md)** · O ZIP do #324 acompanha Normal `9dac2f76` e Hard `e130a0d0`. Mudaram a colisão de 11 casas de J633 e as imagens do Atlas em 1× e 2×. [Como conferir uma margem e cadastrar padrões](../tools/porymap/README.md#revisar-tiles).
+
 **[Água da Ilha 5 na entrada da Rota 69](../docs/design/agua-ilha5/README.md)** · Gen 1–4 Normal `a678d4f2` e Hard `0a861fca`. A água mantém a mesma cor ao passar pelo barco.
 
 **[Porto da Ilha 5 e Five Isle Meadow](../docs/design/porto-ilha5/README.md)** · Gen 1–4 Normal `f53e6175` e Hard `4d101b5d`. O porto permanece inteiro na divisa e a passagem de Surf ao sul está aberta.

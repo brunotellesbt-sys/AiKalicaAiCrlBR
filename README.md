@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Desembarque na Ilha 2](mods/hoenn/gen1-4-surf-ilha2/README.md)** · Normal `9dac2f76` e Hard `e130a0d0`. Na margem ao lado do píer, suba na grama e use A para voltar à água. O [Atlas](mods/hoenn/gen1-4-surf-ilha2/atlas.png) mostra a curva da Rota 97 e o mar entre as praias de Kindle Road.
+
 **[Água da Ilha 5 na entrada da Rota 69](docs/design/agua-ilha5/README.md)** · Gen 1–4 Normal `a678d4f2` e Hard `0a861fca`. A água mantém a mesma cor ao passar pelo barco.
 
 **[Porto da Ilha 5 e Five Isle Meadow](docs/design/porto-ilha5/README.md)** · Gen 1–4 Normal `f53e6175` e Hard `4d101b5d`. O porto permanece inteiro na divisa e a passagem de Surf ao sul está aberta.
@@ -44,7 +46,7 @@ A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao ch
 
 **[Gen 1–4 · Rotas de Surf](mods/hoenn/gen1-4-mar-aberto/README.md)** · O mar ficou livre de blocos de pedras repetidas. Na Rota 104, a fileira junto ao barco tem uma abertura para a Rota 38. O canal norte de Petalburg Coast mantém cinco casas de largura.
 
-**[Gen 1–4 · Atlas e Petalburg Coast](Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na rota horizontal ao norte da costa, passe entre os recifes e siga para o sul. [O Atlas](mods/hoenn/gen1-4-atlas-petalburg/atlas.png) liga o traço de Surf a Pacifidlog e mostra cidades e vilas com contorno preto e cavernas com arcos marrons.
+**[Gen 1–4 · Atlas e Petalburg Coast](Aqui/ia5-camaras-e-treino/atlas-petalburg/README.md)** · Na rota horizontal ao norte da costa, passe entre os recifes e siga para o sul. [O Atlas](mods/hoenn/gen1-4-surf-ilha2/atlas.png) liga o traço de Surf a Pacifidlog e mostra cidades e vilas com contorno preto e cavernas com arcos marrons.
 
 **[Gen 1–4 · Museu de Fallarbor e Wally](Aqui/ia5-camaras-e-treino/wally/README.md)** · À esquerda do ginásio, pague ₽100 e ouça a história de Scyther para ganhar a Black Augurite. Em Petalburg, Norman apresenta Wally para um duelo. Em Lilycove, Wally lidera o ginásio de Fada.
 
@@ -64,7 +66,7 @@ A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao ch
 
 **[Gen 1–4 · Margens, praias e caminhos](Aqui/ia6-kanto/margens/README.md).** A saída de Surf da Rota 114 continua aberta. Há pedras nas frestas que isolavam o jogador. A lateral do ginásio de Cerulean e o gramado do cais de Pallet estão livres.
 
-**[Gen 1–4 · Porto de Celadon](Aqui/ia5-camaras-e-treino/porto-celadon/README.md).** Siga a calçada entre as árvores ao sul de Celadon. Entre na casa vermelha para viajar de balsa. A ponte começa na porta, com o barco à esquerda e o farol à direita. Use Surf no fim da ponte, desça pelas ilhotas e vire para leste até a praia do lado oeste de Vermilion. [Mapa](mods/hoenn/gen1-4-atlas-petalburg/atlas.png) · [Normal e Hard](roms/README.md).
+**[Gen 1–4 · Porto de Celadon](Aqui/ia5-camaras-e-treino/porto-celadon/README.md).** Siga a calçada entre as árvores ao sul de Celadon. Entre na casa vermelha para viajar de balsa. A ponte começa na porta, com o barco à esquerda e o farol à direita. Use Surf no fim da ponte, desça pelas ilhotas e vire para leste até a praia do lado oeste de Vermilion. [Mapa](mods/hoenn/gen1-4-surf-ilha2/atlas.png) · [Normal e Hard](roms/README.md).
 
 **[Gen 1–4 · Foz da Rota 114](Aqui/provas-ia2-gen1-4/foz/README.md).** Abaixo da cachoeira, use Surf e desça uma casa na margem oeste. Siga à esquerda, contorne as pedras e entre no canal ao sul. A ligação permite voltar pelo mesmo caminho. [Normal e Hard](roms/README.md) preservam as 24 insígnias alinhadas no cartão. [Veja a correção dos recifes na saída sul](Aqui/provas-gen1-4/ia3/rota114/divisas/README.md).
 
@@ -92,7 +94,7 @@ A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao ch
 
 Em Saffron, a Equipe Rocket só ocupa a cidade a partir da sexta insígnia de Kanto, com Celadon e as missões regionais concluídas. Os civis voltam após a vitória na Silph.
 
-Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia de Moon-Dream. [Ver o Atlas](mods/hoenn/gen1-4-atlas-petalburg/atlas.png) · [Conferir o caminho e as capturas no mGBA](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
+Nas duas edições Gen 1–4, a rota de Surf ao norte de Lavender leva à praia de Moon-Dream. [Ver o Atlas](mods/hoenn/gen1-4-surf-ilha2/atlas.png) · [Conferir o caminho e as capturas no mGBA](Aqui/provas-gen1-4/ia3/campanha-lunar/README.md)
 
 **Six Island nas versões anteriores.** Se o personagem continuar surfando na grama ou andando no mar após carregar uma partida, veja [como desembarcar em Water Path](Aqui/provas-gen1-4/ia3/water-path/README.md).
 

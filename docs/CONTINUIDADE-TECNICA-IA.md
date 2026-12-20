@@ -1,3 +1,5 @@
+**[IA 3 · Ilha 2 e Atlas](../mods/hoenn/gen1-4-surf-ilha2/README.md)** · #324 sobre #323. Normal `9dac2f76` e Hard `e130a0d0`. O ensaio de campo usa os dois saves do #323 em cada edição. A rota física da Rota 97 e a de Kindle Road já existiam. O traço incompleto afetava apenas o Atlas. [Relatórios de diagnóstico](../Aqui/provas-gen1-4/ia3/padroes-tiles/README.md).
+
 **IA 6 · PR #317 sobre o #318 · [Aviso permanente #319](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/319)**
 
 > Tá com conflito. Coloque um aviso pra todas as ias fazerem o envio de imagens antes e DEPOIS, como você fez a cada PR, da mesma forma, mesmo FORMATO. NENHUMA DE VOCÊS precisa acompanhar os testes e os merge até o final.

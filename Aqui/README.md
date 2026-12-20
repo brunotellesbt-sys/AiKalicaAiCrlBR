@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[Gen 1–4 · Desembarque na Ilha 2](../mods/hoenn/gen1-4-surf-ilha2/README.md)** · Normal `9dac2f76` e Hard `e130a0d0`. Na margem ao lado do píer, suba na grama e use A para voltar à água. O [Atlas](../mods/hoenn/gen1-4-surf-ilha2/atlas.png) mostra a curva da Rota 97 e o mar entre as praias de Kindle Road.
+
 **[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. O novo canal liga o cais de Six Island à Rota 72 por Water Path. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](ia6-kanto/acabamento-portos/README.md)
 
 **[Gen 1–4 · Diálogos em inglês](ia5-camaras-e-treino/dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. As falas, placas e dicas exibidas durante o jogo devem ser escritas em inglês.

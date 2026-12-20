@@ -1,5 +1,7 @@
 # Aviso de revisão no Porymap · Acabamentos e bordas de pedra do Surf
 
+**[IA 3 · Ilha 2 e Atlas](../mods/hoenn/gen1-4-surf-ilha2/README.md)** · Use [a triagem do recorte](../tools/porymap/README.md#revisar-tiles) para localizar água com colisão entre grama e mar. Teste o desembarque e o retorno com A em cada sentido e repita após o Continue.
+
 **[Portos e rival por insígnias](design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. Em Six, manter a passagem no lado direito do cais, com água em (15,28), e em Water Path a ponte com dois níveis. Em Seven, manter o limite de x=23 até a encosta. A comparação de 13 paredes está na galeria. As demais áreas da lista continuam com revisão própria. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../Aqui/ia6-kanto/acabamento-portos/README.md)
 
 **20/12 · IA 1 · [Divisas de Surf e Ilha 5](../mods/hoenn/gen1-4-divisas-mar/README.md)** · Após o #315, Normal `be328801` e Hard `bdc8e24e`. Preservar as bordas de J650 e J651 e a leitura em `0x151786` com a tabela em `0x479B00`.
