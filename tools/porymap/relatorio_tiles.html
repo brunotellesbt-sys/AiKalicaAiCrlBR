@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisão de terreno · Journey</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5ef;color:#173d37;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1260px;margin:auto;padding:26px clamp(14px,4vw,48px)}
+h1{font-size:clamp(22px,3vw,32px);margin:6px 0;letter-spacing:-.03em;overflow-wrap:anywhere}
+header{border-bottom:1px solid #cedbd0;padding-bottom:18px}
+small{color:#317168;font-weight:750;letter-spacing:.09em;font-size:12px}
+section{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px;margin:22px 0}
+article,aside{min-width:0}
+.panel,details{border:1px solid #d6ded6;border-radius:13px;background:white;padding:16px}
+h2{font-size:17px;margin:0}
+.row{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.row>h2{margin-right:auto}
+button{font:inherit;font-weight:600;color:inherit;background:#fff;border:1px solid #cddad3;border-radius:7px;padding:6px 10px;cursor:pointer}
+button:hover{background:#edf5f0}
+button[aria-pressed=true]{color:#fff;background:#155c52;border-color:#155c52}
+button:disabled{opacity:.4;cursor:default}
+#viewport{overflow:auto;border-radius:9px;background:#183348;margin:14px 0;max-height:61vh;scrollbar-color:#578987 #183348}
+canvas{display:block;image-rendering:pixelated;cursor:crosshair;margin:auto}
+#cell,#parts,pre{font:13px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+#cell{font-weight:700}
+#parts,p{color:#4c665e;margin:6px 0 0}
+#rules button{display:flex;width:100%;justify-content:space-between;align-items:center;gap:6px;text-align:left;margin:8px 0;overflow-wrap:anywhere}
+#rules span{border-radius:5px;background:#ffdf83;color:#3a3216;font:700 14px monospace;padding:1px 6px}
+#explain{margin:15px 0;overflow-wrap:anywhere}
+#counter{margin:auto;font-variant-numeric:tabular-nums}
+aside>.panel+.panel{margin-top:14px}
+label{cursor:pointer}
+input{accent-color:#155c52}
+summary{cursor:pointer;font-weight:650}
+@media(max-width:790px){section{grid-template-columns:1fr}main{padding-top:12px}#viewport{max-height:46vh}}
+</style>
+<main>
+<header>
+<small>JOURNEY · REVISÃO DE TERRENO</small>
+<h1 id="name"></h1><div id="context"></div>
+</header>
+<section>
+<article class="panel">
+<div class="row">
+<h2>Grade do mapa</h2>
+<label><input type="checkbox" id="overlay" checked> Marcas</label>
+<label><input type="checkbox" id="grid"> Grade</label>
+<div id="zoom" class="row"></div>
+</div>
+<div id="viewport"><canvas id="view" aria-label="Grade de terreno com indicações sobre os blocos"></canvas></div>
+<div id="cell" aria-live="polite"></div><div id="parts"></div>
+<p>Selecione uma casa para conferir a palavra do mapa e as oito peças gráficas. As coordenadas começam em zero.</p>
+</article>
+<aside>
+<div class="panel">
+<h2 id="count"></h2><div id="rules"></div>
+<p id="explain"></p>
+<div class="row" id="nav"><button id="back" aria-label="Casa anterior">←</button><span id="counter"></span><button id="forward" aria-label="Próxima casa">→</button></div>
+</div>
+<div class="panel">
+<h2>Como interpretar</h2>
+<p>As marcações amarelas indicam padrões para revisar. O contorno branco mostra a casa selecionada.</p>
+<p>Esta leitura estática não reproduz a câmera, as animações, os objetos ou os scripts. Confira as divisas e o retorno após Continue no mGBA.</p>
+</div>
+</aside>
+</section>
+<details><summary>Origem, bancos e regras aplicadas</summary><pre id="info"></pre></details>
+</main>
+<script>
+const report=__REPORT__;
+const el=id=>document.getElementById(id), canvas=el("view"), ctx=canvas.getContext("2d");
+const [x0,y0,x1,y1]=report.area, w=x1-x0+1, h=y1-y0+1;
+const hex=(n,d=4)=>"0x"+n.toString(16).toUpperCase().padStart(d,"0");
+const image=new Image(), alerts=report.alertas;
+let group=0, index=0, scale=1, point=[x0,y0];
+el("name").textContent=report.nome+" · "+report.mapa;
+el("context").textContent="J"+report.layout+" · "+report.origem+" · ("+x0+", "+y0+") a ("+x1+", "+y1+") · "+report.alteracoes.length+" alterações frente às ROMs";
+el("count").textContent=alerts.length ? "Padrões para revisar" : "Nenhum padrão sinalizado";
+el("info").textContent=[...report.bancos,...report.faixas.map(f=>"Faixa de mar livre · "+f.join(", ")),"Animações · "+report.animacoes.join(" / "),"Regras · "+report.verificacoes.join(", "),"SHA-256 da grade · "+report.grade,...Object.entries(report.edicoes).map(([k,v])=>k+" · "+v)].join("\n");
+function inspect(x,y){
+  point=[x,y];
+  const word=report.blocos[(y-y0)*w+x-x0], m=word&1023, a=report.atributos[m];
+  const diff=report.alteracoes.find(v=>v.x===x&&v.y===y);
+  el("cell").textContent="("+x+", "+y+") · "+(diff?hex(diff.antes)+" → ":"")+hex(word)+" · ID "+hex(m,3)+" · colisão "+(word>>10&3)+" · altura "+(word>>12);
+  el("parts").textContent="Comportamento "+hex(a&511,2)+" · camada "+(a>>>29)+"\n"+report.pecas[m].map(v=>hex(v)).join(" ");
+}
+function draw(center=false){
+  const step=16*scale,box=el("viewport");
+  canvas.width=w*step;canvas.height=h*step;
+  ctx.imageSmoothingEnabled=false;ctx.drawImage(image,0,0,canvas.width,canvas.height);
+  if(el("grid").checked){
+    ctx.fillStyle="#00152e55";
+    for(let i=1;i<w;i++)ctx.fillRect(i*step,0,1,canvas.height);
+    for(let i=1;i<h;i++)ctx.fillRect(0,i*step,canvas.width,1);
+  }
+  const [x,y]=point;
+  if(el("overlay").checked){
+    ctx.lineWidth=2;ctx.strokeStyle="#ffda49";ctx.fillStyle="#ffd03044";
+    for(const [a,b] of alerts[group]?.casas||[]){
+      ctx.fillRect((a-x0)*step,(b-y0)*step,step,step);
+      ctx.strokeRect((a-x0)*step+1,(b-y0)*step+1,step-2,step-2);
+    }
+    ctx.strokeStyle="white";ctx.lineWidth=2;
+    ctx.strokeRect((x-x0)*step+3,(y-y0)*step+3,step-6,step-6);
+  }
+  if(center){
+    box.scrollLeft=(x-x0+.5)*step-box.clientWidth/2;
+    box.scrollTop=(y-y0+.5)*step-box.clientHeight/2;
+  }
+}
+function jump(g,i){
+  group=g;const alert=alerts[g], n=alert.casas.length;
+  index=(i+n)%n;
+  [...el("rules").children].forEach((b,k)=>b.setAttribute("aria-pressed",k===g));
+  el("counter").textContent="Casa "+(index+1)+" de "+n;
+  el("explain").textContent=(alert.origem?"#"+alert.origem+" · ":"")+alert.explicacao;
+  inspect(...alert.casas[index]);draw(true);
+}
+image.onload=()=>{
+  canvas.onclick=e=>{
+    const r=canvas.getBoundingClientRect();
+    inspect(x0+Math.floor((e.clientX-r.left)*w/r.width),y0+Math.floor((e.clientY-r.top)*h/r.height));draw();
+  };
+  for(const z of [1,2,4]){
+    const b=document.createElement("button");b.textContent=z+"×";
+    b.onclick=()=>{scale=z;for(const v of el("zoom").children)v.setAttribute("aria-pressed",v===b);draw(true)};
+    el("zoom").append(b);
+  }
+  alerts.forEach((a,i)=>{
+    const b=document.createElement("button"),n=document.createElement("span");
+    b.textContent=a.titulo;n.textContent=a.casas.length;b.append(n);b.onclick=()=>jump(i,0);el("rules").append(b);
+  });
+  el("back").onclick=()=>jump(group,index-1);el("forward").onclick=()=>jump(group,index+1);
+  for(const id of ["overlay","grid"])el(id).onchange=()=>draw();
+  if(alerts.length)jump(0,0);
+  else{el("nav").style.display="none";el("explain").textContent="Confira as regras aplicadas no fim do relatório. Uma tela sem alertas ainda exige revisão no jogo.";inspect(x0,y0)}
+  el("zoom").children[w<=16?2:w<=32?1:0].click();
+};
+image.src="data:image/png;base64,__PNG__";
+</script>
+</html>
