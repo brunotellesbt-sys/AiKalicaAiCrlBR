@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Six Island e Water Path](../docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.
+
 **[Portos e rival por insígnias](../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O fundo de grama aparecia na margem de 13 fachadas. Em Seven, o relevo ocupava a água, o evento 1 ficava no mar e uma abertura no recife permitia contornar o barco. No caso 16, o código do #243 ainda criava atendentes. O novo teste rejeita o convite e confere a passagem livre nos pontos inativos. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../Aqui/ia6-kanto/acabamento-portos/README.md)
 
 **[Idioma das falas da Gen 1–4](../Aqui/ia5-camaras-e-treino/dialogos-ingles/README.md)** · No #316, fale com os pais antes da escolha do parceiro ou com o vendedor em Mauville ou Cerulean. Algumas etapas anteriores gravavam falas em português nas duas ROMs. A [nova montagem](../mods/hoenn/gen1-4-dialogos-ingles/README.md) substitui 63 registros, incluindo os destinos dos viajantes, as dicas da Pokédex e as mensagens da Rota 26. O [teste](../tools/hoenn/test_gen1_4_dialogos_ingles.py) verifica a ausência das mensagens antigas, as novas linhas e a integridade dos demais bytes.
