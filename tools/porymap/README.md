@@ -4,6 +4,31 @@
 
 Use o Porymap como editor padrão de mapas. A instalação é local a cada ambiente. O repositório guarda o editor para Linux, os fontes, os perfis, a preparação de terreno e os testes. O Porymap abre projetos-fonte. Uma ROM `.gba` e um save `.sav` não são pastas de projeto.
 
+## Revisar tiles
+
+Use `revisar_tiles.py` durante a edição. A ferramenta lê Normal e Hard, confere os bancos gráficos e analisa o retângulo pedido. Pode usar uma pasta do editor ou o ZIP da campanha em `--projeto`. Omita essa opção para ler a grade diretamente das ROMs. O par padrão vem de `roms/`. Para consultar outra versão, passe `--roms` com a pasta das duas ROMs e seu `SHA256SUMS`.
+
+```sh
+python3 tools/porymap/revisar_tiles.py conferir 37.13 --area 10 5 18 16 \
+  --projeto Porymap/Journey-Gen1-4.zip --faixa 14 7 14 14 \
+  --exemplo Aqui/provas-gen1-4/ia3/padroes-tiles/curva-ilha2.json \
+  --saida revisao-ilha2 --exigir-limpo
+```
+
+Abra `revisao-ilha2/index.html`. O painel permite aproximar a grade e inspecionar as casas. A pasta nova também recebe `grade.png` e `diagnostico.json`. As coordenadas começam em zero e incluem os dois extremos. As regras leem o entorno, mas só apontam casas do recorte. Use `--faixa` para cada segmento reto que precisa ser mar livre de altura 1 e comportamento 0x15. Correntezas e passagens de outra altura pedem uma verificação própria. Com `--exigir-limpo`, alertas geram código 1 após gravar o relatório. Entrada inválida gera código 2.
+
+### Registrar uma reclamação para procurar repetições
+
+Selecione de 2 a 256 casas da versão com o defeito, até 16 por lado. Neste exemplo, `BASE` aponta para o par do #314. Passe o arquivo gerado a `conferir --exemplo`. É possível comparar vários exemplos de uma vez.
+
+```sh
+python3 tools/porymap/revisar_tiles.py registrar 37.13 --roms "$BASE" \
+  --area 14 14 15 14 --fisico --motivo 'Água bloqueada na curva junto à grama da Ilha 2' \
+  --saida curva-ilha2.json
+```
+
+Por padrão o exemplo compara IDs na mesma orientação. Acrescente `--fisico` para exigir também a mesma altura e colisão. A assinatura inclui dados dos dois bancos, paletas e ponteiros de animação. A ferramenta rejeita exemplos de bancos diferentes. Ela não altera mapas, não simula scripts nem carrega câmeras do jogo. Confira cada alerta pelo contexto e teste o trecho editado no mGBA. [Exemplos reais e limites das regras](../../Aqui/provas-gen1-4/ia3/padroes-tiles/README.md).
+
 ## Instalação
 
 No Linux do Cloud, execute na raiz do repositório.
