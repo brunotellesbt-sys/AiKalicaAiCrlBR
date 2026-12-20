@@ -171,10 +171,11 @@ class SurfIlha2(TestCase):
         data = file.read_bytes()
         self.assertEqual(len(data), 131072)
         slots = []
-        for start in (0, 14 * 4096):
+        sections_per_slot = 15  # Journey usa os setores 0–14 em cada gravação.
+        for start in (0, sections_per_slot * 4096):
             sectors = {}
             counts = set()
-            for i in range(14):
+            for i in range(sections_per_slot):
                 pos = start + i * 4096
                 section, checksum, signature, count = unpack_from(
                     "<HHII", data, pos + 0xFF4
@@ -185,7 +186,7 @@ class SurfIlha2(TestCase):
                 if section == 1:
                     total = sum(unpack_from("<992I", data, pos)) & 0xFFFFFFFF
                     self.assertEqual(checksum, (total + (total >> 16)) & 0xFFFF)
-            self.assertEqual(set(sectors), set(range(14)))
+            self.assertEqual(set(sectors), set(range(sections_per_slot)))
             self.assertEqual(len(counts), 1)
             slots.append((counts.pop(), sectors[1]))
         previous, current = sorted(slots)
