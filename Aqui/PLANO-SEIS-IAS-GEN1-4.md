@@ -1,5 +1,7 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+**IA 5 · [Rotas 26 a 96](ia5-camaras-e-treino/rotas-surf/README.md)** · Após o #304, aplicar [gen1-4-rotas-surf](../mods/hoenn/gen1-4-rotas-surf/README.md). Normal `e2740758` e Hard `49f3a8df`. Preservar a chamada em `0x1A6FAE`, a faixa de `0x523200` até antes de `0x524400` e os nomes do Atlas em `0x4E24C8`.
+
 **IA 5 · [Encosta de Two Island](ia5-camaras-e-treino/encosta/README.md)** · Após o #303, aplicar [gen1-4-encosta](../mods/hoenn/gen1-4-encosta/README.md). Normal `300f1f72` e Hard `a8ca1376`. Preservar a borda de J633, a curva de J641 e o intervalo de ROM de `0x522000` até antes de `0x523200`.
 
 **IA 6 · [Praias das ilhotas](ia6-kanto/ilhotas/README.md)** · Após o #302, aplicar [gen1-4-praias-ilhotas](../mods/hoenn/gen1-4-praias-ilhotas/README.md). Preservar o Continue em 0x478180 e a tabela em 0x478580 até antes de 0x47B000. Normal `32bb13fd` e Hard `716557e1`.

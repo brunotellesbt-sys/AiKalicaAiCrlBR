@@ -1,0 +1,137 @@
+{
+  "rom": "49f3a8dfc6dc75dd86aa73572d5593795a60b52b9fe9dedbabe5828d7f0ee255",
+  "passos": [
+    [
+      "D",
+      24585,
+      14,
+      0,
+      1
+    ],
+    [
+      "D",
+      24585,
+      14,
+      1,
+      1
+    ],
+    [
+      "D",
+      24585,
+      14,
+      2,
+      1
+    ],
+    [
+      "R",
+      24585,
+      15,
+      2,
+      1
+    ],
+    [
+      "R",
+      24585,
+      16,
+      2,
+      1
+    ],
+    [
+      "R",
+      24585,
+      17,
+      2,
+      1
+    ],
+    [
+      "D",
+      24080,
+      9,
+      0,
+      8
+    ],
+    [
+      "D",
+      23106,
+      3,
+      0,
+      8
+    ]
+  ],
+  "avisos": [
+    [
+      "entrada-26",
+      24585,
+      14,
+      0,
+      1,
+      true
+    ],
+    [
+      "mesma-rota-38",
+      24080,
+      9,
+      0,
+      8,
+      false
+    ],
+    [
+      "entrada-56",
+      23106,
+      3,
+      0,
+      8,
+      true
+    ]
+  ],
+  "atlas": {
+    "canal-atlas-1x": [
+      65,
+      29,
+      1221,
+      "ROUTE 26"
+    ],
+    "canal-atlas-2x": [
+      65,
+      29,
+      1221,
+      "ROUTE 26"
+    ],
+    "petalburg-atlas-1x": [
+      18,
+      96,
+      999,
+      "ROUTE 38"
+    ],
+    "petalburg-atlas-2x": [
+      18,
+      96,
+      999,
+      "ROUTE 38"
+    ],
+    "three-atlas-1x": [
+      204,
+      54,
+      644,
+      "ROUTE 56"
+    ],
+    "three-atlas-2x": [
+      204,
+      54,
+      644,
+      "ROUTE 56"
+    ]
+  },
+  "telas": {
+    "entrada-26": "0890cb4a3cbff24bf70b499aa98f65d0cf76c13a5d68093142e9925417569632",
+    "placa": "353d79849a1b0a4373fdc9dacd673b7daecd3c765327e30eb19e992c85791843",
+    "canal-atlas-1x": "fd21bd57cdb0962c3179e6fbfc99469144c4c2845f4999f2c827fa2a99106c13",
+    "canal-atlas-2x": "37da12243af780f10de5025e7a4356fe22a9a53b83c88b398b9c78f8925845cc",
+    "mesma-rota-38": "3bc8eef002d254567ce0c4661b74361a147328e7451e028744553f8e3f1fc4d4",
+    "petalburg-atlas-1x": "942651c8856e0813209147c24e1a7148654d7763606e522899529a1210f11b24",
+    "petalburg-atlas-2x": "d4d8906b09d6b8e6125d8693e96b3556da4fd0262bd8628838a1ed4e624a5cbb",
+    "entrada-56": "82970fd39adca999335ce1d69e5425984835a0b095c149f37fcc262629669665",
+    "three-atlas-1x": "762c8aef59288b88158fb7648264b0f89e48327de348e259154aaaf317ceb30a",
+    "three-atlas-2x": "a4bd567c413e993cf94f7ec3ea0e20c16b011dd351846215d08fa9f36e2352b3"
+  }
+}

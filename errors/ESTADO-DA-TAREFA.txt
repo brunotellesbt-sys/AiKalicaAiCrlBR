@@ -1,3 +1,11 @@
+**IA 5 · [Numeração das rotas de Surf](../Aqui/ia5-camaras-e-treino/rotas-surf/README.md)** · Revisão após o #304, em `ed6e5506`.
+
+> Nome com número das rotas de surf inventadas, assim como as rotas já existentes, complete com números que ainda não existem a partir da última numeração de kanto. Mude o nome onde aplicável, seja no big map ou ao entrar nas rotas.. E em diálogos que referenciam a rota.
+
+A [montagem](../mods/hoenn/gen1-4-rotas-surf/README.md) distribui 494 mapas de superfície e cinco de mergulho pelas Rotas 26 a 96. O Atlas, os avisos, os treinadores, a placa de Celadon e as pistas de missão usam a mesma numeração. Os mapas de desembarque mantêm o nome do local. Kanto conserva 1 a 25 e Hoenn, 101 a 134.
+
+A Normal `e2740758` e a Hard `49f3a8df` passaram pela conferência de continuidade dos 71 trechos, pelas travessias no mGBA nas Rotas 26, 38 e 56 e pela preparação local dos downloads. Preservar a opção de nome no Porymap, a tabela do Atlas em `0x4E24C8`, a chamada em `0x1A6FAE` e a reserva de `0x523200` até antes de `0x524400`. O traçado e as colisões seguem os do #304.
+
 **IA 5 · [Encosta do porto de Two Island](../Aqui/ia5-camaras-e-treino/encosta/README.md)** · Revisão após o #303, em `b09dc360`.
 
 > Montanha pela metade? Mesmo sendo área inacessível, não pode ter nada no jogo assim

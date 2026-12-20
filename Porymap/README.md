@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Gen 1–4 · Nomes das rotas de Surf](../mods/hoenn/gen1-4-rotas-surf/README.md)** · A opção de exibir o nome está ativa nos 499 mapas das Rotas 26 a 96. Ao dividir um trecho, atualize também o [cadastro](../mods/hoenn/gen1-4-rotas-surf/rotas.tsv) para manter o mesmo número na superfície e no mergulho.
+
 **[Two Island · Encosta do porto](../mods/hoenn/gen1-4-encosta/README.md)** · J633 conserva a área jogável de 48 × 20 e usa uma borda de 64 × 36. Ao editar, confira a curva abaixo do barco e a ligação com J641.
 
 **[Gen 1–4 · Praias das ilhotas](../Aqui/ia6-kanto/ilhotas/README.md)** · Seis ilhotas menores ficaram só com areia. Nas maiores, a relva baixa separa a grama alta da praia. Normal `32bb13fd` e Hard `716557e1`.

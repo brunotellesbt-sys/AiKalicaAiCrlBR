@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Gen 1–4 · Guia das Rotas 26 a 96](Aqui/ia5-camaras-e-treino/rotas-surf/README.md)** · O mapa, os avisos de entrada, as placas e os diálogos usam os números das rotas de Surf. A Rota 26 liga Celadon e Vermilion. A Rota 38 passa por Petalburg.
+
 **[Gen 1–4 · Porto de Two Island](Aqui/ia5-camaras-e-treino/encosta/README.md)** · Junto ao barco, os três patamares da montanha agora terminam na água. A passagem de Surf pela Coast 33 continua livre.
 
 **[Gen 1–4 · Praias das ilhotas](Aqui/ia6-kanto/ilhotas/README.md)** · Seis ilhotas menores ficaram só com areia. Nas maiores, a relva baixa separa a grama alta da praia. Normal `32bb13fd` e Hard `716557e1`.

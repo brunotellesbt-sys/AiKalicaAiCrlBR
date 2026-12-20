@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[Guia das Rotas 26 a 96](rotas-surf/README.md)** · Lista dos 71 trechos de Surf e provas do Atlas, da placa de Celadon e das travessias nas Rotas 26, 38 e 56.
+
 **[Two Island · Montanha do porto](encosta/README.md)** · Comparação em (15,19), percurso de Surf com retorno pela Coast 33 e vistas dos limites norte e leste.
 
 **[19/12 · Pacifidlog e Petalburg Coast](atlas-petalburg/README.md)** · Duas escalas do Atlas e 68 passos de Surf por edição, com Continue no novo canal.
