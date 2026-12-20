@@ -166,6 +166,69 @@ class SurfIlha2(TestCase):
                 changes, dict.fromkeys(points, ((115, 189, 239), (49, 107, 181)))
             )
 
+    def read_save(self, file):
+        """As duas gravações consecutivas do ensaio, sem confiar na posição do JSON."""
+        data = file.read_bytes()
+        self.assertEqual(len(data), 131072)
+        slots = []
+        for start in (0, 14 * 4096):
+            sectors = {}
+            counts = set()
+            for i in range(14):
+                pos = start + i * 4096
+                section, checksum, signature, count = unpack_from(
+                    "<HHII", data, pos + 0xFF4
+                )
+                self.assertEqual(signature, 0x08012025)
+                sectors[section] = data[pos : pos + 3968]
+                counts.add(count)
+                if section == 1:
+                    total = sum(unpack_from("<992I", data, pos)) & 0xFFFFFFFF
+                    self.assertEqual(checksum, (total + (total >> 16)) & 0xFFFF)
+            self.assertEqual(set(sectors), set(range(14)))
+            self.assertEqual(len(counts), 1)
+            slots.append((counts.pop(), sectors[1]))
+        previous, current = sorted(slots)
+        self.assertEqual(previous[0] + 1, current[0])
+        return previous, current
+
+    def test_continue_nao_restaura_colisao_nem_altera_camera_fora_da_margem(self):
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed):
+                folder = MOD / "provas" / ed
+                records = {
+                    file.stem: self.read_save(file) for file in folder.glob("*.sav")
+                }
+                # Cada SAVE deixou o setor de posição anterior no outro slot.
+                for source, dest in (
+                    ("agua-antigo", "a-pe"),
+                    ("a-pe", "agua-novo"),
+                    ("grama-antigo", "grama-novo"),
+                ):
+                    self.assertEqual(records[source][1], records[dest][0])
+                for tag, (_, x, y, _) in (("agua", WATER), ("grama", LAND)):
+                    old, new = (
+                        records[tag + suffix][1][1] for suffix in ("-antigo", "-novo")
+                    )
+                    for block in (old, new):
+                        self.assertEqual(unpack_from("<hhBB", block), (x, y, 37, 13))
+                    # A janela persistida tem 15 colunas e 14 linhas. Na água
+                    # a primeira linha de costa fica um passo acima da janela.
+                    expected = list(unpack_from("<210H", old, 0x34))
+                    for (u, v), word in SHORE.items():
+                        if x - 7 <= u <= x + 7 and y - 7 <= v <= y + 6:
+                            i = (v - y + 7) * 15 + u - x + 7
+                            self.assertEqual(expected[i], word | 0x400)
+                            expected[i] = word
+                    self.assertEqual(unpack_from("<210H", new, 0x34), tuple(expected))
+                self.assertEqual(
+                    records["a-pe"][1][1][:6], records["grama-novo"][1][1][:6]
+                )
+                self.assertEqual(
+                    records["a-pe"][1][1][0x34 : 0x34 + 420],
+                    records["grama-novo"][1][1][0x34 : 0x34 + 420],
+                )
+
     def test_pages_recusa_o_mapa_atual_se_so_a_hard_exibir_o_anterior(self):
         from tempfile import TemporaryDirectory
         from unittest.mock import patch
