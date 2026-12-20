@@ -1,5 +1,7 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
+**#324 · [Desembarque em Two Island e Atlas](../../../mods/hoenn/gen1-4-surf-ilha2/README.md)** · A parte 1 usa o #323 como base, Normal `9dac2f76` e Hard `e130a0d0` na saída. [Relatórios históricos e ferramenta](padroes-tiles/README.md).
+
 **20/12 · [Rota 104 e Rota 38](saida-104/README.md) · [Rota 97 e Vermilion](recifes-vermilion/README.md)** · Normal `dd6fbadf`, Hard `28f81109`. Testes no mGBA com as baterias do #307. Cinco passagens nos dois sentidos junto ao barco, GPS nos dois níveis de zoom e seis casos em Kanto por edição. O percurso de ligação com a Rota 18 se limita à primeira casa da divisa. O caso 04 da mata a leste da Rota 104 permanece com a prova anterior.
 
 **17/12 · [Cinnabar, ponta oeste após o #268](cinnabar-268/README.md).** As quatro baterias do #256 e os dez novos SAVEs preservam o nível e a equipe. A cobertura se limita à coluna de água restaurada e à primeira tábua. A conferência usa as ROMs do cartão do #266. O total de mapas continua igual.
