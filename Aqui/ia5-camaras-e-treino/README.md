@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[Four Island e mais 15 passagens de Surf](../../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `ee9a3cb3` e Hard `b5e63a19`. Desça entre o iate e o barco menor para entrar na Rota 66. [Montagem](../../mods/hoenn/gen1-4-saidas-surf/README.md)
+
 **[Guia das Rotas 26 a 96](rotas-surf/README.md)** · Lista dos 71 trechos de Surf e provas do Atlas, da placa de Celadon e das travessias nas Rotas 26, 38 e 56.
 
 **[Two Island · Montanha do porto](encosta/README.md)** · Comparação em (15,19), percurso de Surf com retorno pela Coast 33 e vistas dos limites norte e leste.

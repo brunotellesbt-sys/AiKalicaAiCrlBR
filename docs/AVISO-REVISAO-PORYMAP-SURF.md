@@ -1,5 +1,7 @@
 # Aviso de revisão no Porymap · Acabamentos e bordas de pedra do Surf
 
+**20/12 · IA 5 · [16 novas passagens de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Em Four Island, preservar o corredor para a Rota 66 em x=9–14, a saída oeste em y=30–35 e os quatro blocos de gelo. As coordenadas e as provas de cada divisa estão na tabela da visita.
+
 > **Gen 1–4 · Normal e Hard** — As caixas indicam áreas a conferir no [projeto do Porymap](../Porymap/Journey-Gen1-4.zip). Preserve os [acabamentos aprovados no PR #293](../Aqui/ia6-kanto/portos-vara/README.md). Marque cada área depois de conferir os dois lados da divisa.
 
 **20/12 · IA 3** · Em Hoenn, manter a [saída para a Rota 38](../Aqui/provas-gen1-4/ia3/saida-104/README.md) no intervalo y=45 a 49 da Rota 104. Em Kanto, conferir as [imagens da Rota 97 e dos faróis](../Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md) antes de mexer na costa. Esta revisão não cobre a extensão de JourneyCeladonChannel nem encerra o item de Celadon.
@@ -34,6 +36,7 @@ Os números de **Coast** são os sufixos de `JourneyAtlasCoast` no Porymap. Por 
 - [x] **[Three Isle Port · saída sul](../mods/hoenn/gen1-4-sea31/README.md)** — Canal de cinco casas aberto nas duas edições. O teste sai do cais, atravessa as cinco colunas nos dois sentidos e confirma a ligação com a rota oeste e com o cruzamento ao sul.
 - [x] **[Nadador de Sea 31 · 90.66](../mods/hoenn/gen1-4-nadador/README.md)** — Evento 1 dentro do canal. Retiradas as sete pedras que separavam a água à direita. A prova inclui Continue antigo e início da batalha em Surf.
 - [ ] **Three Island Port · Coast 32** — Conferir a mudança de água para areia atrás do telhado e as duas extremidades do tablado.
+- [x] **Four Island · Coast 06 e Sea224** — Passagens oeste e sul, barreira do iate e borda do gelo verificadas nas duas edições.
 - [ ] **Four e Five Island · Coast 06 e 05** — Comparar o fundo dos telhados. Em Four há água e em Five há areia. Conferir os recifes de aproximação.
 - [ ] **Six Island · Coast 30** — Conferir a margem sob a cerca, o fim da escada e a faixa navegável junto ao embarque.
 - [ ] **Seven Island e Tanoby Ruins · Coast 28 e 29** — Seguir a borda até a entrada de Sevault Canyon (37.59). Conferir a parede junto às flores e ao barco.

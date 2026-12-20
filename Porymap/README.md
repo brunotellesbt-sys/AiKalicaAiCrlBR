@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Four Island e mais 15 passagens de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `ee9a3cb3` e Hard `b5e63a19`. Desça entre o iate e o barco menor para entrar na Rota 66. No editor, abra FourIsland_Frlg (J635) em (11,39) e siga para JourneyAtlasSea224 (J1345). [Montagem](../mods/hoenn/gen1-4-saidas-surf/README.md)
+
 **[Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · Abra `JourneyCyclingChannel` no ponto (23,75). As copas de (27,73) e (31,73) ficam ao lado da árvore de (29,73). A grade J1837 e os bancos do ZIP correspondem às ROMs Normal `d6485cb9` e Hard `be657b92`. [Montagem](../mods/hoenn/gen1-4-encostas-mata/README.md)
 
 **[Passagem entre as Rotas 104 e 38 e acabamento de Kanto](../mods/hoenn/gen1-4-saida-104/README.md)** · Abra Route104 em (0,47) e JourneyAtlasSea393 em (31,20). A conexão oeste usa +27 e a volta usa −27. Em JourneyCyclingChannel confira a praia em (26,58), o recife em (33,62) e as copas na saída sul. Em VermilionCity_Frlg, a linha 33 encosta nos faróis e mantém o acesso ao terminal.

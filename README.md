@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Four Island e mais 15 passagens de Surf](Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `ee9a3cb3` e Hard `b5e63a19`. Desça entre o iate e o barco menor para entrar na Rota 66. [Montagem](mods/hoenn/gen1-4-saidas-surf/README.md)
+
 **[Rota 97 · Encostas e mata menor](docs/design/encostas-mata/README.md)** · Três árvores fecham o alto da margem leste. Os barrancos acompanham a água e as oito colunas de Surf continuam abertas. [Montagem](mods/hoenn/gen1-4-encostas-mata/README.md)
 
 **Gen 1–4 · [Saída da Rota 104](Aqui/provas-gen1-4/ia3/saida-104/README.md) e [costa de Vermilion](Aqui/provas-gen1-4/ia3/recifes-vermilion/README.md)**
