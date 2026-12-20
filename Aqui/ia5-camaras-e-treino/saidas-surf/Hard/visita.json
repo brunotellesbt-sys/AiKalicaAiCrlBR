@@ -1,5 +1,5 @@
 {
-  "rom": "b5e63a19e5646af1ed30c67c61e352c99944258e03a5be3a208141258113f947",
+  "rom": "d8f9f4dbc90fe77dae776c632300d07fb2685dafcf97f74d974209764aac9408",
   "passagens": {
     "four": [
       [
@@ -177,7 +177,217 @@
       [
         "D",
         23065,
-        3,
+        10,
+        0,
+        8
+      ],
+      [
+        "D",
+        23065,
+        10,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        11,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        12,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        13,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        14,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        15,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        16,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        17,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        18,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        19,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        20,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        21,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        22,
+        1,
+        8
+      ],
+      [
+        "R",
+        23065,
+        23,
+        1,
+        8
+      ],
+      [
+        "R",
+        24356,
+        0,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        23,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        22,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        21,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        20,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        19,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        18,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        17,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        16,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        15,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        14,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        13,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        12,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        11,
+        1,
+        8
+      ],
+      [
+        "L",
+        23065,
+        10,
+        1,
+        8
+      ],
+      [
+        "U",
+        23065,
+        10,
         0,
         8
       ],
@@ -185,7 +395,7 @@
         "U",
         9485,
         10,
-        19,
+        23,
         8
       ]
     ],
@@ -472,7 +682,7 @@
       [
         90,
         25,
-        1,
+        8,
         5,
         4395
       ],
@@ -790,35 +1000,38 @@
     "four-volta": "796b248e2e5d01a0214baaeece7556749acf4330547ae0ff1a61b7040d18328d",
     "kindle-ida": "65536d7316f06e7ab9f1ae7c934440d3b0a3887704f6099b0e15a94fbd4eb0a4",
     "kindle-volta": "91afd50ca58e38f21fdc136b16a6ee62cda4a9e6a006eba55ceb196ccb590c3e",
-    "two-ida": "b94bcf1013267eec75dd7f8d3214222b3c8face32565cf6e949477c8e454e29f",
-    "two-volta": "446c78d61e04f4f4d451b929fca18f85f5d79dbc8ad7582910982e057477576d",
-    "three-ida": "b45730d59a5d6ed17b57e00d5d2b7a8f9cde9d81d5207ccb2c2a9dc181ef138a",
-    "three-volta": "599d928a125d40625caa48daf146504a6e7d09d2d769a6280f9b719f0318d7a7",
-    "birth-ida": "0c9ec1c8504264fa4ce26057712639c8feff0598a4ca5906401b43983c689850",
-    "birth-volta": "638e59b3a30ced99fbe89a4f29051e7965aecea85053d8d2074146e6bc53aa9f",
-    "fuchsia-ida": "2f192966ea4825d88b5432ad4340405de04895c074be662db6ccfedc8f5769f7",
-    "fuchsia-volta": "da03d5ca81d5a4c67e8f909ce85dc25a8f91f401f79a3562c2736adf973bfce8",
-    "pallet-ida": "2f7e9c71ddce4f8d0355366f49a79a61c913ea3600eb35c452901d4fbe4a344c",
-    "pallet-volta": "fd7a5d582d22c612f61356e0ce5b63fc2fdb36d85ede6d2597321dc19e7a6795",
-    "slateport-ida": "bc13f4adaa2dbba34f886547c98cb30682abb54cb63b7d869d69daab5b342d20",
-    "slateport-volta": "11a46e673fe25339ed80578a67a028e7b5c299c62e688d3dd4cf0b56fa59d660",
-    "pacifidlog-oeste-ida": "4c9ecbe936e2c4f5c45da8fdc5239fb4d12027c6d7dfc37f8275781f65c3c071",
-    "pacifidlog-oeste-volta": "44d061a33f31a8a9a0bc9a9d2d0acc8dc3add5ebac55f62ffaddccf1c36defa2",
-    "pacifidlog-leste-ida": "42ddff35770b14a65d128e0c2758617bcf8cc0157d2cd78ef11577b96cd47f63",
-    "pacifidlog-leste-volta": "b39551f7ce50178625ebb977f603cea154c25e6df64a7e612bb48420ddd8982e",
-    "mirage-ida": "77b4cb41e5b5142fc6ae021a55a1a9eee01150adbdd847602c8c3ddc21f18743",
-    "mirage-volta": "1cc2d40e14405a65b47b4be01e37dd83a994428dee3d21ea1b1f964b41b18729",
-    "rota-124-ida": "1e931300053ed211d6699585e704e98579a45eb35460e272cbdeed2d7fb79e62",
-    "rota-124-volta": "c766b68e093406c67d9f5b42d4594b779ecb46b90a05f0d40a60bdad595391f0",
-    "rota-125-ida": "b7a211147daef7128d5e66c53068d7a26c006fd392cc6aa96e7d68b4b5d39a18",
-    "rota-125-volta": "cc45310a5c88578111b331eb2ef0b3f09873be016decb94a0e5fbb7d76fdd834",
-    "rota-128-ida": "ef21074415f1bcfaeeef8a8bcf543e947624200425266bfa213c3e8775e9a276",
-    "rota-128-volta": "6604029647da0effd30b1b82c860625e88d4932610cb1688c3600d31f22a91d5",
-    "rota-129-ida": "1619d1da5b5cf86ab4420e64a81929b775d1e7df643b9487c55041669ba7a29c",
-    "rota-129-volta": "dbcc4113f8d3a16db63f4c5b36d386dbfbb14e50aaceb0433c5da82e5b9aa8cf",
-    "ever-grande-ida": "c7b8113e572420a378b9b5b9c09e6e6d6b668124301cced22a447666a942f36b",
-    "ever-grande-volta": "1727429f4634acb0139391440e3e92167fa881bc8f72369b904a1943537104d3",
-    "barco": "123bf839f280770efe5ebd64dc8d4a65f33fda02fbddb790c25ce76247b1fb3c",
-    "gelo": "c1c47c20f146dd5f449179f1654145d0090321015d8c6324a11d69f29c4ff829"
+    "two-porto": "f1c4d487725f063afaa4ebd71d5ed7497d8912011674b3680038d0765f32b6a0",
+    "two-ida": "06587bcab30b5f8923f7fecff87bae150b07ead8d2ff92a2947c8930ea6df399",
+    "two-encosta": "454d5e1a931d04ea79a7212da81ba2434459603c1c6ef93b2e2ee0c6fe14a3f5",
+    "two-leste": "6f149677b92b7ba74f389a4b3a33ba68e7a217e109b473736a7de410417e0872",
+    "two-volta": "e2eaf1556c1c348861a7d4d1e0898dd6fb2b43d613d2b5ee682ed34d468d57d4",
+    "three-ida": "a8b07b500336537fee1e7c9be1ca622a798ac638b4047eb3ff46bedf0a87ad30",
+    "three-volta": "9bd3933fd9db5e0a3e0a7590e3d8723185f780ec2d9e332884d9aea3e2584a79",
+    "birth-ida": "251bd2a4ae7ef22600e4d3978e46ab7f3334563924597795102550b645dca4ef",
+    "birth-volta": "6cce306a437470147bc9a06b0e7a82baff3347753494e1aea0e5bb9a942ec89a",
+    "fuchsia-ida": "9f89ef3bf542ecd328b470a8116ce27cbfc3851d16cc8169df07825a6ebc0216",
+    "fuchsia-volta": "13ea20893cd357ff56b6c13f1bd9ca4ea7ea573f22424c4ba62059877cb1c743",
+    "pallet-ida": "1b9b7f69f21971954be2366f645fff9f583dbbaa0572ce8662e9a18895c7853d",
+    "pallet-volta": "f9c4cc6051c3b597299e8639c35db3def3867f0d6d64253993e14cc153aba9f5",
+    "slateport-ida": "dcd75be83d7515c3bb169ce0e29a58c19ee7579c54a95785221b5d8fb8de9fc1",
+    "slateport-volta": "5ed79821dc183b450064b211fba66d8728aba405ff9e1e8978da174b997aa9d1",
+    "pacifidlog-oeste-ida": "849e3a89a594509100e965e40b55f580ca5eb645e275724057b570c5ec86dfb5",
+    "pacifidlog-oeste-volta": "47982127a26d2a17f1016c4ef628159000e77e168d1e695b6ce1bb03f87de61e",
+    "pacifidlog-leste-ida": "3f15242d17e3236699d4f86ac2d237c73e2d38b68d766d2f6921652ce6a70eec",
+    "pacifidlog-leste-volta": "9059ed4b6ceb98ec59c5ebbc3bfdf8a06fabef73aa1e766eefa0b6160ba2af27",
+    "mirage-ida": "f381695f07b6c5b7e1efe67fe2d0c72a59c1c34f5113867787bbac9f649402ba",
+    "mirage-volta": "482a88a837cd72d745506ba4fd8c1c7165a1fd86df1b8121f4db3253d975fc11",
+    "rota-124-ida": "e6a81d5e3de4fc7ba717f3f02157bdbc34598f3532bf4307d2afab16a5b86db4",
+    "rota-124-volta": "940304ac122d7f170b015b4d8db489619460b807d87101e984cd02f77505b857",
+    "rota-125-ida": "27406f0d6209b724f872aa8dbeceb5473874781317c8980cf972b263958d8992",
+    "rota-125-volta": "d1f04551c9e6294bf18412102e64476f210d2aabec9f77244a330c6b51d6e2ab",
+    "rota-128-ida": "d6a29d06139f80f2ff33c8cab340ce5272e5ff1363f47b975026fc0ba2d6cec2",
+    "rota-128-volta": "b7108bb991ad5c97a5dc4e2bf8457d2069bb875cd27f2bf79a04f820d7be7ce6",
+    "rota-129-ida": "9791ef443f136263f6cfe28683fb1a9be73a61679931b4bbe928e083f16a0d24",
+    "rota-129-volta": "2f2a8d349c809a95fcf66f8d6874a4bfcb495d7fe5e91efb395b288367021f7d",
+    "ever-grande-ida": "1aba1d60eda1ac09c8069a45d8f46fa630867f96d7790427a3cbef549e9e0583",
+    "ever-grande-volta": "80952afc75c462aa39fab5d40e69de10ff302cfced02aae241bdf6b706b95a17",
+    "barco": "eab311b552186891e05cb3494db219ab522388d49cae50a60f7d5b7b3eb65797",
+    "gelo": "a768ef33839b80a457a5a96c3018bb8d3a2e70b2adee427f00720924ebb89209"
   }
 }

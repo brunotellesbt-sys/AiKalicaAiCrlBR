@@ -21,7 +21,7 @@ ROM = 0x08000000
 PASSAGES = [
     ("four", (37, 15), "down", (92, 24), 9, 1, 6),
     ("kindle", (37, 45), "right", (95, 34), 122, 1, 4),
-    ("two", (37, 13), "down", (90, 25), 8, 1, 5),
+    ("two", (37, 13), "down", (90, 25), 8, 8, 5),
     ("three", (37, 49), "down", (95, 47), 2, 1, 6),
     ("birth", (36, 56), "right", (95, 10), 5, 0, 5),
     ("fuchsia", (37, 37), "left", (91, 35), 20, 1, 4),
@@ -52,7 +52,39 @@ def links():
     for _, k, d, j, i, t, _ in PASSAGES:
         out[k][j] = (d, i - t)
         out[j][k] = (INVERSE[d], t - i)
+    # Manter a metade leste da falésia visível na câmera da Rota 54.
+    out[37, 13][95, 36] = ("down", 24)
+    out[95, 36][37, 13] = ("up", -24)
     return out
+
+
+def prepare(data):
+    from campanha import Campaign
+    from mapa import pointer
+
+    game = Campaign(data)
+    result = bytearray(data)
+    here = game.layouts[633]
+    dst = 0x51E200
+    if any(result[dst : dst + 48 * 24 * 2]) or unpack_from("<II", data, here) != (
+        48,
+        20,
+    ):
+        raise ValueError("Reserva ou tamanho de Two Island diferente")
+    src = pointer(data, here + 12)
+    result[dst : dst + 48 * 24 * 2] = data[src : src + 48 * 20 * 2] + pack(
+        "<H", 0x112B
+    ) * (48 * 4)
+    pack_into("<I", result, here + 4, 24)
+    pack_into("<I", result, here + 12, ROM + dst)
+    # As duas faixas de mar só usam água e recife primários, mas a
+    # câmera precisa do banco de Two Island para os cantos 0x3DC–0x3E0.
+    for k in [(90, 25), (95, 36)]:
+        layout = game.layouts[game.lids[k]]
+        if any(v not in (0x112B, 0x1643) for row in grid(game, k) for v in row):
+            raise ValueError(k)
+        result[layout + 16 : layout + 24] = data[here + 16 : here + 24]
+    return bytes(result)
 
 
 def grid(game, key):
@@ -63,6 +95,7 @@ def grid(game, key):
 
 
 def plan(game):
+    game = type(game)(prepare(game.data))
     original = {k: grid(game, k) for k in set(links()) | {(0, 15)}}
     changes = defaultdict(dict)
 
@@ -102,9 +135,34 @@ def plan(game):
     line(four, 39, 1, 8)
     put(four, 32, 39, True)
     # Trechos sem conexão na mesma margem ficam com uma única fileira.
-    line((37, 13), 19, 0, 7)
+    # Manter os três patamares de J633 dentro da grade. A conexão
+    # substitui a borda repetida a partir da primeira linha do vizinho.
+    two = (37, 13)
+    border = run_path(str(HERE.parent / "gen1-4-encosta/grade.py"))["coast"]()
+    for y in range(20, 24):
+        put(two, 0, y, True)
+        for x in range(16, 48):
+            mid = border[y * 64 + x]
+            if mid != 0x12B:
+                changes[two][x, y] = 0x400 | mid
+            elif x >= 38:
+                changes[two][x, y] = 0x152B
+    # Fechar as pontas orientais onde termina a faixa vista da Rota 54.
+    for y, edge in [
+        (20, [0x47D, 0x475, 0x472]),
+        (21, [0x47C, 0x47D, 0x472]),
+        (22, [0x7DD, 0x7DD, 0x7DE]),
+    ]:
+        for x, tile in enumerate(edge + [0x152B] * 5, 40):
+            changes[two][x, y] = tile
+    changes[two][40, 19] = 0x475
+    changes[two][41, 19] = 0x475
+    changes[two][42, 19] = 0x4B2
+    for x in range(43, 48):
+        changes[two][x, 19] = 0x7DD
+    put((90, 25), 0, 0, True)
     col((95, 34), 0, 0, 7)
-    line((90, 25), 0, 0, 6)
+
     col((36, 56), 29, 0, 29)
     col((0, 8), 39, 69, 70)
     col((0, 8), 39, 78, 79)
@@ -256,6 +314,7 @@ def patch(data, entries, folder=None):
     from campanha import Campaign, DIRECTIONS
     from mapa import pointer
 
+    data = prepare(data)
     game = Campaign(data)
     rom = bytearray(data)
     if any(data[START:END]):
@@ -295,7 +354,7 @@ def patch(data, entries, folder=None):
     previous = 0x51FF80
     if data[0x1A6F50:0x1A6F54] != call(previous, 0x1A6F50):
         raise ValueError("Adaptador diferente")
-    for tag, k, d, j, *_ in PASSAGES:
+    for tag, k, d, j, *_ in [*PASSAGES, ("sea26", (95, 36), "down", (90, 31))]:
         a, b = [int(game.banks[game.lids[p], 0].split("_P")[-1], 16) for p in (k, j)]
         if a == b:
             continue
@@ -344,7 +403,18 @@ def build(base, out):
             z.extractall(folder)
         game = Campaign(raw["Normal"])
         entries = plan(game)
-        edit(folder, game, entries)
+        expanded = Campaign(prepare(raw["Normal"]))
+        path = folder / "data/layouts/layouts.json"
+        table = json.loads(path.read_bytes())
+        for lid in (633, 1146, 1147):
+            info, base_grid, *_ = expanded.layout(lid)
+            index = next(
+                i for i, item in enumerate(table["layouts"]) if item["id"] == info["id"]
+            )
+            table["layouts"][index] = info
+            (folder / info["blockdata_filepath"]).write_bytes(base_grid)
+        path.write_text(json.dumps(table, indent=2) + "\n")
+        edit(folder, expanded, entries)
         changes = migrar.differences(ref, folder)
         result = {ed: patch(rom, entries, folder) for ed, rom in raw.items()}
         migrar.export(final, result)

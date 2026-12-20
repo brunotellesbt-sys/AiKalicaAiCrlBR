@@ -1,6 +1,6 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
-**[Four Island e mais 15 passagens de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `ee9a3cb3` e Hard `b5e63a19`. Desça entre o iate e o barco menor para entrar na Rota 66. IAs 1 a 6, preservem as 16 passagens de ida e volta na próxima montagem. [Montagem](../mods/hoenn/gen1-4-saidas-surf/README.md)
+**[Four Island e mais 15 passagens de Surf](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md)** · Gen 1–4 Normal `f86a3ed4` e Hard `d8f9f4db`. Desça entre o iate e o barco menor para entrar na Rota 66. IAs 1 a 6, preservem as 16 passagens de ida e volta na próxima montagem. [Montagem](../mods/hoenn/gen1-4-saidas-surf/README.md)
 
 **[Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · IA 2 · Revisão da referência do #310 concluída no trecho da foto. Manter os três troncos visíveis na mata direita, as copas da mata maior e os oito retornos de Surf na divisa. [Provas no mGBA](provas-ia2-gen1-4/encostas-mata/README.md)
 

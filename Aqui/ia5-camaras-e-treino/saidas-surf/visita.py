@@ -80,7 +80,13 @@ def visit(c, ed, dest, only):
                 x, y = end(k, d, i + step)
                 tx, ty = end(j, inv, v + step)
                 print(ed, tag, k, x, y, "->", j, tx, ty, flush=True)
-                if tag != "four":
+                if tag == "two":
+                    start(k, 12, 19)
+                    t.shot("two-porto")
+                    for key in "LLDDDD":
+                        t.move(key)
+                    assert t.state() == (0x250D, x, y, 8)
+                elif tag != "four":
                     start(k, x, y)
                 else:
                     # Chegar ao canal a partir do lado esquerdo do barco da foto.
@@ -105,6 +111,17 @@ def visit(c, ed, dest, only):
                     t.move("U", border=(0x5C18, tx, 6))
                     for _ in range(6):
                         t.move("U")
+                if tag == "two":
+                    t.move("D")
+                    for _ in range(13):
+                        t.move("R")
+                    t.shot("two-encosta")
+                    t.move("R", border=(0x5F24, 0, 1))
+                    t.shot("two-leste")
+                    t.move("L", border=(0x5A19, 23, 1))
+                    for _ in range(13):
+                        t.move("L")
+                    t.move("U")
                 camera(j, inv, v, width)
                 t.shot(tag + "-volta")
                 t.move(inv[0].upper(), border=(256 * k[0] + k[1], x, y))

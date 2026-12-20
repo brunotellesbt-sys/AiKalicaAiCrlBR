@@ -33,6 +33,15 @@ Em cada passagem, a câmera do jogo foi lida na aproximação, do outro lado e d
 | Rota 129 (0.44) | Leste, y=11–16 | Rota 90 (94.25) | [Ida](Normal/rota-129-ida.png) · [Volta](Normal/rota-129-volta.png) | [Ida](Hard/rota-129-ida.png) · [Volta](Hard/rota-129-volta.png) |
 | Ever Grande (0.8) | Leste, y=71–76 | Rota 92 (94.17) | [Ida](Normal/ever-grande-ida.png) · [Volta](Normal/ever-grande-volta.png) | [Ida](Hard/ever-grande-ida.png) · [Volta](Hard/ever-grande-volta.png) |
 
+## Encosta de Two Island
+
+O canal começa em x=8–12. A câmera de Sea025 e a de Sea026 mostram a mesma escadaria de rocha. A passagem por cima das pedras continua bloqueada. A prova segue do barco até a divisa leste e retorna ao porto.
+
+| Edição | Entrada | Antes da divisa | Depois da divisa |
+| --- | --- | --- | --- |
+| Normal | [Porto](Normal/two-porto.png) | [Sea025](Normal/two-encosta.png) | [Sea026](Normal/two-leste.png) |
+| Hard | [Porto](Hard/two-porto.png) | [Sea025](Hard/two-encosta.png) | [Sea026](Hard/two-leste.png) |
+
 ## Comparação com o mapa-múndi
 
 O [verificador](../../../mods/hoenn/gen1-4-saidas-surf/auditar.py) lê os traços azuis do Atlas das duas ROMs. Para os 527 mapas de superfície do sistema JourneyAtlas, ele agrupa casas livres na altitude 1 e usa as origens do GPS para localizar cada grupo no desenho. Exclui áreas inteiras de fundo. As correntes, os eventos e os demais tipos de terreno ainda exigem verificação no jogo.

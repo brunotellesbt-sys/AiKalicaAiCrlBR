@@ -68,6 +68,20 @@ class SaidasSurf(TestCase):
                     and not dst[u - i + t] & 0xC00
                 ]
                 self.assertEqual(opened, list(range(i, i + width)), tag)
+            # A projeção antiga de J633 tinha os três patamares em
+            # border.bin. As duas câmeras devem enxergá-los na grade.
+            two = build["grid"](new, (37, 13))
+            self.assertEqual(len(two), 24)
+            coast = run_path(str(MOD.parent / "gen1-4-encosta/grade.py"))["coast"]()
+            for y in range(20, 24):
+                for x in range(16, 40):
+                    mid = coast[64 * y + x]
+                    if mid != 0x12B:
+                        self.assertEqual(two[y][x], 0x400 | mid)
+            for lid in (1146, 1147):
+                for bank in (0, 1):
+                    self.assertEqual(new.banks[lid, bank], new.banks[633, bank])
+            self.assertTrue(all(t & 0xC00 for t in build["grid"](new, (95, 36))[0]))
             four = build["grid"](new, (37, 15))
             for x in range(34):
                 if x in (28, 29):  # Os quatro quadrantes do bloco de gelo
@@ -104,7 +118,15 @@ class SaidasSurf(TestCase):
                 proof["passagens"]["oeste"],
                 [["L", 0x5C14, 7, 3, 8], ["R", 0x250F, 0, 32, 8]],
             )
-            for name in ("barco", "gelo", "canal"):
+            self.assertIn(["R", 0x5F24, 0, 1, 8], proof["passagens"]["two"])
+            for name in (
+                "barco",
+                "gelo",
+                "canal",
+                "two-porto",
+                "two-encosta",
+                "two-leste",
+            ):
                 self.assertIn(name, proof["telas"])
             for name, digest in proof["telas"].items():
                 self.assertEqual(
