@@ -1,5 +1,7 @@
 # Pokémon Journey — quatro edições GBA
 
+**[Gen 1–4 · Grama nas ilhotas](../gen1-4-ilhotas/README.md)** · Em 13 ilhotas do Atlas, os encontros terrestres passaram da areia para a grama alta. Após o #301, Normal `b0798804` e Hard `c3c48f57`.
+
 **[Gen 1–4 · Nadador de Sea 31](../gen1-4-nadador/README.md)** · O nadador agora está dentro do canal ao sul de Three Isle Port. A passagem à direita dá acesso à água da enseada. Para reencontrá-lo com um save antigo, use Continue no menu do jogo.
 
 **[Gen 1–4 · Saída sul de Three Isle Port](../gen1-4-sea31/README.md)** · Use Surf na ponta direita do píer e desça pelo canal de cinco casas até o cruzamento indicado no mapa. Para retomar um save antigo diante das pedras, abra Continue pelo menu do jogo.
