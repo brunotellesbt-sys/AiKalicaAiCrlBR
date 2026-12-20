@@ -3,11 +3,11 @@
   "checks": [
     {
       "file": "Pokemon-Journey-Gen1-4-Normal.gba",
-      "rom_sha256": "a678d4f26da2ac07d09541dd8018caabd4d8431762afa4a7bd24a4915c12abe3",
-      "download_sha256": "a678d4f26da2ac07d09541dd8018caabd4d8431762afa4a7bd24a4915c12abe3",
+      "rom_sha256": "9dac2f76fc869e5a8ca1404b4180b26b1139424b00880d740a5e73cee03cae99",
+      "download_sha256": "9dac2f76fc869e5a8ca1404b4180b26b1139424b00880d740a5e73cee03cae99",
       "atlas": {
         "file": "atlas-gen1-4.png",
-        "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
+        "sha256": "6f92607641e938aec11b9b5aefb5ae97c0e57605553d48f4ee8935f12c42d8b0"
       },
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-4-Normal.gba",
@@ -17,11 +17,11 @@
     },
     {
       "file": "Pokemon-Journey-Gen1-4-Hard.gba",
-      "rom_sha256": "0a861fcafd862aba2a652f6a3dfdea73a0b664bb7d0ab1cd019951b9fbbbd03b",
-      "download_sha256": "0a861fcafd862aba2a652f6a3dfdea73a0b664bb7d0ab1cd019951b9fbbbd03b",
+      "rom_sha256": "e130a0d0d62ab54342b4e98d31ee8bbe782794791bea9b48d0d53d38ab1e4f0c",
+      "download_sha256": "e130a0d0d62ab54342b4e98d31ee8bbe782794791bea9b48d0d53d38ab1e4f0c",
       "atlas": {
         "file": "atlas-gen1-4.png",
-        "sha256": "4b87fae3db039008dfff170f4d8701ddb8ccf999d2e53daec7c0620a09639342"
+        "sha256": "6f92607641e938aec11b9b5aefb5ae97c0e57605553d48f4ee8935f12c42d8b0"
       },
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-4-Hard.gba",
@@ -43,7 +43,7 @@
       "rom_sha256": "2e144445b4f4cde3c6103d7aa0a7ac6feec067cca850c9723ff9d7f216b2f9b8",
       "downloaded_bytes": 33554432,
       "actual_game_name": "Pokemon-Journey-Gen1-9-Hard.gba",
-      "native_frames": 363,
+      "native_frames": 362,
       "exported_native_state_bytes": 528472,
       "distinct_save_identity": true
     },
