@@ -1,3 +1,9 @@
+**IA 5 · [Fly em Circuit Town](design/circuit-fly/README.md)** · Normal `dac12d9b` e Hard `b6371346` sobre o #345.
+
+> Então faz o fly funcionar.
+
+A [montagem](../mods/hoenn/gen1-4-circuit-fly/README.md) mantém a seção 125 compartilhada. A primeira visita libera o ponto 1224 e o Fly usa o retorno 43 da rua norte. O mGBA confirmou nas duas edições o bloqueio antes da visita, a entrada pela Rota 25, SAVE e Continue fora da vila, pouso em (14,11) pelo menu da equipe e registro da visita pela balsa de Pallet. Em uma partida nova com a origem 32, a visita já estava registrada no apartamento.
+
 **IA 1 · [Ginásios extras](../docs/design/ginasios-unicos/README.md)** · [PR #345](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/345) · Gen 1–4 Normal `950047e2` e Hard `9d94fc79` sobre a base do #344.
 
 > Repagine os gym com mais detalhes, e mais coerência naturais, mantendo o tema. Sem rotas alternativas dentro dos gym, seguindo apenas uma rota mesmo.

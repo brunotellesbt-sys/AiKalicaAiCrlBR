@@ -1,3 +1,5 @@
+**IA 5 · [Fly em Circuit Town](mods/hoenn/gen1-4-circuit-fly/README.md)** · Gen 1–4 Normal `dac12d9b` e Hard `b6371346` após o #345. Preservar a visita `0x1ACD`, o ponto 1224, o retorno 43 e a faixa `[0x4EC180, 0x4EC224)`.
+
 > [!IMPORTANT]
 > **IA 6 · [Início em Circuit Town e ilhotas](docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343. A origem 32 usa o 3º andar do prédio oeste de Circuit Town. Os outros moradores continuam presentes nas partidas de outras origens. Preservar o evento do Electirizer no prédio leste, os 1.210 blocos de grama alta e as seis vitórias independentes de pesca.
 
