@@ -50,6 +50,10 @@ class Campaign:
         if all(self.headers.get(k) == self.headers[0, 0] for k in legacy):
             for k in legacy:
                 del self.headers[k], self.names[k], self.ids[k]
+        if (96, 96) not in self.headers:
+            for n in (96, 97):
+                self.names.pop((96, n), None)
+                self.ids.pop((96, n), None)
         if (96, 95) not in self.headers:
             self.names.pop((96, 95), None)
             self.ids.pop((96, 95), None)

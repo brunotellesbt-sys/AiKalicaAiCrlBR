@@ -1,0 +1,43 @@
+{
+  "arquivos": [
+    "data/layouts/J475/border.bin",
+    "data/layouts/J475/map.bin",
+    "data/layouts/J476/border.bin",
+    "data/layouts/J476/map.bin",
+    "data/layouts/J477/border.bin",
+    "data/layouts/J477/map.bin",
+    "data/layouts/J478/border.bin",
+    "data/layouts/J478/map.bin",
+    "data/layouts/J9/map.bin",
+    "data/layouts/layouts.json",
+    "data/maps/JourneyEverGrande3F/map.json",
+    "data/maps/JourneyEverGrande3F/scripts.inc",
+    "data/maps/JourneyEverGrande4F/map.json",
+    "data/maps/JourneyEverGrande4F/scripts.inc",
+    "data/maps/JourneyEverGrandeHouse1/map.json",
+    "data/maps/JourneyEverGrandeHouse1/scripts.inc",
+    "data/maps/JourneyEverGrandeHouse2/map.json",
+    "data/maps/JourneyEverGrandeHouse2/scripts.inc",
+    "data/maps/MossdeepCity_StevensHouse/map.json",
+    "data/maps/MossdeepCity_StevensHouse/scripts.inc",
+    "data/maps/map_groups.json",
+    "data/tilesets/secondary/s10b9050x10b8f48/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b9050x10b8f48/metatiles.bin",
+    "data/tilesets/secondary/s10b9050x1fdc200/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b9050x1fdc200/metatiles.bin",
+    "include/constants/flags.h",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "3e2fafbfb61ad9eb9f5f6929b4f485461d7fe981afccf293058e5a2e85060b58",
+    "parent_sha256": "1774222724dda73c535471cbb7ed042fa1d55c0bd7a7d5cb0b955f63f065d612",
+    "Normal_sha256": "453b6a6a088b4f44094ad0ecbd2006b1e9cd280b80243aedbc3dfb5897f1b91f",
+    "Normal-volta_sha256": "e09fbab64fdb2d2082f510158e91b055207d5557e7789e108f5ee3183449146f"
+  },
+  "Hard": {
+    "rom_sha256": "f8151adcd4f57fe48c2384e0d1c37574ad901965e1000a572512bcf7cc0c3b1d",
+    "parent_sha256": "fb89cd60661dc76c0c9544416b7dd91c37e22ff0f3d6007892151d0288a54ee2",
+    "Hard_sha256": "36d363b4d756bc065280b5d5c70b102baf874c84d3254626bd03ab3fe1a61d8f",
+    "Hard-volta_sha256": "2d85f43f2e432e9c2e96df2c3b09c12b4a064dd0f7605057ddbcd94557a3d99b"
+  }
+}

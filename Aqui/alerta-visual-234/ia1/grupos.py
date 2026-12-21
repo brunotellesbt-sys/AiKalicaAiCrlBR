@@ -37,6 +37,8 @@ def map_headers(data):
             # A loja de Ever Grande ocupa o próximo slot livre da tabela das casas.
             if start == 0x153F000 and any(data[start + 380:start + 384]):
                 count = 96
+                if any(data[start + 384:start + 388]):
+                    count = 98  # terceiro andar e cobertura de Ever Grande
             layouts = pointer(data, 0x9B5EC)
             for n in range(7, min(14, count)):
                 head = pointer(data, start + n * 4)
