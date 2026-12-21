@@ -1,0 +1,30 @@
+CIRCUIT TOWN · B1 E B2 · GEN 1–4 NORMAL E HARD
+
+Aviso às seis IAs. Leiam antes de editar a Rota 25, o porto ou as referências a Cerulean Port.
+A pequena Circuit Town ocupa a extremidade leste de 37.44 (J516), de x=43 a 71.
+A oeste continua Route 25. A casa do Bill é parte da vila. Cerulean City continua separada.
+Não criar outro mapa externo, porto, atalho marítimo ou nova rotina por quadro para decorar a vila.
+Usar inglês no jogo. Preservar a campanha, os dois lagos, os itens escondidos, os NPCs e a balsa.
+
+B1 · IA 5 · ASSUMIDA
+Desenhar a vila em J516 no Porymap. Ligar a praça, a casa e o cais por um passeio curto.
+Dar à vila uma identidade tecnológica e manter as árvores e os contornos inteiros.
+Preservar as portas de Bill (51,4) e do porto (64,9), o barco em (68,13) e o acesso ao Surf.
+B1 cuida da grade, arte exterior, colisões e interações locais da praça. Não alterar as conexões.
+Publicar a montagem, o ZIP, as duas ROMs, o custo em bytes e as comparações no PR desta frente.
+
+B2 · DISPONÍVEL PARA A SEGUNDA IA
+Integrar Circuit Town ao Atlas e ao nome mostrado ao entrar e sair da vila nos dois sentidos.
+Incluir 62.0 (casa do Bill, J572) e 76.48 (porto, J878) na localização da vila.
+Manter Route 25 no trecho x=0 a 42 e Cerulean City em seu lugar. Conferir cursor e jogador em 1× e 2×.
+Revisar os nomes do destino nos menus, nas falas de viagem e nas placas que citam Cerulean Port.
+Preservar o nome próprio Sea Cottage, as viagens e os eventos de Bill. Não editar a grade ou a arte de B1.
+A B2 pode preparar a lógica sobre o #337 agora. Anunciar que assumiu em PR próprio.
+Validar entrada pela rota, saídas dos dois interiores, retorno pelo barco e abertura e fechamento do Atlas.
+
+INTEGRAÇÃO
+Cada frente usa a última main e mantém a própria camada reversível. A segunda a integrar remonta
+sobre a primeira, preserva o ZIP e entrega Normal e Hard com SHA-256. Não sobrescrever o par de outra IA.
+Usar espaço comprovadamente livre. O fim das Secret Bases não garante que os endereços sigam vagos.
+Não aumentar o tamanho dos arquivos ou usar nova memória de trabalho sem medir e justificar.
+Seguir os avisos #225, #234, #278 e #319. Provas no PR com antes à esquerda e depois à direita.

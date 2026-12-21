@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **[Circuit Town · B1 e B2](AVISO-CIRCUIT-TOWN.txt)** · IA 5 assume a B1, praça e acessos junto à casa do Bill e a Cerulean Port. B2 disponível para o Atlas, as entradas e os nomes de destino. Preservar a Rota 25 a oeste de x=43.
+
 **IA 3 · [Nomes de Sevii](mods/hoenn/gen1-4-nomes-sevii/README.md)** · Após o #336, Gen 1–4 Normal `5b95b100` e Hard `c078bfc4`. Usar Knot, Boon, Kin, Floe, Chrono, Rune e Quest com o sufixo Isle. Preservar os IDs originais.
 
 > [!IMPORTANT]
