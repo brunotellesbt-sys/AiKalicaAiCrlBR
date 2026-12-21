@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `9e9c187a` e Hard `82bbd66f`. Depois do #329, aplicar a camada de praia. Reservar 0x154B800 e a tabela em 0x154B900 dentro da faixa de Continue do #329. O atributo de 0x2E6 é compartilhado por três bancos, com uso exclusivo em J511.
+
 **21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. Aplicar após `gen1-4-moradias` (#326). Preservar o ponteiro em 0x51EE28, as duas tabelas de Continue e a reserva 0x154B000–0x154BFFF. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).
 
 **[IA 5 · Parte 2 do #324](../docs/design/detector-portos/README.md)** · O detector de portos e divisas é uma ferramenta local. Não requer camada de montagem. A base do #325 mantém a Normal `41fb9713`, a Hard `2c00bbce` e o ZIP do Porymap.

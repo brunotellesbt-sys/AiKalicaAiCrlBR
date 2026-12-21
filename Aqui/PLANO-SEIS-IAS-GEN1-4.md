@@ -1,5 +1,7 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+**21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `9e9c187a` e Hard `82bbd66f`. L2 concluiu a correção da banca na Rota 107 e da saída a pé pela direita da placa em Cinnabar. Manter o recife de J511 e a migração de saves de Surf.
+
 **21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. Ao editar exteriores, testar o passo atrás da cobertura, a barreira da base e a volta pelo mesmo caminho nas duas edições. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).
 
 > [!IMPORTANT]

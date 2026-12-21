@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `9e9c187a` e Hard `82bbd66f`. J23 usa três blocos da banca. J489 e J511 receberam o contorno do caminho a pé. Os 11.649 arquivos do ZIP conferem com as duas ROMs.
+
 **21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. 26 grades, 258 casas com o mesmo desenho. Conservar o piso sob as copas, a água nos portos com Surf e a continuidade da margem sob o ginásio de Cinnabar. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).
 
 **[Casas e revanches em família](../mods/hoenn/gen1-4-moradias/README.md)** · Gen 1–4 Normal `fbdd44b8` e Hard `433b1ed4`. Em Celadon, visite a casa logo à direita do ginásio depois de vencer Erika. [Antes e depois](../docs/design/moradias/README.md) · [Divisão L1 e L2](../AVISO-MORADIAS-L1-L2.txt)
