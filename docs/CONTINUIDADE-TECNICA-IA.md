@@ -1,3 +1,9 @@
+**21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
+
+> Contorno de cinnabar tá um pouquinho só esquisito.
+
+A L2 suavizou a curva das pedras na junção das Rotas 21 Sul e 20. A água bloqueada atrás da diagonal em (23,48) permanece como fundo. A passagem foi conferida no mGBA em ambas as edições, com saves do #334. [Provas](../Aqui/l2-curva/README.md).
+
 **[Ever Grande · prédio de Steven](../docs/design/ever-grande-steven/README.md)** · Gen 1–4 Normal `3e2fafbf` e Hard `f8151adc`. L1 sobre o #332, base `bba40f1`.
 
 > Perfeito, a família dele ficará no último andar, que será o 4° andar do prédio, esse andar será luxuoso, sua família se mudou da casa de Mossdeep pra cá, e ele da alguma coisa naquela casa de Mossdeep né? Troque pra cá. Essa casa virou prédio e ele mora no 4° andar luxuoso. O modelo será um prédio de 4 andares, no andar 3 será outra família. Os 3 primeiros andares, deve ter design de prédio normal, com aquelas duas famílias que descrevi que davam os itens, a terceira não dá nada e reclama do barulho da casa de cima em diálogo, fala que o Steve ouve muito heavy metal.
