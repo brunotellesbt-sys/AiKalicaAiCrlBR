@@ -8,7 +8,7 @@ Na Gen 1–4, a porta 5 de Ever Grande, em (21, 48), abre o Poké Mart 96.95. O 
 
 Na base do #331, a família do Max Revive ainda dependia da porta 5. A revisão `97f639f` da L1 continha o aviso e reservava o prédio da esquerda. Para manter os dois presentes disponíveis, `family_access` liga as salas 86.0 e 86.1 pela escada do fundo. A porta 4 em (14, 48), a fachada da esquerda, os ocupantes, as falas e as condições de entrega permanecem. A escada aparece ao carregar as duas salas. As grades J59 e J60 são compartilhadas com outras cidades e ficam intactas.
 
-**Para a integração com a L1** · A ligação vale até a chegada dos quatro andares. Ao integrar o prédio de Steven, substitua essa ligação pelos acessos definitivos, mantendo as flags 0x1B3E e 0x1B3F. Reserve o slot 96.95 da tabela 0x153F000 para o Mart. O comércio e a residência usam cabeçalhos distintos. A rotina de retomada, o GPS, a loja e a ligação das salas ocupam a faixa 0x51AB00–0x51AEFF.
+**Integração da L1** · A etapa seguinte instalou [os quatro andares de Steven](../gen1-4-cobertura/README.md). As escadas definitivas substituem a ligação provisória e mantêm as flags 0x1B3E e 0x1B3F. O Mart continua no slot 96.95 da tabela 0x153F000. O comércio e a residência usam cabeçalhos distintos. A rotina de retomada, o GPS, a loja e a ligação das salas ocupam a faixa 0x51AB00–0x51AEFF.
 
 ## Costa e Atlas
 

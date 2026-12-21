@@ -1,5 +1,7 @@
 # ROMs de Pokémon Journey
 
+**[Ever Grande · prédio de Steven](../docs/design/ever-grande-steven/README.md)** · Gen 1–4 Normal `3e2fafbf` e Hard `f8151adc`. A casa ao lado do ginásio virou um prédio. No 4º andar, peça revanche a Steven após a vitória no ginásio e retire o Beldum shiny Adamant com seis IVs perfeitos após a Liga. Se já o recebeu em Mossdeep, o jogo conserva essa retirada. Use o Continue ao atualizar.
+
 **[Ever Grande e Rotas 127 e 128](../docs/design/ever-grande/README.md)** · Gen 1–4 Normal `17742227` e Hard `fb89cd60`. O Poké Mart fica à direita do ginásio, entre a residência e o Centro. A escada interna da residência dá acesso à segunda família. No mar, uma fileira de pedras marca a saída do canal. Use o Continue do jogo ao atualizar.
 
 **[Cerulean Port](../docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `28686e3f` e Hard `5b9bcbd2`. O barco aponta para a direita. As pedras bloqueiam o acesso à proa por Surf. O desembarque no cais continua livre.
