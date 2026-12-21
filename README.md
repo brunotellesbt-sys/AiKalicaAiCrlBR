@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Cerulean Port](docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `28686e3f` e Hard `5b9bcbd2`. A água mantém a mesma cor até a encosta e a grama. As pedras delimitam o Surf e a proa aponta para o mar aberto.
+
 **[Casas e revanches em família](mods/hoenn/gen1-4-moradias/README.md)** · Gen 1–4 Normal `fbdd44b8` e Hard `433b1ed4`. Em Celadon, visite a casa logo à direita do ginásio depois de vencer Erika. [Antes e depois](docs/design/moradias/README.md) · [Divisão L1 e L2](AVISO-MORADIAS-L1-L2.txt)
 
 **[Six Island e Water Path](docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.

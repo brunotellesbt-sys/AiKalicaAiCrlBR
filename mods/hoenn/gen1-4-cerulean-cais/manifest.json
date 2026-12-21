@@ -1,0 +1,21 @@
+{
+  "arquivos": [
+    "data/layouts/J516/map.bin",
+    "data/maps/Route25_Frlg/map.json",
+    "data/tilesets/secondary/s10b8960x10b8900/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b8960x10b8900/metatiles.bin",
+    "data/tilesets/secondary/s10b8960x10b8900/tiles.png"
+  ],
+  "Normal": {
+    "rom_sha256": "28686e3fdb7a1b34f7aeba4816cde1e646e650211554144a4a1b515e4a574174",
+    "parent_sha256": "2865acfdf178997377fbf4e4bfa03bf7c509759ecec16738f49dacc0acaf65db",
+    "Normal_sha256": "29633b252492bd920779cc1b26d028a5c5a5161a61182da178d8d706df92aafd",
+    "Normal-volta_sha256": "565e1abd0960411254a96b1f355225242da631ac90d8f467488ec2b39064ebf9"
+  },
+  "Hard": {
+    "rom_sha256": "5b9bcbd26aee8da2a6d516a5deac06316c87988a072f361b6034d2675d9366da",
+    "parent_sha256": "3f151d327af6fad195f88b495bd06912870f4fa2629aed914455108c4a24aca6",
+    "Hard_sha256": "1814ca2d16c112a2da4af44df9aa88c31f78e538ddeb459df7bb36091544623f",
+    "Hard-volta_sha256": "6077c6c3654dddc15d49c42e2f636398434958c6ab0b8b2d97bee16522d1251c"
+  }
+}
