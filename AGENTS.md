@@ -1,3 +1,5 @@
+**[Circuit Town no Atlas](mods/hoenn/gen1-4-circuit-marcador/README.md)** · Gen 1–4 Normal `b31d5f70` e Hard `7343a912`. Após o #346, manter só o quadrado da vila em (83,6) nas duas escalas. [Mapa atualizado](mods/hoenn/gen1-4-circuit-marcador/atlas.png).
+
 **IA 5 · [Fly em Circuit Town](mods/hoenn/gen1-4-circuit-fly/README.md)** · Gen 1–4 Normal `dac12d9b` e Hard `b6371346` após o #345. Preservar a visita `0x1ACD`, o ponto 1224, o retorno 43 e a faixa `[0x4EC180, 0x4EC224)`.
 
 > [!IMPORTANT]
