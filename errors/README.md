@@ -1,5 +1,7 @@
 # Registro de erros
 
+**IA 6 · [Início em Circuit Town e ilhotas](../docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343. As pontas da grama eram escolhidas por uma única direção. Cada canto agora considera os dois lados e a diagonal, mantendo a espuma e os blocos de encontro.
+
 **[Circuit Town · Passagem ao carregar](../docs/design/circuit-servicos/README.md)** · O save anterior da praça contém a cerca na janela de terreno. Ao continuar em 37.44 perto da abertura, recarregar a janela para recuperar a calçada. O teste parte de (56,6) na base #341, salva pelo menu e atravessa com a nova ROM. A exportação do Porymap também passou a ler os endereços das tabelas de retorno a partir do jogo para reconhecer o destino 43 nas duas edições.
 
 **[Circuit Town · Localização](../docs/design/circuit-town-b2/README.md)** · O SAVE mostrava ROUTE 25 no lado da vila porque lia a seção inteira. Em 37.44, consultar também x. Conferir os dois lados após Continue, além de 62.0 e 76.48. Manter o nome de Sea Cottage e a placa da B1.

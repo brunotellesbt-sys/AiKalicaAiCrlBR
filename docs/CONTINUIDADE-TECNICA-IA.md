@@ -1,3 +1,13 @@
+**IA 6 · [Início em Circuit Town e ilhotas](../docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343.
+
+> Algumas gramas estão sem o contorno correto que faz ficar natural, e em algumas delas, poderia ter pescador trainers pra enfrentar, só as maiores
+
+> Adicione possibilidade de começar o jogo em circuit town. Moraria no 3° andar do prédio.
+
+A origem 32 usa o 3º andar do prédio oeste de Circuit Town. Os outros moradores continuam presentes nas partidas de outras origens. Preservar o evento do Electirizer no prédio leste, os 1.210 blocos de grama alta e as seis vitórias independentes de pesca.
+
+O [roteiro do mGBA](../Aqui/ia6-kanto/circuit-inicio/README.md) cobre a abertura por botões, a escolha do inicial, os presentes, as escadas e o Continue. A nova montagem usa os dois bancos regionais para completar as curvas da areia em 64 mapas. Os seis pescadores ficam nas ilhotas com mais de 180 casas internas. Reed foi enfrentado até a vitória e o save foi reaberto nas duas edições.
+
 **[Circuit Town · Rua norte](../docs/design/circuit-servicos/README.md)** · Gen 1–4 Normal `05416426` e Hard `9fc263ef`.
 
 > Coloque centro pokemon, pokemart e 2 prédios de 3 andares em circuit town por favor.
