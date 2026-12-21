@@ -1,5 +1,7 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
+**[Circuit Town no Atlas](../../../mods/hoenn/gen1-4-circuit-marcador/README.md)** · Gen 1–4 Normal `b31d5f70` e Hard `7343a912`. Após o #346, manter só o quadrado da vila em (83,6) nas duas escalas. [Mapa atualizado](../../../mods/hoenn/gen1-4-circuit-marcador/atlas.png).
+
 **[Electirizer em Circuit Town](../../../mods/hoenn/gen1-4-electirizer/README.md)** · Gen 1–4 Normal `62cfeece` e Hard `a53d609f`. No prédio à direita do Poké Mart, fale com o morador à esquerda no segundo andar. Ele entrega um por partida.
 
 **IA 3 · [Nomes de Sevii](../../../mods/hoenn/gen1-4-nomes-sevii/README.md)** · Após o #336, Gen 1–4 Normal `5b95b100` e Hard `c078bfc4`. Usar Knot, Boon, Kin, Floe, Chrono, Rune e Quest com o sufixo Isle. Preservar os IDs originais.

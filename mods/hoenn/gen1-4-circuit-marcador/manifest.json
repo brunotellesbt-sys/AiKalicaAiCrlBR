@@ -1,0 +1,19 @@
+{
+  "arquivos": [
+    "graphics/journey/atlas1.png",
+    "graphics/journey/atlas2.png"
+  ],
+  "Normal": {
+    "rom_sha256": "b31d5f701faf4ea2afba769577903c1c130c3a54f08e4b30c41a25b0a5fda6df",
+    "parent_sha256": "dac12d9bc86d2d002823b6366a58c437f62e26bbe4ec014f02e0843997eb2b78",
+    "Normal_sha256": "1d9f084dd81cf084cf4ad217777cd6de872fef8c05ed61ea657b89216fffa3d8",
+    "Normal-volta_sha256": "f1d4cf22eb017c57e05a4dfab166c64b32cf32afc260bdaa5220a050a6415dae"
+  },
+  "Hard": {
+    "rom_sha256": "7343a91297ac3cfdd6c263ea95b83659c6d0d146f7ec1e440decdbf14613a105",
+    "parent_sha256": "b6371346882b5d667a6bf60bdd9bd885269e212d6864a26351b7d0e9ca80022a",
+    "Hard_sha256": "0784ac7d57b9042545b30629a5795a7052135a6d3e42476136fcbd9c51553fc0",
+    "Hard-volta_sha256": "4eb1669c62a855d39ee52ba909314cc601fa7b3963ec6006013c0a0bf3c94f48"
+  },
+  "atlas_sha256": "741bd5f2f2c1f85b61b786a19dada00e87a83a1863bdb70f47d2fc89dc6b8b54"
+}

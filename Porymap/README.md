@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Circuit Town no Atlas](../mods/hoenn/gen1-4-circuit-marcador/README.md)** · Gen 1–4 Normal `b31d5f70` e Hard `7343a912`. Após o #346, manter só o quadrado da vila em (83,6) nas duas escalas. [Mapa atualizado](../mods/hoenn/gen1-4-circuit-marcador/atlas.png).
+
 **[Ginásios extras](../mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `950047e2` e Hard `9d94fc79`. J920–J927 usam um banco secundário por sala. O guia fica no recuo à direita da entrada. Os quatro postos atravessam a trilha uma única vez. [Plantas comparadas](../docs/design/ginasios-unicos/README.md).
 
 **IA 6 · [Início em Circuit Town e ilhotas](../docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343. J170 guarda a sala exclusiva da família em 96.108. J435 continua com os vizinhos. A porta interna leva a 96.109. As outras 64 grades editadas completam os contornos das ilhotas.
