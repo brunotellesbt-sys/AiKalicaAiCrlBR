@@ -16,7 +16,7 @@ sys.path[:0] = [str(HERE), str(ROOT / "tools/hoenn"), str(ROOT / "tools/porymap"
 from build_gen1_4_good_rod import RESULT, EventScripts, address, half
 from build_gen1_4_third_rival import GCC_FLAGS
 from campanha import Campaign, pointer, terrain
-from plantas import FLOORS, LAYOUT, MODELS, OLD, SHOP, TOWN, fachada, planta
+from plantas_ever_grande import FLOORS, LAYOUT, MODELS, OLD, SHOP, TOWN, fachada, planta
 
 common = run_path(str(HERE.parent / "gen1-4-sem-bases/montar.py"))
 TABLE = 0x153F000

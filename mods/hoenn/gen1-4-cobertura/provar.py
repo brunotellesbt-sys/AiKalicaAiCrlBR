@@ -14,6 +14,7 @@ from PIL import Image
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path[:0] = [
+    str(HERE),
     str(ROOT / "tools/porymap"),
     str(ROOT / "tools/hoenn"),
     str(ROOT / "Aqui/provas-gen1-4/ia4"),
@@ -21,7 +22,7 @@ sys.path[:0] = [
 ]
 from batalha import finish_battle
 from campanha import Campaign
-from plantas import FLOORS, TOWN, OLD, SHOP
+from plantas_ever_grande import FLOORS, TOWN, OLD, SHOP
 
 FireRun = run_path(str(HERE.parent / "gen1-4-fire-emerald/provar.py"))["FireRun"]
 
@@ -270,6 +271,25 @@ def prove(lib, roms, output, ed, mode):
                     assert g.visible() == ({1, 255} if k == OLD else {1, 2, 255})
                     photo(name + "-continue")
                     record("Continue", name)
+
+            # Um save da antiga casa pode ter a entrega registrada. O líder
+            # e a bola têm condições independentes mesmo após a mudança.
+            flag(0x1042, True)
+            for league, taken, name in [
+                (False, False, "ginasio-sem-liga"),
+                (True, True, "recebido-em-mossdeep"),
+            ]:
+                flag(0xB5A, league)
+                flag(0x12A, taken)
+                flag(968, False)
+                goto(third, (1, 2))
+                g.press(64, 14, 170)
+                check(top)
+                goto(top, (12, 7))
+                assert 1 in g.visible() and 2 not in g.visible()
+                assert g.flag(0x12A) == taken and g.flag(968)
+                photo(name)
+                record(name, league, taken)
         finally:
             old.unlink(missing_ok=True)
 
