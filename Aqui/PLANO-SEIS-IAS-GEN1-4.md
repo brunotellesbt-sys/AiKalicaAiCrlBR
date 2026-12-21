@@ -1,3 +1,5 @@
+**IA 6 · [Circuit Town · Fachadas e mesa](../docs/design/circuit-acabamento/README.md)** · Gen 1–4 Normal `a360975e` e Hard `b99b6d21`. Após o #347, aplicar `gen1-4-circuit-acabamento`. Preservar as duas portas sem marquise, a fileira de trás do Centro em J432 e a bolsa em (8,4) na sala 96.108.
+
 **[Circuit Town no Atlas](../mods/hoenn/gen1-4-circuit-marcador/README.md)** · Gen 1–4 Normal `b31d5f70` e Hard `7343a912`. Após o #346, manter só o quadrado da vila em (83,6) nas duas escalas. [Mapa atualizado](../mods/hoenn/gen1-4-circuit-marcador/atlas.png).
 
 **IA 6 · [Início em Circuit Town e ilhotas](../docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343. Aplicar `gen1-4-circuit-inicio` depois de `gen1-4-electirizer`. A origem 32 usa o 3º andar do prédio oeste de Circuit Town. Os outros moradores continuam presentes nas partidas de outras origens. Preservar o evento do Electirizer no prédio leste, os 1.210 blocos de grama alta e as seis vitórias independentes de pesca.

@@ -1,3 +1,5 @@
+**IA 6 · [Circuit Town · Fachadas e mesa](../docs/design/circuit-acabamento/README.md)** · Gen 1–4 Normal `a360975e` e Hard `b99b6d21`. Após o #347, aplicar `gen1-4-circuit-acabamento`. Preservar as duas portas sem marquise, a fileira de trás do Centro em J432 e a bolsa em (8,4) na sala 96.108.
+
 **IA 5 · [Fly em Circuit Town](design/circuit-fly/README.md)** · Normal `dac12d9b` e Hard `b6371346` sobre o #345.
 
 > Então faz o fly funcionar.
