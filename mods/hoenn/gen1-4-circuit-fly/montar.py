@@ -1,4 +1,4 @@
-"""Fly de Circuit Town sobre os serviços do #344, nas duas edições Gen 1–4."""
+"""Fly de Circuit Town sobre os ginásios do #345, nas duas edições Gen 1–4."""
 
 from hashlib import sha256
 import json
@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-BASE = HERE.parent / "gen1-4-circuit-inicio/manifest.json"
+BASE = HERE.parent / "gen1-4-ginasios/manifest.json"
 common = run_path(str(HERE.parent / "gen1-4-sem-bases/montar.py"))
 CODE = 0x4EC180
 
@@ -37,7 +37,7 @@ def assemble():
 
 def prepare(data, edition, assembled):
     if sha256(data).hexdigest() != json.loads(BASE.read_bytes())[edition]["rom_sha256"]:
-        raise ValueError(f"Usar a base do #344 em {edition}")
+        raise ValueError(f"Usar a base do #345 em {edition}")
     code, symbols = assembled
     if CODE + len(code) > 0x4EC240:
         raise ValueError("A rotina excede a área reservada")

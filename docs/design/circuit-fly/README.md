@@ -1,6 +1,6 @@
 # Circuit Town no mapa de Fly
 
-Mesma posição na Rota 25 e mesmo cursor nas duas colunas. À esquerda, o #344 mostrava OPEN SEA e a confirmação mantinha o mapa aberto. À direita, depois de entrar na vila, salvar e continuar, a seleção mostra CIRCUIT TOWN.
+Mesma posição na Rota 25 e mesmo cursor nas duas colunas. À esquerda, o #345 mostrava OPEN SEA e a confirmação mantinha o mapa aberto. À direita, depois de entrar na vila, salvar e continuar, a seleção mostra CIRCUIT TOWN.
 
 ## Normal
 

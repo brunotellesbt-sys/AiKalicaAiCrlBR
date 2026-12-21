@@ -14,14 +14,14 @@ A rotina ocupa 164 bytes em `[0x4EC180, 0x4EC224)`. O bit persistente `0x1ACD` f
 
 ## Reprodução
 
-A partir da raiz, com Python, Pillow, GNU Arm binutils e mGBA de desenvolvimento, use a base do #344. O montador gera os dois BPS de cada edição, testa ida e volta e compara o projeto com o ZIP do repositório.
+A partir da raiz, com Python, Pillow, GNU Arm binutils e mGBA de desenvolvimento, use a base do #345. O montador gera os dois BPS de cada edição, testa ida e volta e compara o projeto com o ZIP do repositório.
 
 ```sh
 dir=mods/hoenn/gen1-4-circuit-fly
 work=$(mktemp -d)
 mkdir "$work/base"
 for file in Pokemon-Journey-Gen1-4-{Normal,Hard}.gba SHA256SUMS; do
-    git show "d4b6a9da:roms/$file" > "$work/base/$file"
+    git show "127d85f3:roms/$file" > "$work/base/$file"
 done
 python3 "$dir/montar.py" "$work/base" "$work/saida"
 cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -o "$work/mgba.so" -lmgba
