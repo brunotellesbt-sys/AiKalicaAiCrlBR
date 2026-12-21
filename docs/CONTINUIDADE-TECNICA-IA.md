@@ -1,3 +1,9 @@
+**IA 5 · [Fly em Circuit Town](design/circuit-fly/README.md)** · Normal `11dc66d1` e Hard `043bc454` sobre o #344.
+
+> Então faz o fly funcionar.
+
+A [montagem](../mods/hoenn/gen1-4-circuit-fly/README.md) mantém a seção 125 compartilhada. A primeira visita libera o ponto 1224 e o Fly usa o retorno 43 da rua norte. O mGBA confirmou nas duas edições o bloqueio antes da visita, a entrada pela Rota 25, SAVE e Continue fora da vila, pouso em (14,11) pelo menu da equipe e registro da visita pela balsa de Pallet. Em uma partida nova com a origem 32, a visita já estava registrada no apartamento.
+
 **IA 6 · [Início em Circuit Town e ilhotas](../docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343.
 
 > Algumas gramas estão sem o contorno correto que faz ficar natural, e em algumas delas, poderia ter pescador trainers pra enfrentar, só as maiores
