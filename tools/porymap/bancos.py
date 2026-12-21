@@ -59,6 +59,12 @@ def bank(data, addr, capacity, fr, count):
     # A oficina de Fallarbor exporta o telhado antes de desenhá-lo no mapa.
     if blocks == 0x11C4374 and attrs == 0x11C6574:
         count = max(count, 0x1A0)
+    # Bancos locais de Circuit e ilhotas. Incluir os novos blocos na oficina
+    # antes de pintar as grades que os referenciam.
+    if (blocks, attrs) == (0x12AD418, 0x12AF398):
+        count = max(count, 504)
+    if (blocks, attrs) == (0x1331D18, 0x1332318):
+        count = max(count, 96)
     if count > capacity:
         raise ValueError(f"Banco 0x{addr:x} excede a capacidade")
     art = (unpack_tiles(data, graphics) if data[addr] & 1

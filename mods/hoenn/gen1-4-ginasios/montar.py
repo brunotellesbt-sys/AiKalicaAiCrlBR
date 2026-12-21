@@ -1,4 +1,4 @@
-"""Repaginação dos oito ginásios extras sobre as ROMs do #336."""
+"""Repaginação dos oito ginásios extras sobre as ROMs do #344."""
 
 from pathlib import Path
 import json, sys
@@ -160,7 +160,7 @@ def build(base, out):
 
     raw = migrar.pair(base)
     hashes = json.loads(
-        (HERE.parent / "gen1-4-ilhotas-surf/manifest.json").read_bytes()
+        (HERE.parent / "gen1-4-circuit-inicio/manifest.json").read_bytes()
     )
     assert all(sha256(d).hexdigest() == hashes[e]["rom_sha256"] for e, d in raw.items())
     with TemporaryDirectory() as tmp:

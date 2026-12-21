@@ -1,3 +1,41 @@
+**IA 1 · [Ginásios extras](../docs/design/ginasios-unicos/README.md)** · [PR #345](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/345) · Gen 1–4 Normal `950047e2` e Hard `9d94fc79` sobre a base do #344.
+
+> Repagine os gym com mais detalhes, e mais coerência naturais, mantendo o tema. Sem rotas alternativas dentro dos gym, seguindo apenas uma rota mesmo.
+
+> Os 8 extras, mantendo os desafios dos clássicos
+
+Cada sala de 87.0 a 87.7 tem uma trilha e quatro abordagens obrigatórias. Os 16 ginásios clássicos mantêm os desafios. Os [arquivos de montagem e as partidas no mGBA](../mods/hoenn/gen1-4-ginasios/README.md) cobrem as duas edições. A equipe reforçada serve para verificar eventos e progressão, sem medir a dificuldade. Para migrar um save antigo, usar Continue com o arquivo `.sav`. A próxima integração deve preservar as grades J920–J927 e o reconhecimento do guia em `0x4E7800`. A publicação em main depende do merge do #345.
+
+**IA 6 · [Início em Circuit Town e ilhotas](../docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343.
+
+> Algumas gramas estão sem o contorno correto que faz ficar natural, e em algumas delas, poderia ter pescador trainers pra enfrentar, só as maiores
+
+> Adicione possibilidade de começar o jogo em circuit town. Moraria no 3° andar do prédio.
+
+A origem 32 usa o 3º andar do prédio oeste de Circuit Town. Os outros moradores continuam presentes nas partidas de outras origens. Preservar o evento do Electirizer no prédio leste, os 1.210 blocos de grama alta e as seis vitórias independentes de pesca.
+
+O [roteiro do mGBA](../Aqui/ia6-kanto/circuit-inicio/README.md) cobre a abertura por botões, a escolha do inicial, os presentes, as escadas e o Continue. A nova montagem usa os dois bancos regionais para completar as curvas da areia em 64 mapas. Os seis pescadores ficam nas ilhotas com mais de 180 casas internas. Reed foi enfrentado até a vitória e o save foi reaberto nas duas edições.
+
+**[Circuit Town · Rua norte](../docs/design/circuit-servicos/README.md)** · Gen 1–4 Normal `05416426` e Hard `9fc263ef`.
+
+> Coloque centro pokemon, pokemart e 2 prédios de 3 andares em circuit town por favor.
+
+L1 concluiu as quatro construções após o #341. As [grades e regras](../mods/hoenn/gen1-4-circuit-servicos/README.md) mantêm o porto e a praça e ligam J516 a J432. O Porymap conferiu 11.697 arquivos. No mGBA, as duas edições passaram por Continue da base, travessia, portas, 12 conversas, escadas, cura, compra, retorno à enfermeira e SAVE nos dois terceiros andares. A derrota foi acionada pela rotina nativa com bateria de teste. A comunicação entre jogadores não foi testada. A próxima integração deve preservar o grupo 96 até 107 e o destino 43. A publicação em main depende do merge.
+
+**[Circuit Town · B2](../docs/design/circuit-town-b2/README.md)** · Gen 1–4 Normal `8966ac5b` e Hard `83c2607f`.
+
+> Assuma a B2 da tarefa que está sendo feita, tem um aviso lá, comece a trabalhar.
+
+Após os avisos #338 e #339, aplicamos a B2 à praça do #340. A divisa de 37.44 fica entre x=42 e 43. Os dois interiores, o Atlas, a balsa e o SAVE identificam Circuit Town. O ZIP mantém o mapa e os eventos da B1. As [provas](../Aqui/b2-circuit-town/README.md) incluem o retorno a partir de Pallet e a bateria do #340.
+
+**IA 5 · [Circuit Town B1](design/circuit-town/README.md)** · Gen 1–4 Normal `7ae505bd` e Hard `5da8130f`.
+
+> Queria te pedir uma coisa então, vamos fazer uma town onde é cerulean port? Bem pequena, mantenha o porto, a casa do Bill faz parte dessa cidade, e essa town é uma town com design tecnológico. O nome deve ser relacionado à isso. Faça essa town ser natural. Não quero que acrescente muita coisa rompendo a memória do jogo, você pode usar por exemplo os arquivos de memória das secret bases que foram excluídas justamente pra melhorar isso. Vamos lá, divida primeiro a tarefa em duas e coloque um aviso de pr. Depois que fizer o aviso, assuma a B1
+
+> Tá, manda o aviso pro github logo
+
+O aviso #338 e a atribuição da B2 no #339 entraram na main. A B1 acrescenta a praça, o PC, o passeio e a placa em J516. A camada `mods/hoenn/gen1-4-circuit-town` usa 721 bytes adicionais dentro do banco reservado de Cerulean e mantém as duas ROMs com 32 MiB. O projeto do Porymap confere com ambas. Os percursos do mGBA usaram o treinador da entrada já vencido no teste. A B2 integra Atlas, transições e viagens. Preservar a placa de Bill, as portas e os lagos ao remontar. A publicação no Pages depende da integração.
+
 **IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`.
 
 > "coloque mais treinadores em rotas de surf que tem poucos ou nenhum treinador.. Sobre aquela rota vermilion, celadon e fuschia, falta treinadores, e as ilhas já tem um tamanho legal, poderia ter grama nelas com pokemon selvagens ao invés de árvores e decorações. Faça isso em todas as ilhotas com espaço que não seja de borda, de praia, gerados pelo jogo, com mais de 4 tiles internos sem conexão com a praia, pra gerar gramas e wild pokemon, distribua conforme regras especificadas no último pr que houve atualização de famílias de pokemon.. Que foi meio recente." continue fazendo isso.

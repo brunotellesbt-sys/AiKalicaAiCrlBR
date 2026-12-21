@@ -1,0 +1,23 @@
+ATUALIZAÇÃO L1 · RUA NORTE · APÓS O #341
+
+Aplicar gen1-4-circuit-servicos após gen1-4-circuit-atlas. Normal 05416426 e Hard 9fc263ef.
+A orientação de manter só J516 valia para o desenho da praça original. O novo pedido
+de quatro edifícios amplia a vila a pé com J432 ao norte, ligada em x=56–57.
+Manter o ponto 1224, a divisa da B2, a casa, o terminal, o PC e os dois lagos.
+Reservar 96.98–107, J432–438 e o retorno 43. Ver mods/hoenn/gen1-4-circuit-servicos/README.md.
+
+HISTÓRICO DA ETAPA ANTERIOR
+
+CIRCUIT TOWN · B2 IMPLEMENTADA · GEN 1–4 NORMAL E HARD
+
+A B2 assumida no #339 foi montada sobre a B1 do #340. Aplicar gen1-4-circuit-atlas
+após gen1-4-circuit-town. Normal 8966ac5b e Hard 83c2607f. Usar o ZIP da dupla nova.
+O Atlas, a faixa, a balsa e o SAVE usam CIRCUIT TOWN. A oeste continua ROUTE 25.
+
+Manter x=0–42 na rota e x=43–71 na vila em 37.44. A casa de Bill (62.0) e o terminal
+(76.48) pertencem à vila. Cerulean City continua separada. Não trocar o ID da seção 125.
+Manter a placa (48,4), o PC público (45,4), as portas, a embarcação, as interações e a
+grade do #340. A B2 preserva todo o banco gráfico da praça e o texto de Sea Cottage.
+
+Não reutilizar 0x4E5E28–0x4E5E33 nem 0x4EC280–0x4EC373. Conferir a montagem e as
+provas em mods/hoenn/gen1-4-circuit-atlas/README.md e Aqui/b2-circuit-town/README.md.

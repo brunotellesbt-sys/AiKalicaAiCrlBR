@@ -4,10 +4,10 @@
 
 Da porta até o líder há um caminho por sala. A trilha mais clara indica a direção principal. Nas quatro paradas, há espaço para os treinadores se aproximarem pelos lados. Cada área de treino termina na própria parada. O guia fica num recuo do saguão.
 
-| Gen 1–4 | Base do #336 | ROM com as oito salas | Volta para a base |
+| Gen 1–4 | Base do #344 | ROM com as oito salas | Volta para a base |
 | --- | --- | --- | --- |
-| [Normal](Normal.bps) | `bfa9a194` | `55a6df07` | [BPS inverso](Normal-volta.bps) |
-| [Hard](Hard.bps) | `3d656876` | `79c1bc32` | [BPS inverso](Hard-volta.bps) |
+| [Normal](Normal.bps) | `1d8832fd` | `950047e2` | [BPS inverso](Normal-volta.bps) |
+| [Hard](Hard.bps) | `b3988a79` | `9d94fc79` | [BPS inverso](Hard-volta.bps) |
 
 ## Como continuar uma partida
 
@@ -25,7 +25,7 @@ O código anterior em `0x4E7800` usa a posição horizontal do guia para reconhe
 
 ## Reprodução
 
-Use Python 3.12, Pillow, a biblioteca de desenvolvimento do mGBA e o [ambiente do Porymap](../../../tools/porymap/README.md). Na raiz do repositório, com o commit do #336 disponível localmente, use uma pasta temporária nova.
+Use Python 3.12, Pillow, a biblioteca de desenvolvimento do mGBA e o [ambiente do Porymap](../../../tools/porymap/README.md). Na raiz do repositório, com o commit do #344 disponível localmente, use uma pasta temporária nova.
 
 ```bash
 set -e
@@ -36,7 +36,7 @@ work=$(mktemp -d)
 base=$work/base
 out=$work/resultado
 mkdir "$base"
-ref=e22b31ed023db7988c88046c886402327a9480bc
+ref=d4b6a9da9ec3882b0943b50ffd9e9c71c8c6a99e
 git show "$ref:roms/SHA256SUMS" > "$base/SHA256SUMS"
 git show "$ref:Porymap/Journey-Gen1-4.zip" > "$base/Journey-Gen1-4.zip"
 for ed in Normal Hard; do

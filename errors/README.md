@@ -1,6 +1,14 @@
 # Registro de erros
 
-**IA 1 · [Ginásios extras](../mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `55a6df07` e Hard `79c1bc32`. Havia trajetos paralelos nas salas de treino. Cada sala agora tem só uma rota até o líder. Ao mudar a planta, verificar o Continue no piso antigo e na nova trilha. [Provas e comparações](../docs/design/ginasios-unicos/README.md).
+**IA 1 · [Ginásios extras](../mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `950047e2` e Hard `9d94fc79`. Havia trajetos paralelos nas salas de treino. Cada sala agora tem só uma rota até o líder. Ao mudar a planta, verificar o Continue no piso antigo e na nova trilha. [Provas e comparações](../docs/design/ginasios-unicos/README.md).
+
+**IA 6 · [Início em Circuit Town e ilhotas](../docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343. As pontas da grama eram escolhidas por uma única direção. Cada canto agora considera os dois lados e a diagonal, mantendo a espuma e os blocos de encontro.
+
+**[Circuit Town · Passagem ao carregar](../docs/design/circuit-servicos/README.md)** · O save anterior da praça contém a cerca na janela de terreno. Ao continuar em 37.44 perto da abertura, recarregar a janela para recuperar a calçada. O teste parte de (56,6) na base #341, salva pelo menu e atravessa com a nova ROM. A exportação do Porymap também passou a ler os endereços das tabelas de retorno a partir do jogo para reconhecer o destino 43 nas duas edições.
+
+**[Circuit Town · Localização](../docs/design/circuit-town-b2/README.md)** · O SAVE mostrava ROUTE 25 no lado da vila porque lia a seção inteira. Em 37.44, consultar também x. Conferir os dois lados após Continue, além de 62.0 e 76.48. Manter o nome de Sea Cottage e a placa da B1.
+
+**[Circuit Town · Limite do lago leste](../docs/design/circuit-town/README.md)** · Na primeira montagem local, alargar o acesso ao porto sobre x=59 cobria a margem do lago em y=9 a 11 e uma luminária ocupava (58,11). A passagem agora usa x=60 e a montagem rejeita qualquer edição sobre água. As portas funcionam com comportamentos diferentes, 0x69 na casa e 0x60 no porto. [Regressão](../tools/hoenn/test_gen1_4_circuit_town.py).
 
 **IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`.
 

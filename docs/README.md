@@ -1,5 +1,7 @@
 # Pokémon Journey — documentação do jogo
 
+**[Circuit Town · Gen 1–4](../docs/design/circuit-town/README.md)** · Normal `8966ac5b` e Hard `83c2607f`. No leste da Rota 25, use o PC público à esquerda da casa do Bill. Siga o passeio junto ao lago para chegar ao porto. O [Atlas, a balsa e o SAVE](../docs/design/circuit-town-b2/README.md) identificam Circuit Town. A oeste de x=43 continua a Rota 25.
+
 **[Six Island e Water Path](design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.
 
 **[Portos e rival por insígnias](design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. O rival aparece sozinho em Vermilion, Slateport, One Island e Lavender Port com 6, 10, 14 e 17 insígnias, respectivamente. A balsa só transporta o jogador. A entrada de Sevault Canyon recebeu uma encosta contínua, o recife fechado e a treinadora em terra. Foram corrigidas 13 paredes de casas de barco. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../Aqui/ia6-kanto/acabamento-portos/README.md)

@@ -1,5 +1,7 @@
 # Onde começar com as seis IAs da Gen 1–4
 
+**[Circuit Town · B2](b2-circuit-town/README.md)** · A B2 foi montada sobre a praça do #340. Normal `8966ac5b` e Hard `83c2607f`. A casa do Bill e o porto ficam na vila. [Aviso de integração](../AVISO-CIRCUIT-TOWN-B2.txt).
+
 **21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
 
 **21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. [Galeria](../docs/design/praia-dewford/README.md) e [saves](l2-praia/README.md) da banca na Rota 107 e do caminho sem Surf em Cinnabar.

@@ -50,6 +50,14 @@ class Campaign:
         if all(self.headers.get(k) == self.headers[0, 0] for k in legacy):
             for k in legacy:
                 del self.headers[k], self.names[k], self.ids[k]
+        if (96, 108) not in self.headers:
+            for n in (108, 109):
+                self.names.pop((96, n), None)
+                self.ids.pop((96, n), None)
+        if (96, 98) not in self.headers:
+            for n in range(98, 108):
+                self.names.pop((96, n), None)
+                self.ids.pop((96, n), None)
         if (96, 96) not in self.headers:
             for n in (96, 97):
                 self.names.pop((96, n), None)
@@ -220,10 +228,18 @@ class Campaign:
 
     def heals(self):
         points = []
-        for i in range(42):
-            g, n, x, y = unpack_from("<BBHH", self.data, 0x883490 + 8 * i)
-            a, b, u, v = unpack_from("<HHHH", self.data, 0x883340 + 8 * i)
+        # Os endereços vêm dos próprios leitores do jogo. A tabela anterior à
+        # rua norte tem 42 pontos e a versão com Circuit Town tem mais um.
+        spots = pointer(self.data, 0x15FCDC)
+        centers = pointer(self.data, 0x15FE78)
+        healers = pointer(self.data, 0x15FE74)
+        count = self.data[0x15FCBA]
+        if count != (43 if (96, 98) in self.headers else 42):
+            raise ValueError("Número inesperado de pontos de retorno")
+        for i in range(count):
+            g, n, x, y = unpack_from("<BBHH", self.data, spots + 8 * i)
+            a, b, u, v = unpack_from("<HHHH", self.data, centers + 8 * i)
             points.append(dict(id=f"HEAL_LOCATION_J{i+1}", map=self.ids[g, n], x=x, y=y,
                                respawn_map=self.ids.get((a, b), f"MAP_{a}_{b}"),
-                               respawn_npc=str(self.data[0x883314 + i]), respawn_x=u, respawn_y=v))
+                               respawn_npc=str(self.data[healers + i]), respawn_x=u, respawn_y=v))
         return dict(heal_locations=points)

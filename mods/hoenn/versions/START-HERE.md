@@ -1,5 +1,7 @@
 # Pokémon Journey — quatro edições GBA
 
+**[Circuit Town · Gen 1–4](../../../docs/design/circuit-town/README.md)** · Normal `8966ac5b` e Hard `83c2607f`. No leste da Rota 25, use o PC público à esquerda da casa do Bill. Siga o passeio junto ao lago para chegar ao porto. O [Atlas, a balsa e o SAVE](../../../docs/design/circuit-town-b2/README.md) identificam Circuit Town. A oeste de x=43 continua a Rota 25.
+
 **[Gen 1–4 · Praias das ilhotas](../../../Aqui/ia6-kanto/ilhotas/README.md)** · Seis ilhotas menores ficaram só com areia. Nas maiores, a relva baixa separa a grama alta da praia. Normal `32bb13fd` e Hard `716557e1`.
 
 **[Gen 1–4 · Grama nas ilhotas](../gen1-4-ilhotas/README.md)** · Em 13 ilhotas do Atlas, os encontros terrestres passaram da areia para a grama alta. Após o #301, Normal `b0798804` e Hard `c3c48f57`.

@@ -67,7 +67,7 @@ class CampaignProject(unittest.TestCase):
     def test_all_maps_and_aliases(self):
         for ed, rom in self.roms.items():
             game = Campaign(rom)
-            self.assertEqual((len(game.names), len(game.layouts)), (2115, 1743), ed)
+            self.assertEqual((len(game.names), len(game.layouts)), (2127, 1751), ed)
             self.assertFalse(any(g == 25 and n < 24 for g, n in game.names))
             self.assertEqual(game.names[25, 40], "InsideOfTruck")
             self.assertEqual(sum(g == 25 for g, n in game.names), 37)
@@ -85,6 +85,30 @@ class CampaignProject(unittest.TestCase):
                 n = 2 * dims[0] * dims[1]
                 self.assertEqual((self.project / f"data/layouts/J{lid}/map.bin").read_bytes(),
                                  rom[offset:offset+n], (ed, key))
+
+    def test_circuit_town(self):
+        for edition, rom in self.roms.items():
+            with self.subTest(edition=edition):
+                game = Campaign(rom)
+                plaza, north = (37, 44), (96, 98)
+                street = game.map(north)
+                self.assertIn(dict(direction="up", offset=36, map=game.ids[north]),
+                              game.map(plaza)["connections"])
+                self.assertEqual(street["connections"],
+                                 [dict(direction="down", offset=-36, map=game.ids[plaza])])
+                self.assertEqual([(w["x"], w["y"], w["dest_map"]) for w in street["warp_events"]],
+                                 [(x, 10, game.ids[96, n]) for x, n in
+                                  [(14, 99), (23, 101), (5, 102), (29, 105)]])
+                for n in (102, 105):
+                    for floor, targets in enumerate(([98, 98, n+1], [n, n+2], [n+1])):
+                        room = game.map((96, n + floor))
+                        self.assertEqual(len(room["object_events"]), 2)
+                        self.assertEqual([w["dest_map"] for w in room["warp_events"]],
+                                         [game.ids[96, m] for m in targets])
+                self.assertEqual(game.heals()["heal_locations"][-1],
+                                 dict(id="HEAL_LOCATION_J43", map=game.ids[north], x=14, y=11,
+                                      respawn_map=game.ids[96, 99], respawn_npc="1",
+                                      respawn_x=7, respawn_y=4))
 
     def test_ever_grande(self):
         for edition, rom in self.roms.items():
@@ -225,7 +249,7 @@ export function onMapOpened(name) {{
     if (name !== "{START}" || map.getWidth() !== 7 || map.getHeight() !== 31) return;
     const names = new Set(utility.getMapNames());
     if ({json.dumps(names)}.some(n => !names.has(n))) throw new Error("Mapa ausente");
-    if (utility.getLayoutNames().length !== 1743 || utility.getTilesetNames().length !== 184) return;
+    if (utility.getLayoutNames().length !== 1751 || utility.getTilesetNames().length !== 186) return;
     if (map.getNumPrimaryTilesetMetatiles() !== 512 || map.getMetatileBehavior(44) !== 21) return;
     if (map.getMetatileBehaviorName(44) !== "MB_OCEAN_WATER") return;
     if (map.getBlock(1,1).rawValue !== {old}) return;

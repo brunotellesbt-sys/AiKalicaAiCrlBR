@@ -16,7 +16,7 @@ from plantas import check, layout, leader, steps
 from gen1_4_downloads import rom_at_layer
 
 # Última edição com as plantas do #235, antes de substituir os bancos da sala.
-LAYER = "gen1-4-ilhotas-surf"
+LAYER = "gen1-4-circuit-inicio"
 
 
 def signature(path):

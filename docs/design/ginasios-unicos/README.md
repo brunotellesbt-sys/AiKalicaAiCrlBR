@@ -2,13 +2,13 @@
 
 [Baixar as ROMs](../../../roms/README.md) · [Montagem e testes](../../../mods/hoenn/gen1-4-ginasios/README.md) · [Imagens originais](originais.zip) · [Partidas Normal](../../../mods/hoenn/gen1-4-ginasios/provas/Normal.zip) · [Partidas Hard](../../../mods/hoenn/gen1-4-ginasios/provas/Hard.zip)
 
-Cada comparação mostra a versão do #336 à esquerda e a nova à direita. As entradas e os líderes foram fotografados no mGBA na edição Normal. Os panoramas reconstroem o terreno da ROM sem personagens, com 16 pixels por casa. A ampliação é de 2× sem suavização.
+Cada comparação mostra a versão do #344 à esquerda e a nova à direita. As entradas e os líderes foram fotografados no mGBA na edição Normal. Os panoramas reconstroem o terreno da ROM sem personagens, com 16 pixels por casa. A ampliação é de 2× sem suavização.
 
 ## Como ler as plantas
 
 Comece no ponto branco e siga o traço verde até o líder em amarelo. Os quatro pontos laranja marcam as abordagens. O cinza indica outras casas acessíveis. À direita, elas ficam restritas às áreas de treino e à entrada. Nenhuma leva adiante. As oito salas têm sequências de curvas diferentes.
 
-Na primeira fileira aparecem Lavender, Lilycove, Ever Grande e Fallarbor. Na segunda, Slateport, Six Island, Three Island e o subsolo de Oak.
+Na primeira fileira aparecem Lavender, Lilycove, Ever Grande e Fallarbor. Na segunda, Slateport, Rune Isle, Kin Isle e o subsolo de Oak.
 
 ![Percursos antes e depois, sem decoração](plantas.png)
 
@@ -19,8 +19,8 @@ Na primeira fileira aparecem Lavender, Lilycove, Ever Grande e Fallarbor. Na seg
 | 87.2 | Ever Grande | 136 passos | (9, 47) → (17, 39) → (34, 28) → (25, 22) |
 | 87.3 | Fallarbor | 94 passos | (21, 42) → (14, 37) → (24, 32) → (38, 13) |
 | 87.4 | Slateport | 98 passos | (17, 52) → (12, 45) → (27, 29) → (23, 12) |
-| 87.5 | Six Island | 102 passos | (14, 52) → (9, 40) → (9, 28) → (20, 21) |
-| 87.6 | Three Island | 116 passos | (18, 49) → (11, 39) → (29, 41) → (36, 30) |
+| 87.5 | Rune Isle | 102 passos | (14, 52) → (9, 40) → (9, 28) → (20, 21) |
+| 87.6 | Kin Isle | 116 passos | (18, 49) → (11, 39) → (29, 41) → (36, 30) |
 | 87.7 | Subsolo de Oak | 146 passos | (25, 51) → (30, 37) → (15, 27) → (16, 12) |
 
 ## Lavender
@@ -83,29 +83,29 @@ O gelo contínuo da pista se distingue das placas soltas na água. A pista passa
 
 ![Terreno completo de Slateport](slateport-mapa.png)
 
-## Six Island
+## Rune Isle
 
 O tapete vermelho leva ao santuário dos dragões. Dois treinadores vigiam lados opostos da subida junto ao lago. Depois do quarto encontro, duas curvas curtas levam ao lado direito da líder.
 
 [Mapa completo em tamanho original](six-island-mapa.png) · [Entrada](six-island-entrada.png) · [Líder](six-island-lider.png)
 
-![Entrada de Six Island no mGBA](six-island-entrada.png)
+![Entrada de Rune Isle no mGBA](six-island-entrada.png)
 
-![Chegada ao líder em Six Island no mGBA](six-island-lider.png)
+![Chegada ao líder em Rune Isle no mGBA](six-island-lider.png)
 
-![Terreno completo de Six Island](six-island-mapa.png)
+![Terreno completo de Rune Isle](six-island-mapa.png)
 
-## Three Island
+## Kin Isle
 
 Luas e estrelas acompanham o piso do observatório. O percurso passa por baixo da posição da líder, sobe pela direita e volta por cima. A última aproximação é de cima para baixo.
 
 [Mapa completo em tamanho original](three-island-mapa.png) · [Entrada](three-island-entrada.png) · [Líder](three-island-lider.png)
 
-![Entrada de Three Island no mGBA](three-island-entrada.png)
+![Entrada de Kin Isle no mGBA](three-island-entrada.png)
 
-![Chegada ao líder em Three Island no mGBA](three-island-lider.png)
+![Chegada ao líder em Kin Isle no mGBA](three-island-lider.png)
 
-![Terreno completo de Three Island](three-island-mapa.png)
+![Terreno completo de Kin Isle](three-island-mapa.png)
 
 ## Subsolo de Oak
 
