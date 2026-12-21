@@ -1,8 +1,10 @@
 # Competição da 18ª insígnia, rivais e capítulo Galactic da 22ª
 
+**Gen 1–4 Normal e Hard.** Uma missão pendente no marco atingido fecha as entradas dos 24 ginásios. O guia dá a pista da próxima tarefa. [Lista de eventos por insígnia e condições de reabertura](bloqueios-ginasios-gen1-4.md).
+
 ## Silph e aliança em Hoenn · Gen 1–4
 
-A Equipe Rocket ocupa Saffron quando o jogador tem pelo menos seis insígnias **de Kanto**, concluiu Celadon e cumpriu as missões regionais, incluindo o resgate de Fuji. A ordem dos ginásios é livre. Se faltar uma missão, o próximo acesso à cidade depois de concluí-la já usa a fase correta.
+A Equipe Rocket ocupa Saffron quando o jogador tem pelo menos seis insígnias **de Kanto** ou sete **de Hoenn**, desde que tenha concluído Celadon e cumprido as missões regionais, incluindo o resgate de Fuji. A ordem dos ginásios é livre. Se faltar uma missão, o próximo acesso à cidade depois de concluí-la já usa a fase correta.
 
 Antes disso, a recepção atende no saguão e o acesso aos demais andares é restrito. Durante a ocupação, o Cartão do 5º andar abre a porta do 11º. O rival do 7º fica disponível nessa fase. Sair ou perder para Giovanni mantém a crise. Vencê-lo devolve a cidade aos civis e preserva a conclusão exigida pela aliança em Hoenn. [Provas de campo](../Aqui/ia6-kanto/ocupacao-silph/README.md).
 
@@ -73,13 +75,11 @@ Viridian e os personagens próprios do PWT não entram nessa substituição.
 
 No segundo andar da Torre, o rival chega no passo que inicia a batalha. Uma derrota mantém o duelo disponível. A primeira passagem por Four Island traz a conversa do rival em uma chamada do PokéNav, inclusive para quem chega de Surf. Ao retornar, a praia fica livre. Esses eventos preservam o total de vitórias da balsa, a ordem dos encontros e os bloqueios de ginásios. [Percursos e retomadas em Normal e Hard](../Aqui/ia6-kanto/torre-four/README.md).
 
-### Ordem dos portos e a 18ª insígnia
+### Rival por marcos e reencontros
 
-Fale com o atendente da balsa para [chamar o rival ao porto escolhido](../Aqui/ia6-kanto/chamada-portos/README.md). Confirme a viagem e depois aceite o duelo. Se recusar, ele volta à balsa e você pode escolher outro cais.
+Aos **6, 10, 14 e 17** totais, encontre o rival em **Circuit Town, Fallarbor, Rune Isle e Lavender Town**, nessa ordem. Fale com o rival para iniciar a batalha. Após uma derrota, retorne ao mesmo ponto. O jogo preserva as vitórias anteriores e só mostra o rival no ponto pendente. [Localização e condições](../AVISO-INICIO-E-RIVAL.txt).
 
-Antes de disputar a **7ª, 11ª, 15ª e 18ª insígnias**, você precisa ter vencido o rival em **1, 2, 3 e 4 portos**, respectivamente. Escolha a ordem entre Vermilion, Slateport, One Island e Lavender Port. Cada porto conta uma vez e a equipe do rival avança a cada vitória. [Quatro ordens testadas com Red, Leaf, Brendan e May no #226](../Aqui/ia6-kanto/portos-226/README.md).
-
-Se perder, as vitórias anteriores continuam valendo. Volte ao mesmo porto ou escolha outro que ainda não venceu. A pista do ginásio é uma sugestão. Em Slateport, se Scott aparecer, termine a conversa e fale com o rival. [Saves e capturas dos quatro marcos no #228](../Aqui/ia6-kanto/portos-228/README.md).
+Aos 19, 20 e 21 totais, vença os reencontros em Pallet, na Rota 107 e na Rota 19. O reencontro da Rota 107 e a luta com Eren na Rota 123 são duas pendências distintas.
 
 ### Golpes dos rivais na Gen 1–4
 
@@ -90,9 +90,10 @@ A primeira luta de cada percurso usa o repertório natural do nível sorteado. N
 O compartimento do navio abandonado da Rota 108 passa a exigir **22 insígnias
 no total**, incluindo as dos ginásios extras. A camada Titan Story acrescenta
 o resgate de Sootopolis, a Titan Cave e a vitória na competição antes do
-capítulo final. A entrada da Room 6 também confere os doze encontros de
-Luffy e Eren. Esses encontros são liberados da primeira à sexta insígnia
-em cada região. As Ligas mantêm a admissão pela competição e pelas 18 insígnias.
+capítulo final. Na Gen 1–4, vença também os dois exploradores na Diglett’s Cave.
+A Room 6 verifica as oito vitórias de Luffy e Eren. Após o navio,
+a história de Porygon e Arceus começa em Sootopolis e mantém
+os ginásios fechados até o desfecho. As Ligas mantêm a admissão pela competição e pelas 18 insígnias.
 [Ordem das batalhas](historia-e-missoes.md#eren-e-luffy)
 Saves que já registraram a primeira batalha da sala final podem concluir
 o navio na ordem em que começaram. [Capítulo da Titan Cave](../mods/hoenn/titan-story/README.md)

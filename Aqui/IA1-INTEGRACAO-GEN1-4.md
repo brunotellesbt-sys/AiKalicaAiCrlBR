@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**B2 · [Eventos obrigatórios nos 24 ginásios](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md)** · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](../Aqui/eventos-obrigatorios/README.md).
+
 **IA 1 · [Ginásios extras](../mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `950047e2` e Hard `9d94fc79`. Após o #344, o player aplica `gen1-4-ginasios`. Os oito bancos exclusivos ocupam `0x122C000–0x125BFFF`. [Galeria e provas](../docs/design/ginasios-unicos/README.md).
 
 **[Circuit Town · B2](../mods/hoenn/gen1-4-circuit-atlas/README.md)** · Normal `8966ac5b` e Hard `83c2607f`. Depois da B1 do #340, aplicar `gen1-4-circuit-atlas`. O ZIP só muda os três arquivos gráficos do Atlas. Preservar o ponto 1224, a divisão x=42/43 e as reservas em `0x4E5E28` e `0x4EC280`.

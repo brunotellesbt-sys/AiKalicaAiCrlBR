@@ -186,6 +186,8 @@ Separar visibilidade de conclusão. Nunca ligar `FLAG_HIDE_SAFFRON_ROCKETS` cedo
 
 ### 16 · Rival em vários lugares com Leaf
 
+**B2 após o #348.** Os quatro pontos da tabela abaixo são o registro do defeito original. As etapas vigentes são Circuit Town, Fallarbor, Rune Isle e Lavender Town. Ver [coordenadas e marcos](../../AVISO-INICIO-E-RIVAL.txt) e [provas nas duas edições](../eventos-obrigatorios/README.md).
+
 O autor começou com Leaf e viu “brandon” em Lavender Port e em outro lugar no mesmo estágio. O relato não identifica o segundo ponto ou a região inicial. **Reprodução independente com Leaf em Kanto** em cada edição, com o [save de Viridian](../integracao-ia1-pos-210/README.md) `02/2.sav`, zero insígnias e `0x4083 = 0`. O jogo identifica o rival como **BRENDAN**. Na mesma sessão, sem vencer qualquer duelo, o mesmo rival ofereceu a primeira luta em quatro locais. Em cada ponto, preparar apenas a posição de Leaf, virar para o rival, pressionar A duas vezes e recusar com B. Os comandos e as esperas em quadros estão no registro de cada edição.
 
 | Porto · grupo.mapa · posição do rival | Normal | Hard |
@@ -195,7 +197,7 @@ O autor começou com Leaf e viu “brandon” em Lavender Port e em outro lugar 
 | One Island · 37.46 · (28,6) | ![Brendan em One Island, Normal](Normal/16-one.png) | ![Brendan em One Island, Hard](Hard/16-one.png) |
 | Slateport · 0.1 · (26,14) | ![Brendan em Slateport, Normal](Normal/16-slateport.png) | ![Brendan em Slateport, Hard](Hard/16-slateport.png) |
 
-A [montagem do circuito](../../tools/hoenn/build_gen1_4_third_rival.py) adiciona o ator a cada mapa. O [controle de vitórias](../../tools/hoenn/third_rival.c) decide a fala pelo porto e pela etapa. Falta uma localização exclusiva. O [seletor de personagens](../../tools/hoenn/story_rivals.c) depende também da região inicial. O estaleiro 76.17 é distinto do exterior 37.30 das fotos 07–09.
+A [montagem do circuito](../../tools/hoenn/build_gen1_4_third_rival.py) adiciona o ator a cada mapa. O [controle de vitórias](../../tools/hoenn/third_rival.c) decide a fala pelo porto e pela etapa. Essa versão ainda precisava de uma localização exclusiva. O [seletor de personagens](../../tools/hoenn/story_rivals.c) depende também da região inicial. O estaleiro 76.17 é distinto do exterior 37.30 das fotos 07–09.
 
 **Regra permanente de presença.** Um personagem nomeado deve ocupar no máximo um lugar no mesmo estado da história. Ao mudar de local, retirar a versão anterior, a interação e a colisão. Indicar ao jogador onde encontrá-lo. Preservar a escolha de ordem dos portos e as quatro vitórias únicas. Conferir também encontros nativos, reencontros e cenas de missão. Testar recusa, derrota, revanche, vitória, portas dos ginásios, viagem de volta e Continue em saves novos e antigos. Repetir com Red, Leaf, Brendan e May e variar a região inicial. A IA 6 coordena a [correção #238](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/238) com as IAs 2 e 3. A IA 1 verifica que a mesma etapa não oferece o mesmo rival em dois mapas.
 

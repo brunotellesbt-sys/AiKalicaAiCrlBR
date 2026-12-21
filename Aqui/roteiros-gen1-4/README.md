@@ -1,6 +1,6 @@
 # Roteiros em revisão para Gen 1–4 Normal e Hard
 
-**[Alerta permanente #238 · caso 16](../alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Com Leaf em Kanto, Brendan oferecia o mesmo primeiro duelo nos quatro portos. O #243 passou a exigir a chamada na balsa. [Estado da revisão após o #250](../ia6-kanto/torre-four/README.md). A IA 6 deve garantir um único local ativo por personagem e etapa, inclusive entre cenas nativas e portos. Preservar a escolha da ordem, as quatro vitórias, a revanche e o Continue. Conferir os quatro protagonistas, as regiões de início e os saves antigos nas duas edições.
+**[Alerta permanente #238 · caso 16](../alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Preservar um único local ativo do terceiro rival. O guia de qualquer ginásio indica o próximo objetivo. [Regra vigente após o #348](../../mods/hoenn/gen1-4-eventos-obrigatorios/README.md).
 
 Estes roteiros registram as cenas apresentadas ao autor e as condições de entrada e retorno. O capítulo de Porygon foi aprovado e implementado nas duas Gen 1–4. Os demais textos desta lista seguem como propostas para leitura. O plano de seis semanas inclui revisão do texto; a estimativa da implementação está no [plano das seis IAs](../PLANO-SEIS-IAS-GEN1-4.md). Para a campanha já jogável, consultar [história e missões](../../docs/historia-e-missoes.md). Os [roteiros anteriores](../../docs/IDEIAS-HISTORIAS-LENDARIOS.md) conservam seus desfechos específicos por geração.
 
@@ -57,24 +57,13 @@ A IA 6 conferiu as entradas e as pistas em dois perfis de insígnias na Normal e
 
 ## Capítulo do terceiro rival entre regiões
 
-Manter as batalhas existentes de Kanto e Hoenn para qualquer região inicial. O seletor identifica o terceiro rival, aquele que ficaria sem uma sequência própria de duelos fora da competição. Esse personagem ganha quatro encontros obrigatórios nos mesmos pontos físicos em qualquer abertura. A ordem de visita pode variar. Cada local registra uma única vitória, e falas e equipes avançam pelo número de vitórias já concluídas com esse rival.
+Manter o seletor de personagem e as equipes do circuito. Ao atingir o marco, o rival aparece no primeiro ponto ainda pendente. Falar com ele inicia o combate. A derrota mantém a etapa. Cada vitória vale uma vez. A presença nos quatro portos do #174 é histórica.
 
-| Ponto fixo proposto | Papel no capítulo |
+| Insígnias totais | Destino |
 | --- | --- |
-| Saída do terminal de Vermilion | O rival desafia o jogador a comparar o que aprendeu nos dois circuitos. |
-| Saída do terminal de Slateport | O duelo leva a conversa para a adaptação entre os estilos de Kanto e Hoenn. |
-| Saída do porto de One Island | O rival transforma a travessia por Sevii em parte do próprio treino. |
-| Entrada terrestre de Lavender Port | Quarto ponto de duelo. As falas de encerramento acompanham a quarta vitória, onde quer que ela aconteça. O acesso fica em terra, independente da futura Moon-Dream Cave. |
+| 6 | Circuit Town, a leste da casa do Bill |
+| 10 | Fallarbor, entre o Battle Tent e o Centro Pokémon |
+| 14 | Rune Isle, a leste do Centro Pokémon |
+| 17 | Lavender Town, a oeste da Torre Pokémon |
 
-### Candidata dos duelos
-
-A IA 6 montou os quatro desafios na Normal e na Hard, com uma vitória por porto e quatro equipes em sequência para cada rival. A candidata usa o papel 1 do seletor atual, o rival de sexo oposto da outra região. Esse papel já aparece em parte dos encontros nativos e ganha aqui o seu próprio circuito. A passarela de One Island e o lado norte da saída do capitão de Vermilion têm espaço para o jogador circular. [Patches, posições e provas](../../mods/hoenn/gen1-4-third-rival/README.md)
-
-### Travas de ginásio e integração
-
-A IA 6 entregou a candidata Normal e Hard com os quatro marcos propostos, o aviso com o próximo porto pendente e a checagem de saves antigos. A ordem de visitas aos portos continua livre. [Patches e provas](../../mods/hoenn/gen1-4-third-rival-gates/README.md)
-
-- Ligar as quatro vitórias a travas de ginásio, aproveitando o sistema de missões da campanha. Como ponto de partida para a IA 6, avaliar **uma vitória antes da 7ª insígnia total, duas antes da 11ª, três antes da 15ª e quatro antes da 18ª**. Confirmar os marcos nas duas regiões iniciais, inclusive quando o jogador adia uma travessia. Antecipar as pistas e ajustar os totais antes de implementar se algum cais depender de uma insígnia que a própria trava impediria.
-- Quando a trava estiver ativa, o guia do ginásio indica um **local ainda pendente e alcançável**, e o terminal informa o caminho. A vitória que completa a exigência libera o desafio assim que as demais missões do ginásio estiverem resolvidas. Manter disponíveis as rotas e os embarques necessários ao capítulo.
-- Distinguir estes quatro duelos dos reencontros após 19, 20 e 21 insígnias e do evento de Eren. Reutilizar o histórico individual do rival para evoluir a equipe, sem contar o mesmo duelo duas vezes. Preservar insígnias já ganhas em saves antigos e oferecer as etapas pendentes ao retomar o jogo.
-- A IA 6 define o roteiro, os mapas e as travas com apoio da IA 2 na Hard. A IA 1 integra depois de verificar, na Normal e na Hard, partidas começando em Kanto e em Hoenn, duas ordens de ginásios e de portos, a recusa antes da vitória, a liberação depois, uma derrota com nova tentativa e SAVE/Continue em save novo e antigo. Conferir que os duelos regionais originais continuam disponíveis.
+A cada marco, os 24 ginásios ficam fechados até que todas as pendências sejam concluídas. Os reencontros de 19, 20 e 21 e as oito batalhas de Eren e Luffy têm registros próprios. Ao concluir a Galactic, a história de Arceus e Porygon mantém os ginásios fechados até a última nota no Centro de Sootopolis. [Provas dirigidas](../eventos-obrigatorios/README.md) · [Histórico dos portos](../ia6-kanto/acabamento-portos/README.md).
