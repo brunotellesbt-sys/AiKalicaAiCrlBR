@@ -1,8 +1,13 @@
-CIRCUIT TOWN · B2 ASSUMIDA · GEN 1–4 NORMAL E HARD
+CIRCUIT TOWN · B2 IMPLEMENTADA · GEN 1–4 NORMAL E HARD
 
-Divisão do PR #338. A B2 assume os nomes, o Atlas e a identificação da vila nas viagens.
-Em 37.44, Route 25 vai até x=42 e Circuit Town começa em x=43. A casa do Bill
-(62.0, Sea Cottage) e o terminal (76.48) ficam na vila. Cerulean City é outra cidade.
+A B2 assumida no #339 foi montada sobre a B1 do #340. Aplicar gen1-4-circuit-atlas
+após gen1-4-circuit-town. Normal 8966ac5b e Hard 83c2607f. Usar o ZIP da dupla nova.
+O Atlas, a faixa, a balsa e o SAVE usam CIRCUIT TOWN. A oeste continua ROUTE 25.
 
-O aviso #338 atribuiu a B1 à IA 5. A B2 não modifica a grade, as portas, o barco, os objetos
-nem os acessos da praça. A última frente a integrar remonta a dupla sobre a primeira.
+Manter x=0–42 na rota e x=43–71 na vila em 37.44. A casa de Bill (62.0) e o terminal
+(76.48) pertencem à vila. Cerulean City continua separada. Não trocar o ID da seção 125.
+Manter a placa (48,4), o PC público (45,4), as portas, a embarcação, as interações e a
+grade do #340. A B2 preserva todo o banco gráfico da praça e o texto de Sea Cottage.
+
+Não reutilizar 0x4E5E28–0x4E5E33 nem 0x4EC280–0x4EC373. Conferir a montagem e as
+provas em mods/hoenn/gen1-4-circuit-atlas/README.md e Aqui/b2-circuit-town/README.md.

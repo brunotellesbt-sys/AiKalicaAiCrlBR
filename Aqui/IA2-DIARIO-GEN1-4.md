@@ -1,5 +1,7 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+**[Circuit Town · B2](b2-circuit-town/README.md)** · Em ambas as edições, conferimos a ida e a volta em x=42/43, os dois interiores, a seleção no Atlas 1× e 2×, a balsa via Pallet e o SAVE com reinício. O Continue da B1 manteve a posição e abriu o Atlas em Circuit Town.
+
 **21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
 
 **21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. Revistos a banca da ponte grande e o caminho acima da casa e do ginásio. [Provas](l2-praia/README.md) de ida, volta, bloqueios e Continue em terra e Surf.

@@ -13,7 +13,7 @@ Preservar as portas de Bill (51,4) e do porto (64,9), o barco em (68,13) e o ace
 B1 cuida da grade, arte exterior, colisões e interações locais da praça. Não alterar as conexões.
 A montagem e o custo em bytes ficam em mods/hoenn/gen1-4-circuit-town. Provas em docs/design/circuit-town.
 
-B2 · ASSUMIDA NO #339 · VER AVISO-CIRCUIT-TOWN-B2.txt
+B2 · IMPLEMENTADA EM gen1-4-circuit-atlas APÓS A B1 DO #340 · VER AVISO-CIRCUIT-TOWN-B2.txt
 Integrar Circuit Town ao Atlas e ao nome mostrado ao entrar e sair da vila nos dois sentidos.
 Incluir 62.0 (casa do Bill, J572) e 76.48 (porto, J878) na localização da vila.
 Manter Route 25 no trecho x=0 a 42 e Cerulean City em seu lugar. Conferir cursor e jogador em 1× e 2×.

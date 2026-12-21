@@ -1,6 +1,6 @@
 # Pokémon Journey — documentação do jogo
 
-**[Circuit Town · Gen 1–4](../docs/design/circuit-town/README.md)** · Normal `7ae505bd` e Hard `5da8130f`. No leste da Rota 25, use o PC público à esquerda da casa do Bill. Siga o passeio junto ao lago para chegar ao porto. O Atlas e os nomes de viagem ficam com a B2.
+**[Circuit Town · Gen 1–4](../docs/design/circuit-town/README.md)** · Normal `8966ac5b` e Hard `83c2607f`. No leste da Rota 25, use o PC público à esquerda da casa do Bill. Siga o passeio junto ao lago para chegar ao porto. O [Atlas, a balsa e o SAVE](../docs/design/circuit-town-b2/README.md) identificam Circuit Town. A oeste de x=43 continua a Rota 25.
 
 **[Six Island e Water Path](design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.
 

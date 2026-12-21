@@ -1,3 +1,9 @@
+**[Circuit Town · B2](../docs/design/circuit-town-b2/README.md)** · Gen 1–4 Normal `8966ac5b` e Hard `83c2607f`.
+
+> Assuma a B2 da tarefa que está sendo feita, tem um aviso lá, comece a trabalhar.
+
+Após os avisos #338 e #339, aplicamos a B2 à praça do #340. A divisa de 37.44 fica entre x=42 e 43. Os dois interiores, o Atlas, a balsa e o SAVE identificam Circuit Town. O ZIP mantém o mapa e os eventos da B1. As [provas](../Aqui/b2-circuit-town/README.md) incluem o retorno a partir de Pallet e a bateria do #340.
+
 **IA 5 · [Circuit Town B1](design/circuit-town/README.md)** · Gen 1–4 Normal `7ae505bd` e Hard `5da8130f`.
 
 > Queria te pedir uma coisa então, vamos fazer uma town onde é cerulean port? Bem pequena, mantenha o porto, a casa do Bill faz parte dessa cidade, e essa town é uma town com design tecnológico. O nome deve ser relacionado à isso. Faça essa town ser natural. Não quero que acrescente muita coisa rompendo a memória do jogo, você pode usar por exemplo os arquivos de memória das secret bases que foram excluídas justamente pra melhorar isso. Vamos lá, divida primeiro a tarefa em duas e coloque um aviso de pr. Depois que fizer o aviso, assuma a B1
