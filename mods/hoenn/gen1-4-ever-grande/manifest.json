@@ -1,0 +1,38 @@
+{
+  "arquivos": [
+    "data/layouts/J43/map.bin",
+    "data/layouts/J44/map.bin",
+    "data/layouts/J9/border.bin",
+    "data/layouts/J9/map.bin",
+    "data/maps/EverGrandeCity/map.json",
+    "data/maps/EverGrandeCity/scripts.inc",
+    "data/maps/EverGrandeCity_Mart/map.json",
+    "data/maps/EverGrandeCity_Mart/scripts.inc",
+    "data/maps/JourneyEverGrandeHouse1/map.json",
+    "data/maps/JourneyEverGrandeHouse1/scripts.inc",
+    "data/maps/JourneyEverGrandeHouse2/map.json",
+    "data/maps/JourneyEverGrandeHouse2/scripts.inc",
+    "data/maps/map_groups.json",
+    "data/tilesets/secondary/s10b9050x10b8f48/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b9050x10b8f48/metatiles.bin",
+    "data/tilesets/secondary/s10b9050x1fdc200/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b9050x1fdc200/metatiles.bin",
+    "graphics/journey/atlas1.png",
+    "graphics/journey/atlas2.bin",
+    "graphics/journey/atlas2.png",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "1774222724dda73c535471cbb7ed042fa1d55c0bd7a7d5cb0b955f63f065d612",
+    "parent_sha256": "28686e3fdb7a1b34f7aeba4816cde1e646e650211554144a4a1b515e4a574174",
+    "Normal_sha256": "0582b7acf50e30a8145b22bcc6c30325390b7aa7527efd807ae70d8dddf7469c",
+    "Normal-volta_sha256": "64883ef0c1ba5a6bc1f96eef9a33e410709bc513d9376e624e567c862f68c2f8"
+  },
+  "Hard": {
+    "rom_sha256": "fb89cd60661dc76c0c9544416b7dd91c37e22ff0f3d6007892151d0288a54ee2",
+    "parent_sha256": "5b9bcbd26aee8da2a6d516a5deac06316c87988a072f361b6034d2675d9366da",
+    "Hard_sha256": "f4eb9f4c2940075998778df3e922c41ac81694e37ddeea34d88a43906a4d25a5",
+    "Hard-volta_sha256": "3510ca3669eecfa531773ead446622e6838a0194d47bead284c0f5c062bc735d"
+  },
+  "atlas_sha256": "cb290f47eb40823d726241e9702eff9deb45d6c6938c33cd70477d984782a448"
+}
