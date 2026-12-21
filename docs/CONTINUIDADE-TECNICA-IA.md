@@ -1,3 +1,13 @@
+**IA 6 · [Cerulean Port](../docs/design/cerulean-cais/README.md)** · Base #330, `fab8214e`. Gen 1–4 Normal `e8623b23`, Hard `2ca85206`.
+
+> Encosta de cerulean port toda esquisita. ALI É PRA FECHAR A MONTANHA E O RESTO É ÁGUA. Põe pedrinhas pra cercar, troque o lado da onde fica a frente do barco, e onde tiver a frente desse barco, não põe pedrinhas, é o espaço pra uma "saída e entrada de barcos"
+>
+> Teve vários avanços nesse meio tempo
+>
+> Continue o que te pedi
+
+Concluídos o fechamento da encosta, a água e a orientação do barco em J516. A [montagem](../mods/hoenn/gen1-4-cerulean-cais/README.md) preserva as conexões. A passagem de quatro tiles em frente à proa termina no limite da Rota 25. [Provas com baterias preparadas](../Aqui/ia6-kanto/cerulean-cais/README.md) em Normal e Hard, inclusive Continue sobre uma posição que virou pedra. Os 11.649 arquivos do Porymap conferem com as ROMs. Resta a integração do PR. Na próxima edição, preservar o vão em x=71, y=11 a 14 e a sequência das rotinas de câmera e Continue.
+
 **21/12/2026 · L2 · [Ponte de Dewford e passagem de Cinnabar](../Aqui/l2-praia/README.md)** · Base #329, `345eade`. Gen 1–4 Normal `2865acfd`, Hard `3f151d32`.
 
 > Tile de praia defeituoso em dewford ao lado da ponte, cinnabar está sem espaço pra trafegar sem surf acima do museu.

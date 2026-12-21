@@ -1,0 +1,18 @@
+{
+  "arquivos": [
+    "data/layouts/J516/map.bin",
+    "data/maps/Route25_Frlg/map.json"
+  ],
+  "Normal": {
+    "rom_sha256": "e8623b238f7470446941827777f51c6332826217cf23a99a46ae8e628b965dec",
+    "parent_sha256": "2865acfdf178997377fbf4e4bfa03bf7c509759ecec16738f49dacc0acaf65db",
+    "Normal_sha256": "8fbf7b2774ad1dddff1e64738ebcc4f68c6ea4bd5ac731038fb190dc86389e8e",
+    "Normal-volta_sha256": "98e5496a50688334f0f5ab6ab2abb18aad3b86ce3c0ea6fca5780043f179e967"
+  },
+  "Hard": {
+    "rom_sha256": "2ca85206087ac4d2029bbdb8d175f291840afd7d426a5837e45613f92b16d793",
+    "parent_sha256": "3f151d327af6fad195f88b495bd06912870f4fa2629aed914455108c4a24aca6",
+    "Hard_sha256": "3e7f66f14fd6b3cd953caf9c840e5afd8c00bcc21f2df9690cc429f26e324d45",
+    "Hard-volta_sha256": "f5275b28859425a6a338acc148301dcd643b33d222d2a90dddd3f097b0cb8528"
+  }
+}
