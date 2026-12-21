@@ -54,7 +54,15 @@ function visibility() {
 async function init() {
   const response = await fetch('world-map.json');
   if (!response.ok) throw new Error(`Atlas indisponível (${response.status})`);
-  data = await response.json(); points = new Map(data.points.map(p => [p.id, p]));
+  data = await response.json();
+  // Preserve the historical coordinate data and use the current in-game labels.
+  const names = await (await fetch('sevii-names.json')).json();
+  points = new Map(data.points.map(p => [p.id, p]));
+  for (const [id, name] of Object.entries(names)) points.get(id).name = name;
+  for (const panel of data.panels.filter(p => p.id.startsWith('sevii_'))) {
+    const islands = Object.keys(names).filter(id => points.get(id).panel === panel.id);
+    panel.name = 'Sevii · ' + islands.map(id => names[id].split(' ')[0]).join(', ');
+  }
   atlas.append(element('rect', { width: data.width, height: data.height, fill: '#80c5dc' }));
   const defs = element('defs'); const pattern = element('pattern', { id: 'grid', width: 16, height: 16, patternUnits: 'userSpaceOnUse' });
   pattern.append(element('path', { d: 'M 16 0 L 0 0 0 16', fill: 'none', stroke: '#4d95b3', 'stroke-width': .5, opacity: .35 }));
@@ -101,7 +109,7 @@ async function init() {
   const info = element('g');
   info.append(element('rect', { x: 638, y: 440, width: 224, height: 286, rx: 8, fill: '#d9f0ed', opacity: .95 }),
     element('text', { x: 658, y: 474, class: 'info-title' }, 'ACESSOS POR SURF'));
-  ['Vermilion ↔ ilhas 1–7', '↔ Birth ↔ Navel Rock', '', 'Azul: conexões atuais', 'Âmbar: Hoenn planejada', '', 'Barcos atuais preservados.', 'Hoenn ainda não jogável.', '', 'Clique nos marcadores.'].forEach((line, i) => info.append(element('text', { x: 658, y: 505 + i * 21, class: 'info-text' }, line)));
+  ['Vermilion ↔ Sevii', '↔ Birth ↔ Navel Rock', '', 'Azul: conexões atuais', 'Âmbar: Hoenn planejada', '', 'Barcos atuais preservados.', 'Hoenn ainda não jogável.', '', 'Clique nos marcadores.'].forEach((line, i) => info.append(element('text', { x: 658, y: 505 + i * 21, class: 'info-text' }, line)));
   atlas.append(info); cursorLayer = element('g', { 'aria-hidden': 'true' }); atlas.append(cursorLayer);
   select('MAPSEC_VERMILION_CITY'); visibility();
 }
