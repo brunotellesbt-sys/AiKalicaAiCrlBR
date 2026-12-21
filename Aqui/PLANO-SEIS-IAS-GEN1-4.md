@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **[Ever Grande · divisão com a IA do Poké Mart](../AVISO-EVER-GRANDE.txt)** · Mercado à direita em (21,48). A L1 cuida do prédio residencial em (14,48). [Aviso #328](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/328).
+
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
 **21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. L2 concluiu a correção da banca na Rota 107 e da saída a pé pela direita da placa em Cinnabar. Manter o recife de J511 e a migração de saves de Surf.
