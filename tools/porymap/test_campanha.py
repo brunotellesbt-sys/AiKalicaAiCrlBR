@@ -105,11 +105,13 @@ class CampaignProject(unittest.TestCase):
             with self.subTest(edition=edition):
                 self.assertEqual(exits((0, 13))[6], (6, 22, 0, 1, 11, 96))
                 self.assertEqual(exits((96, 11)), [(x, 9, 3, 6, 13, 0) for x in (3, 4, 5)])
-                self.assertEqual(strip(14, 12, 18, 4), (0x79C,) * 4)
+                # O topo do ginásio aceita passos no nível da rua. A parede continua sólida.
+                self.assertEqual(strip(14, 12, 18, 4), (0x339C,) * 4)
+                self.assertEqual(strip(14, 12, 19, 4), (0x62B,) * 4)
                 self.assertEqual(strip(14, 6, 23, 9), (0x32E9,) * 9)
-                # O contorno da Rota 114 termina antes da divisa com Fallarbor.
-                for x, y in ((30, 20), (36, 19), (38, 27)):
-                    self.assertEqual(strip(30, x, y, 2), (0x3606, 0x3607))
+                # As duas copas expostas têm chão. A terceira fica isolada na encosta.
+                for x, y, top in ((30, 20, 0x3206), (36, 19, 0x3206), (38, 27, 0x3606)):
+                    self.assertEqual(strip(30, x, y, 2), (top, top + 1))
                     self.assertEqual(strip(30, x, y + 1, 2), (0x60E, 0x60F))
 
     def test_region_map_editor(self):

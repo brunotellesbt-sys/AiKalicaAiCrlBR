@@ -1,3 +1,21 @@
+**21/12/2026 · L2 · [Passagens e sobreposição](../Aqui/provas-ia2-gen1-4/telhados/README.md)** · Base #326, `b6e4440`. Gen 1–4 Normal `2456aac5` e Hard `9a51778a`.
+
+> Por que em cinnabar e em todas as partes não editadas do jogo, por exemplo, eu consigo passar atrás dos prédios, e o jogo entende isso quando tô passando e mostra apenas partes do personagem, e nas que a I.A gerou não consigo passar? Mexeram no ginásio de cinnabar e encurtaram ele, fazendo ficar defeituoso o acabamento. Em outros lugares também tá assim, mó feio. Corrija.
+>
+> Quis dizer que em outros lugares não dá pra passar também, o acabamento já tá melhor em vários lugares, mas aí em cinnabar não tá.
+>
+> Árvores e outras coisas também estão assim.
+>
+> Não é pra alterar as estruturas, e sim esse tipo de passagem, que é alguns lugares não tá deixando.
+
+> Você agora é a L2. Se tiver algo inacabado que estava fazendo antes, termine. Mas progrida como L2 de acordo com o que o novo aviso pede.
+
+**[L2 · Moradias](../Aqui/l2-moradias/README.md)** · Conferidas 25 localidades, 63 fachadas e as 15 famílias desse recorte no projeto do Porymap. As 22 revanches individuais pendentes foram vencidas nas duas edições com time de teste reforçado, retorno à sala, save, Continue e novo convite. Os caminhos residenciais foram calculados na grade. Os pontos antigos fora da edição ficaram fora dos percursos em jogo.
+
+**Escopo da correção** · O Porymap gravou a passagem em 258 casas de 26 mapas editados. Os oito ginásios, 17 prédios portuários, 45 árvores e o toldo preservam a forma e o lugar. A camada inferior do beiral de Cinnabar acompanha a margem. Os fundos decorativos continuam fechados. [Montagem e coordenadas](../mods/hoenn/gen1-4-telhados/README.md). O novo par inclui o #326. A regressão de habitats em Python sem pacotes externos voltou a rodar ao carregar Pillow só nas rotinas que geram imagens.
+
+**Verificações locais** · 48 percursos de ida e volta com 516 passos por edição no mGBA. Posição preparada no início do trecho e chegada à Ilha 4 já marcada. ZIP conferido com as duas ROMs, 33 testes do editor, 40 da seleção de campanha e distribuição, 12 de rotas marítimas e seis da infraestrutura. Reconstrução e abertura no Chromium conferidas. Gen 1–9 e TESTE preservadas. A publicação no Pages depende do merge.
+
 **L1 · [Moradias e revanches](../mods/hoenn/gen1-4-moradias/README.md) · [Aviso L1 e L2](../AVISO-MORADIAS-L1-L2.txt)**
 
 > Divida essa tarefa em L1 e L2, você será a L1, por quanto só publique em um pr todo seu avanço, considere o que outras ias já fizeram e faça um aviso da divisão.

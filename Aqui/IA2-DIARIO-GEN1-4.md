@@ -1,5 +1,7 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+**21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. Ajustei a colisão de oito ginásios, 17 portos, um toldo e 45 árvores. O ginásio de Cinnabar manteve tamanho, posição e cobertura. O chão visível sob o telhado agora acompanha a margem da ilha. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).
+
 **20/12 · IA 2 · [Poké Mart de Pallet](provas-ia2-gen1-4/mart-pallet/README.md)** · Gen 1–4 Normal `d7a7ff23` e Hard `02f14c70`. A rua das casas permanece livre. O Mart ocupa quatro árvores inteiras à esquerda do porto. Nas duas edições Red carregou o save anterior, comprou uma Potion, salvou na loja e voltou à rua.
 
 **20/12 · [Rota 97 · Encostas e mata menor](../docs/design/encostas-mata/README.md)** · Normal `d6485cb9` e Hard `be657b92`. A prévia do #310 passou para as duas ROMs com os ajustes solicitados e a migração das baterias dos dois lados. [Provas no mGBA](provas-ia2-gen1-4/encostas-mata/README.md)

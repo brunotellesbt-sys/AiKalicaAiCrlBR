@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. 26 grades, 258 casas com o mesmo desenho. Conservar o piso sob as copas, a água nos portos com Surf e a continuidade da margem sob o ginásio de Cinnabar. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).
+
 **[Casas e revanches em família](../mods/hoenn/gen1-4-moradias/README.md)** · Gen 1–4 Normal `fbdd44b8` e Hard `433b1ed4`. Em Celadon, visite a casa logo à direita do ginásio depois de vencer Erika. [Antes e depois](../docs/design/moradias/README.md) · [Divisão L1 e L2](../AVISO-MORADIAS-L1-L2.txt)
 
 **[Six Island e Water Path](../docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317. O projeto atualizado confere em 11.487 arquivos com as duas ROMs.

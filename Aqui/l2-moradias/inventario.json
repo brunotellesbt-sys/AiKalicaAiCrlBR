@@ -1,0 +1,1420 @@
+[
+  {
+    "cidade": "PetalburgCity",
+    "mapa": [
+      0,
+      0
+    ],
+    "grade": 1,
+    "origem": [
+      15,
+      8
+    ],
+    "lider": "Norman",
+    "escolha": [
+      7,
+      5
+    ],
+    "portas": [
+      {
+        "porta": [
+          7,
+          5
+        ],
+        "modelo": "0x21",
+        "andares": 1,
+        "interiores": [
+          "MAP_PETALBURG_CITY_WALLYS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 13,
+        "trajeto": "OOOSOOOOONNNN"
+      },
+      {
+        "porta": [
+          10,
+          19
+        ],
+        "modelo": "0x21",
+        "andares": 1,
+        "interiores": [
+          "MAP_PETALBURG_CITY_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 16,
+        "trajeto": "OOSSSSSSSSSSSOOO"
+      },
+      {
+        "porta": [
+          20,
+          24
+        ],
+        "modelo": "0x21",
+        "andares": 1,
+        "interiores": [
+          "MAP_PETALBURG_CITY_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 21,
+        "trajeto": "LSSSSSSSSLSSSSSSSLSLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "FortreeCity",
+    "mapa": [
+      0,
+      4
+    ],
+    "grade": 5,
+    "origem": [
+      22,
+      11
+    ],
+    "lider": "Winona",
+    "escolha": [
+      25,
+      3
+    ],
+    "portas": [
+      {
+        "porta": [
+          10,
+          3
+        ],
+        "modelo": "0x235",
+        "andares": 1,
+        "interiores": [
+          "MAP_FORTREE_CITY_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 26,
+        "trajeto": "LLLNNNNNNNNOOOOOOOOOOOOOOO"
+      },
+      {
+        "porta": [
+          12,
+          13
+        ],
+        "modelo": "0x235",
+        "andares": 1,
+        "interiores": [
+          "MAP_FORTREE_CITY_HOUSE5"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 48,
+        "trajeto": "LLLNNNNNNNNOOOOOOOOOOOOOOOSSSSOOSSSSSSSSLSLLLNNN"
+      },
+      {
+        "porta": [
+          17,
+          3
+        ],
+        "modelo": "0x235",
+        "andares": 1,
+        "interiores": [
+          "MAP_FORTREE_CITY_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 19,
+        "trajeto": "LLLNNNNNNNNOOOOOOOO"
+      },
+      {
+        "porta": [
+          25,
+          3
+        ],
+        "modelo": "0x235",
+        "andares": 1,
+        "interiores": [
+          "MAP_FORTREE_CITY_HOUSE3"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 11,
+        "trajeto": "LLLNNNNNNNN"
+      },
+      {
+        "porta": [
+          32,
+          2
+        ],
+        "modelo": "0x235",
+        "andares": 1,
+        "interiores": [
+          "MAP_FORTREE_CITY_HOUSE4"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 19,
+        "trajeto": "LLLNNNNNNNNLLLLLLLN"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "LilycoveCity",
+    "mapa": [
+      0,
+      5
+    ],
+    "grade": 6,
+    "origem": [
+      47,
+      25
+    ],
+    "lider": "Whitney",
+    "escolha": [
+      55,
+      15
+    ],
+    "portas": [
+      {
+        "porta": [
+          11,
+          22
+        ],
+        "modelo": "0x246",
+        "andares": 1,
+        "interiores": [
+          "MAP_LILYCOVE_CITY_HOUSE3"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 39,
+        "trajeto": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOONNN"
+      },
+      {
+        "porta": [
+          12,
+          14
+        ],
+        "modelo": "0x246",
+        "andares": 1,
+        "interiores": [
+          "MAP_LILYCOVE_CITY_HOUSE4"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 46,
+        "trajeto": "OOOOOOOOOOOOOOOOONNNNNNNNOOOOOOOOOOOOOOOOOONNN"
+      },
+      {
+        "porta": [
+          36,
+          6
+        ],
+        "modelo": "0x246",
+        "andares": 1,
+        "interiores": [
+          "MAP_LILYCOVE_CITY_MOVE_DELETERS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 36,
+        "trajeto": "LLLNNNNNOONNNNNNNNNNNOOONOOOOOOOOONN"
+      },
+      {
+        "porta": [
+          42,
+          6
+        ],
+        "modelo": "0x246",
+        "andares": 1,
+        "interiores": [
+          "MAP_LILYCOVE_CITY_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 30,
+        "trajeto": "LLLNNNNNOONNNNNNNNNNNOOONOOONN"
+      },
+      {
+        "porta": [
+          55,
+          15
+        ],
+        "modelo": "0x246",
+        "andares": 1,
+        "interiores": [
+          "MAP_LILYCOVE_CITY_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 18,
+        "trajeto": "LLLLNNNNNNNLLLLNNN"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "MossdeepCity",
+    "mapa": [
+      0,
+      6
+    ],
+    "grade": 7,
+    "origem": [
+      38,
+      9
+    ],
+    "lider": "Tate and Liza",
+    "escolha": [
+      28,
+      9
+    ],
+    "portas": [
+      {
+        "porta": [
+          18,
+          16
+        ],
+        "modelo": "0x2a1",
+        "andares": 1,
+        "interiores": [
+          "MAP_MOSSDEEP_CITY_HOUSE4"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 27,
+        "trajeto": "OOOOOOOOOOOOOOOOSOSSSSSSOOO"
+      },
+      {
+        "porta": [
+          19,
+          10
+        ],
+        "modelo": "0x2a1",
+        "andares": 1,
+        "interiores": [
+          "MAP_MOSSDEEP_CITY_STEVENS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 20,
+        "trajeto": "OOOOOOOOOOOOOOOOSOOO"
+      },
+      {
+        "porta": [
+          28,
+          9
+        ],
+        "modelo": "0x2a1",
+        "andares": 1,
+        "interiores": [
+          "MAP_MOSSDEEP_CITY_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 10,
+        "trajeto": "OOOOOOOOOO"
+      },
+      {
+        "porta": [
+          49,
+          6
+        ],
+        "modelo": "0x2a1",
+        "andares": 1,
+        "interiores": [
+          "MAP_MOSSDEEP_CITY_HOUSE3"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 74,
+        "trajeto": "OOOSSSSSSSSSLLLLLLSSLSLSLLSLLLSLSSLLLSLSLLLLNNNONONOOONNONNONONNNNNNNNNNNN"
+      },
+      {
+        "porta": [
+          67,
+          25
+        ],
+        "modelo": "0x2a1",
+        "andares": 1,
+        "interiores": [
+          "MAP_MOSSDEEP_CITY_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 57,
+        "trajeto": "OOOSSSSSSSSSLLLLLLSSLSLSLLSLLLSLSSLLLSLSLLLLLNNNLLLLLLLLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "EverGrandeCity",
+    "mapa": [
+      0,
+      8
+    ],
+    "grade": 9,
+    "origem": [
+      11,
+      54
+    ],
+    "lider": "Steven",
+    "escolha": [
+      14,
+      48
+    ],
+    "portas": [
+      {
+        "porta": [
+          14,
+          48
+        ],
+        "modelo": "0x2bc",
+        "andares": 1,
+        "interiores": [
+          "MAP_JOURNEYEVERGRANDEHOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 9,
+        "trajeto": "LLLNNNNNN"
+      },
+      {
+        "porta": [
+          21,
+          48
+        ],
+        "modelo": "0x2bc",
+        "andares": 1,
+        "interiores": [
+          "MAP_JOURNEYEVERGRANDEHOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 16,
+        "trajeto": "LLLNNLNNNLLLLLLN"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "LittlerootTown",
+    "mapa": [
+      0,
+      9
+    ],
+    "grade": 10,
+    "origem": [
+      7,
+      16
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [
+      {
+        "porta": [
+          5,
+          8
+        ],
+        "modelo": "0x248",
+        "andares": 2,
+        "interiores": [
+          "MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F",
+          "MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 16,
+        "trajeto": "LLLNNNNNOOOOONNN"
+      },
+      {
+        "porta": [
+          14,
+          8
+        ],
+        "modelo": "0x248",
+        "andares": 2,
+        "interiores": [
+          "MAP_LITTLEROOT_TOWN_MAYS_HOUSE_1F",
+          "MAP_LITTLEROOT_TOWN_MAYS_HOUSE_2F"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 15,
+        "trajeto": "LLLLLLLNNNNNNNN"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "OldaleTown",
+    "mapa": [
+      0,
+      10
+    ],
+    "grade": 11,
+    "origem": [
+      6,
+      16
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [
+      {
+        "porta": [
+          5,
+          7
+        ],
+        "modelo": "0x287",
+        "andares": 1,
+        "interiores": [
+          "MAP_OLDALE_TOWN_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 12,
+        "trajeto": "OONNNNLNNNNN"
+      },
+      {
+        "porta": [
+          15,
+          16
+        ],
+        "modelo": "0x287",
+        "andares": 1,
+        "interiores": [
+          "MAP_OLDALE_TOWN_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 9,
+        "trajeto": "LLLLLLLLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "DewfordTown",
+    "mapa": [
+      0,
+      11
+    ],
+    "grade": 12,
+    "origem": [
+      8,
+      17
+    ],
+    "lider": "Brawly",
+    "escolha": [
+      17,
+      14
+    ],
+    "portas": [
+      {
+        "porta": [
+          8,
+          8
+        ],
+        "modelo": "0x225",
+        "andares": 1,
+        "interiores": [
+          "MAP_DEWFORD_TOWN_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 17,
+        "trajeto": "LLLLNNNONNOOONNNN"
+      },
+      {
+        "porta": [
+          17,
+          14
+        ],
+        "modelo": "0x225",
+        "andares": 1,
+        "interiores": [
+          "MAP_DEWFORD_TOWN_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 12,
+        "trajeto": "LLLLNLLLLLNN"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "LavaridgeTown",
+    "mapa": [
+      0,
+      12
+    ],
+    "grade": 13,
+    "origem": [
+      5,
+      15
+    ],
+    "lider": "Flannery",
+    "escolha": [
+      16,
+      15
+    ],
+    "portas": [
+      {
+        "porta": [
+          16,
+          15
+        ],
+        "modelo": "0x21",
+        "andares": 1,
+        "interiores": [
+          "MAP_LAVARIDGE_TOWN_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 13,
+        "trajeto": "LLLLLLLLSLLLN"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "FallarborTown",
+    "mapa": [
+      0,
+      13
+    ],
+    "grade": 14,
+    "origem": [
+      14,
+      22
+    ],
+    "lider": "Bugsy",
+    "escolha": [
+      6,
+      17
+    ],
+    "portas": [
+      {
+        "porta": [
+          1,
+          6
+        ],
+        "modelo": "0x2a5",
+        "andares": 1,
+        "interiores": [
+          "MAP_FALLARBOR_TOWN_MOVE_RELEARNERS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 29,
+        "trajeto": "OOOOOOOOOOOOONNNNNNNNNNNNNNNN"
+      },
+      {
+        "porta": [
+          6,
+          17
+        ],
+        "modelo": "0x2a5",
+        "andares": 1,
+        "interiores": [
+          "MAP_FALLARBOR_TOWN_COZMOS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 13,
+        "trajeto": "OOOONNNNOOOON"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "VerdanturfTown",
+    "mapa": [
+      0,
+      14
+    ],
+    "grade": 15,
+    "origem": [
+      16,
+      3
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [
+      {
+        "porta": [
+          1,
+          14
+        ],
+        "modelo": "0x3a1",
+        "andares": 1,
+        "interiores": [
+          "MAP_VERDANTURF_TOWN_FRIENDSHIP_RATERS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 26,
+        "trajeto": "OOOSSSSSSSSSSSOOOOOOOOOOOO"
+      },
+      {
+        "porta": [
+          10,
+          14
+        ],
+        "modelo": "0x3a1",
+        "andares": 1,
+        "interiores": [
+          "MAP_VERDANTURF_TOWN_WANDAS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 17,
+        "trajeto": "OOOSSSSSSSSSSSOOO"
+      },
+      {
+        "porta": [
+          17,
+          15
+        ],
+        "modelo": "0x3a1",
+        "andares": 1,
+        "interiores": [
+          "MAP_VERDANTURF_TOWN_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 15,
+        "trajeto": "OSSSSSSSSSSSSLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "PacifidlogTown",
+    "mapa": [
+      0,
+      15
+    ],
+    "grade": 16,
+    "origem": [
+      8,
+      15
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [
+      {
+        "porta": [
+          2,
+          12
+        ],
+        "modelo": "0x21a",
+        "andares": 1,
+        "interiores": [
+          "MAP_PACIFIDLOG_TOWN_HOUSE4"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 11,
+        "trajeto": "SOOOOONNNON"
+      },
+      {
+        "porta": [
+          3,
+          22
+        ],
+        "modelo": "0x21a",
+        "andares": 1,
+        "interiores": [
+          "MAP_PACIFIDLOG_TOWN_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 18,
+        "trajeto": "SSSSSSSSSSOOOOONNN"
+      },
+      {
+        "porta": [
+          12,
+          24
+        ],
+        "modelo": "0x21a",
+        "andares": 1,
+        "interiores": [
+          "MAP_PACIFIDLOG_TOWN_HOUSE3"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 17,
+        "trajeto": "SSSSSSSSSSSLLLLNN"
+      },
+      {
+        "porta": [
+          16,
+          13
+        ],
+        "modelo": "0x21a",
+        "andares": 1,
+        "interiores": [
+          "MAP_PACIFIDLOG_TOWN_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 12,
+        "trajeto": "LLLSLLLLLNNN"
+      },
+      {
+        "porta": [
+          17,
+          21
+        ],
+        "modelo": "0x21a",
+        "andares": 1,
+        "interiores": [
+          "MAP_PACIFIDLOG_TOWN_HOUSE5"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 25,
+        "trajeto": "SSSSSSSSSSSLLLLLLLLLNNNNN"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "PalletTown_Frlg",
+    "mapa": [
+      37,
+      0
+    ],
+    "grade": 481,
+    "origem": [
+      16,
+      13
+    ],
+    "lider": "Oak",
+    "escolha": [
+      15,
+      7
+    ],
+    "portas": [
+      {
+        "porta": [
+          6,
+          7
+        ],
+        "modelo": "0x2a3",
+        "andares": 2,
+        "interiores": [
+          "MAP_PALLET_TOWN_PLAYERS_HOUSE_1F",
+          "MAP_PALLET_TOWN_PLAYERS_HOUSE_2F"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 16,
+        "trajeto": "OOOOOONNNNOOOONN"
+      },
+      {
+        "porta": [
+          15,
+          7
+        ],
+        "modelo": "0x2a3",
+        "andares": 1,
+        "interiores": [
+          "MAP_PALLET_TOWN_RIVALS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 13,
+        "trajeto": "OOOONNNNNLLLN"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "ViridianCity_Frlg",
+    "mapa": [
+      37,
+      1
+    ],
+    "grade": 482,
+    "origem": [
+      36,
+      10
+    ],
+    "lider": "Blue",
+    "escolha": [
+      25,
+      11
+    ],
+    "portas": [
+      {
+        "porta": [
+          25,
+          11
+        ],
+        "modelo": "0x299",
+        "andares": 1,
+        "interiores": [
+          "MAP_VIRIDIAN_CITY_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 14,
+        "trajeto": "OOOOOOOSSOOOON"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "PewterCity_Frlg",
+    "mapa": [
+      37,
+      2
+    ],
+    "grade": 483,
+    "origem": [
+      15,
+      16
+    ],
+    "lider": "Brock",
+    "escolha": [
+      33,
+      11
+    ],
+    "portas": [
+      {
+        "porta": [
+          9,
+          30
+        ],
+        "modelo": "0x2ce",
+        "andares": 1,
+        "interiores": [
+          "MAP_PEWTER_CITY_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 58,
+        "trajeto": "OOOOOOONNNNNLLLLLLLLLLLLLLSSSSSSSSSSSSSSOOOOOOOOOSSSSSOOOO"
+      },
+      {
+        "porta": [
+          33,
+          11
+        ],
+        "modelo": "0x2ce",
+        "andares": 1,
+        "interiores": [
+          "MAP_PEWTER_CITY_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 37,
+        "trajeto": "OOOOOOONNNNNLLLLLLLLLLLLLLLLLLLLLLLLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "LavenderTown_Frlg",
+    "mapa": [
+      37,
+      4
+    ],
+    "grade": 485,
+    "origem": [
+      27,
+      13
+    ],
+    "lider": "Morty",
+    "escolha": [
+      10,
+      16
+    ],
+    "portas": [
+      {
+        "porta": [
+          5,
+          16
+        ],
+        "modelo": "0x2a2",
+        "andares": 1,
+        "interiores": [
+          "MAP_LAVENDER_TOWN_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 25,
+        "trajeto": "OOOOOSSOOOOOOOOOSOOOOOOOO"
+      },
+      {
+        "porta": [
+          10,
+          16
+        ],
+        "modelo": "0x2a2",
+        "andares": 1,
+        "interiores": [
+          "MAP_LAVENDER_TOWN_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 20,
+        "trajeto": "OOOOOSSOOOOOOOOOSOOO"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "FuchsiaCity_Frlg",
+    "mapa": [
+      37,
+      7
+    ],
+    "grade": 488,
+    "origem": [
+      9,
+      32
+    ],
+    "lider": "Koga",
+    "escolha": [
+      14,
+      31
+    ],
+    "portas": [
+      {
+        "porta": [
+          14,
+          31
+        ],
+        "modelo": "0x2bf",
+        "andares": 1,
+        "interiores": [
+          "MAP_FUCHSIA_CITY_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 6,
+        "trajeto": "LLLLLN"
+      },
+      {
+        "porta": [
+          19,
+          31
+        ],
+        "modelo": "0x2bf",
+        "andares": 1,
+        "interiores": [
+          "MAP_FUCHSIA_CITY_HOUSE3"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 11,
+        "trajeto": "LLLLLLLLLLN"
+      },
+      {
+        "porta": [
+          33,
+          31
+        ],
+        "modelo": "0x2bf",
+        "andares": 1,
+        "interiores": [
+          "MAP_FUCHSIA_CITY_WARDENS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 25,
+        "trajeto": "LLLLLLLLLLLLLLLLLLLLLNLLL"
+      },
+      {
+        "porta": [
+          38,
+          31
+        ],
+        "modelo": "0x2bf",
+        "andares": 1,
+        "interiores": [
+          "MAP_FUCHSIA_CITY_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 30,
+        "trajeto": "LLLLLLLLLLLLLLLLLLLLLNLLLLLLLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "IndigoPlateau_Exterior_Frlg",
+    "mapa": [
+      37,
+      9
+    ],
+    "grade": 490,
+    "origem": [
+      11,
+      6
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [],
+    "alertas": []
+  },
+  {
+    "cidade": "OneIsland_Frlg",
+    "mapa": [
+      37,
+      12
+    ],
+    "grade": 632,
+    "origem": [
+      14,
+      5
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [
+      {
+        "porta": [
+          8,
+          11
+        ],
+        "modelo": "0x297",
+        "andares": 1,
+        "interiores": [
+          "MAP_ONE_ISLAND_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 12,
+        "trajeto": "OSSOSSSSOOOO"
+      },
+      {
+        "porta": [
+          19,
+          9
+        ],
+        "modelo": "0x297",
+        "andares": 1,
+        "interiores": [
+          "MAP_ONE_ISLAND_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 9,
+        "trajeto": "SLSLLSSLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "TwoIsland_Frlg",
+    "mapa": [
+      37,
+      13
+    ],
+    "grade": 633,
+    "origem": [
+      21,
+      7
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [
+      {
+        "porta": [
+          33,
+          9
+        ],
+        "modelo": "0x297",
+        "andares": 1,
+        "interiores": [
+          "MAP_TWO_ISLAND_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 14,
+        "trajeto": "LLLLLLLSLLLSLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "ThreeIsland_Frlg",
+    "mapa": [
+      37,
+      14
+    ],
+    "grade": 634,
+    "origem": [
+      4,
+      18
+    ],
+    "lider": "Karen",
+    "escolha": [
+      13,
+      19
+    ],
+    "portas": [
+      {
+        "porta": [
+          3,
+          31
+        ],
+        "modelo": "0x297",
+        "andares": 1,
+        "interiores": [
+          "MAP_THREE_ISLAND_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 20,
+        "trajeto": "LLLSSSSSSSSSSSSSOOOO"
+      },
+      {
+        "porta": [
+          4,
+          6
+        ],
+        "modelo": "0x297",
+        "andares": 1,
+        "interiores": [
+          "MAP_THREE_ISLAND_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 18,
+        "trajeto": "LLLNNNNNNNNOOONNNN"
+      },
+      {
+        "porta": [
+          12,
+          6
+        ],
+        "modelo": "0x297",
+        "andares": 1,
+        "interiores": [
+          "MAP_THREE_ISLAND_HOUSE3"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 20,
+        "trajeto": "LLLLLLNNNNNNNNNNLLNN"
+      },
+      {
+        "porta": [
+          12,
+          12
+        ],
+        "modelo": "0x297",
+        "andares": 1,
+        "interiores": [
+          "MAP_THREE_ISLAND_HOUSE4"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 14,
+        "trajeto": "LLLLLLLNNNLNNN"
+      },
+      {
+        "porta": [
+          13,
+          19
+        ],
+        "modelo": "0x297",
+        "andares": 1,
+        "interiores": [
+          "MAP_THREE_ISLAND_HOUSE5"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 10,
+        "trajeto": "LLLLLLLSLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "FourIsland_Frlg",
+    "mapa": [
+      37,
+      15
+    ],
+    "grade": 635,
+    "origem": [
+      18,
+      20
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [
+      {
+        "porta": [
+          25,
+          14
+        ],
+        "modelo": "0x29a",
+        "andares": 1,
+        "interiores": [
+          "MAP_FOUR_ISLAND_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 15,
+        "trajeto": "LLLLLLLLNNNNNON"
+      },
+      {
+        "porta": [
+          25,
+          26
+        ],
+        "modelo": "0x29a",
+        "andares": 1,
+        "interiores": [
+          "MAP_FOUR_ISLAND_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 13,
+        "trajeto": "LSSSSSSLLLLLL"
+      },
+      {
+        "porta": [
+          33,
+          23
+        ],
+        "modelo": "0x29a",
+        "andares": 1,
+        "interiores": [
+          "MAP_FOUR_ISLAND_LORELEIS_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 18,
+        "trajeto": "LLLLLLLLLLSLLSSLLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "FiveIsland_Frlg",
+    "mapa": [
+      37,
+      16
+    ],
+    "grade": 636,
+    "origem": [
+      18,
+      6
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [
+      {
+        "porta": [
+          12,
+          6
+        ],
+        "modelo": "0x29a",
+        "andares": 1,
+        "interiores": [
+          "MAP_FIVE_ISLAND_HOUSE1"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 6,
+        "trajeto": "OOOOOO"
+      },
+      {
+        "porta": [
+          22,
+          9
+        ],
+        "modelo": "0x29a",
+        "andares": 1,
+        "interiores": [
+          "MAP_FIVE_ISLAND_HOUSE2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 7,
+        "trajeto": "LSSLSLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "SevenIsland_Frlg",
+    "mapa": [
+      37,
+      17
+    ],
+    "grade": 637,
+    "origem": [
+      12,
+      3
+    ],
+    "lider": null,
+    "escolha": null,
+    "portas": [
+      {
+        "porta": [
+          11,
+          9
+        ],
+        "modelo": "0x30c",
+        "andares": 1,
+        "interiores": [
+          "MAP_SEVEN_ISLAND_HOUSE_ROOM1",
+          "MAP_SEVEN_ISLAND_HOUSE_ROOM2"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 11,
+        "trajeto": "OOOSSSSSSLL"
+      }
+    ],
+    "alertas": []
+  },
+  {
+    "cidade": "SixIsland_Frlg",
+    "mapa": [
+      37,
+      18
+    ],
+    "grade": 638,
+    "origem": [
+      5,
+      17
+    ],
+    "lider": "Clair",
+    "escolha": [
+      16,
+      17
+    ],
+    "portas": [
+      {
+        "porta": [
+          16,
+          17
+        ],
+        "modelo": "0x30c",
+        "andares": 1,
+        "interiores": [
+          "MAP_SIX_ISLAND_HOUSE"
+        ],
+        "volta": true,
+        "livre": true,
+        "passos": 11,
+        "trajeto": "LLLLLLLLLLL"
+      }
+    ],
+    "alertas": []
+  }
+]

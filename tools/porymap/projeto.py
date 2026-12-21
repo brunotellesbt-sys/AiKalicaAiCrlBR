@@ -4,7 +4,6 @@ import json
 from pathlib import Path
 from struct import pack
 
-from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 GRID = Path("data/layouts/Oficina/map.bin")
@@ -173,6 +172,8 @@ const struct Tileset gTileset_Local = {
 
 
 def demo(root):
+    from PIL import Image
+
     # Projeto próprio. Nenhuma leitura de ROM.
     grid = b"".join(
         pack("<H", 0x3401 if x in (0, 11) or y in (0, 9) else 0x3002)
