@@ -1,6 +1,6 @@
 # Competição da 18ª insígnia, rivais e capítulo Galactic da 22ª
 
-**Gen 1–4 Normal e Hard.** Uma missão pendente no marco atingido fecha as entradas dos 24 ginásios. O guia dá a pista da próxima tarefa. [Lista dos eventos](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md).
+**Gen 1–4 Normal e Hard.** Uma missão pendente no marco atingido fecha as entradas dos 24 ginásios. O guia dá a pista da próxima tarefa. [Lista de eventos por insígnia e condições de reabertura](bloqueios-ginasios-gen1-4.md).
 
 ## Silph e aliança em Hoenn · Gen 1–4
 

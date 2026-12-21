@@ -1,3 +1,11 @@
+**B2 · [Guia dos bloqueios por insígnia](../docs/bloqueios-ginasios-gen1-4.md) · [PR #349](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/349)**
+
+“Os gyms ficaram bloqueados em relação a quais eventos e quantas insígnias? Detalhe”
+
+“Especifique tudo isso em uma documentação no mesmo pr, atualize o pr com mais um commit”
+
+O guia reúne as três contagens, os 24 totais, a ordem das pistas, a concentração dos eventos e as duas antecipações entre regiões. O segundo commit só altera documentação. As tabelas foram conferidas com a regra de campo e os dados da Normal `6884ff30` e da Hard `2cd9b0f8`. As [provas dirigidas](../Aqui/eventos-obrigatorios/README.md) continuam sendo as do primeiro commit. A validação integral em ordens regionais distintas permanece pendente. Após o merge, conferir os hashes publicados.
+
 **B2 · [Eventos obrigatórios nos 24 ginásios](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md)** · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](../Aqui/eventos-obrigatorios/README.md).
 
 **Pedido do autor** “Todos, sem exceção, todos os eventos devem ser bloqueados. Já falei que esse evento de rivais nos portos não necessariamente são nos portos, remapeie, um deles inclusive pode ser na nova circuit town, e suas batalhas não são opcionais, mas sim obrigatórias, como a de eren e de luffy. Torne todos os eventos obrigatórios antes das respectivas insígnias, e além disso, o personagem na frente do ginásio bloqueando a passagem deve informar pra onde você deve ir, e avisar mais ou menos do que está acontecendo no local. Sem testes excessivos. Faça.”

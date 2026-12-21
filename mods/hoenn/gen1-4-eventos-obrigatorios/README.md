@@ -1,6 +1,6 @@
 # Eventos obrigatórios e os 24 ginásios
 
-[ROMs](../../../roms/README.md) · [Galeria](../../../docs/design/eventos-obrigatorios/README.md) · [Testes no mGBA](../../../Aqui/eventos-obrigatorios/README.md) · [Hashes e alterações do Porymap](manifest.json)
+[Guia completo por insígnia](../../../docs/bloqueios-ginasios-gen1-4.md) · [ROMs](../../../roms/README.md) · [Galeria](../../../docs/design/eventos-obrigatorios/README.md) · [Testes no mGBA](../../../Aqui/eventos-obrigatorios/README.md) · [Hashes e alterações do Porymap](manifest.json)
 
 Ao atingir um marco, qualquer ginásio que o jogador escolha fica fechado. Isso inclui os oito extras, os já vencidos e o acesso pela escada do laboratório do Oak. O guia informa onde ir e o que aconteceu. Se houver mais de uma pendência, volte a falar com ele depois de resolver a primeira. Quando a última termina, a escolha volta a ser livre.
 

@@ -1,6 +1,6 @@
 # História e missões obrigatórias
 
-**Gen 1–4 Normal e Hard.** Ao atingir o marco de uma missão, os 24 ginásios fecham até você resolver todas as pendências daquele momento. O guia indica para onde seguir e o que está acontecendo. A ordem dos ginásios é livre quando o caminho está aberto. [Todos os marcos, inclusive os duelos e as casas de ciclistas](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md).
+**Gen 1–4 Normal e Hard.** Ao atingir o marco de uma missão, os 24 ginásios fecham até você resolver todas as pendências daquele momento. O guia indica para onde seguir e o que está acontecendo. A ordem dos ginásios é livre quando o caminho está aberto. [Tabela dos 24 marcos, missões regionais e prioridade do guia](bloqueios-ginasios-gen1-4.md).
 
 ## Exploração Galactic na Diglett’s Cave
 

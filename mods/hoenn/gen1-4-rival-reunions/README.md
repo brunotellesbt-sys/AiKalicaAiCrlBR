@@ -10,7 +10,7 @@ Os três duelos ficam disponíveis nas edições Normal e Hard a partir do total
 | 20 | Rota 107, ao oeste do desembarque de Dewford (1, 5) | Rival de mesmo sexo da outra região |
 | 21 | Rota 19, a oeste do desembarque de Fuchsia (1, 16) | Rival local da abertura |
 
-Pallet e a Rota 19 compartilham a progressão do rival local. O primeiro reencontro disputado usa cinco Pokémon. Após a vitória, o outro local usa seis, mesmo quando a Rota 19 é visitada primeiro. Dewford tem equipe própria. Os três duelos são opcionais e continuam disponíveis em saves que já passaram dos marcos. Cada local grava uma vitória. A derrota permite outra tentativa. Depois da vitória, a conversa aponta um próximo lugar, e a Rota 19 menciona o naufrágio a leste de Dewford.
+Pallet e a Rota 19 compartilham a progressão do rival local. O primeiro reencontro disputado usa cinco Pokémon. Após a vitória, o outro local usa seis, mesmo quando a Rota 19 é visitada primeiro. Dewford tem equipe própria. Na camada original, os três duelos eram opcionais. Com os [bloqueios do PR #349](../../../docs/bloqueios-ginasios-gen1-4.md), as vitórias passam a ser obrigatórias ao atingir 19, 20 e 21 insígnias, respectivamente. Partidas que já passaram desses marcos podem completar os reencontros pendentes. Cada local grava uma vitória. A derrota permite outra tentativa. Depois da vitória, a conversa aponta um próximo lugar, e a Rota 19 menciona o naufrágio a leste de Dewford.
 
 ## Montagem
 

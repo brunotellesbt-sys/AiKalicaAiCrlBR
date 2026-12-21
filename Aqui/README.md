@@ -1,6 +1,6 @@
 # Onde começar com as seis IAs da Gen 1–4
 
-**B2 · [Eventos obrigatórios nos 24 ginásios](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md)** · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](../Aqui/eventos-obrigatorios/README.md).
+**B2 · [Eventos obrigatórios nos 24 ginásios](../docs/bloqueios-ginasios-gen1-4.md)** · [Montagem e ROMs](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md) · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](../Aqui/eventos-obrigatorios/README.md).
 
 **[Circuit Town · B2](b2-circuit-town/README.md)** · A B2 foi montada sobre a praça do #340. Normal `8966ac5b` e Hard `83c2607f`. A casa do Bill e o porto ficam na vila. [Aviso de integração](../AVISO-CIRCUIT-TOWN-B2.txt).
 
