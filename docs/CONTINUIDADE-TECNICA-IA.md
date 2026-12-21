@@ -1,12 +1,14 @@
-**IA 6 · [Cerulean Port](../docs/design/cerulean-cais/README.md)** · Base #330, `fab8214e`. Gen 1–4 Normal `e8623b23`, Hard `2ca85206`.
+**IA 6 · [Cerulean Port](../docs/design/cerulean-cais/README.md)** · Base #330, `fab8214e`. Gen 1–4 Normal `71a7dfcb`, Hard `99219075`.
 
 > Encosta de cerulean port toda esquisita. ALI É PRA FECHAR A MONTANHA E O RESTO É ÁGUA. Põe pedrinhas pra cercar, troque o lado da onde fica a frente do barco, e onde tiver a frente desse barco, não põe pedrinhas, é o espaço pra uma "saída e entrada de barcos"
 >
 > Teve vários avanços nesse meio tempo
 >
 > Continue o que te pedi
+>
+> Tem uma pedra próximo a encosta da montanha que você tirou o acabamento ali da montanha. E perto do barco, da pra enfileirar mais pedra. Não pode parecer que o personagem tem acesso via surf.
 
-Concluídos o fechamento da encosta, a água e a orientação do barco em J516. A [montagem](../mods/hoenn/gen1-4-cerulean-cais/README.md) preserva as conexões. A passagem de quatro tiles em frente à proa termina no limite da Rota 25. [Provas com baterias preparadas](../Aqui/ia6-kanto/cerulean-cais/README.md) em Normal e Hard, inclusive Continue sobre uma posição que virou pedra. Os 11.649 arquivos do Porymap conferem com as ROMs. Resta a integração do PR. Na próxima edição, preservar o vão em x=71, y=11 a 14 e a sequência das rotinas de câmera e Continue.
+Concluídos o fechamento da encosta, a água e a orientação do barco em J516. A [montagem](../mods/hoenn/gen1-4-cerulean-cais/README.md) preserva as conexões. As pedras agora preservam a margem em (41,17) e (71,8). O contorno fecha contra o casco e reserva o vão ao barco. [Provas com baterias preparadas](../Aqui/ia6-kanto/cerulean-cais/README.md) em Normal e Hard, inclusive Continue sobre uma posição que virou pedra. Os 11.649 arquivos do Porymap conferem com as ROMs. Resta a integração do PR. Na próxima edição, manter a coluna 71 bloqueada para Surf. O save da primeira versão do PR em (71,12) retoma em água livre em (70,15).
 
 **21/12/2026 · L2 · [Ponte de Dewford e passagem de Cinnabar](../Aqui/l2-praia/README.md)** · Base #329, `345eade`. Gen 1–4 Normal `2865acfd`, Hard `3f151d32`.
 

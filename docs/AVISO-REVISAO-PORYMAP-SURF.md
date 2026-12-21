@@ -37,7 +37,7 @@ Os números de **Coast** são os sufixos de `JourneyAtlasCoast` no Porymap. Por 
 - [ ] **Cinnabar · Coast 02 e Rota 20** — Conferir a continuidade das pedras nos limites da ilha e o espaço de manobra junto ao barco. Preservar o caminho acima da casa do barqueiro.
 - [ ] **Pallet e Rota 21 (37.39 e 37.40)** — Conferir a continuidade do canal na divisa com a cidade e a linha de pedras até Cinnabar.
 - [ ] **Celadon e Vermilion · JourneyCeladonChannel (96.9)** — Conferir a barreira lateral, a praia oeste e o acesso ao porto nas duas pontas do canal.
-- [x] **[Cerulean e Rota 25 (37.44)](design/cerulean-cais/README.md)** — Encosta fechada, água contínua e contorno de pedras com quatro tiles livres diante da proa. [Surf e desembarque nas duas edições](../Aqui/ia6-kanto/cerulean-cais/README.md).
+- [x] **[Cerulean e Rota 25 (37.44)](design/cerulean-cais/README.md)** — Encosta fechada, água contínua e pedras junto ao casco. O vão fica reservado ao barco. [Surf e desembarque nas duas edições](../Aqui/ia6-kanto/cerulean-cais/README.md).
 
 ### Sevii
 

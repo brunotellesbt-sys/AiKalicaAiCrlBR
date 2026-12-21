@@ -1,10 +1,11 @@
 # Cerulean Port · Rota 25 (37.44)
 
-[Antes e depois](../../../docs/design/cerulean-cais/README.md) · [179 células alteradas](grade.tsv) · [SHA-256 das ROMs e dos BPS](manifest.json) · [Provas no mGBA](../../../Aqui/ia6-kanto/cerulean-cais/README.md)
+[Antes e depois](../../../docs/design/cerulean-cais/README.md) · [180 células alteradas](grade.tsv) · [SHA-256 das ROMs e dos BPS](manifest.json) · [Provas no mGBA](../../../Aqui/ia6-kanto/cerulean-cais/README.md)
 
-A montagem parte da dupla Gen 1–4 do #330. O projeto completo do Porymap muda em dois arquivos, `data/layouts/J516/map.bin` e `data/maps/Route25_Frlg/map.json`. A grade mantém 72 × 20, as conexões, a casa, o cais e a porta em (64,9). As coordenadas começam em zero.
+A montagem parte da dupla Gen 1–4 do #330. O Porymap registra a grade J516, o evento em Route25_Frlg e três arquivos do banco secundário `s10b8960x10b8900` (gráficos, blocos e atributos). A grade mantém 72 × 20, as conexões, a casa, o cais e a porta em (64,9). As coordenadas começam em zero.
 
-- A face leste termina em (71,7). A água do porto usa a mesma animação até a borda. A fileira de pedras vem da encosta oeste, passa pelo sul do cais e sobe à direita. A abertura fica em x=71, y=11 a 14. A linha y=14 liga a abertura ao cais.
+- A face leste termina em (71,7). A água do porto usa a mesma animação até a borda. A fileira de pedras vem da encosta oeste, passa pelo sul do cais e sobe à direita. A coluna 71 está bloqueada para Surf. Em y=12 e 13, só a água aparece diante da proa. O jogador alcança o cais pela linha y=14 até x=69.
+- Em (41,17) e (71,8), os metatiles 2EA e 2EB combinam a pedra com a borda lateral e a horizontal. A montagem ocupa quatro quadrantes vazios (340 a 343 em hexadecimal), mantém a animação da água e grava os gráficos comprimidos em `0x1549000`. A verificação rejeita blocos ou gráficos em uso nos seis mapas desse banco. O canto de (72,8) usa a curva 131.
 - O evento local 14 continua em (68,13) e usa a orientação nativa para a direita. O casco mantém colisão. Os outros barcos conservam seus gráficos e orientações.
 - `vista.c` prolonga o mar fora da grade onde a câmera antes repetia a montanha. A leitura em `0x151786` passa por `0x47A400` e conserva o tratamento anterior para as outras áreas. A abertura fica na borda do mapa atual, sem ligação com outra rota.
 - `continuar.c` atualiza a orientação e descarta a imagem antiga da margem ao carregar o save do porto. Se a posição salva passou a coincidir com o recife, o casco ou a água bloqueada atrás das pedras, o jogador volta à água livre. A chamada em `0x46E036` passa por `0x47A600` e preserva a rotina do #321 em `0x47AA00`.
@@ -16,6 +17,6 @@ Use a pasta `roms` do #330 como `BASE330`, com as somas originais. A montagem us
 ```sh
 python3 -B mods/hoenn/gen1-4-cerulean-cais/montar.py BASE330 SAIDA
 python3 -B tools/porymap/migrar.py conferir
-python3 -B tools/porymap/revisar_tiles.py conferir 37.44 --area 41 0 71 19 --faixa 71 11 71 14 --faixa 66 14 71 14 --projeto Porymap/Journey-Gen1-4.zip --saida REVISAO
+python3 -B tools/porymap/revisar_tiles.py conferir 37.44 --area 41 0 71 19 --faixa 66 14 69 14 --faixa 66 15 70 15 --projeto Porymap/Journey-Gen1-4.zip --saida REVISAO
 python3 -B -m unittest discover -s tools/hoenn -p 'test_gen1_4_cerulean_cais.py'
 ```

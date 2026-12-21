@@ -34,6 +34,9 @@ def cells(game):
         edits[71, y] = 0x475
     edits[71, 7] = 0x47D
 
+    # Manter o acabamento sob a face da montanha, inclusive no limite da grade.
+    edits[71, 8] = 0x16EB
+
     # Mar aberto, com uma só direção de ondas. Manter o casco sólido.
     for y in range(9, 20):
         for x in range(41, 72):
@@ -44,12 +47,16 @@ def cells(game):
                 continue
             rim = 17 if x < 62 or x == 70 else 18 if x < 70 else 15
             hull = 66 <= x <= 70 and 11 <= y <= 13
-            if y == rim or (x == 71 and y in (9, 10, 16)):
-                word = ROCK
+            # As pedras encostam no casco por cima e por baixo. À frente
+            # da proa fica só o mar exterior, sem corredor para o jogador.
+            if x == 41 and y == rim:
+                word = 0x16EA
             elif x == 41 or (x == 62 and 12 <= y <= 13):
-                word = 0x152A if y > rim else 0x112A
+                word = 0x152A if y >= rim else 0x112A
+            elif y == rim or (x == 71 and y in (9, 11, 16)) or (x >= 70 and y in (10, 14)):
+                word = ROCK
             else:
-                word = OUTER if y > rim or hull else WATER
+                word = OUTER if y > rim or hull or x == 71 else WATER
             edits[x, y] = word
     return [(x, y, grid[w*y+x], v) for (x, y), v in edits.items() if grid[w*y+x] != v]
 
@@ -71,11 +78,73 @@ def window_code():
         return (Path(temp) / "vista.bin").read_bytes()
 
 
+def shore_rocks(game, buf):
+    """Combinar o acabamento e a pedra sem perder a água animada por baixo."""
+    from struct import iter_unpack, pack_into, unpack_from
+    from mapa import pointer, terrain, unpack_tiles
+
+    raw = game.data
+    bank = pointer(raw, game.layouts[516] + 20)
+    source = pointer(raw, bank + 4)
+    if bank != 0x10B8900 or source != 0x11A39E0:
+        raise ValueError("Banco inesperado em Cerulean")
+    first, art_at = 0x340, 0x1549000
+    for lid, layout in game.layouts.items():
+        if pointer(raw, layout + 20) != bank:
+            continue
+        _, _, grid, border, *_ = terrain(raw, layout)
+        if any((v & 1023) in (0x2EA, 0x2EB) for v, in iter_unpack("<H", grid + border)):
+            raise ValueError(f"Bloco ocupado em J{lid}")
+        for i in (0, 1):
+            tiles = game.resources[game.banks[lid, i][9:]][1]
+            if any(first <= (v & 1023) < first + 4 for v, in iter_unpack("<H", tiles)):
+                raise ValueError(f"Gráfico ocupado em J{lid}")
+
+    primary = game.resources[game.banks[516, 0][9:]][0]
+    art = bytearray(unpack_tiles(raw, source))
+    offset = (first - 640) * 32
+    if any(art[offset:offset+128]):
+        raise ValueError("Gráficos de margem indisponíveis")
+    # Os dois quadrantes compartilhados usam os tons da pedra na paleta da encosta.
+    colors = {1: 6, 8: 1, 9: 3, 10: 4, 11: 8}
+    for i, (edge, stone) in enumerate(((0xAC, 0x1E2), (0x9C, 0x1E4),
+                                       (0x8E, 0x1E2), (0x8D, 0x1E3))):
+        for j in range(64):
+            shift = 4 * (j % 2)
+            cliff = (primary[edge*32 + j//2] >> shift) & 15
+            rock = (primary[stone*32 + j//2] >> shift) & 15
+            if cliff and rock:
+                raise ValueError("A pedra cobre a margem")
+            art[offset + i*32 + j//2] |= (colors[rock] if rock else cliff) << shift
+
+    lz77 = run_path(str(HERE.parent / "gen1-4-porto-celadon/montar.py"))["lz77"]
+    packed = lz77(art)
+    if len(packed) > 0x1000 or any(raw[art_at:art_at+len(packed)]):
+        raise ValueError("Espaço ocupado em 0x1549000")
+    buf[art_at:art_at+len(packed)] = packed
+    pack_into("<I", buf, bank+4, 0x08000000 + art_at)
+    if unpack_tiles(buf, art_at) != art:
+        raise ValueError("Falha ao empacotar a margem")
+
+    main = pointer(raw, game.layouts[516] + 16)
+    floor = unpack_from("<4H", raw, pointer(raw, main+12) + 16*0x243)
+    attr = unpack_from("<I", raw, pointer(raw, main+16) + 4*0x243)[0]
+    for tile, top in ((0x2EA, (0x1340, 0x41E3, 0x1341, 0x41E5)),
+                      (0x2EB, (0x1342, 0x1343, 0x41E4, 0x41E5))):
+        block = pointer(raw, bank+12) + (tile-640)*16
+        flags = pointer(raw, bank+16) + (tile-640)*4
+        if any(raw[block:block+16] + raw[flags:flags+4]):
+            raise ValueError("Metatile ocupado")
+        pack_into("<8H", buf, block, *floor, *top)
+        pack_into("<I", buf, flags, attr)
+
+
 def prepare(raw):
     from campanha import Campaign
 
     buf = bytearray(raw)
     game = Campaign(raw)
+    shore_rocks(game, buf)
     obj = game.map(KEY)["object_events"]
     (index,) = [i for i, ev in enumerate(obj) if ev["journey_local_id"] == 14]
     ship = obj[index]
@@ -130,7 +199,9 @@ def build(base, output):
         if diff := migrar.differences(after, editor):
             raise ValueError(diff)
         paths = migrar.differences(before, after)
-        if paths != files | {"data/maps/Route25_Frlg/map.json"}:
+        bank = "data/tilesets/secondary/s10b8960x10b8900/"
+        pieces = {bank + name for name in ("metatiles.bin", "metatile_attributes.bin", "tiles.png")}
+        if paths != files | pieces | {"data/maps/Route25_Frlg/map.json"}:
             raise ValueError(paths)
         migrar.save_pair(output, source, final, paths, after)
 

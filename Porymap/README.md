@@ -1,6 +1,6 @@
 # Journey Gen 1–4 no Porymap
 
-**[Cerulean Port](../docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `e8623b23` e Hard `2ca85206`. Rota 25, J516. O projeto mantém o cais e a porta. A câmera prolonga o mar além da grade na ROM.
+**[Cerulean Port](../docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `71a7dfcb` e Hard `99219075`. Rota 25, J516. O projeto mantém o cais e a porta. Os blocos 2EA e 2EB combinam as pedras com a encosta. A câmera prolonga o mar além da grade na ROM.
 
 **21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. J23 usa três blocos da banca e a curva acima dela. J489 usa o filtro de mar aberto. J489 e J511 receberam o contorno do caminho a pé. Os 11.649 arquivos do ZIP conferem com as duas ROMs.
 

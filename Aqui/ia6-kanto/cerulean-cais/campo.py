@@ -14,7 +14,7 @@ sea = run_path(str(MOD / "gen1-4-sea31/provar.py"))
 field = sea["field"]
 
 
-def run(lib, base, updated, out, ed):
+def run(lib, base, updated, out, ed, previous):
     c = ctypes.CDLL(str(lib.resolve()))
     c.image.restype = ctypes.c_void_p
     c.read32.restype = ctypes.c_uint32
@@ -72,7 +72,8 @@ def run(lib, base, updated, out, ed):
         )
         log["passos"].append([direction, x, y, surf])
 
-    for tag, rom, direction in (("antes", base, 3), ("depois", updated, 4)):
+    log["primeira_versao"] = sha256((previous / name).read_bytes()).hexdigest()
+    for tag, rom, direction in (("antes", base, 3), ("inicial", previous, 4), ("depois", updated, 4)):
         g = boot(rom, seed)
         warp(key, 67, 10)
         photo(tag+"-porto", (67, 10), False, direction)
@@ -87,6 +88,14 @@ def run(lib, base, updated, out, ed):
             step("U", 65, y, False)
         step("R", 66, 10, False)
         step("R", 67, 10, False)
+        if tag == "inicial":
+            warp(key, 47, 15)
+            photo("inicial-oeste", (47, 15), True)
+            warp(key, 71, 12)
+            photo("inicial-proa", (71, 12), True, 4)
+            g.save_continue(folder / "proa.sav")
+            c.stop()
+            continue
         if tag == "antes":
             warp(key, 47, 15)
             photo(tag+"-oeste", (47, 15), True)
@@ -101,18 +110,34 @@ def run(lib, base, updated, out, ed):
         step("D", 47, 16)
         step("D", 47, 16)
         step("U", 47, 15)
+        warp(key, 41, 16)
+        step("D", 41, 16)
+        step("R", 42, 16)
+        step("D", 42, 16)
+        warp(key, 69, 10)
+        step("R", 69, 10)
+        step("D", 69, 10)
+        step("U", 69, 9)
+        step("R", 70, 9)
+        step("R", 70, 9)
+        step("D", 70, 9)
+        step("U", 70, 8)
+        step("R", 70, 8)
+        photo("encosta", (70, 8), True, 4)
         warp(key, 66, 14)
         step("U", 66, 14)
-        for x in range(67, 72):
+        for x in range(67, 70):
             step("R", x, 14)
-        step("D", 71, 14)
-        for y in (13, 12, 11):
-            step("U", 71, y)
-        step("U", 71, 11)
-        photo("proa", (71, 11), True, 4)
-        for y in (12, 13, 14):
-            step("D", 71, y)
-        for x in range(70, 65, -1):
+        step("R", 69, 14)
+        step("U", 69, 14)
+        step("D", 69, 15)
+        step("R", 70, 15)
+        step("U", 70, 15)
+        step("R", 70, 15)
+        photo("proa", (70, 15), True, 4)
+        step("L", 69, 15)
+        step("U", 69, 14)
+        for x in range(68, 65, -1):
             step("L", x, 14)
         step("L", 65, 14, False)
         c.stop()
@@ -128,8 +153,13 @@ def run(lib, base, updated, out, ed):
     step("D", 47, 16)
     step("U", 47, 15)
     c.stop()
+    g = boot(updated, folder / "proa.sav")
+    photo("continue-proa", (70, 15), True, 4)
+    step("R", 70, 15)
+    step("L", 69, 15)
+    c.stop()
     (folder / "campo.json").write_text(json.dumps(log, indent=2)+"\n")
 
 
 if __name__ == "__main__":
-    run(*(Path(s).resolve() for s in sys.argv[1:5]), sys.argv[5])
+    run(*(Path(s).resolve() for s in sys.argv[1:5]), sys.argv[5], Path(sys.argv[6]).resolve())

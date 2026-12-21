@@ -1,7 +1,7 @@
 /* A bateria conserva os blocos da câmera e a orientação anterior do navio. */
 typedef unsigned short u16;
 
-static void actors(u16 *o, int y) {
+static void actors(u16 *o, int x, int y) {
     for (int i = 0; i < 16; ++i, o += 18) {
         if (!(o[0] & 1)) continue;
         if (o[4] == 0x2c0e && (o[5] & 255) == 37) {
@@ -10,7 +10,10 @@ static void actors(u16 *o, int y) {
             o[16] = (o[16] & 0xff00) | 4;
         }
         if (y && (o[4] & 255) == 255)
-            for (int j = 7; j <= 11; j += 2) o[j] = y + 7;
+            for (int j = 6; j <= 10; j += 2) {
+                o[j] = x + 7;
+                o[j+1] = y + 7;
+            }
     }
 }
 
@@ -23,12 +26,20 @@ void refresh(u16 *save, const void *unused) {
     if (save[0] < 34) return;
     unsigned x = save[0], y = save[1];
     int dest = 0;
-    if (x >= 41 && y >= (x >= 62 && x <= 69 ? 18 : x == 71 ? 15 : 17))
-        dest = x == 71 ? 14 : 16;
-    if (x == 71 && (y == 9 || y == 10)) dest = 11;
-    if (x >= 66 && x <= 70 && y >= 11 && y <= 13) dest = 14;
+    /* A coluna 71 agora pertence ao contorno ou ao mar exterior.
+       Retomar na mesma coluna quando houver água navegável nela. */
+    if (x == 71 && y >= 8) {
+        save[0] = 70;
+        dest = y <= 10 ? 9 : 15;
+    } else if (x == 70 && y >= 10 && y <= 14) {
+        dest = y == 10 ? 9 : 15;
+    } else if (x >= 41 && y >= (x >= 62 && x <= 69 ? 18 : 17)) {
+        dest = 16;
+    } else if (x >= 66 && x <= 69 && y >= 11 && y <= 13) {
+        dest = 14;
+    }
     if (dest) save[1] = dest;
-    actors((u16 *)0x02001590, dest);
-    actors(save + 0x15f0/2, dest);
+    actors((u16 *)0x02001590, save[0], dest);
+    actors(save + 0x15f0/2, save[0], dest);
     for (int i = 0; i < 256; ++i) save[0x34/2 + i] = 0;
 }

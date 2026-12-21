@@ -8,7 +8,7 @@ int shore(int x, int y) {
     y -= 7;
     if (x >= 72) {
         if (x == 72 && y <= 7) return 0x12a;
-        if (x == 72 && y == 8) return 0x243;
+        if (x == 72 && y == 8) return 0x131; /* canto inferior direito da encosta */
         return 0x12b;
     }
     if (y < 0 && x == 71) return 0x75;

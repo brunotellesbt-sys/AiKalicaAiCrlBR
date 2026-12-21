@@ -1,6 +1,6 @@
 # Registro de erros
 
-**[Cerulean Port](../docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `e8623b23` e Hard `2ca85206`. Na ponta do cais de 37.44, a câmera repetia a montanha fora da grade e o mar mudava de cor. A [montagem](../mods/hoenn/gen1-4-cerulean-cais/README.md) fecha a lateral em (71,7), usa água na borda e atualiza a câmera e o navio no Continue.
+**[Cerulean Port](../docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `71a7dfcb` e Hard `99219075`. Na ponta do cais de 37.44, a câmera repetia a montanha fora da grade e o mar mudava de cor. A [montagem](../mods/hoenn/gen1-4-cerulean-cais/README.md) fecha a lateral em (71,7), usa água na borda e atualiza a câmera e o navio no Continue. A pedra comum encobria a margem em (41,17). Os blocos 2EA e 2EB preservam a rocha da margem e as ondas, e a fileira fecha junto ao casco.
 
 **21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. Corrigidos o corte da praia junto à banca e o bloqueio a leste do ginásio. O teste de Pallet passa a rejeitar a colisão antiga nas copas já abertas no #329.
 
