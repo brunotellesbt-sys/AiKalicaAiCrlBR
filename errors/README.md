@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Entradas das moradias e mercado de Pallet](../mods/hoenn/gen1-4-moradias/README.md)** · Em Saffron, entrar em uma planta de saída única levava ao centro da sala em (5,4). A porta central só se aplica a plantas com três saídas. Depois do #315, o mercado de Pallet já ocupava 96.13. As casas começam em 96.14 e a tabela de regiões inclui o mercado. O teste confere a ida e volta nas 47 entradas, os eventos de Pallet e o Continue de seis saves antigos por edição.
+
 **[Paleta na divisa da Ilha 5](../docs/design/detector-portos/README.md)** · Na base do #322, ler só 37.16 ocultava a mudança de cor em (0, 16) a (0, 19). Use `conferir 37.16 --area 0 16 4 19 --camera 93.0 --via 92.90 --saida revisao-agua`. O detector aponta as quatro casas no #322 e nenhuma no #323.
 
 **[Six Island e Water Path](../docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.

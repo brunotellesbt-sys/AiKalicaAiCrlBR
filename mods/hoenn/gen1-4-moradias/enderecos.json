@@ -1,0 +1,530 @@
+[
+  {
+    "name": "Roxanne",
+    "town": [
+      0,
+      3
+    ],
+    "door": [
+      33,
+      19
+    ],
+    "home": [
+      11,
+      10
+    ],
+    "leader": 3,
+    "gym": [
+      11,
+      3
+    ],
+    "won": 1264,
+    "opponent": 265
+  },
+  {
+    "name": "Brawly",
+    "town": [
+      0,
+      11
+    ],
+    "door": [
+      17,
+      14
+    ],
+    "home": [
+      3,
+      0
+    ],
+    "leader": 4,
+    "gym": [
+      3,
+      3
+    ],
+    "won": 1265,
+    "opponent": 266
+  },
+  {
+    "name": "Wattson",
+    "town": [
+      0,
+      2
+    ],
+    "door": [
+      32,
+      14
+    ],
+    "home": [
+      10,
+      2
+    ],
+    "leader": 2,
+    "gym": [
+      10,
+      0
+    ],
+    "won": 1266,
+    "opponent": 267
+  },
+  {
+    "name": "Flannery",
+    "town": [
+      0,
+      12
+    ],
+    "door": [
+      16,
+      15
+    ],
+    "home": [
+      4,
+      3
+    ],
+    "leader": 4,
+    "gym": [
+      4,
+      1
+    ],
+    "won": 1267,
+    "opponent": 268
+  },
+  {
+    "name": "Norman",
+    "town": [
+      0,
+      0
+    ],
+    "door": [
+      7,
+      5
+    ],
+    "home": [
+      8,
+      0
+    ],
+    "leader": 3,
+    "gym": [
+      8,
+      1
+    ],
+    "won": 1268,
+    "opponent": 269
+  },
+  {
+    "name": "Winona",
+    "town": [
+      0,
+      4
+    ],
+    "door": [
+      25,
+      3
+    ],
+    "home": [
+      12,
+      6
+    ],
+    "leader": 3,
+    "gym": [
+      12,
+      1
+    ],
+    "won": 1269,
+    "opponent": 270
+  },
+  {
+    "name": "Tate and Liza",
+    "town": [
+      0,
+      6
+    ],
+    "door": [
+      28,
+      9
+    ],
+    "home": [
+      14,
+      1
+    ],
+    "leader": 3,
+    "gym": [
+      14,
+      0
+    ],
+    "won": 1270,
+    "opponent": 271
+  },
+  {
+    "name": "Juan",
+    "town": [
+      0,
+      7
+    ],
+    "door": [
+      43,
+      41
+    ],
+    "home": [
+      96,
+      93
+    ],
+    "leader": 1,
+    "gym": [
+      15,
+      0
+    ],
+    "won": 1271,
+    "opponent": 272
+  },
+  {
+    "name": "Brock",
+    "town": [
+      37,
+      2
+    ],
+    "door": [
+      33,
+      11
+    ],
+    "home": [
+      40,
+      4
+    ],
+    "leader": 4,
+    "gym": [
+      40,
+      2
+    ],
+    "won": 4513,
+    "opponent": 1168
+  },
+  {
+    "name": "Misty",
+    "town": [
+      37,
+      3
+    ],
+    "door": [
+      32,
+      28
+    ],
+    "home": [
+      96,
+      18
+    ],
+    "leader": 1,
+    "gym": [
+      41,
+      5
+    ],
+    "won": 4514,
+    "opponent": 1169
+  },
+  {
+    "name": "Lt. Surge",
+    "town": [
+      37,
+      5
+    ],
+    "door": [
+      19,
+      17
+    ],
+    "home": [
+      43,
+      4
+    ],
+    "leader": 2,
+    "gym": [
+      43,
+      6
+    ],
+    "won": 4515,
+    "opponent": 1170
+  },
+  {
+    "name": "Erika",
+    "town": [
+      37,
+      6
+    ],
+    "door": [
+      17,
+      29
+    ],
+    "home": [
+      96,
+      41
+    ],
+    "leader": 1,
+    "gym": [
+      44,
+      16
+    ],
+    "won": 4516,
+    "opponent": 1171
+  },
+  {
+    "name": "Koga",
+    "town": [
+      37,
+      7
+    ],
+    "door": [
+      14,
+      31
+    ],
+    "home": [
+      45,
+      4
+    ],
+    "leader": 4,
+    "gym": [
+      45,
+      3
+    ],
+    "won": 4517,
+    "opponent": 1172
+  },
+  {
+    "name": "Sabrina",
+    "town": [
+      37,
+      10
+    ],
+    "door": [
+      51,
+      11
+    ],
+    "home": [
+      96,
+      58
+    ],
+    "leader": 1,
+    "gym": [
+      48,
+      3
+    ],
+    "won": 4518,
+    "opponent": 1174
+  },
+  {
+    "name": "Blaine",
+    "town": [
+      37,
+      8
+    ],
+    "door": [
+      14,
+      4
+    ],
+    "home": [
+      96,
+      53
+    ],
+    "leader": 1,
+    "gym": [
+      46,
+      0
+    ],
+    "won": 4519,
+    "opponent": 1173
+  },
+  {
+    "name": "Blue",
+    "town": [
+      37,
+      1
+    ],
+    "door": [
+      25,
+      11
+    ],
+    "home": [
+      39,
+      0
+    ],
+    "leader": 4,
+    "gym": [
+      39,
+      1
+    ],
+    "won": 4520,
+    "opponent": 1550
+  },
+  {
+    "name": "Morty",
+    "town": [
+      37,
+      4
+    ],
+    "door": [
+      10,
+      16
+    ],
+    "home": [
+      42,
+      4
+    ],
+    "leader": 2,
+    "gym": [
+      87,
+      0
+    ],
+    "won": 4160,
+    "opponent": 1760
+  },
+  {
+    "name": "Whitney",
+    "town": [
+      0,
+      5
+    ],
+    "door": [
+      55,
+      15
+    ],
+    "home": [
+      13,
+      13
+    ],
+    "leader": 2,
+    "gym": [
+      87,
+      1
+    ],
+    "won": 4161,
+    "opponent": 1761
+  },
+  {
+    "name": "Steven",
+    "town": [
+      0,
+      8
+    ],
+    "door": [
+      14,
+      48
+    ],
+    "home": [
+      86,
+      0
+    ],
+    "leader": 3,
+    "gym": [
+      87,
+      2
+    ],
+    "won": 4162,
+    "opponent": 1762
+  },
+  {
+    "name": "Bugsy",
+    "town": [
+      0,
+      13
+    ],
+    "door": [
+      6,
+      17
+    ],
+    "home": [
+      5,
+      6
+    ],
+    "leader": 3,
+    "gym": [
+      87,
+      3
+    ],
+    "won": 4163,
+    "opponent": 1763
+  },
+  {
+    "name": "Candice",
+    "town": [
+      0,
+      1
+    ],
+    "door": [
+      5,
+      19
+    ],
+    "home": [
+      9,
+      5
+    ],
+    "leader": 2,
+    "gym": [
+      87,
+      4
+    ],
+    "won": 4164,
+    "opponent": 1764
+  },
+  {
+    "name": "Clair",
+    "town": [
+      37,
+      18
+    ],
+    "door": [
+      16,
+      17
+    ],
+    "home": [
+      69,
+      3
+    ],
+    "leader": 2,
+    "gym": [
+      87,
+      5
+    ],
+    "won": 4165,
+    "opponent": 1765
+  },
+  {
+    "name": "Karen",
+    "town": [
+      37,
+      14
+    ],
+    "door": [
+      13,
+      19
+    ],
+    "home": [
+      66,
+      7
+    ],
+    "leader": 2,
+    "gym": [
+      87,
+      6
+    ],
+    "won": 4166,
+    "opponent": 1766
+  },
+  {
+    "name": "Oak",
+    "town": [
+      37,
+      0
+    ],
+    "door": [
+      15,
+      7
+    ],
+    "home": [
+      38,
+      2
+    ],
+    "leader": 3,
+    "gym": [
+      87,
+      7
+    ],
+    "won": 4167,
+    "opponent": 1767
+  }
+]

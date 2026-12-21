@@ -1,5 +1,8 @@
 # Plano das seis IAs · Gen 1–4 Normal e Hard
 
+> [!IMPORTANT]
+> **[Moradias · divisão L1 e L2](../AVISO-MORADIAS-L1-L2.txt)** · A IA 4 assume a L1 no [PR #326](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/326). A L2 confere fachadas e percursos pendentes e completa as provas de combate. Consultar os [24 endereços e as provas](../mods/hoenn/gen1-4-moradias/README.md) antes de editar.
+
 **[IA 3 · Ilha 2 e Atlas](../mods/hoenn/gen1-4-surf-ilha2/README.md)** · #324, parte 1 com a IA 3. Integrar as duas ROMs sobre o #323 e verificar Surf, Continue e Atlas no jogo e no navegador. **[Parte 2 · IA 5](../docs/design/detector-portos/README.md)** · O [detector](../tools/porymap/README.md#revisar-tiles) agora compara a câmera vizinha em portos e divisas. A série tem dez pares de defeitos corrigidos e dois controles sem alerta.
 
 > [!IMPORTANT]

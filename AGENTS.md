@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **[Moradias · divisão L1 e L2](AVISO-MORADIAS-L1-L2.txt)** · A IA 4 assume a L1 no [PR #326](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/326). A L2 confere fachadas e percursos pendentes e completa as provas de combate. Consultar os [24 endereços e as provas](mods/hoenn/gen1-4-moradias/README.md) antes de editar.
+
 **IAs 1 a 6 · [Triagem de tiles](tools/porymap/README.md#revisar-tiles)** · No recorte em edição, compare a colisão e a altura com a arte. Registre exemplos recorrentes no mesmo banco. Preserve a conferência no mGBA em ambos os sentidos. [Exemplo da Ilha 2 e Atlas](mods/hoenn/gen1-4-surf-ilha2/README.md).
 
 > [!IMPORTANT]

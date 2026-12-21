@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Casas e revanches em família](../mods/hoenn/gen1-4-moradias/README.md)** · Gen 1–4 Normal `fbdd44b8` e Hard `433b1ed4`. Em Celadon, visite a casa logo à direita do ginásio depois de vencer Erika. [Antes e depois](../docs/design/moradias/README.md) · [Divisão L1 e L2](../AVISO-MORADIAS-L1-L2.txt)
+
 **[Six Island e Water Path](../docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317. O projeto atualizado confere em 11.487 arquivos com as duas ROMs.
 
 **[Água da Ilha 5 na entrada da Rota 69](../docs/design/agua-ilha5/README.md)** · Gen 1–4 Normal `a678d4f2` e Hard `0a861fca`. A água mantém a mesma cor ao passar pelo barco.
@@ -116,11 +118,11 @@ Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonCha
 
 | Dados ativos compartilhados por Normal e Hard | Quantidade |
 | --- | ---: |
-| Mapas em 100 grupos | 2.031 |
+| Mapas em 100 grupos | 2.112 |
 | Layouts distintos, com grades e bordas | 1.739 |
 | Conjuntos gráficos no editor | 184 |
 | Conexões entre mapas | 1.782 |
-| Objetos, portas, gatilhos de posição e eventos de cenário | 4.902 + 3.103 + 679 + 1.475 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 5.035 + 3.332 + 679 + 1.475 |
 | Pontos de retorno após derrota | 42 |
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |
@@ -147,6 +149,6 @@ Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4
 | Hard | `0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0` |
 | Journey-Gen1-4.zip | `c53fbe2a8e728efabcbab0fd8d5406fc769f8d8521d794bf5b2e53df4ea49e0a` |
 
-O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.031 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
+O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.112 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
 
 A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.688 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
