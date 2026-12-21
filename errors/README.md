@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Circuit Town · Localização](../docs/design/circuit-town-b2/README.md)** · O SAVE mostrava ROUTE 25 no lado da vila porque lia a seção inteira. Em 37.44, consultar também x. Conferir os dois lados após Continue, além de 62.0 e 76.48. Manter o nome de Sea Cottage e a placa da B1.
+
 **[Circuit Town · Limite do lago leste](../docs/design/circuit-town/README.md)** · Na primeira montagem local, alargar o acesso ao porto sobre x=59 cobria a margem do lago em y=9 a 11 e uma luminária ocupava (58,11). A passagem agora usa x=60 e a montagem rejeita qualquer edição sobre água. As portas funcionam com comportamentos diferentes, 0x69 na casa e 0x60 no porto. [Regressão](../tools/hoenn/test_gen1_4_circuit_town.py).
 
 **IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`.

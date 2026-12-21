@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[Circuit Town · B2](../mods/hoenn/gen1-4-circuit-atlas/README.md)** · Normal `8966ac5b` e Hard `83c2607f`. Depois da B1 do #340, aplicar `gen1-4-circuit-atlas`. O ZIP só muda os três arquivos gráficos do Atlas. Preservar o ponto 1224, a divisão x=42/43 e as reservas em `0x4E5E28` e `0x4EC280`.
+
 **[Circuit Town · B1 da IA 5](../mods/hoenn/gen1-4-circuit-town/README.md)** · Gen 1–4 Normal `7ae505bd` e Hard `5da8130f`. Aplicar `gen1-4-circuit-town` após `gen1-4-nomes-sevii`. Manter J516, o terminal em (45,4), a passagem em x=60 e o banco compartilhado de Cerulean. A B2 mantém a identificação da vila no Atlas e nas viagens.
 
 **21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
