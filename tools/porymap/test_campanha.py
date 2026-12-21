@@ -67,7 +67,7 @@ class CampaignProject(unittest.TestCase):
     def test_all_maps_and_aliases(self):
         for ed, rom in self.roms.items():
             game = Campaign(rom)
-            self.assertEqual((len(game.names), len(game.layouts)), (2112, 1739), ed)
+            self.assertEqual((len(game.names), len(game.layouts)), (2115, 1743), ed)
             self.assertFalse(any(g == 25 and n < 24 for g, n in game.names))
             self.assertEqual(game.names[25, 40], "InsideOfTruck")
             self.assertEqual(sum(g == 25 for g, n in game.names), 37)
@@ -85,6 +85,36 @@ class CampaignProject(unittest.TestCase):
                 n = 2 * dims[0] * dims[1]
                 self.assertEqual((self.project / f"data/layouts/J{lid}/map.bin").read_bytes(),
                                  rom[offset:offset+n], (ed, key))
+
+    def test_ever_grande(self):
+        for edition, rom in self.roms.items():
+            game = Campaign(rom)
+            def exits(key):
+                events = pointer(rom, game.headers[key] + 4)
+                start = pointer(rom, events + 8)
+                return [unpack_from("<hhBBBB", rom, start + n * 8)
+                        for n in range(rom[events + 1])]
+
+            with self.subTest(edition=edition):
+                self.assertEqual(exits((0, 8))[4:6], [(14, 48, 0, 0, 0, 86), (21, 48, 0, 0, 95, 96)])
+                self.assertEqual(game.lids[96, 95], 63)
+                self.assertEqual(exits((96, 95)), [(x, 7, 0, 5, 8, 0) for x in (3, 4)])
+                floors = [(86, 0), (86, 1), (96, 96), (96, 97)]
+                self.assertEqual([game.lids[k] for k in floors], [475, 476, 477, 478])
+                self.assertEqual(exits(floors[0])[:2], [(x, 8, 0, 4, 8, 0) for x in (3, 4)])
+                for i, key in enumerate(floors):
+                    steps = [w for w in exits(key) if w[5] != 0]
+                    self.assertEqual([(w[5], w[4]) for w in steps],
+                                     [k for j, k in enumerate(floors) if abs(i-j) == 1])
+                    for step in steps:
+                        x, y, _, index, number, group = step
+                        back = exits((group, number))[index]
+                        self.assertEqual((back[5], back[4]), key)
+                        self.assertEqual(exits(key)[back[3]], step)
+                        p = game.layouts[game.lids[key]]
+                        width, = unpack_from("<I", rom, p)
+                        cell, = unpack_from("<H", rom, pointer(rom, p + 12) + 2 * (y*width+x))
+                        self.assertEqual(cell, 0x20B if (group, number) == floors[min(3, i+1)] else 0x219)
 
     def test_fallarbor_museum_and_roof(self):
         for edition, rom in self.roms.items():
@@ -195,7 +225,7 @@ export function onMapOpened(name) {{
     if (name !== "{START}" || map.getWidth() !== 7 || map.getHeight() !== 31) return;
     const names = new Set(utility.getMapNames());
     if ({json.dumps(names)}.some(n => !names.has(n))) throw new Error("Mapa ausente");
-    if (utility.getLayoutNames().length !== 1739 || utility.getTilesetNames().length !== 184) return;
+    if (utility.getLayoutNames().length !== 1743 || utility.getTilesetNames().length !== 184) return;
     if (map.getNumPrimaryTilesetMetatiles() !== 512 || map.getMetatileBehavior(44) !== 21) return;
     if (map.getMetatileBehaviorName(44) !== "MB_OCEAN_WATER") return;
     if (map.getBlock(1,1).rawValue !== {old}) return;

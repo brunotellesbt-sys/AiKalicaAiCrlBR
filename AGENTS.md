@@ -1,7 +1,10 @@
 > [!IMPORTANT]
+> **[Ever Grande · integração L1 e IA 1](AVISO-EVER-GRANDE.txt)** · Normal `3e2fafbf` e Hard `f8151adc`. Manter o mercado do #332 em (21,48) e o [prédio de quatro andares](mods/hoenn/gen1-4-cobertura/README.md) em (14,48). Steven e Beldum ficam no 4º. [Aviso #328](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/328).
+
+> [!IMPORTANT]
 > **[Moradias · divisão L1 e L2](AVISO-MORADIAS-L1-L2.txt)** · A IA 4 assume a L1 no [PR #326](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/326). A L2 [conferiu 25 localidades e completou as 44 lutas](Aqui/l2-moradias/README.md). Consultar os [24 endereços e as provas](mods/hoenn/gen1-4-moradias/README.md) antes de editar.
 
-**IA 1 · [Ever Grande e Rotas 127 e 128](mods/hoenn/gen1-4-ever-grande/README.md)** · Normal `17742227` e Hard `fb89cd60` após o #331. [L1 · Aviso #328](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/328) · Manter em J9 a porta 5 para o Mart 96.95 e a porta 4 para a residência. A ligação provisória de 86.0 a 86.1 usa apenas as salas existentes. Ao instalar os quatro andares, substituir essa ligação e manter os presentes únicos. Preservar a tabela em 0x153F000, o slot 0x153F17C e as rotinas em 0x51AB00–0x51AEFF.
+**IA 1 · [Ever Grande e Rotas 127 e 128](mods/hoenn/gen1-4-ever-grande/README.md)** · Normal `17742227` e Hard `fb89cd60` após o #331. [L1 · Aviso #328](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/328) · Manter em J9 a porta 5 para o Mart 96.95 e a porta 4 para a residência. A L1 substituiu a ligação provisória de 86.0 a 86.1 pelas escadas de J475 a J478. Manter os presentes únicos. Preservar a tabela em 0x153F000, o slot 0x153F17C e as rotinas em 0x51AB00–0x51AEFF.
 
 **IAs 1 a 6 · [Triagem de tiles](tools/porymap/README.md#revisar-tiles)** · No recorte em edição, compare a colisão e a altura com a arte. Registre exemplos recorrentes no mesmo banco. Preserve a conferência no mGBA em ambos os sentidos. [Exemplo da Ilha 2 e Atlas](mods/hoenn/gen1-4-surf-ilha2/README.md).
 

@@ -1,3 +1,19 @@
+**[Ever Grande · prédio de Steven](../docs/design/ever-grande-steven/README.md)** · Gen 1–4 Normal `3e2fafbf` e Hard `f8151adc`. L1 sobre o #332, base `bba40f1`.
+
+> Perfeito, a família dele ficará no último andar, que será o 4° andar do prédio, esse andar será luxuoso, sua família se mudou da casa de Mossdeep pra cá, e ele da alguma coisa naquela casa de Mossdeep né? Troque pra cá. Essa casa virou prédio e ele mora no 4° andar luxuoso. O modelo será um prédio de 4 andares, no andar 3 será outra família. Os 3 primeiros andares, deve ter design de prédio normal, com aquelas duas famílias que descrevi que davam os itens, a terceira não dá nada e reclama do barulho da casa de cima em diálogo, fala que o Steve ouve muito heavy metal.
+>
+> Hm dive não precisa, já ganha no início do jogo. Só o beldum, mas esse beldum será 6 ivs, adamant e shiny
+>
+> Essa ia adiantou algo de evergrande, conclua com o que te pedi, e te avisar, ela falhou em verificações do porymap
+
+O teste `test_all_maps_and_aliases` ainda esperava 2.112 mapas após o #332 adicionar o Mart (2.113). Com o 3º e o 4º andar, a contagem passou a 2.115 mapas e 1.743 plantas. Os dois primeiros andares usam mapas existentes. O [teste de regressão](../tools/porymap/test_campanha.py) confere também portas e escadas. Os 34 testes com `PORYMAP_CTRL_S=1` passaram. A reexportação confirmou 11.663 arquivos contra ambas as ROMs.
+
+A [montagem da L1](../mods/hoenn/gen1-4-cobertura/README.md) preserva o Poké Mart 96.95, a costa e as rotas da IA 1. A torre tem duas famílias com os itens originais, vizinhos no 3º e Steven e a mãe no 4º. Revanche após a vitória no ginásio. A Poké Ball do pós-Liga mantém a retirada única de Mossdeep e entrega Beldum shiny Adamant de nível 5 com seis IVs em 31. Dive continua no início.
+
+Os seis cenários de mGBA por edição usaram saves de ensaio, posições e condições preparadas. A L1 verificou portas, escadas, diálogos, presentes, revanche, Continue de saves anteriores, equipe, PC e falta de espaço. [Normal](../mods/hoenn/gen1-4-cobertura/provas/Normal.zip) · [Hard](../mods/hoenn/gen1-4-cobertura/provas/Hard.zip) · [Hashes completos](../mods/hoenn/gen1-4-cobertura/manifest.json).
+
+Entrega em PR para revisão. Antes de integrar, conferir a base remota e o resultado do Porymap no GitHub. O ensaio não percorre a campanha desde o início.
+
 **IA 6 · [Cerulean Port](../docs/design/cerulean-cais/README.md)** · Base #330, `fab8214e`. Gen 1–4 Normal `28686e3f`, Hard `5b9bcbd2`.
 
 > Encosta de cerulean port toda esquisita. ALI É PRA FECHAR A MONTANHA E O RESTO É ÁGUA. Põe pedrinhas pra cercar, troque o lado da onde fica a frente do barco, e onde tiver a frente desse barco, não põe pedrinhas, é o espaço pra uma "saída e entrada de barcos"

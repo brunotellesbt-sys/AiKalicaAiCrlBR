@@ -34,7 +34,7 @@ As coordenadas são as da porta no Porymap, começando em zero. [Endereços, IDs
 | Viridian | Blue | 25, 11 |
 | Lavender | Morty | 10, 16 |
 | Lilycove | Whitney | 55, 15 |
-| Ever Grande | Steven | 14, 48 |
+| Ever Grande | [Steven, 4º andar](../gen1-4-cobertura/README.md) | 14, 48 |
 | Fallarbor | Bugsy | 6, 17 |
 | Slateport | Candice | 5, 19 |
 | Six Island | Clair | 16, 17 |
