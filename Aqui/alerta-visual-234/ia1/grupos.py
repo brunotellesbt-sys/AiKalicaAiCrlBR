@@ -34,6 +34,9 @@ def map_headers(data):
             # O 14º slot da tabela estendida ficou zerado até a loja de Pallet.
             if start == 0x51E080 and any(data[start + 52:start + 56]):
                 count = 14
+            # A loja de Ever Grande ocupa o próximo slot livre da tabela das casas.
+            if start == 0x153F000 and any(data[start + 380:start + 384]):
+                count = 96
             layouts = pointer(data, 0x9B5EC)
             for n in range(7, min(14, count)):
                 head = pointer(data, start + n * 4)
