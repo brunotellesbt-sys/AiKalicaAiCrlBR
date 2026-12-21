@@ -1,3 +1,15 @@
+**B2 · [Eventos obrigatórios nos 24 ginásios](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md)** · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](../Aqui/eventos-obrigatorios/README.md).
+
+**Pedido do autor** “Todos, sem exceção, todos os eventos devem ser bloqueados. Já falei que esse evento de rivais nos portos não necessariamente são nos portos, remapeie, um deles inclusive pode ser na nova circuit town, e suas batalhas não são opcionais, mas sim obrigatórias, como a de eren e de luffy. Torne todos os eventos obrigatórios antes das respectivas insígnias, e além disso, o personagem na frente do ginásio bloqueando a passagem deve informar pra onde você deve ir, e avisar mais ou menos do que está acontecendo no local. Sem testes excessivos. Faça.”
+
+“Perdão, todos os eventos devem bloquear os ginasios. Todos sem exceções, bloquear os ginasios na altura de suas respectivas insígnias que os eventos requerem”
+
+“Bloqueia o próximo ginásio, não exatamente a próxima insígnia, contigo tem que ser tudo no literal”
+
+“Aí no caso, como não existe uma ordem, todos os gyms ficam bloqueados né”
+
+**Situação** · O par do #348 foi atualizado com os guias, os gatilhos, as duas casas de ciclistas, os reencontros e o encerramento de Porygon. A patrulha Galactic da Diglett’s Cave foi associada ao marco de 22. Os BPS de ida e volta, o ZIP do Porymap, os dois GBA e os hashes foram conferidos. No mGBA, os ensaios dirigidos cobriram três acessos, os quatro locais do rival, uma vitória real por edição e os estados preparados do fim da campanha. A validação de jornadas inteiras por todas as ordens continua separada. Próxima etapa de integração após o merge é conferir o par publicado. [Capturas](../docs/design/eventos-obrigatorios/README.md).
+
 **IA 6 · [Circuit Town · Fachadas e mesa](../docs/design/circuit-acabamento/README.md)** · Gen 1–4 Normal `a360975e` e Hard `b99b6d21`. Após o #347, aplicar `gen1-4-circuit-acabamento`. Preservar as duas portas sem marquise, a fileira de trás do Centro em J432 e a bolsa em (8,4) na sala 96.108.
 
 **IA 1 · [Ginásios extras](../docs/design/ginasios-unicos/README.md)** · [PR #345](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/345) · Gen 1–4 Normal `950047e2` e Hard `9d94fc79` sobre a base do #344.

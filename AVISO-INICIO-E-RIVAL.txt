@@ -36,68 +36,29 @@ duas vezes. Permitir voltar para corrigir a escolha antes de confirmar.
     na forma comum. SELECT sozinho mantém a abertura. A ou START abre o menu.
     Montagem e provas em mods/hoenn/gen1-4-fire-emerald/README.md.
 
-4. RIVAL POR MARCOS DE INSÍGNIAS — CASO 16, #238
-Este rival tem uma sequência de encontros. Cada etapa começa ao atingir
-um total de insígnias e tem um local fixo definido no roteiro. O rival
-aparece ali por conta própria. A visita a um porto e a conversa com o
-atendente não escolhem, chamam nem mudam o local do duelo.
+4. RIVAL POR MARCOS E BLOQUEIO GLOBAL · B2 APÓS O #348
 
-Ao atingir o marco, o próximo desafio de ginásio fica bloqueado até o
-jogador vencer o rival nesse local. A vitória libera o desafio. O rival
-volta a aparecer em outro local fixo quando a campanha alcança o marco
-seguinte. A ordem dos ginásios disponíveis continua livre entre as travas.
+O jogador pode escolher qualquer ginásio. Uma missão de campanha no
+marco atingido fecha TODOS os 24 acessos. Inclui os extras, os ginásios
+já vencidos e a escada do laboratório do Oak. O guia informa o destino
+e a situação. Uma vitória elimina a pendência correspondente. Se houver
+outra no mesmo marco, manter o bloqueio e indicar o novo objetivo.
 
-Locais fixos na ordem do capítulo do terceiro rival. Os números de
-insígnias são os totais da campanha. Mapa e coordenadas (x,y) seguem
-os pontos de duelo registrados no #174 e identificados no #243.
+Insígnias totais | Mapa  | Posição | Primeiro duelo ainda sem vitória
+ 6               | 37.44 | (53,5)  | Circuit Town, a leste da casa do Bill
+10               |  0.13 | (12,8)  | Fallarbor, entre a tenda e o Centro
+14               | 37.18 | (13,12) | Rune Isle, a leste do Centro
+17               | 37.4  | (16,7)  | Lavender Town, a oeste da torre
 
-MARCO | TRAVA              | MAPA  | (X,Y)   | LOCAL DO RIVAL
- 6    | Antes da 7ª        | 37.5  | (22,32) | Vermilion, lado oeste da saída do píer
-10    | Antes da 11ª       | 0.1   | (26,14) | Slateport, calçada do terminal na saída para a cidade
-14    | Antes da 15ª       | 37.46 | (28,6)  | One Island, ponta da passarela de Treasure Beach
-17    | Antes da 18ª       | 76.17 | (13,42) | Lavender Port, estaleiro da Rota 12 perto da entrada terrestre do terminal
+Mostrar o rival somente no ponto ativo. A conversa inicia o combate.
+Derrota ou saída deixa a vitória pendente. Reaproveitar a máscara de
+vitórias, inclusive em baterias anteriores. As balsas continuam livres.
+O roteiro acima substitui a lista de portos do #243 e do #318.
 
-Vermilion abre a sequência em Kanto. Slateport leva o segundo duelo
-a Hoenn antes do capítulo da Rota 108. One Island leva o terceiro duelo
-a Sevii antes do capítulo da Ilha 6. Lavender encerra a sequência em
-terra, antes da 18ª insígnia que abre a competição.
+Os reencontros de 19, 20 e 21 são outros três duelos obrigatórios.
+Em 20 também é preciso vencer Eren. Preservar os marcos das missões
+regionais e totais, a continuidade no SAVE e a indicação do guia.
 
-Pseudocódigo do evento.
-
-    ETAPAS = as quatro linhas da tabela, em ordem de marco
-
-    etapa = primeira etapa ainda sem vitória registrada
-    encontro_ativo = etapa existe e total_de_insígnias >= etapa.marco
-
-    ao entrar no mapa
-        se encontro_ativo e mapa_atual == etapa.mapa
-            mostrar o rival nas coordenadas da etapa
-        senão, ocultar este rival e retirar sua colisão
-
-    ao tentar disputar a próxima insígnia
-        se encontro_ativo, bloquear o desafio e indicar porto e ponto do encontro
-
-    ao vencer o rival no local ativo
-        registrar a vitória desta etapa no save
-        liberar a trava desta etapa e reavaliar a próxima
-
-    ao recusar ou perder
-        manter o mesmo local e a mesma trava para a revanche
-
-    ao usar Continue
-        recalcular a etapa pelas insígnias e pelas vitórias do save
-
-A mensagem no ginásio deve apontar o destino no WORLD PORTS e o ponto
-onde o rival espera. A balsa leva o jogador ao porto. O duelo começa ao
-falar com o próprio rival. Em qualquer cidade inicial, o jogador precisa
-conseguir chegar e voltar antes de ganhar a insígnia bloqueada.
-
-Conferir cada marco na Normal e na Hard, inclusive com derrota e Continue.
-Referências de posição e acesso em Aqui/ia6-kanto/chamada-portos/README.md
-e mods/hoenn/gen1-4-third-rival/README.md.
-
-[x] Item 4 aplicado nas duas edições após o #318. O atendente do #243
-    foi retirado. As quatro etapas passaram por recusa, Continue, derrota,
-    revanche e vitória no mGBA. Provas e limites do ensaio em
-    Aqui/ia6-kanto/acabamento-portos/README.md.
-    O item 2 e a revisão de outras cenas continuam separados.
+Regras e montagem em mods/hoenn/gen1-4-eventos-obrigatorios/README.md
+Provas em Aqui/eventos-obrigatorios/README.md
+O item 2 continua separado.

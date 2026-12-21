@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**B2 · [Eventos obrigatórios nos 24 ginásios](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md)** · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](../Aqui/eventos-obrigatorios/README.md). Foram importados os oito guias adicionais e os novos pontos de duelo. Os scripts de retorno atualizam a presença ao retomar a partida. O ZIP foi exportado das duas ROMs finais. Manter os scripts, as posições e as edições sincronizados no mesmo PR.
+
 **[Circuit Town no Atlas](../mods/hoenn/gen1-4-circuit-marcador/README.md)** · Gen 1–4 Normal `b31d5f70` e Hard `7343a912`. Após o #346, manter só o quadrado da vila em (83,6) nas duas escalas. [Mapa atualizado](../mods/hoenn/gen1-4-circuit-marcador/atlas.png).
 
 **[Ginásios extras](../mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `950047e2` e Hard `9d94fc79`. J920–J927 usam um banco secundário por sala. O guia fica no recuo à direita da entrada. Os quatro postos atravessam a trilha uma única vez. [Plantas comparadas](../docs/design/ginasios-unicos/README.md).
