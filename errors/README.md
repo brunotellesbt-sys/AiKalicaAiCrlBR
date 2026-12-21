@@ -1,5 +1,9 @@
 # Registro de erros
 
+**IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`.
+
+Em 96.9 e 96.12, a origem 0.93 não oferecia encontros. As ilhas agora usam 76.3 e 76.4. Ao falar com o novo nadador em (23,44) na Rota 26, o limite antigo de IDs também interrompia a música da batalha. As leituras diretas e o seletor aceitam agora os IDs 1903–1966. A [prova](../Aqui/ia6-kanto/ilhotas-surf/README.md) acompanha a vitória, o retorno ao Surf e o Continue em Normal e Hard.
+
 **21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
 
 **[Ever Grande · prédio de Steven](../docs/design/ever-grande-steven/README.md)** · Gen 1–4 Normal `3e2fafbf` e Hard `f8151adc`. O teste `test_all_maps_and_aliases` ainda esperava 2.112 mapas após o #332 adicionar o Mart (2.113). Com o 3º e o 4º andar, a contagem passou a 2.115 mapas e 1.743 plantas. Os dois primeiros andares usam mapas existentes. O [teste de regressão](../tools/porymap/test_campanha.py) confere também portas e escadas. Os 34 testes com `PORYMAP_CTRL_S=1` passaram. A reexportação confirmou 11.663 arquivos contra ambas as ROMs. O player web já carregava um módulo chamado `plantas` durante a montagem de uma etapa anterior. O módulo do prédio passou a se chamar `plantas_ever_grande` para evitar a colisão de nomes. A segunda montagem da L1 reproduziu as duas ROMs e o ZIP do Porymap byte por byte. [Reprodução e provas](../mods/hoenn/gen1-4-cobertura/README.md).
