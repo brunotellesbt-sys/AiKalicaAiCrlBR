@@ -4,7 +4,7 @@
 
 ## Ponte grande do porto de Dewford
 
-A espuma segue o poste direito e vira no pé da ponte. A banca fica na Rota 107.
+A curva acima do toldo acompanha a areia. A espuma segue o poste direito e vira no pé da ponte. A banca fica na Rota 107.
 
 ![Curva da praia junto ao poste](detalhe.png)
 
@@ -28,6 +28,6 @@ A curva leva à rua pelo lado direito da placa. A casa, o ginásio e a placa con
 
 ![Chegada à rua](placa.png)
 
-Do lado da Rota 20 ainda se pode surfar ao longo da margem. Os dois recifes da ponta norte são visíveis e bloqueiam a saída.
+Do lado da Rota 20 ainda se pode surfar ao longo da margem. As pedras ficam só no contorno. A água depois delas aparece sem as fileiras extras.
 
 ![Vista a partir do mar](mar.png)

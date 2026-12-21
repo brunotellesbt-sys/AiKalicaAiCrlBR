@@ -70,6 +70,33 @@ def prepare(game):
         for i, t in enumerate(wave):
             pack_into("<H", buf, p + 10 + 4 * i, t)
 
+    # Completar a curva acima da banca sem alterar o bloco reto compartilhado.
+    curve = art(23, 0x2E7)
+    attrs23 = pointer(buf, pointer(buf, game.layouts[23] + 20) + 16)
+    curve_attr = attrs23 + 2 * 0xE7
+    if (
+        any(buf[curve : curve + 16])
+        or any(buf[curve_attr : curve_attr + 2])
+        or cell(DEWFORD, 3, 12) != 0x3241
+    ):
+        raise ValueError("Conferir curva do porto")
+    owners[curve] = set()
+    pack_into(
+        "<8H",
+        buf,
+        curve,
+        0x41C6,
+        0x41C7,
+        0x41C7,
+        0x41C6,
+        0x9219,
+        0x920B,
+        0x9201,
+        0x9218,
+    )
+    buf[curve_attr : curve_attr + 2] = buf[attrs23 + 0x82 : attrs23 + 0x84]
+    put(DEWFORD, 3, 12, 0x32E7)
+
     # A margem passa uma casa para norte e contorna a placa a leste.
     for x in range(15, 24):
         put(CINNABAR, x, 0, 0x3133 if x < 23 else 0x3134)
@@ -113,12 +140,17 @@ def prepare(game):
         stride = 4 if fr else 2
         attrs = pointer(buf, pointer(buf, layout + 20) + 16)
         uses_attr = attrs <= attr < attrs + stride * (1024 - cut)
-        if not uses_attr and not any(
-            start <= a < start + 16 * (1024 - cut) for a in owners
+        uses_curve = attrs <= curve_attr < attrs + stride * (1024 - cut)
+        if (
+            not uses_attr
+            and not uses_curve
+            and not any(start <= a < start + 16 * (1024 - cut) for a in owners)
         ):
             continue
         for n, (value,) in enumerate(iter_unpack("<H", grid + border)):
             t = value & 1023
+            if t >= cut and attrs + stride * (t - cut) == curve_attr:
+                raise ValueError(("Atributo da curva compartilhado", lid, t))
             if t >= cut and attr <= attrs + stride * (t - cut) < attr + 4:
                 raise ValueError(("Atributo de recife compartilhado", lid, t))
             pos = start + 16 * (t - cut)
@@ -194,8 +226,14 @@ def build(base, out):
         copytree(ref, folder)
         for key, rows in entries.items():
             common["edit"](folder, game.lids[key], game.names[key], rows)
+        # Ativar o filtro de mar aberto já usado nas ilhas. Em Cinnabar
+        # ele descarta os recifes projetados além da linha de contorno.
+        border = run_path(str(HERE.parent / "gen1-4-divisas-mar/montar.py"))["border"]
+        coast = border(folder, game, CINNABAR)
         files = migrar.differences(ref, folder)
-        if files != {f"data/layouts/J{game.lids[k]}/map.bin" for k in entries}:
+        if files != {coast} | {
+            f"data/layouts/J{game.lids[k]}/map.bin" for k in entries
+        }:
             raise ValueError(files)
         final = {}
         for ed, rom in prepared.items():

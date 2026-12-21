@@ -1,14 +1,18 @@
-**21/12/2026 · L2 · [Ponte de Dewford e passagem de Cinnabar](../Aqui/l2-praia/README.md)** · Base #329, `345eade`. Gen 1–4 Normal `9e9c187a`, Hard `82bbd66f`.
+**21/12/2026 · L2 · [Ponte de Dewford e passagem de Cinnabar](../Aqui/l2-praia/README.md)** · Base #329, `345eade`. Gen 1–4 Normal `2865acfd`, Hard `3f151d32`.
 
 > Tile de praia defeituoso em dewford ao lado da ponte, cinnabar está sem espaço pra trafegar sem surf acima do museu.
 >
 > Perdão, acima da casa e dos gym
 >
 > Ao lado da ponte grande do porto, perto da banca
+>
+> Na mesma dewford agora falta uma de curva, o tile acima ainda tá esquisito. Já em cinnabar tem uma penca de pedrinha já falei, as pedrinhas são só o contorno, não precisa desse excesso. Conserte somente essas coisas no mesmo pr rapidinho pq o limite tá acabando, evite testes excessivos.
+
+Revisão do #330 · Curva de J23 em (3,12) e filtro de mar aberto na borda de J489. Nesta revisão, conferir só os dois recortes e a dupla Gen 1–4.
 
 A [montagem](../mods/hoenn/gen1-4-praia-dewford/README.md) fecha a espuma de J23 junto ao poste e dá acesso a pé acima da casa e do ginásio em J489, com saída para a rua pelo lado da placa. Em J511 as pedras continuam visíveis e a faixa de Surf está livre até os recifes. Manter a cadeia de Continue, inclusive o ajuste de Surf para caminhada se a posição antiga virou terra. Em Pallet, só o teste de regressão foi atualizado para o #329.
 
-[Galeria](../docs/design/praia-dewford/README.md) · Cada edição passou por 162 passos, cinco bloqueios e 18 saves no mGBA. Os cinco recortes do Porymap ficaram sem alertas. Passaram 33 testes do editor, 21 de regressão e o carregamento local no Chromium. Os testes locais não confirmam publicação no Pages.
+[Galeria](../docs/design/praia-dewford/README.md) · Cada edição passou por 162 passos, cinco bloqueios e 18 saves no mGBA. Os cinco recortes do Porymap ficaram sem alertas. Na primeira versão passaram 33 testes do editor, 21 de regressão e o carregamento local no Chromium. Os testes locais não confirmam publicação no Pages.
 
 **21/12/2026 · L2 · [Passagens e sobreposição](../Aqui/provas-ia2-gen1-4/telhados/README.md)** · Base #326, `b6e4440`. Gen 1–4 Normal `2456aac5` e Hard `9a51778a`.
 

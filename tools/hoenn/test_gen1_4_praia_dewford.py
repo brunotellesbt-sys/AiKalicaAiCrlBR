@@ -40,6 +40,12 @@ def verify(game):
         wave = (0x9FFE, 0x9219) if y < 15 else (0x9A05, 0x9A01)
         if v != cell or b[5::2] != wave or b[1:4:2] != (0x41C7, 0x41C6):
             raise ValueError("Praia interrompida na banca")
+    cell, curve = block(game, 23, 3, 12)
+    if cell != 0x32E7 or curve[4:] != (0x9219, 0x920B, 0x9201, 0x9218):
+        raise ValueError("Curva acima da banca")
+    border = pointer(game.data, game.layouts[489] + 8)
+    if unpack_from("<4H", game.data, border) != (0x1643,) * 4:
+        raise ValueError("Pedras projetadas além do contorno")
     for x, y in (
         [(x, 0) for x in range(12, 24)]
         + [(x, 1) for x in range(12, 24)]
@@ -91,9 +97,16 @@ class CoastTests(TestCase):
                     )
                 prepared, entries = build["prepare"](old)
                 self.assertEqual(
-                    {k: len(v) for k, v in entries.items()}, {(37, 8): 17, (37, 38): 8}
+                    {k: len(v) for k, v in entries.items()},
+                    {(0, 22): 1, (37, 8): 17, (37, 38): 8},
                 )
                 expected = bytearray(prepared)
+                pack_into(
+                    "<4H",
+                    expected,
+                    pointer(base, old.layouts[489] + 8),
+                    *([0x1643] * 4),
+                )
                 for k, changes in entries.items():
                     layout = old.layouts[old.lids[k]]
                     w = unpack_from("<I", base, layout)[0]
@@ -109,6 +122,7 @@ class CoastTests(TestCase):
                 build["hook"](expected, tables(entries, old), code)
                 self.assertEqual(sha256(rom).digest(), sha256(expected).digest())
                 for lid, x, y, broken in [
+                    (23, 3, 12, 0x3241),
                     (489, 23, 4, 0x112A),
                     (511, 0, 1, 0x152A),
                     (511, 0, 4, 0x152A),

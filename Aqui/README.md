@@ -1,6 +1,6 @@
 # Onde começar com as seis IAs da Gen 1–4
 
-**21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `9e9c187a` e Hard `82bbd66f`. [Galeria](../docs/design/praia-dewford/README.md) e [saves](l2-praia/README.md) da banca na Rota 107 e do caminho sem Surf em Cinnabar.
+**21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. [Galeria](../docs/design/praia-dewford/README.md) e [saves](l2-praia/README.md) da banca na Rota 107 e do caminho sem Surf em Cinnabar.
 
 **21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. Preservar a passagem sob a cobertura em 48 trechos e as bases sólidas. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).
 
