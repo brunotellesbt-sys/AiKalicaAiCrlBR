@@ -68,6 +68,7 @@ Os números de **Coast** são os sufixos de `JourneyAtlasCoast` no Porymap. Por 
 - [ ] **Mar aberto · JourneyAtlasSea** — Revisar os 392 mapas com conexões no projeto. Começar pelos cruzamentos `040`, `091` e `334`. Manter fechados os [trechos H, J e K retirados do Atlas](../mods/hoenn/atlas-route-pruning/README.md).
 - [ ] **Ilhotas e bancos de areia · JourneyAtlasScene000 a 082** — Conferir as curvas de praia, os fragmentos de rocha e a saída de Surf. Usar a praia de `JourneyAtlasScene048` (93.9) como referência.
   - [x] [Grama e encontros em 97 ilhotas](design/ilhotas-surf/README.md) · Interior com mais de quatro casas livres. Conferidos os blocos novos e os 64 nadadores nas duas edições. A revisão geral de rochas e praias continua separada.
+  - [x] [Orlas e pescadores](design/circuit-inicio/README.md) · Acabamento dos 97 trechos de grama em 64 mapas, com pescadores nas seis ilhas de maior área interna.
   - [x] [Vegetação e pontas de praia em 18 mapas](design/ilhotas/README.md) · Conferidas as seis praias menores, a retomada de Surf em 90.64 e as curvas de espuma dos trechos editados.
 - [ ] **Exteriores de cavernas · JourneyAtlasCave00 a 07 e 14** — Conferir o pé da montanha e o acesso a Alvorada, Artisan, Brisa, Espuma, Farol, Horizonte, Maré, Ocaso e Coral.
 - [ ] **Exteriores de santuários e câmaras · JourneyAtlasCave08 a 13 e 15 a 17** — Conferir faces de pedra completas, entradas visíveis e espaço para desembarcar e voltar ao mar.

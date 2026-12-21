@@ -1,4 +1,9 @@
 > [!IMPORTANT]
+> **IA 6 · [Início em Circuit Town e ilhotas](docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343. A origem 32 usa o 3º andar do prédio oeste de Circuit Town. Os outros moradores continuam presentes nas partidas de outras origens. Preservar o evento do Electirizer no prédio leste, os 1.210 blocos de grama alta e as seis vitórias independentes de pesca.
+
+**[Electirizer em Circuit Town](mods/hoenn/gen1-4-electirizer/README.md)** · Gen 1–4 Normal `62cfeece` e Hard `a53d609f`. No prédio à direita do Poké Mart, fale com o morador à esquerda no segundo andar. Ele entrega um por partida. Preservar a flag `0x03D` e a reserva `[0x154C790, 0x154C900)` após o #342.
+
+> [!IMPORTANT]
 > **[Circuit Town · Rua norte](mods/hoenn/gen1-4-circuit-servicos/README.md)** · Gen 1–4 Normal `05416426` e Hard `9fc263ef`. Após o #341, preservar a passagem junto ao Bill em x=56–57, a rua em 96.98, os interiores 96.99–107 e o retorno 43. O Centro, o mercado e os dois prédios pertencem ao mesmo ponto do Atlas. [Imagens](docs/design/circuit-servicos/README.md).
 
 > [!IMPORTANT]
