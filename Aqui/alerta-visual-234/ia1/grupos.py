@@ -39,6 +39,8 @@ def map_headers(data):
                 count = 96
                 if any(data[start + 384:start + 388]):
                     count = 98  # terceiro andar e cobertura de Ever Grande
+                    if any(data[start + 392:start + 396]):
+                        count = 108  # continuação de Circuit Town e nove interiores
             layouts = pointer(data, 0x9B5EC)
             for n in range(7, min(14, count)):
                 head = pointer(data, start + n * 4)

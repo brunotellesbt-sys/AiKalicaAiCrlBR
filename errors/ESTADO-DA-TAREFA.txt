@@ -1,3 +1,9 @@
+**[Circuit Town · Rua norte](../docs/design/circuit-servicos/README.md)** · Gen 1–4 Normal `05416426` e Hard `9fc263ef`.
+
+> Coloque centro pokemon, pokemart e 2 prédios de 3 andares em circuit town por favor.
+
+L1 concluiu as quatro construções após o #341. As [grades e regras](../mods/hoenn/gen1-4-circuit-servicos/README.md) mantêm o porto e a praça e ligam J516 a J432. O Porymap conferiu 11.697 arquivos. No mGBA, as duas edições passaram por Continue da base, travessia, portas, 12 conversas, escadas, cura, compra, retorno à enfermeira e SAVE nos dois terceiros andares. A derrota foi acionada pela rotina nativa com bateria de teste. A comunicação entre jogadores não foi testada. A próxima integração deve preservar o grupo 96 até 107 e o destino 43. A publicação em main depende do merge.
+
 **[Circuit Town · B2](../docs/design/circuit-town-b2/README.md)** · Gen 1–4 Normal `8966ac5b` e Hard `83c2607f`.
 
 > Assuma a B2 da tarefa que está sendo feita, tem um aviso lá, comece a trabalhar.
