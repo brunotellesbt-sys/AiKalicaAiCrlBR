@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Circuit Town · Rua norte](../mods/hoenn/gen1-4-circuit-servicos/README.md)** · Gen 1–4 Normal `05416426` e Hard `9fc263ef`. Após o #341, aplicar `gen1-4-circuit-servicos`. A conexão de J516 com J432 dá acesso à rua. As seis plantas residenciais ocupam J433 a J438. Os serviços usam as plantas de Kanto e o destino de recuperação 43 pertence a Circuit Town.
+
 **[Circuit Town · B2](../mods/hoenn/gen1-4-circuit-atlas/README.md)** · Normal `8966ac5b` e Hard `83c2607f`. Depois da B1 do #340, aplicar `gen1-4-circuit-atlas`. O ZIP só muda os três arquivos gráficos do Atlas. Preservar o ponto 1224, a divisão x=42/43 e as reservas em `0x4E5E28` e `0x4EC280`.
 
 **[Circuit Town · B1 da IA 5](../mods/hoenn/gen1-4-circuit-town/README.md)** · Gen 1–4 Normal `7ae505bd` e Hard `5da8130f`. Aplicar `gen1-4-circuit-town` após `gen1-4-nomes-sevii`. Manter J516, o terminal em (45,4), a passagem em x=60 e o banco compartilhado de Cerulean. A B2 mantém a identificação da vila no Atlas e nas viagens.
@@ -136,12 +138,12 @@ Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonCha
 
 | Dados ativos compartilhados por Normal e Hard | Quantidade |
 | --- | ---: |
-| Mapas em 100 grupos | 2.115 |
-| Layouts distintos, com grades e bordas | 1.743 |
+| Mapas em 100 grupos | 2.125 |
+| Layouts distintos, com grades e bordas | 1.750 |
 | Conjuntos gráficos no editor | 184 |
-| Conexões entre mapas | 1.782 |
-| Objetos, portas, gatilhos de posição e eventos de cenário | 5.039 + 3.338 + 679 + 1.473 |
-| Pontos de retorno após derrota | 42 |
+| Conexões entre mapas | 1.784 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 5.130 + 3.365 + 679 + 1.473 |
+| Pontos de retorno após derrota | 43 |
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |
 
@@ -167,6 +169,6 @@ Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4
 | Hard | `0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0` |
 | Journey-Gen1-4.zip | `c53fbe2a8e728efabcbab0fd8d5406fc769f8d8521d794bf5b2e53df4ea49e0a` |
 
-O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.115 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
+O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.125 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
 
-A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.688 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
+A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.697 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
