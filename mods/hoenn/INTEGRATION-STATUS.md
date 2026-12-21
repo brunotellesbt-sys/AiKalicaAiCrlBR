@@ -1,3 +1,5 @@
+**[Circuit Town · B1 da IA 5](../../mods/hoenn/gen1-4-circuit-town/README.md)** · Gen 1–4 Normal `7ae505bd` e Hard `5da8130f`. Aplicar `gen1-4-circuit-town` após `gen1-4-nomes-sevii`. Manter J516, o terminal em (45,4), a passagem em x=60 e o banco compartilhado de Cerulean. A B2 mantém a identificação da vila no Atlas e nas viagens.
+
 **IA 6 · [Ilhotas e nadadores](../../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`. Foram acrescentados 64 nadadores e 97 ilhotas com grama. Manter a etapa gen1-4-ilhotas-surf após gen1-4-curva-cinnabar e a reserva de flags 0x10C0 a 0x10FF.
 
 # Progressão da campanha e atualizações costeiras

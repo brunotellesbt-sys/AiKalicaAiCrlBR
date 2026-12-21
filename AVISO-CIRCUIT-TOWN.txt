@@ -6,20 +6,21 @@ A oeste continua Route 25. A casa do Bill é parte da vila. Cerulean City contin
 Não criar outro mapa externo, porto, atalho marítimo ou nova rotina por quadro para decorar a vila.
 Usar inglês no jogo. Preservar a campanha, os dois lagos, os itens escondidos, os NPCs e a balsa.
 
-B1 · IA 5 · ASSUMIDA
+B1 · IA 5 · IMPLEMENTADA EM gen1-4-circuit-town
 Desenhar a vila em J516 no Porymap. Ligar a praça, a casa e o cais por um passeio curto.
 Dar à vila uma identidade tecnológica e manter as árvores e os contornos inteiros.
 Preservar as portas de Bill (51,4) e do porto (64,9), o barco em (68,13) e o acesso ao Surf.
 B1 cuida da grade, arte exterior, colisões e interações locais da praça. Não alterar as conexões.
-Publicar a montagem, o ZIP, as duas ROMs, o custo em bytes e as comparações no PR desta frente.
+A montagem e o custo em bytes ficam em mods/hoenn/gen1-4-circuit-town. Provas em docs/design/circuit-town.
 
-B2 · DISPONÍVEL PARA A SEGUNDA IA
+B2 · ASSUMIDA NO #339 · VER AVISO-CIRCUIT-TOWN-B2.txt
 Integrar Circuit Town ao Atlas e ao nome mostrado ao entrar e sair da vila nos dois sentidos.
 Incluir 62.0 (casa do Bill, J572) e 76.48 (porto, J878) na localização da vila.
 Manter Route 25 no trecho x=0 a 42 e Cerulean City em seu lugar. Conferir cursor e jogador em 1× e 2×.
 Revisar os nomes do destino nos menus, nas falas de viagem e nas placas que citam Cerulean Port.
 Preservar o nome próprio Sea Cottage, as viagens e os eventos de Bill. Não editar a grade ou a arte de B1.
-A B2 pode preparar a lógica sobre o #337 agora. Anunciar que assumiu em PR próprio.
+Reaplicar sobre a B1 ao integrar. Preservar a placa (48,4), a tabela de atributos em 0x154AC00
+e o texto em 0x154AF00. A reserva gráfica de Cerulean termina antes de 0x154B000.
 Validar entrada pela rota, saídas dos dois interiores, retorno pelo barco e abertura e fechamento do Atlas.
 
 INTEGRAÇÃO

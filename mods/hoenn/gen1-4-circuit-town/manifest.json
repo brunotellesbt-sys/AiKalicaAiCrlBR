@@ -1,0 +1,20 @@
+{
+  "arquivos": [
+    "data/layouts/J516/map.bin",
+    "data/tilesets/secondary/s10b8960x10b8900/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b8960x10b8900/metatiles.bin",
+    "data/tilesets/secondary/s10b8960x10b8900/tiles.png"
+  ],
+  "Normal": {
+    "rom_sha256": "7ae505bddf8901d4dae240756306b865a898c42ed23f8a60a40ff53edf824f9e",
+    "parent_sha256": "5b95b1005962f52d180e45f4de5f863d30c79cd8eee53e532bcb2fdf4ce175a2",
+    "Normal_sha256": "83b8c0fd37fe92236aab5421672c975ad1f999e16eefb3e50d0fbd96af298b7b",
+    "Normal-volta_sha256": "fc930b1fb73056116f8676d965e54454698fec9d4c956e80e71a18f667822834"
+  },
+  "Hard": {
+    "rom_sha256": "5da8130fa808f254db4c27f338f09b4177d3c181d643f8e454518382294e4a6a",
+    "parent_sha256": "c078bfc42c50d5b111e5051636f41429fbd64ea8079e4c7a1ff1464746e85d1f",
+    "Hard_sha256": "c972a4a7cbd0d536b68a4774df585782ca43f73cea23f62cde87777f6b8c69c7",
+    "Hard-volta_sha256": "36959710b915e3d52d43e5bc6d4c18daaa4deff535a99c9e64fb77d3ec014c94"
+  }
+}

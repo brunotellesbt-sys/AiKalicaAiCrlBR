@@ -1,3 +1,11 @@
+**IA 5 · [Circuit Town B1](design/circuit-town/README.md)** · Gen 1–4 Normal `7ae505bd` e Hard `5da8130f`.
+
+> Queria te pedir uma coisa então, vamos fazer uma town onde é cerulean port? Bem pequena, mantenha o porto, a casa do Bill faz parte dessa cidade, e essa town é uma town com design tecnológico. O nome deve ser relacionado à isso. Faça essa town ser natural. Não quero que acrescente muita coisa rompendo a memória do jogo, você pode usar por exemplo os arquivos de memória das secret bases que foram excluídas justamente pra melhorar isso. Vamos lá, divida primeiro a tarefa em duas e coloque um aviso de pr. Depois que fizer o aviso, assuma a B1
+
+> Tá, manda o aviso pro github logo
+
+O aviso #338 e a atribuição da B2 no #339 entraram na main. A B1 acrescenta a praça, o PC, o passeio e a placa em J516. A camada `mods/hoenn/gen1-4-circuit-town` usa 721 bytes adicionais dentro do banco reservado de Cerulean e mantém as duas ROMs com 32 MiB. O projeto do Porymap confere com ambas. Os percursos do mGBA usaram o treinador da entrada já vencido no teste. A B2 integra Atlas, transições e viagens. Preservar a placa de Bill, as portas e os lagos ao remontar. A publicação no Pages depende da integração.
+
 **IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`.
 
 > "coloque mais treinadores em rotas de surf que tem poucos ou nenhum treinador.. Sobre aquela rota vermilion, celadon e fuschia, falta treinadores, e as ilhas já tem um tamanho legal, poderia ter grama nelas com pokemon selvagens ao invés de árvores e decorações. Faça isso em todas as ilhotas com espaço que não seja de borda, de praia, gerados pelo jogo, com mais de 4 tiles internos sem conexão com a praia, pra gerar gramas e wild pokemon, distribua conforme regras especificadas no último pr que houve atualização de famílias de pokemon.. Que foi meio recente." continue fazendo isso.

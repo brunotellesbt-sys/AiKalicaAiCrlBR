@@ -1,7 +1,7 @@
 **IA 3 · [Nomes de Sevii](../mods/hoenn/gen1-4-nomes-sevii/README.md)** · Após o #336, Gen 1–4 Normal `5b95b100` e Hard `c078bfc4`. Usar Knot, Boon, Kin, Floe, Chrono, Rune e Quest com o sufixo Isle. Preservar os IDs originais.
 
 > [!IMPORTANT]
-> **[Circuit Town · B1 e B2](../AVISO-CIRCUIT-TOWN.txt)** · IA 5 assume a B1, praça e acessos junto à casa do Bill e a Cerulean Port. B2 disponível para o Atlas, as entradas e os nomes de destino. Preservar a Rota 25 a oeste de x=43.
+> **[Circuit Town · B1 e B2](../AVISO-CIRCUIT-TOWN.txt)** · [B1 da IA 5](../docs/design/circuit-town/README.md) · Manter o PC em (45,4), a casa do Bill em (51,4) e o porto em (64,9). A [B2](../AVISO-CIRCUIT-TOWN-B2.txt) assumiu o Atlas e os nomes no #339. Preservar a Rota 25 a oeste de x=43.
 
 **IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`. Foram acrescentados 64 nadadores e 97 ilhotas com grama. Manter a etapa gen1-4-ilhotas-surf após gen1-4-curva-cinnabar e a reserva de flags 0x10C0 a 0x10FF.
 

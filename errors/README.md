@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Circuit Town · Limite do lago leste](../docs/design/circuit-town/README.md)** · Na primeira montagem local, alargar o acesso ao porto sobre x=59 cobria a margem do lago em y=9 a 11 e uma luminária ocupava (58,11). A passagem agora usa x=60 e a montagem rejeita qualquer edição sobre água. As portas funcionam com comportamentos diferentes, 0x69 na casa e 0x60 no porto. [Regressão](../tools/hoenn/test_gen1_4_circuit_town.py).
+
 **IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`.
 
 Em 96.9 e 96.12, a origem 0.93 não oferecia encontros. As ilhas agora usam 76.3 e 76.4. Ao falar com o novo nadador em (23,44) na Rota 26, o limite antigo de IDs também interrompia a música da batalha. As leituras diretas e o seletor aceitam agora os IDs 1903–1966. A [prova](../Aqui/ia6-kanto/ilhotas-surf/README.md) acompanha a vitória, o retorno ao Surf e o Continue em Normal e Hard.
