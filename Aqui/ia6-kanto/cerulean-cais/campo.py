@@ -14,7 +14,7 @@ sea = run_path(str(MOD / "gen1-4-sea31/provar.py"))
 field = sea["field"]
 
 
-def run(lib, base, updated, out, ed, previous):
+def run(lib, base, updated, out, ed, previous, prior):
     c = ctypes.CDLL(str(lib.resolve()))
     c.image.restype = ctypes.c_void_p
     c.read32.restype = ctypes.c_uint32
@@ -71,6 +71,16 @@ def run(lib, base, updated, out, ed, previous):
             prev, direction, g.location(), g.position(), g.surfing(), (x, y), surf
         )
         log["passos"].append([direction, x, y, surf])
+
+    log["revisao_anterior"] = sha256((prior / name).read_bytes()).hexdigest()
+    # Mesma bateria e mesmo número de quadros para comparar as ondas.
+    for tag, rom in (("anterior", prior), ("atual", updated)):
+        g = boot(rom, seed)
+        for area, x, y, surf in (("norte", 60, 5, False), ("rocha", 68, 10, True),
+                                 ("grama", 60, 12, False), ("cerca", 47, 15, True)):
+            warp(key, x, y)
+            photo(tag+"-"+area, (x, y), surf)
+        c.stop()
 
     log["primeira_versao"] = sha256((previous / name).read_bytes()).hexdigest()
     for tag, rom, direction in (("antes", base, 3), ("inicial", previous, 4), ("depois", updated, 4)):
@@ -162,4 +172,5 @@ def run(lib, base, updated, out, ed, previous):
 
 
 if __name__ == "__main__":
-    run(*(Path(s).resolve() for s in sys.argv[1:5]), sys.argv[5], Path(sys.argv[6]).resolve())
+    run(*(Path(s).resolve() for s in sys.argv[1:5]), sys.argv[5],
+        Path(sys.argv[6]).resolve(), Path(sys.argv[7]).resolve())

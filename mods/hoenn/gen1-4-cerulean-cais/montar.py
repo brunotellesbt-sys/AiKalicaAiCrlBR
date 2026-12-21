@@ -13,6 +13,20 @@ ports, island = restored["ports"], restored["island"]
 common = ports["common"]
 KEY, VIEW, CONTINUE = (37, 44), 0x47A400, 0x47A600
 WATER, OUTER, ROCK = 0x112B, 0x152B, 0x1643
+# Bordas nativas da Rota 25 com o fundo de mar aberto. Os IDs originais
+# continuam disponíveis para os lagos e os demais mapas do banco.
+SHORES = {0x123: 0x31F, 0x12A: 0x320, 0x12C: 0x321, 0x130: 0x322,
+          0x131: 0x323, 0x121: 0x324, 0x122: 0x325, 0x120: 0x326}
+FENCE_END = 0x327
+# Curvas de 8 × 8 na paleta da encosta. Zero deixa passar a onda do fundo.
+CURVES = (
+    ("0000edcb", "0000eedc", "00000eed", "00000000",
+     "00000000", "00000000", "00000000", "00000000"),
+    ("cddcbaaa", "eddddeba", "dddddddc", "dddedddc",
+     "0edddccc", "00eddcbe", "000ebccb", "0000bbba"),
+    ("fffcdecc", "fbcbeded", "cceedddd", "bdeeeddd",
+     "deeeed00", "ceeee000", "deee0000", "ddce0000"),
+)
 
 
 def install(data, edition):
@@ -58,6 +72,22 @@ def cells(game):
             else:
                 word = OUTER if y > rim or hull or x == 71 else WATER
             edits[x, y] = word
+
+    # O braço de água atrás do telhado toca a rocha acima e a grama à esquerda.
+    edits[62, 3] = 0x1000 | SHORES[0x120]
+    for y in (4, 5):
+        for x in (63, 64):
+            edits[x, y] = (grid[w*y+x] & ~1023) | (WATER & 1023)
+
+    edits[61, 13] = 0x400 | FENCE_END
+    # Preservar elevação e colisões. Não atingir os dois lagos do jardim.
+    for left, top, right, bottom in ((62, 3, 65, 5), (68, 7, 70, 8),
+                                    (62, 12, 62, 13), (41, 14, 62, 19)):
+        for y in range(top, bottom + 1):
+            for x in range(left, right + 1):
+                word = edits.get((x, y), grid[w*y+x])
+                if (tile := word & 1023) in SHORES:
+                    edits[x, y] = (word & ~1023) | SHORES[tile]
     return [(x, y, grid[w*y+x], v) for (x, y), v in edits.items() if grid[w*y+x] != v]
 
 
@@ -89,6 +119,7 @@ def shore_rocks(game, buf):
     if bank != 0x10B8900 or source != 0x11A39E0:
         raise ValueError("Banco inesperado em Cerulean")
     first, art_at = 0x340, 0x1549000
+    used = 4 + len(CURVES)
     for lid, layout in game.layouts.items():
         if pointer(raw, layout + 20) != bank:
             continue
@@ -97,13 +128,13 @@ def shore_rocks(game, buf):
             raise ValueError(f"Bloco ocupado em J{lid}")
         for i in (0, 1):
             tiles = game.resources[game.banks[lid, i][9:]][1]
-            if any(first <= (v & 1023) < first + 4 for v, in iter_unpack("<H", tiles)):
+            if any(first <= (v & 1023) < first + used for v, in iter_unpack("<H", tiles)):
                 raise ValueError(f"Gráfico ocupado em J{lid}")
 
     primary = game.resources[game.banks[516, 0][9:]][0]
     art = bytearray(unpack_tiles(raw, source))
     offset = (first - 640) * 32
-    if any(art[offset:offset+128]):
+    if any(art[offset:offset+32*used]):
         raise ValueError("Gráficos de margem indisponíveis")
     # Os dois quadrantes compartilhados usam os tons da pedra na paleta da encosta.
     colors = {1: 6, 8: 1, 9: 3, 10: 4, 11: 8}
@@ -116,6 +147,11 @@ def shore_rocks(game, buf):
             if cliff and rock:
                 raise ValueError("A pedra cobre a margem")
             art[offset + i*32 + j//2] |= (colors[rock] if rock else cliff) << shift
+
+    for i, pixels in enumerate(CURVES, 4):
+        chip = bytes.fromhex("".join(pixels))
+        pos = offset + 32*i
+        art[pos:pos+32] = bytes((b >> 4) | ((b & 15) << 4) for b in chip)
 
     lz77 = run_path(str(HERE.parent / "gen1-4-porto-celadon/montar.py"))["lz77"]
     packed = lz77(art)
@@ -139,12 +175,61 @@ def shore_rocks(game, buf):
         pack_into("<I", buf, flags, attr)
 
 
+def shore_water(game, buf):
+    """Prolongar o banco sem sobrescrever os blocos que o editor já oferece."""
+    from struct import pack_into
+    from mapa import pointer
+
+    layout = game.layouts[516]
+    main = pointer(buf, pointer(buf, layout + 16) + 12)
+    bank = pointer(buf, layout + 20)
+    blocks, flags = pointer(buf, bank + 12), pointer(buf, bank + 16)
+    if (blocks, flags, game.limits[516][2]) != (0x11004D0, 0x1100254, 159):
+        raise ValueError("Banco da Rota 25 incompatível")
+    start, attrs = 0x154A000, 0x154AB00
+    count = FENCE_END - 640 + 1
+    if start + count*16 > attrs or any(buf[start:attrs+count*4]):
+        raise ValueError("Sem espaço para os contornos do porto")
+    buf[start:start+159*16] = buf[blocks:blocks+159*16]
+    buf[attrs:attrs+159*4] = buf[flags:flags+159*4]
+    pack_into("<II", buf, bank + 12, 0x08000000 + start, 0x08000000 + attrs)
+    sea = main + 16*(WATER & 1023)
+    primary_flags = pointer(buf, pointer(buf, layout + 16) + 16)
+    for origin, dest in SHORES.items():
+        index = dest - 640
+        edge = main + 16*origin
+        at = start + 16*index
+        buf[at:at+16] = buf[sea:sea+8] + buf[edge+8:edge+16]
+        behavior = primary_flags + 4*origin
+        buf[attrs+4*index:attrs+4*index+4] = buf[behavior:behavior+4]
+
+    def corner(tile, quadrant, graphic):
+        pack_into("<H", buf, start + 16*(tile-640) + 8 + quadrant*2, graphic)
+
+    corner(SHORES[0x130], 1, 0x1344)
+    corner(SHORES[0x131], 0, 0x1744)
+    corner(SHORES[0x121], 1, 0x1345)
+    corner(SHORES[0x120], 0, 0x1346)
+
+    # A quina de grama sob a última estaca acompanha a curva da água.
+    at = start + 16*(FENCE_END-640)
+    buf[at:at+16] = buf[main+16*0xF7:main+16*0xF8]
+    corner(FENCE_END, 3, 0x18BF)
+    pos = attrs + 4*(FENCE_END-640)
+    buf[pos:pos+4] = buf[primary_flags+4*0xF7:primary_flags+4*0xF8]
+
+    # O Porymap mede bancos realocados pelo último ID usado no mapa.
+    # Instalar a quina da cerca junto com o banco para exportá-lo inteiro.
+    pack_into("<H", buf, pointer(buf, layout + 12) + 2*(13*72+61), 0x400 | FENCE_END)
+
+
 def prepare(raw):
     from campanha import Campaign
 
     buf = bytearray(raw)
     game = Campaign(raw)
     shore_rocks(game, buf)
+    shore_water(game, buf)
     obj = game.map(KEY)["object_events"]
     (index,) = [i for i, ev in enumerate(obj) if ev["journey_local_id"] == 14]
     ship = obj[index]

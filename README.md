@@ -1,6 +1,6 @@
 # AiKalicaAiCrlBR
 
-**[Cerulean Port](docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `71a7dfcb` e Hard `99219075`. A encosta termina acima do barco. As pedras delimitam o Surf e a proa aponta para o mar aberto.
+**[Cerulean Port](docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `28686e3f` e Hard `5b9bcbd2`. A água mantém a mesma cor até a encosta e a grama. As pedras delimitam o Surf e a proa aponta para o mar aberto.
 
 **[Casas e revanches em família](mods/hoenn/gen1-4-moradias/README.md)** · Gen 1–4 Normal `fbdd44b8` e Hard `433b1ed4`. Em Celadon, visite a casa logo à direita do ginásio depois de vencer Erika. [Antes e depois](docs/design/moradias/README.md) · [Divisão L1 e L2](AVISO-MORADIAS-L1-L2.txt)
 

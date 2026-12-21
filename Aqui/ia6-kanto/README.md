@@ -1,6 +1,6 @@
 # IA 6 · Diário da Normal em Kanto
 
-**[Cerulean Port](../../docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `71a7dfcb` e Hard `99219075`. [Percurso, originais e Continue](cerulean-cais/README.md). O barco aponta para a abertura a leste.
+**[Cerulean Port](../../docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `28686e3f` e Hard `5b9bcbd2`. [Percurso, originais e Continue](cerulean-cais/README.md). O barco aponta para a abertura a leste.
 
 **[Six Island e Water Path](../../docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317.
 

@@ -39,7 +39,7 @@ class CeruleanPort(TestCase):
                 changes = {(i % w, i // w, a, b) for i, (a, b)
                            in enumerate(zip(before, tiles)) if a != b}
                 self.assertEqual(changes, set(build["cells"](old)))
-                self.assertEqual(len(changes), 180)
+                self.assertEqual(len(changes), 223)
                 self.assertFalse(any(0x306 <= (a & 0x3ff) <= 0x31e for _, _, a, _ in changes))
 
                 def at(x, y):
@@ -57,22 +57,48 @@ class CeruleanPort(TestCase):
                     self.assertEqual(at(x, 18 if 62 <= x <= 69 else 17), 0x1643)
                     self.assertEqual(at(x, 19), 0x152b)
 
+                # Margem do porto, incluindo o recuo atrás do telhado.
+                self.assertEqual([at(x, 3) for x in range(62, 66)],
+                                 [0x1326, 0x131f, 0x131f, 0x1324])
+                for y in (4, 5):
+                    self.assertEqual([at(x, y) for x in range(62, 66)],
+                                     [0x1320, 0x012b, 0x012b, 0x1321])
+                self.assertEqual(at(61, 13), 0x727)
+                self.assertEqual([at(x, 14) for x in range(41, 63)],
+                                 [0x1325] + [0x131f]*20 + [0x1323])
+                self.assertEqual([at(68, 7), at(68, 8), at(69, 8), at(70, 8)],
+                                 [0x1324, 0x1322, 0x131f, 0x131f])
+
                 # As outras cinco áreas do banco mantêm os gráficos e blocos em uso.
                 bank = game.banks[516, 1][9:]
                 expected = [bytearray(section) for section in old.resources[bank][:3]]
                 actual = game.resources[bank]
                 for data, new, first, count, size in zip(
-                        expected, actual, (0x340, 0x2ea, 0x2ea), (4, 2, 2), (32, 16, 4)):
+                        expected, actual, (0x340, 0x2ea, 0x2ea), (7, 2, 2), (32, 16, 4)):
                     part = slice((first-512)*size, (first-512+count)*size)
                     self.assertFalse(any(data[part]))
                     self.assertTrue(any(new[part]))
                     data[part] = new[part]
-                    self.assertTrue(data == new)
+                    self.assertEqual(data, new[:len(data)])
+                    added = 0 if size == 32 else 9
+                    self.assertEqual(len(new), len(data)+size*added)
                 self.assertEqual(actual[3], old.resources[bank][3])
+
+                # Todas as bordas têm os mesmos quatro quadrantes de água,
+                # inclusive a mesma paleta. Os atributos vêm da peça original.
+                primary = game.resources[game.banks[516, 0][9:]]
+                sea = primary[1][16*0x12b:16*0x12b+8]
+                for src, dst in build["SHORES"].items():
+                    offset = dst - 512
+                    self.assertEqual(actual[1][16*offset:16*offset+8], sea)
+                    self.assertEqual(actual[2][4*offset:4*offset+4], primary[2][4*src:4*src+4])
+                self.assertEqual(actual[2][-4:], primary[2][4*0xf7:4*0xf7+4])
 
                 with ZipFile(PROOF / f"{edition}.zip") as z:
                     log = json.loads(z.read("campo.json"))
                     self.assertEqual(log["roms"], [sha256(b).hexdigest() for b in (base, rom)])
+                    for area in ("norte", "rocha", "grama", "cerca"):
+                        self.assertEqual(log["anterior-"+area], log["atual-"+area])
                     self.assertEqual(log["inicial-proa"][0], [71, 12])
                     self.assertEqual(log["proa"], [[70, 15], True, [[344, 10, 4, 68, 13]]])
                     self.assertEqual(log["continue-proa"], log["proa"])
