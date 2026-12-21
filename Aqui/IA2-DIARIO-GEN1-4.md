@@ -1,5 +1,7 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+**21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
+
 **21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. Revistos a banca da ponte grande e o caminho acima da casa e do ginásio. [Provas](l2-praia/README.md) de ida, volta, bloqueios e Continue em terra e Surf.
 
 **21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. Ajustei a colisão de oito ginásios, 17 portos, um toldo e 45 árvores. O ginásio de Cinnabar manteve tamanho, posição e cobertura. O chão visível sob o telhado agora acompanha a margem da ilha. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).

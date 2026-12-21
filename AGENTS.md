@@ -38,6 +38,8 @@
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
 > **[Passagens atrás das estruturas](Aqui/provas-ia2-gen1-4/telhados/README.md)** · Ao editar um beiral, uma copa ou um toldo, preserve o caminho acessível atrás da cobertura e o terreno local, inclusive Surf. O personagem deve ficar parcialmente encoberto. Mantenha a parede, o tronco e os apoios sólidos. Teste ida, volta, bloqueio na base e Continue em Normal e Hard. Não abra fundos decorativos nem mova estruturas para contornar colisões.
 
+**21/12 · L2 · [Curva de Cinnabar](mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
+
 **21/12 · L2 · [Dewford e Cinnabar](mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. Manter a volta a pé acima da casa e do ginásio até a rua, as pedras visíveis na divisa e a espuma contínua no poste da banca. Preservar as três tabelas de Continue na cadeia do #329.
 
 **21/12 · L2 · [Passagens atrás de telhados, copas e toldo](mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. Após o #326, manter as duas tabelas de Continue e a reserva 0x154B000–0x154BFFF.

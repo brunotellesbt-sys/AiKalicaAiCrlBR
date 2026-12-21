@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
+
 **[Ever Grande · prédio de Steven](../docs/design/ever-grande-steven/README.md)** · Gen 1–4 Normal `3e2fafbf` e Hard `f8151adc`. Em J9, a porta 4 leva aos apartamentos J475 a J478 e a 5 ao Mart do #332. A antiga casa em Mossdeep (14.7) informa a mudança. [Montagem e provas](../mods/hoenn/gen1-4-cobertura/README.md).
 
 **[Ever Grande e Rotas 127 e 128](../docs/design/ever-grande/README.md)** · Gen 1–4 Normal `17742227` e Hard `fb89cd60`. O Poké Mart fica à direita do ginásio, entre a residência e o Centro. A escada interna da residência dá acesso à segunda família. No mar, uma fileira de pedras marca a saída do canal. Use o Continue do jogo ao atualizar.
