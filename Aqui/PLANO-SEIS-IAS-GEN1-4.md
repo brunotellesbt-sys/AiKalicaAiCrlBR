@@ -1,3 +1,5 @@
+**[Electirizer em Circuit Town](../mods/hoenn/gen1-4-electirizer/README.md)** · Gen 1–4 Normal `62cfeece` e Hard `a53d609f`. No prédio à direita do Poké Mart, fale com o morador à esquerda no segundo andar. Ele entrega um por partida.
+
 > [!IMPORTANT]
 > **[Circuit Town · Rua norte](../mods/hoenn/gen1-4-circuit-servicos/README.md)** · Gen 1–4 Normal `05416426` e Hard `9fc263ef`. Após o #341, preservar a passagem junto ao Bill em x=56–57, a rua em 96.98, os interiores 96.99–107 e o retorno 43. O Centro, o mercado e os dois prédios pertencem ao mesmo ponto do Atlas. [Imagens](../docs/design/circuit-servicos/README.md).
 

@@ -1,5 +1,7 @@
 # IA 3 · Costa, Surf e mergulho em Gen 1–4
 
+**[Electirizer em Circuit Town](../../../mods/hoenn/gen1-4-electirizer/README.md)** · Gen 1–4 Normal `62cfeece` e Hard `a53d609f`. No prédio à direita do Poké Mart, fale com o morador à esquerda no segundo andar. Ele entrega um por partida.
+
 **IA 3 · [Nomes de Sevii](../../../mods/hoenn/gen1-4-nomes-sevii/README.md)** · Após o #336, Gen 1–4 Normal `5b95b100` e Hard `c078bfc4`. Usar Knot, Boon, Kin, Floe, Chrono, Rune e Quest com o sufixo Isle. Preservar os IDs originais.
 
 **Parte 1 após o #331 · [Provas da Ilha 2 e do Atlas](../../../mods/hoenn/gen1-4-surf-ilha2/README.md#parte-1-após-o-331)** · Normal `28686e3f` e Hard `5b9bcbd2`. O Continue preserva o desembarque e a volta ao mar. Ao conferir a câmera, inclua a passagem sob o telhado do #329 nas casas (7,8) e (8,8). [Comparação no mGBA](../../../docs/design/ilha2-atlas/README.md#comparação-após-a-integração).
