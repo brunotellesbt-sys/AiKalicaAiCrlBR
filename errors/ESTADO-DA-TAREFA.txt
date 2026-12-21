@@ -1,3 +1,11 @@
+**IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`.
+
+> "coloque mais treinadores em rotas de surf que tem poucos ou nenhum treinador.. Sobre aquela rota vermilion, celadon e fuschia, falta treinadores, e as ilhas já tem um tamanho legal, poderia ter grama nelas com pokemon selvagens ao invés de árvores e decorações. Faça isso em todas as ilhotas com espaço que não seja de borda, de praia, gerados pelo jogo, com mais de 4 tiles internos sem conexão com a praia, pra gerar gramas e wild pokemon, distribua conforme regras especificadas no último pr que houve atualização de famílias de pokemon.. Que foi meio recente." continue fazendo isso.
+
+As rotas 26 e 97 passaram de quatro e zero treinadores para oito e seis. Outros 54 trechos vazios receberam um nadador cada. O Porymap e as duas ROMs incluem 1.210 blocos novos de grama em 97 ilhotas, com no mínimo cinco casas internas contíguas livres. A espuma, a água e as conexões permanecem iguais. A [montagem](../mods/hoenn/gen1-4-ilhotas-surf/README.md) registra posições, origens, pesos e reservas de código. Preservar a última etapa em gen1_4_downloads.py, o seletor em 0x112148 e a retomada encadeada em 0x51EE28.
+
+No [mGBA](../Aqui/ia6-kanto/ilhotas-surf/README.md), as duas edições passaram pela retomada de uma bateria antiga, pelos sorteios nas três fases, por encontros ao caminhar nas duas rotas e em Hoenn e por uma vitória salva contra Milo. Os demais treinadores tiveram seus times e flags conferidos por rotinas nativas. A prova parte de posições preparadas. Não há outra edição de mapa pendente neste pedido. O próximo passo é a revisão do PR. Merge e publicação no Pages ficam fora desta entrega.
+
 **21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
 
 > Contorno de cinnabar tá um pouquinho só esquisito.

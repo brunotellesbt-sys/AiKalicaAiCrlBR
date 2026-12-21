@@ -1,3 +1,5 @@
+**IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`. Foram acrescentados 64 nadadores e 97 ilhotas com grama. Manter a etapa gen1-4-ilhotas-surf após gen1-4-curva-cinnabar e a reserva de flags 0x10C0 a 0x10FF.
+
 > [!IMPORTANT]
 > **[Ever Grande · integração L1 e IA 1](../AVISO-EVER-GRANDE.txt)** · Normal `3e2fafbf` e Hard `f8151adc`. Manter o mercado do #332 em (21,48) e o [prédio de quatro andares](../mods/hoenn/gen1-4-cobertura/README.md) em (14,48). Steven e Beldum ficam no 4º. [Aviso #328](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/328).
 

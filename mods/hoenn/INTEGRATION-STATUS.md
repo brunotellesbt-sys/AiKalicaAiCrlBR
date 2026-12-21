@@ -1,3 +1,5 @@
+**IA 6 · [Ilhotas e nadadores](../../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`. Foram acrescentados 64 nadadores e 97 ilhotas com grama. Manter a etapa gen1-4-ilhotas-surf após gen1-4-curva-cinnabar e a reserva de flags 0x10C0 a 0x10FF.
+
 # Progressão da campanha e atualizações costeiras
 
 **18/12 · [Porto de Pallet](gen1-4-pallet-lago/README.md).** Nova etapa após a abertura do #288. Somente a J481 mudou no projeto. O Continue corrige os blocos antigos e devolve a postura a pé ao sair do Surf. [Provas Normal e Hard](../../Aqui/ia6-kanto/pallet-lago/README.md).
