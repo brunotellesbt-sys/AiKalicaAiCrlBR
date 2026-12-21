@@ -1,3 +1,5 @@
+**IA 3 · [Nomes de Sevii](../mods/hoenn/gen1-4-nomes-sevii/README.md)** · Após o #336, Gen 1–4 Normal `5b95b100` e Hard `c078bfc4`. Usar Knot, Boon, Kin, Floe, Chrono, Rune e Quest com o sufixo Isle. Preservar os IDs originais.
+
 **IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`. Foram acrescentados 64 nadadores e 97 ilhotas com grama. Manter a etapa gen1-4-ilhotas-surf após gen1-4-curva-cinnabar e a reserva de flags 0x10C0 a 0x10FF.
 
 > [!IMPORTANT]

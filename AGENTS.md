@@ -1,3 +1,5 @@
+**IA 3 · [Nomes de Sevii](mods/hoenn/gen1-4-nomes-sevii/README.md)** · Após o #336, Gen 1–4 Normal `5b95b100` e Hard `c078bfc4`. Usar Knot, Boon, Kin, Floe, Chrono, Rune e Quest com o sufixo Isle. Preservar os IDs originais.
+
 > [!IMPORTANT]
 > **[Ever Grande · integração L1 e IA 1](AVISO-EVER-GRANDE.txt)** · Normal `3e2fafbf` e Hard `f8151adc`. Manter o mercado do #332 em (21,48) e o [prédio de quatro andares](mods/hoenn/gen1-4-cobertura/README.md) em (14,48). Steven e Beldum ficam no 4º. [Aviso #328](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/328).
 
