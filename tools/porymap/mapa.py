@@ -7,7 +7,6 @@ from hashlib import sha256
 from pathlib import Path
 from struct import iter_unpack, unpack_from
 
-from PIL import Image
 from projeto import GRID, HERE, demo, project, write
 
 ROOT = HERE.parents[1]
@@ -76,6 +75,8 @@ def save_bank(folder, data, offset, count, capacity, stride, active_pals):
 
 
 def save_art(folder, tiles, capacity, palettes, first):
+    from PIL import Image
+
     if len(tiles) > capacity * 32:
         raise ValueError("Tiles excedem o banco")
     # 4 bpp em blocos de 8×8, 16 blocos por linha do PNG indexado do editor.

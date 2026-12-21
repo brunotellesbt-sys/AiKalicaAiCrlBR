@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. Aplicar após `gen1-4-moradias` (#326). Preservar o ponteiro em 0x51EE28, as duas tabelas de Continue e a reserva 0x154B000–0x154BFFF. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).
+
 **[IA 5 · Parte 2 do #324](../docs/design/detector-portos/README.md)** · O detector de portos e divisas é uma ferramenta local. Não requer camada de montagem. A base do #325 mantém a Normal `41fb9713`, a Hard `2c00bbce` e o ZIP do Porymap.
 
 **[Six Island e Water Path](../docs/design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317. Depois do #320, reservar `0x47AA00–0x47ABFF` para o Continue. [Montagem](../mods/hoenn/gen1-4-water-path-original/README.md).

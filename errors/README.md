@@ -1,5 +1,7 @@
 # Registro de erros
 
+**21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. A montagem bloqueava a primeira fileira junto com a parede ou o tronco. O teste cobre 258 casas e rejeita mudanças na forma dos prédios. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).
+
 **[Entradas das moradias e mercado de Pallet](../mods/hoenn/gen1-4-moradias/README.md)** · Em Saffron, entrar em uma planta de saída única levava ao centro da sala em (5,4). A porta central só se aplica a plantas com três saídas. Depois do #315, o mercado de Pallet já ocupava 96.13. As casas começam em 96.14 e a tabela de regiões inclui o mercado. O teste confere a ida e volta nas 47 entradas, os eventos de Pallet e o Continue de seis saves antigos por edição.
 
 **[Paleta na divisa da Ilha 5](../docs/design/detector-portos/README.md)** · Na base do #322, ler só 37.16 ocultava a mudança de cor em (0, 16) a (0, 19). Use `conferir 37.16 --area 0 16 4 19 --camera 93.0 --via 92.90 --saida revisao-agua`. O detector aponta as quatro casas no #322 e nenhuma no #323.

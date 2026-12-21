@@ -59,7 +59,11 @@ A revisão das 34 cidades e vilas identificou fachadas para editar em nove grade
 
 Em Sootopolis, dez fachadas estavam em terraços isolados ou com a saída contra a falésia. As duas casas de teto plano de (5,21) e (57,20) foram para (43,41) e (47,44). A procura de outros lotes descartou a água, os eventos, os patamares sem acesso e os espaços que cortavam o caminho de uma porta existente. Oito fachadas decorativas voltaram a ser terreno em (52,4), (55,5), (3,9), (53,12), (54,19), (1,20), (2,27) e (54,37). Os segmentos da encosta antes ocultos pelos telhados foram completados dentro da antiga área das casas. Nenhuma entrada antiga foi excluída.
 
-## Conferência em mGBA
+## Complemento da L2
+
+A [L2](../../../Aqui/l2-moradias/README.md) conferiu as outras 25 localidades no Porymap e concluiu as 22 revanches individuais nas duas edições. O relatório da L1 abaixo descreve a base do #326. O último bloco da reserva, 0x154B000–0x154BFFF, passou a abrigar a retomada das [passagens](../gen1-4-telhados/README.md).
+
+## Conferência em mGBA da L1
 
 [Normal](provas/Normal) · [Hard](provas/Hard) · [Montagem](montar.py) · [Percursos](provar.py) · [Teste de regressão](../../../tools/hoenn/test_gen1_4_moradias.py)
 

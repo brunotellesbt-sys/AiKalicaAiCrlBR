@@ -1,5 +1,7 @@
 # Alerta permanente de mapas e eventos · Gen 1–4
 
+**21/12 · L2 · [Passagens e sobreposição](../provas-ia2-gen1-4/telhados/README.md)** · Ao editar um beiral, uma copa ou um toldo, preserve o caminho acessível atrás da cobertura e o terreno local, inclusive Surf. O personagem deve ficar parcialmente encoberto. Mantenha a parede, o tronco e os apoios sólidos. Teste ida, volta, bloqueio na base e Continue em Normal e Hard. Não abra fundos decorativos nem mova estruturas para contornar colisões. Nos mapas dos casos 01–02, 04–06, 10 e 12, a revisão se limita às novas passagens. O percurso no estaleiro de Lavender (76.17) fica fora dos pontos 07–09 da Rota 12.
+
 **[Portos e rival por insígnias](../../docs/design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. IA 6 · Casos 05, 06, 10, 12, 13 e 14 nos trechos afetados de Kanto e Sevii. No caso 16, a regra por marcos substitui a chamada do #243. O teste confirma a ausência de colisão nos quatro pontos inativos e o retorno após derrota. Mantida a revisão independente das demais cenas de missão e dos oito extras. [Montagem](../../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../ia6-kanto/acabamento-portos/README.md)
 
 **18/12 · IA 1 · [Praias e cais de Cerulean](ia1/praias/README.md).** Corrigidos cantos retos sobre a água, apoio incompleto da casa e posição isolada junto ao casco. Os [encontros de superfície](../../mods/hoenn/gen1-4-encontros/README.md) agora usam várias famílias por método em vez de repetir uma única família na água.

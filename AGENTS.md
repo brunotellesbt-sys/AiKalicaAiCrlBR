@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **[Moradias · divisão L1 e L2](AVISO-MORADIAS-L1-L2.txt)** · A IA 4 assume a L1 no [PR #326](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/326). A L2 confere fachadas e percursos pendentes e completa as provas de combate. Consultar os [24 endereços e as provas](mods/hoenn/gen1-4-moradias/README.md) antes de editar.
+> **[Moradias · divisão L1 e L2](AVISO-MORADIAS-L1-L2.txt)** · A IA 4 assume a L1 no [PR #326](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/326). A L2 [conferiu 25 localidades e completou as 44 lutas](Aqui/l2-moradias/README.md). Consultar os [24 endereços e as provas](mods/hoenn/gen1-4-moradias/README.md) antes de editar.
 
 **IAs 1 a 6 · [Triagem de tiles](tools/porymap/README.md#revisar-tiles)** · No recorte em edição, compare a colisão e a altura com a arte. Registre exemplos recorrentes no mesmo banco. Preserve a conferência no mGBA em ambos os sentidos. [Exemplo da Ilha 2 e Atlas](mods/hoenn/gen1-4-surf-ilha2/README.md).
 
@@ -31,6 +31,9 @@
 > **Alerta permanente #234 · IAs 1 a 6 · [16 casos, fotos reproduzidas e responsáveis](Aqui/alerta-visual-234/README.md)**
 > **Orientação do autor para as seis IAs · Revisar somente locais editados.** Não alterar nem visitar locais já concluídos. Começar e terminar o percurso dentro do trecho modificado. Usar as provas arquivadas para o restante. Essa orientação prevalece sobre os roteiros antigos de revisita.
 > Na área editada, bloquear o aceite se restar corte, sobreposição, colisão incoerente, trecho sem volta, planta repetida, NPC fora de hora ou personagem duplicado. Exigir prova visual e de regressão, com ida e volta, reinício e Continue na Normal e na Hard dentro dos limites da edição.
+> **[Passagens atrás das estruturas](Aqui/provas-ia2-gen1-4/telhados/README.md)** · Ao editar um beiral, uma copa ou um toldo, preserve o caminho acessível atrás da cobertura e o terreno local, inclusive Surf. O personagem deve ficar parcialmente encoberto. Mantenha a parede, o tronco e os apoios sólidos. Teste ida, volta, bloqueio na base e Continue em Normal e Hard. Não abra fundos decorativos nem mova estruturas para contornar colisões.
+
+**21/12 · L2 · [Passagens atrás de telhados, copas e toldo](mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. Após o #326, manter as duas tabelas de Continue e a reserva 0x154B000–0x154BFFF.
 
 **20/12 · IA 1 · [Água da Ilha 5 na entrada da Rota 69](mods/hoenn/gen1-4-agua-ilha5/README.md)** · Normal `a678d4f2` e Hard `0a861fca`. Em J636, manter `0x112B` em (0, 16–19) para que a água use a mesma paleta nos dois lados.
 

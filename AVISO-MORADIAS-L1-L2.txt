@@ -9,7 +9,17 @@ O mercado de Pallet do #315 conserva 96.13. Reservar 96.14 a 96.94 para
 os pisos residenciais na integração com a main. Manter as alterações das
 demais IAs, inclusive o retorno de Six Island e Water Path do #321.
 
-L2 • cobertura de fachadas e percursos
+L2 • 21/12 • entregue na branch sobre o #326
+25 localidades e 63 fachadas conferidas pelo projeto do Porymap. A rota
+mínima confirma os 15 endereços desse recorte. As duas células dos fundos
+em Fuchsia pertencem à mesma casa com entrada pela rua em (38,31).
+Nenhuma nova alteração residencial. As 22 revanches restantes passaram
+em Normal e Hard com vitória, Save, Continue, novo convite e recusa.
+Preservar 0x154B000–0x154BFFF para a retomada das passagens no fim
+da reserva residencial. Ver Aqui/l2-moradias/README.md, FACHADAS.md
+e docs/design/passagens-l2/README.md. Usar a soma do novo par em roms/.
+
+L2 • pedido original de cobertura de fachadas e percursos
 Conferir o inventário das 25 outras cidades e vilas pelos dados do Porymap.
 Procurar fachadas residenciais omitidas e portas sem acesso. Em cada caso,
 conferir o modelo local, os andares e o percurso até a residência mais
