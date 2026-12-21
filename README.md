@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Ginásios extras com um caminho por sala](docs/design/ginasios-unicos/README.md)** · Gen 1–4 Normal `950047e2` e Hard `9d94fc79`. As quatro lutas de cada sala ficam no caminho até o líder. Os 16 ginásios clássicos conservam os desafios. [Downloads](roms/README.md) · [Como continuar um save anterior](mods/hoenn/gen1-4-ginasios/README.md#como-continuar-uma-partida).
+
 **[Circuit Town · Gen 1–4](docs/design/circuit-town/README.md)** · Normal `8966ac5b` e Hard `83c2607f`. No leste da Rota 25, use o PC público à esquerda da casa do Bill. Siga o passeio junto ao lago para chegar ao porto. O [Atlas, a balsa e o SAVE](docs/design/circuit-town-b2/README.md) identificam Circuit Town. A oeste de x=43 continua a Rota 25.
 
 **[Ever Grande e Rotas 127 e 128](docs/design/ever-grande/README.md)** · Gen 1–4 Normal `17742227` e Hard `fb89cd60`. O Poké Mart fica à direita do ginásio, entre a residência e o Centro. A escada interna da residência dá acesso à segunda família. No mar, uma fileira de pedras marca a saída do canal. Use o Continue do jogo ao atualizar.

@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Ginásios extras](../mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `950047e2` e Hard `9d94fc79`. J920–J927 usam um banco secundário por sala. O guia fica no recuo à direita da entrada. Os quatro postos atravessam a trilha uma única vez. [Plantas comparadas](../docs/design/ginasios-unicos/README.md).
+
 **IA 6 · [Início em Circuit Town e ilhotas](../docs/design/circuit-inicio/README.md)** · Gen 1–4 Normal `1d8832fd` e Hard `b3988a79` após o #343. J170 guarda a sala exclusiva da família em 96.108. J435 continua com os vizinhos. A porta interna leva a 96.109. As outras 64 grades editadas completam os contornos das ilhotas.
 
 **[Circuit Town · Rua norte](../mods/hoenn/gen1-4-circuit-servicos/README.md)** · Gen 1–4 Normal `05416426` e Hard `9fc263ef`. Após o #341, aplicar `gen1-4-circuit-servicos`. A conexão de J516 com J432 dá acesso à rua. As seis plantas residenciais ocupam J433 a J438. Os serviços usam as plantas de Kanto e o destino de recuperação 43 pertence a Circuit Town.
