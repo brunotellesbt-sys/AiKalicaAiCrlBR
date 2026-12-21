@@ -50,6 +50,11 @@ class Campaign:
         if all(self.headers.get(k) == self.headers[0, 0] for k in legacy):
             for k in legacy:
                 del self.headers[k], self.names[k], self.ids[k]
+        # Nas versões anteriores só existem os mapas até o mercado de Pallet.
+        if (96, 14) not in self.headers:
+            for n in range(14, 95):
+                self.names.pop((96, n), None)
+                self.ids.pop((96, n), None)
         if (96, 13) not in self.headers:
             self.names.pop((96, 13), None)
             self.ids.pop((96, 13), None)

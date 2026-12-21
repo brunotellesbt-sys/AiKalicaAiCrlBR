@@ -1,0 +1,33 @@
+MORADIAS • GEN 1–4 NORMAL E HARD • PR #326 • ia4/moradias
+
+L1 • IA 4 • implantação e publicação
+Concentrar o avanço neste PR. Manter as 47 entradas e 81 pisos nas grades
+J2, J3, J4, J8, J484, J486, J487, J489 e J609. Cuidar dos vínculos entre
+ginásios, famílias e 24 endereços, da mudança do líder depois da vitória,
+das revanches, dos saves, do projeto Porymap e do par de ROMs.
+O mercado de Pallet do #315 conserva 96.13. Reservar 96.14 a 96.94 para
+os pisos residenciais na integração com a main. Manter as alterações das
+demais IAs, inclusive o retorno de Six Island e Water Path do #321.
+
+L2 • cobertura de fachadas e percursos
+Conferir o inventário das 25 outras cidades e vilas pelos dados do Porymap.
+Procurar fachadas residenciais omitidas e portas sem acesso. Em cada caso,
+conferir o modelo local, os andares e o percurso até a residência mais
+próxima do ginásio. Registrar cidade, grade, coordenadas e motivo antes de
+editar. Usar os endereços e as provas da L1 para evitar duplicação.
+Completar as 22 revanches individuais ainda sem prova de luta completa.
+Erika e a dupla Tate e Liza já têm prova. Os testes de presença por flag
+dos demais líderes não comprovam a batalha completa.
+
+Regra comum
+Preservar os pisos e as entradas existentes. Realocar casas presas só em
+terreno livre e alcançável. Preservar árvores, montanhas e outros elementos.
+Só repor o terreno após esgotar os lotes livres. Visitar apenas o recorte
+editado. Conferir ida, volta e Continue em Normal e Hard, com antes e depois.
+Se houver uma dependência, adiantar o trecho necessário e registrar o que
+foi assumido. Conferir a main e o PR antes de mexer nos mesmos arquivos.
+
+Referências
+mods/hoenn/gen1-4-moradias/README.md
+mods/hoenn/gen1-4-moradias/enderecos.json
+https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/326
