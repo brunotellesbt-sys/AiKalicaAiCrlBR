@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Ginásios extras](../mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `55a6df07` e Hard `79c1bc32`. J920–J927 usam um banco secundário por sala. O guia fica no recuo à direita da entrada. Os quatro postos atravessam a trilha uma única vez. [Plantas comparadas](../docs/design/ginasios-unicos/README.md).
+
 **21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
 
 **[Ever Grande · prédio de Steven](../docs/design/ever-grande-steven/README.md)** · Gen 1–4 Normal `3e2fafbf` e Hard `f8151adc`. Em J9, a porta 4 leva aos apartamentos J475 a J478 e a 5 ao Mart do #332. A antiga casa em Mossdeep (14.7) informa a mudança. [Montagem e provas](../mods/hoenn/gen1-4-cobertura/README.md).

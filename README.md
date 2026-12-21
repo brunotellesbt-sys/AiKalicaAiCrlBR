@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Ginásios extras com um caminho por sala](docs/design/ginasios-unicos/README.md)** · Gen 1–4 Normal `55a6df07` e Hard `79c1bc32`. As quatro lutas de cada sala ficam no caminho até o líder. Os 16 ginásios clássicos conservam os desafios. [Downloads](roms/README.md) · [Como continuar um save anterior](mods/hoenn/gen1-4-ginasios/README.md#como-continuar-uma-partida).
+
 **[Ever Grande e Rotas 127 e 128](docs/design/ever-grande/README.md)** · Gen 1–4 Normal `17742227` e Hard `fb89cd60`. O Poké Mart fica à direita do ginásio, entre a residência e o Centro. A escada interna da residência dá acesso à segunda família. No mar, uma fileira de pedras marca a saída do canal. Use o Continue do jogo ao atualizar.
 
 **[Cerulean Port](docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `28686e3f` e Hard `5b9bcbd2`. A água mantém a mesma cor até a encosta e a grama. As pedras delimitam o Surf e a proa aponta para o mar aberto.

@@ -1,6 +1,8 @@
 > [!IMPORTANT]
 > **[Ever Grande · integração L1 e IA 1](AVISO-EVER-GRANDE.txt)** · Normal `3e2fafbf` e Hard `f8151adc`. Manter o mercado do #332 em (21,48) e o [prédio de quatro andares](mods/hoenn/gen1-4-cobertura/README.md) em (14,48). Steven e Beldum ficam no 4º. [Aviso #328](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/328).
 
+**IA 1 · [Ginásios extras](mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `55a6df07` e Hard `79c1bc32` após o #336. Em 87.0–87.7, manter uma rota por sala e quatro abordagens obrigatórias. Preservar os bancos de J920–J927 em `0x122C000–0x125BFFF` e o guia duas casas à direita do centro para o Continue em `0x4E7800`. Os 16 ginásios clássicos mantêm seus desafios.
+
 > [!IMPORTANT]
 > **[Moradias · divisão L1 e L2](AVISO-MORADIAS-L1-L2.txt)** · A IA 4 assume a L1 no [PR #326](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/326). A L2 [conferiu 25 localidades e completou as 44 lutas](Aqui/l2-moradias/README.md). Consultar os [24 endereços e as provas](mods/hoenn/gen1-4-moradias/README.md) antes de editar.
 

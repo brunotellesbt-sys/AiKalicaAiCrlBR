@@ -13,6 +13,10 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "mods/hoenn/gen1-4-plantas"))
 from montar_plantas import EDITIONS, MATERIALS, SPECS, pointer, room, unpack
 from plantas import check, layout, leader, steps
+from gen1_4_downloads import rom_at_layer
+
+# Última edição com as plantas do #235, antes de substituir os bancos da sala.
+LAYER = "gen1-4-ilhotas-surf"
 
 
 def signature(path):
@@ -101,7 +105,7 @@ def check_room(data, i):
 class GymInteriors(unittest.TestCase):
     def test_delivered_layouts(self):
         for ed in EDITIONS:
-            data = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            data = rom_at_layer(ROOT, ed, LAYER)
             for i in range(8):
                 with self.subTest(ed=ed, room=i):
                     check_room(data, i)
@@ -162,7 +166,7 @@ class GymInteriors(unittest.TestCase):
                 self.assertTrue(distinct(paths))
 
     def test_fail_on_case_11(self):
-        data = bytearray((ROOT / "roms/Pokemon-Journey-Gen1-4-Normal.gba").read_bytes())
+        data = bytearray(rom_at_layer(ROOT, "Normal", LAYER))
         grid, _, bank = room(data, 3)
         meta = pointer(data, bank + 12)
         pos = meta + 16 * 4

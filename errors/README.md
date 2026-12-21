@@ -1,5 +1,7 @@
 # Registro de erros
 
+**IA 1 · [Ginásios extras](../mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `55a6df07` e Hard `79c1bc32`. Havia trajetos paralelos nas salas de treino. Cada sala agora tem só uma rota até o líder. Ao mudar a planta, verificar o Continue no piso antigo e na nova trilha. [Provas e comparações](../docs/design/ginasios-unicos/README.md).
+
 **IA 6 · [Ilhotas e nadadores](../docs/design/ilhotas-surf/README.md)** · Após o #335, Gen 1–4 Normal `bfa9a194` e Hard `3d656876`.
 
 Em 96.9 e 96.12, a origem 0.93 não oferecia encontros. As ilhas agora usam 76.3 e 76.4. Ao falar com o novo nadador em (23,44) na Rota 26, o limite antigo de IDs também interrompia a música da batalha. As leituras diretas e o seletor aceitam agora os IDs 1903–1966. A [prova](../Aqui/ia6-kanto/ilhotas-surf/README.md) acompanha a vitória, o retorno ao Surf e o Continue em Normal e Hard.
