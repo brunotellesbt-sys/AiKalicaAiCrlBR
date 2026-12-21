@@ -1,5 +1,7 @@
 # AiKalicaAiCrlBR
 
+**[Circuit Town · Gen 1–4](docs/design/circuit-town/README.md)** · Normal `7ae505bd` e Hard `5da8130f`. No leste da Rota 25, use o PC público à esquerda da casa do Bill. Siga o passeio junto ao lago para chegar ao porto. O Atlas e os nomes de viagem ficam com a B2.
+
 **[Ever Grande e Rotas 127 e 128](docs/design/ever-grande/README.md)** · Gen 1–4 Normal `17742227` e Hard `fb89cd60`. O Poké Mart fica à direita do ginásio, entre a residência e o Centro. A escada interna da residência dá acesso à segunda família. No mar, uma fileira de pedras marca a saída do canal. Use o Continue do jogo ao atualizar.
 
 **[Cerulean Port](docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `28686e3f` e Hard `5b9bcbd2`. A água mantém a mesma cor até a encosta e a grama. As pedras delimitam o Surf e a proa aponta para o mar aberto.

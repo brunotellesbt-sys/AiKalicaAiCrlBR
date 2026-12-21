@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Circuit Town · B1 da IA 5](../mods/hoenn/gen1-4-circuit-town/README.md)** · Gen 1–4 Normal `7ae505bd` e Hard `5da8130f`. Aplicar `gen1-4-circuit-town` após `gen1-4-nomes-sevii`. Manter J516, o terminal em (45,4), a passagem em x=60 e o banco compartilhado de Cerulean. A B2 mantém a identificação da vila no Atlas e nas viagens.
+
 **IA 3 · [Nomes de Sevii](../mods/hoenn/gen1-4-nomes-sevii/README.md)** · Após o #336, Gen 1–4 Normal `5b95b100` e Hard `c078bfc4`. Usar Knot, Boon, Kin, Floe, Chrono, Rune e Quest com o sufixo Isle. Preservar os IDs originais.
 
 **21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.

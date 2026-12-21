@@ -1,5 +1,7 @@
 # IA 5 · Câmaras lendárias, treino em Dewford e golpes
 
+**[Circuit Town · B1](../../docs/design/circuit-town/README.md)** · Gen 1–4 Normal `7ae505bd` e Hard `5da8130f`. A vila ganhou um PC público, painéis solares, placa e passeio iluminado. Os testes no mGBA incluem as duas portas, Continue e desembarque. [Montagem](../../mods/hoenn/gen1-4-circuit-town/README.md).
+
 **[Parte 2 do #324 · Revisão de portos e divisas](../../docs/design/detector-portos/README.md)** · Oito regras novas no [detector](../../tools/porymap/README.md#revisar-tiles). Os 24 relatórios comparam as duas edições antes e depois das correções arquivadas. Nenhum mapa mudou.
 
 **[Gen 1–4 · Diálogos em inglês](dialogos-ingles/README.md)** · Normal `8bc99789` e Hard `4a9bb72d`. Foram corrigidos 63 textos por edição. As provas mostram o pai, a mãe e os dois clubes de ciclismo no mGBA.
