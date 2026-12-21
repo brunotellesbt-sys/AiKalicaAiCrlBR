@@ -1,0 +1,18 @@
+{
+  "arquivos": [
+    "data/layouts/J432/map.bin",
+    "data/maps/CircuitTownFamilyLiving/map.json"
+  ],
+  "Normal": {
+    "rom_sha256": "a360975ea76092f8dd48ac118a7c516d5a2da6f51def25fd7caebeec7719e8ec",
+    "parent_sha256": "b31d5f701faf4ea2afba769577903c1c130c3a54f08e4b30c41a25b0a5fda6df",
+    "Normal_sha256": "2ff8364ef39bccbb0d2cc11360a0729c63b73a1215afaf5a7fda45540b84763d",
+    "Normal-volta_sha256": "eabd0d1efa47c110d58213616fd39fd93a8eb4d069f5ff81b385d3261278b0d1"
+  },
+  "Hard": {
+    "rom_sha256": "b99b6d2170284420a2922c949cf1b9e8dd91f51dcfd7ce39ac4e3ce964b886df",
+    "parent_sha256": "7343a91297ac3cfdd6c263ea95b83659c6d0d146f7ec1e440decdbf14613a105",
+    "Hard_sha256": "446c06389b6ebc1c4a6c6f764d82ceda565b759a5e2f91da4f1feabe78acd942",
+    "Hard-volta_sha256": "c16041bcb470ea2cff6f6dfa0e34b3b59c99215c03f835520d3dc66b51d7bd1a"
+  }
+}
