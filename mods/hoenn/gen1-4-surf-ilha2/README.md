@@ -43,3 +43,33 @@ O ensaio prepara duas partidas na versão anterior, com posicionamento inicial, 
 O percurso no emulador fica restrito à Ilha 2. Para as rotas que tiveram só o desenho alterado, conferimos a grade das ROMs e o mapa aberto no menu. Os [relatórios da ferramenta](../../../Aqui/provas-gen1-4/ia3/padroes-tiles/README.md) incluem o ensaio histórico sobre o #314. As capturas desta pasta usam o #323 e a nova montagem.
 
 O [relatório de navegador do #324](provas/browser-324.json) corresponde às ROMs desta camada. O #321 acrescentou a restauração de Water Path depois dela. Para testar o #324 isoladamente, use as ROMs em OUT/roms geradas pelo comando de montagem acima.
+
+## Parte 1 após o #331
+
+A montagem de `b447e07c` inclui Water Path, as moradias, as passagens sob as coberturas, Dewford e o cais de Cerulean. Para medir se essas mudanças afetaram o porto da Ilha 2, repetimos o percurso com os mesmos arquivos `agua-antigo.sav` e `grama-antigo.sav` do #323. O modo `--replay` entra pelo Continue. Ele não reposiciona o treinador nem prepara outra partida.
+
+| Edição | ROM do #324 | ROM do #331 | Capturas, baterias e comandos |
+|---|---|---|---|
+| Normal | `9dac2f76` | `28686e3f` | [Normal](provas/integracao-Normal.zip) |
+| Hard | `e130a0d0` | `5b9bcbd2` | [Hard](provas/integracao-Hard.zip) |
+
+Cada ZIP separa as execuções em `324/` e `331/`. Cada pasta tem o registro do mGBA, três gravações novas e 17 PNGs nativos. O teste confere as identidades das ROMs e dos saves, os 26 movimentos do percurso iniciado no mar, os dois do percurso iniciado na grama, os 11 blocos corrigidos e as 210 casas da câmera salva. Também compara os PNGs entre as duas versões. Os pares incluem o Atlas em 1× e 2×, a Rota 97 e Kindle Road. A prova de campo se limita à Ilha 2.
+
+A câmera guardada no save mudou em duas casas do píer. O #329 liberou a passagem sob o telhado na linha 8 de J633. A partir do mar, a câmera inclui (7,8) e (8,8). A pé, só (8,8) entra na janela. O teste exige os blocos `0x13F1` e `0x13F2` lidos da ROM e confere todas as demais casas contra a gravação do #324.
+
+[Comparação das telas](../../../docs/design/ilha2-atlas/README.md#comparação-após-a-integração) · [Cinco edições no navegador após o #331](provas/browser-331.json). O teste dos downloads atuais lê a margem, os dois canais e os pixels dos dois níveis de zoom diretamente em `roms/`. Ele continua verificando essas áreas quando outra atualização acrescenta uma camada.
+
+Para repetir, use duas pastas com os cartuchos originais dos PRs indicados e uma saída nova. Faça as duas execuções no mesmo período de iluminação do jogo. As capturas antigas noturnas da seção anterior permanecem arquivadas.
+
+```sh
+MOD=mods/hoenn/gen1-4-surf-ilha2
+for ED in Normal Hard
+do
+    python3 "$MOD/provar.py" --replay "$LIB" "$ROM324" "$OUT/324" "$ED"
+    python3 "$MOD/provar.py" --replay "$LIB" "$ROM331" "$OUT/331" "$ED"
+    for IMG in "$OUT/324/$ED/"*.png
+    do
+        cmp "$IMG" "$OUT/331/$ED/${IMG##*/}" || exit 1
+    done
+done
+```

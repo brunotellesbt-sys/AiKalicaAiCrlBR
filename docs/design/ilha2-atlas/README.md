@@ -21,3 +21,11 @@ A faixa azul indica a água entre as praias, ao norte de One Island. A areia e a
 ![Mar entre as praias em 6×](ilha1.png)
 
 O [gerador de comparações](../../../tools/antes_depois.py) ampliou os dois recortes do mapa em 6×. Os cantos em pixels são (94,34)–(202,120) na Rota 97 e (78,30)–(184,122) em Kindle Road, com os limites finais exclusivos.
+
+## Comparação após a integração
+
+À esquerda, #324. À direita, #331. Na primeira linha, o jogador desembarca em Normal. Na segunda, a Hard oferece Surf de volta ao mar. As 17 telas de cada edição coincidem entre as duas montagens, com os mesmos saves iniciais e a mesma iluminação.
+
+![Desembarque e volta ao mar no mGBA, em 2×](integracao.png)
+
+[Originais, comandos e saves de Normal](../../../mods/hoenn/gen1-4-surf-ilha2/provas/integracao-Normal.zip) · [Originais, comandos e saves de Hard](../../../mods/hoenn/gen1-4-surf-ilha2/provas/integracao-Hard.zip)

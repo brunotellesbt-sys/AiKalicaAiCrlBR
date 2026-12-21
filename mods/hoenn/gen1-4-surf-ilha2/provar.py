@@ -201,5 +201,26 @@ def run(lib, base, new, folder, ed):
     (folder / "campo.json").write_text(json.dumps(record, indent=1) + "\n")
 
 
+def replay(lib, carts, folder, ed):
+    """Repetir apenas o Continue com os dois saves originais da Ilha 2."""
+    folder = folder / ed
+    folder.mkdir(parents=True)
+    old = HERE / "provas" / ed
+    cart = carts / f"Pokemon-Journey-Gen1-4-{ed}.gba"
+    c = bridge(lib)
+    record = {"rom": digest(cart), "origem": {}, "casos": {}}
+    for tag, xy, mode in [("agua", (14, 15), 8), ("grama", (15, 13), 1)]:
+        battery = old / f"{tag}-antigo.sav"
+        record["origem"][battery.name] = digest(battery)
+        prefix = f"{tag}-depois"
+        row = record["casos"][prefix] = {"passos": [], "telas": {}, "baterias": {}}
+        play(c, cart, battery, folder, prefix, row, "depois", xy, mode, None, tag)
+        assert digest(battery) == record["origem"][battery.name]
+    (folder / "campo.json").write_text(json.dumps(record, indent=1) + "\n")
+
+
 if __name__ == "__main__":
-    run(*(Path(a).resolve() for a in sys.argv[1:5]), sys.argv[5])
+    if sys.argv[1] == "--replay":
+        replay(*(Path(a).resolve() for a in sys.argv[2:5]), sys.argv[5])
+    else:
+        run(*(Path(a).resolve() for a in sys.argv[1:5]), sys.argv[5])

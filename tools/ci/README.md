@@ -14,14 +14,17 @@ também as provas históricas, os testes, o Chromium e o mGBA.
 
 ## Prazo do job de Surf
 
-O [job de Surf](../../.github/workflows/sea-routes.yml) dispõe de 20 minutos
-para completar todas as etapas. O prazo anterior de 10 minutos interrompeu
-a [execução do #265](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50033591578/attempts/1)
-durante a validação no navegador e a
-[execução do #266](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50034639001/attempts/1)
-nas travessias de Surf, após a instalação do mGBA. A alteração mantém os controles de rede,
-os testes, o envio das provas e o fluxo de publicação do Pages.
-Uma execução interrompida continua sem comprovar a aprovação.
+O [job de Surf](../../.github/workflows/sea-routes.yml) dispõe de 35 minutos.
+Na [execução do #331](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50723498159/job/156520903717),
+os 1.448 testes de Hoenn levaram 910 segundos. Quando o limite de 20 minutos
+interrompeu a instalação do mGBA, o navegador e a montagem do site já tinham
+passado. Ainda faltavam as travessias de Surf e a repetição dos testes marítimos.
+
+O limite anterior de 10 minutos já havia interrompido as execuções do
+[#265](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50033591578/attempts/1)
+e do [#266](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50034639001/attempts/1).
+O novo prazo vale para o job inteiro. Os limites de rede e as etapas de
+validação permanecem iguais. Uma execução cancelada continua sem aprovação.
 
 Execute o teste do configurador na raiz do projeto. Ele usa uma cópia temporária do APT.
 
