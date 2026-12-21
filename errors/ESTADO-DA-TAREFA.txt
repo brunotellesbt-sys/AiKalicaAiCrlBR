@@ -1,3 +1,9 @@
+**21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #330, Normal `2a930fd8` e Hard `651facb4`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
+
+> Contorno de cinnabar tá um pouquinho só esquisito.
+
+Interpretação adotada pela L2 · Curva das pedrinhas na junção das Rotas 21 Sul e 20. O aviso de água bloqueada além da curva foi conferido no mGBA em ambas as edições. [Provas](../Aqui/l2-curva/README.md).
+
 **21/12/2026 · L2 · [Ponte de Dewford e passagem de Cinnabar](../Aqui/l2-praia/README.md)** · Base #329, `345eade`. Gen 1–4 Normal `2865acfd`, Hard `3f151d32`.
 
 > Tile de praia defeituoso em dewford ao lado da ponte, cinnabar está sem espaço pra trafegar sem surf acima do museu.

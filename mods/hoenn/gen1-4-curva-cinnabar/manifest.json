@@ -1,0 +1,18 @@
+{
+  "arquivos": [
+    "data/layouts/J511/map.bin",
+    "data/layouts/J621/map.bin"
+  ],
+  "Normal": {
+    "rom_sha256": "2a930fd8cabf9760b56a4635f49a70914e018a969b5869b49ee9e2c9e27c2114",
+    "parent_sha256": "2865acfdf178997377fbf4e4bfa03bf7c509759ecec16738f49dacc0acaf65db",
+    "Normal_sha256": "1293cc015b75d6afa928d2e3f686fb9c915c728403f7f88ae4687b214ecea6c8",
+    "Normal-volta_sha256": "cec06c5a2d59cb8db9f4160891c5b585579151620138aca4a69634b6aa9e5c35"
+  },
+  "Hard": {
+    "rom_sha256": "651facb44ab0b0b2baba92711f29a3f66e4cf5db320e8fcd782668617e988d97",
+    "parent_sha256": "3f151d327af6fad195f88b495bd06912870f4fa2629aed914455108c4a24aca6",
+    "Hard_sha256": "0f4ad27c0b7ee2f0f6a8ec6fc91b1861f15c8f518e353de6fff78121ef95aa99",
+    "Hard-volta_sha256": "fc1b84f6a3831fd25f8ff94f01577689b5e500754eaa3b7b5f71b7130316c324"
+  }
+}

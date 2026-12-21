@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #330, Normal `2a930fd8` e Hard `651facb4`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.
+
 **21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. J23 usa três blocos da banca e a curva acima dela. J489 usa o filtro de mar aberto. J489 e J511 receberam o contorno do caminho a pé. Os 11.649 arquivos do ZIP conferem com as duas ROMs.
 
 **21/12 · L2 · [Passagens atrás de telhados, copas e toldo](../mods/hoenn/gen1-4-telhados/README.md)** · Gen 1–4 Normal `2456aac5` e Hard `9a51778a`. 26 grades, 258 casas com o mesmo desenho. Conservar o piso sob as copas, a água nos portos com Surf e a continuidade da margem sob o ginásio de Cinnabar. [Passagens no mGBA](../Aqui/provas-ia2-gen1-4/telhados/README.md) · [Inventário e 44 revanches](../Aqui/l2-moradias/README.md).
