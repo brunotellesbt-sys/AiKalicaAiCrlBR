@@ -144,7 +144,7 @@ def market(game, buf):
 
 
 def family_access(game, buf):
-    """Na base #330 a porta 5 ainda era a única entrada da segunda família.
+    """Na base #331 a porta 5 ainda era a única entrada da segunda família.
 
     Ligar as duas salas existentes até a integração dos andares da L1 (#328).
     Os pisos J59 e J60 são compartilhados com outras cidades. Desenhar a
@@ -206,7 +206,7 @@ def prepare(game):
         raise ValueError("Sem espaço para a orla")
     pack_into(f"<{1+len(values)}I", buf, table, len(values), *sorted(values))
     hook = run_path(str(HERE.parent / "gen1-4-praias/hooks.py"))["compile_hook"]
-    code = hook(0, 0x47AA00, HERE / "continuar.c")
+    code = hook(0, 0x47A600, HERE / "continuar.c")
     with TemporaryDirectory() as tmp:
         run(["arm-none-eabi-as", HERE / "rota.s", "-o", "gps.o"], cwd=tmp, check=True)
         run(
@@ -225,7 +225,7 @@ def prepare(game):
         gps = (Path(tmp) / "gps.bin").read_bytes()
     call = common["call"]
     for site, old, start, limit, data in (
-        (0x46E036, 0x47AA00, RESUME, GPS, code),
+        (0x46E036, 0x47A600, RESUME, GPS, code),
         (0x46E010, 0x51ED00, GPS, SHOP, gps),
     ):
         if len(data) > limit - start or buf[site : site + 4] != call(old, site):
@@ -259,12 +259,12 @@ def build(base, out):
 
     raw = migrar.pair(base)
     manifest = json.loads(
-        (HERE.parent / "gen1-4-praia-dewford/manifest.json").read_bytes()
+        (HERE.parent / "gen1-4-cerulean-cais/manifest.json").read_bytes()
     )
     if any(
         sha256(b).hexdigest() != manifest[ed]["rom_sha256"] for ed, b in raw.items()
     ):
-        raise ValueError("Use as ROMs do #330")
+        raise ValueError("Use as ROMs do #331")
     game, hard = migrar.common(raw)
     entries = grid(game)
     if entries != grid(hard):

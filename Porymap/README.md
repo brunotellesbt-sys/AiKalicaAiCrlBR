@@ -1,6 +1,8 @@
 # Journey Gen 1–4 no Porymap
 
-**[Ever Grande e Rotas 127 e 128](../docs/design/ever-grande/README.md)** · Gen 1–4 Normal `cf209f63` e Hard `ebf324d0`. O Poké Mart fica à direita do ginásio, entre a residência e o Centro. A escada interna da residência dá acesso à segunda família. No mar, uma fileira de pedras marca a saída do canal. Use o Continue do jogo ao atualizar.
+**[Ever Grande e Rotas 127 e 128](../docs/design/ever-grande/README.md)** · Gen 1–4 Normal `17742227` e Hard `fb89cd60`. O Poké Mart fica à direita do ginásio, entre a residência e o Centro. A escada interna da residência dá acesso à segunda família. No mar, uma fileira de pedras marca a saída do canal. Use o Continue do jogo ao atualizar.
+
+**[Cerulean Port](../docs/design/cerulean-cais/README.md)** · Gen 1–4 Normal `28686e3f` e Hard `5b9bcbd2`. Rota 25, J516. O projeto mantém o cais e a porta. Os blocos 2EA e 2EB combinam as pedras com a encosta. Os blocos 31F a 327 ajustam os encontros da água com a encosta e a grama. A câmera prolonga o mar além da grade na ROM.
 
 **21/12 · L2 · [Dewford e Cinnabar](../mods/hoenn/gen1-4-praia-dewford/README.md)** · Gen 1–4 Normal `2865acfd` e Hard `3f151d32`. J23 usa três blocos da banca e a curva acima dela. J489 usa o filtro de mar aberto. J489 e J511 receberam o contorno do caminho a pé. Os 11.649 arquivos do ZIP conferem com as duas ROMs.
 

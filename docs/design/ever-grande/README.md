@@ -1,6 +1,6 @@
 # Ever Grande e Rotas 127 e 128
 
-Gen 1–4 no mGBA. A base do #330 fica à esquerda e a edição do Poké Mart à direita. As capturas usam o mesmo enquadramento em cada par.
+Gen 1–4 no mGBA. A base do #331 fica à esquerda e a edição do Poké Mart à direita. As capturas usam o mesmo enquadramento em cada par.
 
 [Montagem](../../../mods/hoenn/gen1-4-ever-grande/README.md) · [Originais](originais/) · [Normal](../../../mods/hoenn/gen1-4-ever-grande/provas/Normal.zip) · [Hard](../../../mods/hoenn/gen1-4-ever-grande/provas/Hard.zip)
 
