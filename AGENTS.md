@@ -1,3 +1,5 @@
+**IA 5 · [Porto de Circuit Town e recifes de Hoenn](mods/hoenn/gen1-4-recifes-sul/README.md)** · Gen 1–4 Normal `aff05a6c` e Hard `22e17447`. Aplicar `gen1-4-recifes-sul` após o #349. Preservar a cerca e a colisão do beiral em J516, a horizontal da 127 e as seis colunas livres do canal da 126. [Comparações](docs/design/recifes-sul/README.md).
+
 **B2 · [Eventos obrigatórios nos 24 ginásios](mods/hoenn/gen1-4-eventos-obrigatorios/README.md)** · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](Aqui/eventos-obrigatorios/README.md).
 
 **IA 6 · [Circuit Town · Fachadas e mesa](docs/design/circuit-acabamento/README.md)** · Gen 1–4 Normal `a360975e` e Hard `b99b6d21`. Após o #347, aplicar `gen1-4-circuit-acabamento`. Preservar as duas portas sem marquise, a fileira de trás do Centro em J432 e a bolsa em (8,4) na sala 96.108.
