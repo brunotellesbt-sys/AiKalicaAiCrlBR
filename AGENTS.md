@@ -1,3 +1,5 @@
+**IA 5 · [Prevenção de travamentos](docs/design/retorno-mirage/README.md#prevenção-de-novos-travamentos-após-o-351)** · Mantido o par Gen 1–4 do #351. A publicação confere o código das falas opcionais, as fichas de treinadores e a memória fixa do mapa. Ao realocar essas estruturas, revisar `tools/hoenn/gen1_4_stability.py` e repetir a abordagem de Rodney seguida do zoom nas duas edições.
+
 **IA 5 · [Retorno na Rota 90 e batalha de Rodney](mods/hoenn/gen1-4-retorno-mirage/README.md)** · Gen 1–4 Normal `2c7c4f98` e Hard `d78df0ee`. Aplicar `gen1-4-retorno-mirage` após o #350. Manter as duas saídas oeste de 94.25 separadas e a grade em `0x122BE00`. As antigas tabelas de falas opcionais compartilham espaço com gráficos e mapas. [Antes e depois](docs/design/retorno-mirage/README.md)
 
 **IA 5 · [Porto de Circuit Town e recifes de Hoenn](mods/hoenn/gen1-4-recifes-sul/README.md)** · Gen 1–4 Normal `aff05a6c` e Hard `22e17447`. Aplicar `gen1-4-recifes-sul` após o #349. Preservar a cerca e a colisão do beiral em J516, a horizontal da 127 e as seis colunas livres do canal da 126. [Comparações](docs/design/recifes-sul/README.md).

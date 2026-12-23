@@ -23,7 +23,50 @@ sys.path[:0] = [str(HERE.parent / folder) for folder in
 from test_services import Services
 
 
-def run(lib, src, out, ed, tag):
+def heap_free(c):
+    """Ler a lista circular de blocos do jogo, sem mudar os tamanhos."""
+    first = address = c.read32(0x03001574)
+    seen, free = set(), []
+    while address not in seen:
+        assert 0x0201960C <= address < 0x02035B0C
+        assert c.read16(address + 2) == 0xA3A3, hex(address)
+        seen.add(address)
+        if not c.read8(address) & 1:
+            free.append(c.read32(address + 4) & 0x3FFFF)
+        address = c.read32(address + 12)
+    assert address == first and free
+    return {"bytes": sum(free), "largest": max(free)}
+
+
+def check_zoom(g, c, cycles, photo):
+    from validate_atlas_approved_routes import capture_atlas
+
+    symbols = sea["SYM"]
+    state = symbols["sJourneyWorldMap"]
+    samples = []
+    start = g.location(), g.position()
+
+    def check_screen(name):
+        assert c.read32(state) == 0x0203BF00
+        if name == "atlas-2x":
+            assert c.read32(0x0203BF00 + 0x814) == 0x0203C800
+        if not samples:
+            photo(name)
+
+    for _ in range(cycles):
+        capture_atlas(dict(lib=c, s=symbols, press=lambda k: g.press(k, 2, 40),
+                           step=lambda n: c.frames(n, 0), picture=check_screen))
+        g.press(2, 2, 200)
+        g.press(2, 2, 90)
+        assert not c.read32(state) and g.surfing() and g.unlocked()
+        assert (g.location(), g.position()) == start
+        samples.append(heap_free(c))
+    if samples[-1]["bytes"] < samples[0]["bytes"]:
+        raise AssertionError(samples)
+    return samples
+
+
+def run(lib, src, out, ed, tag, cycles=0):
     c = ctypes.CDLL(str(Path(lib).resolve()))
     c.image.restype = ctypes.c_void_p
     c.read32.restype = ctypes.c_uint32
@@ -163,6 +206,11 @@ def run(lib, src, out, ed, tag):
     else:
         photo("erro")
         raise AssertionError("Rodney não liberou o jogador")
+    if int(cycles) > 0 and tag == "depois":
+        log["zoom"] = check_zoom(g, c, int(cycles), photo)
+        path("RL")
+        assert g.surfing()
+        photo("retorno-zoom")
     c.stop()
     (folder / "run.json").write_text(json.dumps(log, indent=2) + "\n")
 

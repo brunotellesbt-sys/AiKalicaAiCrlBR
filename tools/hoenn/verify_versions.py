@@ -61,7 +61,9 @@ def verify(directory,require_seal=True):
         assert all(at<=i<at+4 or 0xA0<=i<0xAC or i==0xBD for i in differences)
     if directory.resolve()==(ROOT/'mods/hoenn/versions').resolve():
         from gen1_4_downloads import verify_downloads
+        from gen1_4_stability import verify_pair
         verify_downloads(ROOT, info['variants'])
+        verify_pair(ROOT/'roms')
     if info.get('validation_scope')=='atlas-surf-layout':
         from verify_atlas_functional_release import verify_update
         verify_update(directory,info)

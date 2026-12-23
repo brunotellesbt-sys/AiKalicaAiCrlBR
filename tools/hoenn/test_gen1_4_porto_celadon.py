@@ -98,7 +98,14 @@ class Porto(TestCase):
                 json.loads(z.read(f"data/maps/JourneyCeladon{k}/map.json"))
                 for k in ("Channel", "Harbor")
             ]
-            self.assertEqual(len(channel["object_events"]), 4)
+            # Quatro encontros originais e quatro da expansão das ilhotas.
+            swimmers = channel["object_events"]
+            self.assertEqual(
+                [(e["journey_local_id"], e["x"], e["y"]) for e in swimmers],
+                [(1, 11, 24), (2, 21, 35), (3, 15, 51), (4, 42, 61),
+                 (5, 17, 19), (6, 28, 31), (7, 23, 44), (8, 22, 62)],
+            )
+            self.assertTrue(all(e["trainer_type"] == "TRAINER_TYPE_1" for e in swimmers))
             self.assertEqual(
                 [npc["graphics_id"] for npc in room["object_events"]],
                 ["OBJ_EVENT_GFX_49"],

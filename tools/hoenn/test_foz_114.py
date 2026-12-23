@@ -8,8 +8,10 @@ from pathlib import Path
 from runpy import run_path
 from struct import unpack_from
 import subprocess
+import sys
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 from zipfile import ZipFile
 
 from PIL import Image
@@ -19,7 +21,11 @@ from water_path_saves import ROOT, EDITIONS, PAYLOAD, digest, slots
 PROOF = ROOT / "Aqui/provas-gen1-4/ia3/rota114/braco"
 PACK = PROOF / "prototipo"
 PUBLIC = run_path(str(ROOT / "mods/hoenn/gen1-4-foz/montar.py"))
-M = run_path(str(PACK / "montar.py"))
+# O protótipo arquivado tem seu próprio terreno.py. Isolar o nome durante
+# a carga para não substituir a versão usada pelas ilhotas e Circuit Town.
+with patch.dict(sys.modules), patch.object(sys, "path", sys.path.copy()):
+    sys.modules.pop("terreno", None)
+    M = run_path(str(PACK / "montar.py"))
 GROUPS = run_path(str(ROOT / "Aqui/alerta-visual-234/ia1/grupos.py"))
 PINS = {
     "Normal": "7833302502e7ded079830fa313cabaf479ae81533ee330b176bd706dedc65a53",
