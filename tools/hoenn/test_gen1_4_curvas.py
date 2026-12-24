@@ -1,6 +1,7 @@
 """Verify the actual downloads. Do not accept a different sand tile of the same height."""
 
 import json
+from struct import unpack_from
 import sys
 import unittest
 from pathlib import Path
@@ -9,8 +10,26 @@ ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-curvas-praia"
 sys.path.insert(0, str(PACK))
 from curvas import EDITIONS, NE, NW, SAND, attribute, digest, install
-from fachadas import caves, mountain, terrain
-from gen1_4_downloads import CURRENT
+from fachadas import caves, header, mountain, pointer, terrain
+from gen1_4_downloads import CURRENT, rom_at_layer
+
+
+def foam_grid(data, room, grid):
+    # Os três cantos junto à grama conservam a espuma NO no quadrante
+    # superior esquerdo. Conferir a arte e o comportamento antes de contar.
+    result = grid.copy()
+    layout = pointer(data, header(data, room))
+    bank = pointer(data, layout + 20)
+    for point, tile in grid.items():
+        if tile not in (0x3358, 0x3335, 0x3280):
+            continue
+        index = (tile & 1023) - 640
+        top = unpack_from("<H", data, pointer(data, bank + 12) + 16 * index)[0]
+        if top == 0x4DAD:
+            if data[pointer(data, bank + 16) + 4 * index] != 0x21:
+                raise ValueError(("Broken sand behavior", room, point))
+            result[point] = NW
+    return result
 
 
 def check_north(grid):
@@ -41,18 +60,27 @@ class NorthShore(unittest.TestCase):
         records = json.loads((PACK / "manifest.json").read_bytes())
         for ed in EDITIONS:
             data = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            # As ilhotas ganharam grama e curvas no lugar da areia lisa.
+            # Conferir cada mudança pela posição exata, sem liberar tiles
+            # de grama ou contorno arbitrários ao redor das montanhas.
+            original = rom_at_layer(ROOT, ed, "gen1-4-moradias")
+            trimmed = rom_at_layer(ROOT, ed, "gen1-4-circuit-inicio")
             previous = bytearray(data)
             for n, room in caves().items():
                 w, _, grid, start, _ = terrain(data, room)
-                counts = check_north(grid)
+                counts = check_north(foam_grid(data, room, grid))
+                sand = terrain(original, room)[2]
+                expected = terrain(trimmed, room)[2]
                 # Include the other nine beaches, especially Moon-Dream (13).
                 mountain_cells = mountain(grid)
                 for x, y in mountain_cells:
                     for i in range(-2, 3):
                         for j in range(-2, 3):
                             if (x + i, y + j) not in mountain_cells:
+                                point = x + i, y + j
+                                self.assertEqual(grid[point], expected[point], (ed, room, point))
                                 self.assertIn(
-                                    grid[x + i, y + j],
+                                    sand[point],
                                     (
                                         0x310D,
                                         0x3114,
@@ -84,7 +112,7 @@ class NorthShore(unittest.TestCase):
     def test_west_and_east_flat_or_reversed(self):
         data = (ROOT / "roms/Pokemon-Journey-Gen1-4-Normal.gba").read_bytes()
         for room in caves().values():
-            grid = terrain(data, room)[2]
+            grid = foam_grid(data, room, terrain(data, room)[2])
             for xy, tile in grid.items():
                 if tile in (NW, NE):
                     for wrong in (SAND, NE if tile == NW else NW):

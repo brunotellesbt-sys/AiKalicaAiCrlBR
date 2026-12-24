@@ -391,6 +391,8 @@ def decor(i, kind):
         if i == 0:
             d.ellipse((2, 11, 14, 14), 1)
             d.rounded_rectangle((4, 3, 12, 12), 3, 6, 1)
+            # Pillow 11 deixa a coluna central vazia neste retângulo de largura ímpar.
+            d.line((8, 5, 8, 11), 6)
             d.line((5, 6, 6, 4, 10, 4), 9)
             d.line((6, 8, 10, 8), 8)
         elif i in (1, 3):
