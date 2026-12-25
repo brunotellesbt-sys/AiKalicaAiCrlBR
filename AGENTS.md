@@ -3,6 +3,8 @@
 >
 > Cada mudança no jogo deve chegar aos arquivos jogáveis de [`roms/`](roms/README.md#entrega-de-cada-pr) no mesmo PR. Para Gen 1–4, reconstruam Normal e Hard sobre a última main, atualizem os dois `.gba`, as somas e o guia. Comparem cada download do menu com o arquivo da pasta e testem ambos com `tools/hoenn/gen1_4_stability.py`. Incluam links e hashes no PR. Se a montagem for idêntica, registrem o motivo e o último PR que alterou os binários. Repitam após resolver conflitos.
 
+**IA 1 · [Pesca com um toque](docs/design/pesca/README.md)** · Gen 1–4 Normal `6924ac68` e Hard `a10adbca`. Após o #354, aplicar [`gen1-4-pesca`](mods/hoenn/gen1-4-pesca/README.md). Manter 120 quadros para responder e uma única fisgada nas três varas.
+
 **IA 5 · [Prevenção de travamentos](docs/design/retorno-mirage/README.md#prevenção-de-novos-travamentos-após-o-351)** · Mantido o par Gen 1–4 do #351. A publicação confere o código das falas opcionais, as fichas de treinadores e a memória fixa do mapa. Ao realocar essas estruturas, revisar `tools/hoenn/gen1_4_stability.py` e repetir a abordagem de Rodney seguida do zoom nas duas edições.
 
 **IA 5 · [Retorno na Rota 90 e batalha de Rodney](mods/hoenn/gen1-4-retorno-mirage/README.md)** · Gen 1–4 Normal `2c7c4f98` e Hard `d78df0ee`. Aplicar `gen1-4-retorno-mirage` após o #350. Manter as duas saídas oeste de 94.25 separadas e a grade em `0x122BE00`. As antigas tabelas de falas opcionais compartilham espaço com gráficos e mapas. [Antes e depois](docs/design/retorno-mirage/README.md)
