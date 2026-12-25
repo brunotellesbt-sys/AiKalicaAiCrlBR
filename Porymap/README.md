@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**L1 · [Surf no sul de Hoenn](../docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `87e2652d` e Hard `ca257193`. Após o #355, aplicar [`gen1-4-sul-hoenn`](../mods/hoenn/gen1-4-sul-hoenn/README.md). Manter J1573 no banco de Hoenn. As saídas removidas ficam fechadas em J9, J44, J263, J319 e J1570. Os layouts J1576–J1580 ficam reservados para compatibilidade com saves.
+
 **B2 · [Eventos obrigatórios nos 24 ginásios](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md)** · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](../Aqui/eventos-obrigatorios/README.md). Foram importados os oito guias adicionais e os novos pontos de duelo. Os scripts de retorno atualizam a presença ao retomar a partida. O ZIP foi exportado das duas ROMs finais. Manter os scripts, as posições e as edições sincronizados no mesmo PR.
 
 **[Circuit Town no Atlas](../mods/hoenn/gen1-4-circuit-marcador/README.md)** · Gen 1–4 Normal `b31d5f70` e Hard `7343a912`. Após o #346, manter só o quadrado da vila em (83,6) nas duas escalas. [Mapa atualizado](../mods/hoenn/gen1-4-circuit-marcador/atlas.png).
@@ -149,8 +151,8 @@ Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonCha
 | Mapas em 100 grupos | 2.127 |
 | Layouts distintos, com grades e bordas | 1.751 |
 | Conjuntos gráficos no editor | 186 |
-| Conexões entre mapas | 1.784 |
-| Objetos, portas, gatilhos de posição e eventos de cenário | 5.140 + 3.368 + 680 + 1.476 |
+| Conexões entre mapas | 1.768 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 5.148 + 3.368 + 680 + 1.476 |
 | Pontos de retorno após derrota | 43 |
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |

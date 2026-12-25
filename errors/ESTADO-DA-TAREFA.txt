@@ -1,3 +1,11 @@
+**L1 · [Surf no sul de Hoenn](../docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `87e2652d` e Hard `ca257193`. Após o #355, aplicar [`gen1-4-sul-hoenn`](../mods/hoenn/gen1-4-sul-hoenn/README.md).
+
+> Veja se tem algum branch lá? Tinha pedido isso pra outra ia, mas ela não terminou. Primeira foto, exclua essa rota no big map e no jogo. Onde está o cursor com quadrado vermelho. Segunda foto, que isso? Terceira foto, essa rota abaixo também não é necessária, a de cima já é suficiente pra chegar aos locais conectados.
+
+Na 90, use Surf para a direita a partir de 94.27 (27,16). A câmera convertia os recifes de Hoenn em flores e repetia partes de outros tiles nos vazios. Corrigimos as quatro projeções e a água acima e abaixo de J1573. Conferir no mGBA entrando dos dois lados.
+
+A primeira foto foi interpretada como o ramal horizontal da 128 para Ever Grande. A terceira é a saída da 131 (29,36) para a antiga 42. Retiramos as duas ligações do jogo e do Atlas em 1× e 2×. Os dois nadadores seguem nas rotas de cima. Oito saves de menu por edição cobrem o Continue sobre os antigos trechos e na 90. Os trajetos completos até os destinos foram conferidos pela grade. As provas no emulador cobrem as divisas editadas.
+
 **IA 1 · [Pesca com um toque](../docs/design/pesca/README.md)** · Gen 1–4 Normal `6924ac68` e Hard `a10adbca`. Após o #354, aplicar [`gen1-4-pesca`](../mods/hoenn/gen1-4-pesca/README.md). Manter 120 quadros para responder e uma única fisgada nas três varas.
 
 > Por que a pesca tá ruim? Eu tô apertando A logo em seguida da mordida e da como se tivesse perdido. Alguma forma de facilitar isso pra mim?

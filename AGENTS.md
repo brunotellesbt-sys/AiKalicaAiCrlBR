@@ -1,3 +1,5 @@
+**L1 · [Surf no sul de Hoenn](docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `87e2652d` e Hard `ca257193`. Após o #355, aplicar [`gen1-4-sul-hoenn`](mods/hoenn/gen1-4-sul-hoenn/README.md). Preservar a rota superior 131–130, o acesso sul de Ever Grande e as seis passagens de J1573. Não reabrir o ramal 128–Ever Grande nem a Rota 42 ao sul de Mirage.
+
 > [!IMPORTANT]
 > **Todas as IAs · [aviso #353](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/353) · ROMs no próprio PR**
 >
