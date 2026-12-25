@@ -1,3 +1,9 @@
+**IA 1 · [Pesca com um toque](../docs/design/pesca/README.md)** · Gen 1–4 Normal `6924ac68` e Hard `a10adbca`. Após o #354, aplicar [`gen1-4-pesca`](../mods/hoenn/gen1-4-pesca/README.md). Manter 120 quadros para responder e uma única fisgada nas três varas.
+
+> Por que a pesca tá ruim? Eu tô apertando A logo em seguida da mordida e da como se tivesse perdido. Alguma forma de facilitar isso pra mim?
+
+A Super Rod aceitava 29 quadros e podia exigir vários acertos. Um toque em 16 quadros seguido de uma segunda mordida sem resposta reproduziu a perda. As duas ROMs de `roms/` agora aceitam A nos deslocamentos 0 a 119. A perda no quadro seguinte, a batalha e a captura com Continue foram conferidas em mGBA com bateria preparada. Os downloads do menu local coincidiram com a pasta. A atualização do menu público depende do merge e da publicação pelo Pages.
+
 **IA 1 · [Menu da Gen 1–4](../docs/design/menu-roms/README.md)** · [aviso #353](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/353)
 
 > Desejo saber por que o pr 352 não fez a atualização nas roms. Reforce com um aviso que todas as ias precisam atualizar as roms da pasta rom no PR. Atualize essas roms do menu por favor via PR com as modificações feitas no PR352.

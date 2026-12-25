@@ -2,6 +2,8 @@
 
 **[Baixar a Gen 1–4](roms/README.md)** · [Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS)
 
+**[Pesca com um toque](docs/design/pesca/README.md)** · Gen 1–4 Normal `6924ac68` e Hard `a10adbca`. Espere **Oh! A bite!** e aperte A uma vez. As três varas dão cerca de dois segundos em velocidade normal.
+
 No [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/), escolha a edição e compare os oito caracteres abaixo de **Download .gba** com o início do SHA-256 na pasta `roms/`. [O que mudou no menu e como conferir a versão](docs/design/menu-roms/README.md).
 
 **[Ginásios extras com um caminho por sala](docs/design/ginasios-unicos/README.md)** · Gen 1–4 Normal `950047e2` e Hard `9d94fc79`. As quatro lutas de cada sala ficam no caminho até o líder. Os 16 ginásios clássicos conservam os desafios. [Downloads](roms/README.md) · [Como continuar um save anterior](mods/hoenn/gen1-4-ginasios/README.md#como-continuar-uma-partida).
