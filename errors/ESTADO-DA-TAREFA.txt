@@ -1,3 +1,9 @@
+**IA 1 · [Menu da Gen 1–4](../docs/design/menu-roms/README.md)** · [aviso #353](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/353)
+
+> Desejo saber por que o pr 352 não fez a atualização nas roms. Reforce com um aviso que todas as ias precisam atualizar as roms da pasta rom no PR. Atualize essas roms do menu por favor via PR com as modificações feitas no PR352.
+
+O #351 alterou as duas ROMs. O #352 verificou as correções e preservou os bytes. A montagem da Gen 1–4 confere os arquivos do menu com `roms/` e repete as verificações do #352. O menu só libera o download validado e informa a versão. As partidas com os downloads públicos Normal `2c7c4f98` e Hard `d78df0ee` passaram por Rodney e oito ciclos de zoom em cada edição. O ensaio usa uma bateria preparada. A publicação do menu no Pages depende do merge e da execução do workflow. Depois da publicação, reconferir o menu público.
+
 **B2 · [Guia dos bloqueios por insígnia](../docs/bloqueios-ginasios-gen1-4.md) · [PR #349](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/349)**
 
 “Os gyms ficaram bloqueados em relação a quais eventos e quantas insígnias? Detalhe”

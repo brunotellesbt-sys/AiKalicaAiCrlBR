@@ -24,7 +24,10 @@
         </select>
       </label>
       <button id="play">Play</button>
-      <a id="download-rom" href="games/Pokemon-Journey-World-Alpha-1.gba" download>Download .gba</a>
+      <div id="download" hidden>
+        <a id="download-rom" download aria-describedby="rom-version">Download .gba</a>
+        <small id="rom-version" aria-live="polite"></small>
+      </div>
       <label>Or open your downloaded .gba <input id="local-rom" type="file" accept=".gba"></label>
     </div>
     <p id="edition-description" hidden>Normal: random IVs. Hard: perfect IVs. Important opponents use competitive moves, maximum EVs and advanced AI in both modes. TESTE: no wild encounters or automatic trainer approaches; talk to trainers to battle. Each edition keeps its own save.</p>

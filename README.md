@@ -1,5 +1,9 @@
 # AiKalicaAiCrlBR
 
+**[Baixar a Gen 1–4](roms/README.md)** · [Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS)
+
+No [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/), escolha a edição e compare os oito caracteres abaixo de **Download .gba** com o início do SHA-256 na pasta `roms/`. [O que mudou no menu e como conferir a versão](docs/design/menu-roms/README.md).
+
 **[Ginásios extras com um caminho por sala](docs/design/ginasios-unicos/README.md)** · Gen 1–4 Normal `950047e2` e Hard `9d94fc79`. As quatro lutas de cada sala ficam no caminho até o líder. Os 16 ginásios clássicos conservam os desafios. [Downloads](roms/README.md) · [Como continuar um save anterior](mods/hoenn/gen1-4-ginasios/README.md#como-continuar-uma-partida).
 
 **[Circuit Town · Gen 1–4](docs/design/circuit-town/README.md)** · Normal `dac12d9b` e Hard `b6371346`. [Fly](docs/design/circuit-fly/README.md) leva à entrada do Centro Pokémon após a primeira visita. No leste da Rota 25, use o PC público à esquerda da casa do Bill. Siga o passeio junto ao lago para chegar ao porto. O [Atlas, a balsa e o SAVE](docs/design/circuit-town-b2/README.md) identificam Circuit Town. A oeste de x=43 continua a Rota 25.
@@ -99,8 +103,6 @@ A leste da portaria da Cycling Road, use Surf ao lado da placa da Rota 18. Ao ch
 **[Rota 114 na Gen 1–4](docs/fallarbor-river.md).** Dá para subir a cachoeira com Waterfall. Para entrar no canal a oeste basta Surf.
 
 **[Pallet, Rota 115 e Water Path](Aqui/provas-ia2-gen1-4/alerta-234/README.md).** Em Pallet, desça ao lado do porto e volte pela abertura entre as árvores. A ponte deixa o jogador visível em Surf. Na Rota 115, a água voltou a ocupar os dois pontos com pedras cortadas. Em Water Path, o Continue recupera quem salvou a pé no mar ou em Surf na grama.
-
-[Gen 1–4 Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Gen 1–4 Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS) · [Guia de downloads](roms/README.md)
 
 Em Saffron, a Equipe Rocket só ocupa a cidade a partir da sexta insígnia de Kanto, com Celadon e as missões regionais concluídas. Os civis voltam após a vitória na Silph.
 

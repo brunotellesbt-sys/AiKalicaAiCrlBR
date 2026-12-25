@@ -9,6 +9,7 @@ let objectUrl;
 const edition = document.querySelector('#edition');
 let editions;
 let defaultAtlas;
+let singleRelease;
 let editionError;
 let editionsReady = loadEditions().catch(showCatalogError);
 
@@ -40,13 +41,20 @@ async function catalogJson(file) {
 function showCatalogError(error) {
   editionError = error;
   play.textContent = 'Retry editions';
-  document.querySelector('#download-rom').hidden = true;
+  document.querySelector('#download').hidden = true;
   status.textContent = error.message;
 }
 
 async function loadEditions() {
   const info = await catalogJson('versions.json');
-  if (info === undefined) return;
+  if (info === undefined) {
+    // Only a legacy single-edition site can offer this download.
+    const legacy = await catalogJson('release.json');
+    if (legacy.edition_catalog) throw new Error('The edition list is unavailable. Please retry.');
+    singleRelease = validateRelease(legacy);
+    showDownload(singleRelease);
+    return;
+  }
   if (info.validated !== true || !Array.isArray(info.variants) || info.variants.length !== 4) {
     throw new Error('The four editions are unavailable.');
   }
@@ -89,10 +97,17 @@ function validateRelease(info) {
 function editionUrl(row) {
   return 'games/' + row.file + '?sha256=' + row.sha256;
 }
+function showDownload(row) {
+  document.querySelector('#download-rom').href = editionUrl(row);
+  const version = document.querySelector('#rom-version');
+  version.textContent = 'SHA-256 ' + row.sha256.slice(0, 8) + '…';
+  version.title = row.sha256;
+  document.querySelector('#download').hidden = false;
+}
 function updateDownload() {
   const row = editions?.find(row => row.file === edition.value);
   if (!row) return;
-  document.querySelector('#download-rom').href = editionUrl(row);
+  showDownload(row);
   const chart = row.atlas?.file === 'atlas-gen1-4.png' ? row.atlas : defaultAtlas;
   if (chart) {
     const link = document.querySelector('#current-atlas');
@@ -110,11 +125,7 @@ async function sha256(bytes) {
 async function release() {
   await editionsReady;
   if (editionError) throw editionError;
-  if (editions) return editions.find(row => row.file === edition.value);
-  const response = await fetch('games/release.json', { cache: 'no-store' });
-  if (!response.ok) throw new Error('The release is unavailable. You can open a downloaded .gba file instead.');
-  const info = await response.json();
-  return validateRelease(info);
+  return editions ? editions.find(row => row.file === edition.value) : singleRelease;
 }
 
 async function launch(localFile) {
@@ -201,7 +212,6 @@ play.addEventListener('click', async () => {
   editionsReady = loadEditions().catch(showCatalogError);
   await editionsReady;
   if (!editionError) {
-    document.querySelector('#download-rom').hidden = false;
     play.textContent = 'Play';
     status.textContent = editions ? 'Choose an edition, then press Play.' : '';
   }
