@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**IA 1 · [Menu da Gen 1–4](../docs/design/menu-roms/README.md)** · [aviso #353](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/353). Todas as IAs devem incluir no mesmo PR as duas ROMs atualizadas quando o jogo mudar. Após o #352, os downloads Normal `2c7c4f98` e Hard `d78df0ee` reproduzem o #351. A montagem do menu aplica as verificações de batalhas e zoom aos arquivos de `games/`.
+
 **B2 · [Eventos obrigatórios nos 24 ginásios](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md)** · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](../Aqui/eventos-obrigatorios/README.md).
 
 **IA 1 · [Ginásios extras](../mods/hoenn/gen1-4-ginasios/README.md)** · Gen 1–4 Normal `950047e2` e Hard `9d94fc79`. Após o #344, o player aplica `gen1-4-ginasios`. Os oito bancos exclusivos ocupam `0x122C000–0x125BFFF`. [Galeria e provas](../docs/design/ginasios-unicos/README.md).

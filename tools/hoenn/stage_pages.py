@@ -138,6 +138,9 @@ def stage_current_editions(site, release):
         for row in variants:
             row['sha256'] = profiles[row['file']]['rom_sha256']
         if scope == 'gen1-4-atlas-campaign':
+            # Apply the same battle and zoom checks to the actual Play/Download files.
+            from gen1_4_stability import verify_pair
+            verify_pair(games)
             stage_gen1_4_chart(site, variants)
         atlas = dict(file='atlas-atual.png', sha256=chart_hash)
         release = dict(validated=True, validation_scope=scope,
@@ -176,6 +179,11 @@ def stage(output):
     if (versions/'versions.json').exists():
         from verify_versions import verify as verify_versions,verify_browser
         release, review = stage_current_editions(output, verify_versions(versions))
+        # A temporary 404 on the catalog must not select the old single-ROM build.
+        fallback = games / 'release.json'
+        legacy = json.loads(fallback.read_bytes())
+        legacy['edition_catalog'] = 'versions.json'
+        fallback.write_text(json.dumps(legacy, indent=2) + '\n')
         verify_browser(release, review=review, report_path=browser_evidence(release))
         shutil.copytree(ROOT/'docs',output/'docs',dirs_exist_ok=True)
         if (ROOT/'errors').is_dir():

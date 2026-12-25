@@ -15,11 +15,16 @@ const url = process.env.PLAYABLE_SITE_URL || 'http://127.0.0.1:8770/';
 async function checkCatalogRecovery(browser) {
   const page = await browser.newPage();
   let lists = 0, reviews = 0, launches = 0;
+  let unlock;
+  const pending = new Promise(resolve => { unlock = resolve; });
   const json = (route, data) => route.fulfill({contentType: 'application/json', body: JSON.stringify(data)});
   try {
     // Inject failures only on this page. The real five boots below use the server.
-    await page.route('**/games/versions.json', route => {
-      if (++lists === 1) return route.abort('failed');
+    await page.route('**/games/versions.json', async route => {
+      if (++lists === 1) {
+        await pending;
+        return route.abort('failed');
+      }
       return json(route, manifest);
     });
     if (includesTestEdition) {
@@ -29,7 +34,12 @@ async function checkCatalogRecovery(browser) {
       });
     }
     await page.route('**/games/*.gba*', route => { launches++; return route.abort(); });
-    await page.goto(url);
+    await page.goto(url, {waitUntil:'domcontentloaded'});
+    const download = page.locator('#download-rom');
+    if (await download.isVisible() || await download.getAttribute('href') !== null) {
+      throw new Error('A download was offered before the catalog loaded');
+    }
+    unlock();
     if (includesTestEdition) {
       await page.getByRole('button', {name: 'Retry editions'}).waitFor();
       if (lists !== 2 || reviews !== 2 || await page.locator('#edition-label').isVisible() ||
@@ -46,7 +56,7 @@ async function checkCatalogRecovery(browser) {
         !await page.getByRole('button', {name: 'Play', exact: true}).isEnabled()) {
       throw new Error('Cannot select a Gen 1–4 edition after recovery');
     }
-  } finally { await page.close(); }
+  } finally { unlock(); await page.close(); }
 }
 
 (async () => {
@@ -81,6 +91,24 @@ async function checkCatalogRecovery(browser) {
       await map.close();
     }
     await checkCatalogRecovery(browser);
+    const missing = await browser.newPage();
+    try {
+      await missing.route('**/games/versions.json', route => route.fulfill({status: 404}));
+      await missing.route('**/games/release.json', route => route.fulfill({
+        json: {...releases[0], edition_catalog: 'versions.json'}
+      }));
+      await missing.goto(url);
+      await missing.getByRole('button', {name: 'Retry editions'}).waitFor();
+      if (await missing.locator('#download-rom').isVisible()) throw new Error('Exposed a fallback ROM');
+      // A standalone release without an edition catalog still works.
+      await missing.route('**/games/release.json', route => route.fulfill({json: releases[0]}));
+      await missing.locator('#play').click();
+      const link = missing.locator('#download-rom');
+      await link.waitFor({state: 'visible'});
+      if (await link.getAttribute('href') !== 'games/' + releases[0].file + '?sha256=' + releases[0].sha256) {
+        throw new Error('Incorrect standalone release');
+      }
+    } finally { await missing.close(); }
     const invalid = await browser.newPage();
     await invalid.route('**/games/versions.json',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({...manifest,validated:false})}));
     await invalid.goto(url);await invalid.locator('#play').click();
@@ -115,6 +143,9 @@ async function checkCatalogRecovery(browser) {
       await page.locator('#edition').selectOption(row.file);
       const download = await page.locator('#download-rom').getAttribute('href');
       if(download !== 'games/' + row.file + '?sha256=' + row.sha256)throw new Error('Wrong edition download');
+      const version = page.locator('#rom-version');
+      if (!await version.isVisible() || await version.textContent() !== 'SHA-256 ' + row.sha256.slice(0,8) + '…' ||
+          await version.getAttribute('title') !== row.sha256) throw new Error('Wrong displayed ROM version');
       let downloadHash;
       if (row.max_national === 493 && manifest.validation_scope === 'gen1-4-atlas-campaign') {
         const event = page.waitForEvent('download');

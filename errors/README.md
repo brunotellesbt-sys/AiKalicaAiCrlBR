@@ -1,5 +1,7 @@
 # Registro de erros
 
+**IA 1 · [Menu da Gen 1–4](../docs/design/menu-roms/README.md)** · [aviso #353](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/353). Ao atrasar a resposta de `versions.json`, o link inicial permitia baixar a Alpha antes de escolher a edição. Agora o link só recebe um destino depois da validação. Em sites com catálogo, dois erros 404 também exibem a opção de tentar novamente. O teste do navegador cobre o carregamento, o erro, a recuperação e a versão do arquivo escolhido.
+
 **B2 · [Eventos obrigatórios nos 24 ginásios](../mods/hoenn/gen1-4-eventos-obrigatorios/README.md)** · Gen 1–4 Normal `6884ff30` e Hard `2cd9b0f8`. Aplicar `gen1-4-eventos-obrigatorios` após o #348. Toda pendência no marco atingido fecha as entradas de todas as regiões, inclusive extras e escada do Oak. Preservar as quatro etapas do rival em Circuit Town, Fallarbor, Rune Isle e Lavender Town e as vitórias das baterias antigas. [Provas e limites](../Aqui/eventos-obrigatorios/README.md).
 
 Ao reabrir uma bateria do #348 diante do ginásio extra de Lavender com uma insígnia e Eren pendente, a primeira montagem bloqueava a porta com o guia invisível. Continue restaurava os NPCs ativos da versão antiga. A nova montagem recupera os modelos do guia e do rival e solicita a criação dos objetos no retorno ao campo. A Silph já tem sua própria rotina. Nas duas edições o guia reapareceu sem dar um passo e a vitória no primeiro duelo sobreviveu como `0x6D41`.

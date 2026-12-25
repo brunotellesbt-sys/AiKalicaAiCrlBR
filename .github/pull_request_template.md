@@ -23,7 +23,8 @@ Substitua os campos abaixo. Repita a imagem por assunto. Atualize os links após
 ## Gen 1–4 · [Alerta às seis IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)
 
 - [ ] Revisei a última main, preservei as entregas das outras IAs e conferi Normal e Hard.
-- [ ] Se o jogo mudou, incluí as duas ROMs em `roms/`, o `SHA256SUMS`, a montagem e os testes. Se os hashes ficaram idênticos, expliquei o motivo abaixo.
+- [ ] Todas as IAs · [aviso #353](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/353) · Incluí no próprio PR as ROMs jogáveis atualizadas em `roms/`, o `SHA256SUMS`, a montagem e os testes. Se os arquivos já eram idênticos, expliquei a igualdade e identifiquei o último PR que mudou as ROMs.
+- [ ] Validei batalhas e zoom com `python3 tools/hoenn/gen1_4_stability.py` e comparei os downloads do menu com os dois arquivos finais. Registrei os links e hashes de Normal e Hard.
 - [ ] Atualizei todos os guias afetados, o plano, a continuidade, a integração e o registro da frente. Mantive o histórico separado.
 - [ ] Conferi a [entrega de cada PR](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/main/roms/README.md#entrega-de-cada-pr) e distingui o teste local da publicação no Pages.
 

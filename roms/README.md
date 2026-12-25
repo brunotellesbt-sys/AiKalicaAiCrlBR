@@ -1,5 +1,11 @@
 # ROMs de Pokémon Journey
 
+**Gen 1–4** · [Baixar Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Baixar Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256 completo](SHA256SUMS)
+
+O [menu](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) exibe o início do SHA-256 da edição selecionada. O GitHub mostra na linha de cada arquivo o último commit que mudou seus bytes.
+
+**Conferência após o [#352](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/352)** · O [#351](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/351) corrigiu a batalha de Rodney e o retorno na Rota 90. O #352 acrescentou verificações de batalhas e zoom. A remontagem e os downloads do menu coincidiram com Normal `2c7c4f98` e Hard `d78df0ee`. [Comparações e partidas no mGBA](../docs/design/menu-roms/README.md).
+
 **[Rotas 90, 129 e 130](../docs/design/retorno-mirage/README.md)** · Gen 1–4 Normal `2c7c4f98` e Hard `d78df0ee`. A passagem para as cavernas permite voltar com Surf. A batalha contra Rodney chega ao menu de comandos sem texto corrompido.
 
 **[Porto de Circuit Town e recifes de Hoenn](../docs/design/recifes-sul/README.md)** · Gen 1–4 Normal `aff05a6c` e Hard `22e17447`. A cerca protege a quina do porto. As Rotas 126, 127, 130 e 131 têm recifes contínuos e montanhas completas.
@@ -178,6 +184,8 @@ O [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/) acompanha a úl
 **Conferência do #248.** A IA 5 comparou os dois downloads da [publicação de c718491d](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/49361248044) com os arquivos desta pasta. Os bytes coincidiram. Os [testes de captura e AREA](../Aqui/ia5-camaras-e-treino/habitats-234/COSTA-248.md) mantêm as ROMs e as somas de distribuição intactas.
 
 ## Entrega de cada PR
+
+**Todas as IAs · [aviso #353](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/353)** · Inclua no próprio PR os arquivos jogáveis atualizados, os links e os hashes. Rode `python3 tools/hoenn/gen1_4_stability.py` no par final e confira o SHA-256 de cada download do player. Se o resultado for idêntico, cite o último PR que alterou as ROMs e explique por que os bytes coincidem. Repita a validação ao resolver conflitos.
 
 > [!WARNING]
 > **IA 1, IA 2, IA 3, IA 4, IA 5 e IA 6 · [Alerta permanente #225](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/225)**
