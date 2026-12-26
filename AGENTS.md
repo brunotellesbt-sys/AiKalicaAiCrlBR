@@ -1,3 +1,5 @@
+**L1 · [Surf no sul de Hoenn](docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `3b04876d` e Hard `c92da857`. Após o #355, aplicar [`gen1-4-sul-hoenn`](mods/hoenn/gen1-4-sul-hoenn/README.md). Manter as ligações curtas de Surf 126–89 e 130–91, a rota superior 131–130, o acesso sul de Ever Grande e as seis passagens de J1573. Não reabrir o ramal 128–Ever Grande nem o desvio longo da 42. Preservar a liberação da memória dos gráficos em J1580 ↔ J1570.
+
 > [!IMPORTANT]
 > **Todas as IAs · [aviso #353](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/353) · ROMs no próprio PR**
 >

@@ -1,3 +1,5 @@
+**L1 · [Surf no sul de Hoenn](../docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `3b04876d` e Hard `c92da857`. Após o #355, aplicar [`gen1-4-sul-hoenn`](../mods/hoenn/gen1-4-sul-hoenn/README.md). Manter as ligações curtas de Surf 126–89 e 130–91, a rota superior 131–130, o acesso sul de Ever Grande e as seis passagens de J1573. Não reabrir o ramal 128–Ever Grande nem o desvio longo da 42. Preservar a liberação da memória dos gráficos em J1580 ↔ J1570.
+
 **IA 1 · [Pesca com um toque](../docs/design/pesca/README.md)** · Gen 1–4 Normal `6924ac68` e Hard `a10adbca`. Após o #354, aplicar [`gen1-4-pesca`](../mods/hoenn/gen1-4-pesca/README.md). Manter 120 quadros para responder e uma única fisgada nas três varas.
 
 **IA 1 · [Menu da Gen 1–4](../docs/design/menu-roms/README.md)** · [aviso #353](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/353). Todas as IAs devem incluir no mesmo PR as duas ROMs atualizadas quando o jogo mudar. Após o #352, os downloads Normal `2c7c4f98` e Hard `d78df0ee` reproduzem o #351. A montagem do menu aplica as verificações de batalhas e zoom aos arquivos de `games/`.
