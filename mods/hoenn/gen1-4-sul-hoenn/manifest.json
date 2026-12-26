@@ -1,6 +1,6 @@
 {
   "arquivos": [
-    "data/layouts/J1570/map.bin",
+    "data/layouts/J1503/map.bin",
     "data/layouts/J1576/map.bin",
     "data/layouts/J1577/map.bin",
     "data/layouts/J1578/map.bin",
@@ -8,10 +8,11 @@
     "data/layouts/J1580/map.bin",
     "data/layouts/J263/map.bin",
     "data/layouts/J319/map.bin",
+    "data/layouts/J42/map.bin",
     "data/layouts/J44/map.bin",
     "data/layouts/J9/map.bin",
     "data/maps/EverGrandeCity/map.json",
-    "data/maps/JourneyAtlasSea449/map.json",
+    "data/maps/JourneyAtlasSea382/map.json",
     "data/maps/JourneyAtlasSea455/map.json",
     "data/maps/JourneyAtlasSea456/map.json",
     "data/maps/JourneyAtlasSea456/scripts.inc",
@@ -19,6 +20,7 @@
     "data/maps/JourneyAtlasSea458/map.json",
     "data/maps/JourneyAtlasSea458/scripts.inc",
     "data/maps/JourneyAtlasSea459/map.json",
+    "data/maps/Route126/map.json",
     "data/maps/Route128/map.json",
     "data/maps/Route130/map.json",
     "data/maps/Route130/scripts.inc",
@@ -30,16 +32,16 @@
     "journey/origem.json"
   ],
   "Normal": {
-    "rom_sha256": "87e2652d12277b83c7ab426d673c5cb612067836219357fc488c282535d7a94d",
+    "rom_sha256": "3b04876dfa1305a9583c8cd3d469913fafec18973cb954fc0c9615163f989c7e",
     "parent_sha256": "6924ac68f42e359293527ca4ad8c52f03ee60fe1ae09b034bf21275825b794ec",
-    "Normal_sha256": "be99ecc219e9e07fcbfe23b8bd2bd5afdd2fe1b3d3eb542fb44d55958ac9aeec",
-    "Normal-volta_sha256": "34a61b9e17e36bd878f14513851b761e2d64055dde5b3b0aaec25f871a70a249"
+    "Normal_sha256": "58e8ee0e37a622c887f9bec316718455363fa63c92c3905eb4eba052ea71211b",
+    "Normal-volta_sha256": "901db18146c0ba59e860a327201c1ab3d5df3571ee4c1e2224a9f766bdc76fa8"
   },
   "Hard": {
-    "rom_sha256": "ca2571933357922c8623fb6b68dedf9dbdd54a88bece96649780598d621297b2",
+    "rom_sha256": "c92da85785dbece91023e9cb84bd6fcd06a3a5d3c494de8ed87cd3b16a637665",
     "parent_sha256": "a10adbcaf44cd76adf07c3b8e65957523ec63a1616c471933dbb6c4e6600cc40",
-    "Hard_sha256": "8a08061bd96072c41c0533a9cbd6accf0fa67e6de43f53ca411def72249993d5",
-    "Hard-volta_sha256": "2ab1d32800d6194dc4245468c83813ac1f63e482379a7941ffad0b7c3308ca8b"
+    "Hard_sha256": "0ae1b82663b088055e7ac4941b7abf2674a67aad173b9bb5323edb02d53877cc",
+    "Hard-volta_sha256": "8ae03d107dddbe1fdab9cf0a0e5ac613610308b778088d959d9d8af06d02afb5"
   },
-  "atlas_sha256": "2675b492abafcae48db2dd77edf5f66fa5451e4223faa68de9e7a9019d1be1a7"
+  "atlas_sha256": "d71931d12627b4e2411e85963bc1c6961c9b8a513ba2591fe12c25c1a0972223"
 }

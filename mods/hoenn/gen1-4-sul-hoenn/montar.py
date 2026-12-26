@@ -1,4 +1,4 @@
-"""Recifes da 128, passagem da 90 e retirada do desvio abaixo de Mirage."""
+"""Conexões de Surf, recifes e projeções de câmera no sul de Hoenn."""
 
 from hashlib import sha256
 import json
@@ -17,7 +17,8 @@ import atlas_journey as atlas
 common = run_path(str(HERE.parent / "gen1-4-sem-bases/montar.py"))
 BASE = HERE.parent / "gen1-4-pesca/manifest.json"
 R128, R130, R131, CITY, TURN = (0, 43), (0, 45), (0, 46), (0, 8), (94, 49)
-LOWER = ((95, 96), (94, 56), (94, 57), (94, 58), (94, 59))
+LOWER = ((95, 96), (94, 56), (94, 57), (94, 58))
+R126, R89, BEND = (0, 41), (93, 82), (94, 59)
 REEF, SEA = 0x15F9, 0x1170
 ROM = 0x8000000
 CODE = 0x51FD40
@@ -77,6 +78,20 @@ def remove_links(buf, game, key, others):
         buf[rows : rows + 12 * size] = b"".join(keep).ljust(size * 12, b"\0")
 
 
+def connect_126(buf, game):
+    # Manter a saída sul para 93.97 e toda a divisa leste com a 127.
+    pos = 0x154CB00
+    for src, dst, direction, offset in [(R126, R89, 1, 60), (R89, R126, 2, -60)]:
+        table = pointer(buf, game.headers[src] + 12)
+        (n,) = unpack_from("<I", buf, table)
+        start = pointer(buf, table + 4)
+        rows = buf[start : start + n * 12] + pack("<IiBBxx", direction, offset, *dst)
+        assert pos + len(rows) <= 0x154CD00 and not any(buf[pos : pos + len(rows)])
+        buf[pos : pos + len(rows)] = rows
+        pack_into("<II", buf, table, n + 1, ROM + pos)
+        pos += len(rows)
+
+
 def move_swimmers(buf, game):
     # Mover o registro inteiro, inclusive a equipe e a flag de vitória
     # consultada pelo script original. Preservar os IDs dos demais objetos.
@@ -105,7 +120,6 @@ def chart(buf):
         pixels = atlas.read(buf, z)
         for left, right, y in [
             (96 * z, 118 * z, 99),
-            (117 * z, 119 * z, 98),
             (129 * z, 133 if z == 1 else 265, 96),
         ]:
             for j in range(y * z, (y + 1) * z):
@@ -113,8 +127,16 @@ def chart(buf):
                 assert pixels[i + left : i + right] == bytes([2]) * (right - left)
                 pixels[i + left : i + right] = bytes([1]) * (right - left)
         # Preservar o caminho superior de Pacifidlog à 130. Passar
-        # atrás do ícone do Sky Pillar, sem cobrir a ilha nem criar um
-        # acesso direto à 91. A entrada da 91 agora fica só a leste.
+        # atrás do ícone do Sky Pillar. Completar somente as duas lacunas
+        # no mar, na costa de Sootopolis e logo abaixo de Mirage Island.
+        for x0, x1, y in [(117, 118, 89), (115, 117, 98)]:
+            for j in range(y * z, (y + 1) * z):
+                i = 224 * z * j + x0 * z
+                width = (x1 - x0) * z
+                assert pixels[i : i + width] == (
+                    bytes([3] + [1] * (z - 1)) if y == 89 else bytes([1]) * width
+                )
+                pixels[i : i + width] = bytes([2]) * width
         for j in range(98 * z, 99 * z):
             for x in range(99 * z, 114 * z):
                 i = j * 224 * z + x
@@ -137,6 +159,14 @@ def chart(buf):
         chunk = chunks + (455 + i) * 8
         assert unpack_from("<H", buf, chunk)[0] == group * 256 + n
         buf[chunk + 6 : chunk + 8] = bytes(2)
+    # A curva curta pertence à 91.
+    pos = points + 1042 * 12
+    assert unpack_from("<H", buf, pos)[0] == 0x5E3B
+    buf[pos + 2 : pos + 12] = buf[points + 1032 * 12 + 2 : points + 1033 * 12]
+    buf[pos + 4 : pos + 6] = bytes([115, 98])
+    idx = 0x523280 + 128 * 4 + 59
+    assert buf[idx] == 42
+    buf[idx] = 91
     # O GPS do #332 usava x=129..132 no ramal leste.
     assert buf[0x51ABD2:0x51ABDA] == bytes.fromhex("c908054840187047")
     buf[0x51ABD2:0x51ABDA] = bytes.fromhex("6020000280307047")
@@ -147,8 +177,7 @@ def prepare(src, compiled):
     buf = bytearray(src)
     for k, neighbours in [
         (R131, {LOWER[0]}),
-        (R130, {LOWER[-1]}),
-        (TURN, {LOWER[-1]}),
+        (BEND, {LOWER[-1]}),
         (R128, {CITY}),
         (CITY, {R128}),
     ]:
@@ -156,6 +185,7 @@ def prepare(src, compiled):
     for k in LOWER:
         pack_into("<I", buf, game.headers[k] + 12, 0)
     move_swimmers(buf, game)
+    connect_126(buf, game)
     # A conversão FRLG do corredor foi mantida em quatro projeções no #351.
     # Só preservar a borda de Kanto em 94.51, a oeste da sala larga.
     for a, old, end in [(0x1FEEF78, 57, 56), (0x1FEEF80, 59, 58), (0x1FEEFB8, 67, 65)]:
@@ -167,12 +197,25 @@ def prepare(src, compiled):
     old = set(unpack_from(f"<{count}I", src, s + 4))
     drop = {(45 << 16) | ((x + 7) << 8) | 47 for x in range(-7, 11)}
     assert drop <= old
-    new = sorted(old - drop)
-    pack_into(f"<{count + 1}I", buf, s, len(new), *new, *([0] * len(drop)))
+    # A câmera da 91 perde o canto da 130, um mapa além de J1580.
+    # Projetar os sete recifes de x=36..42, y=39 na margem.
+    corner = {(0x5E31 << 16) | ((x + 7) << 8) | (8 + 7) for x in range(-7, 0)}
+    new = sorted((old - drop) | corner)
+    assert len(new) <= count
+    pack_into(f"<{count + 1}I", buf, s, len(new), *new, *([0] * (count - len(new))))
+    # O adaptador usa o layout, banco de origem e dimensão do banco de destino.
+    for key, layout, bank, frlg in [
+        (BEND, 0x14D73A0, 0x10B9050, 0),
+        (TURN, 0x14D61F0, 0x10B8960, 1),
+    ]:
+        assert game.layouts[game.lids[key]] == layout
+        assert pointer(buf, layout + 16) == bank and buf[layout + 24] == frlg
     code, names = compiled
     assert CODE + len(code) <= 0x51FF80 and not any(buf[CODE : CODE + len(code)])
     buf[CODE : CODE + len(code)] = code
     for site, prev, key in [
+        (0x1A6F50, 0x51AAA0, "graphics"),
+        (0x46E010, 0x51ABA8, "gps"),
         (0x1A7FE2, 0x4E6F64, "resume"),
         (0x151786, 0x47A400, "water"),
     ]:
@@ -194,11 +237,19 @@ def plan(game, k):
         if k in LOWER:
             assert old in (SEA, REEF)
             new = SEA
-        elif k == TURN and x == 0 and 9 <= y <= 14:
-            assert old == 0x112B
-            new = 0x1643
+        elif k == BEND:
+            assert old in (SEA, REEF)
+            new = REEF if x == 15 or (x > 15 and y == 6) else SEA
+        elif k == R126 and 60 <= x <= 67 and y >= 78:
+            assert old == (REEF if y == 78 else 0x1570)
+            new = SEA if 61 <= x <= 66 else REEF
+        elif k == R89 and x <= 6:
+            if x == 0:
+                new = REEF
+            elif y == 0:
+                new = SEA
         elif k in (R130, R131) and y == 39 and old == SEA:
-            new = REEF
+            new = SEA if k == R130 and 27 <= x <= 32 else REEF
         elif (k == R128 and x == 119 or k == CITY and x == 0) and old == SEA:
             new = REEF
         if old != new:
@@ -226,7 +277,7 @@ def build(base, out):
         maps = [Campaign(data) for data in prepared.values()]
         names = set()
         report = ["mapa\tx\ty\tantes\tdepois\n"]
-        for k in (R128, CITY, R131, R130, TURN, *LOWER):
+        for k in (R128, CITY, R131, R130, BEND, R126, R89, *LOWER):
             lid = maps[0].lids[k]
             rows = plan(maps[0], k)
             assert rows and rows == plan(maps[1], k)

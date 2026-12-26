@@ -2,11 +2,41 @@
 
 [Mapa atualizado](../../../mods/hoenn/gen1-4-sul-hoenn/atlas.png) · [Montagem e reprodução](../../../mods/hoenn/gen1-4-sul-hoenn/README.md) · [Originais Normal](../../../mods/hoenn/gen1-4-sul-hoenn/provas/Normal.zip) · [Originais Hard](../../../mods/hoenn/gen1-4-sul-hoenn/provas/Hard.zip)
 
-À esquerda, a Gen 1–4 do #355. À direita, a mesma posição na Normal `87e2652d`. Os arquivos acima contêm as imagens sem ampliação das duas edições, os controles registrados, os hashes e as baterias usadas no Continue. A Hard é `ca257193`.
+## As duas marcas brancas
 
-No recorte do Atlas, observe a ligação curta à direita, junto a Ever Grande, e o traçado abaixo de Mirage Island. O cursor está na 131 para deixar o ramal da 128 visível.
+À esquerda está a [versão anterior do PR #356](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/d1b4f2617cc5ab50857b3fd4bb625eb5da97bde3/mods/hoenn/gen1-4-sul-hoenn/provas/Normal.zip?raw=true). À direita está a Normal `3b04876d`. Em cima, a linha agora chega à costa de Sootopolis. Embaixo, passa logo abaixo de Mirage Island e encontra a Rota 91. A diferença no Atlas se limita a cinco pontos em 1× e aos mesmos pontos ampliados em 2×.
 
-![Comparação ampliada das duas mudanças](mapa.png)
+![Antes e depois das duas ligações de Surf](marcas.png)
+
+A leste de Sootopolis, siga para o sul pela Rota 126. A passagem fica entre os recifes.
+
+![Saída da 126 para a 89](126.png)
+
+Vista da Rota 89 em direção à 126.
+
+![Retorno da 89 para a 126](89.png)
+
+Sob Mirage Island, desça pela 130 e vire à direita. Os recifes fecham a passagem para oeste.
+
+![Trecho curto reaproveitado na curva da 91](curva.png)
+
+A partir da 91, o caminho de volta fica à esquerda. Nesta imagem e na da 130, o lado esquerdo usa a versão anterior do PR.
+
+![Reabertura da passagem oeste da 91](91.png)
+
+![Passagem na margem sul da 130](130.png)
+
+A troca dos gráficos de Hoenn e Kanto deixava memória ocupada. À esquerda, o jogo parou na sétima travessia do #355. À direita, a ROM atual após 30 travessias consecutivas com o mesmo save. A câmera também mantém os sete recifes no alto à esquerda.
+
+![Erro de memória anterior e retorno estável à 91](travessias.png)
+
+## Visão geral do PR
+
+As demais comparações usam o #355 à esquerda e a versão atual à direita. A Hard é `c92da857`. Os arquivos de provas contêm as imagens sem ampliação, os comandos registrados, os hashes e os saves das duas edições.
+
+O cursor fica na 131 para deixar visível a área entre a 128 e Ever Grande.
+
+![Mapa do sul de Hoenn antes e depois](mapa.png)
 
 ## 1 · Rota 128
 
@@ -46,14 +76,6 @@ Na posição da terceira foto, o recife fecha a passagem para o sul.
 
 ![Saída da Rota 131](131.png)
 
-O jogador ainda pode surfar de uma ponta à outra pela água acima da borda.
-
-![Margem sul da 130](130.png)
-
-Na extremidade leste do desvio, a curva da 91 continua levando à caverna.
-
-![Curva na Rota 91](91.png)
-
 Os dois nadadores do antigo trecho estão no caminho superior. Cada um mantém o próprio script de batalha.
 
 ![Nadador transferido para a 131](nadador131.png)
@@ -62,6 +84,6 @@ Os dois nadadores do antigo trecho estão no caminho superior. Cada um mantém o
 
 ## Verificação
 
-- Porymap 6.3.1 com salvamento real e comparação de 11.741 arquivos do projeto. A triagem dos seis recortes de J44, J9, J319, J263, J1570 e J1573 terminou sem alertas.
-- mGBA em cada edição com 76 movimentos ou tentativas na ROM final. A Rota 90 foi percorrida em ambos os sentidos, nas seis faixas de cada ligação. O roteiro compara a entrada anterior com o limite novo e faz a ida e a volta no acesso sul a Ever Grande e na curva para a caverna.
-- Oito saves do menu do #355 por edição foram carregados com Continue. Em todos eles foi possível se mover com Surf. Os testes usam posicionamento inicial por memória e repelente. O acesso entre destinos distantes foi conferido pelas conexões e colisões. O roteiro não repete a campanha nem as batalhas dos nadadores.
+- O Porymap 6.3.1 salvou as grades e a conferência comparou 11.741 arquivos com as duas ROMs. A triagem das passagens em J42, J1503, J263, J1580 e J1570 terminou sem alertas.
+- O mGBA registrou 194 movimentos ou tentativas por edição. O roteiro verifica a ida e a volta nas seis posições de cada divisa nova, percorre a curva inteira da 130 à 91 e volta, testa as seis faixas da 90 e confere o acesso sul a Ever Grande.
+- Os 11 saves do menu do #355 por edição voltaram com Surf e permitiram movimento. O roteiro usa posicionamento inicial por memória, texto rápido e repelente. Para os destinos distantes, a verificação usa as conexões e colisões. A campanha e as batalhas dos nadadores ficaram fora do teste.

@@ -1,4 +1,4 @@
-"""Fotos e controles do mGBA para os três trechos de Surf no sul de Hoenn."""
+"""Fotos e controles do mGBA para os trechos de Surf no sul de Hoenn."""
 
 import ctypes
 from hashlib import sha256
@@ -83,8 +83,15 @@ def run(lib, src, out, ed, tag):
             assert address == 0x0203BF00
             point = [c.read8(address + i) for i in (2056, 2057)]
             log[name + zoom + "-GPS"] = point
-            if tag == "depois" and name == "128":
-                assert point == [128, 96]
+            expected = {
+                "128": [128, 96],
+                "126": [117, 89],
+                "89": [118, 89],
+                "curva": [114, 98],
+                "91": [116, 98],
+            }
+            if tag == "depois" and name in expected:
+                assert point == expected[name], (name, point)
             photo(name + zoom)
 
         capture_atlas(
@@ -104,7 +111,10 @@ def run(lib, src, out, ed, tag):
         ("128", (0, 43, 118, 28)),
         ("ever", (0, 8, 1, 74)),
         ("131", (0, 46, 29, 36)),
+        ("126", (0, 41, 63, 77)),
+        ("89", (93, 82, 3, 1)),
         ("130", (0, 45, 30, 38)),
+        ("curva", (94, 59, 16, 3)),
         ("91", (94, 49, 1, 11)),
         ("nadador131", (0, 46, 34, 28)),
         ("nadador130", (0, 45, 12, 26)),
@@ -112,7 +122,7 @@ def run(lib, src, out, ed, tag):
         place(*pos)
         assert g.surfing(), (name, state())
         photo(name)
-        if name in ("128", "131"):
+        if name in ("128", "131", "126", "89", "curva", "91"):
             atlas(name)
     for name, pos, direction in [
         ("oeste", (94, 27, 27, 16), "R"),
@@ -129,9 +139,12 @@ def run(lib, src, out, ed, tag):
         "42": ((94, 58, 19, 3), (0, 46, 29, 36), "D"),
         "128": ((0, 43, 119, 28), (0, 43, 117, 28), "R"),
         "ever": ((0, 8, 0, 74), (0, 8, 3, 76), "L"),
-        "130": ((0, 45, 30, 39), (0, 45, 30, 38), "U"),
+        "130": ((0, 45, 30, 39), (0, 45, 30, 39), "U"),
         "131": ((0, 46, 29, 39), (0, 46, 29, 36), "D"),
-        "91": ((94, 49, 0, 11), (94, 49, 1, 11), "R"),
+        "91": ((94, 49, 0, 11), (94, 49, 0, 11), "R"),
+        "curva": ((94, 59, 21, 3), (94, 59, 21, 3), "R"),
+        "antiga": ((94, 59, 10, 3), (0, 46, 29, 36), "D"),
+        "borda": ((0, 45, 20, 39), (0, 45, 20, 38), "U"),
     }
     if tag == "antes":
         place(0, 43, 119, 28)
@@ -145,11 +158,38 @@ def run(lib, src, out, ed, tag):
             ((0, 43, 118, 28), "R"),
             ((0, 8, 1, 74), "L"),
             ((0, 46, 29, 38), "D"),
-            ((0, 45, 30, 38), "D"),
-            ((94, 49, 1, 11), "L"),
+            ((0, 45, 20, 38), "D"),
+            ((94, 59, 16, 3), "L"),
         ]:
             place(*pos)
             wall(direction)
+        # Duas ligações curtas. Testar todas as posições em ambos os sentidos.
+        for top, bottom in [
+            ((0, 41, 61, 79), (93, 82, 1, 0)),
+            ((0, 45, 27, 39), (94, 59, 16, 0)),
+        ]:
+            place(*top)
+            for dx in range(6):
+                move("D", (*bottom[:2], bottom[2] + dx, bottom[3]))
+                move("U", (*top[:2], top[2] + dx, top[3]))
+                assert g.surfing()
+                if dx < 5:
+                    move("R")
+        place(94, 59, 31, 0)
+        for y in range(6):
+            move("R", (94, 49, 0, 9 + y))
+            move("L", (94, 59, 31, y))
+            assert g.surfing()
+            if y < 5:
+                move("D")
+        place(0, 45, 30, 39)
+        move("D", (94, 59, 19, 0))
+        path("DDD" + "R" * 12)
+        move("R", (94, 49, 0, 12))
+        photo("chegada91")
+        move("L", (94, 59, 31, 3))
+        path("L" * 12 + "UUU")
+        move("U", (0, 45, 30, 39))
         place(0, 46, 59, 38)
         move("R", (0, 45, 0, 38))
         photo("divisa")
@@ -197,9 +237,31 @@ def run(lib, src, out, ed, tag):
                 target,
             )
             photo("continue-" + name)
+            if name == "91":
+                # O #355 travava na sétima troca consecutiva de banco.
+                for _ in range(15):
+                    move("L", (94, 59, 31, 2))
+                    assert g.surfing()
+                    move("R", (94, 49, 0, 11))
+                    assert g.surfing()
+                photo("travessia30")
             move(direction)
             assert g.surfing()
         print("Save", name, flush=True)
+    if tag == "antes":
+        # Reproduzir a falta de memória por último na base, antes do reinício.
+        c.stop()
+        g.boot(folder / "91.sav")
+        c.frames(140, 0)
+        c.write16(c.read32(0x030052CC) + 0x2198 + 2 * 0x21, 500)
+        for _ in range(3):
+            move("L", (94, 59, 31, 2))
+            move("R", (94, 49, 0, 11))
+        for _ in range(2):
+            g.press(sea["field"]["DIR"]["L"][0], 8, 210)
+            if state() != (94, 49, 0, 11):
+                break
+        photo("travessia7")
     c.stop()
     (folder / "run.json").write_text(json.dumps(log, indent=2) + "\n")
 

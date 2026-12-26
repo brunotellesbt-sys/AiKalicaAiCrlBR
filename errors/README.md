@@ -1,10 +1,12 @@
 # Registro de erros
 
-**L1 · [Surf no sul de Hoenn](../docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `87e2652d` e Hard `ca257193`. Após o #355, aplicar [`gen1-4-sul-hoenn`](../mods/hoenn/gen1-4-sul-hoenn/README.md).
+**L1 · [Surf no sul de Hoenn](../docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `3b04876d` e Hard `c92da857`. Após o #355, aplicar [`gen1-4-sul-hoenn`](../mods/hoenn/gen1-4-sul-hoenn/README.md).
 
 Na 90, use Surf para a direita a partir de 94.27 (27,16). A câmera convertia os recifes de Hoenn em flores e repetia partes de outros tiles nos vazios. Corrigimos as quatro projeções e a água acima e abaixo de J1573. Conferir no mGBA entrando dos dois lados.
 
-A primeira foto foi interpretada como o ramal horizontal da 128 para Ever Grande. A terceira é a saída da 131 (29,36) para a antiga 42. Retiramos as duas ligações do jogo e do Atlas em 1× e 2×. Os dois nadadores seguem nas rotas de cima. Oito saves de menu por edição cobrem o Continue sobre os antigos trechos e na 90. Os trajetos completos até os destinos foram conferidos pela grade. As provas no emulador cobrem as divisas editadas.
+O primeiro recorte do PR #356 deixava dois intervalos no Atlas. A correção abre seis posições de Surf entre a 126 e a 89 a leste de Sootopolis e aproveita só a curva final sob Mirage Island para conectar a 130 à 91. O GPS acompanha os dois trechos em 1× e 2×. A saída da 131 (29,36) para a antiga 42 e o ramal horizontal da 128 para Ever Grande continuam fechados. Os dois nadadores seguem nas rotas de cima.
+
+Na base #355, carregar 94.49 (0,11) e alternar esquerda e direita travava o jogo na sétima troca de mapa. A cópia dos gráficos primários deixava memória ocupada. Em J1580 ↔ J1570, o jogo agora libera o espaço após cada transferência e projeta os sete recifes da 130 na câmera da 91. O roteiro de mGBA em `mods/hoenn/gen1-4-sul-hoenn/provar.py` verifica 30 travessias consecutivas e 11 saves de menu por edição. As provas ficam em `provas/` junto à montagem. A checagem dos trajetos distantes usa as grades. Ao integrar, conferir as duas ROMs e os hashes do menu sobre a main vigente.
 
 **IA 1 · [Pesca com um toque](../docs/design/pesca/README.md)** · Gen 1–4 Normal `6924ac68` e Hard `a10adbca`. Após o #354, aplicar [`gen1-4-pesca`](../mods/hoenn/gen1-4-pesca/README.md). Manter 120 quadros para responder e uma única fisgada nas três varas.
 

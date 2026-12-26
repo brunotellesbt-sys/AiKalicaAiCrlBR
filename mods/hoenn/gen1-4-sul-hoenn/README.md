@@ -1,18 +1,26 @@
 # Surf no sul de Hoenn
 
-Gen 1–4 · [Normal](../../../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) `87e2652d` · [Hard](../../../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) `ca257193` · [Comparações](../../../docs/design/sul-hoenn/README.md) · [Atlas](atlas.png)
+Gen 1–4 · [Normal](../../../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) `3b04876d` · [Hard](../../../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) `c92da857` · [Comparações](../../../docs/design/sul-hoenn/README.md) · [Atlas](atlas.png)
 
-## Três trechos
+## As duas marcas brancas
+
+- **A leste de Sootopolis**. A saída da Rota 126 em (61–66,79) chega à Rota 89 em (1–6,0). J42 e J1503 têm conexões recíprocas com deslocamento de 60 colunas. As outras saídas da 126 permanecem no lugar.
+- **Logo abaixo de Mirage Island**. Da Rota 130 em (27–32,39), desça até J1580 em (16–21,0). Vire à direita até a 91 em J1570 (0,9–14). A parte útil da curva tem 16 colunas por seis linhas. O recife em x=15 corta o acesso ao antigo desvio.
+- O Atlas cobre as duas lacunas em 1× e 2×. Os pontos de GPS da saída da 126 e da entrada da 89 ficam em (117,89) e (118,89). Na curva, a linha passa em y=98. A antiga posição em y=99 fica livre.
+
+## Demais trechos do PR
 
 - **Rota 128 e Ever Grande**. Na primeira foto, o quadrado vermelho está no mar logo acima do traço curto da 128. Retiramos a ligação horizontal criada no #332, entre a direita de J44 e a esquerda de J9. A linha desaparece em 1× e 2×, o GPS retorna à vertical e os recifes fecham as duas pontas. Permanecem a 128, Dive e os acessos a Ever Grande pelo sul e pelo leste.
 - **Rota 90**. Entre 94.27 e 94.25 o jogador atravessa J1573, uma coluna com seis passagens. Após o #351, quatro projeções da câmera ainda convertiam o terreno para o banco de Kanto. Isso mostrava flores sobre os recifes. A conversão agora preserva o banco de Hoenn nesses lados. A leitura dos espaços sem bloco (`0x3FF`) desenha água só nessa grade. As bordas norte e sul deixam de mostrar fragmentos quadriculados. O acesso às cavernas continua aberto.
-- **Rotas 131 e 130**. Em J319, a partir da posição da terceira foto (29,36), ainda é possível descer até a linha 38. Um recife agora fecha o desvio na linha 39. J263 e J1570 fecham as outras duas pontas. Entre Pacifidlog e Mirage Island, o Atlas mostra o caminho superior. Os cinco mapas da antiga Rota 42 (95.96 e 94.56–59) ficam sem conexões, nome de entrada ou área selecionável própria. Os IDs foram mantidos para ler saves antigos. Os nadadores de 94.56 e 94.58 passam à 131 (39,28) e à 130 (17,26) com seus scripts originais.
+- **Rotas 131 e 130**. Em J319, a partir da posição da terceira foto (29,36), ainda é possível descer até a linha 38. Um recife agora fecha o desvio na linha 39. Entre Pacifidlog e Mirage Island, o Atlas mostra o caminho superior. Quatro mapas da antiga Rota 42 (95.96 e 94.56–58) ficam sem conexões, nome de entrada ou área selecionável própria. O trecho restante de 94.59 pertence à 91. Os IDs foram mantidos para ler saves antigos. Os nadadores de 94.56 e 94.58 passam à 131 (39,28) e à 130 (17,26) com seus scripts originais.
 
 ## Compatibilidade e montagem
 
-Aplicar depois de `gen1-4-pesca` (#355). O projeto do Porymap e as duas ROMs usam a mesma [grade de alterações](grade.tsv). O [manifesto](manifest.json) contém os hashes da base, dos patches nos dois sentidos e do Atlas. Os blocos reservados para o código e os objetos começam em `0x51FD40` e `0x154C900`.
+Aplicar depois de `gen1-4-pesca` (#355). O projeto do Porymap e as duas ROMs usam a mesma [grade de alterações](grade.tsv). O [manifesto](manifest.json) contém os hashes da base, dos patches nos dois sentidos e do Atlas. Os blocos reservados para o código e os objetos começam em `0x51FD40` e `0x154C900`. As tabelas de conexão da 126 e da 89 começam em `0x154CB00`.
 
-Ao escolher Continue, um save no desvio retirado reaparece na 131 (29,36). Um save sobre um recife novo volta à água na própria rota ou em Ever Grande. O teste usa oito baterias da base por edição, inclusive uma na passagem da 90 que deve conservar a posição. Use o save do menu do jogo. Estados instantâneos do emulador não passam por essa rotina.
+Na curva, cada mudança entre os bancos gráficos de Hoenn e Kanto reservava memória até travar na sétima travessia. O adaptador em `0x1A6F50` usa `CopyTilesetToVramUsingHeap` para liberar o espaço após a transferência. Os demais pares seguem para o adaptador anterior em `0x51AAA0`. A tabela de câmera em `0x479B00` conserva os sete recifes do lado esquerdo na chegada à 91.
+
+Ao escolher Continue, um save no desvio retirado reaparece na 131 (29,36). Um save sobre um recife novo volta à água na própria rota ou em Ever Grande. O teste usa 11 baterias da base por edição. Mantém a posição na 90, na entrada da 130, na parte ativa da curva e na 91. Depois do Continue na 91, percorre a divisa 30 vezes seguidas. Use o save do menu do jogo. Estados instantâneos do emulador não passam por essa rotina.
 
 ## Reproduzir
 

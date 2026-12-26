@@ -34,6 +34,9 @@ def surf(game):
     """Percorrer apenas a água livre das rotas de acesso, sem atravessar NPCs."""
     keys = [(0, n) for n in (43, 44, 45, 46, 8, 15)]
     keys.extend(
+        [(0, 41), (93, 97), (93, 99), (94, 3), (94, 39), (93, 82), (93, 83), (94, 59)]
+    )
+    keys.extend(
         (94, n) for n in (25, 27, 49, 50, 51, 52, 66, 88, 62, 65, 67, 68, 64, 61, 54, 0)
     )
     reverse = {game.ids[k]: k for k in keys}
@@ -110,6 +113,45 @@ class SulHoenn(TestCase):
                             )
                         self.assertEqual(flowers > 0, tag == "antes", photo)
 
+    def test_travessias(self):
+        for ed in ("Normal", "Hard"):
+            with self.subTest(edition=ed), ZipFile(MOD / "provas" / f"{ed}.zip") as z:
+                run = json.loads(z.read("depois/run.json"))
+                steps = run["steps"]
+                for i in range(6):
+                    for a, b, direction, back in (
+                        ([0, 41, 61 + i, 79], [93, 82, 1 + i, 0], "D", "U"),
+                        ([0, 45, 27 + i, 39], [94, 59, 16 + i, 0], "D", "U"),
+                        ([94, 59, 31, i], [94, 49, 0, 9 + i], "R", "L"),
+                    ):
+                        self.assertIn([a, direction, b], steps)
+                        self.assertIn([b, back, a], steps)
+                for name, position in [
+                    ("126", [117, 89]),
+                    ("89", [118, 89]),
+                    ("curva", [114, 98]),
+                    ("91", [116, 98]),
+                ]:
+                    for zoom in (1, 2):
+                        self.assertEqual(run[f"{name}atlas-{zoom}x-GPS"], position)
+                # A base travava ao trocar o banco primário pela sétima vez.
+                left, right = [94, 59, 31, 2], [94, 49, 0, 11]
+                crossings = [[right, "L", left], [left, "R", right]] * 15
+                self.assertTrue(
+                    any(steps[i : i + 30] == crossings for i in range(len(steps) - 29))
+                )
+                with z.open("antes/travessia7.png") as file, Image.open(file) as im:
+                    self.assertGreater(
+                        dict((rgb, n) for n, rgb in im.getcolors()).get((0, 0, 255), 0),
+                        35000,
+                    )
+                with z.open("depois/travessia30.png") as file, Image.open(file) as im:
+                    # Sete recifes à esquerda em y=8. A água sozinha tem até quatro cores.
+                    for x in range(0, 112, 16):
+                        self.assertGreater(
+                            len(im.crop((x, 16, x + 16, 48)).getcolors()), 4
+                        )
+
     def test_pair(self):
         for ed in ("Normal", "Hard"):
             with self.subTest(edition=ed):
@@ -118,7 +160,15 @@ class SulHoenn(TestCase):
                 self.assertEqual(build["install"](parent, ed), data)
                 old, game = Campaign(parent), Campaign(data)
                 removed = {game.ids[k] for k in LOWER}
-                for k in (*LOWER, (0, 45), (0, 46), (94, 49), (0, 43), (0, 8)):
+                for k in (
+                    *LOWER,
+                    (94, 59),
+                    (0, 45),
+                    (0, 46),
+                    (94, 49),
+                    (0, 43),
+                    (0, 8),
+                ):
                     before = old.map(k)["connections"] or []
                     skip = set(removed)
                     if k in ((0, 43), (0, 8)):
@@ -146,12 +196,44 @@ class SulHoenn(TestCase):
                 for k, x in [((0, 43), 119), ((0, 8), 0)]:
                     self.assertTrue(all(row[x] != 0x1170 for row in rows(game, k)))
                 self.assertEqual(rows(game, (0, 46))[39][17:], (0x15F9,) * 43)
-                self.assertEqual(rows(game, (0, 45))[39][:42], (0x15F9,) * 42)
                 self.assertEqual(
-                    [row[0] for row in rows(game, (94, 49))[9:15]], [0x1643] * 6
+                    rows(game, (0, 45))[39][:42],
+                    (0x15F9,) * 27 + (0x1170,) * 6 + (0x15F9,) * 9,
+                )
+                for k, y, start in [
+                    ((0, 41), 78, 61),
+                    ((0, 41), 79, 61),
+                    ((93, 82), 0, 1),
+                ]:
+                    self.assertEqual(
+                        rows(game, k)[y][start - 1 : start + 7],
+                        (0x15F9,) + (0x1170,) * 6 + (0x15F9,),
+                    )
+                for k, other, direction, offset in [
+                    ((0, 41), (93, 82), "down", 60),
+                    ((93, 82), (0, 41), "up", -60),
+                ]:
+                    self.assertEqual(
+                        game.map(k)["connections"],
+                        old.map(k)["connections"]
+                        + [
+                            dict(
+                                direction=direction, offset=offset, map=game.ids[other]
+                            )
+                        ],
+                    )
+                bend = rows(game, (94, 59))
+                for row in bend[:6]:
+                    self.assertEqual(row[15:], (0x15F9,) + (0x1170,) * 16)
+                self.assertEqual(bend[6][15:], (0x15F9,) * 17)
+                self.assertEqual(
+                    [row[0] for row in rows(game, (94, 49))[9:15]], [0x112B] * 6
                 )
                 reached = surf(game)
                 for pt in (
+                    (0, 41, 63, 77),
+                    (93, 82, 3, 1),
+                    (94, 59, 16, 3),
                     (0, 8, 3, 76),
                     (0, 43, 118, 28),
                     (0, 45, 30, 38),
@@ -170,7 +252,8 @@ class SulHoenn(TestCase):
                     for y, start, end, color in [
                         (99, 96 * z, 118 * z, 1),
                         (96, 129 * z, 133 if z == 1 else 265, 1),
-                        (98, 106 * z, 115 * z, 2),
+                        (98, 106 * z, 129 * z, 2),
+                        (89, 117 * z, 128 * z, 2),
                     ]:
                         for j in range(y * z, (y + 1) * z):
                             i = 224 * z * j
