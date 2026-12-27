@@ -22,12 +22,16 @@ jobs:
             /tools/
             /roms/
             /Porymap/
-            /Aqui/ia6-kanto/**/*.py
-            /Aqui/ia6-kanto/**/*.json
+            /Aqui/**/*.py
+            /Aqui/**/*.json
+            /Aqui/**/*.tsv
+            /Aqui/**/*.s
             /Aqui/alerta-visual-234/
             /Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/balcao/
             /mods/hoenn/**/*.py
             /mods/hoenn/**/*.json
+            /mods/hoenn/**/*.s
+            /mods/hoenn/**/*.tsv
             /mods/hoenn/gen1-4-joint/
             /mods/hoenn/gen1-4-rota90/
             /mods/hoenn/versions/SHA256SUMS
@@ -70,6 +74,9 @@ jobs:
           python3 tools/hoenn/gen1_4_stability.py
           python3 tools/porymap/migrar.py conferir
           python3 -m unittest test_gen1_4_rota90.Rota90.test_surf_and_map
+          git add -u roms Porymap "$m" mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Monta o par de ROMs e o projeto conferido no editor'
+          git push origin HEAD:refs/heads/build/rota90-357-canal-unico
           cc -O2 -fPIC -shared tools/rom_hacks/mgba_bridge.c -o "$b/mgba.so" -lmgba
           for ed in Normal Hard; do
             python3 "$m/provar.py" "$b/mgba.so" "$b/base" roms "$b/provas" "$ed"
@@ -81,15 +88,19 @@ jobs:
           from PIL import Image
           import sys
           base=Path(sys.argv[1])
+          old=Image.open('docs/design/rota90/cursoratlas-2x.png').convert('RGB').crop((485,0,965,320))
           for key in ['cursoratlas-2x','mapaatlas-2x','curva','reta','ramal','recife','alto','oeste-alto','frontier','artisan']:
               dest={'mapaatlas-2x':'detalhe'}.get(key,key)
-              out=Image.new('RGB',(480,160))
+              out=Image.new('RGB',(965,320),(22,34,59))
               for i,tag in enumerate(['antes','depois']):
-                  out.paste(Image.open(base/tag/(key+'.png')),(240*i,0))
+                  out.paste(Image.open(base/tag/(key+'.png')).resize((480,320),Image.Resampling.NEAREST),(485*i,0))
               out.save('docs/design/rota90/'+dest+'.png')
+              if key=='cursoratlas-2x':
+                  out.paste(old,(0,0))
+                  out.save('docs/design/rota90/canal-unico.png')
           PY
           git add -u roms Porymap "$m" mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json docs/design/rota90
-          git add docs/design/rota90/alto.png docs/design/rota90/oeste-alto.png
+          git add docs/design/rota90/canal-unico.png docs/design/rota90/alto.png docs/design/rota90/oeste-alto.png
           git diff --cached --stat
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Gera Normal, Hard, projeto Porymap e capturas do canal único'
           git push origin HEAD:refs/heads/build/rota90-357-canal-unico
