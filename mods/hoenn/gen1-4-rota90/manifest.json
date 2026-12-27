@@ -1,0 +1,30 @@
+{
+  "arquivos": [
+    "data/layouts/J1546/map.bin",
+    "data/layouts/J1570/map.bin",
+    "data/layouts/J45/map.bin",
+    "data/layouts/layouts.json",
+    "data/maps/JourneyAtlasCoast21/map.json",
+    "data/maps/JourneyAtlasSea425/map.json",
+    "data/maps/JourneyAtlasSea449/map.json",
+    "data/maps/JourneyAtlasSea459/map.json",
+    "data/maps/Route129/map.json",
+    "graphics/journey/atlas1.png",
+    "graphics/journey/atlas2.bin",
+    "graphics/journey/atlas2.png",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "f9cae2ffe298b00dc04e7b081ac4b53774423224e2b871db3fb10a50d8ee76ea",
+    "parent_sha256": "3b04876dfa1305a9583c8cd3d469913fafec18973cb954fc0c9615163f989c7e",
+    "Normal_sha256": "a4f7d3da0d632cbf57fae090aef64512bc4fd487b50819d34054a0636ffa94bc",
+    "Normal-volta_sha256": "3affb1ffe8d27d7e0f4cc264d73de16d0ed155a35e460fe6cbaefd5a49fd39ca"
+  },
+  "Hard": {
+    "rom_sha256": "ca681f4201b5466a47dc6d6bbc9ae2c4b8b37415ccd69c0118dbb1da003eb782",
+    "parent_sha256": "c92da85785dbece91023e9cb84bd6fcd06a3a5d3c494de8ed87cd3b16a637665",
+    "Hard_sha256": "fc15d674bbe90b04c484ca4d75213077bacfbdc498a396426aff1a4b72914651",
+    "Hard-volta_sha256": "d070bf630edbd87b2c102e80ccdf4a232f1a3232af07809c0f1471d047792cef"
+  },
+  "atlas_sha256": "3ceed7ba263e00e2bbd3decc8984912447f9f44ee1596a3e3c37831e707e4caa"
+}

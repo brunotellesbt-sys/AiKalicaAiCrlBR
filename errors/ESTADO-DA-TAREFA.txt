@@ -1,3 +1,9 @@
+**L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `f9cae2ff` e Hard `ca681f42`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md).
+
+> Não tô conseguindo entender esse caminho aqui, e ali próximo às duas caves a esquerda, só consegui achar uma. Onde está a outra? E sobre esse caminho onde está o cursor vermelho, tá muito confuso, quero condizente. Com o mapa mundi
+
+A 90 terminava em recife onde o Atlas mostrava a continuação sul. A 91 obrigava a contornar uma parede. A grade física do Atlas ainda deixava seis casas vazias depois de J1546 mesmo após abrir a borda no editor. A correção alinha a grade global, os deslocamentos, a câmera e o GPS. O PR inicialmente traçou no Atlas o atalho superior da 129. A revisão mantém apenas a passagem pela 90 e 91. Os dois lados do atalho recebem recifes e os saves nessas bordas voltam uma casa para a água. Conferir as seis faixas nos dois sentidos e as baterias anteriores antes de publicar outra edição deste trecho.
+
 **L1 · [Surf no sul de Hoenn](../docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `3b04876d` e Hard `c92da857`. Após o #355, aplicar [`gen1-4-sul-hoenn`](../mods/hoenn/gen1-4-sul-hoenn/README.md).
 
 > Veja se tem algum branch lá? Tinha pedido isso pra outra ia, mas ela não terminou. Primeira foto, exclua essa rota no big map e no jogo. Onde está o cursor com quadrado vermelho. Segunda foto, que isso? Terceira foto, essa rota abaixo também não é necessária, a de cima já é suficiente pra chegar aos locais conectados.
