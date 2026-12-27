@@ -2,7 +2,15 @@
 
 [Normal](../../../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Hard](../../../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [Porymap](../../../Porymap/Journey-Gen1-4.zip) · [Atlas completo](../../../mods/hoenn/gen1-4-rota90/atlas.png)
 
-## Como chegar
+## Um caminho para oeste
+
+Na junção da Rota 90, a única abertura para a esquerda leva à Rota 91. O caminho vertical continua ao sul e vira à direita para a 93. Para chegar à 90 vindo da 129, volte à 130 e desça logo abaixo de Mirage Island. A 129 mantém o acesso à 128 e o Dive.
+
+**Antes e depois da correção do PR** · À esquerda, a versão que mostrava duas linhas paralelas. À direita, a passagem única no mesmo zoom.
+
+![Rota 90 sem a linha paralela](canal-unico.png)
+
+## Como chegar à Artisan Cave
 
 1. Na altura do cursor vermelho, alinhe-se com o centro do canal. Se estiver junto às pedras da primeira imagem, suba **quatro casas**. Vire à **esquerda** e siga reto da Rota 90 até a 91.
 2. Na abertura entre os recifes, vire para **sul**. Para evitar o campo de visão do nadador, fique junto aos recifes da direita.
@@ -23,7 +31,7 @@ O quadrado azul à esquerda identifica a **Battle Frontier**. Os dois andares da
 
 Capturas da Normal no mGBA. A versão do #356 aparece à esquerda. A nova aparece à direita, na mesma posição e escala.
 
-A rota inferior passa pelo cursor. A linha de cima representa a ligação existente entre Mirage Island e a 129.
+O cursor fica na única linha de Surf que segue para oeste. O trecho de mar acima dela mantém o desenho do #356 nas duas escalas.
 
 ![Mapa na área da foto](detalhe.png)
 
@@ -31,7 +39,7 @@ O Atlas em zoom mostra a localização na Rota 90.
 
 ![GPS da Rota 90](cursoratlas-2x.png)
 
-A saída inferior para oeste leva à Artisan Cave. Seguindo para o sul, o canal dobra para leste em direção à Rota 93.
+A única saída para oeste leva à Artisan Cave. Seguindo para o sul, o canal dobra para leste em direção à Rota 93.
 
 ![Abertura na curva](curva.png)
 
@@ -43,7 +51,13 @@ O ramal desce para a praia da caverna.
 
 ![Junção junto à descida](ramal.png)
 
-A antiga abertura na borda sul da 129 ficou fechada. Para descer, siga até a saída leste da 129 e vire ao sul.
+O recife fecha as duas pontas do antigo atalho entre a 129 e a junção da 90.
+
+![Lado da 129](alto.png)
+
+![Lado da 90](oeste-alto.png)
+
+A borda sul da 129 também está fechada.
 
 ![Recife da Rota 129](recife.png)
 

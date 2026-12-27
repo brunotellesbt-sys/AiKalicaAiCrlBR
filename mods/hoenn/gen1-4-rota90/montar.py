@@ -95,11 +95,7 @@ def chart(buf):
         ),
     ]:
         pixels = atlas.read(buf, z)
-        # A ligação física 130 -> 129 -> saída oeste superior já existe.
-        for y in range(96 * z, 97 * z):
-            start = 224 * z * y + 119 * z
-            assert pixels[start : start + 9 * z] == bytes([1]) * (9 * z)
-            pixels[start : start + 9 * z] = bytes([2]) * (9 * z)
+        # Conservar o mar livre de linhas acima da 90 nas duas escalas.
         for y, line in enumerate(art, 101 * z):
             start = y * 224 * z + 114 * z
             assert len(line) == 8 * z
@@ -110,7 +106,7 @@ def chart(buf):
     # Corrigir a busca do cursor, além do desenho. Os dois mapas de
     # Artisan já compartilham o ponto (119,105).
     for i, key, old, new in [
-        (44, 44, (128, 98), (124, 96)),
+        (44, 44, (128, 98), (128, 96)),
         (56, 0x1A04, (117, 104), (115, 104)),
         (1008, 0x5E19, (128, 97), (128, 98)),
         (1070, 0x5E58, (120, 105), (119, 104)),
@@ -121,8 +117,7 @@ def chart(buf):
 
 
 def connections(buf, game):
-    # A 129 perde a saída para o cotovelo, e a 90 ganha exatamente
-    # uma conexão. Manter os cabeçalhos e atualizar os dois sentidos.
+    # Fechar a ligação superior nos dois sentidos e passar a curva sul à 90.
     def table(k):
         pos = pointer(buf, game.headers[k] + 12)
         n = unpack_from("<I", buf, pos)[0]
@@ -133,12 +128,12 @@ def connections(buf, game):
     q, b, small = table(JUNCTION)
     assert len(large) == 5 and len(small) == 3 and b == q + 8 and a == p + 8
     large.remove((1, 47, *ELBOW))
+    large.remove((4, 24, *JUNCTION))
+    small.remove((3, -24, *R129))
     small.append((1, 0, *ELBOW))
-    # Relocar somente a tabela da 90. A lista da 129 pode encolher no lugar.
-    dest = 0x154CD00
-    assert not any(buf[dest : dest + 48])
-    for header, loc, links in [(p, a, large), (q, dest, small)]:
-        pack_into("<II", buf, header, len(links), ROM + loc)
+    # A tabela da junção continua com três vizinhos. Reutilizar o espaço original.
+    for header, loc, links in [(p, a, large), (q, b, small)]:
+        pack_into("<I", buf, header, len(links))
         for i, row in enumerate(links):
             pack_into("<IiBBxx", buf, loc + 12 * i, *row)
     for k, old, new in [
@@ -220,7 +215,12 @@ def plan(game, k):
     for i, (old,) in enumerate(iter_unpack("<H", raw)):
         y, x = divmod(i, desc["width"])
         new = old
-        if k == R129 and y == 39 and 40 <= x <= 63:
+        if k == R129 and (
+            (y == 39 and 40 <= x <= 63) or (x == 79 and 24 <= y <= 38)
+        ):
+            assert old == SEA
+            new = REEF
+        elif k == JUNCTION and x == 0 and 7 <= y <= 12:
             assert old == SEA
             new = REEF
         elif k == JUNCTION and y >= 22 and 1 <= x <= 6:

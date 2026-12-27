@@ -22,21 +22,13 @@ gps:
     ldr r3,=0x0851fe51
     bx r3
 r129:
-    @ Oitenta colunas entre a ilha e a junção superior.
-    ldr r0,=0x6078
-next:
-    cmp r1,#10
-    blo done
-    adds r0,#1
-    subs r1,#10
-    b next
-junction:
+    @ A 129 fica junto da 128. Não projetar o GPS no mar vazio a oeste.
     ldr r0,=0x6080
-    cmp r2,#13
-    blo done
+    bx lr
+junction:
+    ldr r0,=0x6180
     movs r3,#1
     lsls r3,#8
-    adds r0,r3
     cmp r2,#16
     blo done
     adds r0,r3
@@ -68,7 +60,7 @@ done:
     bx lr
 .ltorg
 
-@ Só realocar quem parou no antigo cotovelo ou na antiga saída da 129.
+@ Só realocar quem parou em um dos blocos que viraram recife.
 @ O mapa não muda. Recarregar os 15 x 14 blocos da câmera salvos na bateria.
 .global resume
 resume:
@@ -92,7 +84,16 @@ resume:
 other:
     ldr r3,=0x195e
     cmp r0,r3
-    beq refresh
+    bne south
+    cmp r1,#0
+    bne refresh
+    cmp r2,#7
+    blo refresh
+    cmp r2,#12
+    bhi refresh
+    movs r1,#1
+    b move
+south:
     ldr r3,=0x3e5e
     cmp r0,r3
     beq refresh
@@ -102,6 +103,15 @@ other:
     ldr r3,=0x2c00
     cmp r0,r3
     bne exit
+    cmp r1,#79
+    bne coast
+    cmp r2,#24
+    blo refresh
+    cmp r2,#38
+    bhi refresh
+    movs r1,#78
+    b move
+coast:
     cmp r2,#39
     bne refresh
     cmp r1,#40
@@ -110,6 +120,7 @@ other:
     bhi exit
     movs r2,#38
 move:
+    strh r1,[r4]
     strh r2,[r4,#2]
     movs r3,#255
     lsls r3,#16
