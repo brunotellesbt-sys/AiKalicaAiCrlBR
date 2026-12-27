@@ -1,6 +1,6 @@
 # Journey Gen 1–4 no Porymap
 
-**L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `783b2851` e Hard `488df6d1`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md). O [projeto](Journey-Gen1-4.zip) mantém os 2.127 mapas, 1.751 layouts e 10.672 eventos. Ver as [127 alterações de terreno](../mods/hoenn/gen1-4-rota90/grade.tsv).
+**L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `f9cae2ff` e Hard `ca681f42`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md). O [projeto](Journey-Gen1-4.zip) mantém os 2.127 mapas, 1.751 layouts e 10.672 eventos. Ver as [148 alterações de terreno](../mods/hoenn/gen1-4-rota90/grade.tsv).
 
 **L1 · [Surf no sul de Hoenn](../docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `3b04876d` e Hard `c92da857`. Após o #355, aplicar [`gen1-4-sul-hoenn`](../mods/hoenn/gen1-4-sul-hoenn/README.md). Manter J1573 no banco de Hoenn. Preservar seis passagens em J42 ↔ J1503 e J263 ↔ J1580 ↔ J1570. A metade leste de J1580 forma a curva da 91. J1576–J1579 ficam sem conexões para compatibilidade com saves. Manter fechadas as saídas antigas de J9, J44 e J319.
 

@@ -1,6 +1,6 @@
 # ROMs de Pokémon Journey
 
-**Rota 90 e Artisan Cave** · No cruzamento, a saída oeste de cima leva à 129 e a de baixo segue em linha reta pela 90 até a 91. Na 91, vire ao sul, desembarque e contorne a rocha pela direita. A entrada fica na face sul. O quadrado azul a oeste indica a Battle Frontier. [Ver o caminho](../docs/design/rota90/README.md)
+**Rota 90 e Artisan Cave** · Na junção da 90, a única saída para oeste segue em linha reta até a 91. Quem vem da 129 pode descer pela 130, abaixo de Mirage Island. Na 91, vire ao sul, desembarque e contorne a rocha pela direita. A entrada fica na face sul. O quadrado azul a oeste indica a Battle Frontier. [Ver o caminho](../docs/design/rota90/README.md)
 
 **Gen 1–4** · [Baixar Normal](Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Baixar Hard](Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256 completo](SHA256SUMS)
 

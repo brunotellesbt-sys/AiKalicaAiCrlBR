@@ -4,6 +4,8 @@ IA 5 · Gen 1–4 Normal `2c7c4f98` e Hard `d78df0ee` · Base do #350, `gen1-4-r
 
 [Antes e depois](../../../docs/design/retorno-mirage/README.md) · [42 edições de células no Porymap](grade.tsv) · [SHA-256 dos arquivos](manifest.json) · [Provas Normal](provas/Normal.zip) · [Provas Hard](provas/Hard.zip)
 
+> **Atualização da Rota 90** · A descrição abaixo documenta a versão histórica desta camada. Na [campanha atual](../../../docs/design/rota90/README.md), a única saída para oeste leva à 91. A passagem superior para a 129 foi fechada.
+
 ## Como voltar do braço das cavernas
 
 Na Rota 90, a saída oeste superior leva à Rota 129. A saída oeste inferior leva às cavernas. Ambas permitem cruzar nos dois sentidos, cada uma com seis faixas livres. O recife horizontal entre as saídas ajuda a distinguir os caminhos.
