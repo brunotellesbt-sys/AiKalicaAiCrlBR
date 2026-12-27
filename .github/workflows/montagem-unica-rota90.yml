@@ -16,13 +16,14 @@ jobs:
           apt-get install -y --no-install-recommends ca-certificates curl git python3 python3-pil libqt6charts6 libqt6qml6 qt6-qpa-plugins fonts-dejavu-core libxcb-cursor0 xvfb xauth xdotool binutils-arm-none-eabi libmgba-dev gcc libc6-dev
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          fetch-depth: 4
+          fetch-depth: 2
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /tools/
             /roms/
             /Porymap/
             /Aqui/ia6-kanto/**/*.py
+            /Aqui/ia6-kanto/**/*.json
             /Aqui/alerta-visual-234/
             /Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/balcao/
             /mods/hoenn/**/*.py
@@ -41,6 +42,7 @@ jobs:
           b=$(mktemp -d)
           mkdir "$b/base"
           git config --global --add safe.directory "$PWD"
+          git fetch --depth=1 --no-tags --filter=blob:none origin 12c51e6723e9db0929ed13e42208e7299db5fba5
           python3 tools/porymap/instalar.py
           for p in roms/Pokemon-Journey-Gen1-4-*.gba roms/SHA256SUMS Porymap/Journey-Gen1-4.zip; do
             git show "12c51e6723e9db0929ed13e42208e7299db5fba5:$p" > "$b/base/$(basename "$p")"
@@ -87,7 +89,7 @@ jobs:
               out.save('docs/design/rota90/'+dest+'.png')
           PY
           git add -u roms Porymap "$m" mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json docs/design/rota90
-          git add docs/design/rota90/{alto,oeste-alto}.png 2>/dev/null || git add docs/design/rota90/alto.png docs/design/rota90/oeste-alto.png
+          git add docs/design/rota90/alto.png docs/design/rota90/oeste-alto.png
           git diff --cached --stat
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Gera Normal, Hard, projeto Porymap e capturas do canal único'
           git push origin HEAD:refs/heads/build/rota90-357-canal-unico
