@@ -122,7 +122,8 @@ def run(lib, src, out, ed, tag):
         ("cursor", (94, 27, 12, 18), ((125, 99), (125, 98))),
         ("curva", (94, 25, 3, 20), ((128, 98), (128, 98))),
         ("ramal", (94, 49, 28, 4), ((119, 98), (119, 98))),
-        ("alto", (0, 44, 79, 34), ((131, 99), (127, 96))),
+        ("alto", (0, 44, 78, 34), (None, (128, 96))),
+        ("oeste-alto", (94, 25, 1, 10), None),
         ("recife", (0, 44, 50, 38), None),
         ("reta", (94, 49, 12, 4), None),
         ("sul", (94, 62, 4, 0), None),
@@ -130,11 +131,13 @@ def run(lib, src, out, ed, tag):
         place(*pt)
         assert g.surfing()
         photo(name)
-        if gps:
+        if gps and gps[tag == "depois"]:
             atlas(name, gps[tag == "depois"])
     legacy = [
         ("zigue", (94, 49, 12, 11), (94, 49, 12, 4)),
         ("borda", (0, 44, 51, 39), (0, 44, 51, 38)),
+        ("leste", (0, 44, 79, 34), (0, 44, 78, 34)),
+        ("oeste", (94, 25, 0, 10), (94, 25, 1, 10)),
         ("normal", (94, 25, 2, 19), (94, 25, 2, 19)),
     ]
     for name, start, target in legacy:
@@ -153,7 +156,7 @@ def run(lib, src, out, ed, tag):
                 state(),
                 target,
             )
-            move("R")
+            move("L" if name == "leste" else "R")
             assert g.surfing()
 
     if tag == "antes":
@@ -187,17 +190,19 @@ def run(lib, src, out, ed, tag):
             ((94, 49, 31, 1), (94, 50, 0, 1), "R"),
             ((94, 51, 2, 1), (94, 27, 0, 11), "R"),
             ((94, 49, 25, 15), (94, 66, 1, 0), "D"),
-            ((0, 44, 79, 31), (94, 25, 0, 7), "R"),
             ((94, 27, 27, 11), (94, 52, 0, 1), "R"),
             ((94, 52, 0, 1), (94, 25, 0, 16), "R"),
         ]:
             lanes(a, b, d)
         place(0, 44, 51, 38)
         wall("D")
-        # Saída da 129, curva da 90 e caminho da 93, só no direcional.
-        place(0, 44, 79, 34)
-        move("R", (94, 25, 0, 10))
-        path("RRRR" + "D" * 18)
+        # As duas faces do antigo atalho ficam fechadas.
+        place(0, 44, 78, 34)
+        wall("R")
+        place(94, 25, 1, 10)
+        wall("L")
+        # Percurso contínuo pela vertical da 90, curva da 93 e Artisan.
+        path("RRR" + "D" * 18)
         move("D", (94, 62, 4, 0))
         path("D" * 5 + "RRR")
         move("R", (94, 67, 0, 3))

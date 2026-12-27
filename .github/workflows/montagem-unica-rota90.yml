@@ -1,0 +1,93 @@
+name: Montagem isolada da Rota 90
+on:
+  push:
+    branches: ['build/rota90-357-canal-unico']
+permissions:
+  contents: write
+jobs:
+  montar:
+    runs-on: ubuntu-24.04
+    container: debian:13-slim
+    timeout-minutes: 15
+    steps:
+      - name: Dependências do Porymap e do mGBA
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends ca-certificates curl git python3 python3-pil libqt6charts6 libqt6qml6 qt6-qpa-plugins fonts-dejavu-core libxcb-cursor0 xvfb xauth xdotool binutils-arm-none-eabi libmgba-dev gcc libc6-dev
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 4
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/
+            /roms/
+            /Porymap/
+            /Aqui/ia6-kanto/**/*.py
+            /Aqui/alerta-visual-234/
+            /Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/balcao/
+            /mods/hoenn/**/*.py
+            /mods/hoenn/**/*.json
+            /mods/hoenn/gen1-4-joint/
+            /mods/hoenn/gen1-4-rota90/
+            /mods/hoenn/versions/SHA256SUMS
+            /docs/design/rota90/
+      - name: Montar e conferir as duas edições do PR 357
+        shell: bash
+        run: |
+          set -eu
+          export PATH="$HOME/.local/bin:$PATH" PYTHONDONTWRITEBYTECODE=1
+          export PYTHONPATH=tools/hoenn
+          m=mods/hoenn/gen1-4-rota90
+          b=$(mktemp -d)
+          mkdir "$b/base"
+          git config --global --add safe.directory "$PWD"
+          python3 tools/porymap/instalar.py
+          for p in roms/Pokemon-Journey-Gen1-4-*.gba roms/SHA256SUMS Porymap/Journey-Gen1-4.zip; do
+            git show "12c51e6723e9db0929ed13e42208e7299db5fba5:$p" > "$b/base/$(basename "$p")"
+          done
+          python3 "$m/montar.py" "$b/base" "$b/final"
+          cp "$b"/final/roms/*.gba roms/
+          cp "$b"/final/Porymap/*.zip Porymap/
+          cp "$b"/final/montagem/* "$b"/final/grade.tsv "$b"/final/atlas.png "$m/"
+          python3 - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          p=Path('mods/hoenn/gen1-4-rota90/manifest.json')
+          old=json.loads(subprocess.check_output(['git','show','HEAD:'+str(p)]))
+          new=json.loads(p.read_text())
+          for f in ['roms/README.md','roms/SHA256SUMS','mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json']:
+              path=Path(f)
+              s=path.read_text().replace(old['atlas_sha256'],new['atlas_sha256'])
+              for ed in ('Normal','Hard'):
+                  a,b=old[ed]['rom_sha256'],new[ed]['rom_sha256']
+                  s=s.replace(a,b).replace(a[:8],b[:8])
+              path.write_text(s)
+          print(p.read_text())
+          PY
+          python3 tools/hoenn/gen1_4_downloads.py
+          python3 tools/hoenn/gen1_4_stability.py
+          python3 tools/porymap/migrar.py conferir
+          python3 -m unittest test_gen1_4_rota90.Rota90.test_surf_and_map
+          cc -O2 -fPIC -shared tools/rom_hacks/mgba_bridge.c -o "$b/mgba.so" -lmgba
+          for ed in Normal Hard; do
+            python3 "$m/provar.py" "$b/mgba.so" "$b/base" roms "$b/provas" "$ed"
+            cp "$b/provas/$ed.zip" "$m/provas/"
+          done
+          python3 -m unittest test_gen1_4_rota90.Rota90.test_mgba
+          python3 - "$b/provas/Normal" <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import sys
+          base=Path(sys.argv[1])
+          for key in ['cursoratlas-2x','mapaatlas-2x','curva','reta','ramal','recife','alto','oeste-alto','frontier','artisan']:
+              dest={'mapaatlas-2x':'detalhe'}.get(key,key)
+              out=Image.new('RGB',(480,160))
+              for i,tag in enumerate(['antes','depois']):
+                  out.paste(Image.open(base/tag/(key+'.png')),(240*i,0))
+              out.save('docs/design/rota90/'+dest+'.png')
+          PY
+          git add -u roms Porymap "$m" mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/browser-versions.json docs/design/rota90
+          git add docs/design/rota90/{alto,oeste-alto}.png 2>/dev/null || git add docs/design/rota90/alto.png docs/design/rota90/oeste-alto.png
+          git diff --cached --stat
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Gera Normal, Hard, projeto Porymap e capturas do canal único'
+          git push origin HEAD:refs/heads/build/rota90-357-canal-unico

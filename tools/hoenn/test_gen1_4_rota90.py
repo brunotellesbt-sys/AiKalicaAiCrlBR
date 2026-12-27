@@ -47,12 +47,21 @@ class Rota90(unittest.TestCase):
                 self.assertNotIn(("down", 47, (94, 62)), links((0, 44)))
                 self.assertIn(("left", 1, (94, 59)), links((94, 49)))
                 self.assertIn(("right", -1, (94, 49)), links((94, 59)))
-                self.assertIn(("left", -24, (0, 44)), links((94, 25)))
+                self.assertEqual(
+                    [dest for d, _, dest in links((94, 25)) if d == "left"],
+                    [(94, 52)],
+                )
+                self.assertFalse(any(d == "right" for d, _, _ in links((0, 44))))
+                self.assertIn(("left", 0, (0, 45)), links((0, 44)))
+                self.assertIn(("up", 0, (0, 43)), links((0, 44)))
                 self.assertIn(("left", 15, (94, 52)), links((94, 25)))
                 self.assertIn(("dive", 0, (0, 54)), links((0, 44)))
                 self.assertEqual(grid(game, (0, 44))[39][40:64], (0x15F9,) * 24)
                 junction = grid(game, (94, 25))
                 self.assertEqual(len(junction), 29)
+                self.assertTrue(all(row[79] == 0x15F9 for row in grid(game, (0, 44))))
+                self.assertTrue(all(row[0] == 0x15F9 for row in junction[:16]))
+                self.assertTrue(all(row[0] == 0x1170 for row in junction[16:22]))
                 for row in junction[22:]:
                     self.assertEqual(row[1:7], (0x1170,) * 6)
                 self.assertEqual(grid(game, (94, 62))[0][1:7], (0x1170,) * 6)
@@ -75,6 +84,7 @@ class Rota90(unittest.TestCase):
                 ]
                 self.assertEqual(entries, [(16, 17, (24, 100))])
                 for idx, k, xy in [
+                    (44, 44, (128, 96)),
                     (56, 0x1A04, (115, 104)),
                     (212, 0x1864, (119, 105)),
                     (213, 0x1863, (119, 105)),
@@ -90,8 +100,7 @@ class Rota90(unittest.TestCase):
                             y, x = divmod(i, 224 * z)
                             x, y = x // z, y // z
                             self.assertTrue(
-                                (y == 96 and 119 <= x < 128)
-                                or (114 <= x < 122 and 101 <= y <= 107)
+                                114 <= x < 122 and 101 <= y <= 107
                             )
 
                     def color(x, y):
@@ -99,7 +108,9 @@ class Rota90(unittest.TestCase):
 
                     self.assertEqual(color(115, 104), 9)
                     self.assertEqual(color(119, 106), 15)
-                    self.assertTrue(all(color(x, 96) == 2 for x in range(119, 129)))
+                    for y in range(96 * z, 97 * z):
+                        p = y * 224 * z + 119 * z
+                        self.assertEqual(pixels[p : p + 9 * z], bytes([1]) * (9 * z))
                     self.assertTrue(all(color(x, 98) == 2 for x in range(116, 129)))
                     self.assertTrue(all(color(119, y) == 2 for y in range(99, 105)))
                     self.assertTrue(all(color(128, y) == 2 for y in range(96, 101)))
@@ -123,6 +134,8 @@ class Rota90(unittest.TestCase):
                 self.assertEqual(after["artisan-cursor"][0], 212)
                 self.assertEqual(after["continue-zigue"], [94, 49, 12, 4])
                 self.assertEqual(after["continue-borda"], [0, 44, 51, 38])
+                self.assertEqual(after["continue-leste"], [0, 44, 78, 34])
+                self.assertEqual(after["continue-oeste"], [94, 25, 1, 10])
                 self.assertEqual(after["continue-normal"], [94, 25, 2, 19])
                 steps = after["steps"]
                 for i in range(6):
@@ -132,7 +145,6 @@ class Rota90(unittest.TestCase):
                         ([94, 49, 31, 1 + i], "R", [94, 50, 0, 1 + i], "L"),
                         ([94, 51, 2, 1 + i], "R", [94, 27, 0, 11 + i], "L"),
                         ([94, 49, 25 + i, 15], "D", [94, 66, 1 + i, 0], "U"),
-                        ([0, 44, 79, 31 + i], "R", [94, 25, 0, 7 + i], "L"),
                         ([94, 27, 27, 11 + i], "R", [94, 52, 0, 1 + i], "L"),
                         ([94, 52, 0, 1 + i], "R", [94, 25, 0, 16 + i], "L"),
                     ]:
@@ -140,11 +152,11 @@ class Rota90(unittest.TestCase):
                         self.assertIn([b, back, a], steps)
                 self.assertEqual(steps[-1], [[24, 100, 11, 17], "D", [94, 88, 16, 18]])
                 self.assertEqual(steps[-2], [[94, 88, 16, 18], "U", [24, 100, 11, 17]])
-                # A saída da 129 também aparece no ensaio das seis faixas.
-                # O percurso contínuo começa após conferir o recife fechado.
-                reef = [0, 44, 51, 38]
-                journey = steps[steps.index([reef, "D", reef]) + 1 :]
-                self.assertEqual(journey[0], [[0, 44, 79, 34], "R", [94, 25, 0, 10]])
+                for reef, direction in [([0, 44, 51, 38], "D"), ([0, 44, 78, 34], "R")]:
+                    self.assertIn([reef, direction, reef], steps)
+                start = [94, 25, 1, 10]
+                journey = steps[steps.index([start, "L", start]) + 1 :]
+                self.assertEqual(journey[0], [start, "R", [94, 25, 2, 10]])
                 for prev, nxt in zip(journey, journey[1:]):
                     self.assertEqual(prev[2], nxt[0])
                 self.assertEqual(after["partida"], after["cursor"])
