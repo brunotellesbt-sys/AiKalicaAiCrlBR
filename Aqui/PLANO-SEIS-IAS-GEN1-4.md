@@ -1,3 +1,5 @@
+**L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `783b2851` e Hard `488df6d1`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md). Preservar J1546 com 29 linhas e saída sul para J1583. Na 91, J1580 chega a J1570 em y=1–6. O quadrado azul marca a Battle Frontier. Há uma entrada pelo mar na ilha da Artisan Cave.
+
 **L1 · [Surf no sul de Hoenn](../docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `3b04876d` e Hard `c92da857`. Após o #355, aplicar [`gen1-4-sul-hoenn`](../mods/hoenn/gen1-4-sul-hoenn/README.md). Manter as ligações curtas de Surf 126–89 e 130–91, a rota superior 131–130, o acesso sul de Ever Grande e as seis passagens de J1573. Não reabrir o ramal 128–Ever Grande nem o desvio longo da 42. Preservar a liberação da memória dos gráficos em J1580 ↔ J1570.
 
 **IA 1 · [Pesca com um toque](../docs/design/pesca/README.md)** · Gen 1–4 Normal `6924ac68` e Hard `a10adbca`. Após o #354, aplicar [`gen1-4-pesca`](../mods/hoenn/gen1-4-pesca/README.md). Manter 120 quadros para responder e uma única fisgada nas três varas.
