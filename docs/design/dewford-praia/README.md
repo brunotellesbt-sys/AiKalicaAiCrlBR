@@ -4,6 +4,18 @@
 
 [Normal](../../../mods/hoenn/gen1-4-dewford-praia/provas/Normal.zip) · [Hard](../../../mods/hoenn/gen1-4-dewford-praia/provas/Hard.zip) · [Alterações no Porymap](../../../mods/hoenn/gen1-4-dewford-praia/grade.tsv)
 
+Na curva da praia, uma única fileira de pedras marca o limite do Surf.
+
+![Na curva da praia, uma única fileira de pedras marca o limite do Surf.](costa.png)
+
+Ao tentar passar pela ponta da fileira, o personagem para na água antes da primeira pedra.
+
+![Ao tentar passar pela ponta da fileira, o personagem para na água antes da primeira pedra.](recife.png)
+
+Entre a vendinha e a escada da ponte, a espuma acompanha a borda e a areia cobre o chão.
+
+![Entre a vendinha e a escada da ponte, a espuma acompanha a borda e a areia cobre o chão.](areia.png)
+
 O casal da barraca já aparece para quem vem de Dewford.
 
 ![O casal da barraca já aparece para quem vem de Dewford.](feira.png)

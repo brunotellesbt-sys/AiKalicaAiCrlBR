@@ -107,6 +107,13 @@ def coast(game):
     east[4][3] = 0x12E9
     east[17][7] = 0x1125
     east[18][5] = 0x0643
+    # A ponta da barreira acompanha a curva da praia na mesma linha.
+    # Dividir a primeira pedra entre dois blocos para que a espuma
+    # e a pedra tenham mar animado sob todos os pixels transparentes.
+    edge, rock = words(0x11D)[4:], words(0x1F9)[4:]
+    draw(0x2EC, sea, (edge[0], rock[0], edge[2], rock[2]), 0x1015)
+    draw(0x2EE, sea, (rock[1], 0, rock[3], 0), 0x1015)
+    east[18][8:10] = [0x16EC, 0x16EE]
     for mid in (0x2B2, 0x2B3, 0x2B4):
         draw(mid, (*words(0x12C)[4:6], *sea[2:]))
     draw(0x2B5, (0x51D7, 0x5108, 0x41C7, 0x51D4))
@@ -120,10 +127,13 @@ def coast(game):
         top = words(mid)[4:]
         draw(
             mid,
-            (0x5108, 0x41C7, 0x5118, 0x41C6),
+            sand if mid == 0x2E4 else (0x5108, 0x41C7, 0x5118, 0x41C6),
             (top[0], 0x5DD4, top[2], 0x5DD2 if mid != 0x2E4 else 0x5118),
             0x1000 if mid == 0x2E4 else 0,
         )
+    # O vão entre o poste e a escada tem areia por baixo da espuma.
+    draw(0x2ED, sand, words(0x11C)[4:], 0x1021)
+    east[15][4] = 0x32ED
     draw(0x2E3, sand, attr=0x1000)
     draw(0x2E7, sea, (0x5DD4, 0, 0x5108, 0x55D0), 0x1021)
 
@@ -173,6 +183,14 @@ def coast(game):
 
 
 def hooks(data, game, table):
+    # Em y >= 20, as câmeras da 107 e de Dewford desenham o fundo
+    # fora da grade. O lado da praia continua com 0x125 em x=8.
+    # Para x>8 usar mar (0x170) em vez de repetir o recife (0x1F9).
+    for site, middle in [(0x1516F6, "9843"), (0x151978, "40429843")]:
+        old = bytes.fromhex("d323" + middle + "fa30ff30")
+        if data[site : site + len(old)] != old:
+            raise ValueError(f"Borda da Rota 107 alterada em {site:#x}")
+        data[site : site + len(old)] = bytes.fromhex("4a23" + middle + "7130ff30")
     objects = pointer(data, pointer(data, game.headers[EAST] + 4) + 4)
     pair = objects + 7 * 24
     if [unpack_from("<BBxxHH", data, pair + 24 * i) for i in range(2)] != [

@@ -106,12 +106,22 @@ def run(lib, base, updated, out, ed):
         assert state() == (*town, 19, 16)
         if fixed:
             assert couple() == [8, 9]
+        warp(east, 4, 16)
+        shot("areia")
         warp(east, 3, 16)
         shot("poste")
         warp(east, 5, 16)
         step("D")
         shot("arvores")
         assert state() == (*east, 5, 16 if fixed else 17)
+        warp(east, 8, 17)
+        assert g.surfing()
+        shot("costa")
+        step("D")
+        shot("recife")
+        assert state() == (*east, 8, 17 if fixed else 18) and g.surfing()
+        if not fixed:
+            checks["save-recife"] = g.save_continue(folder / "recife.sav")
         warp(west, 74, 13)
         shot("pedra")
         warp(west, 78, 8)
@@ -181,6 +191,13 @@ def run(lib, base, updated, out, ed):
             assert fishing == fixed, fishing
             c.stop()
         if fixed:
+            g = boot(new, folder / "recife.sav")
+            c.frames(80, 0)
+            shot("retorno")
+            assert state() == (*east, 8, 17) and g.surfing()
+            step("R")
+            assert state() == (*east, 9, 17) and g.surfing()
+            c.stop()
             g = boot(new, folder / "antes.sav")
             c.frames(80, 0)
             shot("continue")
@@ -189,7 +206,7 @@ def run(lib, base, updated, out, ed):
     (folder / "teste.json").write_text(json.dumps(result, indent=2) + "\n")
     with ZipFile(out / (ed + ".zip"), "w", ZIP_DEFLATED) as z:
         for f in sorted(folder.iterdir()):
-            if f.suffix in (".png", ".json") or f.name in ("antes.sav", "depois.sav"):
+            if f.suffix in (".png", ".json") or f.name in ("antes.sav", "depois.sav", "recife.sav"):
                 z.write(f, f.name)
 
 

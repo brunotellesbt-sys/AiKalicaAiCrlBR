@@ -1,6 +1,6 @@
 # Journey Gen 1–4 no Porymap
 
-**[Praia de Dewford](../docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `34db85ec` e Hard `5e379b7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](../mods/hoenn/gen1-4-dewford-praia/README.md). O [projeto](Journey-Gen1-4.zip) inclui as [148 células editadas](../mods/hoenn/gen1-4-dewford-praia/grade.tsv) e o banco da praia. A conferência das duas ROMs cobre 2.127 mapas, 1.751 layouts e 10.672 eventos.
+**[Praia de Dewford](../docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `e958f883` e Hard `26425e7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](../mods/hoenn/gen1-4-dewford-praia/README.md). O [projeto](Journey-Gen1-4.zip) inclui as [150 células editadas](../mods/hoenn/gen1-4-dewford-praia/grade.tsv) e o banco da praia. A conferência das duas ROMs cobre 2.127 mapas, 1.751 layouts e 10.672 eventos.
 
 **L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `f9cae2ff` e Hard `ca681f42`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md). O [projeto](Journey-Gen1-4.zip) mantém os 2.127 mapas, 1.751 layouts e 10.672 eventos. Ver as [148 alterações de terreno](../mods/hoenn/gen1-4-rota90/grade.tsv).
 

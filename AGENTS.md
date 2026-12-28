@@ -1,4 +1,4 @@
-**[Praia de Dewford](docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `34db85ec` e Hard `5e379b7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](mods/hoenn/gen1-4-dewford-praia/README.md). Preservar a orla comum de J12, J22, J23 e J895, a passagem atrás do farol e a identidade dos vendedores da 107 nas duas câmeras.
+**[Praia de Dewford](docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `e958f883` e Hard `26425e7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](mods/hoenn/gen1-4-dewford-praia/README.md). Preservar a orla comum de J12, J22, J23 e J895, a passagem atrás do farol e a identidade dos vendedores da 107 nas duas câmeras.
 
 **L1 · [Rota 90 e Artisan Cave](docs/design/rota90/README.md)** · Gen 1–4 Normal `f9cae2ff` e Hard `ca681f42`. Após o #356, aplicar [`gen1-4-rota90`](mods/hoenn/gen1-4-rota90/README.md). Preservar J1546 com 29 linhas, saída sul para J1583 e uma única saída oeste em y=16–21. A ligação paralela com a 129 fica fechada dos dois lados e fora do Atlas. Na 91, J1580 chega a J1570 em y=1–6. O quadrado azul marca a Battle Frontier. Há uma entrada pelo mar na ilha da Artisan Cave.
 

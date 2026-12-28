@@ -52,6 +52,21 @@ mapa:
     adds r5,r6
     b mapa
 buscar:
+    @ Na 107, a nova pedra em (8,18) substituiu água navegável.
+    @ Mover o save para a água livre acima dela, preservando o Surf.
+    movs r3,#22
+    lsls r3,#8
+    cmp r0,r3
+    bne janela
+    ldrh r1,[r4]
+    cmp r1,#8
+    bne janela
+    ldrh r2,[r4,#2]
+    cmp r2,#18
+    bne janela
+    subs r2,#1
+    b move
+janela:
     @ O bloco central da janela já tinha Surf nos saves novos.
     ldr r3,=0x114
     ldrh r3,[r4,r3]
