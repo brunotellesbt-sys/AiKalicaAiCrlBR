@@ -1,0 +1,22 @@
+{
+  "arquivos": [
+    "data/layouts/J12/map.bin",
+    "data/layouts/J22/map.bin",
+    "data/layouts/J23/map.bin",
+    "data/layouts/J895/map.bin",
+    "data/tilesets/secondary/s10b9050x10b8300/metatile_attributes.bin",
+    "data/tilesets/secondary/s10b9050x10b8300/metatiles.bin"
+  ],
+  "Normal": {
+    "rom_sha256": "e958f883d9b1d83cc69c9b13e902faf1177b90a1a3e5ee52544857510d626868",
+    "parent_sha256": "f9cae2ffe298b00dc04e7b081ac4b53774423224e2b871db3fb10a50d8ee76ea",
+    "Normal_sha256": "1bdd16a2771df4177bcb412b97b3f64614a1d3f8556e4f5da2c0558e5ef1eece",
+    "Normal-volta_sha256": "3ba7bc31937847bc86724bfbe0e06fe0ef1c935d6c52135aee03d020a66c466e"
+  },
+  "Hard": {
+    "rom_sha256": "26425e7e81e95810473350e8246c2eae01ce80e27724d38ae7e27a013b9a8708",
+    "parent_sha256": "ca681f4201b5466a47dc6d6bbc9ae2c4b8b37415ccd69c0118dbb1da003eb782",
+    "Hard_sha256": "5d3b49a19a310bd5f4d86548e79f70e9958aa7f6ee83175d10f49833dcdf2dae",
+    "Hard-volta_sha256": "67ca02b7ff5b17b00210a390a9ae1adbece965846fe9d1c1ef70f7e24b877e42"
+  }
+}
