@@ -1,3 +1,5 @@
+**[Praia de Dewford](../docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `34db85ec` e Hard `5e379b7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](../mods/hoenn/gen1-4-dewford-praia/README.md). Manter as rotinas de câmera e Continue em costa.s. A ponte preserva os dois níveis e a água lateral usa o comportamento de mar.
+
 **L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `f9cae2ff` e Hard `ca681f42`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md).
 
 > Não tô conseguindo entender esse caminho aqui, e ali próximo às duas caves a esquerda, só consegui achar uma. Onde está a outra? E sobre esse caminho onde está o cursor vermelho, tá muito confuso, quero condizente. Com o mapa mundi
