@@ -1,6 +1,6 @@
 # Journey Gen 1–4 no Porymap
 
-**[Mata do lago](../docs/design/mata-lago/README.md)** · Gen 1–4 Normal `5ca32e59` e Hard `3496efa0`. Após o #360, aplicar [`gen1-4-mata-lago`](../mods/hoenn/gen1-4-mata-lago/README.md). O fundo da câmera está fora da grade da Rota 120. O terceiro argumento de `montar.py` cria uma cópia de revisão com as oito linhas expostas no editor. A grade de jogo permanece com 40 × 100 células. A exportação do projeto continua idêntica ao ZIP.
+**[Mata do lago](../docs/design/mata-lago/README.md)** · Gen 1–4 Normal `4ba3e84c` e Hard `5c2e29b3`. Após o #360, aplicar [`gen1-4-mata-lago`](../mods/hoenn/gen1-4-mata-lago/README.md). O fundo da câmera está fora da grade da Rota 120. O terceiro argumento de `montar.py` cria uma cópia de revisão com as oito linhas expostas e oito colunas da rota vizinha à direita. Reservar os quatro blocos de sombra e encosta em P10B9050 indicados na montagem. A grade de jogo permanece com 40 × 100 células. A exportação do projeto continua idêntica ao ZIP.
 
 **[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `07eac43f` e Hard `38e82ca4`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). O [projeto](Journey-Gen1-4.zip) atualiza J6, J37, J505, J1214 e J1514. As faixas fora da grade são desenhadas pelo jogo e aparecem na galeria.
 

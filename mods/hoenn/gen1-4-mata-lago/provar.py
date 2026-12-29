@@ -73,7 +73,7 @@ def run(lib, base, final, out, edition):
         rom = source / f"Pokemon-Journey-Gen1-4-{edition}.gba"
         result[tag] = {"sha256": sha256(rom.read_bytes()).hexdigest()}
         g = boot(rom, seed)
-        for x in (14, 19, 26, 33):
+        for x in (14, 19, 26, 33, 36):
             g.warp((0, 35), x, 99)
             c.frames(155, 0)
             frame(f"lago{x}", (0, 35, x, 99))
