@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `7a46e89c` e Hard `e82aa861`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). A câmera ocupa 0x46E8C0 até antes de 0x46F000. Ao alterar as divisas, conferir a vista nos dois sentidos no mGBA.
+
 **[Mata de Dewford](../docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](../mods/hoenn/gen1-4-mata-dewford/README.md). A camada usa J22 e o espaço entre o filtro de mar e a Sea31. As demais consultas de fundo seguem o filtro anterior.
 
 **IA 1 · [Pesca com um toque](../docs/design/pesca/README.md)** · Gen 1–4 Normal `6924ac68` e Hard `a10adbca`. Após o #354, aplicar [`gen1-4-pesca`](../mods/hoenn/gen1-4-pesca/README.md). Manter 120 quadros para responder e uma única fisgada nas três varas.
