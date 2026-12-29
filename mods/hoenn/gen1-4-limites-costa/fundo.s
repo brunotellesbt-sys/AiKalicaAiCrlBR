@@ -79,6 +79,6 @@ miss:
     str r3,[sp,#24]
     pop {r0-r3,r5,r7,pc}
 .ltorg
-.balign 4
+.org 0xa0
 layouts:
     .incbin "layouts.bin"

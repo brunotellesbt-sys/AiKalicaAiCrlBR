@@ -1,4 +1,4 @@
-**[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `7a46e89c` e Hard `e82aa861`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). Ajustes em 32 mapas de Hoenn, Kanto e Sevii. Manter as áreas de Surf e as travessias.
+**[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `49559c07` e Hard `3b31196e`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). Ajustes em 40 mapas de Hoenn, Kanto e Sevii. Manter as áreas de Surf e as travessias.
 
 **[Mata de Dewford](../docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](../mods/hoenn/gen1-4-mata-dewford/README.md). Conferidas a ligação com Dewford, a entrada de Granite Cave e a volta pelo Continue.
 

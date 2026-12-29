@@ -62,8 +62,43 @@ VIEWS = {
     "canyon": (37, 60, 0, 73),
     "porto": (37, 44, 66, 14),
     "dewford": (0, 21, 47, 18),
+    "mauville": (0, 2, 39, 0),
+    "oeste118": (0, 33, 0, 0),
+    "leste118": (0, 33, 79, 0),
+    "oeste123": (0, 38, 0, 0),
+    "curva118": (0, 33, 65, 19),
+    "lago120": (0, 35, 19, 99),
+    "leste121": (0, 36, 79, 19),
+    "oeste-lily": (0, 5, 0, 29),
+    "oeste122": (0, 37, 0, 33),
+    "leste103": (0, 18, 79, 0),
+    "canal110": (0, 25, 0, 60),
+    "vermilion": (37, 5, 12, 0),
+    "quest": (37, 17, 0, 0),
+    "quest-leste": (37, 17, 23, 0),
+    "kin-sul": (37, 14, 1, 38),
+    "kin-cais": (37, 49, 0, 5),
     "casa": (0, 21, 64, 19),
 }
+
+# A entrada é posicionada pelo roteiro. A troca de mapa e a volta usam
+# apenas o direcional. Manter os controles mesmo onde a imagem não muda.
+CROSSINGS = {
+    "lago": ((0, 36, 0, 19), "L", (0, 35, 39, 99)),
+    "canal": ((0, 36, 59, 19), "D", (0, 37, 39, 0)),
+    "canal-oeste": ((0, 36, 20, 19), "D", (0, 37, 0, 0)),
+    "sul122": ((0, 38, 100, 0), "U", (0, 37, 0, 39)),
+    "enseada124": ((0, 5, 79, 0), "R", (0, 39, 0, 10)),
+    "tanoby": ((37, 60, 0, 79), "D", (37, 61, 48, 0)),
+    "tanoby-leste": ((37, 60, 21, 79), "D", (37, 61, 69, 0)),
+    "ilha1": ((37, 12, 23, 0), "R", (37, 45, 0, 120)),
+    "mata14": ((37, 32, 0, 56), "L", (37, 33, 71, 16)),
+    "ilha7": ((37, 58, 55, 39), "D", (37, 17, 7, 0)),
+    "rota6-sul": ((37, 24, 10, 39), "D", (37, 5, 22, 0)),
+    "mar14": ((90, 80, 1, 1), "R", (90, 89, 0, 0)),
+    "ilha3": ((37, 14, 11, 39), "D", (37, 49, 11, 0)),
+}
+
 
 def run(lib, base, updated, out, ed):
     c = ctypes.CDLL(str(lib))
@@ -111,6 +146,16 @@ def run(lib, base, updated, out, ed):
         # Evitar que a apresentação obrigatória do PokéNav cubra Rustboro.
         for var, value in ((0x405A, 7), (0x40D2, 2)):
             c.write16(c.read32(0x030052CC) + 0x2198 + 2 * (var - 0x4000), value)
+        for slug, (a, direction, b) in CROSSINGS.items():
+            g.warp(a[:2], *a[2:])
+            c.frames(106, 0)
+            shot(slug + "-ida", a[:2], *a[2:])
+            step(direction)
+            c.frames(155, 0)
+            shot(slug + "-chegada", b[:2], *b[2:])
+            step({"L": "R", "R": "L", "U": "D", "D": "U"}[direction])
+            c.frames(155, 0)
+            shot(slug + "-volta", a[:2], *a[2:])
         for scene, (group, num, x, y) in VIEWS.items():
             g.warp((group, num), x, y)
             c.frames(106, 0)

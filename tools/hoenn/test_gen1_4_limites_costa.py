@@ -4,7 +4,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 from runpy import run_path
-from struct import pack_into
+from struct import pack_into, unpack_from
 from unittest import TestCase
 from zipfile import ZipFile
 
@@ -26,6 +26,39 @@ def behavior(game, lid, tile):
 
 
 class CoastalEdges(TestCase):
+    def test_shared_corners(self):
+        game = Campaign(rom_at_layer(ROOT, "Normal", MOD.name))
+
+        def tile(key, x, y):
+            for x1, x2, y1, y2, art in build["BANDS"][key]:
+                if x1 <= x <= x2 and y1 <= y <= y2:
+                    if isinstance(art, int):
+                        return art
+                    return art[((x - x1) % 2 + 2 * ((y - y1) % 2)) % len(art)]
+            # Alguns trechos usam o próprio padrão 2×2 da borda do mapa.
+            layout = game.layouts[game.lids[key]]
+            border = pointer(game.data, layout + 8)
+            index = (x % 2) + 2 * (y % 2)
+            return unpack_from("<H", game.data, border + 2 * index)[0] & 0x3FF
+
+        for a, b, dx, dy, x0, y0, w, h in (
+            ((0, 36), (0, 35), 40, 80, -7, 20, 14, 5),
+            ((0, 36), (0, 5), -80, 10, 73, 20, 7, 1),
+            ((0, 36), (0, 37), -20, -20, 60, 20, 7, 1),
+            ((0, 37), (0, 38), 100, -40, -7, 33, 3, 7),
+            ((0, 5), (0, 39), -80, 10, 73, -5, 7, 5),
+            ((37, 60), (37, 61), 48, -80, -7, 73, 7, 7),
+            ((37, 60), (37, 61), 48, -80, 24, 73, 7, 7),
+            ((37, 24), (37, 5), 12, -40, -7, 35, 7, 5),
+            ((37, 32), (37, 33), 72, -40, 0, 60, 7, 5),
+            ((37, 12), (37, 45), -24, 120, 17, -5, 7, 5),
+            ((37, 58), (37, 17), -48, -40, 41, 40, 7, 5),
+        ):
+            with self.subTest(origin=a, neighbor=b):
+                for x in range(x0, x0 + w):
+                    for y in range(y0, y0 + h):
+                        self.assertEqual(tile(a, x, y), tile(b, x + dx, y + dy), (x, y))
+
     def test_pair(self):
         for ed in ("Normal", "Hard"):
             with self.subTest(edition=ed):
@@ -54,7 +87,12 @@ class CoastalEdges(TestCase):
                     expected[site:site + 4] = build["common"]["call"](new, site)
                 start, end = build["START"], build["END"]
                 self.assertEqual(base[start:end], bytes(end - start))
-                self.assertIn(build["table"](game), rom[start:end])
+                first, extra = build["table"](game)
+                directory = build["DIRECTORY"]
+                self.assertEqual(rom[directory:directory + len(first)], first)
+                addr, limit = build["EXTRA"], build["LIMIT"]
+                self.assertEqual(base[addr:limit], bytes(limit - addr))
+                expected[addr:addr + len(extra)] = extra
                 expected[start:end] = rom[start:end]
                 self.assertEqual(sha256(expected).digest(), sha256(rom).digest())
 
@@ -63,6 +101,11 @@ class CoastalEdges(TestCase):
                     self.assertEqual(log["antes"]["sha256"], sha256(base).hexdigest())
                     self.assertEqual(log["depois"]["sha256"], sha256(rom).hexdigest())
                     fields = log["depois"]["campo"]
+                    for slug in ("lago", "canal", "canal-oeste", "sul122", "enseada124",
+                                 "tanoby", "tanoby-leste", "ilha1", "mata14", "ilha7",
+                                 "rota6-sul", "mar14", "ilha3"):
+                        self.assertNotEqual(fields[slug + "-ida"][:2], fields[slug + "-chegada"][:2])
+                        self.assertEqual(fields[slug + "-ida"], fields[slug + "-volta"])
                     self.assertEqual(fields["save-anterior"], [0, 11, 4, 0, False])
                     self.assertEqual(fields["volta"], [0, 21, 64, 19, False])
                     self.assertTrue(fields["chegada104"][4])

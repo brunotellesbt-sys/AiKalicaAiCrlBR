@@ -1,10 +1,44 @@
 # Costas e florestas de Hoenn, Kanto e Sevii
 
-**Antes à esquerda e depois à direita.** As duas imagens de cada par usam a mesma posição no mGBA. A base é a Normal do #359. A ampliação é de 2×, com uma faixa de 5 pixels entre as capturas.
+**Antes à esquerda e depois à direita.** As duas imagens de cada par usam a mesma posição no mGBA. As comparações da revisão usam a primeira versão do PR à esquerda. As seções regionais usam a Normal do #359 como base. A ampliação é de 2×, com uma faixa de 5 pixels entre as capturas.
 
-A revisão abrange 32 mapas. Nos limites das rotas de Surf, as pedras que aparecem além da grade marcam o fim da área já navegável. Os acessos e as conexões continuam iguais.
+A revisão abrange 40 mapas. Nos limites das rotas de Surf, as pedras que aparecem além da grade marcam o fim da área já navegável. Os acessos e as conexões continuam iguais.
 
 [Capturas originais da Normal](../../../mods/hoenn/gen1-4-limites-costa/provas/Normal.zip) · [Capturas originais da Hard](../../../mods/hoenn/gen1-4-limites-costa/provas/Hard.zip) · [Diagnóstico e montagem](../../../mods/hoenn/gen1-4-limites-costa/README.md)
+
+## Revisão das divisas
+
+Nas duas entradas de Tanoby, o mar continua além do cânion.
+
+![Nas duas entradas de Tanoby, o mar continua além do cânion.](rev-tanoby.png)
+
+A câmera de Mauville mostra a mata da Rota 118. A da Rota 123 mostra a encosta da Rota 119.
+
+![A câmera de Mauville mostra a mata da Rota 118. A da Rota 123 mostra a encosta da Rota 119.](rev-divisas.png)
+
+As pedras continuam visíveis ao entrar na Rota 122 e ao olhar da margem de Lilycove.
+
+![As pedras continuam visíveis ao entrar na Rota 122 e ao olhar da margem de Lilycove.](rev-canal.png)
+
+A margem de Vermilion acompanha a Rota 6. A encosta do porto da Ilha 3 continua à esquerda.
+
+![A margem de Vermilion acompanha a Rota 6. A encosta do porto da Ilha 3 continua à esquerda.](rev-porto.png)
+
+A areia fecha as duas pontas ao norte do canal e acompanha a curva ao sul da Rota 118.
+
+![A areia fecha as duas pontas ao norte do canal e acompanha a curva ao sul da Rota 118.](rev-praia.png)
+
+Na faixa estreita de Kanto, a grama tem contorno e os arbustos ficam em grupos. No mar ao sul da Rota 14, a mata aparece na câmera vizinha.
+
+![Na faixa estreita de Kanto, a grama tem contorno e os arbustos ficam em grupos. No mar ao sul da Rota 14, a mata aparece na câmera vizinha.](rev-kanto.png)
+
+As janelas da Trainer Tower ficam alinhadas. A câmera da Ilha 7 mostra a continuação da encosta.
+
+![As janelas da Trainer Tower ficam alinhadas. A câmera da Ilha 7 mostra a continuação da encosta.](rev-torre.png)
+
+O lago da Rota 120 ganha margem na transição para a Rota 121.
+
+![O lago da Rota 120 ganha margem na transição para a Rota 121.](rev-lago.png)
 
 ## Hoenn
 
@@ -84,6 +118,54 @@ A mata e a encosta de Southern Island acompanham o litoral.
 
 ![A mata e a encosta de Southern Island acompanham o litoral.](southern.png)
 
+A mata da Rota 118 vista de Mauville, junto à encosta da Rota 111.
+
+![A mata da Rota 118 vista de Mauville, junto à encosta da Rota 111.](mauville.png)
+
+Na Rota 118, o canto de cima à esquerda conserva a encosta que aparece em Mauville.
+
+![Na Rota 118, o canto de cima à esquerda conserva a encosta que aparece em Mauville.](oeste118.png)
+
+A leste da Rota 118, a mata da Rota 123 continua acima do caminho.
+
+![A leste da Rota 118, a mata da Rota 123 continua acima do caminho.](leste118.png)
+
+Do lado da Rota 123, a encosta da Rota 119 continua acima da Rota 118.
+
+![Do lado da Rota 123, a encosta da Rota 119 continua acima da Rota 118.](oeste123.png)
+
+A curva da praia se afasta da mata ao sul da Rota 118.
+
+![A curva da praia se afasta da mata ao sul da Rota 118.](sul118.png)
+
+Na chegada à Rota 120, as margens do lago e da serra se encontram.
+
+![Na chegada à Rota 120, as margens do lago e da serra se encontram.](lago-chegada.png)
+
+A mesma margem vista da Rota 121 antes de atravessar.
+
+![A mesma margem vista da Rota 121 antes de atravessar.](lago-ida.png)
+
+As pedras ao lado do canal continuam visíveis ao entrar na Rota 122.
+
+![As pedras ao lado do canal continuam visíveis ao entrar na Rota 122.](canal-chegada.png)
+
+O lado sul da Rota 122, visto de Surf a partir da divisa com a Rota 123.
+
+![O lado sul da Rota 122, visto de Surf a partir da divisa com a Rota 123.](sul122-chegada.png)
+
+Pela Rota 121, a câmera mostra a margem real de Lilycove.
+
+![Pela Rota 121, a câmera mostra a margem real de Lilycove.](leste121.png)
+
+De Lilycove, a fileira de pedras acompanha o limite sul da Rota 121.
+
+![De Lilycove, a fileira de pedras acompanha o limite sul da Rota 121.](oeste-lily.png)
+
+A entrada da enseada de Lilycove vista da Rota 124.
+
+![A entrada da enseada de Lilycove vista da Rota 124.](enseada124-chegada.png)
+
 ## Kanto
 
 Na Rota 14, as árvores cabem entre a cerca e a água.
@@ -102,9 +184,9 @@ As copas da Rota 18 continuam abaixo da margem.
 
 ![As copas da Rota 18 continuam abaixo da margem.](rota18.png)
 
-Na faixa de um tile, arbustos e flores ocupam o lugar das bases soltas.
+Na faixa de um tile, os arbustos ficam em grupos e a grama acompanha a borda da água.
 
-![Na faixa de um tile, arbustos e flores ocupam o lugar das bases soltas.](costa.png)
+![Na faixa de um tile, os arbustos ficam em grupos e a grama acompanha a borda da água.](costa.png)
 
 Na costa sul de Kanto, os troncos voltaram a ter copa.
 
@@ -125,6 +207,20 @@ O canal segue ao norte de Cerulean.
 Na Rota 24, a base da encosta acompanha o canal.
 
 ![Na Rota 24, a base da encosta acompanha o canal.](rota24.png)
+
+A mata da Rota 6 e a margem de Vermilion ficam acima da linha de pedras.
+
+![A mata da Rota 6 e a margem de Vermilion ficam acima da linha de pedras.](vermilion.png)
+
+O trecho de Surf a oeste da costa da Rota 14 mantém os dois tiles de água navegável.
+
+![O trecho de Surf a oeste da costa da Rota 14 mantém os dois tiles de água navegável.](mar14-ida.png)
+
+A mesma mata vista do trecho de mar vizinho.
+
+![A mesma mata vista do trecho de mar vizinho.](rota14-mar.png)
+
+**Detalhe da Rota 14.** A última linha da mata fica um tile mais alta quando vista de JourneyAtlasSea080. Duas células de Surf dessa faixa ocupam a mesma posição que as bases das árvores na projeção da rota. Mantive as duas navegáveis. Os pares acima mostram cada lado.
 
 ## Sevii
 
@@ -160,4 +256,28 @@ A água contorna o paredão do Sevault Canyon.
 
 ![A água contorna o paredão do Sevault Canyon.](canyon.png)
 
-Os arquivos de prova também incluem a vista do porto de Cerulean, a mata de Granite Cave, a casa na entrada de Dewford e a travessia após o Continue. Esses pontos serviram de controle para as correções anteriores.
+A encosta do porto da Ilha 3 vista pelo lado de baixo.
+
+![A encosta do porto da Ilha 3 vista pelo lado de baixo.](kin-cais.png)
+
+Lado oeste da mesma encosta visto da cidade.
+
+![Lado oeste da mesma encosta visto da cidade.](kin-sul.png)
+
+Na Ilha 7, a borda oeste da montanha continua a que se vê na Trainer Tower.
+
+![Na Ilha 7, a borda oeste da montanha continua a que se vê na Trainer Tower.](quest.png)
+
+Na borda leste da Ilha 7, os degraus de pedra descem em direção ao mar.
+
+![Na borda leste da Ilha 7, os degraus de pedra descem em direção ao mar.](quest-leste.png)
+
+Em Tanoby, a água substitui o recorte quadrado de montanha a oeste do cânion.
+
+![Em Tanoby, a água substitui o recorte quadrado de montanha a oeste do cânion.](tanoby-chegada.png)
+
+Do outro lado do cânion, a água também continua entre as pedras.
+
+![Do outro lado do cânion, a água também continua entre as pedras.](tanoby-leste-chegada.png)
+
+O roteiro cruza 13 pontos pelo direcional nos dois sentidos e repete o teste em Dewford com o Continue. Os arquivos de prova também incluem a vista do porto de Cerulean, a mata de Granite Cave, a casa na entrada de Dewford e a travessia após o Continue. Esses pontos serviram de controle para as correções anteriores.
