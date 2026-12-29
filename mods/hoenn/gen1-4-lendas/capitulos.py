@@ -9,8 +9,9 @@ B, R, L, E, M = 0x3100, 0x3200, 0x3300, 0x3400, 0x3500
 # Permanent hosts only. Guests appear during a scene and leave before release.
 # name, map, x, y, existing graphic, movement
 ACTORS = [
-    ('amalia', (76, 50), 6, 11, 30, 8),
-    ('keeper', (37, 46), 28, 6, 49, 9),
+    ('pier', (76, 50), 6, 11, 49, 8),
+    ('amalia', (37, 46), 15, 20, 30, 8),
+    ('keeper', (37, 46), 24, 23, 49, 9),
     ('race', (0, 8), 17, 44, 48, 10),
     ('prints', (24, 43), 13, 39, 55, 10),
     ('plate', (98, 33), 9, 5, 55, 8),
@@ -19,6 +20,7 @@ ACTORS = [
     ('mesprit', (97, 23), 8, 17, 0x61, 8),
     ('azelf', (97, 24), 16, 20, 0x61, 8),
     ('artist', (13, 10), 14, 11, 99, 8),
+    ('sketch', (0, 5), 64, 17, 8, 8),
     ('archive', (46, 1), 22, 6, 0x11A, 8),
     ('trap', (46, 4), 9, 6, 0x113, 8),
     ('sailor', (13, 10), 6, 12, 0x113, 8),
@@ -27,18 +29,26 @@ ACTORS = [
 
 
 def memorial(s):
+    s.begin('pier')
+    s.eq(BELL, B + 3, 'harbor_safe')
+    s.end(
+        "AMALIA is on the north shore of TREASURE BEACH./SURF south from this pier. Listen for the bell!"
+    )
+    s.label('harbor_safe')
+    s.end("The child made it home! We can hear the bell from here even in thick fog.")
+
     s.begin('amalia')
     s.eq(BELL, B + 3, 'lesson')
     s.eq(BELL, B + 2, 'tow')
     s.eq(BELL, B + 1, 'rope')
     s.say("AMALIA: Three bells for the three lives HO-OH saved at the tower in JOHTO.")
     s.ask("Will you ring the first bell with me?", 'later')
-    s.enter(0, 7, 11, 9, alt=(5, 11))
+    s.enter(0, 14, 20, 10, alt=(14, 21))
     s.say(
         "AMALIA: This was BRASA's collar. Forty years ago my ARCANINE pulled me from a burning house./I just wanted to ask HO-OH if I could see him again."
     )
     s.sound(11)
-    s.enter(0x4000 + 243, 4, 10, 10, 2)
+    s.enter(0x4000 + 243, 17, 19, 9, 2)
     s.cry(243)
     s.sound(87)
     s.sound(11)
@@ -46,15 +56,17 @@ def memorial(s):
     s.sound(256)
     s.say("@: Four? We only rang it three times!/That last one was a ship's fog bell!")
     s.say(
-        "AMALIA: A boat on the reef! RAIKOU lit up the lighthouse./Take this key to the keeper at the east end of the pier outside!"
+        "AMALIA: A boat on the reef! I saw it in RAIKOU's flash./Take this key east along the beach. The keeper is by the rocks!"
     )
     s.set(BELL, B + 1)
     s.end()
     s.label('rope')
-    s.end("AMALIA: Take the key to the east end of the pier. We need the bell rope!")
+    s.end("AMALIA: Find the keeper by the rocks east of here. We need the rope!")
     s.label('tow')
-    s.enter(0, 7, 11, 9, alt=(5, 11))
-    s.enter(0x4000 + 245, 5, 9, 10, 2)
+    s.enter(0, 14, 20, 10, alt=(14, 21))
+    # Use the local skiff over open water. The child stays aboard until the rescue.
+    s.enter(565, 11, 20, 8, 5)
+    s.enter(0x4000 + 245, 14, 18, 10, 2)
     s.cry(245)
     s.say(
         "AMALIA: See where SUICUNE left prints? The sandbar runs out there./Pull when you hear the fog bell!"
@@ -63,23 +75,24 @@ def memorial(s):
     s.ask("Haul in the rope?", 'later')
     s.sound(71)
     s.leave()
-    s.enter(0, 7, 11, 9, alt=(5, 11))
-    s.enter(12, 7, 10, 9, 3)
-    s.say("@: The bow is still out there. A child is stuck!")
+    s.enter(0, 14, 20, 10, alt=(14, 21))
+    s.enter(565, 11, 19, 8, 5)
+    s.say("@: The boat can't get any closer! A child is still on board!")
     s.cry(250)
-    s.enter(0x4000 + 250, 5, 10, 10, 4)
+    s.enter(0x4000 + 250, 13, 19, 9, 4)
     s.sound(136)
     s.say("HO-OH lowers a wing./@: One step! That's it. I've got you.")
     s.leave()
-    s.enter(0, 7, 11, 10, alt=(5, 11))
-    s.enter(12, 8, 11, 9, 3)
+    s.enter(0, 14, 20, 9, alt=(14, 21))
+    s.enter(565, 11, 19, 8, 5)
+    s.enter(12, 13, 21, 10, 3)
     s.say(
         "AMALIA opens her hand./AMALIA: He found me under the bed. I was too scared to call out./I only wanted someone to hear his name. BRASA."
     )
     s.set(BELL, B + 3)
     s.end("The bell will hang at the lighthouse. Every ship can call for help.")
     s.label('lesson')
-    s.enter(0, 7, 11, 9, alt=(5, 11))
+    s.enter(0, 14, 20, 10, alt=(14, 21))
     for note in (62, 62, 62, 69):
         s.sound(note, 16)
     s.end(
@@ -89,20 +102,20 @@ def memorial(s):
     s.eq(BELL, B + 1, 'free')
     s.eq(BELL, B + 2, 'pull')
     s.eq(BELL, B + 3, 'safe')
-    s.end("The lighthouse watches this pier. AMALIA is inside the harbor for the memorial.")
+    s.end("AMALIA is holding the memorial on the beach west of here.")
     s.label('free')
-    s.enter(0, 26, 6, 10)
-    s.enter(0x4000 + 244, 24, 6, 10, 2)
+    s.enter(0, 24, 22, 8, alt=(23, 22))
+    s.enter(0x4000 + 244, 26, 23, 9, 2)
     s.cry(244)
     s.say(
-        "ENTEI holds up a fallen beam. The rope catches on the pulley./@: I promised her I'd look after that bell. Taking it down is the only way."
+        "ENTEI braces a loose rock. The bell rope is caught underneath!/@: I promised her I'd look after that bell. Taking it down is the only way."
     )
     s.ask("Use AMALIA's key to free the bell rope?", 'later')
     s.sound(36)
     s.sound(71)
     s.set(BELL, B + 2)
     s.label('pull')
-    s.end("The line is free! Go back inside the harbor. Help AMALIA pull them in!")
+    s.end("The rope is free! Hurry west along the beach. Help AMALIA pull them in!")
     s.label('safe')
     s.end("That fourth bell carries right across the reef now.")
 
@@ -302,12 +315,19 @@ def islands(s):
     s.flag(0x123, 'family', False)
     s.flag(0xFF, 'family', False)
     s.eq(EON, E + 1, 'farewell')
-    s.enter(0x4000 + 380, 15, 9, 8)
-    s.enter(0x4000 + 381, 17, 9, 8, 2)
-    s.say(
-        "CARTOGRAPHER: On our last trip my wife sketched this bay. I can only draw the other shore."
+    s.end(
+        "CARTOGRAPHER: My daughter took our sketches to the east beach./Look for her on the sand below the houses. She saw two shapes over the sea."
     )
+
+    s.begin('sketch')
+    s.flag(0xB5A, 'family', False)
+    s.flag(0x123, 'family', False)
+    s.flag(0xFF, 'family', False)
+    s.eq(EON, E + 1, 'bring')
+    s.say("Mom drew this bay on their last trip. Dad drew the other shore./Look out there!")
+    s.enter(0x4000 + 380, 67, 15, 10)
     s.cry(380)
+    s.enter(0x4000 + 381, 69, 15, 9, 2)
     s.cry(381)
     s.say(
         "LATIAS and LATIOS trace two arcs over the water./Both drawings show the same crescent of sand."
@@ -315,13 +335,23 @@ def islands(s):
     s.ask("Turn one sketch around and line up the headlands?", 'later')
     s.sound(31)
     s.set(EON, E + 1)
-    s.say("CARTOGRAPHER: SOUTHERN ISLAND! All this time we were drawing each other.")
+    s.say("SOUTHERN ISLAND! There's Mom on Dad's sketch.../And there's Dad on hers!")
+    s.label('bring')
+    s.flag(0xBA9, 'framed')
+    s.flag(0x1AE, 'framed')
+    s.flag(0x1C8, 'framed')
+    s.flag(0x1C9, 'framed')
+    s.end("Show Dad how the sketches fit. He's on the right inside LILYCOVE HARBOR.")
+    s.label('framed')
+    s.end("Dad hung the sketches side by side. You can see them waving at each other.")
     s.label('farewell')
     s.flag(0x1C9, 'eonhome')
     s.flag(0x1C8, 'eonhome')
     s.flag(0x1AE, 'eonhome')
     s.flag(0xBA9, 'passage')
-    s.say("CARTOGRAPHER: My wife would want someone to make that trip again. Take our ticket.")
+    s.say(
+        "CARTOGRAPHER: We were drawing each other.../My wife would want someone to make that trip again. Take our ticket."
+    )
     s.label('passage')
     ticket(
         s, 728, 0xBA9, 'eon', "Take the EON TICKET and S.S. TICKET to the sailor here in LILYCOVE."

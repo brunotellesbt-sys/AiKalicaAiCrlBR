@@ -8,9 +8,9 @@ As histórias usam o progresso da sua partida. Você pode recusar uma escolha e 
 
 ## O sino que tocou quatro vezes
 
-Na **Ilha 1 de Sevii**, fale com Amália dentro do porto, à esquerda do balcão. Depois de ouvir o sinal, saia pela porta e siga para a direita até a ponta do cais. Fale com o faroleiro para soltar a corda.
+Na **Ilha 1 de Sevii**, use Surf para seguir ao sul do cais até a **Treasure Beach**. Fale com Amália na margem norte da praia. Depois do clarão de Raikou, caminhe para leste pela areia até o faroleiro junto às rochas. A orientação do marinheiro dentro do porto é opcional.
 
-![Raikou no memorial e Entei no cais](sino.png)
+![Indicação no porto, Raikou na areia e Entei junto às rochas](sino.png)
 
 Volte até Amália. As pegadas de Suicune indicam por onde puxar o barco. Após o resgate, fale com ela outra vez para ouvir a aula de sinais.
 
@@ -30,9 +30,11 @@ Procure **Lia perto do Centro Pokémon de Cerulean**. Na Lake Spirit Cave, exami
 
 ## As duas vistas da enseada
 
-Depois de vencer a **Liga de Hoenn** e ver a notícia com sua mãe, procure o cartógrafo à direita do balcão no porto de **Lilycove**. Alinhe os dois desenhos para identificar Southern Island. Se faltar espaço para o Eon Ticket, libere uma vaga nos itens-chave e fale com ele novamente.
+Depois de vencer a **Liga de Hoenn** e ver a notícia com sua mãe, vá à **praia leste de Lilycove**, abaixo das casas. Fale com a filha do cartógrafo na areia. Observe Latias e Latios sobre a água e alinhe os desenhos da enseada.
 
-![Latias e Latios sobre a água e entrega do Eon Ticket](enseada.png)
+Volte ao porto de Lilycove. O cartógrafo à direita do balcão entrega o Eon Ticket. Se faltar espaço, libere uma vaga nos itens-chave e fale com ele outra vez. Se já tinha alinhado os desenhos na primeira versão do PR, vá direto ao cartógrafo.
+
+![O cartógrafo indica a praia, Latias e Latios sobrevoam o mar e o pai entrega o bilhete](enseada.png)
 
 ## O resgate no laboratório
 

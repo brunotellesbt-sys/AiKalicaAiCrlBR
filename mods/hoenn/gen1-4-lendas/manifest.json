@@ -18,6 +18,8 @@
     "data/maps/JourneyLegendRoom0485/scripts.inc",
     "data/maps/JourneySeviiOneHarbor/map.json",
     "data/maps/JourneySeviiOneHarbor/scripts.inc",
+    "data/maps/LilycoveCity/map.json",
+    "data/maps/LilycoveCity/scripts.inc",
     "data/maps/LilycoveCity_Harbor/map.json",
     "data/maps/LilycoveCity_Harbor/scripts.inc",
     "data/maps/OneIsland_TreasureBeach_Frlg/map.json",
@@ -27,15 +29,15 @@
     "journey/origem.json"
   ],
   "Normal": {
-    "rom_sha256": "5d11ab70e1adb93568aba2e5d2ddc64de8fb5f0baefe076d6a628980c945a7d4",
+    "rom_sha256": "80f1b6e1b9f41399021e79d9bf8afb3447034788e60ac2e8d92076ac5e682aa7",
     "parent_sha256": "4ba3e84c7831094f86ec79d2a7b3e6519f3512290cbf9412dd6d0305351badc1",
-    "Normal_sha256": "87d612774b97c347bc50df995774bb24d4c0f1f9fe3364e709c8b1844f9f7290",
-    "Normal-volta_sha256": "3c1b320fb19424e314304628d8a80c3fb36d0b670506d07836e95ed9148f6ace"
+    "Normal_sha256": "5a151dc31dbc1ae873f22a9a9bc47bae9aa4734e8dc882b7685248caff65f3bc",
+    "Normal-volta_sha256": "1c155674569a34f024fc1309f44384811d9023a8921933a5ea72dd9a9b417356"
   },
   "Hard": {
-    "rom_sha256": "db0dccde2c901eabfaa49f4e05c7bcd2b5c9b70cab051f31d21189af9ea7d45b",
+    "rom_sha256": "c1da431745159658886455a0667acd75207a9f0b25d8892b540e4d854be8feed",
     "parent_sha256": "5c2e29b3f83a70899aa0522a7cbc051ec8640d43ad1121cd8ed7d1c027c428ee",
-    "Hard_sha256": "f09af7d97afc47a36c6254361c0dce61b0be4cbf0e1b42f8dfe6b4be2539635b",
-    "Hard-volta_sha256": "f02c47784a2de1f4d5d29dc35da4b8e6009ce28a906c230d0f19aa97049d4ad8"
+    "Hard_sha256": "0700900e266c415315eb0200cfa2b2cea59a3784b0ac4a49a68cf4b1e1a4a87c",
+    "Hard-volta_sha256": "6dc509f05237a99447929bbfa3401d7011cee01567e0ba0787b67f5d96fe47dd"
   }
 }

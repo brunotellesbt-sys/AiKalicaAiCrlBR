@@ -9,10 +9,10 @@ A referência é a [revisão de 12/12, commit 1727b630](https://github.com/bruno
 | Proposta | Resposta do autor sobre o roteiro | Sugestão da IA 6 e consequência |
 | --- | --- | --- |
 | [Abertura](README.md#abertura-proposta) | Pendente | **Ajustar.** Escolher protagonista e depois cidade por região. Retirar a pergunta BOY/GIRL e conservar a entrada de nome. Uma confirmação permite voltar sem gravar a escolha. As [24 partidas](../ia6-kanto/quatro-aberturas/README.md) mostram que hoje a seleção final prevalece. |
-| [Ho-Oh e os três cães](ho-oh-e-os-caes.md) | Implementado | O memorial e o reencontro acontecem no porto da Ilha 1. O faroleiro libera a corda no cais. |
+| [Ho-Oh e os três cães](ho-oh-e-os-caes.md) | Implementado | O memorial e o resgate acontecem na Treasure Beach, ao sul da Ilha 1. O faroleiro fica junto às rochas da praia. |
 | [Heatran](heatran.md) | Implementado | A investigação começa na entrada sul da Victory Road. A defesa de Golem em Magma Heart é uma cena separada da captura. |
 | [Uxie, Mesprit e Azelf](trio-dos-lagos.md) | Implementado | As três bolsas aceitam qualquer ordem e levam ao depoimento em Cerulean. |
-| [Latias e Latios](eventos-originais.md#latias-e-latios) | Implementado | Os desenhos em Lilycove levam ao Eon Ticket. A entrega respeita Oldale, a escolha de cor e as regras vigentes das capturas. |
+| [Latias e Latios](eventos-originais.md#latias-e-latios) | Implementado | Na praia leste de Lilycove, a filha do cartógrafo compara os desenhos. O pai entrega o Eon Ticket no porto. A entrega respeita Oldale, a escolha de cor e as regras vigentes das capturas. |
 | [Deoxys](eventos-originais.md#deoxys) | Implementado | O cientista descreve a resposta ao sinal em Mossdeep durante a entrega original do AuroraTicket. |
 | [Mew](eventos-originais.md#mew-e-mewtwo) | Implementado | Após o resgate em Cinnabar, a marinheira de Lilycove entrega o Old Sea Map para a viagem a Faraway Island. |
 | [Mewtwo](eventos-originais.md#mew-e-mewtwo) | Implementado | O vigia e Giovanni respondem à visita à Cerulean Cave depois do resgate. O final independe da viagem a Faraway Island. |

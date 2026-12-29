@@ -101,13 +101,22 @@ def run(lib, base, current, out, ed):
             return
         g.press(1, 2, 105)
         assert not g.unlocked(), tag
+        seen = set()
         for i in range(50):
             if g.unlocked():
                 break
+            seen.update(positions().values())
             if record:
                 snap(tag + ('-base-' if old else '-') + str(i))
             g.press(2 if decline else 1, 2, 64)
         assert g.unlocked() and not positions(), (tag, positions())
+        # No summoned Pokémon in either harbor, including on repeat visits.
+        if k in ((13, 10), (76, 50)):
+            assert not seen, (tag, seen)
+        scenes = {'amalia': (243,), 'keeper': (244,), 'amalia_2': (245, 250), 'sketch': (380, 381)}
+        if not old and tag in scenes:
+            assert {0x4000 + n for n in scenes[tag]} <= seen, (tag, seen)
+            log.setdefault('aparições', {})[tag] = [list(k), sorted(seen)]
         print(ed, tag, i, states(), flush=True)
         if record and not old:
             log.setdefault('cenas', {})[tag] = states()
@@ -236,6 +245,7 @@ def run(lib, base, current, out, ed):
     g = boot(rom, seed)
     prepare()
     color = g.var(0x40D5)
+    talk('pier')
     talk('amalia_no', decline=True, record=False)
     assert states() == [0] * 5
     talk('amalia')
@@ -272,6 +282,12 @@ def run(lib, base, current, out, ed):
         assert states()[2] == 0x3308
         log['ordens'].append(order)
     talk('lia_3')
+    talk('artist')
+    assert not g.flag(0xBA9) and count(728) == 0
+    talk('sketch_no', decline=True, record=False)
+    assert states()[3] == 0
+    talk('sketch')
+    assert states()[3] == 0x3401 and count(728) == 0
     ticket('artist', 728, 0xBA9)
     assert g.var(0x403F) == 0 and g.var(0x40D5) == color and states()[3] == 0x3401
     talk('archive')

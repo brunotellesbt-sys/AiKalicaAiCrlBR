@@ -10,11 +10,11 @@ ROOT = HERE.parents[2]
 GALLERY = ROOT / 'docs/design/lendas'
 # The same base frame can serve more than one visit to a character.
 GROUPS = {
-    'sino': ['amalia-10', 'keeper-0'],
-    'resgate': ['amalia_2-1', 'amalia_2-10', 'amalia_3-2'],
+    'sino': ['pier-1', 'amalia-10', 'keeper-1'],
+    'resgate': ['amalia_2-1', 'amalia_2-11', 'amalia_3-2'],
     'corrida': ['race-0', 'prints-5', 'plate-15'],
     'atlas': ['lia-0', 'uxie-1', 'mesprit-1', 'azelf-1', 'lia_2-2'],
-    'enseada': ['artist_full-4', 'artist_retry-3'],
+    'enseada': ['artist-2', 'sketch-5', 'artist_retry-4'],
     'laboratorio': ['archive-4', 'trap-2'],
     'finais': ['sailor_retry-3', 'lookout_2-0'],
     'pulso': ['signal-3'],

@@ -59,6 +59,15 @@ class LegendaryChapters(TestCase):
                 self.assertEqual(run['depois'], sha256(new).hexdigest())
                 self.assertEqual(run['antes'], sha256(build['parent'](new, ed)).hexdigest())
                 self.assertEqual(run['continue_corda'], [0x3102, 0, 0, 0, 0])
+                for scene, dex in (
+                    ('amalia', [243]),
+                    ('keeper', [244]),
+                    ('amalia_2', [245, 250]),
+                    ('sketch', [380, 381]),
+                ):
+                    location, graphics = run['aparições'][scene]
+                    self.assertEqual(location, [0, 5] if scene == 'sketch' else [37, 46])
+                    self.assertEqual(sorted(g - 0x4000 for g in graphics if g >= 0x4000), dex)
                 self.assertEqual(run['itens'], {'728': 1, '730': 1, '731': 1})
                 self.assertEqual(run['viagens'], [[26, 56], [26, 9], [26, 59]])
                 self.assertEqual(run['final'], [0x3103, 0x3203, 0x3308, 0x3401, 0x3504])

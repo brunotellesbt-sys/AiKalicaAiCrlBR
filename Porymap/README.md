@@ -1,6 +1,6 @@
 # Journey Gen 1–4 no Porymap
 
-**[Capítulos lendários](../docs/design/lendas/README.md)** · Gen 1–4 Normal `5d11ab70` e Hard `db0dccde`. Após o #361, aplicar [`gen1-4-lendas`](../mods/hoenn/gen1-4-lendas/README.md). Preservar as variáveis 0x4076 a 0x407A, os eventos dos 12 mapas e os bilhetes compartilhados. Os capítulos são opcionais.
+**[Capítulos lendários](../docs/design/lendas/README.md)** · Gen 1–4 Normal `80f1b6e1` e Hard `c1da4317`. Após o #361, aplicar [`gen1-4-lendas`](../mods/hoenn/gen1-4-lendas/README.md). Preservar as variáveis 0x4076 a 0x407A, os eventos dos 13 mapas e os bilhetes compartilhados. Os capítulos são opcionais. As aparições de Sevii e Lilycove ficam nas praias.
 
 **[Mata do lago](../docs/design/mata-lago/README.md)** · Gen 1–4 Normal `4ba3e84c` e Hard `5c2e29b3`. Após o #360, aplicar [`gen1-4-mata-lago`](../mods/hoenn/gen1-4-mata-lago/README.md). O fundo da câmera está fora da grade da Rota 120. O terceiro argumento de `montar.py` cria uma cópia de revisão com as oito linhas expostas e oito colunas da rota vizinha à direita. Reservar os quatro blocos de sombra e encosta em P10B9050 indicados na montagem. A grade de jogo permanece com 40 × 100 células. A exportação do projeto continua idêntica ao ZIP.
 

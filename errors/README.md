@@ -1,6 +1,6 @@
 # Registro de erros
 
-**[Capítulos lendários](../docs/design/lendas/README.md)** · Gen 1–4 Normal `5d11ab70` e Hard `db0dccde`. Após o #361, aplicar [`gen1-4-lendas`](../mods/hoenn/gen1-4-lendas/README.md). Preservar as variáveis 0x4076 a 0x407A, os eventos dos 12 mapas e os bilhetes compartilhados. Os capítulos são opcionais.
+**[Capítulos lendários](../docs/design/lendas/README.md)** · Gen 1–4 Normal `80f1b6e1` e Hard `c1da4317`. Após o #361, aplicar [`gen1-4-lendas`](../mods/hoenn/gen1-4-lendas/README.md). Preservar as variáveis 0x4076 a 0x407A, os eventos dos 13 mapas e os bilhetes compartilhados. Os capítulos são opcionais. As aparições de Sevii e Lilycove ficam nas praias.
 
 **[Mata do lago](../docs/design/mata-lago/README.md)** · Gen 1–4 Normal `4ba3e84c` e Hard `5c2e29b3`. Após o #360, aplicar [`gen1-4-mata-lago`](../mods/hoenn/gen1-4-mata-lago/README.md). Pedido “Eu tinha pedido mais fileiras de árvore pequena, não aquela ali. Po vacilo. Ajeita isso aí, é uma área que nem dá pra entrar. Só não quero nada distorcido, apenas coisa natural”. A fileira grande escondia parte da mata e o canto oeste terminava duas células antes do fim da água. Segunda revisão do #361 a pedido do jogador. A sombra da água acabava antes da curva e a encosta começava com meia parede sob a árvore grande. O teste anterior comparava a mata a partir do pixel 104, deixando a quina de fora. Conferir a partir do pixel 88 nas duas câmeras, na volta e no Continue. Usar também a vista de Surf em (36,99) para deixar a quina à vista.
 
