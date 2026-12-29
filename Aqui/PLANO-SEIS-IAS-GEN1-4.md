@@ -1,3 +1,5 @@
+**[Mata de Dewford](../docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](../mods/hoenn/gen1-4-mata-dewford/README.md). Conferidas a ligação com Dewford, a entrada de Granite Cave e a volta pelo Continue.
+
 **[Praia de Dewford](../docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `e958f883` e Hard `26425e7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](../mods/hoenn/gen1-4-dewford-praia/README.md). Conferir as duas margens da ponte, a fileira de árvores ao norte e a barraca vista da cidade e da Rota 107.
 
 **L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `f9cae2ff` e Hard `ca681f42`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md). Preservar J1546 com 29 linhas, saída sul para J1583 e uma única saída oeste em y=16–21. A ligação paralela com a 129 fica fechada dos dois lados e fora do Atlas. Na 91, J1580 chega a J1570 em y=1–6. O quadrado azul marca a Battle Frontier. Há uma entrada pelo mar na ilha da Artisan Cave.

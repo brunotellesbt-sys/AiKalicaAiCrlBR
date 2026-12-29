@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Mata de Dewford](../docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](../mods/hoenn/gen1-4-mata-dewford/README.md). O [projeto](Journey-Gen1-4.zip) atualiza apenas (59, 19) de J22. A continuação da mata e da encosta fora da grade aparece nas capturas do mGBA.
+
 **[Praia de Dewford](../docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `e958f883` e Hard `26425e7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](../mods/hoenn/gen1-4-dewford-praia/README.md). O [projeto](Journey-Gen1-4.zip) inclui as [150 células editadas](../mods/hoenn/gen1-4-dewford-praia/grade.tsv) e o banco da praia. A conferência das duas ROMs cobre 2.127 mapas, 1.751 layouts e 10.672 eventos.
 
 **L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `f9cae2ff` e Hard `ca681f42`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md). O [projeto](Journey-Gen1-4.zip) mantém os 2.127 mapas, 1.751 layouts e 10.672 eventos. Ver as [148 alterações de terreno](../mods/hoenn/gen1-4-rota90/grade.tsv).
