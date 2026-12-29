@@ -1,6 +1,6 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
-**[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `49559c07` e Hard `3b31196e`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). A câmera usa os intervalos [0x46E8C0, 0x46F000) e [0x471A60, 0x472000). Ao alterar as divisas, conferir a vista nos dois sentidos no mGBA.
+**[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `07eac43f` e Hard `38e82ca4`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). A câmera usa os intervalos [0x46E8C0, 0x46F000) e [0x471A60, 0x472000). Ao alterar as divisas, conferir a vista nos dois sentidos no mGBA.
 
 **[Mata de Dewford](../docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](../mods/hoenn/gen1-4-mata-dewford/README.md). A camada usa J22 e o espaço entre o filtro de mar e a Sea31. As demais consultas de fundo seguem o filtro anterior.
 

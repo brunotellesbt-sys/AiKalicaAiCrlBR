@@ -1,10 +1,24 @@
 # Costas e florestas de Hoenn, Kanto e Sevii
 
-**Antes à esquerda e depois à direita.** As duas imagens de cada par usam a mesma posição no mGBA. As comparações da revisão usam a primeira versão do PR à esquerda. As seções regionais usam a Normal do #359 como base. A ampliação é de 2×, com uma faixa de 5 pixels entre as capturas.
+**Antes à esquerda e depois à direita.** As duas imagens de cada par usam a mesma posição no mGBA. O primeiro grupo compara a revisão `90b2dc2` com a atual. O segundo parte de `8f3f307`. As seções regionais usam a Normal do #359 como base. A ampliação é de 2×, com uma faixa de 5 pixels entre as capturas.
 
-A revisão abrange 40 mapas. Nos limites das rotas de Surf, as pedras que aparecem além da grade marcam o fim da área já navegável. Os acessos e as conexões continuam iguais.
+A revisão abrange 40 mapas. Nos limites das rotas de Surf, as pedras que aparecem além da grade marcam o fim da área já navegável. As conexões entre mapas permanecem iguais.
 
 [Capturas originais da Normal](../../../mods/hoenn/gen1-4-limites-costa/provas/Normal.zip) · [Capturas originais da Hard](../../../mods/hoenn/gen1-4-limites-costa/provas/Hard.zip) · [Diagnóstico e montagem](../../../mods/hoenn/gen1-4-limites-costa/README.md)
+
+## Lago, mar de Kanto e Lilycove
+
+As 13 árvores formam uma fileira abaixo do lago. A primeira vista é da Rota 120 e a segunda é da Rota 121.
+
+![As 13 árvores formam uma fileira abaixo do lago. A primeira vista é da Rota 120 e a segunda é da Rota 121.](ajuste-lago.png)
+
+A faixa de grama e as bordas de terra deram lugar ao mar. As pedras mantêm o limite de Surf.
+
+![A faixa de grama e as bordas de terra deram lugar ao mar. As pedras mantêm o limite de Surf.](ajuste-kanto.png)
+
+A última pedra encosta na margem de Lilycove. A segunda vista mostra o mesmo ponto da Rota 121.
+
+![A última pedra encosta na margem de Lilycove. A segunda vista mostra o mesmo ponto da Rota 121.](ajuste-lilycove.png)
 
 ## Revisão das divisas
 
@@ -28,17 +42,17 @@ A areia fecha as duas pontas ao norte do canal e acompanha a curva ao sul da Rot
 
 ![A areia fecha as duas pontas ao norte do canal e acompanha a curva ao sul da Rota 118.](rev-praia.png)
 
-Na faixa estreita de Kanto, a grama tem contorno e os arbustos ficam em grupos. No mar ao sul da Rota 14, a mata aparece na câmera vizinha.
+Em Kanto, o mar ocupa a antiga faixa de terra. No mar ao sul da Rota 14, a mata aparece na câmera vizinha.
 
-![Na faixa estreita de Kanto, a grama tem contorno e os arbustos ficam em grupos. No mar ao sul da Rota 14, a mata aparece na câmera vizinha.](rev-kanto.png)
+![Em Kanto, o mar ocupa a antiga faixa de terra. No mar ao sul da Rota 14, a mata aparece na câmera vizinha.](rev-kanto.png)
 
 As janelas da Trainer Tower ficam alinhadas. A câmera da Ilha 7 mostra a continuação da encosta.
 
 ![As janelas da Trainer Tower ficam alinhadas. A câmera da Ilha 7 mostra a continuação da encosta.](rev-torre.png)
 
-O lago da Rota 120 ganha margem na transição para a Rota 121.
+A fileira de árvores acompanha a margem do lago na passagem para a Rota 121.
 
-![O lago da Rota 120 ganha margem na transição para a Rota 121.](rev-lago.png)
+![A fileira de árvores acompanha a margem do lago na passagem para a Rota 121.](rev-lago.png)
 
 ## Hoenn
 
@@ -146,6 +160,10 @@ A mesma margem vista da Rota 121 antes de atravessar.
 
 ![A mesma margem vista da Rota 121 antes de atravessar.](lago-ida.png)
 
+Do meio do lago, a fileira continua até a mata a oeste.
+
+![Do meio do lago, a fileira continua até a mata a oeste.](lago120.png)
+
 As pedras ao lado do canal continuam visíveis ao entrar na Rota 122.
 
 ![As pedras ao lado do canal continuam visíveis ao entrar na Rota 122.](canal-chegada.png)
@@ -161,6 +179,10 @@ Pela Rota 121, a câmera mostra a margem real de Lilycove.
 De Lilycove, a fileira de pedras acompanha o limite sul da Rota 121.
 
 ![De Lilycove, a fileira de pedras acompanha o limite sul da Rota 121.](oeste-lily.png)
+
+A última pedra da fileira vista de baixo, junto à encosta.
+
+![A última pedra da fileira vista de baixo, junto à encosta.](lily-sul.png)
 
 A entrada da enseada de Lilycove vista da Rota 124.
 
@@ -184,9 +206,25 @@ As copas da Rota 18 continuam abaixo da margem.
 
 ![As copas da Rota 18 continuam abaixo da margem.](rota18.png)
 
-Na faixa de um tile, os arbustos ficam em grupos e a grama acompanha a borda da água.
+O mar de Kanto segue até a linha de pedras, sem restos de terra.
 
-![Na faixa de um tile, os arbustos ficam em grupos e a grama acompanha a borda da água.](costa.png)
+![O mar de Kanto segue até a linha de pedras, sem restos de terra.](costa.png)
+
+O limite leste junto à ilhota.
+
+![O limite leste junto à ilhota.](faixa.png)
+
+A curva das pedras no oeste.
+
+![A curva das pedras no oeste.](kanto-oeste.png)
+
+O mesmo limite visto do norte.
+
+![O mesmo limite visto do norte.](kanto-norte.png)
+
+A água acompanha a lateral até a curva ao sul.
+
+![A água acompanha a lateral até a curva ao sul.](kanto-lateral.png)
 
 Na costa sul de Kanto, os troncos voltaram a ter copa.
 

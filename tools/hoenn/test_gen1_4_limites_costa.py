@@ -41,6 +41,11 @@ class CoastalEdges(TestCase):
             index = (x % 2) + 2 * (y % 2)
             return unpack_from("<H", game.data, border + 2 * index)[0] & 0x3FF
 
+        for x in range(14, 40, 2):
+            self.assertEqual([tile((0, 35), x + col, y)
+                              for y in (101, 102, 103) for col in (0, 1)],
+                             [0x1CE, 0x1CF, 0x1D6, 0x1D7, 0x1E6, 0x1E7])
+        self.assertEqual(tile((0, 35), 39, 100), 0x01)
         for a, b, dx, dy, x0, y0, w, h in (
             ((0, 36), (0, 35), 40, 80, -7, 20, 14, 5),
             ((0, 36), (0, 5), -80, 10, 73, 20, 7, 1),
@@ -69,7 +74,13 @@ class CoastalEdges(TestCase):
                 expected = bytearray(base)
                 changes = build["edits"]()
                 self.assertEqual({game.lids[k]: len(rows) for k, rows in changes.items()},
-                                 {505: 88, 1214: 31, 1514: 12})
+                                 {6: 2, 37: 47, 505: 88, 1214: 80, 1514: 12})
+                corner = list(build["corner"](game, (0, 36)))
+                self.assertIn((80, 80, 20, 20, 0x1F9), corner)
+                self.assertIn((81, 81, 20, 20, 0x192), corner)
+                self.assertEqual(changes[0, 5], [(0, 30, 0x1170, 0x15F9), (1, 30, 0x1192, 0x1592)])
+                self.assertEqual({(x, y) for x, y, _, new in changes[90, 98] if new == 0x1643},
+                                 {(x, 9) for x in range(33, 63)})
                 for key, rows in changes.items():
                     lid = game.lids[key]
                     layout = game.layouts[lid]
@@ -77,9 +88,16 @@ class CoastalEdges(TestCase):
                     for x, y, old, new in rows:
                         pos = pointer(base, layout + 12) + 2 * (width * y + x)
                         self.assertEqual(int.from_bytes(base[pos:pos + 2], "little"), old)
-                        self.assertEqual(old >> 10, new >> 10)
-                        self.assertEqual(behavior(game, lid, old & 1023),
-                                         behavior(game, lid, new & 1023))
+                        if key == (90, 98):
+                            self.assertEqual(new, 0x1643 if y == 9 and x >= 33 else 0x112B)
+                            self.assertEqual(behavior(game, lid, new & 1023), 21)
+                            self.assertEqual(old & 0xC00, new & 0xC00)
+                        elif key == (0, 36):
+                            self.assertEqual((old, new), (0x3170, 0x1170))
+                        elif key != (0, 5):
+                            self.assertEqual(old >> 10, new >> 10)
+                            self.assertEqual(behavior(game, lid, old & 1023),
+                                             behavior(game, lid, new & 1023))
                         pack_into("<H", expected, pos, new)
 
                 for site, old, new in build["CALLS"]:
@@ -100,6 +118,12 @@ class CoastalEdges(TestCase):
                     log = json.loads(z.read("teste.json"))
                     self.assertEqual(log["antes"]["sha256"], sha256(base).hexdigest())
                     self.assertEqual(log["depois"]["sha256"], sha256(rom).hexdigest())
+                    surf = log["depois"]["surf"]
+                    self.assertEqual(len(surf), 37)
+                    self.assertEqual(surf[13:15], [["R", 0, 5, 0, 29], ["D", 0, 5, 0, 29]])
+                    self.assertEqual(surf[31], ["L", 0, 36, 66, 19])
+                    self.assertEqual(surf[-3:], [["U", 90, 98, 36, 10], ["D", 90, 98, 36, 8],
+                                                ["U", 90, 98, 29, 9]])
                     fields = log["depois"]["campo"]
                     for slug in ("lago", "canal", "canal-oeste", "sul122", "enseada124",
                                  "tanoby", "tanoby-leste", "ilha1", "mata14", "ilha7",

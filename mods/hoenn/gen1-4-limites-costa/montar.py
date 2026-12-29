@@ -57,7 +57,11 @@ LAKE = [
     (-26, -26, 20, 20, 0xD8),
     (-25, -3, 20, 20, 0xD9),
     (-2, -2, 20, 20, 0xDA),
-    (-26, -1, 20, 27, SCRUB),
+    (-1, -1, 20, 20, 0x01),
+    (-26, -1, 21, 21, (0x1CE, 0x1CF)),
+    (-26, -1, 22, 22, (0x1D6, 0x1D7)),
+    (-26, -1, 23, 23, (0x1E6, 0x1E7)),
+    (-26, -1, 24, 27, SCRUB),
     (0, 0, 20, 27, 0x70),
     (1, 5, 20, 27, STONE),
     (6, 6, 20, 27, 0x75),
@@ -434,8 +438,6 @@ BANDS = {
 
 
 def edits():
-    # Preservar os bits de altura e colisão inclusive sobre as ondas.
-    shrubs = {33, 34, 37, 41, 42, 43, 49, 50, 54, 58, 59, 62}
     return {
         (93, 93): [(31, y, 0x1170, 0x1192) for y in range(11)]
         + [(31, 11, 0x1170, 0x119A)],
@@ -449,11 +451,26 @@ def edits():
             )
             for x in range(22)
         ],
-        # No trecho estreito da enseada, uma árvore inteira ocuparia o canal.
+        # O recife termina na primeira célula de Lilycove, encostado à parede.
+        (0, 5): [(0, 30, 0x1170, 0x15F9), (1, 30, 0x1192, 0x1592)],
+        # A água entre a Rota 122 e Lilycove estava na altura de terra.
+        # Manter a altura 1 até o fim do canal, inclusive na troca de mapa.
+        (0, 36): [
+            (x, y, 0x3170, 0x1170)
+            for y in range(15, 20)
+            for x in range(76 if y < 17 else 67, 80)
+        ],
+        # O antigo filete de terra de Kanto ficava entre duas áreas de mar.
+        # Conservar o limite dos troncos e limpar os dois lados da margem.
         (90, 98): [
-            (x, 9, 0x0424 + (x - 33) % 2, 0x0405 if x in shrubs else 0x0533)
-            for x in range(33, 63)
-        ] + [(63, 9, 0x112B, 0x112A)],
+            (x, 9, 0x3001, 0x112B) for x in range(27, 33)
+        ] + [
+            (x, 9, 0x0424 + (x - 33) % 2, 0x1643) for x in range(33, 63)
+        ] + [
+            (x, 10, 0x1120 if x == 27 else 0x1123, 0x112B) for x in range(27, 63)
+        ] + [
+            (27, y, 0x1129, 0x112B) for y in range(11, 19)
+        ],
     }
 
 
@@ -481,9 +498,12 @@ def corner(game, key):
     if sx + side > width or sy + side > height:
         raise ValueError(f"Quina fora da origem {source}")
     strips = []
+    # A quina copiada precisa refletir a grade já editada pelo Porymap.
+    updated = {(x, y): new for x, y, old, new in edits().get(source, [])}
     for i in range(side):
         pos = grid + 2 * ((sy + i) * width + sx)
-        row = unpack_from(f"<{side}H", game.data, pos)
+        raw = unpack_from(f"<{side}H", game.data, pos)
+        row = [updated.get((sx + j, sy + i), tile) for j, tile in enumerate(raw)]
         x, y = dx, dy + i
         for tile, cells in groupby(t & 0x3FF for t in row):
             if bank(key, tile) != bank(source, tile):
@@ -587,12 +607,18 @@ def build(base, out):
         paths = set()
         for key, rows in edits().items():
             lid = game.lids[key]
-            if any((old ^ new) & 0xFC00 for x, y, old, new in rows):
-                raise ValueError(f"Altura ou colisão de J{lid}")
+            for x, y, old, new in rows:
+                if (old ^ new) & 0xFC00 and not (
+                    (key == (0, 5) and (x, y, new) in ((0, 30, 0x15F9), (1, 30, 0x1592)))
+                    or (key == (0, 36) and (old, new) == (0x3170, 0x1170))
+                    or (key == (90, 98) and y == 9 and 27 <= x <= 62
+                        and new == (0x112B if x < 33 else 0x1643))
+                ):
+                    raise ValueError(f"Altura ou colisão inesperada em J{lid} ({x}, {y})")
             common["edit"](folder, lid, game.names[key], rows)
             paths.add(f"data/layouts/J{lid}/map.bin")
         if set(migrar.differences(before, folder)) != paths:
-            raise ValueError("Mudança fora dos três layouts")
+            raise ValueError("Mudança fora dos cinco layouts")
         final = {ed: patch(data, folder, paths) for ed, data in prepared.items()}
         migrar.export(after, final)
         if diff := migrar.differences(after, folder):

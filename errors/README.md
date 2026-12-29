@@ -1,6 +1,6 @@
 # Registro de erros
 
-**[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `49559c07` e Hard `3b31196e`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). O fundo de mar cortava a mata e as encostas. Em alguns canais, a mata encobria a continuação da água. Os ajustes de câmera e de três grades preservam os movimentos e a travessia em Dewford.
+**[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `07eac43f` e Hard `38e82ca4`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). O fundo de mar cortava a mata e as encostas. Em alguns canais, a mata encobria a continuação da água. Os ajustes de câmera e de cinco grades incluem a passagem de Surf até Lilycove e o recife de Kanto.
 
 **[Mata de Dewford](../docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](../mods/hoenn/gen1-4-mata-dewford/README.md). Ao caminhar ao sul de Granite Cave e cruzar para Dewford, o fundo marítimo cortava a mata e havia um bloco de água em (59, 19). A câmera prolonga a encosta e a mata. A célula agora usa uma copa sólida. O mGBA confirmou ida, volta e Continue nas duas edições.
 

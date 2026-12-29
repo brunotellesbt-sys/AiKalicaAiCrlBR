@@ -78,6 +78,10 @@ VIEWS = {
     "quest-leste": (37, 17, 23, 0),
     "kin-sul": (37, 14, 1, 38),
     "kin-cais": (37, 49, 0, 5),
+    "kanto-oeste": (90, 98, 29, 11),
+    "kanto-norte": (90, 98, 36, 7),
+    "kanto-lateral": (90, 98, 32, 15),
+    "lily-sul": (0, 5, 1, 32),
     "casa": (0, 21, 64, 19),
 }
 
@@ -175,6 +179,37 @@ def run(lib, base, updated, out, ed):
     g = boot(updated / name, folder / "antes.sav")
     c.frames(80, 0)
     shot("save-anterior", (0, 11), 4, 0)
+
+    # Cruzar a mudança de altura na Rota 121 e a conexão com Lilycove.
+    # Conferir também a pedra e a lateral da parede pelos dois lados.
+    surf = result[tag]["surf"] = []
+
+    def verify_step(direction, target):
+        step(direction)
+        assert state() == target and g.unlocked() and g.surfing(), (state(), target)
+        surf.append((direction, *state()))
+
+    g.warp((0, 36), 66, 19)
+    c.frames(106, 0)
+    for x in range(67, 80):
+        verify_step("R", (0, 36, x, 19))
+    verify_step("R", (0, 5, 0, 29))
+    verify_step("D", (0, 5, 0, 29))
+    verify_step("R", (0, 5, 1, 29))
+    verify_step("D", (0, 5, 1, 29))
+    verify_step("L", (0, 5, 0, 29))
+    for x in range(79, 65, -1):
+        verify_step("L", (0, 36, x, 19))
+    for x in (0, 1):
+        g.warp((0, 5), x, 31)
+        c.frames(106, 0)
+        verify_step("U", (0, 5, x, 31))
+
+    # A antiga faixa de grama fica submersa. Só o recife bloqueia o Surf.
+    for x, y, direction, end_y in ((36, 10, "U", 10), (36, 8, "D", 8), (29, 10, "U", 9)):
+        g.warp((90, 98), x, y)
+        c.frames(106, 0)
+        verify_step(direction, (90, 98, x, end_y))
     c.stop()
     (folder / "teste.json").write_text(json.dumps(result, indent=2) + "\n")
     with ZipFile(out / (ed + ".zip"), "w", ZIP_DEFLATED) as z:
