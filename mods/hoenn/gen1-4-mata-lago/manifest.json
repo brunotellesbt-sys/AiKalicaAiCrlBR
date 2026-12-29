@@ -1,0 +1,17 @@
+{
+  "arquivos": [
+    "data/tilesets/primary/p10b9050/metatiles.bin"
+  ],
+  "Normal": {
+    "rom_sha256": "4ba3e84c7831094f86ec79d2a7b3e6519f3512290cbf9412dd6d0305351badc1",
+    "parent_sha256": "07eac43fe3a592994040d505695d303a4d00c0aec19da6e4b15676ceba747eed",
+    "Normal_sha256": "0797674e5e62a2bc1c0580967d81c0744dff8fa76310b9c67cb12abf06348500",
+    "Normal-volta_sha256": "434419274fbc7b4eb70f137a0dd0762dc341771fb9db76194792250fbcc56ce4"
+  },
+  "Hard": {
+    "rom_sha256": "5c2e29b3f83a70899aa0522a7cbc051ec8640d43ad1121cd8ed7d1c027c428ee",
+    "parent_sha256": "38e82ca44b5630e9745bcd18aa7eafa649eee88f0f3ea987b6de35c16a2a76fe",
+    "Hard_sha256": "7736a1fd35d470c188427ef5fd0403aa0eddb7af21eb8c15472c1c7779fb94de",
+    "Hard-volta_sha256": "f191554c8b387f1c2de09b51f02e38eca91a6614650d9fd84ee481b52c6984f2"
+  }
+}
