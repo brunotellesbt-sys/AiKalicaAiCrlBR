@@ -1,3 +1,5 @@
+**[Mata do lago](docs/design/mata-lago/README.md)** · Gen 1–4 Normal `5ca32e59` e Hard `3496efa0`. Após o #360, aplicar [`gen1-4-mata-lago`](mods/hoenn/gen1-4-mata-lago/README.md). Na margem sul da Rota 120, manter as fileiras de árvores pequenas e a curva de terra sob o lago. A Rota 121 deve mostrar as mesmas sete colunas. A mata fica no fundo da câmera, fora da área jogável de J36.
+
 **[Costas e florestas](docs/design/limites-costa/README.md)** · Gen 1–4 Normal `07eac43f` e Hard `38e82ca4`. Após o #359, aplicar [`gen1-4-limites-costa`](mods/hoenn/gen1-4-limites-costa/README.md). Preservar a prioridade das conexões sobre o fundo da câmera. A grade mudou apenas em J6, J37, J505, J1214 e J1514.
 
 **[Mata de Dewford](docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](mods/hoenn/gen1-4-mata-dewford/README.md). Preservar a continuidade da encosta e da mata ao sul da Rota 106 nas duas câmeras.
