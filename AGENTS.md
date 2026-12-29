@@ -1,3 +1,5 @@
+**[Costas e florestas](docs/design/limites-costa/README.md)** · Gen 1–4 Normal `07eac43f` e Hard `38e82ca4`. Após o #359, aplicar [`gen1-4-limites-costa`](mods/hoenn/gen1-4-limites-costa/README.md). Preservar a prioridade das conexões sobre o fundo da câmera. A grade mudou apenas em J6, J37, J505, J1214 e J1514.
+
 **[Mata de Dewford](docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](mods/hoenn/gen1-4-mata-dewford/README.md). Preservar a continuidade da encosta e da mata ao sul da Rota 106 nas duas câmeras.
 
 **[Praia de Dewford](docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `e958f883` e Hard `26425e7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](mods/hoenn/gen1-4-dewford-praia/README.md). Preservar a orla comum de J12, J22, J23 e J895, a passagem atrás do farol e a identidade dos vendedores da 107 nas duas câmeras.

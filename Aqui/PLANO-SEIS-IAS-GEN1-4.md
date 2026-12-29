@@ -1,3 +1,5 @@
+**[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `07eac43f` e Hard `38e82ca4`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). Ajustes em 40 mapas de Hoenn, Kanto e Sevii. Manter as áreas de Surf e as travessias.
+
 **[Mata de Dewford](../docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](../mods/hoenn/gen1-4-mata-dewford/README.md). Conferidas a ligação com Dewford, a entrada de Granite Cave e a volta pelo Continue.
 
 **[Praia de Dewford](../docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `e958f883` e Hard `26425e7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](../mods/hoenn/gen1-4-dewford-praia/README.md). Conferir as duas margens da ponte, a fileira de árvores ao norte e a barraca vista da cidade e da Rota 107.

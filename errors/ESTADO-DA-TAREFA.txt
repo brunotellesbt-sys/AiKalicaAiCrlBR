@@ -1,3 +1,5 @@
+**[Costas e florestas](../docs/design/limites-costa/README.md)** · Gen 1–4 Normal `07eac43f` e Hard `38e82ca4`. Após o #359, aplicar [`gen1-4-limites-costa`](../mods/hoenn/gen1-4-limites-costa/README.md). Pedido “Analise se tem outros lugares assim e corrija.” Triagem de 1.029 mapas externos, correções em 40 e revisão visual por amostragem. O PR #360 também confere as diagonais e as vistas nos dois sentidos.
+
 **[Mata de Dewford](../docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](../mods/hoenn/gen1-4-mata-dewford/README.md). Pedido “O que é isso? Que bagulho feio”. Concluída a correção dos cortes ao sul da Granite Cave e perto da casa de Dewford. Comparações e retorno com save anterior conferidos. Revisão do PR pendente.
 
 **[Praia de Dewford](../docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `e958f883` e Hard `26425e7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](../mods/hoenn/gen1-4-dewford-praia/README.md). Orla, pedra, árvores, passagem atrás do farol e barraca corrigidas. Verificados no mGBA o acesso à água, a pesca dos dois lados, a travessia e o Continue.
