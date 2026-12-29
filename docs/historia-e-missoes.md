@@ -2,6 +2,8 @@
 
 **Gen 1–4 Normal e Hard.** Ao atingir o marco de uma missão, os 24 ginásios fecham até você resolver todas as pendências daquele momento. O guia indica para onde seguir e o que está acontecendo. A ordem dos ginásios é livre quando o caminho está aberto. [Tabela dos 24 marcos, missões regionais e prioridade do guia](bloqueios-ginasios-gen1-4.md).
 
+Os [cinco capítulos lendários e o sinal de Mossdeep](design/lendas/README.md) são opcionais. O guia mostra os pontos de partida, os pré-requisitos de cada história e as viagens pelo porto de Lilycove.
+
 ## Exploração Galactic na Diglett’s Cave
 
 O túnel entre a Rota 11, perto de Vermilion, e a Rota 2 tem três exploradores Galactic: dois grunts para batalhar, em (70,60) e (45,38) no andar subterrâneo, e um responsável pelo levantamento em (15,19). Eles explicam que estão explorando Kanto. Na Gen 1–4, as duas batalhas contam separadamente dos grunts do navio. Vença a dupla até o marco de 22 insígnias para voltar aos ginásios. As vitórias anteriores contam. Os caminhos e as saídas originais foram preservados.

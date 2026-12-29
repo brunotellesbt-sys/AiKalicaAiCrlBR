@@ -1,5 +1,7 @@
 # Heatran — A corrida pelo teto
 
+**[Jogar na Normal e na Hard](../../docs/design/lendas/README.md)** · O texto a seguir preserva a proposta original. O [registro técnico](../../mods/hoenn/gen1-4-lendas/README.md) detalha as adaptações entregues.
+
 **Local:** Ever Grande, Victory Road e Magma Heart. **Rival no exemplo de May:** Leaf. Este episódio tem início e desfecho próprios.
 
 ## A marca desaparecida
