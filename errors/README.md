@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[IA C · Itens da Gen 1–4](../mods/hoenn/gen1-4-itens-galactic/README.md)** · Normal `e2cee69a` e Hard `aeeb1c31`. Após o #369, aplicar `gen1-4-itens-galactic`. Mantidos o ZIP do Porymap e os avanços da Rota 14, de Birth Island e de Navel Rock. [Provas nas duas edições](../docs/design/itens-galactic/README.md). No fim da missão Galactic, os diálogos e a mochila usavam os três itens modernos. A correção troca os identificadores e as falas para os Orbs clássicos sem renomear itens existentes. No porto, os bilhetes já usavam a grafia sem espaço. A mochila agora coincide com o diálogo. O teste recompõe o par anterior para excluir alterações fora desses trechos.
+
 **[IA A · Rota 14, Birth Island e Navel Rock](../docs/design/orla14/README.md)** · Gen 1–4 Normal `202bae59` e Hard `56ff24d4`. Após o #366, aplicar [gen1-4-orla14](../mods/hoenn/gen1-4-orla14/README.md). J505 e suas vistas laterais usam o mesmo contorno. Os dois cais compartilham J717, com fundos distintos para as saídas leste e norte.
 
 **[Rival de Pallet · IA C](../Aqui/revisao-ia-c/README.md)** · Gen 1–4 Normal `1c3cf676` e Hard `266ce0bc`. Após o #362, aplicar [gen1-4-reencontro-unico](../mods/hoenn/gen1-4-reencontro-unico/README.md). Com 21 insígnias e vitória em Pallet, o rival local passa para a Rota 19. Os mapas e a Rota 107 foram preservados. Para reproduzir na base, visite as duas passarelas com 21 insígnias e `0x407F = 0x6D63`. O teste de presença ignorava a vitória em Pallet e carregava o rival nas duas. [Antes e depois](../docs/design/revisao-ia-c/README.md).
