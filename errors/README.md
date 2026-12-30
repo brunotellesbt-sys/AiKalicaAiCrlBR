@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Memória esgotada na quinta travessia](../docs/design/passagem-segura/README.md)** · Em #374, alterne sul e norte a partir de Sea472 (22,13), ou leste e oeste de Sea120 (2,6). Comandos em sequência acumulavam os cinco buffers da tela de carga em uma troca contínua. Após a [correção](../mods/hoenn/gen1-4-passagem-segura/README.md), os oito trechos passaram 30 vezes com contador zero em Normal e Hard. Conferir mapa, posição e Surf além da indicação de controle livre. [Baterias e roteiro](../Aqui/passagem-segura/README.md).
+
 **[Desembarque no mar e pedra pela metade](../docs/design/apoio-surf-b/README.md)** · De Sea412 (1,0), siga ao norte para Coast04. Em Ever Grande, suba de (38,71). O desenho de água ocultava altura 0 ou 3. Na borda de Mossdeep, a rocha usava a continuação da 127 até quando a câmera via outro mapa. Restauramos a altura 1 na água, fechamos as faces em J7 e J43 e completamos as vistas laterais. Verificar Surf, Continue, silhueta e movimento nas duas edições. [Comparações e saves](../Aqui/apoio-surf-b/LEITURA.md).
 
 **[Vaga do quarto golpe](../Aqui/ia5-camaras-e-treino/golpes/quarto/README.md)** · O número de golpes pode mudar conforme o nível do adversário. Compare a equipe inicial, o nível anterior à liberação e o nível exato. Para Magnemite de Aidan, a vaga inicial recebe Supersonic no nível 4 e o quarto golpe passa a ser Sonic Boom no 17.

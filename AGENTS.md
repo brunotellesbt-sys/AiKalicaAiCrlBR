@@ -7,6 +7,8 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
+**[IA B · Travessias sem travar](docs/design/passagem-segura/README.md)** · Gen 1–4 Normal `05937239` e Hard `c801a0ba`. Após o #374, aplicar [gen1-4-passagem-segura](mods/hoenn/gen1-4-passagem-segura/README.md). Preservar o carregador de campo em `0x46F340` e o ponteiro em `0x477FD0`. Nenhuma mudança de terreno.
+
 **[IA A e apoio da B · Surf #363](docs/design/apoio-surf-b/README.md)** · Após #373, aplicar [gen1-4-curvas-surf](mods/hoenn/gen1-4-curvas-surf/README.md). Normal `96d43b34`, Hard `fd2c4eaa`. Manter os quatro layouts e 53 entradas de câmera. A montagem de referência sobre #371 serve para conferir as provas anteriores. Faltam as vistas de Sea000, 040, 472 e 495. O #372 tem provas independentes.
 
 **[Quarto golpe dos treinadores](docs/design/quarto-golpe/README.md)** · Gen 1–4 Normal `45957bab` e Hard `6ae4338e`. Após o #371, aplicar [gen1-4-quarto-golpe](mods/hoenn/gen1-4-quarto-golpe/README.md). A área de `0x4E72D4` até `0x4E7400` fica reservada para a seleção dos nove integrantes. Preservar o encadeamento do #371.

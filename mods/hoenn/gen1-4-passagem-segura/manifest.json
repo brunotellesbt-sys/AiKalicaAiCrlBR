@@ -1,0 +1,16 @@
+{
+  "codigo_sha256": "ba5519802f1162d82ab75228f1dd099949be16e50deae41ad360ae9e8ad168d8",
+  "bytes": 84,
+  "Normal": {
+    "parent_sha256": "96d43b34a0fb239fbe39c4ac8b83586c792ff8014f87eb3dcc7442257a2c4190",
+    "rom_sha256": "059372395268c96e7554d88c1ea2409a25d0856d9a27bab5be66e15456af7c92",
+    "Normal_sha256": "a26461c994f3af179cf6e9f005e046e6c441c5e1ce647c0c00d09f6c39a51de5",
+    "Normal-volta_sha256": "6f8b72f195edb3c2a188d1bb699886f8b84067399a9232309f5cc09830179549"
+  },
+  "Hard": {
+    "parent_sha256": "fd2c4eaae07bdce8c465c4b71aa96e7bb9e45984482ca4aceba974aa2bee4de0",
+    "rom_sha256": "c801a0ba94d6e1322bd2d516d9a0581df4ff1bdc10881897f03e2df30f857196",
+    "Hard_sha256": "e1827a35db3d9ecabb51e1ade85fbc6646c8e4903f2b7321da946333ea0ca618",
+    "Hard-volta_sha256": "804a1e35343a876e8803fa90c82c911c738f55d9f20edb0c6c22b755295f8ad3"
+  }
+}
