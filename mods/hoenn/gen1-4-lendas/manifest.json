@@ -1,0 +1,43 @@
+{
+  "arquivos": [
+    "data/maps/CeruleanCity_Frlg/map.json",
+    "data/maps/CeruleanCity_Frlg/scripts.inc",
+    "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/map.json",
+    "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.inc",
+    "data/maps/CinnabarIsland_PokemonLab_ExperimentRoom_Frlg/map.json",
+    "data/maps/CinnabarIsland_PokemonLab_ExperimentRoom_Frlg/scripts.inc",
+    "data/maps/EverGrandeCity/map.json",
+    "data/maps/EverGrandeCity/scripts.inc",
+    "data/maps/JourneyLegendRoom0480/map.json",
+    "data/maps/JourneyLegendRoom0480/scripts.inc",
+    "data/maps/JourneyLegendRoom0481/map.json",
+    "data/maps/JourneyLegendRoom0481/scripts.inc",
+    "data/maps/JourneyLegendRoom0482/map.json",
+    "data/maps/JourneyLegendRoom0482/scripts.inc",
+    "data/maps/JourneyLegendRoom0485/map.json",
+    "data/maps/JourneyLegendRoom0485/scripts.inc",
+    "data/maps/JourneySeviiOneHarbor/map.json",
+    "data/maps/JourneySeviiOneHarbor/scripts.inc",
+    "data/maps/LilycoveCity/map.json",
+    "data/maps/LilycoveCity/scripts.inc",
+    "data/maps/LilycoveCity_Harbor/map.json",
+    "data/maps/LilycoveCity_Harbor/scripts.inc",
+    "data/maps/OneIsland_TreasureBeach_Frlg/map.json",
+    "data/maps/OneIsland_TreasureBeach_Frlg/scripts.inc",
+    "data/maps/VictoryRoad_1F/map.json",
+    "data/maps/VictoryRoad_1F/scripts.inc",
+    "journey/origem.json"
+  ],
+  "Normal": {
+    "rom_sha256": "80f1b6e1b9f41399021e79d9bf8afb3447034788e60ac2e8d92076ac5e682aa7",
+    "parent_sha256": "4ba3e84c7831094f86ec79d2a7b3e6519f3512290cbf9412dd6d0305351badc1",
+    "Normal_sha256": "5a151dc31dbc1ae873f22a9a9bc47bae9aa4734e8dc882b7685248caff65f3bc",
+    "Normal-volta_sha256": "1c155674569a34f024fc1309f44384811d9023a8921933a5ea72dd9a9b417356"
+  },
+  "Hard": {
+    "rom_sha256": "c1da431745159658886455a0667acd75207a9f0b25d8892b540e4d854be8feed",
+    "parent_sha256": "5c2e29b3f83a70899aa0522a7cbc051ec8640d43ad1121cd8ed7d1c027c428ee",
+    "Hard_sha256": "0700900e266c415315eb0200cfa2b2cea59a3784b0ac4a49a68cf4b1e1a4a87c",
+    "Hard-volta_sha256": "6dc509f05237a99447929bbfa3401d7011cee01567e0ba0787b67f5d96fe47dd"
+  }
+}

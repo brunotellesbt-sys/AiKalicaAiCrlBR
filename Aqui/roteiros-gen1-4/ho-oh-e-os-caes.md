@@ -1,5 +1,7 @@
 # Ho-Oh e os cães lendários — O sino que tocou quatro vezes
 
+**[Jogar na Normal e na Hard](../../docs/design/lendas/README.md)** · O texto a seguir preserva a proposta original. O [registro técnico](../../mods/hoenn/gen1-4-lendas/README.md) detalha as adaptações entregues.
+
 **Local:** um cais de Sevii e seu farol. **Rival no exemplo de May:** Brendan. A [tabela do protagonista](README.md) define quem assume o papel nas outras partidas.
 
 ## O memorial

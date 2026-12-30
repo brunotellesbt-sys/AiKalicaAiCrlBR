@@ -9,9 +9,9 @@ RECORD_SIZE = 52
 MON_SIZE = 36
 NORMAL_BANK = 0x4DBC78 + FIRST_EXTRA * RECORD_SIZE
 EXTRA_BANK = 0x122A394
-# A grade da Rota 90 e os gráficos dos oito ginásios compartilham a área
+# A grade da Rota 90, os gráficos dos ginásios e as cenas dos lendários usam a área
 # das antigas falas. Ela nunca pode servir como equipe de um treinador.
-MAP_DATA = (0x122BE00, 0x125C000)
+MAP_DATA = (0x122BE00, 0x1269000)
 
 
 def word(data, offset):

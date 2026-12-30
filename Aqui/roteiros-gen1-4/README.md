@@ -1,8 +1,8 @@
-# Roteiros em revisão para Gen 1–4 Normal e Hard
+# Roteiros da Gen 1–4 Normal e Hard
 
 **[Alerta permanente #238 · caso 16](../alerta-visual-234/README.md#16--rival-em-vários-lugares-com-leaf).** Preservar um único local ativo do terceiro rival. O guia de qualquer ginásio indica o próximo objetivo. [Regra vigente após o #348](../../mods/hoenn/gen1-4-eventos-obrigatorios/README.md).
 
-Estes roteiros registram as cenas apresentadas ao autor e as condições de entrada e retorno. O capítulo de Porygon foi aprovado e implementado nas duas Gen 1–4. Os demais textos desta lista seguem como propostas para leitura. O plano de seis semanas inclui revisão do texto; a estimativa da implementação está no [plano das seis IAs](../PLANO-SEIS-IAS-GEN1-4.md). Para a campanha já jogável, consultar [história e missões](../../docs/historia-e-missoes.md). Os [roteiros anteriores](../../docs/IDEIAS-HISTORIAS-LENDARIOS.md) conservam seus desfechos específicos por geração.
+Os [cinco capítulos opcionais e o sinal de Mossdeep](../../docs/design/lendas/README.md) estão nas duas edições. Esta pasta conserva os roteiros de referência e o capítulo de Porygon. As [notas técnicas](../../mods/hoenn/gen1-4-lendas/README.md) registram as adaptações. Consulte também [história e missões obrigatórias](../../docs/historia-e-missoes.md).
 
 [Quadro de decisões e critérios por capítulo](decisoes.md) · [Abertura atual com os quatro protagonistas na Normal e na Hard](../ia6-kanto/quatro-aberturas/README.md)
 
