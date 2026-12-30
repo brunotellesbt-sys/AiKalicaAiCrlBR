@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **[Aviso permanente #368 · Todas as IAs · PRs simultâneos](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368)**
+>
+> Antes de abrir ou atualizar um PR, sincronize a referência de `main`, leia os últimos registros das outras IAs e confira todos os PRs abertos, os arquivos em comum e as áreas em andamento. Repita a consulta imediatamente antes de publicar.
+>
+> Integre as mudanças por área e preserve as provas e pendências de cada IA. A data do arquivo sozinha não determina o progresso correto. Se houver dependência, indique o PR de base e adapte a sua branch. Se houver merge ou publicações simultâneas, sincronize, revalide e atualize o mesmo PR.
+>
+> Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
+
+**[Golpes históricos e interações](Aqui/ia5-camaras-e-treino/golpes/legado/README.md)** · Gen 1–4 Normal `ee05d67a` e Hard `d5be8203`. Após o #369, aplicar [gen1-4-niveis-legado](mods/hoenn/gen1-4-niveis-legado/README.md). Preservar o salto para Nicolas e o limite de Slam no nível 47. A revisão cobre as 384 ocorrências dos 73 registros. As 345 mantidas têm justificativa individual.
+
 > **[Aviso #363 · Revisão em três IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/363)**
 >
 > Cada IA assume uma letra. A autora do aviso fica fora da execução. Preservem as áreas que o jogador já revisou.
@@ -7,6 +18,8 @@
 > - **IA C** · Saffron, rival e bloqueios da campanha. Casos 15 e 16 do #234 e issues #236 e #238.
 >
 > Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
+
+**[IA A · Rota 14, Birth Island e Navel Rock](docs/design/orla14/README.md)** · Gen 1–4 Normal `202bae59` e Hard `56ff24d4`. Após o #366, aplicar [gen1-4-orla14](mods/hoenn/gen1-4-orla14/README.md). J505 e suas vistas laterais usam o mesmo contorno. Os dois cais compartilham J717, com fundos distintos para as saídas leste e norte.
 
 **[Rival de Pallet · IA C](Aqui/revisao-ia-c/README.md)** · Gen 1–4 Normal `1c3cf676` e Hard `266ce0bc`. Após o #362, aplicar [gen1-4-reencontro-unico](mods/hoenn/gen1-4-reencontro-unico/README.md). Com 21 insígnias e vitória em Pallet, o rival local passa para a Rota 19. Os mapas e a Rota 107 foram preservados.
 

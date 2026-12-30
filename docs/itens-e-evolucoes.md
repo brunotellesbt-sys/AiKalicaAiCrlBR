@@ -1,5 +1,7 @@
 # Itens de evolução e Mega Stones
 
+**[Verificação das pedras em Gen 1–4](../Aqui/ia5-camaras-e-treino/golpes/legado/README.md#efeitos-observados-nas-duas-edições)** · A rotina de evolução respondeu às 80 combinações testadas por edição. Weepinbell evoluiu pela bolsa e manteve os quatro golpes e PP após salvar e continuar.
+
 O fornecedor de cada Centro Pokémon abaixo vende as pedras obtidas em suas expedições. Mega Stones custam 25.000; itens de evolução mantêm o preço original, ou 6.000 quando originalmente não tinham preço de venda. A Mega Ring é entregue ao visitar um fornecedor depois de duas insígnias somadas entre as regiões.
 
 As evoluções por pedra do jogador continuam normais. Troca foi substituída por nível 36; troca com item, por nível 30 segurando o item. Os níveis mínimos 30/35/40 por força da evolução são uma regra adicional dos treinadores, não do jogador.

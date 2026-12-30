@@ -8,7 +8,7 @@ import subprocess
 import sys
 import unittest
 
-from gen1_4_downloads import CURRENT
+from gen1_4_downloads import CURRENT, rom_at_layer
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "mods/hoenn/gen1-4-nicolas"
@@ -47,7 +47,8 @@ class Nicolas(unittest.TestCase):
         for ed, row in ROWS.items():
             self.assertEqual(row["parent_sha256"], parent[ed]["rom_sha256"])
             self.assertEqual(sha256((PACK / f"{ed}.bps").read_bytes()).hexdigest(), row["bps_sha256"])
-            raw = (ROOT / "roms" / f"Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+            # Último par em que o salto entra diretamente no filtro de Nicolas.
+            raw = rom_at_layer(ROOT, ed, "gen1-4-orla14")
             start, hook = PATCH["START"], PATCH["HOOK"]
             code = raw[start : start + row["code_size"]]
             self.assertEqual(sha256(code).hexdigest(), row["code_sha256"])
