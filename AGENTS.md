@@ -7,6 +7,8 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
+**[IA C · Mochila](docs/design/mochila/README.md)** · Gen 1–4 Normal `27543ad4` e Hard `c6976d7a`. Após #378, aplicar [gen1-4-mochila](mods/hoenn/gen1-4-mochila/README.md). Preservar o máximo de 999 por tipo e a compatibilidade dos cinco bolsos. Código em `[0x1FDA800,0x1FDAA20)`.
+
 **[Apoio à IA A · Cais de Lavender](docs/design/apoio-a-cameras-376/README.md)** · Gen 1–4 Normal `13d56beb` e Hard `e176aed8`. Após o #375, aplicar [gen1-4-cameras-376](mods/hoenn/gen1-4-cameras-376/README.md). Preservar as 55 câmeras e a sentinela em `0x46EB18`. Coordenar a próxima montagem no [aviso #376](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376).
 
 **[IA B · Travessias sem travar](docs/design/passagem-segura/README.md)** · Gen 1–4 Normal `05937239` e Hard `c801a0ba`. Após o #374, aplicar [gen1-4-passagem-segura](mods/hoenn/gen1-4-passagem-segura/README.md). Preservar o carregador de campo em `0x46F340` e o ponteiro em `0x477FD0`. Nenhuma mudança de terreno.
