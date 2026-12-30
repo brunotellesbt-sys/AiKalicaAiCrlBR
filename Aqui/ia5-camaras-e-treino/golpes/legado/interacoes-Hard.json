@@ -1,0 +1,459 @@
+{
+  "rom": "508748e9cd44429b05d248bcf9056ed9c435463d42c27ddf00daa92aeca02c69",
+  "save": "c5e7ca4d52bb0afee4fe02d9e63bd084cb05ac9d77ac507e5ec536e404b718c3",
+  "turnos": {
+    "soco": {
+      "dano_alvo": 31,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 7
+    },
+    "pele": {
+      "dano_alvo": 31,
+      "dano_usuario": 62,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 7
+    },
+    "capacete": {
+      "dano_alvo": 31,
+      "dano_usuario": 83,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 7
+    },
+    "pele_capacete": {
+      "dano_alvo": 31,
+      "dano_usuario": 145,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 7
+    },
+    "luva": {
+      "dano_alvo": 33,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 7
+    },
+    "magic_guard": {
+      "dano_alvo": 31,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 7
+    },
+    "surf": {
+      "dano_alvo": 39,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 57
+    },
+    "pressao": {
+      "dano_alvo": 39,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 8,
+      "golpe": 57
+    },
+    "absorcao": {
+      "dano_alvo": -125,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 57
+    },
+    "mold_breaker": {
+      "dano_alvo": 39,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 57
+    },
+    "ability_shield": {
+      "dano_alvo": -125,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 57
+    },
+    "bulldoze": {
+      "dano_alvo": 23,
+      "dano_usuario": 0,
+      "velocidade_alvo": 5,
+      "pp": 9,
+      "golpe": 523
+    },
+    "clear_body": {
+      "dano_alvo": 23,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 523
+    },
+    "covert_cloak": {
+      "dano_alvo": 23,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 523
+    },
+    "shield_dust": {
+      "dano_alvo": 23,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 523
+    },
+    "round": {
+      "dano_alvo": 37,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 496
+    },
+    "soundproof": {
+      "dano_alvo": 0,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 496
+    },
+    "aura_sphere": {
+      "dano_alvo": 68,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 396
+    },
+    "bulletproof": {
+      "dano_alvo": 0,
+      "dano_usuario": 0,
+      "velocidade_alvo": 6,
+      "pp": 9,
+      "golpe": 396
+    }
+  },
+  "sem_anterior": [
+    166,
+    0
+  ],
+  "sketch": {
+    "5": [
+      5,
+      20
+    ],
+    "19": [
+      19,
+      15
+    ],
+    "38": [
+      38,
+      15
+    ],
+    "91": [
+      91,
+      10
+    ],
+    "98": [
+      98,
+      30
+    ],
+    "120": [
+      120,
+      5
+    ],
+    "146": [
+      146,
+      10
+    ],
+    "182": [
+      182,
+      10
+    ],
+    "223": [
+      223,
+      5
+    ],
+    "224": [
+      224,
+      10
+    ],
+    "238": [
+      238,
+      5
+    ],
+    "245": [
+      245,
+      5
+    ],
+    "252": [
+      252,
+      10
+    ],
+    "264": [
+      264,
+      20
+    ],
+    "291": [
+      291,
+      10
+    ],
+    "340": [
+      340,
+      5
+    ]
+  },
+  "uso": {
+    "5": {
+      "pp_gastos": 1,
+      "dano_alvo": 36,
+      "dano_usuario": 0,
+      "turnos": 1
+    },
+    "19": {
+      "pp_gastos": 1,
+      "dano_alvo": 28,
+      "dano_usuario": 0,
+      "turnos": 2
+    },
+    "38": {
+      "pp_gastos": 1,
+      "dano_alvo": 45,
+      "dano_usuario": 14,
+      "turnos": 1
+    },
+    "91": {
+      "pp_gastos": 1,
+      "dano_alvo": 22,
+      "dano_usuario": 0,
+      "turnos": 2
+    },
+    "98": {
+      "pp_gastos": 1,
+      "dano_alvo": 18,
+      "dano_usuario": 27,
+      "turnos": 1
+    },
+    "120": {
+      "pp_gastos": 1,
+      "dano_alvo": 85,
+      "dano_usuario": 400,
+      "turnos": null
+    },
+    "146": {
+      "pp_gastos": 1,
+      "dano_alvo": 49,
+      "dano_usuario": 0,
+      "turnos": 1
+    },
+    "182": {
+      "pp_gastos": 1,
+      "dano_alvo": 0,
+      "dano_usuario": 0,
+      "turnos": 1
+    },
+    "223": {
+      "pp_gastos": 1,
+      "dano_alvo": 58,
+      "dano_usuario": 0,
+      "turnos": 1
+    },
+    "224": {
+      "pp_gastos": 1,
+      "dano_alvo": 30,
+      "dano_usuario": 0,
+      "turnos": 1
+    },
+    "238": {
+      "pp_gastos": 1,
+      "dano_alvo": 60,
+      "dano_usuario": 0,
+      "turnos": 1
+    },
+    "245": {
+      "pp_gastos": 1,
+      "dano_alvo": 31,
+      "dano_usuario": 0,
+      "turnos": 1
+    },
+    "252": {
+      "pp_gastos": 1,
+      "dano_alvo": 0,
+      "dano_usuario": 0,
+      "turnos": 1
+    },
+    "264": {
+      "pp_gastos": 1,
+      "dano_alvo": 78,
+      "dano_usuario": 0,
+      "turnos": 1
+    },
+    "291": {
+      "pp_gastos": 1,
+      "dano_alvo": 25,
+      "dano_usuario": 0,
+      "turnos": 2
+    },
+    "340": {
+      "pp_gastos": 1,
+      "dano_alvo": 22,
+      "dano_usuario": 0,
+      "turnos": 2
+    }
+  },
+  "pedras": {
+    "25": [
+      0,
+      0,
+      26,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "35": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0
+    ],
+    "37": [
+      38,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "44": [
+      0,
+      0,
+      0,
+      45,
+      0,
+      182,
+      0,
+      0
+    ],
+    "58": [
+      59,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "70": [
+      0,
+      0,
+      0,
+      71,
+      0,
+      0,
+      0,
+      0
+    ],
+    "90": [
+      0,
+      91,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "102": [
+      0,
+      0,
+      0,
+      103,
+      0,
+      0,
+      0,
+      0
+    ],
+    "120": [
+      0,
+      121,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "133": [
+      136,
+      134,
+      135,
+      470,
+      471,
+      0,
+      0,
+      0
+    ]
+  },
+  "evolucao": {
+    "antes": [
+      70,
+      54,
+      21,
+      51,
+      35,
+      78,
+      20,
+      30,
+      20,
+      30
+    ],
+    "bolsa_antes": [
+      1,
+      1
+    ],
+    "depois": [
+      71,
+      54,
+      21,
+      51,
+      35,
+      78,
+      20,
+      30,
+      20,
+      30
+    ],
+    "bolsa_depois": [
+      0,
+      1
+    ],
+    "continue": [
+      71,
+      54,
+      21,
+      51,
+      35,
+      78,
+      20,
+      30,
+      20,
+      30
+    ],
+    "bolsa_continue": [
+      0,
+      1
+    ]
+  }
+}

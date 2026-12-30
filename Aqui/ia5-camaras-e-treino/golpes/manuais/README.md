@@ -1,5 +1,7 @@
 # Golpes dos treinadores da Gen 1–4 Normal e Hard
 
+**[Revisão após o #370](../legado/README.md)** · As 384 ocorrências remanescentes de Nicolas e dos outros treinadores foram classificadas. A tabela do #248 abaixo preserva a contagem histórica.
+
 **15/12 · [Correção após o #252](../nicolas/README.md).** O segundo integrante de Nicolas recebeu Knock Off quando é Victreebel abaixo do nível 47. A ocorrência antecipada saiu da amostra. Restam 384 em 73 registros. Os números e arquivos do #230 e do #248 abaixo preservam os resultados anteriores.
 
 **13/12/2026 · IA 5.** Nas [duas ROMs](../../../../roms/README.md), os treinadores comuns esperam o nível de aprendizado para usar golpes que só ficariam disponíveis mais tarde. A [montagem](../../../../mods/hoenn/gen1-4-golpes-manuais/README.md) parte do [#232](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/232). Essa base já contém Harden, a progressão dos rivais e as curvas da IA 4. A proposta inicial ao fim da página registra a situação anterior.

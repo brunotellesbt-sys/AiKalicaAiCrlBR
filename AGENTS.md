@@ -7,6 +7,8 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
+**[Golpes históricos e interações](Aqui/ia5-camaras-e-treino/golpes/legado/README.md)** · Gen 1–4 Normal `bac9cdde` e Hard `508748e9`. Após o #370, aplicar [gen1-4-niveis-legado](mods/hoenn/gen1-4-niveis-legado/README.md). Preservar o salto para Nicolas e o limite de Slam no nível 47. A revisão cobre as 384 ocorrências dos 73 registros. As 345 mantidas têm justificativa individual.
+
 > **[Aviso #363 · Revisão em três IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/363)**
 >
 > Cada IA assume uma letra. A autora do aviso fica fora da execução. Preservem as áreas que o jogador já revisou.
