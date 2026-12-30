@@ -1,7 +1,5 @@
 # Itens de evolução e Mega Stones
 
-**[Verificação das pedras em Gen 1–4](../Aqui/ia5-camaras-e-treino/golpes/legado/README.md#efeitos-observados-nas-duas-edições)** · A rotina de evolução respondeu às 80 combinações testadas por edição. Weepinbell evoluiu pela bolsa e manteve os quatro golpes e PP após salvar e continuar.
-
 O fornecedor de cada Centro Pokémon abaixo vende as pedras obtidas em suas expedições. Mega Stones custam 25.000; itens de evolução mantêm o preço original, ou 6.000 quando originalmente não tinham preço de venda. A Mega Ring é entregue ao visitar um fornecedor depois de duas insígnias somadas entre as regiões.
 
 As evoluções por pedra do jogador continuam normais. Troca foi substituída por nível 36; troca com item, por nível 30 segurando o item. Os níveis mínimos 30/35/40 por força da evolução são uma regra adicional dos treinadores, não do jogador.
@@ -15,8 +13,8 @@ As evoluções por pedra do jogador continuam normais. Troca foi substituída po
 | VermilionCity_PokemonCenter_1F_Frlg | Aggronite, Blazikenite, Delphoxite, Floettite, Golurkite, Lopunnite, Metagrossite, Sceptilite, Steelixite, Clover Sweet, Flower Sweet, Metal Alloy, Reaper Cloth, Syrupy Apple |
 | SlateportCity_PokemonCenter_1F | Alakazite, Cameruptite, Diancite, Froslassite, Greninjite, Lucarionite, Mewtwonite X, Scizorite, Swampertite, Cracked Pot, Galarica Cuff, Metal Coat, Ribbon Sweet, Tart Apple |
 | MauvilleCity_PokemonCenter_1F | Altarianite, Chandelurite, Dragalgite, Galladite, Gyaradosite, Lucarionite Z, Mewtwonite Y, Scolipite, Tatsugirinite, Dawn Stone, Galarica Wreath, Moon Stone, Sachet, Thunder Stone |
-| LilycoveCity_PokemonCenter_1F | Ampharosite, Charizardite X, Dragoninite, Garchompite, Hawluchanite, Magearnite, Pidgeotite, Scovillainite, Tyranitarite, Deep Sea Scale, Ice Stone, Mystic Water, Scroll Of Darkness, Unremarkable Teacup |
-| MossdeepCity_PokemonCenter_1F | Audinite, Charizardite Y, Drampanite, Garchompite Z, Heatranite, Malamarite, Pinsirite, Scraftinite, Venusaurite, Deep Sea Tooth, Kings Rock, Oval Stone, Scroll Of Waters, Upgrade |
+| LilycoveCity_PokemonCenter_1F | Ampharosite, Charizardite X, Dragoninite, Garchompite, Hawluchanite, Magearnite, Pidgeotite, Scovillainite, Tyranitarite, Deep Sea Scale, Ice Stone, Mystic Water, Scroll of Darkness, Unremarkable Teacup |
+| MossdeepCity_PokemonCenter_1F | Audinite, Charizardite Y, Drampanite, Garchompite Z, Heatranite, Malamarite, Pinsirite, Scraftinite, Venusaurite, Deep Sea Tooth, King’s Rock, Oval Stone, Scroll of Waters, Upgrade |
 | PacifidlogTown_PokemonCenter_1F | Banettite, Chesnaughtite, Eelektrossite, Gardevoirite, Heracronite, Manectite, Pyroarite, Sharpedonite, Victreebelite, Dragon Scale, Leaf Stone, Peat Block, Shiny Stone, Water Stone |
 
 ## Mega: espécie e pedra
@@ -122,7 +120,7 @@ As evoluções por pedra do jogador continuam normais. Troca foi substituída po
 
 Rayquaza usa Dragon Ascent, sem pedra. Os tutores nos laboratórios de Oak e Birch ensinam esse golpe; pedem confirmação antes de substituir o quarto golpe quando não há espaço. Esses tutores também ajustam as condições regionais de evolução para Local, Alola, Galar ou Hisui, sem mudar a região da história.
 
-Adamant Crystal, Lustrous Globe e Griseous Core são entregues apenas no final Galactic.
+Na Gen 1–4, a missão Galactic entrega Adamant Orb para Dialga, Lustrous Orb para Palkia e Griseous Orb para Giratina. A Gen 1–9 mantém Adamant Crystal, Lustrous Globe e Griseous Core.
 
 ## Alternativas por nível
 

@@ -8,7 +8,7 @@
 >
 > Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
 
-**[Revisão dos 73 registros](ia5-camaras-e-treino/golpes/legado/README.md)** · Após o #369, 39 das 384 ocorrências por edição receberam alternativas abaixo do nível. Das 345 preservadas, 266 têm fonte histórica por nível, 60 passaram por Sketch, 17 vieram da linhagem de Victreebel e duas têm marca de transferência. A [tabela](ia5-camaras-e-treino/golpes/legado/decisoes.tsv) registra a decisão de cada caso.
+**[Revisão dos 73 registros](ia5-camaras-e-treino/golpes/legado/README.md)** · Após o #370, 39 das 384 ocorrências por edição receberam alternativas abaixo do nível. Das 345 preservadas, 266 têm fonte histórica por nível, 60 passaram por Sketch, 17 vieram da linhagem de Victreebel e duas têm marca de transferência. A [tabela](ia5-camaras-e-treino/golpes/legado/decisoes.tsv) registra a decisão de cada caso.
 
 **[Rival de Pallet · IA C](../Aqui/revisao-ia-c/README.md)** · Gen 1–4 Normal `1c3cf676` e Hard `266ce0bc`. Após o #362, aplicar [gen1-4-reencontro-unico](../mods/hoenn/gen1-4-reencontro-unico/README.md). Com 21 insígnias e vitória em Pallet, o rival local passa para a Rota 19. Os mapas e a Rota 107 foram preservados.
 

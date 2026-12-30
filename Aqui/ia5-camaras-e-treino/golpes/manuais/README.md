@@ -1,6 +1,6 @@
 # Golpes dos treinadores da Gen 1–4 Normal e Hard
 
-**[Revisão após o #369](../legado/README.md)** · As 384 ocorrências remanescentes de Nicolas e dos outros treinadores foram classificadas. A tabela do #248 abaixo preserva a contagem histórica.
+**[Revisão após o #370](../legado/README.md)** · As 384 ocorrências remanescentes de Nicolas e dos outros treinadores foram classificadas. A tabela do #248 abaixo preserva a contagem histórica.
 
 **15/12 · [Correção após o #252](../nicolas/README.md).** O segundo integrante de Nicolas recebeu Knock Off quando é Victreebel abaixo do nível 47. A ocorrência antecipada saiu da amostra. Restam 384 em 73 registros. Os números e arquivos do #230 e do #248 abaixo preservam os resultados anteriores.
 

@@ -12,7 +12,7 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-BASE = HERE.parent / "gen1-4-orla14/manifest.json"
+BASE = HERE.parent / "gen1-4-itens-galactic/manifest.json"
 HISTORY = ROOT / "Aqui/ia5-camaras-e-treino/golpes/manuais/linhagem-248.tsv"
 HOOK, START, END = 0x873DC, 0x4E7640, 0x4E7800
 transform = run_path(str(HERE.parent / "gen1-4-sem-bases/montar.py"))["transform"]
@@ -101,7 +101,7 @@ def build(source, output):
     final = {}
     for ed, data in originals.items():
         if sha256(data).hexdigest() != base[ed]["rom_sha256"]:
-            raise ValueError(f"Use o par do #369 em {ed}")
+            raise ValueError(f"Use o par do #370 em {ed}")
         final[ed] = patch(data, code)
     with TemporaryDirectory() as tmp:
         old, new = Path(tmp)/"old", Path(tmp)/"new"

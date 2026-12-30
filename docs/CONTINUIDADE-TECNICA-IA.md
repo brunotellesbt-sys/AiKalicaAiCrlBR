@@ -1,10 +1,14 @@
-**[Golpes históricos e interações](../Aqui/ia5-camaras-e-treino/golpes/legado/README.md) · Gen 1–4 após o #369** · Normal `ee05d67a` e Hard `d5be8203`. [Somas completas](../roms/SHA256SUMS) e [montagem](../mods/hoenn/gen1-4-niveis-legado/manifest.json).
+**[Golpes históricos e interações](../Aqui/ia5-camaras-e-treino/golpes/legado/README.md) · Gen 1–4 após o #370** · Normal `bac9cdde` e Hard `508748e9`. [Somas completas](../roms/SHA256SUMS) e [montagem](../mods/hoenn/gen1-4-niveis-legado/manifest.json).
 
 Pedido literal — “"Restam 384 ocorrências para analisar em 73 registros de treinadores. Algumas podem ser legítimas. Vamos cuidar disso agora." E disso aqui tambem: Existem testes extensos, mas ainda faltam verificações individuais de determinados efeitos e interações. Comece.”
 
-Concluído nas duas edições — 384 decisões por edição, 39 trocas abaixo do nível e 345 preservações. A varredura dos mesmos registros cobre níveis do jogador de 1 a 100. No mGBA, 19 cenários de batalha, cópia e uso dos 16 golpes de Smeargle, 80 combinações de pedras e uma evolução com Continue. Preservados os mapas do #369, os ginásios e o rival do #366. [Comparação](../docs/design/niveis-legado/README.md).
+Concluído nas duas edições — 384 decisões por edição, 39 trocas abaixo do nível e 345 preservações. A varredura dos mesmos registros cobre níveis do jogador de 1 a 100. No mGBA, 19 cenários de batalha, cópia e uso dos 16 golpes de Smeargle, 80 combinações de pedras e uma evolução com Continue. Preservados os itens do #370, os mapas do #369, os ginásios e o rival do #366. [Comparação](../docs/design/niveis-legado/README.md).
 
 Limites e próximo passo — Starmie de Paul mantém Bubble Beam nos dois casos de transferência `7V`. A origem não indica nível nem comprova uma transferência dentro do jogo. Ampliar os efeitos individuais ainda sem controle, começando pelas demais condições de evolução. O roteiro não cobre todos os sorteios ou todos os efeitos do jogo.
+
+**[IA C · Itens da Gen 1–4](../mods/hoenn/gen1-4-itens-galactic/README.md)** · Normal `e2cee69a` e Hard `aeeb1c31`. Após o #369, aplicar `gen1-4-itens-galactic`. Mantidos o ZIP do Porymap e os avanços da Rota 14, de Birth Island e de Navel Rock. [Provas nas duas edições](../docs/design/itens-galactic/README.md).
+
+Pedido literal concluído “Acho que o nome do item do dialga, e alguns outros, estão errados, não? Pode corrigir? Não eram esses os nomes corretos.”, “De outros pokemon.” e “Também”. Adotei o conjunto clássico para as recompensas da missão Galactic. O mGBA confirmou as três entregas e a permanência dos seis itens após Continue em ambas as edições. Conferi MysticTicket e AuroraTicket nos textos compilados, os guias de itens, a estabilidade e a identidade dos downloads locais. O ensaio começou na etapa 4. Falta conferir os links públicos da main depois da integração. Permanecem as pendências das demais áreas abaixo.
 
 **[IA A · Rota 14, Birth Island e Navel Rock](../docs/design/orla14/README.md)** · Gen 1–4 Normal `202bae59` e Hard `56ff24d4`. Após o #366, aplicar [gen1-4-orla14](../mods/hoenn/gen1-4-orla14/README.md). J505 e suas vistas laterais usam o mesmo contorno. Os dois cais compartilham J717, com fundos distintos para as saídas leste e norte.
 

@@ -1,6 +1,6 @@
 # Interações de batalha — validação nativa
 
-**[Testes adicionais em Gen 1–4](../Aqui/ia5-camaras-e-treino/golpes/legado/README.md#efeitos-observados-nas-duas-edições)** · Após o #369, Normal e Hard receberam 19 cenários com controles de dano, PP, imunidades e velocidade, além dos testes de Sketch. Os totais históricos do #79 permanecem separados.
+**[Testes adicionais em Gen 1–4](../Aqui/ia5-camaras-e-treino/golpes/legado/README.md#efeitos-observados-nas-duas-edições)** · Após o #370, Normal e Hard receberam 19 cenários com controles de dano, PP, imunidades e velocidade, além dos testes de Sketch e das 80 combinações de pedras evolutivas. Os totais históricos do #79 permanecem separados.
 
 Os resultados desta página pertencem à ROM do PR #79, preservada com seus hashes em `mods/hoenn/validation-baselines/pr79/`. A atualização costeira posterior valida os mapas e encontros alterados, sem repetir torneios ou afirmar nova validação completa destas mecânicas.
 

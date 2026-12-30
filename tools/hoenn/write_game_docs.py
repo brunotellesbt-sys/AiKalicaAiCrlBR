@@ -9,7 +9,9 @@ NATURES=['Hardy','Lonely','Brave','Adamant','Naughty','Bold','Docile','Relaxed',
 
 
 def label(name,prefix='SPECIES_'):
-    return name.removeprefix(prefix).replace('_',' ').title()
+    if name == 'ITEM_KINGS_ROCK':
+        return 'King’s Rock'
+    return name.removeprefix(prefix).replace('_',' ').title().replace(' Of ', ' of ')
 
 
 def special_encounter_index(source):
@@ -85,7 +87,7 @@ def generate(source,output,reports):
     for shop in supplies['shops']:body+='| '+shop['map']+' | '+', '.join(label(n,'ITEM_') for n in shop['items'])+' |\n'
     body+='\n## Mega: espécie e pedra\n\n| Mega | Pedra |\n|---|---|\n'
     for row in supplies['mega_species_items']:body+='| '+label(row['species'])+' | '+label(row['item'],'ITEM_')+' |\n'
-    body+='\nRayquaza usa Dragon Ascent, sem pedra. Os tutores nos laboratórios de Oak e Birch ensinam esse golpe; pedem confirmação antes de substituir o quarto golpe quando não há espaço. Esses tutores também ajustam as condições regionais de evolução para Local, Alola, Galar ou Hisui, sem mudar a região da história.\n\nAdamant Crystal, Lustrous Globe e Griseous Core são entregues apenas no final Galactic.\n\n## Alternativas por nível\n\n'
+    body+='\nRayquaza usa Dragon Ascent, sem pedra. Os tutores nos laboratórios de Oak e Birch ensinam esse golpe; pedem confirmação antes de substituir o quarto golpe quando não há espaço. Esses tutores também ajustam as condições regionais de evolução para Local, Alola, Galar ou Hisui, sem mudar a região da história.\n\nNa Gen 1–4, a missão Galactic entrega Adamant Orb para Dialga, Lustrous Orb para Palkia e Griseous Orb para Giratina. A Gen 1–9 mantém Adamant Crystal, Lustrous Globe e Griseous Core.\n\n## Alternativas por nível\n\n'
     for row in supplies['converted_evolutions']:body+='- '+label(row['target'])+': nível '+str(row['level'])+'.\n'
     body+='- Gholdengo: nível 36, sem a coleta de 999 moedas.\n- Urshifu Rapid Strike: nível 36 segurando Mystic Water; Single Strike: nível 36 sem esse item. Os scrolls também permanecem disponíveis.\n'
     (output/'itens-e-evolucoes.md').write_text(body)
