@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Rival de Pallet · IA C](../Aqui/revisao-ia-c/README.md)** · Gen 1–4 Normal `1c3cf676` e Hard `266ce0bc`. Após o #362, aplicar [gen1-4-reencontro-unico](../mods/hoenn/gen1-4-reencontro-unico/README.md). Com 21 insígnias e vitória em Pallet, o rival local passa para a Rota 19. Os mapas e a Rota 107 foram preservados. Para reproduzir na base, visite as duas passarelas com 21 insígnias e `0x407F = 0x6D63`. O teste de presença ignorava a vitória em Pallet e carregava o rival nas duas. [Antes e depois](../docs/design/revisao-ia-c/README.md).
+
 **[IA B · Ginásios e retornos](../Aqui/revisao-b/README.md) · casos 11 e 14** · O #345 substituiu a planta do #247 e o #290 nivelou os desníveis depois da triagem do #280. Antes de mexer no piso, compare a ROM em uso com os desenhos e repita a volta no mesmo estado de campanha. Em 24.31 o treinador abordou o jogador em (4,8). A passagem leste entre (5,3) e (13,14) permite voltar sem remover o NPC. Os [42 pares](../Aqui/revisao-b/pares.tsv) e as [46 posições](../Aqui/revisao-b/posicoes.tsv) passaram na Normal e na Hard do #364.
 
 **[Capítulos lendários](../docs/design/lendas/README.md)** · Gen 1–4 Normal `80f1b6e1` e Hard `c1da4317`. Após o #361, aplicar [`gen1-4-lendas`](../mods/hoenn/gen1-4-lendas/README.md). Preservar as variáveis 0x4076 a 0x407A, os eventos dos 13 mapas e os bilhetes compartilhados. Os capítulos são opcionais. As aparições de Sevii e Lilycove ficam nas praias.

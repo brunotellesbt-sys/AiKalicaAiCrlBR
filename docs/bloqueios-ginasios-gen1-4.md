@@ -52,6 +52,7 @@ Some as três páginas. Cada linha mostra o que passa a ser exigido **a partir d
 ### Quais vitórias contam
 
 - **Eren e Luffy** têm quatro batalhas cada. Cada viajante exige sua vitória anterior. O jogo reconhece vitórias de partidas antigas, inclusive em rotas que saíram da sequência.
+- **O rival local** espera em Pallet a partir de 19. Com 21 ou mais, vença primeiro em Pallet para encontrá-lo na Rota 19. O rival da Rota 107 é outro personagem. [Comparação dos dois pontos](design/revisao-ia-c/README.md).
 - **O rival do circuito** aparece somente no primeiro ponto pendente cujo marco você já atingiu. Fale com ele para iniciar a batalha. Se perder ou sair antes de vencer, volte ao mesmo lugar. A balsa serve para viajar. Os quatro pontos substituem os antigos encontros nos portos.
 - **Os três reencontros** de 19, 20 e 21 têm registros próprios. A vitória na Rota 107 e a vitória sobre Eren na Rota 123 são duas tarefas diferentes. A identidade dos rivais depende do [personagem e da origem](badge-story.md#rivais-de-acordo-com-o-personagem-e-o-início).
 - **Cada loja de bicicletas** exige aceitar o desafio, vencer seis ciclistas em qualquer ordem e vencer o vendedor na sétima luta. São 14 vitórias nas lojas e uma em Circuit Town. Você pode retirar as cinco Star Pieces de cada loja depois, se faltar espaço na bolsa.
@@ -163,6 +164,6 @@ Os totais **3, 4, 8, 9, 12, 16 e 23** não acrescentam um evento global. Por iss
 
 Este guia descreve o [código da B2](../mods/hoenn/gen1-4-eventos-obrigatorios/eventos.c) e as [falas dos guias](../mods/hoenn/gen1-4-eventos-obrigatorios/montar.py) nas ROMs Normal `6884ff30` e Hard `2cd9b0f8`. Para retomar uma partida antiga, guarde uma cópia da bateria `.sav` e use **Continue**.
 
-A verificação estrutural cobriu as 24 entradas nas duas edições. Os ensaios dirigidos no mGBA incluíram Lavender, Dewford, a escada do Oak, a presença do rival nos quatro destinos e a vitória em Circuit Town. Houve preparação de estados para conferir os últimos capítulos. A campanha completa em todas as ordens regionais continua sem validação integral.
+A [revisão C](../Aqui/revisao-ia-c/README.md) confirmou em campo os 24 bloqueios com a pista de Circuit Town e a entrada nos 24 interiores após a liberação nas duas edições. Os ensaios dirigidos no mGBA incluíram Lavender, Dewford, a escada do Oak, a presença do rival nos quatro destinos e a vitória em Circuit Town. Houve preparação de estados para conferir os últimos capítulos. A campanha completa em todas as ordens regionais continua sem validação integral.
 
 [Regras das Ligas e dos rivais](badge-story.md) · [História e missões](historia-e-missoes.md) · [Capturas](design/eventos-obrigatorios/README.md) · [Provas e limites](../Aqui/eventos-obrigatorios/README.md)
