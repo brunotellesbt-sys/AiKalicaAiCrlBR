@@ -1,8 +1,14 @@
 """Controles negativos do Game Stability, inclusive respostas inválidas do mGBA."""
+from hashlib import sha256
 import json
+from runpy import run_path
+from struct import unpack_from
+from zipfile import ZipFile
 from unittest import TestCase
 from unittest.mock import Mock
 
+from gen1_4_downloads import rom_at_layer
+from test_gen1_4_mochila import inventory
 from registry import FILE, NATIVE, events, ranges, validate
 from run import HEAD, ROOT, SIZE, START, TEMP, heap, stable
 
@@ -12,6 +18,31 @@ class Monitor(TestCase):
         for edition in ("Normal", "Hard"):
             with self.subTest(edition=edition):
                 validate(ROOT, edition)
+
+    def test_bag_tiles_and_saves(self):
+        mod = ROOT / "mods/hoenn/gen1-4-reserva-mochila"
+        layer = run_path(str(mod / "montar.py"))
+        bank = slice(0x1FD8000, 0x1FDC000)
+        for ed in ("Normal", "Hard"):
+            with self.subTest(edition=ed):
+                good = rom_at_layer(ROOT, ed, mod.name)
+                old = layer["parent"](good, ed)
+                self.assertEqual(layer["patch"](old), good)
+                self.assertEqual(layer["install"](old, ed), good)
+                with self.assertRaisesRegex(ValueError, "Banco gráfico"):
+                    ranges(json.loads(FILE.read_text()), old)
+                self.assertEqual(good[bank], rom_at_layer(ROOT, ed, "gen1-4-cameras-376")[bank])
+                self.assertEqual(unpack_from("<I", good, 0x1FDC204)[0], 0x09FD8000)
+                tested = rom_at_layer(ROOT, ed, "gen1-4-visao-surf")
+                with ZipFile(ROOT / f"Aqui/estabilidade-b/mochila/{ed}.zip") as z:
+                    self.assertIsNone(z.testzip())
+                    log = json.loads(z.read("depois/resultado.json"))
+                    self.assertEqual(log["rom"], sha256(tested).hexdigest())
+                    self.assertEqual(log["recebidos"], [0]*5)
+                    with ZipFile(ROOT / f"Aqui/mochila/{ed}.zip") as original:
+                        for step in ("premios", "todos", "retirada"):
+                            path = f"depois/{step}.sav"
+                            self.assertEqual(inventory(z.read(path)), inventory(original.read(path)))
 
     def test_heap(self):
         core = Mock()

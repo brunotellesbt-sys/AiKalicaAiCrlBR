@@ -6,9 +6,9 @@
       {
         "name": "HandleInputChooseAction",
         "space": "ROM",
-        "start": "0x597E0",
-        "size": 432,
-        "sha256": "1c08ce434e289c82272c771d62cc7196c48802f1367b80eaceb6aa6c76db9f78"
+        "start": "0x5ED8C",
+        "size": 1068,
+        "sha256": "3295e9bf623278b198139518d6933804a02da6879b9ad3bc579c83cb0338fb72"
       },
       {
         "name": "sHeapStart",
@@ -176,6 +176,18 @@
         "space": "flag",
         "start": "0xB5D",
         "size": 8
+      },
+      {
+        "name": "Protagonista",
+        "space": "var",
+        "start": "0x405F",
+        "size": 1
+      },
+      {
+        "name": "Etapa de Porygon",
+        "space": "var",
+        "start": "0x4083",
+        "size": 1
       }
     ]
   },
@@ -208,6 +220,18 @@
         "space": "ROM",
         "start": "0x122A394",
         "size": 3328
+      },
+      {
+        "name": "Insígnias extras",
+        "space": "flag",
+        "start": "0x1040",
+        "size": 8
+      },
+      {
+        "name": "Insígnias de Kanto",
+        "space": "flag",
+        "start": "0x1AB0",
+        "size": 8
       }
     ]
   },
@@ -274,6 +298,13 @@
         "start": "0x479260",
         "size": 416,
         "sha256": "0600164bdc6c0f7a08b8ba5962eb8ff9c7e874fc3ffc70c3b3ac69031e2aec47"
+      },
+      {
+        "name": "Banco gráfico s10b9050x1fdc200",
+        "space": "ROM",
+        "start": "0x1FD8000",
+        "size": 16384,
+        "sha256": "a48f0a4b41e74d60520f540893285846800d0c0444b418265717ec16361d8fd0"
       }
     ]
   },
@@ -282,27 +313,34 @@
     "requires": [
       "gen1-4-cameras-376"
     ],
+    "ranges": []
+  },
+  "gen1-4-reserva-mochila": {
+    "owner": "IA A e IA B / reserva da mochila",
+    "requires": [
+      "gen1-4-mochila"
+    ],
     "ranges": [
       {
-        "name": "Limite por item",
+        "name": "Limite por item e retorno da decoração desativada",
         "space": "ROM",
-        "start": "0x1fda800",
-        "size": 5632,
-        "sha256": "ef42cae9b81a517675f9be5070e985fb767b911ab7bff230c1aff4fa94de4117"
+        "start": "0x10d67c",
+        "size": 548,
+        "sha256": "3e982106ffd3ce7dc05dcdc7ef6ee831f7cd8a4ff2d65f3b96a927ec3b013848"
       },
       {
         "name": "Saltos da mochila",
         "space": "ROM",
         "start": "0x167e34",
         "size": 300,
-        "sha256": "b43566dc476b68a607f343203b967adc053aa54598b36a82895997933861cde3"
+        "sha256": "8c9fb64138e1a4071281fe23ac3164bec1312031e583e56ad137006c6d15908e"
       }
     ]
   },
   "gen1-4-visao-surf": {
     "owner": "Visão dos nadadores / IA B",
     "requires": [
-      "gen1-4-mochila",
+      "gen1-4-reserva-mochila",
       "gen1-4-ilhotas-surf"
     ],
     "ranges": [],

@@ -2,11 +2,11 @@
 
 [Normal](Normal.zip) · [Hard](Hard.zip) · [Roteiro e limites da medição](../../tools/stability/README.md) · [Código do monitor](../../tools/stability/run.py)
 
-Base de integração do #379, com a correção de Lavender do #378. A mudança própria de ROM limita-se aos eventos dos [nadadores](../visao-surf/README.md). O tratamento da memória temporária já vem do #375.
+Base de integração do #379, com a correção de Lavender do #378. O par final contém [a realocação da mochila](../../mods/hoenn/gen1-4-reserva-mochila/README.md) e os [nadadores](../visao-surf/README.md). O tratamento da memória temporária já vem do #375.
 
 | Prova no mGBA | Normal | Hard |
 |---|---:|---:|
-| ROM final, prefixo SHA-256 | ed884d41 | ff2c0adf |
+| ROM final, prefixo SHA-256 | 18373ea9 | f0b3fae8 |
 | Falhas reproduzidas com cinco buffers no #374 | 5 | 5 |
 | Dessas, telas de falta de memória | 2 | 2 |
 | Travessias finais em oito pares, 30 por par | 240 | 240 |

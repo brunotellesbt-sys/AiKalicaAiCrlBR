@@ -1,6 +1,6 @@
 # Treinadores nas rotas de Surf
 
-No mGBA, a coluna esquerda mostra a base do #379 e a direita mostra a mesma posição com a nova visão. A primeira linha mostra o treinador 1884 da Rota 86. A segunda mostra o 1922 da Rota 30. Em ambas, o nadador passou a olhar para a passagem do jogador.
+No mGBA, a coluna esquerda mostra a base do #379 com a mochila realocada e a direita mostra a mesma posição com a nova visão. A primeira linha mostra o treinador 1884 da Rota 86. A segunda mostra o 1922 da Rota 30. Em ambas, o nadador passou a olhar para a passagem do jogador.
 
 ## Normal
 
