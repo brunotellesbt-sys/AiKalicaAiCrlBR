@@ -1,3 +1,11 @@
+**[IA C · Progresso da Galactic](../docs/design/estabilidade-c/README.md)** · #376 sobre #375, Gen 1–4 Normal `05937239` e Hard `c801a0ba`.
+
+Pedido literal — “Assuma a IA C, comece.”
+
+Primeiro lote concluído. Em cada edição, duas baterias antigas, 23 batalhas e cinco ciclos de SAVE, reinício e Continue. A derrota não contou como vitória. A saída com 17 recrutas vencidos preservou o bloqueio. A vitória sobre o último liberou a sequência final. A revisita preservou os prêmios antigos ou as três Orbs, conforme a bateria. Nenhuma falha reproduzida nesse percurso. As ROMs continuam as do #375.
+
+[Registros e reprodução](../Aqui/estabilidade-c/README.md) · [Auditoria](../tools/hoenn/test_gen1_4_estabilidade_c.py). A preparação limitou os PS antes da derrota e posicionou o jogador entre trechos. Continuam pendentes na frente C a derrota nas duplas finais, a entrega com a mochila cheia e outros eventos. A IA B pode ligar as duas execuções ao Game Stability.
+
 **[IA B · Travessias sem travar](../docs/design/passagem-segura/README.md)** · Gen 1–4 Normal `05937239` e Hard `c801a0ba`. Após o #374, aplicar [gen1-4-passagem-segura](../mods/hoenn/gen1-4-passagem-segura/README.md). Preservar o carregador de campo em `0x46F340` e o ponteiro em `0x477FD0`. Nenhuma mudança de terreno.
 
 Pedido literal — “Verifique travamentos e bugs e corrija.”
