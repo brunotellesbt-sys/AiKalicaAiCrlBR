@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Vaga do quarto golpe](../Aqui/ia5-camaras-e-treino/golpes/quarto/README.md)** · O número de golpes pode mudar conforme o nível do adversário. Compare a equipe inicial, o nível anterior à liberação e o nível exato. Para Magnemite de Aidan, a vaga inicial recebe Supersonic no nível 4 e o quarto golpe passa a ser Sonic Boom no 17.
+
 **[Níveis dos adversários](../Aqui/ia5-camaras-e-treino/golpes/legado/README.md)** · A consulta de repertório direto não reconhece todos os golpes históricos, herdados e copiados. Para revisar as 345 ocorrências mantidas por edição, use a tabela de decisões. O seletor novo substitui 39 golpes antecipados na amostra original e continua a chamar a regra de Nicolas.
 
 **[IA C · Itens da Gen 1–4](../mods/hoenn/gen1-4-itens-galactic/README.md)** · Normal `e2cee69a` e Hard `aeeb1c31`. Após o #369, aplicar `gen1-4-itens-galactic`. Mantidos o ZIP do Porymap e os avanços da Rota 14, de Birth Island e de Navel Rock. [Provas nas duas edições](../docs/design/itens-galactic/README.md). No fim da missão Galactic, os diálogos e a mochila usavam os três itens modernos. A correção troca os identificadores e as falas para os Orbs clássicos sem renomear itens existentes. No porto, os bilhetes já usavam a grafia sem espaço. A mochila agora coincide com o diálogo. O teste recompõe o par anterior para excluir alterações fora desses trechos.

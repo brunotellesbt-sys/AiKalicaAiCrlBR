@@ -1,3 +1,9 @@
+**[Quarto golpe dos treinadores](../docs/design/quarto-golpe/README.md)** · Normal `45957bab` e Hard `6ae4338e` sobre o #371. [Somas completas](../roms/SHA256SUMS) e [montagem](../mods/hoenn/gen1-4-quarto-golpe/manifest.json).
+
+Pedido literal concluído — “Sim, corrija todos esses casos e use o 4° slot por favor.” O Magnemite de Aidan já tinha Supersonic no nível 4. No 17, conserva Swift, Thunder Shock e Tackle e recebe Sonic Boom na quarta posição. A mesma regra cobre os seis Voltorb, o Shellder e o Meditite que também começaram com três golpes.
+
+[Provas nas duas edições](../Aqui/ia5-camaras-e-treino/golpes/quarto/README.md) · 7.300 equipes e 18 verificações de limite por edição. Nenhuma mudança nos mapas, nos repertórios do jogador ou nas fichas que sempre tinham quatro golpes. As pendências sobre outros efeitos e transferências do #371 permanecem separadas. A conferência dos downloads públicos depende da integração.
+
 **[Golpes históricos e interações](../Aqui/ia5-camaras-e-treino/golpes/legado/README.md) · Gen 1–4 após o #370** · Normal `bac9cdde` e Hard `508748e9`. [Somas completas](../roms/SHA256SUMS) e [montagem](../mods/hoenn/gen1-4-niveis-legado/manifest.json).
 
 Pedido literal — “"Restam 384 ocorrências para analisar em 73 registros de treinadores. Algumas podem ser legítimas. Vamos cuidar disso agora." E disso aqui tambem: Existem testes extensos, mas ainda faltam verificações individuais de determinados efeitos e interações. Comece.”

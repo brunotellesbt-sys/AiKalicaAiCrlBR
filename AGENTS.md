@@ -7,6 +7,8 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
+**[Quarto golpe dos treinadores](docs/design/quarto-golpe/README.md)** · Gen 1–4 Normal `45957bab` e Hard `6ae4338e`. Após o #371, aplicar [gen1-4-quarto-golpe](mods/hoenn/gen1-4-quarto-golpe/README.md). A área de `0x4E72D4` até `0x4E7400` fica reservada para a seleção dos nove integrantes. Preservar o encadeamento do #371.
+
 **[Golpes históricos e interações](Aqui/ia5-camaras-e-treino/golpes/legado/README.md)** · Gen 1–4 Normal `bac9cdde` e Hard `508748e9`. Após o #370, aplicar [gen1-4-niveis-legado](mods/hoenn/gen1-4-niveis-legado/README.md). Preservar o salto para Nicolas e o limite de Slam no nível 47. A revisão cobre as 384 ocorrências dos 73 registros. As 345 mantidas têm justificativa individual.
 
 > **[Aviso #363 · Revisão em três IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/363)**
