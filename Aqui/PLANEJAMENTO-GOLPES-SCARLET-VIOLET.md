@@ -1,5 +1,7 @@
 # Planejamento de golpes e repertórios de Pokémon Scarlet e Violet
 
+**[Quarto golpe](ia5-camaras-e-treino/golpes/quarto/README.md)** · Após o #371, nove Pokémon de seis treinadores mantêm a alternativa quando o golpe histórico entra no quarto espaço. O Magnemite de Aidan conserva Swift e recebe Sonic Boom no nível 17.
+
 **[Revisão dos 73 registros](ia5-camaras-e-treino/golpes/legado/README.md)** · Após o #370, 39 das 384 ocorrências por edição receberam alternativas abaixo do nível. Das 345 preservadas, 266 têm fonte histórica por nível, 60 passaram por Sketch, 17 vieram da linhagem de Victreebel e duas têm marca de transferência. A [tabela](ia5-camaras-e-treino/golpes/legado/decisoes.tsv) registra a decisão de cada caso.
 
 **15/12 · [Nicolas após o #252](ia5-camaras-e-treino/golpes/nicolas/README.md).** O registro 3358 agora conserva Slam só quando Victreebel já pode tê-lo aprendido como Bellsprout. O golpe provisório é Knock Off por máquina. Nas 5.220 equipes por edição, a única troca ocorreu no nível 37. Restam 384 sinalizações em 73 registros. Conferir a retenção de Acid, Stun Spore, Wrap e Slam ao evoluir antes de alterar os 17 casos compatíveis por nível.
