@@ -1,5 +1,7 @@
 # Reprodução da revisão de Surf · IA A
 
+**As fotos e baterias desta pasta são do #367.** A [continuação em Kanto e Sevii](../../mods/hoenn/gen1-4-orla14/README.md) inclui as novas câmeras e o percurso. O inventário valida cada lote contra a camada de ROM que gerou suas provas e agrega os passos dos dois lotes.
+
 [Resultados e imagens](../../docs/design/revisao-surf-a/README.md) · [Lista](../../docs/AVISO-REVISAO-PORYMAP-SURF.md) · [Divisas](divisas.tsv)
 
 Base `e58559b89e87d3e47d39e35a065757e0ac9c03f7`. O comando `python3 tools/porymap/migrar.py conferir` conferiu 11.741 arquivos do projeto com as duas ROMs, com 2.127 mapas, 1.751 layouts e 10.688 eventos.

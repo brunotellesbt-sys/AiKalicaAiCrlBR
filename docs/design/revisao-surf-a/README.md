@@ -1,5 +1,7 @@
 # IA A · Mapas, portos e Surf
 
+**Registro histórico do #367.** A [revisão seguinte](../orla14/README.md) corrigiu a diferença de uma fileira e reuniu as novas provas de Kanto e Sevii. O inventário de divisas é cumulativo.
+
 [Lista com as 26 verificações](../../AVISO-REVISAO-PORYMAP-SURF.md) · [Aviso #363](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/363) · [Provas e reprodução](../../../Aqui/revisao-surf-a/README.md)
 
 **9 linhas comprovadas, 17 em aberto.** A base é o [#364](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/364), após o #362. A única diferença de perspectiva reproduzida nesta sessão é a já registrada no [#360](../limites-costa/README.md). Não houve bloqueio novo nos percursos. O projeto Porymap e as duas ROMs permanecem iguais.
