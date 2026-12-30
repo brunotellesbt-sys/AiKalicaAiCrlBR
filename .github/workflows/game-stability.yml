@@ -45,6 +45,7 @@ jobs:
             /Aqui/provas-ia2-gen1-4/crise-sootopolis/seletiva/*.zip
             /Aqui/provas-ia2-gen1-4/crise-sootopolis/galactic/*.zip
             /Aqui/apoio-a-cameras-376/*.zip
+            /Aqui/vistas-376/*.zip
             /Aqui/mochila/*.zip
             /Aqui/estabilidade-b/mochila/*.zip
             /Aqui/estabilidade-c/*.zip
@@ -55,7 +56,8 @@ jobs:
           python3 -m unittest -v tools/stability/test_monitor.py \
             tools/hoenn/test_gen1_4_passagem_segura.py tools/hoenn/test_gen1_4_visao_surf.py \
             tools/hoenn/test_gen1_4_estabilidade_c.py tools/hoenn/test_gen1_4_cameras_376.py \
-            tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py
+            tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py \
+            tools/hoenn/test_gen1_4_vistas_376.py
       - name: Executar regressão e sessão combinada em cada ROM
         run: |
           mkdir logs

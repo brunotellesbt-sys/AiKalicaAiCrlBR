@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Ao descer de Sea472, a câmera esperava a troca para exibir a ilha. Em Sea040 e Sea495, a câmera de chegada desenhava o porto sobre o canal. A [correção](../mods/hoenn/gen1-4-vistas-376/README.md) antecipa a encosta e separa os portos da passagem. Ao ampliar uma costa, conferir também a tabela física do Atlas. Sem esse ajuste, o recife pode bloquear a ida apesar de a volta funcionar. A regressão compara as capturas antigas e novas e testa os dois sentidos em ambas as edições.
+
 **[Código da mochila em banco gráfico](../mods/hoenn/gen1-4-reserva-mochila/README.md)** · O Porymap regenerado a partir do #379 aceitava uma mudança indevida em tiles.png. Comparar o banco de 16 KiB em 0x1FD8000 com o #378. A reserva da IA A em 0x10D680 recebe os 544 bytes. O Game Stability rejeita a sobreposição anterior e compara as cinco bolsas nas provas novas.
 
 **[Treinador que olha para fora do canal](../docs/design/visao-surf/README.md)** · Na Rota 30, em 90.41, vá de (30,19) para (31,19). O treinador 1922 ficava em (24,24) voltado ao sul. Agora olha para o norte em (31,24) e inicia o encontro. O gerador das ilhotas trocava os códigos de norte e sul. Em outros trechos, mudaram as saídas e os eventos permaneciam afastados do trajeto. Usar [a malha de Surf e os registros de campo](../Aqui/visao-surf/README.md) para verificar futuras edições.

@@ -2,6 +2,8 @@
 
 A [rotina do GitHub Actions](../../.github/workflows/game-stability.yml) usa as ROMs finais do PR. A primeira etapa combina as reservas e os testes dos treinadores, da passagem entre bancos, do cais de Lavender, do inventário e das provas da Galactic. A segunda executa o mGBA nas duas edições. Arquivo ausente, asserções desativadas, divergência ou tempo esgotado interrompem a validação. A proteção da branch é configurada separadamente no GitHub.
 
+O [ensaio de câmeras](../../mods/hoenn/gen1-4-vistas-376/README.md) usa a entrada (8,0) em Coast23 e Coast01. Preserve (0,0) nos controles históricos. Os [arquivos das duas edições](../../Aqui/vistas-376/) incluem o relatório de estabilidade e as imagens do mesmo passo antes e depois da correção.
+
 ## Reprodução
 
 Na raiz do projeto com Python 3, Pillow, compilador C e libmgba-dev. Use uma pasta de saída vazia.

@@ -172,6 +172,8 @@ def stable(samples):
 
 def cross(lib, rom, seed, tmp, out, name, old):
     directions, a, b = CASES[name]
+    if not old and name in ("Sea040-Coast23", "Sea495-Coast01"):
+        b = [*b[:2], 8, 0]  # Faixa de água entre a entrada e o cais.
     s = Session(lib, rom, seed, tmp, out)
     steps = []
     try:

@@ -21,7 +21,7 @@ Campaign = M["Campaign"]
 def index(game):
     """Ler até a sentinela real e resolver os padrões 2×2, mesmo se realocados."""
     result = {}
-    for i in range(56):  # 55 câmeras após Lavender e a sentinela
+    for i in range(57):  # 56 câmeras após Seven Island e a sentinela
         address, off, size = unpack_from("<IHH", game.data, DIR + i * 8)
         if not address:
             return result

@@ -2,6 +2,8 @@
 
 **[Baixar a Gen 1–4](roms/README.md)** · [Normal](roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Hard](roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [SHA-256](roms/SHA256SUMS)
 
+**[IA A · Entradas de Surf](docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. A encosta e o Poké Mart de Seven Island aparecem ao chegar pelo norte. Na Rota 12 e em Birth Harbor, o canal de Surf passa livre ao lado dos portos.
+
 **[Pesca com um toque](docs/design/pesca/README.md)** · Gen 1–4 Normal `6924ac68` e Hard `a10adbca`. Espere **Oh! A bite!** e aperte A uma vez. As três varas dão cerca de dois segundos em velocidade normal.
 
 No [player](https://brunotellesbt-sys.github.io/AiKalicaAiCrlBR/), escolha a edição e compare os oito caracteres abaixo de **Download .gba** com o início do SHA-256 na pasta `roms/`. [O que mudou no menu e como conferir a versão](docs/design/menu-roms/README.md).
