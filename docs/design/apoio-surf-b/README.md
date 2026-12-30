@@ -36,6 +36,8 @@ O único alerta de curva nas 471 plantas foi Sea473 (0,1). Partindo de (1,0), as
 
 ## Pendências
 
+**Atualização do #376** · [A vista do estaleiro em Sea000 foi corrigida](../apoio-a-cameras-376/README.md). A tabela e a imagem abaixo registram a base do #374. Continuam abertas as outras três divisas nesta entrega.
+
 Quatro transições passaram na navegação, mas parte do cenário entra de uma vez. O canal continua aberto. Essas vistas precisam de uma solução que preserve a água jogável e os bancos gráficos do porto. Não estender os prédios sobre o trajeto de Surf.
 
 | Origem e destino | Trecho a conferir nos ZIPs de entrega |

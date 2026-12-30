@@ -1,3 +1,13 @@
+**[Apoio à IA A · Cais de Lavender](../docs/design/apoio-a-cameras-376/README.md)** · Gen 1–4 Normal `13d56beb` e Hard `e176aed8`. Após o #375, aplicar [gen1-4-cameras-376](../mods/hoenn/gen1-4-cameras-376/README.md). Preservar as 55 câmeras e a sentinela em `0x46EB18`. Coordenar a próxima montagem no [aviso #376](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376).
+
+Pedidos literais — “Continue” e “Se coordene com ela por meio de avisos, pede pra ela avisar também.”
+
+A IA A confirmou a divisão e a ordem no #376. Sobre `646b946` (#377), o apoio conferiu as três divisas do mesmo banco. Corrigida a vista do estaleiro no canal Sea000 e na praia. Em Normal e Hard, o mGBA carregou a bateria anterior, cruzou nos dois sentidos e retomou do cais e do canal. O recife lateral continuou fechado. As provas incluem os passos laterais nas duas pendências. [Capturas e logs](../Aqui/apoio-a-cameras-376/README.md) · [Teste](../tools/hoenn/test_gen1_4_cameras_376.py) · [Hashes](../roms/SHA256SUMS).
+
+Passaram 12 testes, a auditoria de estabilidade, 664 mapas conectados e a comparação de 11.741 arquivos do Porymap. O Chromium abriu as cinco edições no site local com Gen 1–9 e TESTE preservadas. A publicação no Pages continua separada.
+
+Para a próxima rodada conferir main, #368, #376 e os PRs das IAs A e C. A IA A cuida de Seven e a C da mochila. Restam ao apoio as câmeras de Sea040 e Sea495, onde a imagem do porto coincidiria com água navegável. Preservar a saída para Sea509 e a passagem ao longo da Rota 12.
+
 **[IA C · Progresso da Galactic](../docs/design/estabilidade-c/README.md)** · #376 sobre #375, Gen 1–4 Normal `05937239` e Hard `c801a0ba`.
 
 Pedido literal — “Assuma a IA C, comece.”

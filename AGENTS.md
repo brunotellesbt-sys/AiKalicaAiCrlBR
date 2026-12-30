@@ -7,6 +7,8 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
+**[Apoio à IA A · Cais de Lavender](docs/design/apoio-a-cameras-376/README.md)** · Gen 1–4 Normal `13d56beb` e Hard `e176aed8`. Após o #375, aplicar [gen1-4-cameras-376](mods/hoenn/gen1-4-cameras-376/README.md). Preservar as 55 câmeras e a sentinela em `0x46EB18`. Coordenar a próxima montagem no [aviso #376](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376).
+
 **[IA B · Travessias sem travar](docs/design/passagem-segura/README.md)** · Gen 1–4 Normal `05937239` e Hard `c801a0ba`. Após o #374, aplicar [gen1-4-passagem-segura](mods/hoenn/gen1-4-passagem-segura/README.md). Preservar o carregador de campo em `0x46F340` e o ponteiro em `0x477FD0`. Nenhuma mudança de terreno.
 
 **[IA A e apoio da B · Surf #363](docs/design/apoio-surf-b/README.md)** · Após #373, aplicar [gen1-4-curvas-surf](mods/hoenn/gen1-4-curvas-surf/README.md). Normal `96d43b34`, Hard `fd2c4eaa`. Manter os quatro layouts e 53 entradas de câmera. A montagem de referência sobre #371 serve para conferir as provas anteriores. Faltam as vistas de Sea000, 040, 472 e 495. O #372 tem provas independentes.
