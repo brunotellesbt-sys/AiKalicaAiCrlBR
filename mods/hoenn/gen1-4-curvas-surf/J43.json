@@ -1,0 +1,43 @@
+{
+  "mapa": "0.42",
+  "roms": {
+    "Normal": "45957bab88a02da77b7108d6212abc20fad97e4fc25366bd06860ec03d6129f0",
+    "Hard": "6ae4338e987cef44176cf74d95e3cc2d9d84502d71e39940e76a5dcef5d7a4bf"
+  },
+  "bancos": [
+    506,
+    319
+  ],
+  "alteracoes": [
+    {
+      "x": 73,
+      "y": 0,
+      "antes": 5498,
+      "depois": 5490
+    },
+    {
+      "x": 74,
+      "y": 0,
+      "antes": 4209,
+      "depois": 4467
+    },
+    {
+      "x": 75,
+      "y": 0,
+      "antes": 13427,
+      "depois": 13683
+    },
+    {
+      "x": 76,
+      "y": 0,
+      "antes": 13429,
+      "depois": 13683
+    },
+    {
+      "x": 77,
+      "y": 0,
+      "antes": 190,
+      "depois": 371
+    }
+  ]
+}

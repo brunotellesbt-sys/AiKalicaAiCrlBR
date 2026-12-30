@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Desembarque no mar e pedra pela metade](../docs/design/apoio-surf-b/README.md)** · De Sea412 (1,0), siga ao norte para Coast04. Em Ever Grande, suba de (38,71). O desenho de água ocultava altura 0 ou 3. Na borda de Mossdeep, a rocha usava a continuação da 127 até quando a câmera via outro mapa. Restauramos a altura 1 na água, fechamos as faces em J7 e J43 e completamos as vistas laterais. Verificar Surf, Continue, silhueta e movimento nas duas edições. [Comparações e saves](../Aqui/apoio-surf-b/LEITURA.md).
+
 **[Vaga do quarto golpe](../Aqui/ia5-camaras-e-treino/golpes/quarto/README.md)** · O número de golpes pode mudar conforme o nível do adversário. Compare a equipe inicial, o nível anterior à liberação e o nível exato. Para Magnemite de Aidan, a vaga inicial recebe Supersonic no nível 4 e o quarto golpe passa a ser Sonic Boom no 17.
 
 **[Níveis dos adversários](../Aqui/ia5-camaras-e-treino/golpes/legado/README.md)** · A consulta de repertório direto não reconhece todos os golpes históricos, herdados e copiados. Para revisar as 345 ocorrências mantidas por edição, use a tabela de decisões. O seletor novo substitui 39 golpes antecipados na amostra original e continua a chamar a regra de Nicolas.

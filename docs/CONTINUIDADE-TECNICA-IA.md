@@ -1,3 +1,11 @@
+**[IA A · Surf, apoio da B e integração do #373](../docs/design/apoio-surf-b/README.md)** · Gen 1–4 Normal `96d43b34` e Hard `fd2c4eaa`.
+
+Pedido literal — “Continue”. Retomar o #363, consultar os PRs simultâneos conforme [#368](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368) e registrar o progresso por área.
+
+A IA B preparou a primeira correção em `b42d885` e o guia em `3e9b14c`. A IA A adaptou a câmera após #369, validou os percursos sobre #371 e montou o par após #373 com [gen1-4-curvas-surf](../mods/hoenn/gen1-4-curvas-surf/README.md). Preservar a verificação independente do #372. A integração corrige a elevação em Ever Grande, o recorte na costa de Mossdeep e a vista da Rota 132. [Provas e saves](../Aqui/apoio-surf-b/LEITURA.md).
+
+Das 26 linhas iniciais, 24 têm verificação concluída. Restam as mudanças de cenário de Sea000, 040, 472 e 495 nas linhas Margens e Mar aberto. Não repetir a campanha nem reabrir os casos das outras IAs.
+
 **[Quarto golpe dos treinadores](../docs/design/quarto-golpe/README.md)** · Normal `45957bab` e Hard `6ae4338e` sobre o #371. [Somas completas](../roms/SHA256SUMS) e [montagem](../mods/hoenn/gen1-4-quarto-golpe/manifest.json).
 
 Pedido literal concluído — “Sim, corrija todos esses casos e use o 4° slot por favor.” O Magnemite de Aidan já tinha Supersonic no nível 4. No 17, conserva Swift, Thunder Shock e Tackle e recebe Sonic Boom na quarta posição. A mesma regra cobre os seis Voltorb, o Shellder e o Meditite que também começaram com três golpes.

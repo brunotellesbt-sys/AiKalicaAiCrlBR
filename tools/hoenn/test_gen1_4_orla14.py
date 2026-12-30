@@ -21,7 +21,7 @@ Campaign = M["Campaign"]
 def index(game):
     """Ler até a sentinela real e resolver os padrões 2×2, mesmo se realocados."""
     result = {}
-    for i in range(46):
+    for i in range(54):  # 53 câmeras após as curvas de Hoenn e a sentinela
         address, off, size = unpack_from("<IHH", game.data, DIR + i * 8)
         if not address:
             return result

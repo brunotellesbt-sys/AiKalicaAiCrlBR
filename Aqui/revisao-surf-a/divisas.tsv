@@ -50,9 +50,9 @@ JourneyAtlasCoast02	L	JourneyAtlasSea160	-1	7	6	7,0→0,1	7,4→0,5	7,5→0,6
 JourneyAtlasCoast02	N	CinnabarIsland_Frlg	-6	8	7	1,0→7,19	4,0→10,19	1,0→7,19
 JourneyAtlasCoast03	S	JourneyAtlasSea461	0	8	6	1,7→1,0	4,7→4,0	—
 JourneyAtlasCoast03	N	EverGrandeCity	-16	8	6	1,0→17,79	2,0→18,79	—
-JourneyAtlasCoast04	S	JourneyAtlasSea412	-1	7	0	0,7→1,0	3,7→4,0	—
+JourneyAtlasCoast04	S	JourneyAtlasSea412	-1	7	6	0,7→1,0	3,7→4,0	—
 JourneyAtlasCoast04	L	JourneyAtlasSea405	0	8	6	7,1→0,1	7,4→0,4	—
-JourneyAtlasCoast04	O	EverGrandeCity	-61	8	0	0,0→39,61	0,4→39,65	—
+JourneyAtlasCoast04	O	EverGrandeCity	-61	8	7	0,1→39,62	0,4→39,65	—
 JourneyAtlasCoast05	S	JourneyAtlasSea300	-11	8	8	0,7→11,0	1,7→12,0	—
 JourneyAtlasCoast05	O	JourneyAtlasSea285	0	8	7	0,1→18,1	0,4→18,4	—
 JourneyAtlasCoast05	L	FiveIsland_Frlg	-12	8	7	7,1→0,13	—	—
@@ -1235,7 +1235,7 @@ JourneyAtlasSea409	S	JourneyAtlasSea419	-16	3	2	1,9→17,0	1,9→17,0	—
 JourneyAtlasSea409	L	JourneyAtlasScene071	0	10	10	2,0→0,0	2,9→0,9	—
 JourneyAtlasSea409	N	JourneyAtlasSea407	0	3	2	1,0→1,0	2,0→2,0	—
 JourneyAtlasSea412	S	JourneyAtlasSea417	0	8	6	1,7→1,0	4,7→4,0	—
-JourneyAtlasSea412	N	JourneyAtlasCoast04	1	7	0	1,0→0,7	4,0→3,7	—
+JourneyAtlasSea412	N	JourneyAtlasCoast04	1	7	6	1,0→0,7	4,0→3,7	—
 JourneyAtlasSea414	S	JourneyAtlasSea418	-16	8	6	1,4→17,0	4,4→20,0	—
 JourneyAtlasSea414	N	JourneyAtlasCave15	-16	8	6	1,0→17,35	4,0→20,35	—
 JourneyAtlasSea416	S	JourneyAtlasScene075	-2	22	19	0,6→2,0	10,6→12,0	—
