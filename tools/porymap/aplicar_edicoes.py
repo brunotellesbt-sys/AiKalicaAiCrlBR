@@ -35,6 +35,12 @@ def patch_events(data, game, key, saved):
                     raise ValueError("Destino de porta inexistente")
                 pack_into("<BBB", data, p + 5, index, n, g)
             if kind == "object_events" and before["type"] == "object":
+                if before["movement_type"] != after["movement_type"]:
+                    # Apenas orientações fixas. Outros movimentos podem exigir raio e scripts.
+                    fixed = {f"MOVEMENT_TYPE_{n}": n for n in range(7, 11)}
+                    if before["movement_type"] not in fixed or after["movement_type"] not in fixed:
+                        raise ValueError("Apenas troca de direção fixa")
+                    data[p + 9] = fixed[after["movement_type"]]
                 data[p + 10] = (integer(after["movement_range_x"], 15)
                                 | integer(after["movement_range_y"], 15) << 4)
                 pack_into("<H", data, p + 14, integer(int(after["trainer_sight_or_berry_tree_id"]), 65535))

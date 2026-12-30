@@ -1,0 +1,76 @@
+name: Estabilidade de Gen 1–4
+on:
+  pull_request:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  stability:
+    name: Game Stability
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    container: debian:13-slim
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONPATH: tools/hoenn:tools/stability
+    steps:
+      - name: Instalar mGBA e ferramentas
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends ca-certificates git gcc libc6-dev libmgba-dev python3 python3-pil
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/hoenn/*.py
+            /tools/stability/
+            /tools/porymap/*.py
+            /tools/porymap/*.tsv
+            /tools/rom_hacks/*.py
+            /tools/rom_hacks/mgba_bridge.c
+            /tools/unova/*.py
+            /mods/hoenn/gen1-4-*/*.py
+            /mods/hoenn/gen1-4-*/*.bps
+            /mods/hoenn/gen1-4-*/*.json
+            /mods/hoenn/gen1-4-visao-surf/guardas.tsv
+            /mods/hoenn/gen1-4-joint/symbols.xz
+            /mods/hoenn/porygon-prayer/*.py
+            /roms/Pokemon-Journey-Gen1-4-*.gba
+            /roms/SHA256SUMS
+            /Aqui/provas-ia2-gen1-4/24-insignias/*.sav
+            /Aqui/provas-ia2-gen1-4/crise-sootopolis/ilhas-228/balcao/*.zip
+            /Aqui/provas-ia2-gen1-4/crise-sootopolis/seletiva/*.zip
+            /Aqui/provas-ia2-gen1-4/crise-sootopolis/galactic/*.zip
+            /Aqui/apoio-a-cameras-376/*.zip
+            /Aqui/mochila/*.zip
+            /Aqui/estabilidade-b/mochila/*.zip
+            /Aqui/estabilidade-c/*.zip
+            /Aqui/alerta-visual-234/ia1/grupos.py
+            /Aqui/passagem-segura/*.zip
+      - name: Validar reservas, provas de campo e eventos
+        run: |
+          python3 -m unittest -v tools/stability/test_monitor.py \
+            tools/hoenn/test_gen1_4_passagem_segura.py tools/hoenn/test_gen1_4_visao_surf.py \
+            tools/hoenn/test_gen1_4_estabilidade_c.py tools/hoenn/test_gen1_4_cameras_376.py \
+            tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py
+      - name: Executar regressão e sessão combinada em cada ROM
+        run: |
+          mkdir logs
+          cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/mgba.so
+          failed=0
+          for edition in Normal Hard; do
+            timeout 420 python3 -u tools/stability/run.py /tmp/mgba.so "$edition" logs >"logs/$edition.log" 2>&1 || failed=1
+            cat "logs/$edition.log"
+            test -s "logs/$edition/final.json" || failed=1
+          done
+          exit "$failed"
+      - name: Guardar medições e capturas de falha
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: game-stability
+          path: logs/
+          if-no-files-found: error

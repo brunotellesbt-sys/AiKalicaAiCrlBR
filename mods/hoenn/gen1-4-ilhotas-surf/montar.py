@@ -65,7 +65,8 @@ def finish(base, work, out):
     for ed, rom in raw.items():
         data = bytearray(patch(rom, editor, files))
         habitats = fauna.fill(rom, data, entries)
-        nadadores.install(game, rom, data, chosen, table)
+        # Recriar a camada publicada byte a byte. A etapa visao-surf corrige os eventos.
+        nadadores.install(game, rom, data, chosen, table, historical=True)
         final[ed] = bytes(data)
     migrar.export(after, final)
     delta = migrar.differences(before, after)

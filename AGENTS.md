@@ -7,6 +7,8 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
+**[IA B · Visão de Surf](docs/design/visao-surf/README.md)** · Após #379, aplicar [gen1-4-reserva-mochila](mods/hoenn/gen1-4-reserva-mochila/README.md) e [gen1-4-visao-surf](mods/hoenn/gen1-4-visao-surf/README.md). Normal `18373ea9` e Hard `f0b3fae8`. Preservar o sentido nativo 7 norte e 8 sul. Antes de reservar espaço, verificar [os intervalos e o teste Game Stability](tools/stability/README.md) do #376.
+
 **[IA C · Mochila](docs/design/mochila/README.md)** · Gen 1–4 Normal `27543ad4` e Hard `c6976d7a`. Após #378, aplicar [gen1-4-mochila](mods/hoenn/gen1-4-mochila/README.md). Preservar o máximo de 999 por tipo e a compatibilidade dos cinco bolsos. Código em `[0x1FDA800,0x1FDAA20)`.
 
 **[Apoio à IA A · Cais de Lavender](docs/design/apoio-a-cameras-376/README.md)** · Gen 1–4 Normal `13d56beb` e Hard `e176aed8`. Após o #375, aplicar [gen1-4-cameras-376](mods/hoenn/gen1-4-cameras-376/README.md). Preservar as 55 câmeras e a sentinela em `0x46EB18`. Coordenar a próxima montagem no [aviso #376](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376).

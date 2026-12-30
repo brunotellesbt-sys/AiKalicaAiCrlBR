@@ -1,0 +1,15 @@
+{
+  "guardas_sha256": "e62d109f66c31ff4007651cb03536aa4c82d49ad76896e3491083a4ad587dc8a",
+  "Normal": {
+    "parent_sha256": "0f0bde8fa98926c9832f48e5d99273f4fc5fb6cf3d2f0b1e28e7bd490e4b367a",
+    "rom_sha256": "18373ea95a26d687d1534a0b3d5ae4b1d2f415e9f0d7a759c0070d40fc90237b",
+    "Normal_sha256": "ad03b6a4d0c7b4957d63acede657e018ff054ab9fecf4ac7f1803dbc59c2603b",
+    "Normal-volta_sha256": "8ad0ac0918dd9651bf6dabd6f1db9f029624a1d9ed23449b4676fee4e6eb627b"
+  },
+  "Hard": {
+    "parent_sha256": "2c884308d615663c475ef54738e97dbc2065cd8664380df7eaae34d42e5f7ec1",
+    "rom_sha256": "f0b3fae8671c6c814fa026605e91522e15f45fe498385d817dc7c978841edfee",
+    "Hard_sha256": "0bdd1fbbfa4e5bd86520c16e87dbdfba9a8812d4f8e9574991f4f258f130afaa",
+    "Hard-volta_sha256": "b08f19c87aacdeb56002063d9eced8456205c70eeafc2c79988faf3fae42caef"
+  }
+}
