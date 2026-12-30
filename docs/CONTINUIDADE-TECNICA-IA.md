@@ -1,3 +1,13 @@
+**[IA C · Mochila](../docs/design/mochila/README.md)** · #376 sobre #378 (`425a70e`), Gen 1–4 Normal `27543ad4` e Hard `c6976d7a`.
+
+Pedido literal mais recente — “Nao amigo, máximo 999 de tudo mesmo. É pq pelo que vc falou entendi outra coisa.”
+
+Concluído o segundo lote da IA C. Cada tipo aceita até 999 unidades no total dos cinco bolsos. A soma inclui pilhas repetidas de saves antigos. O saldo anterior é preservado mesmo se já ultrapassava 999. [Montagem e hashes](../mods/hoenn/gen1-4-mochila/README.md) · [Saves, capturas e roteiro](../Aqui/mochila/README.md) · [Verificação](../tools/hoenn/test_gen1_4_mochila.py).
+
+Nas duas edições o mGBA retomou as 871 pilhas de 999, a retirada de itens e a entrega das três Orbs com o bolso ocupado. A loja recusou a compra adicional sem cobrar. O caso da entrega usa pilhas antigas e etapa preparadas. Passaram nove testes locais, as somas, o Atlas e as fichas de treinador. O Chromium abriu as cinco edições no site local. Gen 1–9 e TESTE preservadas.
+
+Próximo passo da frente C é a derrota nas duplas finais e a retomada dos demais eventos. Manter a câmera de Lavender do #378, as demais pendências do apoio e a reserva de Seven da IA A. Conferir #376 e #368 antes da próxima montagem.
+
 **[Apoio à IA A · Cais de Lavender](../docs/design/apoio-a-cameras-376/README.md)** · Gen 1–4 Normal `13d56beb` e Hard `e176aed8`. Após o #375, aplicar [gen1-4-cameras-376](../mods/hoenn/gen1-4-cameras-376/README.md). Preservar as 55 câmeras e a sentinela em `0x46EB18`. Coordenar a próxima montagem no [aviso #376](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376).
 
 Pedidos literais — “Continue” e “Se coordene com ela por meio de avisos, pede pra ela avisar também.”

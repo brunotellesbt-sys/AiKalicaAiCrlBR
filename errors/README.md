@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Mochila e recompensas](../docs/design/mochila/README.md)** · No #378, a milésima poção abre outra pilha. Para TMs e frutas a consulta indica espaço e a aquisição falha. Um bolso cheio de repetições interrompe a entrega de Cyrus. A [correção](../mods/hoenn/gen1-4-mochila/README.md) soma as pilhas e só reúne duplicatas antigas quando falta posição para outro tipo. [Provas nos cinco bolsos](../Aqui/mochila/README.md) em Normal `27543ad4` e Hard `c6976d7a`.
+
 **[Cais que aparece de repente](../docs/design/apoio-a-cameras-376/README.md)** · Siga para o sul de Lavender Beach (8,55) até Sea000 (1,5) e Coast07 (0,0). A vista diagonal de J503 faltava no fundo da praia e do canal. A projeção cobre apenas o fundo vazio. Em Sea040 e Sea495 há água acessível na posição da outra vista. Preservar a passagem lateral. [Reprodução e saves](../Aqui/apoio-a-cameras-376/README.md).
 
 **[Memória esgotada na quinta travessia](../docs/design/passagem-segura/README.md)** · Em #374, alterne sul e norte a partir de Sea472 (22,13), ou leste e oeste de Sea120 (2,6). Comandos em sequência acumulavam os cinco buffers da tela de carga em uma troca contínua. Após a [correção](../mods/hoenn/gen1-4-passagem-segura/README.md), os oito trechos passaram 30 vezes com contador zero em Normal e Hard. Conferir mapa, posição e Surf além da indicação de controle livre. [Baterias e roteiro](../Aqui/passagem-segura/README.md).
