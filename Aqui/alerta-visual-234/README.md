@@ -123,6 +123,8 @@ O pedido de 14/12 substitui o antigo veto à ligação do rio. A [rotina que fec
 
 ### 11 · Ginásios extras
 
+**[IA B · #363 · oito interiores conferidos](../revisao-b/README.md)** · As plantas em uso são as do [#345](../../docs/design/ginasios-unicos/README.md). Os bancos gráficos, o piso, os eventos das salas e a migração de saves conferem com as provas de Normal e Hard. Em Lilycove, Wally substituiu Whitney. A fachada externa de Fallarbor fica no caso 01.
+
 A [comparação inicial da IA 1](ia1/pos-240/README.md) confirmou curvas repetidas em espelho. A IA 4 refez os oito interiores e corrigiu as árvores de Fallarbor e Lilycove. [Plantas sem decoração, câmeras, mapas inteiros e provas do #235](../provas-gen1-4/ia4/plantas-235/README.md). A IA 2 conferiu a calçada e a lateral externa do GYM na etapa dos casos 01–02 acima. A porta (14,22) foi testada nos dois sentidos.
 
 Refazer curvas, distribuição de espaços, decisões de caminho e aproximação ao líder onde se repetirem. Reprovar cópia espelhada ou simples troca de tema. Verificar leitura do tipo, bases compatíveis com o piso, objetos completos, alcance dos treinadores sem atravessar decoração, batalha, insígnia, saída e retomada. Ver o [roteiro de execução](../ESBOCO-CAPTURAS-GEN1-4.md#ia-4--ginásios-extras-e-detecção-dos-treinadores).
@@ -153,6 +155,8 @@ No par do #230 o ID de gráfico é `0x0117`. O quadro lateral de 16 × 32 tem pi
 | 46.3 | Laboratório de Cinnabar, sala de pesquisa | 1 (5,4) |
 
 ### 14 · Ledges que tornam o mapa de mão única
+
+**[IA B · #363 · prova após o nivelamento](../revisao-b/README.md)** · O [#290](../../mods/hoenn/gen1-4-sem-ledges/README.md) mudou a grade depois dos relatórios históricos abaixo. A ida e a volta pelos [42 pares](../revisao-b/pares.tsv) passaram com SAVE, reinício e Continue em ambas as edições. As [46 posições](../revisao-b/posicoes.tsv) também permitiram voltar pelas mesmas casas. Os quatro desvios calculados no #280 são dispensáveis nos pontos testados. A partida tinha 24 insígnias.
 
 **Remover apenas os desníveis que deixam o trajeto inteiro disponível só para descer ou só para subir.** Preservar atalhos de salto onde exista retorno normal no próprio trajeto. Não remover todos os ledges, barreiras de história ou requisitos de habilidade.
 

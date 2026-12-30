@@ -1,5 +1,7 @@
 # Aviso de revisão no Porymap · Acabamentos e bordas de pedra do Surf
 
+**[IA A · Revisão do aviso #363](design/revisao-surf-a/README.md)** · Das 26 linhas em aberto no #364, 9 têm cobertura completa e 17 ainda precisam de imagens ou percurso. As pendências de prova não indicam, por si, defeito no jogo. [12 casos do #234](design/revisao-surf-a/README.md#casos-do-alerta-234) · [Divisas por mapa e direção](../Aqui/revisao-surf-a/divisas.tsv)
+
 **[Six Island e Water Path](design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317. Preservar J638 em 24 × 30 e J654 com a trilha em terra. Não reabrir o canal nem a ponte do #317.
 
 **[Portos e rival por insígnias](design/acabamento-portos/README.md)** · Gen 1–4 Normal `490ac6d5` e Hard `2fb787fb`. Em Seven, manter o limite de x=23 até a encosta. A comparação de 13 paredes está na galeria. As demais áreas da lista continuam com revisão própria. [Montagem](../mods/hoenn/gen1-4-acabamento-portos/README.md) · [Provas](../Aqui/ia6-kanto/acabamento-portos/README.md)
@@ -21,9 +23,9 @@
 ## O que conferir em cada trecho
 
 - [x] **Limite do Surf** — Uma linha de pedras inteiras acompanha o limite navegável. Atrás dela, a água mantém o aspecto do mar. Verificar pilhas de pedras, rochas cortadas e frestas que prendem o jogador.
-- [ ] **Passagens** — Conferir se as pedras deixam livres as saídas previstas, o espaço dos barcos e os pontos de desembarque. Comparar o desenho com a colisão e a altura.
-- [ ] **Margens** — Seguir a direção das ondas, a espuma e a base da encosta nas curvas. Conferir os cantos internos e externos, inclusive quando ficam parcialmente cobertos por telhados.
-- [ ] **Terra firme** — Conferir copas e troncos inteiros, pontas de cerca, degraus e tábuas. Verificar se o fundo de cada peça combina com a areia, a grama, a água ou a rocha vizinha.
+- [ ] **Passagens** — Conferir se as pedras deixam livres as saídas previstas, o espaço dos barcos e os pontos de desembarque. Comparar o desenho com a colisão e a altura. [16 passagens](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md) e [pontes de Sevii](design/sevii-bridges/README.md). Faltam as manobras junto aos barcos e as saídas ainda abertas abaixo, especialmente Coast 00/01/11, 27 e 31.
+- [ ] **Margens** — Seguir a direção das ondas, a espuma e a base da encosta nas curvas. Conferir os cantos internos e externos, inclusive quando ficam parcialmente cobertos por telhados. [Praias](../Aqui/alerta-visual-234/ia1/praias/README.md) e [divisas do #360](design/limites-costa/README.md). Faltam os cantos sob o telhado de Three e as curvas das Scenes sem vista dos dois lados.
+- [ ] **Terra firme** — Conferir copas e troncos inteiros, pontas de cerca, degraus e tábuas. Verificar se o fundo de cada peça combina com a areia, a grama, a água ou a rocha vizinha. [Copas, telhados](../Aqui/provas-ia2-gen1-4/telhados/README.md) e [sombra entre 120 e 121, #361](design/mata-lago/README.md). Falta combinar cerca e escada em Six e as pontas do tablado em Three.
 
 ## Áreas geradas junto à costa
 
@@ -32,47 +34,47 @@ Os números de **Coast** são os sufixos de `JourneyAtlasCoast` no Porymap. Por 
 ### Kanto
 
 - [x] **Lavender e Rota 12 · Coast 07, 08, 22 e 23** — Seguir a praia `96.6`, o canal `JourneyAtlasSea000` e o estaleiro `76.17`. Conferir a água ao redor das pontas do cais e as duas saídas da rota. [Revisão no Porymap e no mGBA · Normal e Hard](../Aqui/ia6-kanto/costa-lavender/README.md)
-- [ ] **Rotas 13 e 14 · Coast 25 e 26** — Conferir as curvas do recife e a passagem estreita de `JourneyAtlasSea091` nas emendas com os vizinhos.
-- [ ] **Fuchsia e Rota 19 · Coast 27** — Conferir a linha de pedra na saída para o mar e a faixa de areia ao lado do embarque.
-- [ ] **Cinnabar · Coast 02 e Rota 20** — Conferir a continuidade das pedras nos limites da ilha e o espaço de manobra junto ao barco. Preservar o caminho acima da casa do barqueiro.
-- [ ] **Pallet e Rota 21 (37.39 e 37.40)** — Conferir a continuidade do canal na divisa com a cidade e a linha de pedras até Cinnabar.
-- [ ] **Celadon e Vermilion · JourneyCeladonChannel (96.9)** — Conferir a barreira lateral, a praia oeste e o acesso ao porto nas duas pontas do canal.
+- [x] **Rotas 13 e 14 · Coast 25 e 26** — Conferir as curvas do recife e a passagem estreita de `JourneyAtlasSea091` nas emendas com os vizinhos. [Rotas 13 e 14 no mGBA](design/revisao-surf-a/README.md#rotas-13-e-14). As seis ligações de Sea091 têm volta. A diferença de uma fileira na mata do #360 foi reproduzida. Os dois tiles continuam navegáveis.
+- [ ] **Fuchsia e Rota 19 · Coast 27** — Conferir a linha de pedra na saída para o mar e a faixa de areia ao lado do embarque. [Saída oeste da 19 em y=20–23](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md) e [passagem atrás do porto](../mods/hoenn/gen1-4-telhados/README.md). Falta seguir a areia da 37.37, junto ao embarque, até a curva da barreira a leste em Coast 27, olhando também de Sea137.
+- [ ] **Cinnabar · Coast 02 e Rota 20** — Conferir a continuidade das pedras nos limites da ilha e o espaço de manobra junto ao barco. Preservar o caminho acima da casa do barqueiro. [Cais e manobra](../Aqui/provas-gen1-4/ia3/cinnabar-268/README.md), [caminho do #293](../Aqui/ia6-kanto/portos-vara/README.md) e [curva do #335](../mods/hoenn/gen1-4-curva-cinnabar/README.md). Falta seguir o recife inteiro da Rota 20 à ilha e às saídas de Coast 02 para Sea160 e Sea178.
+- [ ] **Pallet e Rota 21 (37.39 e 37.40)** — Conferir a continuidade do canal na divisa com a cidade e a linha de pedras até Cinnabar. [Ponte e margem](../Aqui/ia6-kanto/pallet-lago/README.md) e [saída oeste em y=25–29](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md). Falta a sequência contínua 37.0 → 37.39 → 37.40 → 37.8 e a volta, com as duas bordas do canal.
+- [x] **Celadon e Vermilion · JourneyCeladonChannel (96.9)** — Conferir a barreira lateral, a praia oeste e o acesso ao porto nas duas pontas do canal. [357 passos por edição](../Aqui/ia5-camaras-e-treino/porto-celadon/README.md), [duas laterais da praia](../Aqui/ia5-camaras-e-treino/patio-celadon/README.md), [barreira em Vermilion (1,8)](../Aqui/ia6-kanto/margens/README.md) e [travessia do #314](../mods/hoenn/gen1-4-trava-celadon/README.md).
 - [x] **[Cerulean e Rota 25 (37.44)](design/cerulean-cais/README.md)** — Encosta fechada, [água uniforme até a grama](design/cerulean-cais/margens.png) e pedras junto ao casco. O vão fica reservado ao barco. [Surf e desembarque nas duas edições](../Aqui/ia6-kanto/cerulean-cais/README.md).
 
 ### Sevii
 
-- [ ] **One Island e Treasure Beach · Coast 12 e 13** — Conferir as junções entre escada, areia e rocha e o canal ao sul da praia.
+- [ ] **One Island e Treasure Beach · Coast 12 e 13** — Conferir as junções entre escada, areia e rocha e o canal ao sul da praia. [Escada em (19,12) e desembarque](../Aqui/ia6-kanto/portos-vara/cais.py), [Kindle Road e Treasure Beach](../mods/hoenn/gen1-4-ilha1/README.md). Falta acompanhar a borda sul de 37.46 até Coast 13 e Sea048, olhando de volta para a praia.
 - [x] **Two Island · Coast 33** — [Travessia nos dois sentidos e curva da montanha junto ao barco](../Aqui/ia5-camaras-e-treino/encosta/README.md) conferidas na Normal e na Hard.
 - [x] **[Three Isle Port · saída sul](../mods/hoenn/gen1-4-sea31/README.md)** — Canal de cinco casas aberto nas duas edições. O teste sai do cais, atravessa as cinco colunas nos dois sentidos e confirma a ligação com a rota oeste e com o cruzamento ao sul.
 - [x] **[Nadador de Sea 31 · 90.66](../mods/hoenn/gen1-4-nadador/README.md)** — Evento 1 dentro do canal. Retiradas as sete pedras que separavam a água à direita. A prova inclui Continue antigo e início da batalha em Surf.
-- [ ] **Three Island Port · Coast 32** — Conferir a mudança de água para areia atrás do telhado e as duas extremidades do tablado.
+- [ ] **Three Island Port · Coast 32** — Conferir a mudança de água para areia atrás do telhado e as duas extremidades do tablado. [Sul e oeste do canal](../mods/hoenn/gen1-4-sea31/README.md), [desembarque](../Aqui/ia6-kanto/portos-vara/cais.py) e [vista sul do cais](design/limites-costa/README.md). Faltam as duas pontas do tablado no mesmo percurso e a transição água/areia atrás da faixa x=4–10, y=13 de 37.49.
 - [x] **Four Island · Coast 06 e Sea224** — Passagens oeste e sul, barreira do iate e borda do gelo verificadas nas duas edições.
-- [ ] **Four e Five Island · Coast 06 e 05** — Comparar o fundo dos telhados. Em Four há água e em Five há areia. Conferir os recifes de aproximação.
-- [ ] **Six Island · Coast 30** — Conferir a margem sob a cerca, o fim da escada e a faixa navegável junto ao embarque.
-- [ ] **Seven Island e Tanoby Ruins · Coast 28 e 29** — Seguir a borda até a entrada de Sevault Canyon (37.59). Conferir a parede junto às flores e ao barco.
-- [ ] **Birth Island e Navel Rock · Coast 00, 01 e 11** — Conferir as pedras nas entradas dos portos, o contorno da ilha e o acesso à água aberta.
+- [x] **Four e Five Island · Coast 06 e 05** — Comparar o fundo dos telhados. Em Four há água e em Five há areia. Conferir os recifes de aproximação. [Fundos em 37.15 (2,28) e 37.16 (14,13)](design/sevii-integrated/README.md), [passagem sobre água e terra](../mods/hoenn/gen1-4-telhados/README.md), [recife de Four](../mods/hoenn/gen1-4-ilha1/README.md), [entrada de Five](design/porto-ilha5/README.md) e [vista de Sea300](design/agua-ilha5/README.md).
+- [ ] **Six Island · Coast 30** — Conferir a margem sob a cerca, o fim da escada e a faixa navegável junto ao embarque. [Embarque em 37.18](../Aqui/ia6-kanto/portos-vara/cais.py) e [cais restaurado do #321](../Aqui/ia6-kanto/water-path-original/README.md). Falta enquadrar a base da cerca e o último degrau juntos pelo lado de Coast 30. Manter a trilha de terra.
+- [x] **Seven Island e Tanoby Ruins · Coast 28 e 29** — Seguir a borda até a entrada de Sevault Canyon (37.59). Conferir a parede junto às flores e ao barco. [Parede e escada do #293](../Aqui/ia6-kanto/portos-vara/README.md), [barco e recife de 37.59](design/acabamento-portos/README.md), [desembarque em 37.61](../Aqui/provas-ia2-gen1-4/costa-234/README.md) e [travessias de 37.60 para 37.61 nas duas pontas](design/limites-costa/README.md).
+- [ ] **Birth Island e Navel Rock · Coast 00, 01 e 11** — Conferir as pedras nas entradas dos portos, o contorno da ilha e o acesso à água aberta. [Birth → 72 em y=5–9](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md) e [pares de câmera](../Aqui/revisao-surf-a/divisas.tsv). Faltam as voltas completas em torno do exterior e do porto de Birth (00/01) e da entrada de Navel (11), incluindo as faces para Sea524 e Scene038.
 
 ### Hoenn
 
-- [ ] **Fallarbor, Rotas 114 e 115, Rustboro · Coast 15** — Seguir `JourneyRoute114Mouth` (96.7) e `JourneyRoute114Channel` (96.8). Conferir a foz, a curva da praia e a fileira de pedras perto da gruta.
+- [x] **Fallarbor, Rotas 114 e 115, Rustboro · Coast 15** — Seguir `JourneyRoute114Mouth` (96.7) e `JourneyRoute114Channel` (96.8). Conferir a foz, a curva da praia e a fileira de pedras perto da gruta. [Foz e canal nos dois sentidos](../Aqui/provas-ia2-gen1-4/foz/README.md) e [quatro margens](../Aqui/ia6-kanto/margens/README.md). Na 115, as pedras x=0–6, y=29 limitam a praia da gruta. Aproximação pelo sul.
 - [x] **Petalburg e Rotas 104 e 105 · Coast 14** — Conferir os dois lados do canal de cinco tiles em `93.93`, `94.16` e `94.28`. Preservar a saída leste da enseada.
-- [ ] **Dewford e Rotas 106 e 107 · JourneyDewfordPortIsland (76.58)** — Conferir os cantos do cais, a espuma e a continuidade do recife entre as duas rotas.
-- [ ] **Slateport · Coast 31** — Conferir as pontas de pedra no encontro da praia com o canal de saída do porto.
-- [ ] **Mossdeep e Rotas 124 e 125 · Coast 09, 10, 16 e 17** — Conferir os encontros de canais em `JourneyAtlasSea334` e as entradas entre as pedras.
-- [ ] **Sootopolis e Rotas 126 a 129 · Coast 18 a 21** — Conferir as curvas das paredes, a passagem sul e a separação entre recife e água profunda.
-- [ ] **Rota 130 e Pacifidlog · Coast 24** — Seguir as Rotas 131 e 132 pelos dois lados da vila. Conferir as bordas junto às correntes e às passarelas.
-- [ ] **Ever Grande · Coast 03 e 04** — Conferir as duas ligações ao mar e o fechamento da encosta nas quinas.
+- [x] **Dewford e Rotas 106 e 107 · JourneyDewfordPortIsland (76.58)** — Conferir os cantos do cais, a espuma e a continuidade do recife entre as duas rotas. [Banca do #330](design/passagens-l2/README.md), [areia, ponte e espuma do #358](design/dewford-praia/README.md), [chegada pela 106 do #359](design/mata-dewford/README.md) e [retorno após Continue no #360](design/limites-costa/README.md).
+- [ ] **Slateport · Coast 31** — Conferir as pontas de pedra no encontro da praia com o canal de saída do porto. [Pares da Coast 31](../Aqui/revisao-surf-a/divisas.tsv) e [saída da 109](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md). Falta enquadrar as duas pontas do recife na passagem 0.1 ↔ Coast 31 ↔ Sea440.
+- [ ] **Mossdeep e Rotas 124 e 125 · Coast 09, 10, 16 e 17** — Conferir os encontros de canais em `JourneyAtlasSea334` e as entradas entre as pedras. [Sete emendas de Sea334](../Aqui/revisao-surf-a/divisas.tsv) e [saídas para 88 e 89](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md). Faltam as curvas das entradas 09/10 junto à cidade e 16/17 nas rotas, além do recorte de cada emenda.
+- [ ] **Sootopolis e Rotas 126 a 129 · Coast 18 a 21** — Conferir as curvas das paredes, a passagem sul e a separação entre recife e água profunda. [Paredão da 127](../mods/hoenn/gen1-4-ever-grande/README.md), [saída da 126 no #356](design/sul-hoenn/README.md) e [fechamento da 129 no #357](design/rota90/README.md). Falta acompanhar a separação de água profunda e recife da 127 à 128 e a virada ao sul por Sea425 entre 20 e 21.
+- [ ] **Rota 130 e Pacifidlog · Coast 24** — Seguir as Rotas 131 e 132 pelos dois lados da vila. Conferir as bordas junto às correntes e às passarelas. [Curvas da 130/131](design/recifes-sul/README.md) e [caminho superior do #356](../mods/hoenn/gen1-4-sul-hoenn/README.md). Faltam as correntes da 132 e as duas aproximações às passarelas da vila a partir da 131 e da 132. Não reabrir a antiga 42.
+- [ ] **Ever Grande · Coast 03 e 04** — Conferir as duas ligações ao mar e o fechamento da encosta nas quinas. [Saída sul em x=17–22](../mods/hoenn/gen1-4-ever-grande/README.md), [leste em y=71–76](../Aqui/ia5-camaras-e-treino/saidas-surf/README.md) e [retirada do atalho](design/sul-hoenn/README.md). Falta ver pelo mar a quina fechada de Coast 04 junto à Sea412 e à saída por Sea417.
 
 ## Demais áreas geradas do Atlas
 
-- [ ] **Mar aberto · JourneyAtlasSea** — Revisar os 392 mapas com conexões no projeto. Começar pelos cruzamentos `040`, `091` e `334`. Manter fechados os [trechos H, J e K retirados do Atlas](../mods/hoenn/atlas-route-pruning/README.md).
-- [ ] **Ilhotas e bancos de areia · JourneyAtlasScene000 a 082** — Conferir as curvas de praia, os fragmentos de rocha e a saída de Surf. Usar a praia de `JourneyAtlasScene048` (93.9) como referência.
+- [ ] **Mar aberto · JourneyAtlasSea** — Revisar os 388 mapas com conexões no projeto (392 antes do #356). Começar pelos cruzamentos `040`, `091` e `334`. Manter fechados os [trechos H, J e K retirados do Atlas](../mods/hoenn/atlas-route-pruning/README.md). [Inventário e pontos de câmera](design/revisao-surf-a/README.md#atlas). Sea040 e 334 têm pares históricos. Sea091 foi percorrida nas duas edições. Faltam as vistas das bordas além das amostras e os sentidos sem prova de campo na planilha.
+- [ ] **Ilhotas e bancos de areia · JourneyAtlasScene000 a 082** — Conferir as curvas de praia, os fragmentos de rocha e a saída de Surf. Usar a praia de `JourneyAtlasScene048` (93.9) como referência. [Praia de 93.9](../Aqui/ia6-kanto/margens/README.md), [desembarques](../Aqui/alerta-visual-234/ia1/praias/README.md) e [Scene016](design/limites-costa/README.md). Falta a volta visual pelos contornos das 83 Scenes, em particular as emendas de 014, 069 e 075 sem par do #154.
   - [x] [Grama e encontros em 97 ilhotas](design/ilhotas-surf/README.md) · Interior com mais de quatro casas livres. Conferidos os blocos novos e os 64 nadadores nas duas edições. A revisão geral de rochas e praias continua separada.
   - [x] [Orlas e pescadores](design/circuit-inicio/README.md) · Acabamento dos 97 trechos de grama em 64 mapas, com pescadores nas seis ilhas de maior área interna.
   - [x] [Vegetação e pontas de praia em 18 mapas](design/ilhotas/README.md) · Conferidas as seis praias menores, a retomada de Surf em 90.64 e as curvas de espuma dos trechos editados.
-- [ ] **Exteriores de cavernas · JourneyAtlasCave00 a 07 e 14** — Conferir o pé da montanha e o acesso a Alvorada, Artisan, Brisa, Espuma, Farol, Horizonte, Maré, Ocaso e Coral.
-- [ ] **Exteriores de santuários e câmaras · JourneyAtlasCave08 a 13 e 15 a 17** — Conferir faces de pedra completas, entradas visíveis e espaço para desembarcar e voltar ao mar.
-- [ ] **Pontos de mergulho · JourneyAtlasDive** — Conferir os limites de água profunda em Mares, Origens, Dimensoes, Profundezas e Abismo.
+- [x] **Exteriores de cavernas · JourneyAtlasCave00 a 07 e 14** — Conferir o pé da montanha e o acesso a Alvorada, Artisan, Brisa, Espuma, Farol, Horizonte, Maré, Ocaso e Coral. [Nove fachadas e acessos](../Aqui/provas-gen1-4/ia4/fachadas/README.md), [duas curvas](../Aqui/provas-gen1-4/ia4/curvas/README.md) e [praia da Artisan no #357](design/rota90/README.md).
+- [x] **Exteriores de santuários e câmaras · JourneyAtlasCave08 a 13 e 15 a 17** — Conferir faces de pedra completas, entradas visíveis e espaço para desembarcar e voltar ao mar. [Contornos, entrada e volta ao Surf](../Aqui/provas-gen1-4/ia4/fachadas/README.md). Em 92.36, vale o [destino atualizado de Shaymin](../Aqui/provas-gen1-4/ia3/campanha-lunar/README.md).
+- [x] **Pontos de mergulho · JourneyAtlasDive** — Conferir os limites de água profunda em Mares, Origens, Dimensoes, Profundezas e Abismo. [Limites dos cinco retângulos](design/revisao-surf-a/README.md#mergulho) e [ida e volta pelos portais](../Aqui/provas-gen1-4/ia3/README.md#cinco-mergulhos-do-atlas).
 
 ## Referências a preservar no porto
 
