@@ -1,3 +1,13 @@
+> **[Aviso #363 · Revisão em três IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/363)**
+>
+> Cada IA assume uma letra. A autora do aviso fica fora da execução. Preservem as áreas que o jogador já revisou.
+>
+> - **IA A** · Mapas, portos e lista de Surf. Casos 1 a 10, 12 e 13 do #234.
+> - **IA B** · Ginásios extras e desníveis. Casos 11 e 14 do #234 e issue #235.
+> - **IA C** · Saffron, rival e bloqueios da campanha. Casos 15 e 16 do #234 e issues #236 e #238.
+>
+> Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
+
 **[Capítulos lendários](../docs/design/lendas/README.md)** · Gen 1–4 Normal `80f1b6e1` e Hard `c1da4317`. Após o #361, aplicar [`gen1-4-lendas`](../mods/hoenn/gen1-4-lendas/README.md). Preservar as variáveis 0x4076 a 0x407A, os eventos dos 13 mapas e os bilhetes compartilhados. Os capítulos são opcionais. As aparições de Sevii e Lilycove ficam nas praias.
 
 **[Mata do lago](../docs/design/mata-lago/README.md)** · Gen 1–4 Normal `4ba3e84c` e Hard `5c2e29b3`. Após o #360, aplicar [`gen1-4-mata-lago`](../mods/hoenn/gen1-4-mata-lago/README.md). Na margem sul da Rota 120, manter as fileiras de árvores pequenas e a curva de terra sob o lago. Ao cruzar para a Rota 121, conferir a sombra até a curva da água e os dois degraus da encosta junto à mata. A mata fica no fundo da câmera, fora da área jogável de J36.
