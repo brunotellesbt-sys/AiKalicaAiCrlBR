@@ -1,3 +1,11 @@
+**[IA B · Travessias sem travar](../docs/design/passagem-segura/README.md)** · Gen 1–4 Normal `05937239` e Hard `c801a0ba`. Após o #374, aplicar [gen1-4-passagem-segura](../mods/hoenn/gen1-4-passagem-segura/README.md). Preservar o carregador de campo em `0x46F340` e o ponteiro em `0x477FD0`. Nenhuma mudança de terreno.
+
+Pedido literal — “Verifique travamentos e bugs e corrija.”
+
+A IA B reproduziu falhas em cinco divisas. Em cada edição, 240 travessias de oito pares corrigidos ou de controle e uma rodada separada de 90 travessias com seis SAVE e Continue passaram no mGBA. [Provas do teste](../Aqui/passagem-segura/README.md) · [Hashes das ROMs](../roms/SHA256SUMS). Passaram 12 testes, a revisão de estabilidade e a conferência dos 11.741 arquivos do Porymap. O Chromium abriu as cinco edições em site local montado dos arquivos finais e do conjunto anterior de Gen 1–9 e TESTE, com hashes verificados.
+
+O #374 já integrou o apoio anterior ao #363. O reparo de memória não fecha as quatro pendências visuais da IA A nem certifica a campanha inteira. A conferência local do player não recompôs toda a cadeia histórica de publicação. Aguardar integração e confirmação no Pages. Ao retomar, conferir main e PRs conforme #368.
+
 **[IA A · Surf, apoio da B e integração do #373](../docs/design/apoio-surf-b/README.md)** · Gen 1–4 Normal `96d43b34` e Hard `fd2c4eaa`.
 
 Pedido literal — “Continue”. Retomar o #363, consultar os PRs simultâneos conforme [#368](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368) e registrar o progresso por área.

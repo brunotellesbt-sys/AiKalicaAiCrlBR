@@ -8,6 +8,8 @@
 >
 > Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
 
+**[IA B · Travessias sem travar](../docs/design/passagem-segura/README.md)** · Gen 1–4 Normal `05937239` e Hard `c801a0ba`. Após o #374, aplicar [gen1-4-passagem-segura](../mods/hoenn/gen1-4-passagem-segura/README.md). Preservar o carregador de campo em `0x46F340` e o ponteiro em `0x477FD0`. Nenhuma mudança de terreno.
+
 **[Quarto golpe](ia5-camaras-e-treino/golpes/quarto/README.md)** · Após o #371, nove Pokémon de seis treinadores mantêm a alternativa quando o golpe histórico entra no quarto espaço. O Magnemite de Aidan conserva Swift e recebe Sonic Boom no nível 17.
 
 **[Revisão dos 73 registros](ia5-camaras-e-treino/golpes/legado/README.md)** · Após o #370, 39 das 384 ocorrências por edição receberam alternativas abaixo do nível. Das 345 preservadas, 266 têm fonte histórica por nível, 60 passaram por Sketch, 17 vieram da linhagem de Victreebel e duas têm marca de transferência. A [tabela](ia5-camaras-e-treino/golpes/legado/decisoes.tsv) registra a decisão de cada caso.
