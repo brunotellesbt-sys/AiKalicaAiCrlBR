@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[IA A · Rota 14, Birth Island e Navel Rock](../docs/design/orla14/README.md)** · Gen 1–4 Normal `202bae59` e Hard `56ff24d4`. Após o #366, aplicar [gen1-4-orla14](../mods/hoenn/gen1-4-orla14/README.md). J505 e suas vistas laterais usam o mesmo contorno. Os dois cais compartilham J717, com fundos distintos para as saídas leste e norte.
+
 **[Rival de Pallet · IA C](../Aqui/revisao-ia-c/README.md)** · Gen 1–4 Normal `1c3cf676` e Hard `266ce0bc`. Após o #362, aplicar [gen1-4-reencontro-unico](../mods/hoenn/gen1-4-reencontro-unico/README.md). Com 21 insígnias e vitória em Pallet, o rival local passa para a Rota 19. Os mapas e a Rota 107 foram preservados. Para reproduzir na base, visite as duas passarelas com 21 insígnias e `0x407F = 0x6D63`. O teste de presença ignorava a vitória em Pallet e carregava o rival nas duas. [Antes e depois](../docs/design/revisao-ia-c/README.md).
 
 **[IA B · Ginásios e retornos](../Aqui/revisao-b/README.md) · casos 11 e 14** · O #345 substituiu a planta do #247 e o #290 nivelou os desníveis depois da triagem do #280. Antes de mexer no piso, compare a ROM em uso com os desenhos e repita a volta no mesmo estado de campanha. Em 24.31 o treinador abordou o jogador em (4,8). A passagem leste entre (5,3) e (13,14) permite voltar sem remover o NPC. Os [42 pares](../Aqui/revisao-b/pares.tsv) e as [46 posições](../Aqui/revisao-b/posicoes.tsv) passaram na Normal e na Hard do #364.

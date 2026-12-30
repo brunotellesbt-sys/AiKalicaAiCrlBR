@@ -5,6 +5,7 @@ import gzip
 import itertools
 import json
 import struct
+import sys
 from collections import Counter
 from functools import lru_cache
 from hashlib import sha256
@@ -13,6 +14,9 @@ from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "tools/hoenn"))
+from gen1_4_downloads import rom_at_layer
+
 OPPOSITE = {"up": "down", "down": "up", "left": "right", "right": "left"}
 DIRECTIONS = {"up": "N", "down": "S", "left": "O", "right": "L"}
 GROUPS = ("Sea", "Scene", "Coast", "Cave", "Dive")
@@ -25,12 +29,12 @@ def pairs(steps):
             yield (*a[1:5], *b[1:5])
 
 
-def archived_steps(edition, folder):
+def archived_steps(edition, folder, layer="gen1-4-lendas", report="trajeto.json"):
     with ZipFile(folder / f"{edition}.zip") as z:
-        record = json.loads(z.read("trajeto.json"))
-        rom = ROOT / f"roms/Pokemon-Journey-Gen1-4-{edition}.gba"
-        assert sha256(rom.read_bytes()).hexdigest() == record["rom"], edition
-        for name, digest in record["saves"].items():
+        record = json.loads(z.read(report))
+        rom = rom_at_layer(ROOT, edition, layer)
+        assert sha256(rom).hexdigest() == record["rom"], edition
+        for name, digest in record.get("saves", {}).items():
             assert sha256(z.read(name + ".sav")).hexdigest() == digest
         assert z.testzip() is None
         for *_, name in record["passos"]:
@@ -49,6 +53,15 @@ def crossings():
         }
         assert {(90, 80, 0, 0), (90, 80, 1, 0)} <= {tuple(s[1:5]) for s in steps}
         assert {s[3] for s in steps if s[1:3] == [95, 48]} == set(range(24))
+        for sub in ("campo", "ilhas"):
+            steps.extend(
+                archived_steps(
+                    edition,
+                    ROOT / "mods/hoenn/gen1-4-orla14/provas" / sub,
+                    "gen1-4-orla14",
+                    "campo.json",
+                )
+            )
         paths.append(steps)
         dives = archived_steps(edition, HERE / "mergulho")
         for area in [(92, 14), (93, 67), (93, 79), (94, 26), (94, 55)]:
