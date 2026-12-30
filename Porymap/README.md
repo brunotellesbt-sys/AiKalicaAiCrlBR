@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Surf em Hoenn](../mods/hoenn/gen1-4-curvas-surf/README.md)** · J9 e J1525 receberam 62 ajustes de elevação. J7 e J43 receberam dez acabamentos com altura e colisão preservadas. A montagem da câmera complementa as quatro grades. Normal `96d43b34` e Hard `fd2c4eaa` após #373.
+
 **[IA A · Rota 14, Birth Island e Navel Rock](../docs/design/orla14/README.md)** · Gen 1–4 Normal `202bae59` e Hard `56ff24d4`. Após o #366, aplicar [gen1-4-orla14](../mods/hoenn/gen1-4-orla14/README.md). J505 e suas vistas laterais usam o mesmo contorno. Os dois cais compartilham J717, com fundos distintos para as saídas leste e norte.
 
 **[Rival de Pallet · IA C](../Aqui/revisao-ia-c/README.md)** · Gen 1–4 Normal `1c3cf676` e Hard `266ce0bc`. Após o #362, aplicar [gen1-4-reencontro-unico](../mods/hoenn/gen1-4-reencontro-unico/README.md). Com 21 insígnias e vitória em Pallet, o rival local passa para a Rota 19. Os mapas e a Rota 107 foram preservados.

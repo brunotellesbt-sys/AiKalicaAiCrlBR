@@ -1,5 +1,7 @@
 # Reprodução da revisão de Surf · IA A
 
+**[Continuação de Hoenn e do Atlas](../apoio-surf-b/LEITURA.md)** · A coluna de altura incorpora os seis pares de Sea412 e os sete da cidade junto a Coast04. A coluna Passo #363 preserva os dois lotes históricos. As novas travessias estão no [índice por rumo](../apoio-surf-b/divisas.tsv).
+
 **As fotos e baterias desta pasta são do #367.** A [continuação em Kanto e Sevii](../../mods/hoenn/gen1-4-orla14/README.md) inclui as novas câmeras e o percurso. O inventário valida cada lote contra a camada de ROM que gerou suas provas e agrega os passos dos dois lotes.
 
 [Resultados e imagens](../../docs/design/revisao-surf-a/README.md) · [Lista](../../docs/AVISO-REVISAO-PORYMAP-SURF.md) · [Divisas](divisas.tsv)
