@@ -1,5 +1,7 @@
 # Revisão dos 73 registros de treinadores
 
+**[Atualização após o #371](../quarto/README.md)** · Nove integrantes passam a conservar a alternativa no nível de liberação do golpe histórico. A tabela abaixo descreve a montagem original do #371.
+
 [Decisão por ocorrência](decisoes.tsv) · [Limites e alternativas](../../../../mods/hoenn/gen1-4-niveis-legado/niveis.tsv) · [Antes e depois](../../../../docs/design/niveis-legado/README.md)
 
 A lista tinha **384 ocorrências por edição**. A mesma combinação pode aparecer em vários níveis. Cada linha registra o número do treinador, posição na equipe, nível do jogador e do adversário, origem do golpe e decisão. A tabela de decisões é comum a Normal e Hard. Os arquivos brutos das duas ROMs ficam separados.
