@@ -9,8 +9,6 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(ROOT/'tools/porymap'))
-import migrar
 
 START, END = 0x4ED10C, 0x4ED18C
 BASE = HERE.parent/'gen1-4-lendas/manifest.json'
@@ -37,6 +35,10 @@ def compile_code():
 
 
 def build(source, output):
+    # Só a exportação do Porymap usa Pillow. A regressão #234 desfaz BPS com -BS.
+    sys.path.insert(0, str(ROOT/'tools/porymap'))
+    import migrar
+
     originals = migrar.pair(source)
     base = json.loads(BASE.read_bytes())
     code = compile_code()

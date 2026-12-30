@@ -3,6 +3,7 @@ import json
 from hashlib import sha256
 from pathlib import Path
 from runpy import run_path
+import sys
 from unittest import TestCase, main
 from zipfile import ZipFile
 
@@ -11,6 +12,9 @@ from story_rival_contract import HERO_NAMES, ROLES
 
 ROOT = Path(__file__).resolve().parents[2]
 MOD = ROOT / 'mods/hoenn/gen1-4-reencontro-unico'
+sys.path.insert(0, str(ROOT / 'tools/porymap'))
+from campanha import Campaign
+
 layer = run_path(str(MOD / 'montar.py'))
 STOPS = {(37, 44, 53, 5), (0, 13, 12, 8), (37, 18, 13, 12), (37, 4, 16, 7)}
 
@@ -27,7 +31,7 @@ class Reunions(TestCase):
                 self.assertNotEqual(data[start:end], old[start:end])
                 self.assertEqual(data[end:], old[end:])
                 # Examinar todas as tabelas, mesmo em mapas fora do roteiro.
-                campaign = layer['migrar'].Campaign(data)
+                campaign = Campaign(data)
                 found = {0x3EFD: [], 0x3EFC: [], 0x3EFB: []}
                 for key in campaign.headers:
                     for obj in campaign.map(key)['object_events']:
