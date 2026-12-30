@@ -1,3 +1,12 @@
+**[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Após o #380, aplicar [gen1-4-vistas-376](../mods/hoenn/gen1-4-vistas-376/README.md). Preservar as câmeras de Seven Island, as grades de Coast23 e Coast01, os três pares de conexões, o índice espacial do Atlas e o Continue. A entrada norte de cada costa agora chega a (8,0).
+
+Pedido literal — “Corrige os dois de prioridade média logo”. Concluídas a entrada de Seven Island e as duas sobreposições de porto do #376. Base #380 (`2ae02222`). O PR inclui o par em roms/, SHA256SUMS, projeto Porymap e BPS reversíveis.
+
+- Normal `4fcd2d34d0ce7759fa136a13cb22acfa981e72b3a5ab4b212942f9eedb03c9ba`
+- Hard `ce377ee38c3d4971ae7f445b0fc4a659b71dc61bdcac7be7e5fcbd8008eff98f`
+
+O Porymap conferiu 11.741 arquivos. Por edição, o mGBA executou 240 travessias, a sessão de 30 menus e dez batalhas e a retomada das baterias antigas. [Capturas, saves e limites](../docs/design/vistas-376/README.md). O caminho lateral cresceu oito casas. A campanha inteira e os estados instantâneos de emuladores ficaram fora deste ensaio. Pendente de integração na main. Após a integração, comparar os dois downloads do Pages com o SHA256SUMS publicado.
+
 **[IA B · Treinadores e estabilidade #376](../docs/design/visao-surf/README.md)** · Sobre #379 (`d14274bf`), incluindo #378 e #377.
 
 Pedido literal — “RESOLVA ISSO DOS TRAINERS E DEPOIS ASSUMA A IA B. Comece os trabalhos”. Última instrução — “Continue”.

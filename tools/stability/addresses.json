@@ -289,8 +289,8 @@
         "name": "Padrões do cais",
         "space": "ROM",
         "start": "0x46f768",
-        "size": 152,
-        "sha256": "2d076f4a2a43a53a1253dd9c3a9ff7b3ffdc7dab8061fe066029760eeb0c12f0"
+        "size": 16,
+        "sha256": "3c1d807fd01148aea6828e7086c39452153930e0aba2311c12968d59675c35d3"
       },
       {
         "name": "Faixas da câmera",
@@ -345,5 +345,48 @@
     ],
     "ranges": [],
     "events": "guardas.tsv"
+  },
+  "gen1-4-vistas-376": {
+    "owner": "IA A / entradas de Surf",
+    "requires": [
+      "gen1-4-visao-surf"
+    ],
+    "ranges": [
+      {
+        "name": "Padrão realocado para Seven Island",
+        "space": "ROM",
+        "start": "0x46f778",
+        "size": 136,
+        "sha256": "479ec7e1afbeea27a8991c259d95b6dcc34d40b125fac3150ba68ac229ed5c79"
+      },
+      {
+        "name": "Câmera norte de Seven Island",
+        "space": "ROM",
+        "start": "0x47a2a0",
+        "size": 352,
+        "sha256": "6e07caa8473ce2a83c45e034dc59a2143681e2874a8709abdb24715a15d624a2"
+      },
+      {
+        "name": "Coast23 alargada",
+        "space": "ROM",
+        "start": "0x478480",
+        "size": 192,
+        "sha256": "f21646acee629b704b781c98821876a2f611a58e059bdd86e67dd0e758ad3089"
+      },
+      {
+        "name": "Coast01 alargada",
+        "space": "ROM",
+        "start": "0x47a500",
+        "size": 256,
+        "sha256": "8c410719a314d9c30f240bca216344510b1a851a8ec74712854180cafc66f3f6"
+      },
+      {
+        "name": "Retomada das duas costas",
+        "space": "ROM",
+        "start": "0x4724a0",
+        "size": 352,
+        "sha256": "1d5266d97d23b4c477850225e155f55d6eace1c58831129e6d489f09422c7a3b"
+      }
+    ]
   }
 }

@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. J1593 usa os bancos da ilha. J1171 e J1632 passaram a ter 16 colunas. O [ZIP](Journey-Gen1-4.zip) inclui as conexões recíprocas. A [montagem](../mods/hoenn/gen1-4-vistas-376/README.md) também sincroniza a câmera e as coordenadas do Atlas.
+
 **[Surf em Hoenn](../mods/hoenn/gen1-4-curvas-surf/README.md)** · J9 e J1525 receberam 62 ajustes de elevação. J7 e J43 receberam dez acabamentos com altura e colisão preservadas. A montagem da câmera complementa as quatro grades. Normal `96d43b34` e Hard `fd2c4eaa` após #373.
 
 **[IA A · Rota 14, Birth Island e Navel Rock](../docs/design/orla14/README.md)** · Gen 1–4 Normal `202bae59` e Hard `56ff24d4`. Após o #366, aplicar [gen1-4-orla14](../mods/hoenn/gen1-4-orla14/README.md). J505 e suas vistas laterais usam o mesmo contorno. Os dois cais compartilham J717, com fundos distintos para as saídas leste e norte.
