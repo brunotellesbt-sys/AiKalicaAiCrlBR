@@ -1,0 +1,20 @@
+{
+  "arquivos": [
+    "data/layouts/J1525/map.bin",
+    "data/layouts/J9/map.bin"
+  ],
+  "Normal": {
+    "rom_sha256": "4399ee12417e2246a8187bd3d2d78621a7198bcfc7b21d1e16e254d8419e93ef",
+    "parent_sha256": "1c3cf6765891c7cb2541aee7740ac224812ceafb290abade6c5af24c7f950cfd",
+    "Normal_sha256": "9bc9f366d62ed47231cbfea88b4f04d1dd002476e6c1c745498d85351fa8dc19",
+    "Normal-volta_sha256": "fd064a5bed1bf37a434bc985265ca140c56c634faabf5a9a06e4610aa87c27ab",
+    "porymap_sha256": "49d4f6208a2e3003ca319998538a48047137849e77be0cf293409f6c19a64431"
+  },
+  "Hard": {
+    "rom_sha256": "7dab413619f840ef20f9f7096a694c106b8046da4c4f73969f88ee98dec86229",
+    "parent_sha256": "266ce0bcf57c753428a2b1654ba0c76a812ed7e948faf3c345a1f7abeba9d64a",
+    "Hard_sha256": "663fe0964acebe935d1ee48a98c2f2bbd418d31269db316e709d6d362ea3c263",
+    "Hard-volta_sha256": "27012814b9e4619695703633a5313ffcca415c17a94e6274ed8cc08e9dcf1560",
+    "porymap_sha256": "0b3c9bcea4c814db37070a1f7b8831bdd8f1ac7dc97a6d9821ee5960d7a18a68"
+  }
+}
