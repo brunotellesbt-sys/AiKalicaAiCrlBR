@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Treinador que olha para fora do canal](../docs/design/visao-surf/README.md)** · Na Rota 30, em 90.41, vá de (30,19) para (31,19). O treinador 1922 ficava em (24,24) voltado ao sul. Agora olha para o norte em (31,24) e inicia o encontro. O gerador das ilhotas trocava os códigos de norte e sul. Em outros trechos, mudaram as saídas e os eventos permaneciam afastados do trajeto. Usar [a malha de Surf e os registros de campo](../Aqui/visao-surf/README.md) para verificar futuras edições.
+
 **[Mochila e recompensas](../docs/design/mochila/README.md)** · No #378, a milésima poção abre outra pilha. Para TMs e frutas a consulta indica espaço e a aquisição falha. Um bolso cheio de repetições interrompe a entrega de Cyrus. A [correção](../mods/hoenn/gen1-4-mochila/README.md) soma as pilhas e só reúne duplicatas antigas quando falta posição para outro tipo. [Provas nos cinco bolsos](../Aqui/mochila/README.md) em Normal `27543ad4` e Hard `c6976d7a`.
 
 **[Cais que aparece de repente](../docs/design/apoio-a-cameras-376/README.md)** · Siga para o sul de Lavender Beach (8,55) até Sea000 (1,5) e Coast07 (0,0). A vista diagonal de J503 faltava no fundo da praia e do canal. A projeção cobre apenas o fundo vazio. Em Sea040 e Sea495 há água acessível na posição da outra vista. Preservar a passagem lateral. [Reprodução e saves](../Aqui/apoio-a-cameras-376/README.md).

@@ -106,7 +106,12 @@ LINES = [
 ]
 
 
-def install(game, raw, out, chosen, table):
+def movement(facing):
+    # A ordem da busca é S,N,O,L. Os IDs nativos do campo seguem N,S,O,L.
+    return (8, 7, 9, 10)[facing]
+
+
+def install(game, raw, out, chosen, table, *, historical=False):
     if (len(chosen) != 64 or any(raw[START:END]) or len(table) > END-TABLE
             or unpack_from("<I", raw, 0x11214C)[0] != 0x0851926D
             or unpack_from("<I", raw, 0x51EE28)[0] != 0x0954BC01):
@@ -170,7 +175,7 @@ def install(game, raw, out, chosen, table):
         pack_into("<H", script, 3, FIRST+i)
         for at, address in zip((5, 9, 43), texts[i % len(texts)]):
             pack_into("<I", script, at, address)
-        groups[key].append((270+i%2, x, y, 7+facing, append(script)))
+        groups[key].append((270+i%2, x, y, 7 + facing if historical else movement(facing), append(script)))
 
     for key, rows in groups.items():
         slot = game.headers[key] + 4

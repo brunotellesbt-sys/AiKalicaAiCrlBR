@@ -1,3 +1,11 @@
+**[IA B · Treinadores e estabilidade #376](../docs/design/visao-surf/README.md)** · Sobre #379 (`d14274bf`), incluindo #378 e #377.
+
+Pedido literal — “RESOLVA ISSO DOS TRAINERS E DEPOIS ASSUMA A IA B. Comece os trabalhos”. Última instrução — “Continue”.
+
+Gen 1–4 Normal `ed884d413f4b22113817b5577efa7f5e9d8f2f2a5d7efd3acde9a6b3ad3c8c7b` e Hard `ff2c0adf24e57d351d64531f0930df63e81c5ec576445a1c8b426c21063643d0`. Aplicar [a camada de visão](../mods/hoenn/gen1-4-visao-surf/README.md). Os 13 nadadores de costas e os 61 de lado passaram a ver a travessia. O teste considera caminhos mínimos e comprova seis canais obrigatórios. Há desvios em mar aberto.
+
+[IA B](../Aqui/estabilidade-b/README.md) · Por edição, reproduziram-se as cinco falhas do #374. Na ROM final, 240 travessias pelos oito pares, mais a sessão com navegação, 30 menus, 10 batalhas e cinco SAVE e Continue. O [Game Stability](../tools/stability/README.md) incorpora os testes de câmera, Galactic e mochila. A proteção obrigatória de main segue pendente. O cadastro cobre o lote atual. Falta ampliar a outras áreas com A e C.
+
 **[IA C · Mochila](../docs/design/mochila/README.md)** · #376 sobre #378 (`425a70e`), Gen 1–4 Normal `27543ad4` e Hard `c6976d7a`.
 
 Pedido literal mais recente — “Nao amigo, máximo 999 de tudo mesmo. É pq pelo que vc falou entendi outra coisa.”

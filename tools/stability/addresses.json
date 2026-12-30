@@ -1,0 +1,311 @@
+{
+  "gen1-4-joint": {
+    "owner": "Motor / IA B",
+    "requires": [],
+    "ranges": [
+      {
+        "name": "HandleInputChooseAction",
+        "space": "ROM",
+        "start": "0x597E0",
+        "size": 432,
+        "sha256": "1c08ce434e289c82272c771d62cc7196c48802f1367b80eaceb6aa6c76db9f78"
+      },
+      {
+        "name": "sHeapStart",
+        "space": "RAM",
+        "start": "0x3001574",
+        "size": 4
+      },
+      {
+        "name": "sTempTileDataBuffer",
+        "space": "RAM",
+        "start": "0x2035B40",
+        "size": 128
+      },
+      {
+        "name": "sTempTileDataBufferIdx",
+        "space": "RAM",
+        "start": "0x2035B3C",
+        "size": 2
+      },
+      {
+        "name": "sGlobalScriptContextStatus",
+        "space": "RAM",
+        "start": "0x30017CD",
+        "size": 1
+      },
+      {
+        "name": "sGlobalScriptContext",
+        "space": "RAM",
+        "start": "0x30017D0",
+        "size": 116
+      },
+      {
+        "name": "sNumStartMenuActions",
+        "space": "RAM",
+        "start": "0x203AEAE",
+        "size": 1
+      },
+      {
+        "name": "HandleInputChooseMove",
+        "space": "ROM",
+        "start": "0x5DC98",
+        "size": 2504,
+        "sha256": "d20781dda51db29fdf846ff4328bb2a737c5301609bd1d8111f9c3926728243e"
+      },
+      {
+        "name": "gBattleTypeFlags",
+        "space": "RAM",
+        "start": "0x20000C8",
+        "size": 4
+      },
+      {
+        "name": "gHeap",
+        "space": "RAM",
+        "start": "0x201960C",
+        "size": 115968
+      },
+      {
+        "name": "AssertfCrashScreen",
+        "space": "ROM",
+        "start": "0x58A4",
+        "size": 1364,
+        "sha256": "5fe987882285e8dd83562776bc3639b8c723518531305f7809b4865530c80867"
+      },
+      {
+        "name": "gMoveSelectionCursor",
+        "space": "RAM",
+        "start": "0x2000364",
+        "size": 4
+      },
+      {
+        "name": "BattleMainCB2",
+        "space": "ROM",
+        "start": "0x853FC",
+        "size": 116,
+        "sha256": "b381df738fe7c9054c5daad27208dacd6a23aec9acc4c1479f40483f4ccfaf9e"
+      },
+      {
+        "name": "gSaveBlock2Ptr",
+        "space": "RAM",
+        "start": "0x30052D0",
+        "size": 4
+      },
+      {
+        "name": "gSaveBlock1Ptr",
+        "space": "RAM",
+        "start": "0x30052CC",
+        "size": 4
+      },
+      {
+        "name": "CB2_Overworld",
+        "space": "ROM",
+        "start": "0x1A7A30",
+        "size": 44,
+        "sha256": "47612c43f2a199144414d9716ec66a818052d0ac600df02bbde8f92f7b9b5e57"
+      },
+      {
+        "name": "gMain",
+        "space": "RAM",
+        "start": "0x30067D4",
+        "size": 1084
+      },
+      {
+        "name": "gBattleOutcome",
+        "space": "RAM",
+        "start": "0x2000148",
+        "size": 1
+      },
+      {
+        "name": "AllocInternal",
+        "space": "ROM",
+        "start": "0x18F4E0",
+        "size": 216,
+        "sha256": "158c9cfaa26a9f646367c767f5f498733c9173edb9b69aea1e6374575ba65fa9"
+      },
+      {
+        "name": "gPartiesCount",
+        "space": "RAM",
+        "start": "0x20365C4",
+        "size": 4
+      },
+      {
+        "name": "gParties",
+        "space": "RAM",
+        "start": "0x20365CC",
+        "size": 2400
+      },
+      {
+        "name": "gPlayerAvatar",
+        "space": "RAM",
+        "start": "0x2001560",
+        "size": 40
+      },
+      {
+        "name": "gBattlerControllerFuncs",
+        "space": "RAM",
+        "start": "0x30024FC",
+        "size": 16
+      },
+      {
+        "name": "gObjectEvents",
+        "space": "RAM",
+        "start": "0x2001590",
+        "size": 576
+      },
+      {
+        "name": "gTrainerBattleParameter",
+        "space": "RAM",
+        "start": "0x2000818",
+        "size": 40
+      },
+      {
+        "name": "gBattleMons",
+        "space": "RAM",
+        "start": "0x20003D4",
+        "size": 560
+      },
+      {
+        "name": "Repel",
+        "space": "var",
+        "start": "0x4021",
+        "size": 1
+      },
+      {
+        "name": "Insígnias de Hoenn",
+        "space": "flag",
+        "start": "0xB5D",
+        "size": 8
+      }
+    ]
+  },
+  "gen1-4-ilhotas-surf": {
+    "owner": "Surf / IA B",
+    "requires": [
+      "gen1-4-joint"
+    ],
+    "ranges": [
+      {
+        "name": "Treinadores das praias e ilhotas",
+        "space": "trainer",
+        "start": "0x70F",
+        "size": 160
+      },
+      {
+        "name": "Vitórias dos treinadores 1807–1966",
+        "space": "flag",
+        "start": "0x1060",
+        "size": 160
+      },
+      {
+        "name": "Objetos, textos e scripts das ilhotas",
+        "space": "ROM",
+        "start": "0x11D8400",
+        "size": 23552
+      },
+      {
+        "name": "Equipes 1903–1966",
+        "space": "ROM",
+        "start": "0x122A394",
+        "size": 3328
+      }
+    ]
+  },
+  "gen1-4-quarto-golpe": {
+    "owner": "Batalhas / IA C",
+    "requires": [
+      "gen1-4-joint"
+    ],
+    "ranges": [
+      {
+        "name": "Seleção do quarto golpe",
+        "space": "ROM",
+        "start": "0x4E72D4",
+        "size": 300,
+        "sha256": "a57a995aa0bf01389f0dc5b6a2ac43dbb2a4f91706ed93bba2ccfc4517cde63c"
+      }
+    ]
+  },
+  "gen1-4-curvas-surf": {
+    "owner": "Câmeras / IA A",
+    "requires": [
+      "gen1-4-quarto-golpe"
+    ],
+    "ranges": []
+  },
+  "gen1-4-passagem-segura": {
+    "owner": "Carregador / IA B",
+    "requires": [
+      "gen1-4-curvas-surf"
+    ],
+    "ranges": [
+      {
+        "name": "Carregador de campo e reserva",
+        "space": "ROM",
+        "start": "0x46F340",
+        "size": 192,
+        "sha256": "5b829fb78ebbdfae4a5eca4497e2d29d4cc9657e19bc917e5cfd8d7ac1236b14"
+      },
+      {
+        "name": "Ponteiro do carregador",
+        "space": "ROM",
+        "start": "0x477FD0",
+        "size": 4,
+        "sha256": "c6f1434aa6a6c8160574fc0fa50fdefcbe2dff9e33a5b5964fea234a7a0a5281"
+      }
+    ]
+  },
+  "gen1-4-cameras-376": {
+    "owner": "Apoio à IA A / Lavender",
+    "requires": [
+      "gen1-4-passagem-segura"
+    ],
+    "ranges": [
+      {
+        "name": "Padrões do cais",
+        "space": "ROM",
+        "start": "0x46f768",
+        "size": 152,
+        "sha256": "2d076f4a2a43a53a1253dd9c3a9ff7b3ffdc7dab8061fe066029760eeb0c12f0"
+      },
+      {
+        "name": "Faixas da câmera",
+        "space": "ROM",
+        "start": "0x479260",
+        "size": 416,
+        "sha256": "0600164bdc6c0f7a08b8ba5962eb8ff9c7e874fc3ffc70c3b3ac69031e2aec47"
+      }
+    ]
+  },
+  "gen1-4-mochila": {
+    "owner": "IA C / mochila",
+    "requires": [
+      "gen1-4-cameras-376"
+    ],
+    "ranges": [
+      {
+        "name": "Limite por item",
+        "space": "ROM",
+        "start": "0x1fda800",
+        "size": 5632,
+        "sha256": "ef42cae9b81a517675f9be5070e985fb767b911ab7bff230c1aff4fa94de4117"
+      },
+      {
+        "name": "Saltos da mochila",
+        "space": "ROM",
+        "start": "0x167e34",
+        "size": 300,
+        "sha256": "b43566dc476b68a607f343203b967adc053aa54598b36a82895997933861cde3"
+      }
+    ]
+  },
+  "gen1-4-visao-surf": {
+    "owner": "Visão dos nadadores / IA B",
+    "requires": [
+      "gen1-4-mochila",
+      "gen1-4-ilhotas-surf"
+    ],
+    "ranges": [],
+    "events": "guardas.tsv"
+  }
+}
