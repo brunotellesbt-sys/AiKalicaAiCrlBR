@@ -61,7 +61,7 @@ Derrote os 19 grunts, incluindo o guarda do compartimento. Na sala final, Dialga
 2. Você e Luffy enfrentam Saturn e Jupiter em dupla.
 3. Você enfrenta Cyrus sozinho.
 4. Giratina enfrenta o jogador numa luta obrigatória, sem captura, com apoio dos aliados. As celas são desativadas após vencer.
-5. Cyrus explica as distorções e se arrepende. Eren entrega Adamant Crystal; Luffy entrega Lustrous Globe; Cyrus entrega Griseous Core. Com a bolsa cheia, libere espaço e retome a conversa; a recompensa pendente pode ser recebida depois.
+5. Cyrus explica as distorções e se arrepende. Eren entrega o Adamant Orb de Dialga, Luffy entrega o Lustrous Orb de Palkia e Cyrus entrega o Griseous Orb de Giratina. Se a mochila estiver cheia, abra espaço e volte a falar com Cyrus para receber a recompensa pendente. [Veja as três entregas nas duas edições](design/itens-galactic/README.md).
 6. Eren e Luffy retornam aos seus mundos. Os três lendários retornam às cavernas, onde podem ser enfrentados e capturados opcionalmente.
 
 ![Três celas Galactic](images/team-galactic-final-chamber.png)

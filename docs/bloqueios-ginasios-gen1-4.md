@@ -110,7 +110,7 @@ O navio exige 22 insígnias totais e as etapas anteriores da campanha. **A hist�
 1. **Diglett’s Cave.** Entre pela Rota 11 ou pela Rota 2. Derrote os dois exploradores Galactic no subsolo. Se já venceu os dois, as vitórias contam. O terceiro explorador apenas conversa.
 2. **Abandoned Ship.** Use Dive na Rota 108 e procure a Room 6 no piso inferior oculto. Derrote os 19 recrutas, incluindo o guarda do compartimento. A dupla da Diglett’s Cave é contabilizada separadamente.
 3. **Sala das celas.** Lute ao lado de Eren contra Mars e Charon, depois ao lado de Luffy contra Saturn e Jupiter. Enfrente Cyrus sozinho e vença Giratina. A batalha liberta Dialga, Giratina e Palkia. As capturas posteriores são opcionais.
-4. **Despedida.** Receba Adamant Crystal de Eren, Lustrous Globe de Luffy e Griseous Core de Cyrus. Se faltar espaço na bolsa, libere uma vaga e retome a conversa. O capítulo só termina após as entregas e a despedida.
+4. **Despedida.** Receba Adamant Orb de Eren, Lustrous Orb de Luffy e Griseous Orb de Cyrus. Se faltar espaço na bolsa, libere uma vaga e retome a conversa. O capítulo só termina após as entregas e a despedida.
 5. **Centro Pokémon de Sootopolis.** Fale com o paciente e examine a ponta direita do balcão da enfermeira. Acompanhe Porygon até o sul do salão de Creation Cave e encontre Arceus.
 6. **Retorno ao Centro.** Termine a sequência das três notas no balcão. Toque primeiro no meio, depois à esquerda e por último à direita. Quando o capítulo termina, qualquer ginásio volta a abrir se não restar outra pendência.
 
