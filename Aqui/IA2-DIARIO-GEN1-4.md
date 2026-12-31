@@ -1,5 +1,7 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+**[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. Em [73 cópias independentes por edição](estabilidade-c/condicoes/README.md), usei Rare Candy ou Dawn Stone pelo menu. Os 38 casos de evolução e 35 sem mudança de espécie por edição passaram por SAVE e Continue. Equipes preparadas em RAM, fora da campanha contínua.
+
 **[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. Em cópias de `prisao/dezoito.sav`, preparei equipes e itens para [40 testes independentes](estabilidade-c/evolucoes/README.md) por edição. Cada caso inclui Rare Candy pelo menu, SAVE, reinício e Continue. Esses testes ficam separados da campanha contínua.
 
 **[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Em cópias do save com os 18 recrutas derrotados, testamos uma derrota com cada parceiro, recuperação na entrada, saída pelo navio e três reinícios por percurso. A revanche retomou a dupla pendente. [Percursos, preparação dos PS e provas](estabilidade-c/duplas/README.md).

@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. A regressão `python3 -BS tools/hoenn/test_gen1_4_condicoes_385.py` confere as tabelas atuais e as [provas](estabilidade-c/condicoes/README.md) na camada `gen1-4-duplas-galactic`. O roteiro compartilha a gravação do #389.
+
 **[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. A regressão `python3 -BS tools/hoenn/test_gen1_4_evolucoes_385.py` lê as tabelas atuais e confere as [provas arquivadas](estabilidade-c/evolucoes/README.md) na camada `gen1-4-duplas-galactic`.
 
 **[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Aplicar a [camada reversível](../mods/hoenn/gen1-4-duplas-galactic/README.md) após vistas-376. Preservar a reserva da mochila até `0x10D8A0` exclusivo. O Game Stability inclui o [teste das duplas](../tools/hoenn/test_gen1_4_duplas_galactic.py).

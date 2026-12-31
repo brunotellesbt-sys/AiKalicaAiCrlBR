@@ -8,6 +8,8 @@
 >
 > Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
 
+**[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. No #385, [73 novos casos por edição](estabilidade-c/condicoes/README.md) cobrem 30 espécies, incluindo golpes, amizade, horário e beleza. Próximos métodos a conferir incluem localização e outras pedras.
+
 **[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. No #385, [40 casos por edição](estabilidade-c/evolucoes/README.md) cobrem Nincada, Mantyke e as substituições de troca nos níveis 30 e 36. Permanecem os demais métodos e as campanhas contínuas.
 
 **[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Primeiro item de campanha do #385 conferido nas duas edições. [Derrota com cada parceiro, Continue e revanche](estabilidade-c/duplas/README.md). A campanha contínua com origens diferentes continua pendente.

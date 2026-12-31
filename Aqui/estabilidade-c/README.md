@@ -1,5 +1,7 @@
 # IA C · Galactic e compatibilidade de saves
 
+O [segundo lote de evoluções do #385](condicoes/README.md) acrescenta 73 casos por edição com golpes, amizade, horário, beleza, atributos, personalidade, sexo e itens.
+
 O [lote de evoluções do #385](evolucoes/README.md) usa cópias independentes das baterias desta frente. Foram 40 casos de menu, SAVE e Continue em cada edição.
 
 A [continuação do #385](duplas/README.md) usa as baterias com os 18 recrutas vencidos para testar derrota com Eren e Luffy, retorno, Continue e revanche em ambas as edições.
