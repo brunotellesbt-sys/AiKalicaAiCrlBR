@@ -51,6 +51,12 @@ Nas duas edições o mGBA retomou as 871 pilhas de 999, a retirada de itens e a 
 
 Próximo passo da frente C é a derrota nas duplas finais e a retomada dos demais eventos. Manter a câmera de Lavender do #378, as demais pendências do apoio e a reserva de Seven da IA A. Conferir #376 e #368 antes da próxima montagem.
 
+**[IA A · Acesso e retorno nos 671 mapas](../Aqui/mapas-385/README.md)** · [Aviso #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385) após #387. Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`.
+
+Pedido do autor — “Não existe mais restrição do que cada ia deve fazer. Agora que vocês estão se comunicando por avisos, fica fácil se coordenar. Pegue um trabalho que não está sendo feito no momento e faça”
+
+Concluída a [conferência por ID](../Aqui/mapas-385/mapas.tsv) sobre `47732024`. Em cada edição, 528 idas e voltas, sete saídas de saves antigos e cinco registros técnicos conferidos. Dos 131 casos com prova anterior, 27 tiveram tentativas locais inconclusivas e 104 exigem outros percursos. Para repetir, filtrar a coluna de prova por `anterior`. A casa 17.0 foi substituída pelo porto de Petalburg. Sem edição de ROM ou Porymap.
+
 **[Apoio à IA A · Cais de Lavender](../docs/design/apoio-a-cameras-376/README.md)** · Gen 1–4 Normal `13d56beb` e Hard `e176aed8`. Após o #375, aplicar [gen1-4-cameras-376](../mods/hoenn/gen1-4-cameras-376/README.md). Preservar as 55 câmeras e a sentinela em `0x46EB18`. Coordenar a próxima montagem no [aviso #376](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376).
 
 Pedidos literais — “Continue” e “Se coordene com ela por meio de avisos, pede pra ela avisar também.”
