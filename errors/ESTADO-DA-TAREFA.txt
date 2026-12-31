@@ -4,6 +4,10 @@ Pedido do autor — “Considerando que tem trabalho sendo feito agora, assuma a
 
 A derrota com Eren ou Luffy agora mantém a fase 0 ou 1. Recuperar a equipe na entrada da prisão e ocultar os comandantes já vencidos ao voltar. As [provas](../Aqui/estabilidade-c/duplas/README.md) cobrem erro, retorno, passagem pelo navio, revanche, entrega única e revisita nas duas edições. Mantidos os testes da mochila e os registros de mapas. Ainda falta a campanha contínua desde New Game no par final.
 
+**[IA A · Conferência do player e da publicação #385](../Aqui/publicacao-385/README.md)** · Base #388 (`a1b9a097`). Pedidos do autor — “Vamos lá, comece a fazer outra coisa pra terminar o jogo.” e “Continue”.
+
+Normal `a8d264d8` e Hard `df8927e0` coincidiram com os downloads e o Atlas `3ceed7ba`. Porymap conferiu 11.741 arquivos. A validação geral de Surf passa a dividir Hoenn em três grupos e exigir a aprovação conjunta. O pacote inclui os dois mapas. Acompanhar o resultado da execução remota e repetir a conferência pública quando o par mudar. Preservar as reservas dos percursos, dos habitats e das evoluções no #385.
+
 **[IA A · Divisas com troca de banco gráfico](../docs/design/divisas-376/README.md)** · Base #383 (`7e16103`). Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`, preservadas.
 
 Pedidos do autor — “Já tem uma ia fazendo isso aqui. Uma pergunta, se comuniquem sempre por aviso quando forem começar um trabalho” e “O que mais tem pra você fazer? Faça?”. O [aviso #368](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368) e o início de AGENTS.md orientam a anunciar cada tarefa e comunicar sobreposições. A IA B entregou Celadon e habitats no #382.

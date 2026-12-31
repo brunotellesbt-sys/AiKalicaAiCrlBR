@@ -8,12 +8,19 @@ on:
 permissions:
   contents: read
 jobs:
-  sea-routes:
+  hoenn:
+    name: Hoenn (${{ matrix.group }})
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [1, 2, 3]
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Fetch immutable evidence baselines
+      - &checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - &baselines
+        name: Fetch immutable evidence baselines
         # A shallow PR checkout does not contain the pinned historical media.
         # Fetch each registry's commit so the tests can verify the original bytes.
         run: |
@@ -26,12 +33,28 @@ jobs:
             841b6545ad93bd66eaa30aebed808d30304084eb \
             f7b4967fcd38da56fccf5249815bfa2950890cab \
             6f45ef80fd0e0adf7864978ff56aac8ca8404cf3
-      - name: Install indexed sprite validation dependency
+      - &pillow
+        name: Install indexed sprite validation dependency
         run: python3 -m pip install Pillow==11.3.0
+      - name: Verify Hoenn maps, gameplay and evidence
+        run: python3 -m tools.ci.hoenn_shard ${{ strategy.job-index }} ${{ strategy.job-total }}
+
+  sea-routes:
+    needs: hoenn
+    # A failed dependency must fail this gate, not turn it into a skipped check.
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - *checkout
+      - *baselines
+      - *pillow
       - name: Verify catalog, water elevations, NPCs and connections
-        run: |
-          python3 -m unittest discover -s tools/sea_routes -v
-          python3 -m unittest discover -s tools/hoenn -v
+        run: python3 -m unittest discover -s tools/sea_routes -v
+      - name: Require all Hoenn groups
+        env:
+          HOENN_RESULT: ${{ needs.hoenn.result }}
+        run: test "$HOENN_RESULT" = success
       - name: Verify candidate checkpoint integrity (not a final release approval)
         if: always()
         run: python3 tools/hoenn/verify_atlas_surf_checkpoint.py --if-candidate
@@ -72,16 +95,14 @@ jobs:
             mods/hoenn/versions-validation/browser-phione-frontier/
             mods/hoenn/versions-validation/browser-atlas-approved/
             mods/hoenn/versions-validation/browser-gen1-4-atlas-campaign/
-      - name: Upload the five verified editions and current atlas
+      - name: Verify the five editions and both maps for download
+        run: python3 tools/ci/edition_bundle.py /tmp/player-site /tmp/verified-editions
+      - name: Upload the five verified editions and both maps
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: five-verified-editions
-          path: |
-            /tmp/player-site/games/Pokemon-Journey-Gen1-*.gba
-            /tmp/player-site/games/Pokemon-Journey-TESTE.gba
-            /tmp/player-site/games/versions.json
-            /tmp/player-site/games/review.json
-            /tmp/player-site/atlas-atual.png
+          if-no-files-found: error
+          path: /tmp/verified-editions/
       - name: Install mGBA
         run: |
           sudo apt-get update

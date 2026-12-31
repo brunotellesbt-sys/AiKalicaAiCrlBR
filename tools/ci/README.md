@@ -12,21 +12,42 @@ O ajuste do APT foi introduzido após uma demora no download de
 valem para cada download. O relógio do job começa no checkout e cobre
 também as provas históricas, os testes, o Chromium e o mGBA.
 
-## Prazo do job de Surf
+## Validação de Surf
 
-O [job de Surf](../../.github/workflows/sea-routes.yml) dispõe de 35 minutos.
-Na [execução do #331](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50723498159/job/156520903717),
-os 1.448 testes de Hoenn levaram 910 segundos. Quando o limite de 20 minutos
-interrompeu a instalação do mGBA, o navegador e a montagem do site já tinham
-passado. Ainda faltavam as travessias de Surf e a repetição dos testes marítimos.
+A [execução do #383](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/52918569153/job/163832943597)
+atingiu o limite de 35 minutos ainda nos testes de Hoenn. O navegador e o mGBA
+ficaram sem resultado. A [main do #387](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/52923687739)
+também terminou cancelada.
 
-O limite anterior de 10 minutos já havia interrompido as execuções do
-[#265](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50033591578/attempts/1)
-e do [#266](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/actions/runs/50034639001/attempts/1).
-O novo prazo vale para o job inteiro. Os limites de rede e as etapas de
-validação permanecem iguais. Uma execução cancelada continua sem aprovação.
+O [workflow](../../.github/workflows/sea-routes.yml) divide as suítes descobertas
+por `unittest` em três grupos. O primeiro recebe os módulos 1, 4, 7 e assim
+por diante. Os outros começam em 2 e 3. Cada grupo usa um checkout independente
+e as mesmas oito referências históricas. Falhas de importação contam como erro.
+Os demais grupos prosseguem se um deles falhar.
 
-Execute o teste do configurador na raiz do projeto. Ele usa uma cópia temporária do APT.
+Cada job dispõe de 35 minutos. O job `sea-routes` exige sucesso de todos os
+grupos antes de testar o player, gerar o pacote e executar o mGBA. As verificações
+de integridade com `always()` continuam ativas. Para reproduzir os três grupos
+na raiz de um checkout completo com as referências históricas disponíveis, use
+
+```sh
+for i in 0 1 2; do python3 -m tools.ci.hoenn_shard "$i" 3 || exit 1; done
+```
+
+## Pacote para download
+
+`edition_bundle.py` lê os dois catálogos do site preparado, confere os nomes,
+os tamanhos das ROMs e os hashes e copia somente os nove arquivos esperados.
+Use uma pasta de destino nova. Confira também a
+[verificação pública da Gen 1–4](../../Aqui/publicacao-385/README.md).
+
+```sh
+python3 tools/ci/edition_bundle.py /tmp/player-site /tmp/verified-editions
+```
+
+## Testes locais
+
+Execute os testes de CI na raiz do projeto. O teste do configurador usa uma cópia temporária do APT.
 
 ```bash
 python3 -m unittest discover -s tools/ci -v
