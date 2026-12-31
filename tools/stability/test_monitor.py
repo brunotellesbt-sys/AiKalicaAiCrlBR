@@ -10,7 +10,7 @@ from unittest.mock import Mock
 from gen1_4_downloads import rom_at_layer
 from test_gen1_4_mochila import inventory
 from registry import FILE, NATIVE, events, ranges, validate
-from run import FINAL_CASES, HEAD, ROOT, SIZE, START, TEMP, check_tower, first_arrival, heap, stable
+from run import FINAL_CASES, HEAD, ROOT, SIZE, START, TEMP, check_tower, first_arrival, heap, move_slot, stable
 
 
 class Monitor(TestCase):
@@ -43,6 +43,22 @@ class Monitor(TestCase):
                         for step in ("premios", "todos", "retirada"):
                             path = f"depois/{step}.sav"
                             self.assertEqual(inventory(z.read(path)), inventory(original.read(path)))
+
+    def test_move_slot(self):
+        # Swampert de Lilycove e o último PP de Rock Smash na sétima luta.
+        for moves, pp, expected in (
+            ((133, 58, 57, 249), (20, 10, 15, 1), 3),
+            ((133, 58, 57, 249), (20, 10, 15, 0), 1),
+            ((57, 249, 58, 133), (15, 0, 10, 20), 2),
+            ((133, 58, 57, 249), (20, 0, 15, 0), 2),
+            ((133, 33, 0, 0), (0, 5, 0, 0), 1),
+            ((133, 58, 57, 249), (0, 0, 0, 0), 0),
+        ):
+            with self.subTest(moves=moves, pp=pp):
+                core = Mock()
+                core.read16.side_effect = {0x020003E0 + 2*i: m for i, m in enumerate(moves)}.__getitem__
+                core.read8.side_effect = {0x020003F9 + i: n for i, n in enumerate(pp)}.__getitem__
+                self.assertEqual(move_slot(core), expected)
 
     def test_heap(self):
         core = Mock()

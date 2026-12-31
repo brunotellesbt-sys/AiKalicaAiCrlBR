@@ -8,6 +8,8 @@
 >
 > Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
 
+**[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. No #385, as duas edições passaram pelos 108 percursos de habitats e pela sessão de dez batalhas após corrigir o teste contra Poliwag. Preservar a verificação dos três grupos de Hoenn.
+
 **[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. No #385, [73 novos casos por edição](estabilidade-c/condicoes/README.md) cobrem 30 espécies, incluindo golpes, amizade, horário e beleza. Próximos métodos a conferir incluem localização e outras pedras.
 
 **[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. No #385, [40 casos por edição](estabilidade-c/evolucoes/README.md) cobrem Nincada, Mantyke e as substituições de troca nos níveis 30 e 36. Permanecem os demais métodos e as campanhas contínuas.
