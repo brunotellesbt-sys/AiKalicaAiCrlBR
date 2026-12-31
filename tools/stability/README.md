@@ -12,9 +12,12 @@ Na raiz do projeto com Python 3, Pillow, compilador C e libmgba-dev. Use uma pas
 export PYTHONPATH=tools/hoenn:tools/stability
 python3 -m unittest tools.hoenn.test_gen1_4_porto_celadon.Porto.test_pier_and_harbor tools.hoenn.test_gen1_4_habitats_234.HabitatAlertTests.test_area_encounters_and_continue
 python3 -m unittest tools/stability/test_monitor.py tools/stability/test_require_check.py tools/hoenn/test_gen1_4_passagem_segura.py tools/hoenn/test_gen1_4_visao_surf.py tools/hoenn/test_gen1_4_estabilidade_c.py tools/hoenn/test_gen1_4_cameras_376.py tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py tools/hoenn/test_gen1_4_vistas_376.py
+python3 -m unittest tools/hoenn/test_gen1_4_fechamento_376.py tools/hoenn/test_gen1_4_habitats_385.py
 cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/mgba.so
 python3 tools/stability/run.py /tmp/mgba.so Normal logs
 python3 tools/stability/run.py /tmp/mgba.so Hard logs
+python3 tools/stability/habitats_385.py /tmp/mgba.so Normal logs/habitats
+python3 tools/stability/habitats_385.py /tmp/mgba.so Hard logs/habitats
 ```
 
 ## Leitura dos relatórios
@@ -25,6 +28,12 @@ python3 tools/stability/run.py /tmp/mgba.so Hard logs
 - O mGBA avança sem esperar o tempo real. O roteiro copia as baterias de 24 insígnias e de Lilycove, ativa texto rápido, prepara cada início com warp e Repel e usa os controles do jogo para os passos, menus, lutas e SAVE. Não força o resultado das batalhas. Após cada Continue confere os dois slots da Flash, localização, Surf, equipe, insígnias, cinco bolsos, flags e variáveis acompanhadas.
 
 [Percursos e resultados por edição](../../Aqui/estabilidade-b/expansao/README.md) · Os 12 pares adicionais só entram na ROM atual. Em Four Island, a primeira entrada exige concluir a chamada e recuperar o controle. O teste recusa um deslocamento diferente do previsto ou uma conversa que não termina.
+
+## Mirage Tower e habitats
+
+O comando `run.py` também executa duas séries de 30 passos no contato sul 112 ↔ 111. O teste distingue a presença do efeito da torre, exige o retorno da memória e registra a comparação bruta das fases. O comando `habitats_385.py` confere AREA, realiza os sorteios nativos em uma sessão, anda em outra e procura encontros na Seafloor Cavern sem Repel em três sessões novas. As posições iniciais, as insígnias e a semente dos sorteios são preparadas em cópias temporárias.
+
+[Provas e limites da cobertura](../../Aqui/estabilidade-b/fechamento-385/README.md) · Compare os arquivos `especies.tsv` e `revisao.tsv` gerados em `logs/habitats/Normal` e `logs/habitats/Hard`. Os dois comandos de cada edição podem rodar em paralelo, com saídas separadas como na CI.
 
 ## Proteção de main
 

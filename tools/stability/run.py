@@ -93,6 +93,11 @@ class Session:
     def __getattr__(self, name):
         return getattr(self.c, name)
 
+    def seed_rng(self):
+        # Apenas antes de começar a sequência, sem escolher o resultado dos sorteios.
+        for i, word in enumerate((0x12345678, 0xA49F8935, 0x1367ABAB, 0xBEF50135)):
+            self.write32(0x03006C78 + 4 * i, word)
+
     def position(self):
         return [*self.g.location(), *self.g.position()]
 
@@ -414,6 +419,57 @@ def mixed(lib, rom, tmp, out, ed):
                 saves=saves, progress=before, harbor=port)
 
 
+def check_tower(data):
+    """Comparar estados equivalentes sem compensar bytes na medição bruta."""
+    from test_gen1_4_fechamento_376 import tower_phase
+
+    west, east = [0, 27, 39, 47], [0, 26, 0, 67]
+    rows = data["rows"]
+    if len(rows) != 30:
+        raise ValueError("Faltam travessias do contato sul 112 ↔ 111")
+    groups = {"112": [], "111-on": [], "111-off": []}
+    for i, row in enumerate(rows):
+        if row["position"] != (east, west)[i % 2] or row["action"] != "LO"[i % 2]:
+            raise ValueError("Ordem ou posição incorreta na travessia da torre")
+        active = tower_phase(row)
+        groups["112" if i % 2 else ("111-on" if active else "111-off")].append(row)
+    # tower_phase já validou cada bloco, inclusive nas fases muito curtas.
+    for group in groups.values():
+        if len(group) >= 3:
+            stable(group)
+    end = data["end"]
+    if (end["position"] != west or not end["control"] or end["surf"] or end["pending"]
+            or end["ptr"] or end["tasks"] or end["frame"] - rows[-1]["frame"] != 360
+            or (end["free"], end["largest"], end["headers"]) != (104224, 104224, 96)):
+        raise ValueError("A torre ou o aviso da rota reteve memória após a volta")
+    return {key: len(group) for key, group in groups.items()}
+
+
+def mirage(lib, rom, seed, tmp, out):
+    """Reutilizar o roteiro do #386 diretamente no cartucho candidato."""
+    from runpy import run_path
+
+    tower = run_path(str(ROOT / "Aqui/apoio-a-fechamento-376/campo.py"))["tower"]
+    results = []
+    layouts = set()
+    for wait in (0, 17):
+        s = Session(lib, rom, seed, tmp, out / f"tower-{wait}")
+        try:
+            s.seed_rng()
+            data = tower(s, wait)
+            phases = check_tower(data)
+            layouts.update(r["ptr"] for r in data["rows"] if r["ptr"])
+            (s.out / "phases.json").write_text(json.dumps(data, separators=(",", ":")) + "\n")
+        except Exception as exc:
+            s.close("crossing", str(exc))
+            raise
+        results.append(dict(s.close("crossing"), wait=wait, phases=phases,
+                            raw_111_error=data["raw_111_error"], free=data["end"]["free"]))
+    if layouts != {0x0201C3EC, 0x0201C7BC} or not any(r["phases"]["111-off"] for r in results):
+        raise ValueError("Cobertura incompleta das fases e ordens de alocação da torre")
+    return results
+
+
 def run(args):
     root = args.output / args.edition
     root.mkdir(parents=True, exist_ok=True)
@@ -439,6 +495,8 @@ def run(args):
                 report["cases"][name] = result
                 print(args.edition, label, name, result["steps"], result["max_pending"], flush=True)
             if not old:
+                report["tower"] = mirage(args.lib, file, seed, tmp, root / label)
+                print(args.edition, "Mirage Tower", report["tower"], flush=True)
                 report["mixed"] = mixed(args.lib, file, tmp, root / label, args.edition)
             (root / (label+".json")).write_text(json.dumps(report, indent=2)+"\n")
 

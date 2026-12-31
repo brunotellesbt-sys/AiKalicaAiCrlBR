@@ -188,6 +188,105 @@
         "space": "var",
         "start": "0x4083",
         "size": 1
+      },
+      {
+        "name": "sMirageTowerPulseBlend",
+        "space": "RAM",
+        "start": "0x2035BD4",
+        "size": 4
+      },
+      {
+        "name": "gTasks",
+        "space": "RAM",
+        "start": "0x3006D3C",
+        "size": 640
+      },
+      {
+        "name": "UpdateMirageTowerPulseBlend",
+        "space": "ROM",
+        "start": "0x1995F0",
+        "size": 20,
+        "sha256": "15dc347553db2b29ffdad9f482e1b06734bf5b2a60d7fe3cab638a052eba59d7"
+      },
+      {
+        "name": "TryStartMirageTowerPulseBlendEffect",
+        "space": "ROM",
+        "start": "0x199EF8",
+        "size": 120,
+        "sha256": "02d5e71da7f0f9d9590933c385db93b51b2e5d5879fb3926cab3245604d27775"
+      },
+      {
+        "name": "Torre Miragem",
+        "space": "flag",
+        "start": "0x14E",
+        "size": 1
+      },
+      {
+        "name": "gRngValue",
+        "space": "RAM",
+        "start": "0x3006C78",
+        "size": 16
+      },
+      {
+        "name": "JourneyAquaticSpecies",
+        "space": "ROM",
+        "start": "0x1799F4",
+        "size": 132,
+        "sha256": "689aba4af9b2a74900baf53d7201071997f1935c5e1867113af7f7a5ff489f70"
+      },
+      {
+        "name": "JourneyWorldDexLocationCount",
+        "space": "ROM",
+        "start": "0x17A0F8",
+        "size": 144,
+        "sha256": "f654df28cbc6c5577d0a7f25991dda3b30c3fb5378b804f890608130dab48b8c"
+      },
+      {
+        "name": "JourneyWildPhase",
+        "space": "ROM",
+        "start": "0x1799CC",
+        "size": 40,
+        "sha256": "0f9d38da6725e0cf20574f1990fff35ac5c72b71e1bf9e6432441a4e60afa5b2"
+      },
+      {
+        "name": "JourneyWildSpecies",
+        "space": "ROM",
+        "start": "0x179A78",
+        "size": 580,
+        "sha256": "f32c206bf6e345800f1ae5e537d57f2d53f03f9f07df4320fa8fa364cf3fdadb"
+      },
+      {
+        "name": "JourneyHabitatHasSpecies",
+        "space": "ROM",
+        "start": "0x1755C4",
+        "size": 292,
+        "sha256": "8db9db3fe4428b94b2012aae3c9c5f70e6c12fc7ef23c4dfb623b24984f9b2c9"
+      },
+      {
+        "name": "gStringVar4",
+        "space": "RAM",
+        "start": "0x203AEC0",
+        "size": 1000
+      },
+      {
+        "name": "JourneyWildPoolAvailable",
+        "space": "ROM",
+        "start": "0x179D3C",
+        "size": 132,
+        "sha256": "2a96ce97f6dd98c12d5a9d7012db7137bfb5fff00fc2d4b0cef9cd287f112309"
+      },
+      {
+        "name": "gWildMonHeaders",
+        "space": "ROM",
+        "start": "0x1281100",
+        "size": 55020
+      },
+      {
+        "name": "JourneyAtlasEcologyOwner",
+        "space": "ROM",
+        "start": "0x171074",
+        "size": 60,
+        "sha256": "f0751247d722baca5413434a56daaf8bfe58cf6ef65671073b70e2c8e91da419"
       }
     ]
   },

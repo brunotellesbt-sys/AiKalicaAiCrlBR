@@ -26,6 +26,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /tools/hoenn/*.py
+            /tools/hoenn/catalog_metadata.json
             /tools/stability/
             /tools/porymap/*.py
             /tools/porymap/*.tsv
@@ -45,8 +46,12 @@ jobs:
             /Aqui/provas-ia2-gen1-4/crise-sootopolis/seletiva/*.zip
             /Aqui/provas-ia2-gen1-4/crise-sootopolis/galactic/*.zip
             /Aqui/apoio-a-cameras-376/*.zip
+            /Aqui/apoio-a-fechamento-376/
+            /Aqui/provas-gen1-4/ia3/pilotos/triagem.tsv
+            /Aqui/provas-gen1-4/ia3/pilotos/pontas/*/pontas.json
             /Aqui/vistas-376/*.zip
             /Aqui/mochila/*.zip
+            /Aqui/estabilidade-b/fechamento-385/
             /Aqui/estabilidade-b/mochila/*.zip
             /Aqui/estabilidade-c/*.zip
             /Aqui/estabilidade-c/duplas/*.zip
@@ -66,18 +71,22 @@ jobs:
             tools.hoenn.test_gen1_4_habitats_234.HabitatAlertTests.test_area_encounters_and_continue
           python3 -m unittest -v tools/stability/test_monitor.py tools/stability/test_require_check.py \
             tools/hoenn/test_gen1_4_passagem_segura.py tools/hoenn/test_gen1_4_visao_surf.py \
-            tools/hoenn/test_gen1_4_duplas_galactic.py \
+            tools/hoenn/test_gen1_4_fechamento_376.py tools/hoenn/test_gen1_4_duplas_galactic.py \
             tools/hoenn/test_gen1_4_estabilidade_c.py tools/hoenn/test_gen1_4_cameras_376.py \
             tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py \
-            tools/hoenn/test_gen1_4_vistas_376.py
+            tools/hoenn/test_gen1_4_vistas_376.py tools/hoenn/test_gen1_4_habitats_385.py
       - name: Executar regressão e sessão combinada em cada ROM
         run: |
           mkdir logs
           cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/mgba.so
           failed=0
           for edition in Normal Hard; do
+            timeout 360 python3 -u tools/stability/habitats_385.py /tmp/mgba.so "$edition" logs/habitats >"logs/$edition-habitats.log" 2>&1 &
+            habitats=$!
             timeout 420 python3 -u tools/stability/run.py /tmp/mgba.so "$edition" logs >"logs/$edition.log" 2>&1 || failed=1
-            cat "logs/$edition.log"
+            wait "$habitats" || failed=1
+            cat "logs/$edition.log" "logs/$edition-habitats.log"
+            test -s "logs/habitats/$edition/habitats.json" || failed=1
             test -s "logs/$edition/final.json" || failed=1
           done
           exit "$failed"
