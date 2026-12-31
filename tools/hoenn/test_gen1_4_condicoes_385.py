@@ -1,6 +1,7 @@
 """Confere as condições de evolução nas ROMs e os resultados do mGBA no #385."""
 from hashlib import sha256
 import json
+from runpy import run_path
 from struct import unpack_from
 from unittest import TestCase, main
 from zipfile import ZipFile
@@ -8,10 +9,12 @@ from zipfile import ZipFile
 from condicoes_385 import CASES, FRIENDS, MOVES, TIMED_FRIENDS, TIMED_ITEMS
 from evolucoes_385 import Case as CandyCase
 from gen1_4_downloads import rom_at_layer
-from test_gen1_4_estabilidade_c import PROOF, ROOT, check, slots
-from test_gen1_4_evolucoes_385 import LAYER, entries, verify_flash, verify_steps
+from locais_385 import CASES as LOCAL_CASES, ENTRANCE, ICE, INTERIOR, WOODS
+from test_gen1_4_estabilidade_c import PAYLOAD, PROOF, ROOT, check, slots
+from test_gen1_4_evolucoes_385 import LAYER, SPECIES_INFO, entries, verify_flash, verify_steps
 
 ARCHIVE = PROOF / "condicoes"
+LOCAL_ARCHIVE = ROOT / "Aqui/evolucoes-a-385"
 
 
 def verify_methods(rom):
@@ -40,6 +43,68 @@ def verify_methods(rom):
     require(361, 478, [(0, 254, 0)], stone=220)
 
 
+def verify_local_methods(rom):
+    # Evoluções por pedra e por local entre as 493 espécies, inclusive a Dawn Stone do #394.
+    stones = []
+    sites = []
+    for species in range(1, 494):
+        if not unpack_from("<I", rom, SPECIES_INFO + 260 * species + 160)[0]:
+            continue
+        for mode, item, target, conditions in entries(rom, species):
+            if target > 493:
+                continue
+            if mode == 3 and 211 <= item <= 220:
+                stones.append((species, item, target, conditions))
+            if any(kind in (17, 18) for kind, *_ in conditions):
+                sites.append((species, mode, item, target, conditions))
+
+    expected = []
+    for case in list(CASES.values()) + [case for case, _ in LOCAL_CASES.values()]:
+        if not case.stone or case.target == case.source:
+            continue
+        conditions = []
+        if case.source in (25, 102):
+            conditions = [(38, 7, 0)]  # fora de Alola
+        elif case.gender is not None:
+            conditions = [(0, case.gender, 0)]
+        expected.append((case.source, case.stone, case.target, conditions))
+    check(len(expected) == 31 and sorted(stones) == sorted(expected), "tabela de pedras")
+    check(sorted(sites) == [
+        (82, 1, 0, 462, [(18, 62, 0)]),
+        (133, 1, 0, 470, [(17, 24 * 256 + 11, 0)]),
+        (133, 1, 0, 471, [(17, 24 * 256 + 83, 0)]),
+        (299, 1, 0, 476, [(18, 62, 0)]),
+    ], "evoluções por local")
+    # A primeira evolução compatível vence. Com amizade suficiente o lugar perde prioridade.
+    eevee = [target for mode, _, target, _ in entries(rom, 133)
+             if mode == 1 and target in (196, 197, 470, 471)]
+    check(set(eevee[:2]) == {196, 197} and set(eevee[2:]) == {470, 471}, "prioridade de Eevee")
+    headers = run_path(str(ROOT / "Aqui/alerta-visual-234/ia1/grupos.py"))["map_headers"]
+    sections = {(g, n): rom[h + 20] for g, n, h in headers(rom)}
+    check({key for key, section in sections.items() if section == 62} ==
+          {ENTRANCE.position[:2], INTERIOR.position[:2]}, "área de New Mauville")
+    check(sections[ICE.start[:2]] == sections[ICE.position[:2]] and
+          sections[WOODS.start[:2]] != sections[WOODS.position[:2]], "áreas de Eevee")
+
+
+def verify_location(site, log, raw):
+    def position(shot):
+        return (*shot["grupo_numero"], *shot["xy"])
+
+    before, at, back = (log[k] for k in ("partida", "local", "volta"))
+    check(position(before) == site.start and position(at) == position(back) == site.position,
+          "posição no mapa")
+    buttons = log["controles"][before["entrada"]:at["entrada"]]
+    check([key for key, *_ in buttons if key] == ([site.direction] if site.direction else []),
+          "passagem até o local")
+    check(at["entrada"] < log["usos"][0]["inicio"] < back["entrada"] == len(log["controles"]),
+          "ordem da evolução")
+    save = log["save"]
+    x, y, group, number = unpack_from("<HHBB", slots(raw)[1][1], PAYLOAD)
+    check((group, number, x, y) == site.position ==
+          (*save["grupo_numero"], *save["depois_continue"]), "local na Flash")
+
+
 def verify_stone(case, log):
     before = log["antes"]
     mon, = before["equipe"]
@@ -53,6 +118,8 @@ def verify_stone(case, log):
     check((lead["especie"], lead["nivel"], lead["pid"], lead["item"]) ==
           (case.target, case.level, mon["pid"], 0) and step["animacao"] == evolved, "destino da pedra")
     check(step["mochila"] == ([[1, 1]] if evolved else before["mochila"]), "consumo da pedra")
+    if not evolved:
+        check(lead == mon, "pedra incompatível alterou o Pokémon")
     check(log["retorno"] == log["depois"] == {k: step[k] for k in ("equipe", "mochila")}, "Continue")
 
 
@@ -67,7 +134,8 @@ def verify_case(case, log):
         check(mon["golpes"] == [case.move, 0, 0, 0] and
               case.move in log["retorno"]["equipe"][0]["golpes"], "golpe conhecido")
     if case.friendship is not None:
-        check(setup["amizade"] == case.friendship and observed["amizade"] == case.friendship + 4, "amizade")
+        gain = 0 if case.stone else 4
+        check(setup["amizade"] == case.friendship and observed["amizade"] == case.friendship + gain, "amizade")
     if case.beauty is not None:
         check(setup["beleza"] == observed["beleza"] == case.beauty, "beleza")
     if case.hour:
@@ -85,18 +153,26 @@ class Conditions(TestCase):
     def test_tables(self):
         for ed in ("Normal", "Hard"):
             with self.subTest(edition=ed):
-                verify_methods((ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes())
+                rom = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+                verify_methods(rom)
+                verify_local_methods(rom)
 
     def test_menu_and_continue(self):
+        self.check_archive(ARCHIVE, {name: (case, None) for name, case in CASES.items()})
+
+    def test_sites_and_stones(self):
+        self.check_archive(LOCAL_ARCHIVE, LOCAL_CASES)
+
+    def check_archive(self, archive, scenarios):
         for ed in ("Normal", "Hard"):
             rom = rom_at_layer(ROOT, ed, LAYER)
             digest = sha256(rom).hexdigest()
             with ZipFile(PROOF / f"{ed}.zip") as z:
                 seed = z.read("prisao/dezoito.sav")
             prev = slots(seed)[1]
-            with ZipFile(ARCHIVE / f"{ed}.zip") as z:
-                self.assertEqual({path.split("/")[0] for path in z.namelist()}, set(CASES))
-                for name, case in CASES.items():
+            with ZipFile(archive / f"{ed}.zip") as z:
+                self.assertEqual({path.split("/")[0] for path in z.namelist()}, set(scenarios))
+                for name, (case, site) in scenarios.items():
                     with self.subTest(edition=ed, case=name):
                         log = json.loads(z.read(f"{name}/resultado.json"))
                         self.assertEqual((log["edicao"], log["caso"], log["rom"]), (ed, name, digest))
@@ -105,10 +181,36 @@ class Conditions(TestCase):
                         raw = z.read(f"{name}/final.sav")
                         self.assertEqual(sha256(raw).hexdigest(), log["save"]["save_sha256"])
                         verify_flash(raw, prev, rom, log["retorno"])
-                        for shot in ("antes", "depois"):
+                        shots = ["antes", "depois"]
+                        if site is not None:
+                            verify_location(site, log, raw)
+                            shots.extend(["partida", "local", "volta"])
+                        for shot in shots:
                             png = z.read(f"{name}/{shot}.png")
                             self.assertEqual(png[:8], b"\x89PNG\r\n\x1a\n")
                             self.assertEqual(unpack_from(">II", png, 16), (240, 160))
+
+    def test_reject_wrong_location_or_stone(self):
+        with ZipFile(LOCAL_ARCHIVE / "Normal.zip") as z:
+            log = json.loads(z.read("gelo/resultado.json"))
+            raw = z.read("gelo/final.sav")
+            log["local"]["grupo_numero"] = [24, 49]
+            with self.assertRaisesRegex(AssertionError, "posição no mapa"):
+                verify_location(ICE, log, raw)
+            log["local"]["grupo_numero"] = [24, 83]
+            with self.assertRaisesRegex(AssertionError, "local na Flash"):
+                verify_location(ICE, log, z.read("gelo-fora/final.sav"))
+            log["controles"][log["partida"]["entrada"]][0] = 0
+            with self.assertRaisesRegex(AssertionError, "passagem"):
+                verify_location(ICE, log, raw)
+            log = json.loads(z.read("incompativel-211/resultado.json"))
+            log["usos"][0]["equipe"][0]["ps"] -= 1
+            with self.assertRaisesRegex(AssertionError, "pedra incompatível"):
+                verify_case(LOCAL_CASES["incompativel-211"][0], log)
+            log = json.loads(z.read("leafeon/resultado.json"))
+            log["usos"][0]["mochila"].append([214, 1])
+            with self.assertRaisesRegex(AssertionError, "consumo da pedra"):
+                verify_case(LOCAL_CASES["leafeon"][0], log)
 
     def test_reject_inconsistent_evidence(self):
         with ZipFile(ARCHIVE / "Normal.zip") as z:

@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[IA A · Evoluções por local e pedras](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. Sobre o #395, preservar os casos do #394 e a prioridade da amizade de Eevee no nível de evolução. A [regressão](../tools/hoenn/test_gen1_4_condicoes_385.py) verifica as duas tabelas atuais e as provas de SAVE e Continue. Os downloads públicos mantiveram os [seis hashes](publicacao-385/sha256.json).
+
 **[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. Sobre `96fc20bf`, manter a descoberta dos testes de habitats sem PYTHONPATH e a escolha de Ice Beam após o último PP de Rock Smash. As duas edições passaram pelo Game Stability local.
 
 **[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. A regressão `python3 -BS tools/hoenn/test_gen1_4_condicoes_385.py` confere as tabelas atuais e as [provas](estabilidade-c/condicoes/README.md) na camada `gen1-4-duplas-galactic`. O roteiro compartilha a gravação do #389.

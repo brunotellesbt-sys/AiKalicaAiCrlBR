@@ -2,6 +2,8 @@
 
 Nas edições Gen 1–4 Normal e Hard, **Pichu evolui ao chegar a 160 de amizade na subida de nível**. Para Feebas, o limite é **170 de beleza**. A [Prism Scale](../evolucoes-385/README.md) continua disponível como outra forma de conseguir Milotic.
 
+Para Leafeon ou Glaceon, veja [como escolher entre o local e a pedra](../locais-385/README.md). Com 160 de amizade na subida, Eevee virou Espeon ou Umbreon mesmo na área de evolução de Leafeon ou Glaceon.
+
 ## Golpes que precisam estar na lista
 
 Mantenha o golpe entre os quatro conhecidos e suba um nível. Com apenas Tackle, nenhum dos sete evoluiu nas duas edições.

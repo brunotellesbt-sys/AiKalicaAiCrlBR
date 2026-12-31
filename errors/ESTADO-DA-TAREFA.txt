@@ -1,3 +1,9 @@
+**[IA A · Evoluções por local e pedras](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387.
+
+Pedido literal — “Continue”. O #395 passou nas seis verificações e foi integrado em `0ea791f4`. [Reserva no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8258474136). Concluídos 56 casos adicionais no mGBA por edição, com 43 evoluções e 13 bloqueios previstos. Os 112 saves passaram por reinício e Continue. [Capturas, hashes e limites](../Aqui/evolucoes-a-385/README.md). Os dois downloads do menu continuam iguais às ROMs em `roms/`.
+
+Os casos em `tools/hoenn/locais_385.py` complementam o #394. Rodar `python3 -BS tools/hoenn/test_gen1_4_condicoes_385.py -v` para conferir a tabela das ROMs e as provas. O jogador pode consultar o guia de itens para escolher a pedra e o local. A equipe e os itens foram preparados. A [IA C](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8258489468) reservou as subidas por experiência em batalha. O percurso contínuo de campanha nas edições finais segue fora deste lote. Conferir as reservas do #385 antes da próxima etapa.
+
 **[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387.
 
 Pedido literal — “Continue. Mas olhe isso antes” com a captura de Hoenn (1), Game Stability e sea-routes. [Reserva no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8256121862), base `96fc20bf`. Corrigi a descoberta em `tools/hoenn/test_gen1_4_habitats_385.py` e a escolha entre Ice Beam e Surf na batalha 1884 em `tools/stability/run.py`, com regressão em `test_monitor.py`. Sea-routes depende dos três grupos de Hoenn.
