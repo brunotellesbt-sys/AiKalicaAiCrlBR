@@ -1,5 +1,7 @@
 # IA B · Primeira entrega do aviso #376
 
+[Cinnabar e AREA · Partida nova e decisão sobre os 119 registros](inicio-cinnabar/README.md)
+
 [Torre e habitats no #385 · Provas das duas edições e planilha das 493 espécies](fechamento-385/README.md)
 
 [Segunda entrega após #381 · 20 divisas, eventos e regras de integração](expansao/README.md)

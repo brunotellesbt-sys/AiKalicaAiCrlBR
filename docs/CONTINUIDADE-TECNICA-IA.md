@@ -1,3 +1,13 @@
+**[IA B · Cinnabar e AREA](../docs/design/inicio-cinnabar/README.md)** · Gen 1–4 Normal `2a49eca6` e Hard `9b38145c`.
+
+Pedido literal do autor — “Continue. E por que não posso iniciar em cinnabar? Além disso, eu quero que fique apenas circuit, e não circuit town, assim como as outras. Se não tiver casa pra isso em cinnabar, aumente o espaço para que haja possibilidade de mais uma casa, mas aumenta a terra em cima da água onde for ficar mais natural, apenas se não couber.”
+
+Após o #398, aplicar [area-385](../mods/hoenn/gen1-4-area-385/README.md) e [inicio-cinnabar](../mods/hoenn/gen1-4-inicio-cinnabar/README.md). Preservar a origem 33, a casa de Cinnabar em (14,4), os dois interiores do grupo 96 e a abreviação de Circuit na seleção de Kanto. Manter os 56 ajustes de AREA e a pista da Route 103.
+
+[Provas das duas edições](../Aqui/estabilidade-b/inicio-cinnabar/README.md). Partida nova com botões, Oak, presentes, porta, SAVE, reinício, Continue e World Ticket até Lavender sem insígnias. A família reutiliza a casa existente. A revanche de Blaine foi verificada nos scripts. Nenhuma mudança de terreno, do mapa-múndi ou da Gen 1–9. Os 119 registros em revisão no #391 foram classificados. Mantidos os 63 com prova em água ou mergulho. A verificação de 493 entradas inclui sorteios controlados e três batalhas selvagens por edição.
+
+Pedido concluído na branch sobre `379a1925`. A integração e a publicação no Pages dependem da main. Para o próximo lote de pesca e evoluções do #385, reaplicar a partir de inicio-cinnabar e manter a distribuição dos fósseis em aberto para o autor.
+
 **[Fósseis de Hisui · #398](../docs/design/fosseis-hisui/README.md)** · Gen 1–4 Normal `6a3b4e91` e Hard `fc73ff5f`. Aplicar [gen1-4-fosseis-hisui](../mods/hoenn/gen1-4-fosseis-hisui/README.md) após famílias-385. Preservar os itens 686–689, as quatro restaurações e o filtro de encontros. Aguardar a escolha dos pontos de entrega em Kanto (Mane e Husk) e Hoenn (Barb e Talon).
 
 Pedidos literais — “Esses 4 são agora fósseis. Não obtidos naturalmente. Depois vou escolher onde vai ser dado esse fóssil. Crie também os itens de fósseis deles. Com nomes a exemplo dos outros fósseis. Os de kanto, serão dados em kanto, os outros 2, em hoenn. Mas ainda não defini onde vai ser”
