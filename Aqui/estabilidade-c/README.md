@@ -1,5 +1,7 @@
 # IA C · Galactic e compatibilidade de saves
 
+O [lote de evoluções do #385](evolucoes/README.md) usa cópias independentes das baterias desta frente. Foram 40 casos de menu, SAVE e Continue em cada edição.
+
 A [continuação do #385](duplas/README.md) usa as baterias com os 18 recrutas vencidos para testar derrota com Eren e Luffy, retorno, Continue e revanche em ambas as edições.
 
 Primeiro lote do [aviso #376](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376). Base `550bdbe690cc4cee9b9ed4b5346299fd41f19938` (#375). Nenhuma falha de progresso foi reproduzida neste percurso. As ROMs permaneceram iguais.

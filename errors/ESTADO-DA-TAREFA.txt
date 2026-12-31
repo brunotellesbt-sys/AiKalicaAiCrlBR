@@ -1,3 +1,9 @@
+**[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs.
+
+Pedido do autor — “Faz sentido, boa. Retome os trabalhos, comece a fazer outra coisa pra concluir o jogo.” [Reserva do #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8247705000). Base #387 sincronizada com #388.
+
+Os [40 casos por edição](../Aqui/estabilidade-c/evolucoes/README.md) conferem Nincada, Mantyke e as evoluções de troca substituídas por nível ou item equipado. Cada caso passou pelo menu, SAVE e Continue no mGBA. As equipes e os itens iniciais foram preparados em cópias. Sem falha reproduzida. Permanecem abertas as evoluções por outros métodos, os efeitos de habilidades e itens de batalha e o percurso contínuo desde New Game.
+
 **[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`.
 
 Pedido do autor — “Considerando que tem trabalho sendo feito agora, assuma alguma parte aí que falta e faz logo, apenas siga a regra de avisos.” Primeiro item de campanha do [#385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8247159228). Base do #384 sincronizada com #386. Aplicar [duplas-galactic](../mods/hoenn/gen1-4-duplas-galactic/README.md) após vistas-376.

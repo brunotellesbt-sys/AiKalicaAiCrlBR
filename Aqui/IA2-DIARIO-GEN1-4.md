@@ -1,5 +1,7 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+**[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. Em cópias de `prisao/dezoito.sav`, preparei equipes e itens para [40 testes independentes](estabilidade-c/evolucoes/README.md) por edição. Cada caso inclui Rare Candy pelo menu, SAVE, reinício e Continue. Esses testes ficam separados da campanha contínua.
+
 **[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Em cópias do save com os 18 recrutas derrotados, testamos uma derrota com cada parceiro, recuperação na entrada, saída pelo navio e três reinícios por percurso. A revanche retomou a dupla pendente. [Percursos, preparação dos PS e provas](estabilidade-c/duplas/README.md).
 
 **[Circuit Town · B2](b2-circuit-town/README.md)** · Em ambas as edições, conferimos a ida e a volta em x=42/43, os dois interiores, a seleção no Atlas 1× e 2×, a balsa via Pallet e o SAVE com reinício. O Continue da B1 manteve a posição e abriu o Atlas em Circuit Town.
