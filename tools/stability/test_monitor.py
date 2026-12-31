@@ -10,7 +10,7 @@ from unittest.mock import Mock
 from gen1_4_downloads import rom_at_layer
 from test_gen1_4_mochila import inventory
 from registry import FILE, NATIVE, events, ranges, validate
-from run import FINAL_CASES, HEAD, ROOT, SIZE, START, TEMP, first_arrival, heap, stable
+from run import FINAL_CASES, HEAD, ROOT, SIZE, START, TEMP, check_tower, first_arrival, heap, stable
 
 
 class Monitor(TestCase):
@@ -62,6 +62,22 @@ class Monitor(TestCase):
         for change in (dict(pending=1), dict(free=200, largest=200), dict(largest=125)):
             with self.assertRaises(ValueError):
                 stable(settled + [dict(settled[-1], **change)])
+
+    def test_tower_phases(self):
+        with ZipFile(ROOT / "Aqui/apoio-a-fechamento-376/Hard.zip") as archive:
+            for name in ("torre", "torre-espera"):
+                data = json.loads(archive.read(name + "/campo.json"))
+                phases = check_tower(data)
+                self.assertEqual(phases["112"], 15)
+                self.assertEqual(phases["111-on"] + phases["111-off"], 15)
+                with self.assertRaisesRegex(ValueError, "travessias"):
+                    check_tower(dict(data, rows=data["rows"][:-2]))
+                for change in (dict(ptr=0x0201C3EC), dict(tasks=[1]), dict(free=104008)):
+                    with self.assertRaisesRegex(ValueError, "reteve"):
+                        check_tower(dict(data, end=dict(data["end"], **change)))
+                # Perder os mesmos 216 bytes em outra posição continua sendo falha.
+                with self.assertRaises(ValueError):
+                    stable([data["end"]] * 3 + [dict(data["end"], free=104008)])
 
     def test_distinct_crossings(self):
         pairs = set()

@@ -15,6 +15,8 @@
 
 **[IA A · Entradas de Surf](docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Após o #380, aplicar [gen1-4-vistas-376](mods/hoenn/gen1-4-vistas-376/README.md). Preservar as câmeras de Seven Island, as grades de Coast23 e Coast01, os três pares de conexões, o índice espacial do Atlas e o Continue. A entrada norte de cada costa agora chega a (8,0).
 
+**[IA B · Torre e habitats #385](Aqui/estabilidade-b/fechamento-385/README.md)** · Em Gen 1–4, conservar a validação da tarefa e do bloco da Mirage Tower na ida e na volta. Conferir a contagem de AREA, os sorteios por fase e os percursos locais nas duas ROMs. Investigar cada ponto de [triagem](Aqui/estabilidade-b/fechamento-385/revisao.tsv) antes de alterar o mapa ou a Pokédex.
+
 **[IA B · Game Stability após #381](Aqui/estabilidade-b/expansao/README.md)** · Manter as 20 divisas, a chamada de Four Island e o cancelamento no porto. Em Celadon, preservar as posições e a visão dos oito nadadores do #380. A leitura histórica de Habitats roda com `python3 -BS`. [Proteção de main](tools/stability/README.md#proteção-de-main) pendente de acesso administrativo no #376.
 
 **[IA B · Visão de Surf](docs/design/visao-surf/README.md)** · Após #379, aplicar [gen1-4-reserva-mochila](mods/hoenn/gen1-4-reserva-mochila/README.md) e [gen1-4-visao-surf](mods/hoenn/gen1-4-visao-surf/README.md). Normal `18373ea9` e Hard `f0b3fae8`. Preservar o sentido nativo 7 norte e 8 sul. Antes de reservar espaço, verificar [os intervalos e o teste Game Stability](tools/stability/README.md) do #376.
