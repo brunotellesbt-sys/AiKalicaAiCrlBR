@@ -36,9 +36,9 @@ O único alerta de curva nas 471 plantas foi Sea473 (0,1). Partindo de (1,0), as
 
 ## Pendências
 
-**Atualização do #376** · [A vista do estaleiro em Sea000 foi corrigida](../apoio-a-cameras-376/README.md). A tabela e a imagem abaixo registram a base do #374. Continuam abertas as outras três divisas nesta entrega.
+**Histórico do #374** · As quatro pendências abaixo foram resolvidas. O [#378](../apoio-a-cameras-376/README.md) corrigiu Sea000. O [#381](../vistas-376/README.md) corrigiu Sea040, Sea472 e Sea495. [Conferência dos saves das costas ampliadas](../apoio-a-retornos-376/README.md). A tabela e a imagem preservam a referência anterior.
 
-Quatro transições passaram na navegação, mas parte do cenário entra de uma vez. O canal continua aberto. Essas vistas precisam de uma solução que preserve a água jogável e os bancos gráficos do porto. Não estender os prédios sobre o trajeto de Surf.
+No #374, a navegação passou nas quatro transições, mas parte do cenário aparecia de repente. Ao editar os portos, preservar a água jogável e os bancos gráficos. Manter os prédios fora do trajeto de Surf.
 
 | Origem e destino | Trecho a conferir nos ZIPs de entrega |
 |---|---|
@@ -47,6 +47,6 @@ Quatro transições passaram na navegação, mas parte do cenário entra de uma 
 | Sea472 → Coast28, Seven Island | `atlas/Sea472-S-Coast28` |
 | Sea495 → Coast01, porto de Birth Island | `atlas/Sea495-S-Coast01` |
 
-Dois passos consecutivos na Normal atual, na ordem da tabela. À esquerda, o mar imediatamente antes da divisa. À direita, a chegada ao outro mapa.
+Dois passos consecutivos na Normal do #374, na ordem da tabela. À esquerda, o mar imediatamente antes da divisa. À direita, a chegada ao outro mapa.
 
 ![Quatro mudanças de cenário ao sul](abertas.png)

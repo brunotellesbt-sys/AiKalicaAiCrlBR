@@ -5,7 +5,11 @@ Pedido literal — “Corrige os dois de prioridade média logo”. Concluídas 
 - Normal `4fcd2d34d0ce7759fa136a13cb22acfa981e72b3a5ab4b212942f9eedb03c9ba`
 - Hard `ce377ee38c3d4971ae7f445b0fc4a659b71dc61bdcac7be7e5fcbd8008eff98f`
 
-O Porymap conferiu 11.741 arquivos. Por edição, o mGBA executou 240 travessias, a sessão de 30 menus e dez batalhas e a retomada das baterias antigas. [Capturas, saves e limites](../docs/design/vistas-376/README.md). O caminho lateral cresceu oito casas. A campanha inteira e os estados instantâneos de emuladores ficaram fora deste ensaio. Pendente de integração na main. Após a integração, comparar os dois downloads do Pages com o SHA256SUMS publicado.
+O Porymap conferiu 11.741 arquivos. Por edição, o mGBA executou 240 travessias, a sessão de 30 menus e dez batalhas e a retomada das baterias antigas. [Capturas, saves e limites](../docs/design/vistas-376/README.md). O caminho lateral cresceu oito casas. A campanha inteira e os estados instantâneos de emuladores ficaram fora deste ensaio. Integrado em `8c5e2e3`. [Ambos os downloads do Pages](../Aqui/apoio-a-retornos-376/pages.json) conferem com `roms/SHA256SUMS`.
+
+**[Apoio à IA A · Continue nas costas ampliadas](../Aqui/apoio-a-retornos-376/README.md)** · #376 após o #381. Normal `4fcd2d34` e Hard `ce377ee3` conferidas no Pages. Preservar a chamada em `0x46E036` e o destino `0x4724A0`. Em cada edição, 22 das 100 posições antigas mudam e as 180 atuais permanecem no lugar.
+
+Pedido literal — “Continue”. A IA A concluiu as câmeras de Seven Island, Sea040 e Sea495. O apoio verificou a migração de todas as posições em água das duas costas e fez cinco percursos adicionais por edição com SAVE, reinício e Continue. [Galeria](../docs/design/apoio-a-retornos-376/README.md) · [Teste de baterias](../tools/hoenn/test_gen1_4_retornos_376.py). Oito testes passaram. Sem alterações de ROM ou Porymap. As últimas duas linhas da [lista de Surf](../docs/AVISO-REVISAO-PORYMAP-SURF.md) ficaram documentadas pelos PRs #378 e #381. As 280 chamadas isoladas por edição não representam partidas completas. Consultar o #376 antes do próximo lote. A revisão das outras divisas permanece com a IA A.
 
 **[IA B · Treinadores e estabilidade #376](../docs/design/visao-surf/README.md)** · Sobre #379 (`d14274bf`), incluindo #378 e #377.
 

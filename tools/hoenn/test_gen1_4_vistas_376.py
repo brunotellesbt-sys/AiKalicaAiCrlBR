@@ -13,6 +13,7 @@ from PIL import Image
 
 from gen1_4_downloads import rom_at_layer
 from test_gen1_4_orla14 import index, ptr
+from test_gen1_4_retornos_376 import verify_continue, verify_saved_routes
 
 ROOT = Path(__file__).resolve().parents[2]
 MOD = ROOT / "mods/hoenn/gen1-4-vistas-376"
@@ -25,6 +26,7 @@ class Vistas(TestCase):
     def test_roms(self):
         for ed in ("Normal", "Hard"):
             with self.subTest(edition=ed):
+                verify_continue((ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes())
                 data = rom_at_layer(ROOT, ed, MOD.name)
                 base = BUILD["parent"](data, ed)
                 self.assertEqual(sha256(base).hexdigest(), META[ed]["parent_sha256"])
@@ -101,6 +103,7 @@ class Vistas(TestCase):
                 ROOT / f"Aqui/vistas-376/{ed}.zip"
             ) as z:
                 self.assertIsNone(z.testzip())
+                verify_saved_routes(z.read)
                 for batch, key in [
                     ("antes", "parent_sha256"),
                     ("depois", "rom_sha256"),
