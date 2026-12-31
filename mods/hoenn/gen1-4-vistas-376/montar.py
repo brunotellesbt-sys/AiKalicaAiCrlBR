@@ -13,7 +13,6 @@ ROOT = HERE.parents[2]
 sys.path[:0] = [str(ROOT / "tools/porymap"), str(ROOT / "tools/hoenn")]
 from editar import edit
 from mapa import pointer, prepare
-from migrar import differences, export, pair, save_pair
 from projeto import GRID
 
 BASE = HERE.parent / "gen1-4-visao-surf/manifest.json"
@@ -221,6 +220,9 @@ def assemble(source, hook):
 
 
 def build(base, out):
+    # Desfazer a camada BPS no teste isolado de habitats não usa imagens.
+    from migrar import differences, export, pair, save_pair
+
     expected = json.loads(BASE.read_bytes())
     original = pair(base)
     hook = run_path(str(HERE.parent / "gen1-4-praias/hooks.py"))["compile_hook"](

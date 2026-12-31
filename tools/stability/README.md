@@ -1,6 +1,6 @@
 # Game Stability
 
-A [rotina do GitHub Actions](../../.github/workflows/game-stability.yml) usa as ROMs finais do PR. A primeira etapa combina as reservas e os testes dos treinadores, da passagem entre bancos, do cais de Lavender, do inventário e das provas da Galactic. A segunda executa o mGBA nas duas edições. Arquivo ausente, asserções desativadas, divergência ou tempo esgotado interrompem a validação. A proteção da branch é configurada separadamente no GitHub.
+A [rotina do GitHub Actions](../../.github/workflows/game-stability.yml) usa as ROMs finais do PR. A primeira etapa confere o porto de Celadon e os habitats. Depois combina as reservas e os testes dos treinadores, da passagem entre bancos, do cais de Lavender, do inventário e das provas da Galactic. A segunda executa o mGBA nas duas edições. Arquivo ausente, asserções desativadas, divergência ou tempo esgotado interrompem a validação. A proteção da branch é configurada separadamente no GitHub.
 
 O [ensaio de câmeras](../../mods/hoenn/gen1-4-vistas-376/README.md) usa a entrada (8,0) em Coast23 e Coast01. Preserve (0,0) nos controles históricos. Os [arquivos das duas edições](../../Aqui/vistas-376/) incluem o relatório de estabilidade e as imagens do mesmo passo antes e depois da correção.
 
@@ -10,7 +10,8 @@ Na raiz do projeto com Python 3, Pillow, compilador C e libmgba-dev. Use uma pas
 
 ```sh
 export PYTHONPATH=tools/hoenn:tools/stability
-python3 -m unittest tools/stability/test_monitor.py tools/hoenn/test_gen1_4_passagem_segura.py tools/hoenn/test_gen1_4_visao_surf.py tools/hoenn/test_gen1_4_estabilidade_c.py tools/hoenn/test_gen1_4_cameras_376.py tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py
+python3 -m unittest tools.hoenn.test_gen1_4_porto_celadon.Porto.test_pier_and_harbor tools.hoenn.test_gen1_4_habitats_234.HabitatAlertTests.test_area_encounters_and_continue
+python3 -m unittest tools/stability/test_monitor.py tools/stability/test_require_check.py tools/hoenn/test_gen1_4_passagem_segura.py tools/hoenn/test_gen1_4_visao_surf.py tools/hoenn/test_gen1_4_estabilidade_c.py tools/hoenn/test_gen1_4_cameras_376.py tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py tools/hoenn/test_gen1_4_vistas_376.py
 cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/mgba.so
 python3 tools/stability/run.py /tmp/mgba.so Normal logs
 python3 tools/stability/run.py /tmp/mgba.so Hard logs
@@ -19,9 +20,29 @@ python3 tools/stability/run.py /tmp/mgba.so Hard logs
 ## Leitura dos relatórios
 
 - `374.json` identifica a ROM histórica reconstruída com os patches de volta. Antes da correção, a sequência esperada é 1, 2, 3, 4 e 5 buffers, com falha na quinta travessia. Apenas Sea120 e Sea440 devem exibir a tela de falta de memória. O mesmo teste rejeita essas falhas na edição final.
-- `final.json` identifica a ROM entregue, as oito séries e a sessão combinada. Dentro das subpastas, cada JSON inclui leituras do anel de blocos a intervalos de até oito quadros quando o heap existe, ações e coordenadas. `field` marca os pontos de conferência estáveis. Cabeçalhos de 16 bytes são contados à parte. O pico é amostrado. `allocation_errors` conta ocorrências observadas da tela de erro de AllocInternal, identificada pelo cabeçalho. Não mede pedidos internos que falhem silenciosamente entre amostras.
-- O contador temporário pode subir durante a troca. Deve voltar a zero em campo. O teste compara as voltas pelo mesmo lado após a estabilização. Em warp ou reinício, uma única leitura do cabeçalho preenchido com FF durante a limpeza fica anotada como `reset_after`. Uma segunda leitura consecutiva ou a mesma leitura no campo interrompe o teste.
+- `final.json` identifica a ROM entregue, as 20 séries de 30 travessias e a sessão combinada com 20 visitas ao barqueiro de Celadon. Dentro das subpastas, cada JSON inclui leituras do anel de blocos a intervalos de até oito quadros quando o heap existe, ações e coordenadas. `field` marca os pontos de conferência estáveis. Cabeçalhos de 16 bytes são contados à parte. O pico é amostrado. `allocation_errors` conta ocorrências observadas da tela de erro de AllocInternal, identificada pelo cabeçalho. Não mede pedidos internos que falhem silenciosamente entre amostras.
+- O contador temporário pode subir durante a troca. Deve voltar a zero em campo. O teste compara a memória livre e o maior bloco contíguo nas voltas pelo mesmo lado após a estabilização. Em warp ou reinício, uma única leitura do cabeçalho preenchido com FF durante a limpeza fica anotada como `reset_after`. Uma segunda leitura consecutiva ou a mesma leitura no campo interrompe o teste.
 - O mGBA avança sem esperar o tempo real. O roteiro copia as baterias de 24 insígnias e de Lilycove, ativa texto rápido, prepara cada início com warp e Repel e usa os controles do jogo para os passos, menus, lutas e SAVE. Não força o resultado das batalhas. Após cada Continue confere os dois slots da Flash, localização, Surf, equipe, insígnias, cinco bolsos, flags e variáveis acompanhadas.
+
+[Percursos e resultados por edição](../../Aqui/estabilidade-b/expansao/README.md) · Os 12 pares adicionais só entram na ROM atual. Em Four Island, a primeira entrada exige concluir a chamada e recuperar o controle. O teste recusa um deslocamento diferente do previsto ou uma conversa que não termina.
+
+## Proteção de main
+
+A execução do workflow e a regra de merge são independentes. Confira o estado atual com o GitHub CLI autenticado.
+
+```sh
+python3 tools/stability/require_check.py
+```
+
+Para ativar, uma conta com acesso de escrita em Administration no repositório precisa executar o comando abaixo. O workflow de PR não recebe essa permissão.
+
+```sh
+python3 tools/stability/require_check.py --apply
+```
+
+O script confere o sucesso do GitHub Actions na última versão de main. Se necessário, cria uma regra separada para `refs/heads/main`, vinculada ao aplicativo GitHub Actions, e consulta a regra efetiva. Preserva as proteções existentes. Se houver uma regra de mesmo nome com outra configuração, consulte as [regras do repositório](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/settings/rules).
+
+Para comprovar o bloqueio, use um PR aberto para main com falha real em Game Stability. Confira `gh pr checks NUMERO --required` e o motivo do bloqueio no painel de merge. Registre o PR, o commit e o resultado no #376. Os testes simulados do script não demonstram o bloqueio no servidor.
 
 ## Registro de endereços
 

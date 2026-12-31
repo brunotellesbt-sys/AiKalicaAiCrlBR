@@ -7,6 +7,10 @@ Pedido literal — “Corrige os dois de prioridade média logo”. Concluídas 
 
 O Porymap conferiu 11.741 arquivos. Por edição, o mGBA executou 240 travessias, a sessão de 30 menus e dez batalhas e a retomada das baterias antigas. [Capturas, saves e limites](../docs/design/vistas-376/README.md). O caminho lateral cresceu oito casas. A campanha inteira e os estados instantâneos de emuladores ficaram fora deste ensaio. Pendente de integração na main. Após a integração, comparar os dois downloads do Pages com o SHA256SUMS publicado.
 
+**[IA B · Segunda entrega de estabilidade #376](../Aqui/estabilidade-b/expansao/README.md)** · Pedido literal — “Perfeito bora começar, faz todo esse trabalho”.
+
+Base #381 (`8c5e2e3b`). Mantidos os hashes de Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Corrigidos o teste de Celadon e a importação de Pillow na leitura histórica de Habitats. Por edição, o mGBA reproduziu cinco falhas do #374 e passou por 600 travessias atuais, mais a sessão de quatro travessias, 30 menus, 20 visitas ao porto, dez batalhas e cinco SAVE e Continue. O GitHub recusou a criação da regra obrigatória com HTTP 403. [Ativação e prova de bloqueio](../tools/stability/README.md#proteção-de-main) pendentes.
+
 **[IA B · Treinadores e estabilidade #376](../docs/design/visao-surf/README.md)** · Sobre #379 (`d14274bf`), incluindo #378 e #377.
 
 Pedido literal — “RESOLVA ISSO DOS TRAINERS E DEPOIS ASSUMA A IA B. Comece os trabalhos”. Última instrução — “Continue”.

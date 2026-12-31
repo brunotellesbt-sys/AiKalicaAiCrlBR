@@ -51,9 +51,19 @@ jobs:
             /Aqui/estabilidade-c/*.zip
             /Aqui/alerta-visual-234/ia1/grupos.py
             /Aqui/passagem-segura/*.zip
+            /Porymap/Journey-Gen1-4.zip
+            /web/sevii-names.json
+            /mods/hoenn/gen1-4-ilhotas-surf/ilhas.tsv
+            /mods/hoenn/gen1-4-encontros/rotas.tsv
+            /Aqui/ia5-camaras-e-treino/habitats-234/
+            /Aqui/provas-ia2-gen1-4/Route106-Luffy1-*-atalho.sav
+            /Aqui/provas-gen1-4/ia3/fechamento/registro.tsv
       - name: Validar reservas, provas de campo e eventos
         run: |
-          python3 -m unittest -v tools/stability/test_monitor.py \
+          python3 -m unittest -v \
+            tools.hoenn.test_gen1_4_porto_celadon.Porto.test_pier_and_harbor \
+            tools.hoenn.test_gen1_4_habitats_234.HabitatAlertTests.test_area_encounters_and_continue
+          python3 -m unittest -v tools/stability/test_monitor.py tools/stability/test_require_check.py \
             tools/hoenn/test_gen1_4_passagem_segura.py tools/hoenn/test_gen1_4_visao_surf.py \
             tools/hoenn/test_gen1_4_estabilidade_c.py tools/hoenn/test_gen1_4_cameras_376.py \
             tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py \
