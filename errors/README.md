@@ -1,6 +1,8 @@
 # Registro de erros
 
-**[IA A e IA C · Famílias · #398](../docs/design/familias-385/README.md)** · Gen 1–4 Normal `a79ab90d` e Hard `ed970ecb`. O filtro geral bloqueava evoluções posteriores e duas formas regionais no Surf. A assinatura do Surf foi atualizada no monitor e a etapa de deslocamento de habitats passou a inicializar a sequência aleatória para reproduzir a passagem da Lost Cave. [Provas](../Aqui/familias-a-385/README.md).
+**[Fósseis de Hisui · #398](../docs/design/fosseis-hisui/README.md)** · Gen 1–4 Normal `6a3b4e91` e Hard `fc73ff5f`. Growlithe, Voltorb, Qwilfish e Sneasel de Hisui e suas evoluções saíram dos encontros selvagens. O museu de Pewter aceita os quatro novos fósseis. Os locais de entrega ainda serão escolhidos.
+
+**[Camada anterior · Famílias · #398](../docs/design/familias-385/README.md)** · Gen 1–4 Normal `a79ab90d` e Hard `ed970ecb`. O filtro geral bloqueava evoluções posteriores e duas formas regionais no Surf. A assinatura do Surf foi atualizada no monitor e a etapa de deslocamento de habitats passou a inicializar a sequência aleatória para reproduzir a passagem da Lost Cave. [Provas](../Aqui/familias-a-385/README.md).
 
 **[Histórico · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Leafeon só com Leaf Stone, Glaceon só com Ice Stone. Espeon de dia e Umbreon à noite a partir de 160 de amizade ao subir de nível. Feebas evolui ao subir para o nível 30 ou superior segurando Prism Scale. A beleza não interfere. [Regressão, compras e saves](../Aqui/evolucoes-a-385/README.md).
 

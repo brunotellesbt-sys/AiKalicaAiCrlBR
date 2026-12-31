@@ -2,9 +2,11 @@
 
 [Guia do jogador e galeria](../../docs/design/familias-385/README.md) · [Passagem da IA A no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8263709940) · [Camada e hashes](../../mods/hoenn/gen1-4-familias-385/manifest.json)
 
+Esta etapa documenta o commit `1e5bd2d`. Na [etapa seguinte do mesmo PR](../fosseis-hisui/README.md), Seafoam passa a oferecer Sneasel comum e a forma de Hisui depende do Talon Fossil.
+
 ## O que foi conferido
 
-Cada edição tem **49 casos na versão final e 12 na base**, usando uma cópia independente de `prisao/dezoito.sav` da [bateria de estabilidade](../estabilidade-c/). Os ZIPs preservam PNGs de 240 × 160, controles, estado da equipe, inventário e a bateria final de 128 KiB. As equipes e os itens iniciais foram preparados em RAM para isolar cada regra.
+Cada edição tem **49 casos na camada de famílias e 12 na base**, usando uma cópia independente de `prisao/dezoito.sav` da [bateria de estabilidade](../estabilidade-c/). Os ZIPs preservam PNGs de 240 × 160, controles, estado da equipe, inventário e a bateria final de 128 KiB. As equipes e os itens iniciais foram preparados em RAM para isolar cada regra.
 
 | Versão e casos por edição | Normal | Hard |
 |---|---|---|
@@ -36,7 +38,7 @@ A [regressão](../../tools/hoenn/test_gen1_4_familias_385.py) aplica `verify_cas
 
 ## Repetição
 
-Execute na raiz da revisão do #398 com Python, Pillow e libmgba-dev. Use pastas de saída novas. Para comparar com o #396, coloque as duas ROMs de `11d4071` em `/tmp/base-396` com os nomes publicados. Os arquivos em `roms/` devem corresponder ao manifesto do #398.
+Execute na raiz da revisão `1e5bd2d` do #398 com Python, Pillow e libmgba-dev. Use pastas de saída novas. Para comparar com o #396, coloque as duas ROMs de `11d4071` em `/tmp/base-396` com os nomes publicados. Os arquivos em `roms/` devem corresponder ao manifesto do #398.
 
 ```sh
 cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/mgba.so

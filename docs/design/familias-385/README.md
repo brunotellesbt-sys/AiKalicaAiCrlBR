@@ -45,7 +45,7 @@ A forma de Dudunsparce depende da personalidade do Dunsparce. Reiniciar e evolui
 
 - Procure **Wooper de Paldea** usando Surf na Rota 111, em Hoenn.
 - Procure **Corsola de Galar** usando Surf em Water Labyrinth, nas Ilhas Sevii.
-- Procure **Sneasel de Hisui** a pé no primeiro andar das Ilhas Seafoam.
+- Nas Ilhas Seafoam você encontra **Sneasel comum**. Growlithe, Voltorb, Qwilfish e Sneasel de Hisui agora dependem dos [quatro fósseis](../fosseis-hisui/README.md). Os locais de entrega ainda serão definidos.
 
 Esses locais foram conferidos na faixa de zero a cinco insígnias. O encontro é aleatório. As formas comuns de Wooper e Corsola continuam elegíveis.
 
@@ -83,7 +83,7 @@ Esses locais foram conferidos na faixa de zero a cinco insígnias. O encontro é
 
 ![Resumo das duas formas após abrir os saves](segmentos.png)
 
-**Capturas** · Encontro à esquerda e equipe após Continue à direita. Wooper de Paldea, Corsola de Galar e Sneasel de Hisui, nessa ordem.
+**Capturas da primeira versão do #398** · Wooper de Paldea e Corsola de Galar continuam disponíveis. A terceira linha registra Sneasel de Hisui antes da mudança. [Veja o encontro atual e a restauração](../fosseis-hisui/README.md).
 
 ![Três encontros selvagens e equipes após a captura](capturas.png)
 
