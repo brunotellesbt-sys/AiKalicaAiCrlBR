@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. `VAR_RESULT` podia manter um sucesso anterior. Perder com Eren iniciava a luta de Luffy e perder com Luffy iniciava Cyrus. Consultar `GetBattleOutcome` e filtrar os comandantes da sala 83.21 ao carregar os objetos. [Reprodução e provas](../Aqui/estabilidade-c/duplas/README.md).
+
 **[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Ao descer de Sea472, a câmera esperava a troca para exibir a ilha. Em Sea040 e Sea495, a câmera de chegada desenhava o porto sobre o canal. A [correção](../mods/hoenn/gen1-4-vistas-376/README.md) antecipa a encosta e separa os portos da passagem. Ao ampliar uma costa, conferir também a tabela física do Atlas. Sem esse ajuste, o recife pode bloquear a ida apesar de a volta funcionar. A regressão compara as capturas antigas e novas e testa os dois sentidos em ambas as edições.
 
 **[Continue em Coast23 e Coast01](../docs/design/apoio-a-retornos-376/README.md)** · O teste verifica se o jogador salvo acompanha a nova posição e se o slot antigo sobrevive ao novo SAVE. Em (7,0), a entrada passa para (15,0). A casa (0,1) do canal continua no lugar. O teste rejeita a troca inadvertida de bateria e o desvio da chamada de migração, mesmo com a rotina preservada no destino. [Reprodução](../Aqui/apoio-a-retornos-376/README.md).

@@ -49,6 +49,7 @@ jobs:
             /Aqui/mochila/*.zip
             /Aqui/estabilidade-b/mochila/*.zip
             /Aqui/estabilidade-c/*.zip
+            /Aqui/estabilidade-c/duplas/*.zip
             /Aqui/alerta-visual-234/ia1/grupos.py
             /Aqui/passagem-segura/*.zip
             /Porymap/Journey-Gen1-4.zip
@@ -65,6 +66,7 @@ jobs:
             tools.hoenn.test_gen1_4_habitats_234.HabitatAlertTests.test_area_encounters_and_continue
           python3 -m unittest -v tools/stability/test_monitor.py tools/stability/test_require_check.py \
             tools/hoenn/test_gen1_4_passagem_segura.py tools/hoenn/test_gen1_4_visao_surf.py \
+            tools/hoenn/test_gen1_4_duplas_galactic.py \
             tools/hoenn/test_gen1_4_estabilidade_c.py tools/hoenn/test_gen1_4_cameras_376.py \
             tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py \
             tools/hoenn/test_gen1_4_vistas_376.py

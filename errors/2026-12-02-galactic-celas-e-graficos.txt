@@ -12,3 +12,9 @@ Provas: Aqui/provas-ia2-gen1-4/galactic-final/comparacao.json, *-entrada.png, *-
 
 CORREÇÃO CANDIDATA APÓS O MERGE DO PR #134
 O cenário usa os slots de paleta 0–12 e as novas peças da prisão apontavam para 15. Mudei essas referências para 12, antes vazio e exclusivo desse tileset. A rotina das celas rodava antes da inicialização da grade. O Continue só reaplicava os blocos da janela local gravada, fora dos centros oeste e leste. Mudei a aplicação persistente para MAP_SCRIPT_ON_LOAD, depois da grade e da janela salvas. A atualização imediata após Giratina continua na cena. Prova nas duas ROMs candidatas: a colisão nos centros saiu de 3,3,3 para 0,0,0. Conferi as três celas caminhando, entrada nativa, saída, reentrada, SAVE e Continue, inclusive com baterias antigas. Candidatas, provas e hashes em mods/hoenn/gen1-4-postgame-repairs. A integração na pilha do player continua pendente.
+
+RETOMADA DA CAMPANHA · #385 · Normal a8d264d8 e Hard df8927e0
+
+Após vencer os 18 recrutas, perder com Eren ou Luffy avançava a missão. VAR_RESULT podia refletir um pré-requisito anterior. As duas cenas agora consultam o resultado real e voltam à entrada com a equipe recuperada na derrota. Na fase 1, o removeobject da transição ocorria antes de a câmera carregar Mars e Charon. O filtro da sala 83.21 passou a considerar a fase de cada dupla. Os gráficos e a abertura das celas permanecem iguais.
+
+Reprodução em Aqui/estabilidade-c/duplas/README.md. Nas duas edições, a retomada após SAVE no navio conservou a fase pendente. Depois de Giratina e das três orbes, a revisita não trouxe os personagens de volta.
