@@ -4,6 +4,12 @@ Pedido literal — “Continue. Mas olhe isso antes” com a captura de Hoenn (1
 
 Concluídos localmente os 40 testes de Game Stability e os três de condições do #394. Nas duas ROMs, o mGBA confirmou dez vitórias, cinco retomadas e 108 percursos de habitats por edição. [Provas](../docs/design/estabilidade-394/provas.zip). Próximo passo — conferir o resultado dos três grupos completos e de sea-routes no novo PR. As verificações locais de Hoenn cobriram a descoberta de 1.538 casos e a execução dos dois de habitats do #385. Nenhuma mudança nos binários ou nos workflows.
 
+**[IA C · Evoluções após combate](../docs/design/experiencia-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alterações nas ROMs.
+
+Pedido mais recente — “Continue”. [Reserva da IA C no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8258489468), base `0ea791f4`. Após os casos de menu do #394, conferi em cada edição 25 casos de EXP em 26 combates e um controle com Rare Candy. Todos passaram por SAVE e Continue. A Everstone permite a evolução de Kadabra. Corrigi o [guia do #389](../docs/design/evolucoes-385/README.md) e conferi o cancelamento pelo botão B.
+
+[Registros, limites e hashes](../Aqui/experiencia-c-385/README.md) e regressão `python3 -BS tools/hoenn/test_gen1_4_experiencia_c_385.py`. Os testes usam cópias preparadas. Cyndaquil ganhou um nível inteiro com Lucky Egg em duas vitórias. A campanha contínua e a divisão de EXP entre vários participantes continuam fora do lote. Para a próxima etapa, conferir o ganho de quem é trocado durante a luta e de quem ficou na reserva.
+
 **[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs.
 
 Pedido mais recente — “Continue”. [Aviso #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8254157184), base `cdd7ab09`. Após as 40 provas do #389, concluí [73 casos adicionais por edição](../Aqui/estabilidade-c/condicoes/README.md) no mGBA. Com equipes preparadas, 38 evoluções e 35 bloqueios esperados persistiram após SAVE e Continue em cada edição. O guia registra os limites de Pichu e Feebas e os dois destinos observados de Wurmple.
