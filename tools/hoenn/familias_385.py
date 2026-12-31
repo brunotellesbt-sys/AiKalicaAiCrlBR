@@ -41,3 +41,14 @@ for name, (stone, target) in STONES.items():
 for name in ("sirfetchd", "wyrdeer", "annihilape", "ursaluna", "cursola", "perrserker", "mr-rime", "clodsire"):
     case = CASES[name]
     CASES[name + "-abaixo"] = case._replace(level=case.level-1, target=case.source)
+
+# Com a lista natural de quatro golpes, é preciso escolher o que esquecer pelo menu.
+LEARNED = {"wyrdeer": 756, "annihilape": 815, "farigiraf": 814, "overqwil": 767,
+           "dudunsparce": 813, "tres-segmentos": 813}
+FULL = {name: CASES[name]._replace(move=0) for name in LEARNED if name != "tres-segmentos"}
+FULL["tres-segmentos"] = FULL["dudunsparce"]._replace(target=1374)
+
+BASE = {name: CASES[name]._replace(target=CASES[name].source) for name in (
+    "sirfetchd", "sylveon", "espeon", "umbreon", "wyrdeer", "annihilape",
+    "ursaluna", "dudunsparce", "cursola", "clodsire",
+)}

@@ -1,6 +1,8 @@
 # ROMs de Pokémon Journey
 
-**[IA A · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Leafeon só com Leaf Stone, Glaceon só com Ice Stone. Espeon de dia e Umbreon à noite a partir de 160 de amizade ao subir de nível. Feebas evolui ao subir para o nível 30 ou superior segurando Prism Scale. A beleza não interfere. [Montagem](../mods/hoenn/gen1-4-pedras-385/README.md) · [Provas](../Aqui/evolucoes-a-385/README.md)
+**[IA A e IA C · Famílias · #398](../docs/design/familias-385/README.md)** · Gen 1–4 Normal `a79ab90d` e Hard `ed970ecb`. Eevee usa oito pedras, incluindo Shiny Stone para Sylveon, Dawn Stone para Espeon e Dusk Stone para Umbreon. Feebas continua exigindo Prism Scale equipada ao subir para o nível 30 ou superior. [Provas das evoluções e capturas](../Aqui/familias-a-385/README.md).
+
+**[Histórico · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Leafeon só com Leaf Stone, Glaceon só com Ice Stone. Espeon de dia e Umbreon à noite a partir de 160 de amizade ao subir de nível. Feebas evolui ao subir para o nível 30 ou superior segurando Prism Scale. A beleza não interfere. [Montagem](../mods/hoenn/gen1-4-pedras-385/README.md) · [Provas](../Aqui/evolucoes-a-385/README.md)
 
 **[Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Normal `a8d264d8` e Hard `df8927e0`. Após perder, a equipe se recupera na entrada da prisão. A revanche começa pela dupla que venceu o jogador, inclusive depois de salvar e retomar. [Montagem](../mods/hoenn/gen1-4-duplas-galactic/README.md) · [Provas](../Aqui/estabilidade-c/duplas/README.md)
 

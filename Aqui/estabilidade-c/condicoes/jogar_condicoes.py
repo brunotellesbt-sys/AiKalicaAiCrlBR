@@ -15,6 +15,7 @@ SET_MOVE = 0x0820E739
 SET_CLOCK = 0x082055D9
 TIME_OF_DAY = 0x082055C1
 PERIOD = 0x030015A4
+MOVE_SUMMARY = 0x081E6051
 
 
 def projected_stats(b):
@@ -71,9 +72,9 @@ def context(b):
                 defesa=b.c.read16(PARTY + 92))
 
 
-def play(g, case):
+def play(g, case, prepare_team=prepare, *, keep_new=False):
     b = Bag(g)
-    prepare(b, case)
+    prepare_team(b, case)
     gender = b.native(GENDER, PARTY)
     initial = snapshot(b)
     setup = context(b)
@@ -90,7 +91,18 @@ def play(g, case):
     g.press(1, wait=35)
     observed = context(b)
     seen = False
+    choices = 0
+    selecting = False
     for _ in range(220):
+        # Na tela de substituição, evitar apagar o golpe que acabamos de aprender.
+        menu = g.c.read32(MAIN) == MOVE_SUMMARY
+        if keep_new and menu and not selecting:
+            g.press(0, 35, 0)
+            g.photo(f"golpe-{choices + 1}")
+            for _ in range(choices):
+                g.press(128, wait=15)
+            choices += 1
+        selecting = menu
         if g.c.read32(MAIN) == EVOLUTION and b.task(EVOLUTION_TASK):
             seen = True
         if b.task(BAG_INPUT) or (case.stone and b.task(PARTY_INPUT)):

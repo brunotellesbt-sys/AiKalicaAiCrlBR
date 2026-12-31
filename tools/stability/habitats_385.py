@@ -391,6 +391,8 @@ def run(lib, ed, dest):
                 if mode == "draws":
                     report["draws"], report["area_counts"] = draws(s, plan)
                 else:
+                    # Mesma partida reproduzível de draws e wild. O treinador da Lost Cave se desloca.
+                    s.seed_rng()
                     for lane in plan["lanes"]:
                         report["routes"].append([lane, travel(s, lane)])
             except Exception as exc:

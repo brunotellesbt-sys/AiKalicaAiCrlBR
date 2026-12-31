@@ -2,6 +2,8 @@
 
 As edições Normal e Hard usam as mesmas condições de evolução para o jogador. Os nomes em inglês abaixo são os que aparecem no menu.
 
+Veja também [as oito pedras de Eevee, as formas regionais e as duas formas de Dudunsparce](../familias-385/README.md).
+
 ## Evoluções sem troca
 
 **No nível 36**, Kadabra vira Alakazam, Machoke vira Machamp, Graveler vira Golem e Haunter vira Gengar. A Everstone impede a evolução de Machoke, Graveler e Haunter. **Kadabra é a exceção.** Para mantê-lo nessa forma, [aperte B durante a evolução](../experiencia-385/README.md).

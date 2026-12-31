@@ -1,6 +1,8 @@
 # Registro de erros
 
-**[IA A · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Leafeon só com Leaf Stone, Glaceon só com Ice Stone. Espeon de dia e Umbreon à noite a partir de 160 de amizade ao subir de nível. Feebas evolui ao subir para o nível 30 ou superior segurando Prism Scale. A beleza não interfere. [Regressão, compras e saves](../Aqui/evolucoes-a-385/README.md).
+**[IA A e IA C · Famílias · #398](../docs/design/familias-385/README.md)** · Gen 1–4 Normal `a79ab90d` e Hard `ed970ecb`. O filtro geral bloqueava evoluções posteriores e duas formas regionais no Surf. A assinatura do Surf foi atualizada no monitor e a etapa de deslocamento de habitats passou a inicializar a sequência aleatória para reproduzir a passagem da Lost Cave. [Provas](../Aqui/familias-a-385/README.md).
+
+**[Histórico · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Leafeon só com Leaf Stone, Glaceon só com Ice Stone. Espeon de dia e Umbreon à noite a partir de 160 de amizade ao subir de nível. Feebas evolui ao subir para o nível 30 ou superior segurando Prism Scale. A beleza não interfere. [Regressão, compras e saves](../Aqui/evolucoes-a-385/README.md).
 
 **[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. Sem PYTHONPATH, Hoenn perdia o módulo de habitats e sea-routes falhava por dependência. Na batalha 1884, faltando PP de Rock Smash, o teste usava Surf contra Water Absorb. Localizar a pasta de estabilidade pelo arquivo de teste e escolher Ice Beam antes de Surf. [Reprodução e capturas](../docs/design/estabilidade-394/README.md).
 

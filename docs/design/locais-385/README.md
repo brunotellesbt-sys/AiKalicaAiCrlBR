@@ -1,16 +1,18 @@
 # Eevee, Feebas e as pedras de evolução
 
-Nas edições Gen 1–4 Normal e Hard, a localização de Eevee não determina sua evolução. Para escolher Leafeon ou Glaceon, abra a mochila, selecione a pedra e use **USE** em Eevee. Para Espeon ou Umbreon, suba um nível no horário desejado.
+Na Gen 1–4 Normal e Hard, escolha **USE** na mochila para usar uma das [oito pedras de Eevee](../familias-385/README.md). Hora, local e amizade não interferem.
 
 | Destino | O que fazer | Onde conseguir o item |
 |---|---|---|
+| Flareon | Usar Fire Stone | Centro Pokémon de Fuchsia |
+| Vaporeon | Usar Water Stone | Centro Pokémon de Pacifidlog |
+| Jolteon | Usar Thunder Stone | Centro Pokémon de Mauville |
 | Leafeon | Usar Leaf Stone | Centro Pokémon de Pacifidlog |
 | Glaceon | Usar Ice Stone | Centro Pokémon de Lilycove |
-| Espeon | Subir um nível de dia com pelo menos 160 de amizade | Sem item |
-| Umbreon | Subir um nível à noite com pelo menos 160 de amizade | Sem item |
+| Sylveon | Usar Shiny Stone | Centro Pokémon de Pacifidlog |
+| Espeon | Usar Dawn Stone | Centro Pokémon de Mauville |
+| Umbreon | Usar Dusk Stone | Centro Pokémon de Cerulean |
 | Milotic | Equipar Prism Scale em Feebas e subir para o nível 30 ou superior | Centro Pokémon de Pewter |
-
-A amizade é avaliada **na subida de nível**. Nos testes, o Rare Candy levou Eevee de 155 para 159 ou de 156 para 160. Com 159 ele continuou Eevee. Com 160 virou Espeon ao meio-dia e Umbreon às 23h, inclusive com Charm. Isso vale também em Petalburg Woods e na sala de gelo de Shoal Cave.
 
 ## Como conseguir Milotic
 
@@ -22,7 +24,7 @@ No Centro Pokémon de Pewter, fale com o cientista e compre a **Prism Scale por 
 
 ![Feebas e Milotic nas duas edições](milotic.png)
 
-## Antes e depois da correção
+## Comparação histórica do #396
 
 À esquerda, a versão do #387. À direita, a versão do #396. Os dois lados mostram a equipe depois de subir um nível, salvar e continuar. Cada par usa a mesma espécie, nível e condição de evolução. O jogo sorteia o sexo e os atributos de cada exemplar.
 
@@ -32,9 +34,9 @@ No Centro Pokémon de Pewter, fale com o cientista e compre a **Prism Scale por 
 
 ![Comparação na Hard](hard.png)
 
-**Evoluções por amizade.** Espeon no bosque ao meio-dia na Normal e Umbreon na sala de gelo às 23h na Hard. Eevee chega a 160 de amizade nas duas situações.
+**Eevee no #398** · Shiny Stone, Dawn Stone e Dusk Stone. À esquerda está o resultado do #396 e à direita o resultado atual.
 
-![Eevee antes da subida e depois de continuar](amizade.png)
+![As três novas escolhas de Eevee](../familias-385/eevee.png)
 
 **Evoluções por pedra.** Leaf Stone na Normal e Ice Stone na Hard. Mesmo com 200 de amizade, a pedra escolhida determinou o resultado no nível 10.
 
@@ -48,7 +50,7 @@ Suba um nível em New Mauville para conseguir Magnezone ou Probopass. A sala de 
 
 ## Pedras e fornecedores
 
-Abra a mochila, escolha **USE** e selecione o Pokémon. A pedra é consumida na evolução e o nível permanece igual. As cinco pedras de Eevee funcionaram mesmo com 200 de amizade. Os fornecedores ficam nos [Centros Pokémon](../../itens-e-evolucoes.md).
+Abra a mochila, escolha **USE** e selecione o Pokémon. A pedra é consumida na evolução e o nível permanece igual. Os fornecedores ficam nos [Centros Pokémon](../../itens-e-evolucoes.md).
 
 | Pedra | Pokémon e destino | Cidade |
 |---|---|---|
@@ -59,10 +61,10 @@ Abra a mochila, escolha **USE** e selecione o Pokémon. A pedra é consumida na 
 | Ice Stone | Eevee → Glaceon | Lilycove |
 | Sun Stone | Gloom → Bellossom, Sunkern → Sunflora | Celadon |
 | Moon Stone | Nidorina → Nidoqueen, Nidorino → Nidoking, Clefairy → Clefable, Jigglypuff → Wigglytuff, Skitty → Delcatty | Mauville |
-| Shiny Stone | Togetic → Togekiss, Roselia → Roserade | Pacifidlog |
-| Dusk Stone | Murkrow → Honchkrow, Misdreavus → Mismagius | Cerulean |
-| Dawn Stone | Kirlia macho → Gallade, Snorunt fêmea → Froslass | Mauville |
+| Shiny Stone | Togetic → Togekiss, Roselia → Roserade, Eevee → Sylveon | Pacifidlog |
+| Dusk Stone | Murkrow → Honchkrow, Misdreavus → Mismagius, Eevee → Umbreon | Cerulean |
+| Dawn Stone | Kirlia macho → Gallade, Snorunt fêmea → Froslass, Eevee → Espeon | Mauville |
 
-A tabela mostra as evoluções entre as 493 espécies. Para Pikachu e Exeggcute, os resultados são da configuração regional testada, fora de Alola. A [Dawn Stone](../../../Aqui/estabilidade-c/condicoes/README.md) já havia sido verificada no #394.
+A tabela reúne 33 evoluções entre as 493 espécies e a evolução de Eevee para Sylveon. Para Pikachu e Exeggcute, os resultados são da configuração regional testada, fora de Alola. A [Dawn Stone](../../../Aqui/estabilidade-c/condicoes/README.md) já havia sido verificada no #394.
 
 [Capturas originais, saves e método](../../../Aqui/evolucoes-a-385/README.md) · [Outras evoluções por amizade e horário](../condicoes-385/README.md)

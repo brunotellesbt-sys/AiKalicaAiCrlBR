@@ -11,7 +11,9 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
-**[IA A · Eevee e Feebas · #396](docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Aplicar [gen1-4-pedras-385](mods/hoenn/gen1-4-pedras-385/README.md) depois de duplas-galactic. Preservar o #397 e montar a próxima camada sobre o par atualizado.
+**[IA A e IA C · Famílias · #398](docs/design/familias-385/README.md)** · Gen 1–4 Normal `a79ab90d` e Hard `ed970ecb`. Aplicar [gen1-4-familias-385](mods/hoenn/gen1-4-familias-385/README.md) após pedras-385. Preservar o seletor de evoluções, os golpes de Stantler e as exceções de Surf. A próxima camada deve partir deste par.
+
+**[Histórico · Eevee e Feebas · #396](docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Aplicar [gen1-4-pedras-385](mods/hoenn/gen1-4-pedras-385/README.md) depois de duplas-galactic. O #398 parte deste par e preserva o #397.
 
 **[IA C · Duplas da Galactic](docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Após vistas-376, aplicar [duplas-galactic](mods/hoenn/gen1-4-duplas-galactic/README.md). Preservar a leitura de `GetBattleOutcome` nas duas parcerias, os cinco intervalos do registro e as [provas de derrota e Continue](Aqui/estabilidade-c/duplas/README.md).
 
