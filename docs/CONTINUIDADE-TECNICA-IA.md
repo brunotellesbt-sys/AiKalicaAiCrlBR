@@ -1,3 +1,13 @@
+**[Surf de Fallarbor a Cinnabar](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `d7bfbf18` e Hard `7ba716a0`. Após #400, main `b8aef0a6`.
+
+Pedido literal do autor
+
+> Vc não teve cuidado com as transições. Fecharam a passagem entre fallabor e cinnabar, agora tem que dar a volta lá embaixo, o que não faz sentido nenhum, deveria ser uma rota só aquilo ali. Você duplicou mais uma rota de surf sem motivo. Eu havia pedido pra simplificar e não pra dificultar. Além do mais, porque tem duas filas de pedrinhas? Corrija. Agora. Todos os casos específicos que mencionei pra você. Depois vou analisar caso a caso se vocês fizeram mais besteiras.
+
+Concluído nas duas ROMs de `roms/` · A Rota 114 vira ao norte, as passagens paralelas na Rota 104 formam uma enseada e o barco de Cinnabar mantém o contorno no embarque, na saída e no Continue. [Camada e hashes](../mods/hoenn/gen1-4-passagem-fallarbor/manifest.json), [baterias e vistas](../Aqui/passagem-fallarbor/README.md), [Porymap](../Porymap/Journey-Gen1-4.zip). Cada edição completou 356 passos, seis migrações de bateria, o píer e os dois níveis do Atlas. Manter o teste em Game Stability.
+
+Limite e próximo passo · As provas cobrem os locais indicados, com nadadores do percurso já enfrentados. A validação no aparelho do autor e a integração na main continuam pendentes. Antes de outra camada, consultar #385, conferir o par de partida e reaplicar a montagem sobre a base integrada. A grade da cidade e os interiores de Blaine e do Mart permanecem com o Apoio A.
+
 **[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`.
 
 Pedidos literais do autor

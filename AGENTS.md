@@ -11,6 +11,8 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
+**[Surf de Fallarbor a Cinnabar](docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `d7bfbf18` e Hard `7ba716a0`. Aplicar [passagem-fallarbor](mods/hoenn/gen1-4-passagem-fallarbor/README.md) após #400. Preservar a curva norte da Rota 114, a continuidade da enseada da 104, as vistas da balsa e a migração do Continue. A cada mudança jogável, atualizar juntas as duas ROMs de `roms/`, as somas e as provas no mesmo PR.
+
 **[Apoio A · Pesca e evoluções fixas](docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`. Aplicar [gen1-4-mordida](mods/hoenn/gen1-4-mordida/README.md) após o #399. Preservar as duas falhas seguidas entre varas e no save. O terceiro lançamento válido garante mordida. A variável `0x404E` fica reservada à pesca. Não reintroduzir o seletor de evolução em Oak ou Birch.
 
 **[IA B · Cinnabar e AREA](docs/design/inicio-cinnabar/README.md)** · Gen 1–4 Normal `2a49eca6` e Hard `9b38145c`. Após o #398, aplicar [area-385](mods/hoenn/gen1-4-area-385/README.md) e [inicio-cinnabar](mods/hoenn/gen1-4-inicio-cinnabar/README.md). Preservar a origem 33, a casa de Cinnabar em (14,4), os dois interiores do grupo 96 e a abreviação de Circuit na seleção de Kanto. Manter os 56 ajustes de AREA e a pista da Route 103.

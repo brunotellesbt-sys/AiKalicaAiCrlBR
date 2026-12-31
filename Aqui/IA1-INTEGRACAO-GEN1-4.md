@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[Surf de Fallarbor a Cinnabar](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `d7bfbf18` e Hard `7ba716a0`. Na saída oeste da Rota 114, vire ao norte para Cinnabar. A enseada da Rota 104 tem uma só passagem. A balsa e o contorno do porto permanecem visíveis ao cruzar a divisa. [Montagem após #400](../mods/hoenn/gen1-4-passagem-fallarbor/README.md) e [provas](../Aqui/passagem-fallarbor/README.md).
+
 **[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`. Aplicar [gen1-4-mordida](../mods/hoenn/gen1-4-mordida/README.md) após o #399. Preservar as duas falhas seguidas entre varas e no save. O terceiro lançamento válido garante mordida. A variável `0x404E` fica reservada à pesca. Não reintroduzir o seletor de evolução em Oak ou Birch.
 
 **[IA B · Cinnabar e AREA](../docs/design/inicio-cinnabar/README.md)** · Gen 1–4 Normal `2a49eca6` e Hard `9b38145c`. Após o #398, aplicar [area-385](../mods/hoenn/gen1-4-area-385/README.md) e [inicio-cinnabar](../mods/hoenn/gen1-4-inicio-cinnabar/README.md). Preservar a origem 33, a casa de Cinnabar em (14,4), os dois interiores do grupo 96 e a abreviação de Circuit na seleção de Kanto. Manter os 56 ajustes de AREA e a pista da Route 103. [Partida nova, viagem e 119 registros da triagem](estabilidade-b/inicio-cinnabar/README.md). A entrega cobre estas duas frentes do #385. O próximo lote de pesca precisa partir deste par.
