@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`. Sorteios independentes permitiam três falhas seguidas e o tutor armazenava uma preferência regional. As três varas têm piso de 34% e garantem uma mordida após duas falhas válidas, inclusive ao trocar de vara. Os laboratórios mantêm Dragon Ascent e ignoram a preferência regional de saves antigos. [Reprodução no mGBA e limites](../Aqui/mordida/README.md).
+
 **[IA B · Cinnabar e AREA](../docs/design/inicio-cinnabar/README.md)** · Gen 1–4 Normal `2a49eca6` e Hard `9b38145c`. O menu de Kanto parava na décima opção e as tabelas terminavam na origem 32. A nova linha oferece Cinnabar e Back. O índice local é convertido só para Kanto. A casa habitual da ilha já tinha a revanche de Blaine. A sala de família conserva o script de visita e o de preparação da revanche. [Provas](../Aqui/estabilidade-b/inicio-cinnabar/README.md) da saída, Continue e barco. Em AREA, conferir o método, a espécie e o piso antes de mostrar um ponto. Um canal estreito ou submerso pode dar encontros válidos mesmo quando a busca de um par de células internas falha.
 
 **[Fósseis de Hisui · #398](../docs/design/fosseis-hisui/README.md)** · Gen 1–4 Normal `6a3b4e91` e Hard `fc73ff5f`. Growlithe, Voltorb, Qwilfish e Sneasel de Hisui e suas evoluções saíram dos encontros selvagens. O museu de Pewter aceita os quatro novos fósseis. Os locais de entrega ainda serão escolhidos.

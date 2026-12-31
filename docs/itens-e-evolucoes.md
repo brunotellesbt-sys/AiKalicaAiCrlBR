@@ -122,7 +122,7 @@ Na Gen 1–4, consulte a [tabela de evoluções especiais](design/evolucoes-385/
 | Zeraora Mega | Zeraorite |
 | Zygarde Mega | Zygardite |
 
-Rayquaza usa Dragon Ascent, sem pedra. Os tutores nos laboratórios de Oak e Birch ensinam esse golpe; pedem confirmação antes de substituir o quarto golpe quando não há espaço. Esses tutores também ajustam as condições regionais de evolução para Local, Alola, Galar ou Hisui, sem mudar a região da história.
+Rayquaza usa Dragon Ascent, sem pedra. Nos laboratórios de Oak e Birch, os tutores pedem confirmação antes de ensinar esse golpe, que pode substituir o quarto quando não há espaço. Na Gen 1–4, [as evoluções seguem requisitos fixos](design/mordida/README.md). A preferência regional de partidas antigas não altera o resultado. O seletor regional permanece apenas na Gen 1–9.
 
 Na Gen 1–4, a missão Galactic entrega Adamant Orb para Dialga, Lustrous Orb para Palkia e Griseous Orb para Giratina. A Gen 1–9 mantém Adamant Crystal, Lustrous Globe e Griseous Core.
 
