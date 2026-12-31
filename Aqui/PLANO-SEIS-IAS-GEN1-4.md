@@ -8,6 +8,8 @@
 >
 > Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
 
+**[IA A · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Aplicar [gen1-4-pedras-385](../mods/hoenn/gen1-4-pedras-385/README.md) depois de duplas-galactic. Preservar o #397 e montar a próxima camada sobre o par atualizado. [66 cenários e uma compra por edição](evolucoes-a-385/README.md).
+
 **[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. No #385, as duas edições passaram pelos 108 percursos de habitats e pela sessão de dez batalhas após corrigir o teste contra Poliwag. Preservar a verificação dos três grupos de Hoenn.
 
 **[IA C · Evoluções após combate](../docs/design/experiencia-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alterações nas ROMs. No #385, [25 casos de combate e um de menu por edição](experiencia-c-385/README.md) cobrem os 12 iniciais, Nincada, Onix, Kadabra e Haunter. A divisão de EXP entre participantes ainda precisa de conferência.

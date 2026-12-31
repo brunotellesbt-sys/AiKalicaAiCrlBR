@@ -43,7 +43,7 @@ CASES.update({
     "pichu-159": Case(172, 172, friendship=155),
     "pichu-160": Case(172, 25, friendship=156),
     "feebas-169": Case(349, 349, beauty=169),
-    "feebas-170": Case(349, 350, beauty=170),
+    "feebas-170": Case(349, 349, beauty=170),
     # Nesta ROM, o método 10 exige < 5 e o método 8 exige > 4.
     "wurmple-0": Case(265, 268, 6, digit=0),
     "wurmple-4": Case(265, 268, 6, digit=4),

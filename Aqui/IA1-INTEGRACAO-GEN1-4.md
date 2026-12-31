@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[IA A · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Aplicar [gen1-4-pedras-385](../mods/hoenn/gen1-4-pedras-385/README.md) depois de duplas-galactic. Preservar o #397 e montar a próxima camada sobre o par atualizado. [66 cenários e uma compra por edição](evolucoes-a-385/README.md).
+
 **[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. Sobre `96fc20bf`, manter a descoberta dos testes de habitats sem PYTHONPATH e a escolha de Ice Beam após o último PP de Rock Smash. As duas edições passaram pelo Game Stability local.
 
 **[IA C · Evoluções após combate](../docs/design/experiencia-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alterações nas ROMs. As [provas](experiencia-c-385/README.md) usam a camada `gen1-4-duplas-galactic`. Rodar `python3 -BS tools/hoenn/test_gen1_4_experiencia_c_385.py`. Manter a exceção de Kadabra no guia da Everstone.

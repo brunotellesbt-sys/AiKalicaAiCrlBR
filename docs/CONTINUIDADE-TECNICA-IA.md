@@ -1,3 +1,11 @@
+**[IA A · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`.
+
+Pedidos literais após “Continue” — “Não gostei disso. Quero que seja somente as pedras pra leafeon e glaceon. Umbreon e espeon seguem normal como o jogo já exigia, somente felicidade ao dia ou a noite. E feebas com shiny stone. Tem shiny stone no jogo né?” Depois, “Prefiro prism scale segurada no lvl 30. Melhor” e “Desconsidere beleza máxima.”
+
+[Atualização no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8263171214) sobre a main `ad5f77c` (#397). Leafeon só com Leaf Stone, Glaceon só com Ice Stone. Espeon de dia e Umbreon à noite a partir de 160 de amizade ao subir de nível. Feebas evolui ao subir para o nível 30 ou superior segurando Prism Scale. A beleza não interfere. Aplicar [gen1-4-pedras-385](../mods/hoenn/gen1-4-pedras-385/README.md) depois de duplas-galactic. Preservar o #397 e montar a próxima camada sobre o par atualizado.
+
+[Provas](../Aqui/evolucoes-a-385/README.md) de 66 casos por edição e compra em Pewter com SAVE e Continue no mGBA. A Shiny Stone de Pacifidlog continua servindo para Togetic e Roselia. Rodar `python3 -m unittest discover -s tools/hoenn -p 'test_gen1_4_*385.py'` para conferir as tabelas e as provas. Só os arquivos históricos registram Milotic por beleza. As equipes iniciais são preparadas em cópias de teste. A travessia integral da campanha e o trabalho de AREA seguem separados.
+
 **[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387.
 
 Pedido literal — “Continue. Mas olhe isso antes” com a captura de Hoenn (1), Game Stability e sea-routes. [Reserva no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8256121862), base `96fc20bf`. Corrigi a descoberta em `tools/hoenn/test_gen1_4_habitats_385.py` e a escolha entre Ice Beam e Surf na batalha 1884 em `tools/stability/run.py`, com regressão em `test_monitor.py`. Sea-routes depende dos três grupos de Hoenn.

@@ -1,6 +1,8 @@
 # Como evoluir por golpe, amizade, horário e outros requisitos
 
-Nas edições Gen 1–4 Normal e Hard, **Pichu evolui ao chegar a 160 de amizade na subida de nível**. Para Feebas, o limite é **170 de beleza**. A [Prism Scale](../evolucoes-385/README.md) continua disponível como outra forma de conseguir Milotic.
+Nas edições Gen 1–4 Normal e Hard, **Pichu evolui ao chegar a 160 de amizade na subida de nível**.
+
+Eevee evolui para Leafeon com Leaf Stone e Glaceon com Ice Stone. Para Milotic, Feebas precisa subir para o nível 30 ou superior com a Prism Scale equipada. Veja [onde comprar e como usar cada item](../locais-385/README.md).
 
 ## Golpes que precisam estar na lista
 
@@ -32,7 +34,7 @@ Nos casos abaixo, suba um nível no período indicado. Conferimos o dia às 12h 
 
 | Pokémon | Requisito | Dia | Noite |
 |---|---|---|---|
-| Eevee | Amizade de 160 ou mais, sem golpe de Fada | Espeon | Umbreon |
+| Eevee | Amizade de 160 ou mais | Espeon | Umbreon |
 | Budew | Amizade de 160 ou mais | Roselia | — |
 | Riolu | Amizade de 160 ou mais | Lucario | — |
 | Chingling | Amizade de 160 ou mais | — | Chimecho |
@@ -50,14 +52,6 @@ Nos casos abaixo, suba um nível no período indicado. Conferimos o dia às 12h 
 ## Antes e depois no mGBA
 
 À esquerda, a equipe antes do uso do item. À direita, a mesma equipe depois de salvar, reiniciar e escolher Continue. As telas vêm da mesma ROM em cada par. Os níveis baixos são de equipes preparadas para testar uma condição por vez. Os valores ocultos estão nos [registros das duas edições](../../../Aqui/estabilidade-c/condicoes/README.md).
-
-**Normal · Feebas com 169 de beleza sobe um nível e mantém a forma.**
-
-![Feebas nos níveis 10 e 11](feebas-169.png)
-
-**Normal · Com 170 de beleza, Feebas vira Milotic.**
-
-![Feebas antes e Milotic depois](feebas-170.png)
 
 **Normal · Eevee ao meio-dia.**
 
