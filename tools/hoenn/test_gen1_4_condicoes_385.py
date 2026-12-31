@@ -31,7 +31,8 @@ def verify_methods(rom):
         require(source, target, [(3, 160, 0), (2 if hour == 12 else 1, 3, 0)])
     for source, target, item, hour in TIMED_ITEMS.values():
         require(source, target, [(2 if hour == 12 else 1, 3, 0), (7, item, 0)])
-    require(349, 350, [(11, 170, 0)])
+    check(list(entries(rom, 349)) == [(1, 30, 350, [(7, 234, 0)])],
+          "Feebas exige apenas nível 30 e Prism Scale equipada")
     require(265, 266, [(8, 4, 0)], level=7)
     require(265, 268, [(10, 5, 0)], level=7)
     for target, condition in [(106, 4), (237, 5), (107, 6)]:
@@ -71,14 +72,15 @@ def verify_local_methods(rom):
     check(len(expected) == 31 and sorted(stones) == sorted(expected), "tabela de pedras")
     check(sorted(sites) == [
         (82, 1, 0, 462, [(18, 62, 0)]),
-        (133, 1, 0, 470, [(17, 24 * 256 + 11, 0)]),
-        (133, 1, 0, 471, [(17, 24 * 256 + 83, 0)]),
         (299, 1, 0, 476, [(18, 62, 0)]),
     ], "evoluções por local")
-    # A primeira evolução compatível vence. Com amizade suficiente o lugar perde prioridade.
-    eevee = [target for mode, _, target, _ in entries(rom, 133)
-             if mode == 1 and target in (196, 197, 470, 471)]
-    check(set(eevee[:2]) == {196, 197} and set(eevee[2:]) == {470, 471}, "prioridade de Eevee")
+    eevee = [row for row in entries(rom, 133) if row[2] in (196, 197, 470, 471)]
+    check(eevee == [
+        (1, 0, 196, [(3, 160, 0), (2, 3, 0)]),
+        (1, 0, 197, [(3, 160, 0), (1, 3, 0)]),
+        (3, 214, 470, []),
+        (3, 215, 471, []),
+    ], "amizade e horário de Eevee ou uso de Leaf Stone e Ice Stone")
     headers = run_path(str(ROOT / "Aqui/alerta-visual-234/ia1/grupos.py"))["map_headers"]
     sections = {(g, n): rom[h + 20] for g, n, h in headers(rom)}
     check({key for key, section in sections.items() if section == 62} ==
@@ -158,14 +160,18 @@ class Conditions(TestCase):
                 verify_local_methods(rom)
 
     def test_menu_and_continue(self):
-        self.check_archive(ARCHIVE, {name: (case, None) for name, case in CASES.items()})
+        # Só o arquivo histórico do #394 registra Milotic por beleza.
+        original = dict(CASES)
+        original["feebas-170"] = original["feebas-170"]._replace(target=350)
+        self.check_archive(ARCHIVE, {name: (case, None) for name, case in original.items()})
 
     def test_sites_and_stones(self):
         self.check_archive(LOCAL_ARCHIVE, LOCAL_CASES)
 
     def check_archive(self, archive, scenarios):
         for ed in ("Normal", "Hard"):
-            rom = rom_at_layer(ROOT, ed, LAYER)
+            layer = "gen1-4-pedras-385" if archive == LOCAL_ARCHIVE else LAYER
+            rom = rom_at_layer(ROOT, ed, layer)
             digest = sha256(rom).hexdigest()
             with ZipFile(PROOF / f"{ed}.zip") as z:
                 seed = z.read("prisao/dezoito.sav")

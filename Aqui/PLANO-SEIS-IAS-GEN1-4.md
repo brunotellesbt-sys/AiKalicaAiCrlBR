@@ -8,7 +8,7 @@
 >
 > Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
 
-**[IA A · Evoluções por local e pedras](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. Os [56 casos por edição](evolucoes-a-385/README.md) completam com o #394 as 31 combinações de pedras entre as 493 espécies. As quatro evoluções por local foram verificadas com Rare Candy. A experiência em combate continua fora deste lote.
+**[IA A · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Aplicar [gen1-4-pedras-385](../mods/hoenn/gen1-4-pedras-385/README.md) depois de duplas-galactic. Preservar o #397 e montar a próxima camada sobre o par atualizado. [66 cenários e uma compra por edição](evolucoes-a-385/README.md).
 
 **[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. No #385, as duas edições passaram pelos 108 percursos de habitats e pela sessão de dez batalhas após corrigir o teste contra Poliwag. Preservar a verificação dos três grupos de Hoenn.
 

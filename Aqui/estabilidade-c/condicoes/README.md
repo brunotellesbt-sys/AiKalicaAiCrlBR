@@ -2,6 +2,8 @@
 
 [Guia do jogador e galeria](../../../docs/design/condicoes-385/README.md) · [Aviso #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8254022293) · [Lote anterior](../evolucoes/README.md)
 
+As provas de Feebas com 169 e 170 de beleza registram a versão histórica do #394. Na [versão do #396](../../evolucoes-a-385/README.md), só a subida para o nível 30 ou superior com Prism Scale equipada produz Milotic.
+
 Base `cdd7ab09` (#393). A camada de ROM continua sendo `gen1-4-duplas-galactic`. Os arquivos do jogo e as provas do #389 foram preservados.
 
 | Edição | SHA-256 da ROM | SHA-256 das provas |

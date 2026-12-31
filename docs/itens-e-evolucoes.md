@@ -4,7 +4,7 @@ O fornecedor de cada Centro Pokémon abaixo vende as pedras obtidas em suas expe
 
 As evoluções por pedra do jogador continuam normais. Troca foi substituída por nível 36; troca com item, por nível 30 segurando o item. Os níveis mínimos 30/35/40 por força da evolução são uma regra adicional dos treinadores, não do jogador.
 
-Na Gen 1–4, o [guia de pedras e locais](design/locais-385/README.md) lista as 31 combinações, mostra a entrada da usina e explica quando a amizade de Eevee muda o resultado no bosque e na sala de gelo.
+Na Gen 1–4, use **Leaf Stone** em Eevee para obter Leafeon e **Ice Stone** para Glaceon. Para Espeon ou Umbreon, suba um nível com pelo menos 160 de amizade de dia ou à noite, respectivamente. Para Milotic, equipe **Prism Scale** em Feebas antes de subir para o nível 30 ou superior. Consulte o [guia de compras e das 31 evoluções por pedra](design/locais-385/README.md).
 
 Na Gen 1–4, consulte a [tabela de evoluções especiais](design/evolucoes-385/README.md) para ver qual item equipar, onde comprá-lo e como obter Shedinja e Mantine.
 

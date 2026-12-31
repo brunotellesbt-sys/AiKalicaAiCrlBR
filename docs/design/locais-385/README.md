@@ -1,29 +1,50 @@
-# Onde evoluir Eevee, Magneton e Nosepass
+# Eevee, Feebas e as pedras de evolução
 
-Nas edições Gen 1–4 Normal e Hard, a entrada de **New Mauville** já serve para evoluir Magneton e Nosepass. Para Eevee, confira a amizade antes de gastar um Rare Candy. Se quiser garantir Leafeon ou Glaceon, use a pedra correspondente pela mochila.
+Nas edições Gen 1–4 Normal e Hard, a localização de Eevee não determina sua evolução. Para escolher Leafeon ou Glaceon, abra a mochila, selecione a pedra e use **USE** em Eevee. Para Espeon ou Umbreon, suba um nível no horário desejado.
 
-| Evolução desejada | Onde subir um nível | Opção pela mochila |
+| Destino | O que fazer | Onde conseguir o item |
 |---|---|---|
-| Eevee → Leafeon | Dentro de Petalburg Woods, após entrar pela Rota 104 | Leaf Stone |
-| Eevee → Glaceon | Na sala de gelo de Shoal Cave, acessível na maré baixa | Ice Stone |
-| Magneton → Magnezone | Na entrada ou dentro de New Mauville, pela Rota 110 | Thunder Stone |
-| Nosepass → Probopass | Na entrada ou dentro de New Mauville, pela Rota 110 | Thunder Stone |
+| Leafeon | Usar Leaf Stone | Centro Pokémon de Pacifidlog |
+| Glaceon | Usar Ice Stone | Centro Pokémon de Lilycove |
+| Espeon | Subir um nível de dia com pelo menos 160 de amizade | Sem item |
+| Umbreon | Subir um nível à noite com pelo menos 160 de amizade | Sem item |
+| Milotic | Equipar Prism Scale em Feebas e subir para o nível 30 ou superior | Centro Pokémon de Pewter |
 
-Na coluna da esquerda, o personagem está a um passo da passagem. Na da direita, já pode usar o Rare Candy. De cima para baixo, as imagens mostram o bosque, a sala de gelo e a usina. Na caverna, use a escada de baixo à direita. A sala rochosa anterior ainda pertence a Shoal Cave, mas ali Eevee ficou como estava.
+A amizade é avaliada **na subida de nível**. Nos testes, o Rare Candy levou Eevee de 155 para 159 ou de 156 para 160. Com 159 ele continuou Eevee. Com 160 virou Espeon ao meio-dia e Umbreon às 23h, inclusive com Charm. Isso vale também em Petalburg Woods e na sala de gelo de Shoal Cave.
 
-![Entradas do bosque, da sala de gelo e da usina](entradas.png)
+## Como conseguir Milotic
 
-## Quando Eevee vira Espeon ou Umbreon
+No Centro Pokémon de Pewter, fale com o cientista e compre a **Prism Scale por 3.000**. Selecione **GIVE** e escolha Feebas. Se já chegou ao nível 30, equipe a escama e suba mais um nível. A evolução consome a escama. A beleza de Feebas não entra no cálculo. A Shiny Stone continua à venda em Pacifidlog para Togetic e Roselia.
 
-A amizade que conta é a que Eevee atinge **na subida de nível**. Com o mesmo conjunto de golpes, o resultado mudou por um ponto.
+![Compra da Prism Scale e entrega a Feebas no nível 29](pewter.png)
 
-| Amizade após subir | No bosque | Na sala de gelo |
-|---|---|---|
-| 159 | Leafeon | Glaceon |
-| 160 ao meio-dia | Espeon | Espeon |
-| 160 às 23h | Umbreon | Umbreon |
+**Da esquerda para a direita**, Feebas segurando a escama e Milotic no nível 30 após salvar e continuar. A primeira linha mostra a Normal e a segunda, a Hard.
 
-Nos testes com Rare Candy, Eevee passou de 155 para 159 ou de 156 para 160. A equipe de teste não conhecia golpe de Fada. Consulte também as [evoluções por amizade, golpes e horário](../condicoes-385/README.md).
+![Feebas e Milotic nas duas edições](milotic.png)
+
+## Antes e depois da correção
+
+À esquerda, a versão do #387. À direita, a versão do #396. Os dois lados mostram a equipe depois de subir um nível, salvar e continuar. Cada par usa a mesma espécie, nível e condição de evolução. O jogo sorteia o sexo e os atributos de cada exemplar.
+
+**Normal e Hard, nessa ordem.** Nas três linhas de cada edição, Eevee no bosque com 159 de amizade ao meio-dia, Eevee na sala de gelo com 159 de amizade às 23h e Feebas chegando ao nível 30 com 170 de beleza e sem escama.
+
+![Comparação na Normal](normal.png)
+
+![Comparação na Hard](hard.png)
+
+**Evoluções por amizade.** Espeon no bosque ao meio-dia na Normal e Umbreon na sala de gelo às 23h na Hard. Eevee chega a 160 de amizade nas duas situações.
+
+![Eevee antes da subida e depois de continuar](amizade.png)
+
+**Evoluções por pedra.** Leaf Stone na Normal e Ice Stone na Hard. Mesmo com 200 de amizade, a pedra escolhida determinou o resultado no nível 10.
+
+![Uso de Leaf Stone e Ice Stone](pedras.png)
+
+## Magneton e Nosepass
+
+Suba um nível em New Mauville para conseguir Magnezone ou Probopass. A sala de entrada já serve. Outra opção é usar a Thunder Stone. Os testes também cobriram a Rota 110 antes da porta, onde a subida de nível manteve as formas iniciais.
+
+![Evoluções na entrada da usina](usina.png)
 
 ## Pedras e fornecedores
 
@@ -44,22 +65,4 @@ Abra a mochila, escolha **USE** e selecione o Pokémon. A pedra é consumida na 
 
 A tabela mostra as evoluções entre as 493 espécies. Para Pikachu e Exeggcute, os resultados são da configuração regional testada, fora de Alola. A [Dawn Stone](../../../Aqui/estabilidade-c/condicoes/README.md) já havia sido verificada no #394.
 
-## Antes do item e depois de salvar e continuar
-
-**Petalburg Woods, Normal, ao meio-dia.** Leafeon com 159 de amizade na primeira linha e Espeon com 160 na segunda.
-
-![Eevee no bosque antes e depois do Rare Candy](bosque.png)
-
-**Sala de gelo, Hard, às 23h.** Glaceon com 159 de amizade na primeira linha e Umbreon com 160 na segunda.
-
-![Eevee na sala de gelo antes e depois do Rare Candy](gelo.png)
-
-**Pedras com 200 de amizade.** Leaf Stone na Normal e Ice Stone na Hard. Eevee permaneceu no nível 10.
-
-![Uso de Leaf Stone e Ice Stone](pedras.png)
-
-**Entrada de New Mauville.** Magneton na Normal e Nosepass na Hard.
-
-![Evoluções na entrada da usina](usina.png)
-
-[Capturas originais, saves e método](../../../Aqui/evolucoes-a-385/README.md)
+[Capturas originais, saves e método](../../../Aqui/evolucoes-a-385/README.md) · [Outras evoluções por amizade e horário](../condicoes-385/README.md)

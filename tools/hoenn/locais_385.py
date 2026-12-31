@@ -51,10 +51,25 @@ for name, source, target in (("magneton", 82, 462), ("nosepass", 299, 476)):
     CASES[name + "-entrada"] = (Case(source, target), ENTRANCE)
     CASES[name + "-interior"] = (Case(source, target), INTERIOR)
 
-for name, site, target in (("bosque", WOODS, 470), ("gelo", ICE, 471)):
+for name, site in (("bosque", WOODS), ("gelo", ICE)):
     CASES[name + "-fora"] = (Case(133, 133, friendship=100), Site(site.start))
-    CASES[name] = (Case(133, target, friendship=100), site)
+    CASES[name] = (Case(133, 133, friendship=100), site)
     for hour, label, evolution in ((12, "dia", 196), (23, "noite", 197)):
         # Nesta equipe o Rare Candy soma quatro pontos de amizade.
-        CASES[f"{name}-{label}-159"] = (Case(133, target, friendship=155, hour=hour), site)
+        CASES[f"{name}-{label}-159"] = (Case(133, 133, friendship=155, hour=hour), site)
         CASES[f"{name}-{label}-160"] = (Case(133, evolution, friendship=156, hour=hour), site)
+
+# O local não substitui a pedra nem interfere no horário. Testar também
+# um golpe de Fada (Charm) no recorte exclusivo das gerações 1 a 4.
+CASES.update({
+    "bosque-charm": (Case(133, 196, friendship=156, hour=12, move=204), WOODS),
+    "gelo-charm": (Case(133, 197, friendship=156, hour=23, move=204), ICE),
+    "feebas-beleza": (Case(349, 349, level=29, beauty=170), None),
+    "feebas-sem-escama": (Case(349, 349, level=29), None),
+    "feebas-abaixo": (Case(349, 349, level=28, held=234), None),
+    "feebas-escama": (Case(349, 350, level=29, held=234, beauty=0), None),
+    "feebas-acima": (Case(349, 350, level=30, held=234), None),
+    "feebas-outro-item": (Case(349, 349, level=29, held=218), None),
+    "feebas-shiny-stone": (Case(349, 349, stone=218), None),
+    "eevee-shiny-stone": (Case(133, 133, stone=218), None),
+})

@@ -1,6 +1,6 @@
 # Registro de erros
 
-**[IA A · Evoluções por local e pedras](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. Se Eevee virar Espeon ou Umbreon no bosque ou na sala de gelo, confira a amizade na subida. Com 159, prevaleceu o local. Com 160, prevaleceu o horário. Leaf Stone e Ice Stone funcionaram com 200. [Reprodução no mGBA](../Aqui/evolucoes-a-385/README.md).
+**[IA A · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`. Leafeon só com Leaf Stone, Glaceon só com Ice Stone. Espeon de dia e Umbreon à noite a partir de 160 de amizade ao subir de nível. Feebas evolui ao subir para o nível 30 ou superior segurando Prism Scale. A beleza não interfere. [Regressão, compras e saves](../Aqui/evolucoes-a-385/README.md).
 
 **[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. Sem PYTHONPATH, Hoenn perdia o módulo de habitats e sea-routes falhava por dependência. Na batalha 1884, faltando PP de Rock Smash, o teste usava Surf contra Water Absorb. Localizar a pasta de estabilidade pelo arquivo de teste e escolher Ice Beam antes de Surf. [Reprodução e capturas](../docs/design/estabilidade-394/README.md).
 
