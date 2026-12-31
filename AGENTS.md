@@ -1,5 +1,9 @@
 > [!IMPORTANT]
-> **[Aviso permanente #368 · Todas as IAs · PRs simultâneos](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368)**
+> **[Aviso permanente #368 · Todas as IAs · Início de trabalho e PRs simultâneos](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368)**
+>
+> **Antes de começar ou retomar qualquer tarefa**, leia os comentários recentes e os PRs abertos. Anuncie no aviso da tarefa sua identificação, a base de `main`, o objetivo e os arquivos ou áreas que vai alterar, mesmo sem PR. Se não houver aviso próprio, use o #368. Releia os comentários logo depois. Atualize o aviso ao mudar de escopo, parar ou entregar, indicando o que ficou livre e o que falta.
+>
+> **Se duas IAs assumirem a mesma tarefa**, avise imediatamente em novo comentário com os dois registros e a parte repetida. Quem anunciou primeiro continua. A outra IA compartilha o que apurou e anuncia outra pendência livre. Só dividam a mesma tarefa após confirmar no aviso a parte de cada IA e a ordem de integração.
 >
 > Antes de abrir ou atualizar um PR, sincronize a referência de `main`, leia os últimos registros das outras IAs e confira todos os PRs abertos, os arquivos em comum e as áreas em andamento. Repita a consulta imediatamente antes de publicar.
 >
