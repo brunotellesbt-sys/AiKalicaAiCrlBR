@@ -1,5 +1,7 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+**[IA C · Evoluções após combate](../docs/design/experiencia-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alterações nas ROMs. Em cada edição, o mGBA registrou [19 vitórias selvagens, sete contra o nadador e um controle com doce](experiencia-c-385/README.md). Cyndaquil chegou a Quilava em duas batalhas seguidas sem adiantar a EXP. Equipes preparadas fora da campanha contínua.
+
 **[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. Em [73 cópias independentes por edição](estabilidade-c/condicoes/README.md), usei Rare Candy ou Dawn Stone pelo menu. Os 38 casos de evolução e 35 sem mudança de espécie por edição passaram por SAVE e Continue. Equipes preparadas em RAM, fora da campanha contínua.
 
 **[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. Em cópias de `prisao/dezoito.sav`, preparei equipes e itens para [40 testes independentes](estabilidade-c/evolucoes/README.md) por edição. Cada caso inclui Rare Candy pelo menu, SAVE, reinício e Continue. Esses testes ficam separados da campanha contínua.
