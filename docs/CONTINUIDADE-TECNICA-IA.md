@@ -4,6 +4,12 @@ Pedidos do autor — “Já tem uma ia fazendo isso aqui. Uma pergunta, se comun
 
 O [inventário](../Aqui/divisas-376/divisas.tsv) cobre 282 divisas laterais. Em cada edição, 239 passagens de Surf e 29 a pé completaram 8.040 travessias no mGBA. As outras 14 estão fechadas. Conferidos seis retornos após Continue em Scene064 e 11.741 arquivos do Porymap. O [apoio](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376#issuecomment-8247038291) assumiu os sete pares verticais e a variação de 216 bytes no segundo contato das rotas 112 e 111. Preservar as leituras de `Aqui/divisas-376/sul-112/` e a reprovação dessa amostra adicional na Hard.
 
+**[Apoio à IA A · Sete pares de Dive e nove pontas](../docs/design/apoio-a-fechamento-376/README.md)** · #376 e #385 após #384 (`ee8fda6`). Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`, sem alterações de ROM ou Porymap.
+
+Pedido literal — “Da pra acabar o trabalho da ia a logo? Acho que falta pouco.”
+
+Concluídos os dois itens de apoio. Por edição, 244 travessias verticais com 12 retornos após Continue, oito trajetos de Surf e conferência da 42 desativada. Confirmada a liberação da Torre Miragem nas 30 voltas à Rota 112. [Provas, hashes e reprodução](../Aqui/apoio-a-fechamento-376/README.md) e [teste](../tools/hoenn/test_gen1_4_fechamento_376.py). Passaram 12 testes locais e a comparação de 11.741 arquivos do Porymap. A prova usa partidas preparadas. No [#385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385), a IA A assumiu o cruzamento dos 671 IDs e a casa 17.0 da Rota 104. A IA B integra a distinção entre fases ao monitor. Aguardar os registros dessas frentes antes de declarar a conclusão conjunta.
+
 **[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Após o #380, aplicar [gen1-4-vistas-376](../mods/hoenn/gen1-4-vistas-376/README.md). Preservar as câmeras de Seven Island, as grades de Coast23 e Coast01, os três pares de conexões, o índice espacial do Atlas e o Continue. A entrada norte de cada costa agora chega a (8,0).
 
 Pedido literal — “Corrige os dois de prioridade média logo”. Concluídas a entrada de Seven Island e as duas sobreposições de porto do #376. Base #380 (`2ae02222`). O PR inclui o par em roms/, SHA256SUMS, projeto Porymap e BPS reversíveis.

@@ -4,6 +4,8 @@
 
 **[Continue em Coast23 e Coast01](../docs/design/apoio-a-retornos-376/README.md)** · O teste verifica se o jogador salvo acompanha a nova posição e se o slot antigo sobrevive ao novo SAVE. Em (7,0), a entrada passa para (15,0). A casa (0,1) do canal continua no lugar. O teste rejeita a troca inadvertida de bateria e o desvio da chamada de migração, mesmo com a rotina preservada no destino. [Reprodução](../Aqui/apoio-a-retornos-376/README.md).
 
+**[Torre Miragem no contato sul 112 ↔ 111](../docs/design/apoio-a-fechamento-376/README.md)** · Conferir a tarefa e o bloco de 200 bytes antes de atribuir a variação de 216 bytes a um vazamento. Se a placa da rota ainda estiver ativa, o bloco liberado pode ficar separado. Exigir a restauração em repouso e manter a reprovação de uma alocação retida na 112. O teste do #384 continua guardando o alerta inicial da Hard.
+
 **[Código da mochila em banco gráfico](../mods/hoenn/gen1-4-reserva-mochila/README.md)** · O Porymap regenerado a partir do #379 aceitava uma mudança indevida em tiles.png. Comparar o banco de 16 KiB em 0x1FD8000 com o #378. A reserva da IA A em 0x10D680 recebe os 544 bytes. O Game Stability rejeita a sobreposição anterior e compara as cinco bolsas nas provas novas.
 
 **[IA B · Celadon e Habitats no #381](../Aqui/estabilidade-b/expansao/README.md)** · O teste de Celadon comparava três nadadores com as coordenadas anteriores ao #380. Agora confere os oito eventos nas ROMs e no Porymap. A regressão de Habitats com `python3 -BS` falhava ao importar Pillow pelo exportador. Carregar o exportador apenas em `build()` preserva a leitura isolada. O Game Stability inclui ambos os casos e mede 20 divisas. Regra de merge pendente por HTTP 403.
