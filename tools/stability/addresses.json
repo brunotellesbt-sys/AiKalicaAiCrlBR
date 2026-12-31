@@ -575,5 +575,70 @@
         "sha256": "8cd9c7b814b61d09e85ce6a145bd2881256a6965d3114b227065067b88e95c64"
       }
     ]
+  },
+  "gen1-4-area-385": {
+    "owner": "IA B / #385",
+    "requires": [
+      "gen1-4-fosseis-hisui"
+    ],
+    "ranges": [
+      {
+        "name": "Destinos de AREA",
+        "space": "ROM",
+        "start": "0x90495c",
+        "size": 20312,
+        "sha256": "3c8416fc8188ab557401cff3fe0a7807c1ba4c7364660bccf11d2834944edc87"
+      },
+      {
+        "name": "Dica de Masquerain",
+        "space": "ROM",
+        "start": "0x411e55",
+        "size": 38,
+        "sha256": "1193b191511ab2a93424d6b17db6f038bb4e1aaeee8595ec0f35db2856c1d8a2"
+      }
+    ]
+  },
+  "gen1-4-inicio-cinnabar": {
+    "owner": "IA B / #385",
+    "requires": [
+      "gen1-4-area-385"
+    ],
+    "ranges": [
+      {
+        "name": "Seleção de Circuit e chegadas",
+        "space": "ROM",
+        "start": "0x1331500",
+        "size": 560,
+        "sha256": "f71cef9ed27b3a967ac7ed99994c2b2aaa5a4c137d84b39ae075f6345d39132a"
+      },
+      {
+        "name": "Eventos da casa de Cinnabar",
+        "space": "ROM",
+        "start": "0x1331730",
+        "size": 372,
+        "sha256": "8270bd1225ec9c1b5299f8f046d509b84487caaf81d4c4534137e3a11cbedb85"
+      },
+      {
+        "name": "Origens de família e grade de Kanto",
+        "space": "ROM",
+        "start": "0x1331ac0",
+        "size": 576,
+        "sha256": "ee0deecad482e1db63c27c085f5b2c609257287e6b80a28a26fc268238d21017"
+      },
+      {
+        "name": "Sala e quarto em Cinnabar",
+        "space": "ROM",
+        "start": "0x153f1b8",
+        "size": 8,
+        "sha256": "cebcc4ec07b14f7d0ee0ed5b4a07b9ec8a49e221f7802daba084eb2f37014784"
+      },
+      {
+        "name": "Professor e mãe em Circuit e Cinnabar",
+        "space": "ROM",
+        "start": "0x51af00",
+        "size": 44,
+        "sha256": "d1d879c14d324d590a21fee8d5427e4d72696fc30ce23a248ac467c36c3f0a88"
+      }
+    ]
   }
 }

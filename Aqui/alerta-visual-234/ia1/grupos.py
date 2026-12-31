@@ -43,6 +43,8 @@ def map_headers(data):
                         count = 108  # continuação de Circuit Town e nove interiores
                         if any(data[start + 432:start + 436]):
                             count = 110  # sala e quarto no terceiro andar
+                            if any(data[start + 440:start + 448]):
+                                count = 112  # sala e quarto de Cinnabar
             layouts = pointer(data, 0x9B5EC)
             for n in range(7, min(14, count)):
                 head = pointer(data, start + n * 4)

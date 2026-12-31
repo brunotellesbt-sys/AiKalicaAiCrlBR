@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Casa de Cinnabar](../docs/design/inicio-cinnabar/README.md)** · A porta (14,4) de J489 ainda leva a 96.53. Apenas na origem 33 o jogo carrega a sala 96.110 e o quarto 96.111, que compartilham J442 e J443 com Viridian. Para editar só Cinnabar, separe o layout antes de alterar o piso. O mar, a fachada e as conexões continuam iguais.
+
 **[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. J1593 usa os bancos da ilha. J1171 e J1632 passaram a ter 16 colunas. O [ZIP](Journey-Gen1-4.zip) inclui as conexões recíprocas. A [montagem](../mods/hoenn/gen1-4-vistas-376/README.md) também sincroniza a câmera e as coordenadas do Atlas.
 
 **[Surf em Hoenn](../mods/hoenn/gen1-4-curvas-surf/README.md)** · J9 e J1525 receberam 62 ajustes de elevação. J7 e J43 receberam dez acabamentos com altura e colisão preservadas. A montagem da câmera complementa as quatro grades. Normal `96d43b34` e Hard `fd2c4eaa` após #373.
@@ -16,9 +18,9 @@
 
 **[Mata de Dewford](../docs/design/mata-dewford/README.md)** · Gen 1–4 Normal `24ae6799` e Hard `8b219531`. Após o #358, aplicar [`gen1-4-mata-dewford`](../mods/hoenn/gen1-4-mata-dewford/README.md). O [projeto](Journey-Gen1-4.zip) atualiza apenas (59, 19) de J22. A continuação da mata e da encosta fora da grade aparece nas capturas do mGBA.
 
-**[Praia de Dewford](../docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `e958f883` e Hard `26425e7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](../mods/hoenn/gen1-4-dewford-praia/README.md). O [projeto](Journey-Gen1-4.zip) inclui as [150 células editadas](../mods/hoenn/gen1-4-dewford-praia/grade.tsv) e o banco da praia. A conferência das duas ROMs cobre 2.127 mapas, 1.751 layouts e 10.672 eventos.
+**[Praia de Dewford](../docs/design/dewford-praia/README.md)** · Gen 1–4 Normal `e958f883` e Hard `26425e7e`. Após o #357, aplicar [`gen1-4-dewford-praia`](../mods/hoenn/gen1-4-dewford-praia/README.md). O [projeto](Journey-Gen1-4.zip) inclui as [150 células editadas](../mods/hoenn/gen1-4-dewford-praia/grade.tsv) e o banco da praia. A conferência das duas ROMs cobre 2.129 mapas, 1.751 layouts e 10.672 eventos.
 
-**L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `f9cae2ff` e Hard `ca681f42`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md). O [projeto](Journey-Gen1-4.zip) mantém os 2.127 mapas, 1.751 layouts e 10.672 eventos. Ver as [148 alterações de terreno](../mods/hoenn/gen1-4-rota90/grade.tsv).
+**L1 · [Rota 90 e Artisan Cave](../docs/design/rota90/README.md)** · Gen 1–4 Normal `f9cae2ff` e Hard `ca681f42`. Após o #356, aplicar [`gen1-4-rota90`](../mods/hoenn/gen1-4-rota90/README.md). O [projeto](Journey-Gen1-4.zip) mantém os 2.129 mapas, 1.751 layouts e 10.672 eventos. Ver as [148 alterações de terreno](../mods/hoenn/gen1-4-rota90/grade.tsv).
 
 **L1 · [Surf no sul de Hoenn](../docs/design/sul-hoenn/README.md)** · Gen 1–4 Normal `3b04876d` e Hard `c92da857`. Após o #355, aplicar [`gen1-4-sul-hoenn`](../mods/hoenn/gen1-4-sul-hoenn/README.md). Manter J1573 no banco de Hoenn. Preservar seis passagens em J42 ↔ J1503 e J263 ↔ J1580 ↔ J1570. A metade leste de J1580 forma a curva da 91. J1576–J1579 ficam sem conexões para compatibilidade com saves. Manter fechadas as saídas antigas de J9, J44 e J319.
 
@@ -168,11 +170,11 @@ Abra `CeladonCity_Frlg` em (46, 36). A conexão ao sul leva a `JourneyCeladonCha
 
 | Dados ativos compartilhados por Normal e Hard | Quantidade |
 | --- | ---: |
-| Mapas em 100 grupos | 2.127 |
+| Mapas em 100 grupos | 2.129 |
 | Layouts distintos, com grades e bordas | 1.751 |
 | Conjuntos gráficos no editor | 186 |
-| Conexões entre mapas | 1.774 |
-| Objetos, portas, gatilhos de posição e eventos de cenário | 5.148 + 3.368 + 680 + 1.476 |
+| Conexões entre mapas | 1.772 |
+| Objetos, portas, gatilhos de posição e eventos de cenário | 5.170 + 3.373 + 683 + 1.480 |
 | Pontos de retorno após derrota | 43 |
 | Tabelas nativas de encontros | 654 |
 | Listas da campanha em `journey/` | 1.007 + 1.821 |
@@ -199,6 +201,6 @@ Base [806c4fa](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/commit/806c4
 | Hard | `0e728a352ffabbdeaf2912c5ad8023d7498fe5cd87b7f93256ef6519e479f4e0` |
 | Journey-Gen1-4.zip | `c53fbe2a8e728efabcbab0fd8d5406fc769f8d8521d794bf5b2e53df4ea49e0a` |
 
-O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.127 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
+O [teste de integração](../tools/porymap/test_campanha.py) pede ao Porymap os nomes dos 2.129 mapas e altera apenas o bit de colisão da célula (1, 1) do mapa 96.8 em uma cópia descartável. O teste exige que as duas ROMs de ensaio difiram das originais exclusivamente nesse bit. Nenhuma mudança do ensaio integra as ROMs distribuídas.
 
 A [verificação do GitHub](../.github/workflows/porymap.yml) compara os 11.741 arquivos da exportação atual com o pacote e testa Ctrl+S em uma tela virtual isolada. Para reproduzir com Xvfb, xauth e xdotool instalados, rode `PORYMAP_CTRL_S=1 python3 -m unittest discover -s tools/porymap -v`. Sem essa variável, o teste usa a API do Porymap sem desktop. A verificação automática cobre o conteúdo enviado ao GitHub. Alterações mantidas apenas em uma cópia local dependem da entrega pela IA autora.
