@@ -1,3 +1,9 @@
+**[IA A · Divisas com troca de banco gráfico](../docs/design/divisas-376/README.md)** · Base #383 (`7e16103`). Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`, preservadas.
+
+Pedidos do autor — “Já tem uma ia fazendo isso aqui. Uma pergunta, se comuniquem sempre por aviso quando forem começar um trabalho” e “O que mais tem pra você fazer? Faça?”. O [aviso #368](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368) e o início de AGENTS.md orientam a anunciar cada tarefa e comunicar sobreposições. A IA B entregou Celadon e habitats no #382.
+
+O [inventário](../Aqui/divisas-376/divisas.tsv) cobre 282 divisas laterais. Em cada edição, 239 passagens de Surf e 29 a pé completaram 8.040 travessias no mGBA. As outras 14 estão fechadas. Conferidos seis retornos após Continue em Scene064 e 11.741 arquivos do Porymap. O [apoio](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376#issuecomment-8247038291) assumiu os sete pares verticais e a variação de 216 bytes no segundo contato das rotas 112 e 111. Preservar as leituras de `Aqui/divisas-376/sul-112/` e a reprovação dessa amostra adicional na Hard.
+
 **[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Após o #380, aplicar [gen1-4-vistas-376](../mods/hoenn/gen1-4-vistas-376/README.md). Preservar as câmeras de Seven Island, as grades de Coast23 e Coast01, os três pares de conexões, o índice espacial do Atlas e o Continue. A entrada norte de cada costa agora chega a (8,0).
 
 Pedido literal — “Corrige os dois de prioridade média logo”. Concluídas a entrada de Seven Island e as duas sobreposições de porto do #376. Base #380 (`2ae02222`). O PR inclui o par em roms/, SHA256SUMS, projeto Porymap e BPS reversíveis.
