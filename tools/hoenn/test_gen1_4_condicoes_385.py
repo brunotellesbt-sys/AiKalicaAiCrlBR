@@ -27,7 +27,7 @@ def verify_methods(rom):
         require(source, target, [(19, move, 0)] + ([(38, 8, 0)] if source == 439 else []))
     for source, target in FRIENDS.values():
         require(source, target, [(3, 160, 0)])
-    for source, target, hour in [*TIMED_FRIENDS.values(), (133, 196, 12), (133, 197, 23)]:
+    for source, target, hour in TIMED_FRIENDS.values():
         require(source, target, [(3, 160, 0), (2 if hour == 12 else 1, 3, 0)])
     for source, target, item, hour in TIMED_ITEMS.values():
         require(source, target, [(2 if hour == 12 else 1, 3, 0), (7, item, 0)])
@@ -69,18 +69,20 @@ def verify_local_methods(rom):
         elif case.gender is not None:
             conditions = [(0, case.gender, 0)]
         expected.append((case.source, case.stone, case.target, conditions))
-    check(len(expected) == 31 and sorted(stones) == sorted(expected), "tabela de pedras")
+    expected.extend([(133, 220, 196, []), (133, 219, 197, [])])
+    check(len(expected) == 33 and sorted(stones) == sorted(expected), "tabela de pedras")
     check(sorted(sites) == [
         (82, 1, 0, 462, [(18, 62, 0)]),
         (299, 1, 0, 476, [(18, 62, 0)]),
     ], "evoluções por local")
-    eevee = [row for row in entries(rom, 133) if row[2] in (196, 197, 470, 471)]
+    eevee = [row for row in entries(rom, 133) if row[2] in (700, 196, 197, 470, 471)]
     check(eevee == [
-        (1, 0, 196, [(3, 160, 0), (2, 3, 0)]),
-        (1, 0, 197, [(3, 160, 0), (1, 3, 0)]),
+        (3, 218, 700, []),
+        (3, 220, 196, []),
+        (3, 219, 197, []),
         (3, 214, 470, []),
         (3, 215, 471, []),
-    ], "amizade e horário de Eevee ou uso de Leaf Stone e Ice Stone")
+    ], "pedras de Eevee")
     headers = run_path(str(ROOT / "Aqui/alerta-visual-234/ia1/grupos.py"))["map_headers"]
     sections = {(g, n): rom[h + 20] for g, n, h in headers(rom)}
     check({key for key, section in sections.items() if section == 62} ==
@@ -136,7 +138,7 @@ def verify_case(case, log):
         check(mon["golpes"] == [case.move, 0, 0, 0] and
               case.move in log["retorno"]["equipe"][0]["golpes"], "golpe conhecido")
     if case.friendship is not None:
-        gain = 0 if case.stone else 4
+        gain = 0 if case.stone else (3 if case.friendship >= 200 else 4)
         check(setup["amizade"] == case.friendship and observed["amizade"] == case.friendship + gain, "amizade")
     if case.beauty is not None:
         check(setup["beleza"] == observed["beleza"] == case.beauty, "beleza")
