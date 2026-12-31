@@ -11,6 +11,8 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
+**[IA C · Duplas da Galactic](docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Após vistas-376, aplicar [duplas-galactic](mods/hoenn/gen1-4-duplas-galactic/README.md). Preservar a leitura de `GetBattleOutcome` nas duas parcerias, os cinco intervalos do registro e as [provas de derrota e Continue](Aqui/estabilidade-c/duplas/README.md).
+
 **[IA A · Entradas de Surf](docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Após o #380, aplicar [gen1-4-vistas-376](mods/hoenn/gen1-4-vistas-376/README.md). Preservar as câmeras de Seven Island, as grades de Coast23 e Coast01, os três pares de conexões, o índice espacial do Atlas e o Continue. A entrada norte de cada costa agora chega a (8,0).
 
 **[IA B · Game Stability após #381](Aqui/estabilidade-b/expansao/README.md)** · Manter as 20 divisas, a chamada de Four Island e o cancelamento no porto. Em Celadon, preservar as posições e a visão dos oito nadadores do #380. A leitura histórica de Habitats roda com `python3 -BS`. [Proteção de main](tools/stability/README.md#proteção-de-main) pendente de acesso administrativo no #376.

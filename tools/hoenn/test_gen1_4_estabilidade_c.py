@@ -44,7 +44,7 @@ def slots(raw):
     return backup, active
 
 
-def verify_state(slot, state, n, prizes, *, old=False):
+def verify_state(slot, state, n, prizes, *, old=False, phase=0):
     data = slot[1]
     block = data[PAYLOAD:]
 
@@ -67,7 +67,7 @@ def verify_state(slot, state, n, prizes, *, old=False):
         check(var(num) == state[key], key)
     # O primeiro Continue migra o layout v11. Os saves seguintes já têm o layout da ROM.
     check(var(0x40DC) == (11 if old else state["geometria"]), "versão do mapa")
-    check(state["galactic"] == (7 if any(prizes) else 0), "fase da missão")
+    check(state["galactic"] == (7 if any(prizes) else phase), "fase da missão")
     check(block[564] == len(state["equipe"]) == 6, "tamanho da equipe")
     party = block[568:1168]
     check(sha256(party).hexdigest() == state["equipe_sha256"], "dados da equipe")

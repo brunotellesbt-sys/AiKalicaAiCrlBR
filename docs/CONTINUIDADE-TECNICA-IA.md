@@ -1,3 +1,9 @@
+**[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`.
+
+Pedido do autor — “Considerando que tem trabalho sendo feito agora, assuma alguma parte aí que falta e faz logo, apenas siga a regra de avisos.” Primeiro item de campanha do [#385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8247159228). Base do #384 sincronizada com #386. Aplicar [duplas-galactic](../mods/hoenn/gen1-4-duplas-galactic/README.md) após vistas-376.
+
+A derrota com Eren ou Luffy agora mantém a fase 0 ou 1. Recuperar a equipe na entrada da prisão e ocultar os comandantes já vencidos ao voltar. As [provas](../Aqui/estabilidade-c/duplas/README.md) cobrem erro, retorno, passagem pelo navio, revanche, entrega única e revisita nas duas edições. Mantidos os testes da mochila e os registros de mapas. Ainda falta a campanha contínua desde New Game no par final.
+
 **[IA A · Divisas com troca de banco gráfico](../docs/design/divisas-376/README.md)** · Base #383 (`7e16103`). Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`, preservadas.
 
 Pedidos do autor — “Já tem uma ia fazendo isso aqui. Uma pergunta, se comuniquem sempre por aviso quando forem começar um trabalho” e “O que mais tem pra você fazer? Faça?”. O [aviso #368](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368) e o início de AGENTS.md orientam a anunciar cada tarefa e comunicar sobreposições. A IA B entregou Celadon e habitats no #382.

@@ -1,5 +1,7 @@
 # IA 2 · Primeiras partidas Gen 1–4
 
+**[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Em cópias do save com os 18 recrutas derrotados, testamos uma derrota com cada parceiro, recuperação na entrada, saída pelo navio e três reinícios por percurso. A revanche retomou a dupla pendente. [Percursos, preparação dos PS e provas](estabilidade-c/duplas/README.md).
+
 **[Circuit Town · B2](b2-circuit-town/README.md)** · Em ambas as edições, conferimos a ida e a volta em x=42/43, os dois interiores, a seleção no Atlas 1× e 2×, a balsa via Pallet e o SAVE com reinício. O Continue da B1 manteve a posição e abriu o Atlas em Circuit Town.
 
 **21/12 · L2 · [Curva de Cinnabar](../mods/hoenn/gen1-4-curva-cinnabar/README.md)** · Após o #334, Normal `b7f3af2b` e Hard `de14c088`. Duas pedras a menos acima do ginásio. Manter a diagonal e o Continue em 0x154BC00.

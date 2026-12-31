@@ -388,5 +388,49 @@
         "sha256": "1d5266d97d23b4c477850225e155f55d6eace1c58831129e6d489f09422c7a3b"
       }
     ]
+  },
+  "gen1-4-duplas-galactic": {
+    "owner": "IA C / campanha Galactic",
+    "requires": [
+      "gen1-4-vistas-376",
+      "gen1-4-reserva-mochila"
+    ],
+    "ranges": [
+      {
+        "name": "Resultado e retorno à prisão",
+        "space": "ROM",
+        "start": "0x10d8a0",
+        "size": 32,
+        "sha256": "2a148791b5045d940ee5be59b2afcf8c2f0c49be2071049c40c6464d773d80b6"
+      },
+      {
+        "name": "Dupla com Eren",
+        "space": "ROM",
+        "start": "0x3eddf6",
+        "size": 11,
+        "sha256": "1609c7608cffa809cc960132d48fd1f6d3d4accbcfffbd4c26ac67a468158fca"
+      },
+      {
+        "name": "Dupla com Luffy",
+        "space": "ROM",
+        "start": "0x3ede65",
+        "size": 11,
+        "sha256": "1609c7608cffa809cc960132d48fd1f6d3d4accbcfffbd4c26ac67a468158fca"
+      },
+      {
+        "name": "Visibilidade por fase da prisão",
+        "space": "ROM",
+        "start": "0x175246",
+        "size": 24,
+        "sha256": "3bcfd8d660e00151e48c714626bc320c3b5afc99db94f5f8583c271c491cff75"
+      },
+      {
+        "name": "Filtro dos personagens da prisão",
+        "space": "ROM",
+        "start": "0x17529a",
+        "size": 8,
+        "sha256": "bb60fd565c4629b31090840f4147733034da46645e63f8899cb7108a6b003365"
+      }
+    ]
   }
 }

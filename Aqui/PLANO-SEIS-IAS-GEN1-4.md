@@ -8,6 +8,8 @@
 >
 > Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
 
+**[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Primeiro item de campanha do #385 conferido nas duas edições. [Derrota com cada parceiro, Continue e revanche](estabilidade-c/duplas/README.md). A campanha contínua com origens diferentes continua pendente.
+
 **[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. A encosta e o Poké Mart de Seven Island aparecem ao chegar pelo norte. Na Rota 12 e em Birth Harbor, o canal de Surf passa livre ao lado dos portos. [Testes de ida, volta e Continue](../mods/hoenn/gen1-4-vistas-376/README.md).
 
 **[Apoio à IA A · Continue nas costas ampliadas](../Aqui/apoio-a-retornos-376/README.md)** · #376 após o #381. Normal `4fcd2d34` e Hard `ce377ee3` conferidas no Pages. Preservar a chamada em `0x46E036` e o destino `0x4724A0`. Em cada edição, 22 das 100 posições antigas mudam e as 180 atuais permanecem no lugar.
