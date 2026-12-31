@@ -1,6 +1,7 @@
 """Proteger a ponte, a casa e os dois braços do canal nas ROMs Gen 1–4."""
 
 import json
+import sys
 from hashlib import sha256
 from pathlib import Path
 from runpy import run_path
@@ -12,6 +13,9 @@ from PIL import Image
 from gen1_4_downloads import rom_at_layer
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools/porymap"))
+from campanha import Campaign
+
 PACK = ROOT / "mods/hoenn/gen1-4-porto-celadon"
 PROOF = ROOT / "Aqui/ia5-camaras-e-treino/porto-celadon"
 M = run_path(str(PACK / "montar.py"))
@@ -98,14 +102,22 @@ class Porto(TestCase):
                 json.loads(z.read(f"data/maps/JourneyCeladon{k}/map.json"))
                 for k in ("Channel", "Harbor")
             ]
-            # Quatro encontros originais e quatro da expansão das ilhotas.
+            # IDs locais 1–4 originais e 5–8 das ilhotas. A visão mudou no #380.
             swimmers = channel["object_events"]
             self.assertEqual(
-                [(e["journey_local_id"], e["x"], e["y"]) for e in swimmers],
-                [(1, 11, 24), (2, 21, 35), (3, 15, 51), (4, 42, 61),
-                 (5, 17, 19), (6, 28, 31), (7, 23, 44), (8, 22, 62)],
+                [(e["journey_local_id"], e["x"], e["y"], e["movement_type"],
+                  int(e["trainer_sight_or_berry_tree_id"])) for e in swimmers],
+                [(1, 11, 24, "MOVEMENT_TYPE_10", 7), (2, 21, 35, "MOVEMENT_TYPE_9", 4),
+                 (3, 15, 51, "MOVEMENT_TYPE_10", 3), (4, 42, 60, "MOVEMENT_TYPE_8", 5),
+                 (5, 17, 19, "MOVEMENT_TYPE_8", 4), (6, 28, 32, "MOVEMENT_TYPE_8", 5),
+                 (7, 25, 44, "MOVEMENT_TYPE_8", 4), (8, 22, 62, "MOVEMENT_TYPE_7", 5)],
             )
             self.assertTrue(all(e["trainer_type"] == "TRAINER_TYPE_1" for e in swimmers))
+            for ed in ("Normal", "Hard"):
+                with self.subTest(edition=ed):
+                    data = (ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes()
+                    game = Campaign(data)
+                    self.assertEqual(game.map((96, 9))["object_events"], swimmers)
             self.assertEqual(
                 [npc["graphics_id"] for npc in room["object_events"]],
                 ["OBJ_EVENT_GFX_49"],

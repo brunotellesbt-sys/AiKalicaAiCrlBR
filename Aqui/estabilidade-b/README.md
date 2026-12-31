@@ -1,5 +1,7 @@
 # IA B · Primeira entrega do aviso #376
 
+[Segunda entrega após #381 · 20 divisas, eventos e regras de integração](expansao/README.md)
+
 [Normal](Normal.zip) · [Hard](Hard.zip) · [Roteiro e limites da medição](../../tools/stability/README.md) · [Código do monitor](../../tools/stability/run.py)
 
 Base de integração do #379, com a correção de Lavender do #378. O par final contém [a realocação da mochila](../../mods/hoenn/gen1-4-reserva-mochila/README.md) e os [nadadores](../visao-surf/README.md). O tratamento da memória temporária já vem do #375.

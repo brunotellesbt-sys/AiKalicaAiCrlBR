@@ -26,6 +26,24 @@ OOM = {"Sea120-Sea124", "Sea440-Sea441"}
 # Primeiros 128 pixels das oito linhas de "SRC/MALLOC.C:104" no #374.
 MALLOC_HEADER = "6b4f8fc0ec0cc0eda79ff7ea3a3613a5ffa383a4e382f2009e53b0a3a6c13819"
 
+# Portos, ilhas, rotas com troca de tileset e canais estreitos da ROM atual.
+# Cada entrada indica as teclas de ida e volta e as duas casas na fronteira.
+EXTRA = {
+    "Celadon-Vermilion": ("LO", [96, 9, 51, 61], [37, 5, 0, 21]),
+    "Celadon-Cycling": ("SN", [96, 9, 18, 69], [96, 12, 66, 0]),
+    "Sea224-FourIsland": ("NS", [92, 24, 4, 0], [37, 15, 12, 39]),
+    "Sea417-EverGrande": ("OL", [94, 17, 0, 5], [0, 8, 39, 74]),
+    "Sea425-Sea452": ("OL", [94, 25, 0, 19], [94, 52, 0, 4]),
+    "Scene074-Sea451": ("OL", [94, 27, 0, 14], [94, 51, 2, 4]),
+    "Sea006-Sea005": ("OL", [90, 6, 0, 4], [95, 33, 13, 4]),
+    "Sea022-Scene004": ("LO", [90, 22, 19, 5], [90, 26, 0, 5]),
+    "Scene014-ThreeIsland": ("NS", [90, 66, 3, 0], [37, 49, 13, 26]),
+    "Sea081-Coast25": ("OL", [90, 81, 0, 5], [90, 91, 7, 4]),
+    "Cave08-Sea124": ("SN", [90, 95, 14, 35], [91, 24, 18, 0]),
+    "Scene016-Sea115": ("SN", [90, 98, 20, 27], [91, 15, 8, 0]),
+}
+FINAL_CASES = {**CASES, **EXTRA}
+
 
 def heap(c):
     """Anel de blocos do alocador. Contar os cabeçalhos separadamente."""
@@ -113,9 +131,9 @@ class Session:
                 else:
                     self.interrupted = 0
 
-    def verify(self, expected, *, pending=True):
+    def verify(self, expected, *, pending=True, surf=True):
         row = self.sample(True)
-        if not row["control"] or not row["surf"] or row["position"] != expected:
+        if not row["control"] or row["surf"] != surf or row["position"] != expected:
             raise ValueError(f"Controle, Surf ou posição incorreta. Esperado {expected}, obtido {row}")
         if pending and row["pending"]:
             raise ValueError(f"Buffers pendentes {row['pending']}")
@@ -168,10 +186,69 @@ def stable(samples):
     # Comparar o mesmo lado, já estabilizado, também no último ciclo.
     if any(r["free"] < samples[1]["free"] for r in samples[2:]):
         raise ValueError("Perda de memória livre no retorno ao mesmo estado")
+    if any(r["largest"] < samples[1]["largest"] for r in samples[2:]):
+        raise ValueError("Redução do maior bloco de memória livre")
+
+
+def first_arrival(s, target):
+    """Na primeira chegada a Four Island a chamada move o jogador para oeste."""
+    s.action = "arrival"
+    if s.g.unlocked() or s.position() != target:
+        raise ValueError("Chamada inesperada ou ausente em Four Island")
+    for _ in range(16):
+        s.g.press(2, 3, 75)
+        if s.g.unlocked():
+            break
+    s.verify([*target[:2], target[2] - 1, target[3]])
+    s.move("L")
+
+
+def harbor(s):
+    """Entrar a pé, conversar, cancelar a viagem e voltar ao mesmo ponto."""
+    outside = [96, 9, 22, 15]
+    lobby = [96, 10, 11, 14]
+    counter = [96, 10, 15, 12]
+    s.action = "setup"
+    s.g.warp(tuple(outside[:2]), *outside[2:])
+    s.frames(100, 0)
+    initial = s.verify(outside, surf=False)
+    before = progress(s)
+    entrances, exits, dialogs = [], [], []
+    for _ in range(20):
+        s.action = "enter"
+        s.g.press(64, 16, 270)
+        entrances.append(s.verify(lobby, surf=False))
+        for key in "NNLLLL":
+            s.move(key)
+        ready = s.verify(counter, surf=False)
+        s.action = "ferry"
+        s.g.press(1, 2, 110)
+        if s.g.unlocked():
+            raise ValueError("Barqueiro não iniciou o diálogo")
+        s.g.press(1, 2, 110)
+        menu = s.sample()
+        if menu["control"] or menu["position"] != counter or menu["used"] <= ready["used"]:
+            raise ValueError("Menu de destinos ausente")
+        s.action = "cancel"
+        s.g.press(2, 2, 110)
+        closed = s.verify(counter, surf=False)
+        if closed["free"] < ready["free"]:
+            raise ValueError("Memória retida após cancelar a viagem")
+        dialogs.append(closed)
+        for key in "OOOO":
+            s.move(key)
+        s.action = "exit"
+        s.g.press(128, 54, 290)
+        exits.append(s.verify(outside, surf=False))
+        if exits[-1]["free"] < initial["free"] or progress(s) != before:
+            raise ValueError("Memória ou progresso alterado na saída do porto")
+    for series in (entrances, dialogs, exits):
+        stable(series)
+    return dict(visits=len(exits), cancellations=len(dialogs), free=exits[-1]["free"])
 
 
 def cross(lib, rom, seed, tmp, out, name, old):
-    directions, a, b = CASES[name]
+    directions, a, b = (CASES if old else FINAL_CASES)[name]
     if not old and name in ("Sea040-Coast23", "Sea495-Coast01"):
         b = [*b[:2], 8, 0]  # Faixa de água entre a entrada e o cais.
     s = Session(lib, rom, seed, tmp, out)
@@ -180,6 +257,8 @@ def cross(lib, rom, seed, tmp, out, name, old):
         s.warp(a)
         for i in range(5 if old else 30):
             s.move(directions[i % 2])
+            if name == "Sea224-FourIsland" and i == 0:
+                first_arrival(s, b)
             steps.append(s.verify((b, a)[i % 2], pending=not old))
         if old:
             raise ValueError("A falha histórica não foi reproduzida")
@@ -198,7 +277,8 @@ def cross(lib, rom, seed, tmp, out, name, old):
                 return dict(s.close(name, str(exc)), steps=5, blue=blue)
         s.close(name, str(exc))
         raise
-    return dict(s.close(name), steps=len(steps))
+    return dict(s.close(name), steps=len(steps),
+                free_on_return=steps[-1]["free"], largest_on_return=steps[-1]["largest"])
 
 
 def progress(s):
@@ -305,6 +385,8 @@ def mixed(lib, rom, tmp, out, ed):
         saves.append(s.save(pos, tmp / "first.sav"))
         if before != progress(s):
             raise ValueError("Progresso mudou no primeiro Continue")
+        port = harbor(s)
+        print(ed, "porto", port, flush=True)
         for trainer, start, key, target in DUELS:
             s.warp(start)
             s.move(key)
@@ -329,7 +411,7 @@ def mixed(lib, rom, tmp, out, ed):
         s.close("mixed", str(exc))
         raise
     return dict(s.close("mixed"), menus=len(controls), battles=len(battles),
-                saves=saves, progress=before)
+                saves=saves, progress=before, harbor=port)
 
 
 def run(args):
@@ -341,6 +423,8 @@ def run(args):
         raise ValueError("Asserções ou bateria indisponíveis")
     if len(CASES) != 8 or len(CASES.keys() - CONTROL) != 5:
         raise ValueError("Cobertura do #375 incompleta")
+    if len(FINAL_CASES) != 20 or len(EXTRA) != 12:
+        raise ValueError("Cobertura das rotas atuais incompleta")
     validate(ROOT, args.edition)
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -348,7 +432,7 @@ def run(args):
         regression.write_bytes(rom_at_layer(ROOT, args.edition, "gen1-4-curvas-surf"))
         for old, file, label in [(True, regression, "374"), (False, rom, "final")]:
             report = {"rom": sha256(file.read_bytes()).hexdigest(), "cases": {}}
-            for name in CASES:
+            for name in (CASES if old else FINAL_CASES):
                 if old and name in CONTROL:
                     continue
                 result = cross(args.lib, file, seed, tmp, root / label, name, old)

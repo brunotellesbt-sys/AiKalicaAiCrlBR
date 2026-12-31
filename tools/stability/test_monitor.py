@@ -10,7 +10,7 @@ from unittest.mock import Mock
 from gen1_4_downloads import rom_at_layer
 from test_gen1_4_mochila import inventory
 from registry import FILE, NATIVE, events, ranges, validate
-from run import HEAD, ROOT, SIZE, START, TEMP, heap, stable
+from run import FINAL_CASES, HEAD, ROOT, SIZE, START, TEMP, first_arrival, heap, stable
 
 
 class Monitor(TestCase):
@@ -57,11 +57,32 @@ class Monitor(TestCase):
             heap(core)
 
     def test_retained_buffers_and_growth(self):
-        settled = [{"free": v, "pending": 0} for v in (300, 250, 250)]
+        settled = [{"free": v, "largest": v, "pending": 0} for v in (300, 250, 250)]
         stable(settled)
-        for row in ({"free": 250, "pending": 1}, {"free": 200, "pending": 0}):
+        for change in (dict(pending=1), dict(free=200, largest=200), dict(largest=125)):
             with self.assertRaises(ValueError):
-                stable(settled + [row])
+                stable(settled + [dict(settled[-1], **change)])
+
+    def test_distinct_crossings(self):
+        pairs = set()
+        for keys, start, end in FINAL_CASES.values():
+            self.assertIn(keys, ("LO", "OL", "NS", "SN"))
+            pair = frozenset((tuple(start[:2]), tuple(end[:2])))
+            self.assertEqual(len(pair), 2)
+            self.assertNotIn(pair, pairs)
+            pairs.add(pair)
+        self.assertEqual(len(pairs), 20)
+
+    def test_arrival_event(self):
+        s = Mock()
+        s.position.return_value = [37, 15, 12, 39]
+        s.g.unlocked.side_effect = [False, False, True]
+        first_arrival(s, s.position())
+        s.verify.assert_called_once_with([37, 15, 11, 39])
+        s.move.assert_called_once_with("L")
+        s.g.unlocked.side_effect = [True]
+        with self.assertRaisesRegex(ValueError, "Chamada"):
+            first_arrival(s, s.position())
 
     def test_duplicates(self):
         row = dict(map="Sea120", x="5", y="8", id="1810")
