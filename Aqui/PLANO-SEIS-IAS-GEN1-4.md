@@ -16,6 +16,8 @@
 
 **[Apoio à IA A · Mergulho, Surf e Torre Miragem](../docs/design/apoio-a-fechamento-376/README.md)** · #385 após #384. Os sete pares verticais passaram na Normal `4fcd2d34` e na Hard `ce377ee3`. As nove pontas têm decisão por coordenada. Preservar a antiga Rota 42 desativada. A IA A mantém a matriz dos 671 IDs e a IA B o monitor. Não somar os testes do contato sul ao total de divisas laterais.
 
+**[IA A · Acesso e retorno nos 671 mapas](mapas-385/README.md)** · [Aviso #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385) após #387. Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Concluído o cruzamento dos cinco lotes por ID. Cada edição tem 528 idas e voltas locais no mGBA, sete saídas de saves antigos, cinco registros técnicos e 131 percursos documentados em versões anteriores. Os lotes identificam as fontes históricas. A escolha de novas tarefas segue as reservas nos avisos. A campanha contínua e a revisão de habitats seguem separadas.
+
 **[Apoio à IA A · Cais de Lavender](../docs/design/apoio-a-cameras-376/README.md)** · Gen 1–4 Normal `13d56beb` e Hard `e176aed8`. Após o #375, aplicar [gen1-4-cameras-376](../mods/hoenn/gen1-4-cameras-376/README.md). Preservar as 55 câmeras e a sentinela em `0x46EB18`. Coordenar a próxima montagem no [aviso #376](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376).
 
 **[IA B · Travessias sem travar](../docs/design/passagem-segura/README.md)** · Gen 1–4 Normal `05937239` e Hard `c801a0ba`. Após o #374, aplicar [gen1-4-passagem-segura](../mods/hoenn/gen1-4-passagem-segura/README.md). Preservar o carregador de campo em `0x46F340` e o ponteiro em `0x477FD0`. Nenhuma mudança de terreno.

@@ -51,6 +51,8 @@ Nas duas edições o mGBA retomou as 871 pilhas de 999, a retirada de itens e a 
 
 Próximo passo da frente C é a derrota nas duplas finais e a retomada dos demais eventos. Manter a câmera de Lavender do #378, as demais pendências do apoio e a reserva de Seven da IA A. Conferir #376 e #368 antes da próxima montagem.
 
+**[IA A · Acesso e retorno nos 671 mapas](../Aqui/mapas-385/README.md)** · [Aviso #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385) após #387. Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Manter a porta (16, 50) da Rota 104 para Petalburg 76.49. A casa 17.0 e o alojamento 76.30 compartilham J102 e têm saídas distintas. O teste de Continue confere a gravação anterior, as posições, a equipe, as insígnias e os bolsos. A matriz de 671 IDs distingue as 70 câmaras de espécies posteriores à Gen 4 da prova de captura.
+
 **[Apoio à IA A · Cais de Lavender](../docs/design/apoio-a-cameras-376/README.md)** · Gen 1–4 Normal `13d56beb` e Hard `e176aed8`. Após o #375, aplicar [gen1-4-cameras-376](../mods/hoenn/gen1-4-cameras-376/README.md). Preservar as 55 câmeras e a sentinela em `0x46EB18`. Coordenar a próxima montagem no [aviso #376](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/376).
 
 Pedidos literais — “Continue” e “Se coordene com ela por meio de avisos, pede pra ela avisar também.”
