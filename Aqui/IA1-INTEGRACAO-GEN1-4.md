@@ -4,6 +4,8 @@
 
 **[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. Sobre `96fc20bf`, manter a descoberta dos testes de habitats sem PYTHONPATH e a escolha de Ice Beam após o último PP de Rock Smash. As duas edições passaram pelo Game Stability local.
 
+**[IA C · Evoluções após combate](../docs/design/experiencia-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alterações nas ROMs. As [provas](experiencia-c-385/README.md) usam a camada `gen1-4-duplas-galactic`. Rodar `python3 -BS tools/hoenn/test_gen1_4_experiencia_c_385.py`. Manter a exceção de Kadabra no guia da Everstone.
+
 **[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. A regressão `python3 -BS tools/hoenn/test_gen1_4_condicoes_385.py` confere as tabelas atuais e as [provas](estabilidade-c/condicoes/README.md) na camada `gen1-4-duplas-galactic`. O roteiro compartilha a gravação do #389.
 
 **[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. A regressão `python3 -BS tools/hoenn/test_gen1_4_evolucoes_385.py` lê as tabelas atuais e confere as [provas arquivadas](estabilidade-c/evolucoes/README.md) na camada `gen1-4-duplas-galactic`.

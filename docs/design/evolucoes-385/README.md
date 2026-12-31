@@ -4,7 +4,7 @@ As edições Normal e Hard usam as mesmas condições de evolução para o jogad
 
 ## Evoluções sem troca
 
-**No nível 36**, Kadabra vira Alakazam, Machoke vira Machamp, Graveler vira Golem e Haunter vira Gengar. Retire a Everstone antes de subir de nível.
+**No nível 36**, Kadabra vira Alakazam, Machoke vira Machamp, Graveler vira Golem e Haunter vira Gengar. A Everstone impede a evolução de Machoke, Graveler e Haunter. **Kadabra é a exceção.** Para mantê-lo nessa forma, [aperte B durante a evolução](../experiencia-385/README.md).
 
 **No nível 30**, os Pokémon da tabela evoluem se estiverem segurando o item indicado. Equipe o item antes da subida. Ele é consumido na evolução. Se já passou do nível, equipe o item e suba mais um nível.
 
