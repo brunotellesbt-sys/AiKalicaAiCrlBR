@@ -1,5 +1,7 @@
 # IA 1 · Integração da Gen 1–4 Normal e Hard
 
+**[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs. A regressão `python3 -BS tools/hoenn/test_gen1_4_evolucoes_385.py` lê as tabelas atuais e confere as [provas arquivadas](estabilidade-c/evolucoes/README.md) na camada `gen1-4-duplas-galactic`.
+
 **[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. Aplicar a [camada reversível](../mods/hoenn/gen1-4-duplas-galactic/README.md) após vistas-376. Preservar a reserva da mochila até `0x10D8A0` exclusivo. O Game Stability inclui o [teste das duplas](../tools/hoenn/test_gen1_4_duplas_galactic.py).
 
 **[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Após o #380, aplicar [gen1-4-vistas-376](../mods/hoenn/gen1-4-vistas-376/README.md). Preservar as câmeras de Seven Island, as grades de Coast23 e Coast01, os três pares de conexões, o índice espacial do Atlas e o Continue. A entrada norte de cada costa agora chega a (8,0).

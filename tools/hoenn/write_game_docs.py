@@ -83,6 +83,7 @@ def generate(source,output,reports):
     supplies=json.loads((source/'.journey-evolution-supplies').read_text())
     body='# Itens de evolução e Mega Stones\n\nO fornecedor de cada Centro Pokémon abaixo vende as pedras obtidas em suas expedições. Mega Stones custam 25.000; itens de evolução mantêm o preço original, ou 6.000 quando originalmente não tinham preço de venda. A Mega Ring é entregue ao visitar um fornecedor depois de duas insígnias somadas entre as regiões.\n\n'
     body+='As evoluções por pedra do jogador continuam normais. Troca foi substituída por nível 36; troca com item, por nível 30 segurando o item. Os níveis mínimos 30/35/40 por força da evolução são uma regra adicional dos treinadores, não do jogador.\n\n'
+    body+='Na Gen 1–4, consulte a [tabela de evoluções especiais](design/evolucoes-385/README.md) para ver qual item equipar, onde comprá-lo e como obter Shedinja e Mantine.\n\n'
     body+='| Local | Estoque |\n|---|---|\n'
     for shop in supplies['shops']:body+='| '+shop['map']+' | '+', '.join(label(n,'ITEM_') for n in shop['items'])+' |\n'
     body+='\n## Mega: espécie e pedra\n\n| Mega | Pedra |\n|---|---|\n'

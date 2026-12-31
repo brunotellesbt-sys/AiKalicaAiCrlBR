@@ -4,6 +4,8 @@ O fornecedor de cada Centro Pokémon abaixo vende as pedras obtidas em suas expe
 
 As evoluções por pedra do jogador continuam normais. Troca foi substituída por nível 36; troca com item, por nível 30 segurando o item. Os níveis mínimos 30/35/40 por força da evolução são uma regra adicional dos treinadores, não do jogador.
 
+Na Gen 1–4, consulte a [tabela de evoluções especiais](design/evolucoes-385/README.md) para ver qual item equipar, onde comprá-lo e como obter Shedinja e Mantine.
+
 | Local | Estoque |
 |---|---|
 | PewterCity_PokemonCenter_1F_Frlg | Abomasite, Barbaracite, Chimechite, Emboarite, Gengarite, Houndoominite, Mawilite, Raichunite X, Skarmorite, Zeraorite, Auspicious Armor, Dubious Disc, Love Sweet, Prism Scale, Star Sweet, Whipped Dream |
