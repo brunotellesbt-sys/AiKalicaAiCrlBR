@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387. Sem PYTHONPATH, Hoenn perdia o módulo de habitats e sea-routes falhava por dependência. Na batalha 1884, faltando PP de Rock Smash, o teste usava Surf contra Water Absorb. Localizar a pasta de estabilidade pelo arquivo de teste e escolher Ice Beam antes de Surf. [Reprodução e capturas](../docs/design/estabilidade-394/README.md).
+
 **[IA C · Duplas da Galactic](../docs/design/duplas-galactic/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`. `VAR_RESULT` podia manter um sucesso anterior. Perder com Eren iniciava a luta de Luffy e perder com Luffy iniciava Cyrus. Consultar `GetBattleOutcome` e filtrar os comandantes da sala 83.21 ao carregar os objetos. [Reprodução e provas](../Aqui/estabilidade-c/duplas/README.md).
 
 **[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. Ao descer de Sea472, a câmera esperava a troca para exibir a ilha. Em Sea040 e Sea495, a câmera de chegada desenhava o porto sobre o canal. A [correção](../mods/hoenn/gen1-4-vistas-376/README.md) antecipa a encosta e separa os portos da passagem. Ao ampliar uma costa, conferir também a tabela física do Atlas. Sem esse ajuste, o recife pode bloquear a ida apesar de a volta funcionar. A regressão compara as capturas antigas e novas e testa os dois sentidos em ambas as edições.

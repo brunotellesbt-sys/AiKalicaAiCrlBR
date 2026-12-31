@@ -29,6 +29,10 @@ python3 tools/stability/habitats_385.py /tmp/mgba.so Hard logs/habitats
 
 [Percursos e resultados por edição](../../Aqui/estabilidade-b/expansao/README.md) · Os 12 pares adicionais só entram na ROM atual. Em Four Island, a primeira entrada exige concluir a chamada e recuperar o controle. O teste recusa um deslocamento diferente do previsto ou uma conversa que não termina.
 
+## Batalha 1884
+
+Na [reprodução do #394](../../docs/design/estabilidade-394/README.md), o último PP de Rock Smash acabou antes de enfrentar Poliwag. O seletor usa os PP lidos a cada turno e prioriza Ice Beam sobre Surf para evitar Water Absorb. Preserve a ordem das dez lutas e o limite de 250 iterações.
+
 ## Mirage Tower e habitats
 
 O comando `run.py` também executa duas séries de 30 passos no contato sul 112 ↔ 111. O teste distingue a presença do efeito da torre, exige o retorno da memória e registra a comparação bruta das fases. O comando `habitats_385.py` confere AREA, realiza os sorteios nativos em uma sessão, anda em outra e procura encontros na Seafloor Cavern sem Repel em três sessões novas. As posições iniciais, as insígnias e a semente dos sorteios são preparadas em cópias temporárias.

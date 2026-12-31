@@ -2,9 +2,13 @@
 from collections import Counter
 from hashlib import sha256
 import json
+from pathlib import Path
+import sys
 from unittest import TestCase
 from zipfile import ZipFile
 
+# A descoberta isolada de Hoenn só inclui este diretório no caminho de importação.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "stability"))
 from gen1_4_downloads import rom_at_layer
 from habitats_385 import ALERTS, CAVE, HERE, ROOT, path, survey, tables
 from run import check_tower

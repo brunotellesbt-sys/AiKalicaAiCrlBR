@@ -307,6 +307,17 @@ def progress(s):
     }
 
 
+def move_slot(s):
+    """Escolher pelo ID e pelos PP atuais do Pokémon em campo."""
+    base = 0x020003D4
+    slots = {s.read16(base + 12 + 2*j): j for j in range(4) if s.read8(base + 37 + j)}
+    # Esgotado Rock Smash, Ice Beam (58) ainda acerta Poliwag com Water Absorb.
+    for move in (89, 249, 36, 44, 317, 58, 57):
+        if move in slots:
+            return slots[move]
+    return next((slot for move, slot in slots.items() if move), 0)
+
+
 def fight(s, trainer, target):
     seen = False
     s.action = f"challenge-{trainer}"
@@ -323,9 +334,7 @@ def fight(s, trainer, target):
                 s.g.press(1, wait=26)
                 continue
             if menu == 0x0805DC99:
-                b = 0x020003D4
-                slots = {s.read16(b + 12 + j*2): j for j in range(4) if s.read8(b+37+j)}
-                slot = next((slots[m] for m in (89, 249, 36, 44, 317, 57) if m in slots), 0)
+                slot = move_slot(s)
                 diff = slot ^ s.read8(0x02000364)
                 if diff & 1:
                     s.g.press(16 if slot & 1 else 32, wait=9)

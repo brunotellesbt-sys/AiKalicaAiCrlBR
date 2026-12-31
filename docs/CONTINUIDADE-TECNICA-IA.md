@@ -1,3 +1,9 @@
+**[IA A · Verificações do #394](../docs/design/estabilidade-394/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0` do #387.
+
+Pedido literal — “Continue. Mas olhe isso antes” com a captura de Hoenn (1), Game Stability e sea-routes. [Reserva no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8256121862), base `96fc20bf`. Corrigi a descoberta em `tools/hoenn/test_gen1_4_habitats_385.py` e a escolha entre Ice Beam e Surf na batalha 1884 em `tools/stability/run.py`, com regressão em `test_monitor.py`. Sea-routes depende dos três grupos de Hoenn.
+
+Concluídos localmente os 40 testes de Game Stability e os três de condições do #394. Nas duas ROMs, o mGBA confirmou dez vitórias, cinco retomadas e 108 percursos de habitats por edição. [Provas](../docs/design/estabilidade-394/provas.zip). Próximo passo — conferir o resultado dos três grupos completos e de sea-routes no novo PR. As verificações locais de Hoenn cobriram a descoberta de 1.538 casos e a execução dos dois de habitats do #385. Nenhuma mudança nos binários ou nos workflows.
+
 **[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs.
 
 Pedido mais recente — “Continue”. [Aviso #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8254157184), base `cdd7ab09`. Após as 40 provas do #389, concluí [73 casos adicionais por edição](../Aqui/estabilidade-c/condicoes/README.md) no mGBA. Com equipes preparadas, 38 evoluções e 35 bloqueios esperados persistiram após SAVE e Continue em cada edição. O guia registra os limites de Pichu e Feebas e os dois destinos observados de Wurmple.
