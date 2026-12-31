@@ -10,6 +10,10 @@ Pedido do autor — “Considerando que tem trabalho sendo feito agora, assuma a
 
 A derrota com Eren ou Luffy agora mantém a fase 0 ou 1. Recuperar a equipe na entrada da prisão e ocultar os comandantes já vencidos ao voltar. As [provas](../Aqui/estabilidade-c/duplas/README.md) cobrem erro, retorno, passagem pelo navio, revanche, entrega única e revisita nas duas edições. Mantidos os testes da mochila e os registros de mapas. Ainda falta a campanha contínua desde New Game no par final.
 
+**[IA A · 29 casas de origem do #385](../Aqui/casas-385/README.md)** · Base #391 (`8d54e138`). Pedido do autor — “Continue”.
+
+Normal `a8d264d8` e Hard `df8927e0`, sem alteração de ROM. Por edição, 58 IDs conferidos no mGBA, 29 saves no quarto, 29 retornos à calçada após Continue e 203 capturas. Em Sevii, os comandos de (5, 8) paravam antes da escada. Repetir a partir de (4, 8). O tutorial de Rustboro foi concluído pelos botões. A prova começa com a cidade de origem preparada e cobre a entrada local. Conferir com `python3 Aqui/casas-385/test_casas.py -v`. Preservar a planilha do #388. Cruzar com os 27 + 46 IDs do apoio após a entrega e acompanhar a validação de Surf do #390.
+
 **[IA A · Conferência do player e da publicação #385](../Aqui/publicacao-385/README.md)** · Base #388 (`a1b9a097`). Pedidos do autor — “Vamos lá, comece a fazer outra coisa pra terminar o jogo.” e “Continue”.
 
 Normal `a8d264d8` e Hard `df8927e0` coincidiram com os downloads e o Atlas `3ceed7ba`. Porymap conferiu 11.741 arquivos. A validação geral de Surf passa a dividir Hoenn em três grupos e exigir a aprovação conjunta. O pacote inclui os dois mapas. Acompanhar o resultado da execução remota e repetir a conferência pública quando o par mudar. Preservar as reservas dos percursos, dos habitats e das evoluções no #385.
