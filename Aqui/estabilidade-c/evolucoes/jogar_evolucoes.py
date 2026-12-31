@@ -105,7 +105,7 @@ def play(g, case):
     return dict(antes=initial, usos=results, depois=after, retorno=resumed, save=save, controles=g.inputs)
 
 
-def record(lib, rom, ed, seed, name, folder):
+def record(lib, rom, ed, seed, name, folder, case, runner):
     folder.mkdir(parents=True)
     with TemporaryDirectory() as tmp:
         seedfile = Path(tmp) / "inicio.sav"
@@ -114,7 +114,7 @@ def record(lib, rom, ed, seed, name, folder):
         g.inputs, g.steps, g.meta, g.output = [], [], {}, folder
         try:
             g.fast_text()
-            data = play(g, CASES[name])
+            data = runner(g, case)
         except Exception:
             g.photo("falha")
             raise
@@ -127,15 +127,15 @@ def record(lib, rom, ed, seed, name, folder):
               data["depois"]["mochila"], flush=True)
 
 
-def main():
+def main(cases=CASES, runner=play, description=__doc__):
     if not __debug__:
         raise RuntimeError("Execute sem -O")
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=description)
     parser.add_argument("edicao", choices=["Normal", "Hard"])
     parser.add_argument("ponte", type=Path)
     parser.add_argument("saida", type=Path)
     parser.add_argument("--roms", type=Path, default=ROOT / "roms")
-    parser.add_argument("--caso", choices=CASES, action="append")
+    parser.add_argument("--caso", choices=cases, action="append")
     args = parser.parse_args()
     ed = args.edicao
     lib = ctypes.CDLL(str(args.ponte.resolve()))
@@ -145,8 +145,8 @@ def main():
     with ZipFile(ROOT / f"Aqui/estabilidade-c/{ed}.zip") as z:
         seed = z.read("prisao/dezoito.sav")
     dest = args.saida.resolve() / ed
-    for name in args.caso or CASES:
-        record(lib, rom, ed, seed, name, dest / name)
+    for name in args.caso or cases:
+        record(lib, rom, ed, seed, name, dest / name, cases[name], runner)
     if not args.caso:
         with ZipFile(dest.with_suffix(".zip"), "x", ZIP_DEFLATED) as z:
             for path in sorted(dest.glob("*/*")):

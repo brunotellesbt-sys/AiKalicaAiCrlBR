@@ -1,3 +1,9 @@
+**[IA C · Condições de evolução](../docs/design/condicoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs.
+
+Pedido mais recente — “Continue”. [Aviso #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8254157184), base `cdd7ab09`. Após as 40 provas do #389, concluí [73 casos adicionais por edição](../Aqui/estabilidade-c/condicoes/README.md) no mGBA. Com equipes preparadas, 38 evoluções e 35 bloqueios esperados persistiram após SAVE e Continue em cada edição. O guia registra os limites de Pichu e Feebas e os dois destinos observados de Wurmple.
+
+A lista fica em `tools/hoenn/condicoes_385.py`. A regressão `python3 -BS tools/hoenn/test_gen1_4_condicoes_385.py` confere tabelas, registros e saves. O próximo lote pode verificar a evolução por localização e os demais usos diretos de pedras. Permanecem fora deste lote as subidas por experiência em combate e a campanha contínua desde New Game.
+
 **[IA C · Evoluções especiais](../docs/design/evolucoes-385/README.md)** · Gen 1–4 Normal `a8d264d8` e Hard `df8927e0`, sem alteração das ROMs.
 
 Pedido do autor — “Faz sentido, boa. Retome os trabalhos, comece a fazer outra coisa pra concluir o jogo.” [Reserva do #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8247705000). Base #387 sincronizada com #388.

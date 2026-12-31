@@ -25,7 +25,7 @@ As edições Normal e Hard usam as mesmas condições de evolução para o jogad
 | Dusclops | Dusknoir | Reaper Cloth | Vermilion |
 | Feebas | Milotic | Prism Scale | Pewter |
 
-Os fornecedores vêm do [guia de itens](../../itens-e-evolucoes.md). Feebas também tem uma condição por beleza. Aqui foi conferido o caminho da Prism Scale.
+Os fornecedores vêm do [guia de itens](../../itens-e-evolucoes.md). Para o outro caminho de Feebas e os demais requisitos, consulte o [guia de beleza, golpes, amizade e horário](../condicoes-385/README.md).
 
 ## Evoluções que dependem da equipe
 
