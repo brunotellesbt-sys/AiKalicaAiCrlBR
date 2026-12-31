@@ -1,3 +1,25 @@
+**[Fósseis de Hisui · #398](../docs/design/fosseis-hisui/README.md)** · Gen 1–4 Normal `6a3b4e91` e Hard `fc73ff5f`. Aplicar [gen1-4-fosseis-hisui](../mods/hoenn/gen1-4-fosseis-hisui/README.md) após famílias-385. Preservar os itens 686–689, as quatro restaurações e o filtro de encontros. Aguardar a escolha dos pontos de entrega em Kanto (Mane e Husk) e Hoenn (Barb e Talon).
+
+Pedidos literais — “Esses 4 são agora fósseis. Não obtidos naturalmente. Depois vou escolher onde vai ser dado esse fóssil. Crie também os itens de fósseis deles. Com nomes a exemplo dos outros fósseis. Os de kanto, serão dados em kanto, os outros 2, em hoenn. Mas ainda não defini onde vai ser”
+
+“Abra um pr após fazer isso, seja criativo com os itens dos fósseis.”
+
+“Minto, coloque nesse mesmo pr.”
+
+[IA C no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8264290263) · Continuação de `1e5bd2d` no próprio #398. Os ícones, a mochila e o cientista de Pewter estão prontos. As espécies comuns seguem nos locais anteriores. Os locais de entrega serão definidos pelo jogador. Não foram criados NPCs, lojas ou recompensas.
+
+[Provas da Normal e Hard](../Aqui/fosseis-hisui/README.md) · Restauradas as quatro formas, conferido o Helix Fossil, o limite de 999 e o Continue. Repetidos o encontro de Seafoam e os 108 trajetos de habitats por edição. Regressão com `python3 -B tools/hoenn/test_gen1_4_fosseis_hisui.py`. [Hashes e BPS](../mods/hoenn/gen1-4-fosseis-hisui/manifest.json).
+
+**[Camada anterior · Famílias · #398](../docs/design/familias-385/README.md)** · Gen 1–4 Normal `a79ab90d` e Hard `ed970ecb`. Aplicar [gen1-4-familias-385](../mods/hoenn/gen1-4-familias-385/README.md) após pedras-385. Preservar o seletor de evoluções, os golpes de Stantler e as exceções de Surf.
+
+Pedido anterior — “Olha o aviso e termine o que a outra ia abriu em rascunho. Converta pra pr normal e termine tudo que ela estava se propondo a fazer.”
+
+[Passagem da IA A](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8263709940) e [retomada da IA C](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8263736691) no mesmo [PR #398](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/pull/398), branch `ia-a/familias-385`, sobre `11d4071` (#396). O par de `90780be1` permanece idêntico. [Hashes e BPS](../mods/hoenn/gen1-4-familias-385/manifest.json). O #398 substitui as regras anteriores de amizade de Eevee pelas oito pedras. Feebas conserva a Prism Scale.
+
+Concluída a revisão das [provas das duas edições](../Aqui/familias-a-385/README.md), com 40 casos principais, seis com quatro golpes, três capturas e 12 comparações da base por edição. O Porymap conferiu 11.741 arquivos. Passaram os 26 testes do #385, os 40 de Game Stability, os 108 percursos de habitats e a sessão combinada em cada edição. Atualizados `tools/stability/addresses.json`, o controle negativo da mochila, o início da sequência aleatória no deslocamento de habitats e os guias das evoluções.
+
+Sem pendências de implementação na passagem do #398. As provas usam saves preparados e não medem a frequência dos encontros. A revisão de AREA da IA B continua independente. A CI da atualização e a decisão de merge ficam no próprio PR. Em uma nova integração, conferir a base e repetir a validação do par que receber a próxima camada.
+
 **[IA A · Eevee e Feebas · #396](../docs/design/locais-385/README.md)** · Gen 1–4 Normal `c6689a93` e Hard `27c441ce`.
 
 Pedidos literais após “Continue” — “Não gostei disso. Quero que seja somente as pedras pra leafeon e glaceon. Umbreon e espeon seguem normal como o jogo já exigia, somente felicidade ao dia ou a noite. E feebas com shiny stone. Tem shiny stone no jogo né?” Depois, “Prefiro prism scale segurada no lvl 30. Melhor” e “Desconsidere beleza máxima.”

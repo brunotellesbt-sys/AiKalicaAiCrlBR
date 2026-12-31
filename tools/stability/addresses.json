@@ -232,7 +232,7 @@
         "space": "ROM",
         "start": "0x1799F4",
         "size": 132,
-        "sha256": "689aba4af9b2a74900baf53d7201071997f1935c5e1867113af7f7a5ff489f70"
+        "sha256": "9c686a69d2b6e00e9047dea0e311aed53317def7ca4b38d9ca1acd5fc4c9e734"
       },
       {
         "name": "JourneyWorldDexLocationCount",
@@ -529,6 +529,50 @@
         "start": "0x17529a",
         "size": 8,
         "sha256": "bb60fd565c4629b31090840f4147733034da46645e63f8899cb7108a6b003365"
+      }
+    ]
+  },
+  "gen1-4-familias-385": {
+    "owner": "Famílias da Gen 1–4 / #398",
+    "requires": [
+      "gen1-4-duplas-galactic"
+    ],
+    "ranges": [
+      {
+        "name": "Seletor de evoluções e golpes de Stantler",
+        "space": "ROM",
+        "start": "0x4ead80",
+        "size": 128,
+        "sha256": "ca65a123521433e6c557c2ca19ffc78aa0e08b9a2984c5a95d99d0b4b7a2205f"
+      }
+    ]
+  },
+  "gen1-4-fosseis-hisui": {
+    "owner": "Fósseis de Hisui / #398",
+    "requires": [
+      "gen1-4-familias-385"
+    ],
+    "ranges": [
+      {
+        "name": "Menu, textos e Talon Fossil",
+        "space": "ROM",
+        "start": "0x4e94b0",
+        "size": 848,
+        "sha256": "2ca64a8327b7ef4ead535cc1c9447334efdceb3779284c15f7a36db6060dff4b"
+      },
+      {
+        "name": "Ícones de Mane, Husk e Barb Fossil",
+        "space": "ROM",
+        "start": "0x4e9be0",
+        "size": 928,
+        "sha256": "a2c9a11eefcf17e3478311ed784fa26c4cc98fa6552508059203587db15ce218"
+      },
+      {
+        "name": "Itens de Hisui 686 a 689",
+        "space": "ROM",
+        "start": "0x89b83c",
+        "size": 192,
+        "sha256": "8cd9c7b814b61d09e85ce6a145bd2881256a6965d3114b227065067b88e95c64"
       }
     ]
   }

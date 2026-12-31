@@ -29,8 +29,11 @@ class Monitor(TestCase):
                 old = layer["parent"](good, ed)
                 self.assertEqual(layer["patch"](old), good)
                 self.assertEqual(layer["install"](old, ed), good)
+                # Isolar o banco antigo das outras rotinas que mudaram desde a reserva.
+                broken = bytearray((ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba").read_bytes())
+                broken[bank] = old[bank]
                 with self.assertRaisesRegex(ValueError, "Banco gráfico"):
-                    ranges(json.loads(FILE.read_text()), old)
+                    ranges(json.loads(FILE.read_text()), broken)
                 self.assertEqual(good[bank], rom_at_layer(ROOT, ed, "gen1-4-cameras-376")[bank])
                 self.assertEqual(unpack_from("<I", good, 0x1FDC204)[0], 0x09FD8000)
                 tested = rom_at_layer(ROOT, ed, "gen1-4-visao-surf")

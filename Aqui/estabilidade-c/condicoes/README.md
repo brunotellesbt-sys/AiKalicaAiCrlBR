@@ -1,5 +1,7 @@
 # IA C · Condições de evolução no mGBA
 
+> Registro histórico. A partir do [#398](../../familias-a-385/README.md), Eevee usa Shiny Stone para Sylveon, Dawn Stone para Espeon e Dusk Stone para Umbreon. As provas desta página preservam os resultados das versões em que foram gravadas.
+
 [Guia do jogador e galeria](../../../docs/design/condicoes-385/README.md) · [Aviso #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8254022293) · [Lote anterior](../evolucoes/README.md)
 
 As provas de Feebas com 169 e 170 de beleza registram a versão histórica do #394. Na [versão do #396](../../evolucoes-a-385/README.md), só a subida para o nível 30 ou superior com Prism Scale equipada produz Milotic.

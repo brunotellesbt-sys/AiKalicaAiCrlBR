@@ -2,7 +2,7 @@
 
 Nas edições Gen 1–4 Normal e Hard, **Pichu evolui ao chegar a 160 de amizade na subida de nível**.
 
-Eevee evolui para Leafeon com Leaf Stone e Glaceon com Ice Stone. Para Milotic, Feebas precisa subir para o nível 30 ou superior com a Prism Scale equipada. Veja [onde comprar e como usar cada item](../locais-385/README.md).
+[Eevee evolui por oito pedras](../familias-385/README.md), inclusive Dawn Stone para Espeon e Dusk Stone para Umbreon. Para Milotic, Feebas precisa subir para o nível 30 ou superior com a Prism Scale equipada. Veja [onde comprar e como usar cada item](../locais-385/README.md).
 
 ## Golpes que precisam estar na lista
 
@@ -30,17 +30,17 @@ Com pelo menos 160 de amizade ao subir de nível, os seguintes Pokémon evoluem 
 | Azurill | Marill | Buneary | Lopunny |
 | Munchlax | Snorlax | | |
 
-Nos casos abaixo, suba um nível no período indicado. Conferimos o dia às 12h e a noite às 23h. Para os três últimos, equipe o item antes de subir de nível. Ele é consumido quando a evolução acontece.
+Nos casos abaixo, suba um nível no período indicado. Conferimos o dia às 12h e a noite às 23h. Para os quatro últimos, equipe o item antes de subir de nível. Ele é consumido quando a evolução acontece.
 
 | Pokémon | Requisito | Dia | Noite |
 |---|---|---|---|
-| Eevee | Amizade de 160 ou mais | Espeon | Umbreon |
 | Budew | Amizade de 160 ou mais | Roselia | — |
 | Riolu | Amizade de 160 ou mais | Lucario | — |
 | Chingling | Amizade de 160 ou mais | — | Chimecho |
 | Happiny | Oval Stone | Chansey | — |
 | Gligar | Razor Fang | — | Gliscor |
 | Sneasel | Razor Claw | — | Weavile |
+| Sneasel de Hisui | Razor Claw | Sneasler | — |
 
 ## Quando o destino depende do próprio Pokémon
 
@@ -52,14 +52,6 @@ Nos casos abaixo, suba um nível no período indicado. Conferimos o dia às 12h 
 ## Antes e depois no mGBA
 
 À esquerda, a equipe antes do uso do item. À direita, a mesma equipe depois de salvar, reiniciar e escolher Continue. As telas vêm da mesma ROM em cada par. Os níveis baixos são de equipes preparadas para testar uma condição por vez. Os valores ocultos estão nos [registros das duas edições](../../../Aqui/estabilidade-c/condicoes/README.md).
-
-**Normal · Eevee ao meio-dia.**
-
-![Eevee antes e Espeon depois](eevee-dia.png)
-
-**Normal · Eevee às 23h.**
-
-![Eevee antes e Umbreon depois](eevee-noite.png)
 
 **Hard · Piloswine conhece Ancient Power.**
 

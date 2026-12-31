@@ -1,5 +1,7 @@
 # IA A · Evoluções por local e pedras no mGBA
 
+> Registro histórico. A partir do [#398](../familias-a-385/README.md), Eevee usa Shiny Stone para Sylveon, Dawn Stone para Espeon e Dusk Stone para Umbreon. As provas desta página preservam os resultados das versões em que foram gravadas.
+
 [Guia para jogar e capturas](../../docs/design/locais-385/README.md) · [Reserva no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8258474136) · [Condições do #394](../estabilidade-c/condicoes/README.md)
 
 Base `ad5f77c` após #397. [Regra final pedida pelo autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8263171214). As versões atuais usam a camada [gen1-4-pedras-385](../../mods/hoenn/gen1-4-pedras-385/README.md). Os três pares históricos reproduzem as condições do #387. Cada execução prepara uma equipe nova, então o sexo e os atributos individuais podem variar.

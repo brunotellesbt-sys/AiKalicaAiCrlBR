@@ -1,0 +1,654 @@
+{
+  "rom": "a79ab90debd45662db27891b277b7c2b8ba13e4557def22a6ca210f3f603e8e6",
+  "cases": {
+    "Sea472-Coast28": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 24896,
+      "min_free": 90944,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea482-Coast28": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 24896,
+      "min_free": 90944,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea040-Sea046": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 32128,
+      "min_free": 83728,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea120-Sea124": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 45376,
+      "min_free": 70448,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea440-Sea441": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 44416,
+      "min_free": 71424,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 104224,
+      "largest_on_return": 104224
+    },
+    "Sea495-Coast01": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 24896,
+      "min_free": 90944,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea000-Coast07": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 24896,
+      "min_free": 90944,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea040-Coast23": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 32128,
+      "min_free": 83728,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Celadon-Vermilion": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 12608,
+      "min_free": 103248,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Celadon-Cycling": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 12608,
+      "min_free": 103248,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea224-FourIsland": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 24896,
+      "min_free": 90944,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea417-EverGrande": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 28992,
+      "min_free": 86848,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea425-Sea452": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 44160,
+      "min_free": 71680,
+      "max_pending": 2,
+      "steps": 30,
+      "free_on_return": 104224,
+      "largest_on_return": 104224
+    },
+    "Scene074-Sea451": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 44416,
+      "min_free": 71424,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 104224,
+      "largest_on_return": 104224
+    },
+    "Sea006-Sea005": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 32128,
+      "min_free": 83728,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 104224,
+      "largest_on_return": 104224
+    },
+    "Sea022-Scene004": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 12608,
+      "min_free": 103248,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 104224,
+      "largest_on_return": 104224
+    },
+    "Scene014-ThreeIsland": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 24896,
+      "min_free": 90944,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Sea081-Coast25": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 24896,
+      "min_free": 90944,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 103248,
+      "largest_on_return": 103248
+    },
+    "Cave08-Sea124": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 44416,
+      "min_free": 71424,
+      "max_pending": 2,
+      "steps": 30,
+      "free_on_return": 104224,
+      "largest_on_return": 104224
+    },
+    "Scene016-Sea115": {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 23936,
+      "min_free": 91920,
+      "max_pending": 0,
+      "steps": 30,
+      "free_on_return": 104224,
+      "largest_on_return": 104224
+    }
+  },
+  "tower": [
+    {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 12808,
+      "min_free": 103032,
+      "max_pending": 0,
+      "wait": 0,
+      "phases": {
+        "112": 15,
+        "111-on": 9,
+        "111-off": 6
+      },
+      "raw_111_error": "Perda de mem\u00f3ria livre no retorno ao mesmo estado",
+      "free": 104224
+    },
+    {
+      "error": null,
+      "allocation_errors": [],
+      "peak_used": 12808,
+      "min_free": 103032,
+      "max_pending": 0,
+      "wait": 17,
+      "phases": {
+        "112": 15,
+        "111-on": 7,
+        "111-off": 8
+      },
+      "raw_111_error": "Perda de mem\u00f3ria livre no retorno ao mesmo estado",
+      "free": 104224
+    }
+  ],
+  "mixed": {
+    "error": null,
+    "allocation_errors": [],
+    "peak_used": 87844,
+    "min_free": 27260,
+    "max_pending": 2,
+    "menus": 30,
+    "battles": 10,
+    "saves": [
+      "0f1c01b1e81b2dfd530deb66f491841ed13ff50a933684d37a915119a0540732",
+      "9e87d6bcaa0c96de6cbda6082a40bf34dc0b67fc1d3247de67cad3031aa749fe",
+      "ef0d6dc31fb2e8e2b45d9a17c7f3430330dc75b8994a86f826f5c3af5669d941",
+      "72d6f5a4d95d6717666bc2440b4bbcb7d698f59d00b7727059ac26baaba045d6",
+      "9c704db1130441eca83c8f1d20ce5e7b9d2d708404a9867615ca7bdf91a6d197"
+    ],
+    "progress": {
+      "bag": [
+        [
+          [
+            114,
+            1
+          ],
+          [
+            102,
+            9
+          ],
+          [
+            166,
+            1
+          ],
+          [
+            135,
+            1
+          ],
+          [
+            792,
+            1
+          ],
+          [
+            794,
+            1
+          ],
+          [
+            793,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            584,
+            2
+          ],
+          [
+            585,
+            2
+          ],
+          [
+            587,
+            1
+          ],
+          [
+            589,
+            1
+          ],
+          [
+            594,
+            2
+          ],
+          [
+            600,
+            1
+          ],
+          [
+            607,
+            1
+          ],
+          [
+            608,
+            1
+          ],
+          [
+            609,
+            1
+          ],
+          [
+            611,
+            1
+          ],
+          [
+            615,
+            2
+          ],
+          [
+            619,
+            1
+          ],
+          [
+            620,
+            2
+          ],
+          [
+            621,
+            1
+          ],
+          [
+            623,
+            1
+          ],
+          [
+            628,
+            1
+          ],
+          [
+            631,
+            1
+          ],
+          [
+            637,
+            1
+          ],
+          [
+            638,
+            1
+          ],
+          [
+            639,
+            1
+          ],
+          [
+            640,
+            1
+          ],
+          [
+            641,
+            1
+          ],
+          [
+            682,
+            1
+          ],
+          [
+            683,
+            1
+          ],
+          [
+            684,
+            1
+          ]
+        ],
+        [],
+        [
+          [
+            752,
+            1
+          ],
+          [
+            735,
+            1
+          ],
+          [
+            720,
+            1
+          ],
+          [
+            724,
+            1
+          ],
+          [
+            875,
+            1
+          ],
+          [
+            710,
+            1
+          ],
+          [
+            750,
+            1
+          ],
+          [
+            727,
+            1
+          ]
+        ]
+      ],
+      "badges": [
+        255,
+        255,
+        255
+      ],
+      "team": [
+        [
+          2555981050,
+          1896592681,
+          39
+        ],
+        [
+          919306380,
+          1896592681,
+          4
+        ],
+        [
+          3081547376,
+          1896592681,
+          10
+        ],
+        [
+          2224772051,
+          1896592681,
+          6
+        ],
+        [
+          1062552462,
+          1896592681,
+          8
+        ],
+        [
+          914303944,
+          1896592681,
+          9
+        ]
+      ],
+      "flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "wins": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "story": [
+        8,
+        1
+      ]
+    },
+    "harbor": {
+      "visits": 20,
+      "cancellations": 20,
+      "free": 104224
+    }
+  }
+}
