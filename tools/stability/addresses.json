@@ -640,5 +640,47 @@
         "sha256": "d1d879c14d324d590a21fee8d5427e4d72696fc30ce23a248ac467c36c3f0a88"
       }
     ]
+  },
+  "gen1-4-mordida": {
+    "owner": "Apoio A / pesca e evoluções #385",
+    "requires": [
+      "gen1-4-inicio-cinnabar"
+    ],
+    "ranges": [
+      {
+        "name": "Chamada da chance de mordida",
+        "space": "ROM",
+        "start": "0x153164",
+        "size": 4,
+        "sha256": "48e49dde553558f04b47b0e2ba71bbf868937d9d2346145bba56961c8106ea3e"
+      },
+      {
+        "name": "Evolução padrão e contador de pesca",
+        "space": "ROM",
+        "start": "0x17959c",
+        "size": 64,
+        "sha256": "d3e6a8f82113b08eb40f8d566c55a871f8a38f3f8208a53b0f32cd872ed6d55a"
+      },
+      {
+        "name": "Diálogo direto de Dragon Ascent",
+        "space": "ROM",
+        "start": "0x3f0549",
+        "size": 44,
+        "sha256": "7db40bae0f0057fd5ad1d38a74cd7297a00c7197cbc751a18208f6e9120e9ef2"
+      },
+      {
+        "name": "Remoção dos dois textos do seletor",
+        "space": "ROM",
+        "start": "0x3f05af",
+        "size": 194,
+        "sha256": "b0373d831269f81fa02cb5969dd45f3b05f45695f9be8df19e18f556ce2faad1"
+      },
+      {
+        "name": "Sequência de tentativas sem mordida",
+        "space": "var",
+        "start": "0x404e",
+        "size": 1
+      }
+    ]
   }
 }

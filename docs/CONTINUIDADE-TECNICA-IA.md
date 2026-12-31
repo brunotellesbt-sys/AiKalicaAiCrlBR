@@ -1,3 +1,17 @@
+**[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`.
+
+Pedidos literais do autor
+
+> Não quero variação nos métodos de evolução. Eu especifiquei o que era pra ser especificado já durante o projeto. Resuma para mim. Não quero nenhuma opção de escolha, loucura.
+
+> Existem mais métodos. As substituições de mecânicas de troca, como está?
+
+> Além disso, quero que as varas de pesca tenham pelo menos, no mínimo 1 mordida a cada 3 tentativas. Isso é o mínimo de chance. Corrija isso é também isso que pedi sobre evoluções
+
+[Coordenação no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8265387883) · Última entrega da IA B preservada em `27642709` do #399, incluindo Cinnabar, Circuit e AREA. Aplicar [gen1-4-mordida](../mods/hoenn/gen1-4-mordida/README.md) após o #399. Preservar as duas falhas seguidas entre varas e no save. O terceiro lançamento válido garante mordida. A variável `0x404E` fica reservada à pesca. Não reintroduzir o seletor de evolução em Oak ou Birch.
+
+Concluídos os pedidos de pesca e evolução nas duas ROMs. [Provas por edição](../Aqui/mordida/README.md) com três varas, troca e Continue, escolha antiga simulada, ambos os laboratórios, seis destinos comuns e as 18 substituições de troca. Conferidos os 11.745 arquivos do Porymap. Escopo limitado à foz, aos tutores e às rotinas de evolução, sem campanha completa. O [manifesto](../mods/hoenn/gen1-4-mordida/manifest.json) identifica entradas, saídas e patches. Próximo passo da integração é revisar a entrega após o #399 e conferir o CI antes do merge. Publicação no Pages depende da integração em main.
+
 **[IA B · Cinnabar e AREA](../docs/design/inicio-cinnabar/README.md)** · Gen 1–4 Normal `2a49eca6` e Hard `9b38145c`.
 
 Pedido literal do autor — “Continue. E por que não posso iniciar em cinnabar? Além disso, eu quero que fique apenas circuit, e não circuit town, assim como as outras. Se não tiver casa pra isso em cinnabar, aumente o espaço para que haja possibilidade de mais uma casa, mas aumenta a terra em cima da água onde for ficar mais natural, apenas se não couber.”
