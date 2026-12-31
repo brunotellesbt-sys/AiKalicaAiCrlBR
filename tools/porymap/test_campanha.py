@@ -67,7 +67,7 @@ class CampaignProject(unittest.TestCase):
     def test_all_maps_and_aliases(self):
         for ed, rom in self.roms.items():
             game = Campaign(rom)
-            self.assertEqual((len(game.names), len(game.layouts)), (2127, 1751), ed)
+            self.assertEqual((len(game.names), len(game.layouts)), (2129, 1751), ed)
             self.assertFalse(any(g == 25 and n < 24 for g, n in game.names))
             self.assertEqual(game.names[25, 40], "InsideOfTruck")
             self.assertEqual(sum(g == 25 for g, n in game.names), 37)

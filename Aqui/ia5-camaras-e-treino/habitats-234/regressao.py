@@ -119,6 +119,9 @@ def main():
                         }
                     expected = bytearray(parent)
                     run_path(str(folder / "fauna.py"))["fill"](parent, expected, keys)
+                elif folder.name == "gen1-4-area-385":
+                    expected = layer["patch"](parent)
+                    assert candidate == expected, (ed, folder.name)
                 for table in (POOLS, HABITATS, AREA):
                     assert candidate[table] == expected[table], (ed, folder.name, table)
                 candidate = parent
