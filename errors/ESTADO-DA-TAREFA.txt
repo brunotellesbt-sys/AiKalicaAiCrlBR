@@ -1,3 +1,15 @@
+**[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `f6735cb2` e Hard `7da759a8`.
+
+Pedido literal do autor
+
+> Cinnabar precisa de mais espaço, a única casa é a minha, e a do gym leader? Faça um prédio de 4 andares. A casa do gym leader é a do 4° andar. Mansão no estilo antiquado, pois blaine é velho. Coloque o pokemart mais pra baixo e abra esse espaço entre o pokemart e o gym
+
+[Coordenação no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8270655404) · [Montagem](../mods/hoenn/gen1-4-mansao/README.md) · [Provas](../Aqui/mansao/README.md)
+
+Sobre o #400, editei J489 e criei J768–771. A casa da família ficou em (14,4), a mansão em (19,11) e o Mart em (19,16). Blaine recebe o jogador no 4º andar após a vitória. A revisão cobriu as duas edições no mGBA, incluindo escadas, save antigo, Continue, loja e embarque do Bill. As condições da vitória e do convite foram preparadas. O Porymap conferiu 11.799 arquivos.
+
+Na integração, conferir a versão revisada do #401, a balsa e a cadeia de Continue. Remontar a segunda camada sobre a primeira. O head 62cf6d28 ainda estava em revisão quando esta camada foi montada.
+
 **[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`.
 
 Pedidos literais do autor

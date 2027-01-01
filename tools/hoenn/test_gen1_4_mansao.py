@@ -1,0 +1,87 @@
+"""Patches, interiores exclusivos, retornos e provas da residência de Cinnabar."""
+from hashlib import sha256
+import json
+from pathlib import Path
+from runpy import run_path
+from unittest import TestCase
+from zipfile import ZipFile
+
+from gen1_4_downloads import rom_at_layer
+
+ROOT = Path(__file__).resolve().parents[2]
+LAYER = "gen1-4-mansao"
+M = run_path(str(ROOT/"mods/hoenn"/LAYER/"montar.py"))
+TOWN, FLOORS = M["TOWN"], M["FLOORS"]
+
+
+class Mansao(TestCase):
+    def test_pair(self):
+        for ed in ("Normal", "Hard"):
+            with self.subTest(edition=ed):
+                rom = rom_at_layer(ROOT, ed, LAYER)
+                old = M["parent"](rom, ed)
+                self.assertEqual(M["install"](old, ed), rom)
+                src, game = M["Campaign"](old), M["Campaign"](rom)
+                self.assertEqual(set(game.headers)-set(src.headers), set(FLOORS))
+                self.assertEqual(set(game.layouts)-set(src.layouts), set(M["LAYOUTS"]))
+                self.check_street(src, game)
+                self.check_residence(src, game)
+                self.check_proof(ed, old, rom)
+
+    def check_street(self, src, game):
+        grid = M["grid"]
+        before, after = grid(src, TOWN), grid(game, TOWN)
+        self.assertEqual(after, M["street"](before))
+        for y in range(4):
+            self.assertEqual(after[y+13][17:21], before[y+8][17:21])
+        for y in range(15, 20):
+            self.assertEqual(after[y][:15], before[y][:15], "área do barco")
+        for x in range(17, 22):
+            self.assertEqual(after[7][x] >> 10, 12, "passagem por trás do telhado")
+        town = game.map(TOWN)
+        self.assertEqual(town["connections"], src.map(TOWN)["connections"])
+        old = src.map(TOWN)["warp_events"]
+        old[4].update(x=19, y=16)
+        self.assertEqual(town["warp_events"][:-1], old)
+        self.assertEqual(game.map((46, 7)), src.map((46, 7)))
+        self.assertTrue(all(int(w["dest_warp_id"]) == 4
+                            for w in game.map((46, 7))["warp_events"]))
+        self.assertEqual(town["warp_events"][7], dict(
+            x=19, y=11, elevation=0, dest_map=game.ids[FLOORS[0]], dest_warp_id="1"))
+
+    def check_residence(self, src, game):
+        family = (96, 110)
+        self.assertEqual(game.map(family)["object_events"],
+                         src.map(family)["object_events"][:4])
+        self.assertEqual(game.map(family)["warp_events"], src.map(family)["warp_events"])
+        original = src.map((96, 53))["object_events"]
+        residents = game.map(FLOORS[-1])["object_events"]
+        for attr in ("graphics_id", "flag", "script"):
+            self.assertEqual([npc[attr] for npc in residents], [npc[attr] for npc in original])
+        self.assertNotIn(original[0]["script"],
+                         [obj["script"] for obj in game.map((96, 53))["object_events"]])
+        for i, key in enumerate(FLOORS):
+            self.assertEqual(M["grid"](game, key), M["floor"](i+1))
+            for warp in game.map(key)["warp_events"]:
+                dest = next(k for k, v in game.ids.items() if v == warp["dest_map"])
+                opposite = game.map(dest)["warp_events"][int(warp["dest_warp_id"])]
+                self.assertEqual(opposite["dest_map"], game.ids[key])
+
+    def check_proof(self, ed, old, rom):
+        with ZipFile(ROOT/"Aqui/mansao"/(ed+".zip")) as z:
+            log = json.loads(z.read("prova.json"))
+            self.assertEqual(log["base"], sha256(old).hexdigest())
+            self.assertEqual(log["rom"], sha256(rom).hexdigest())
+            self.assertEqual(log["save"], sha256(z.read("cobertura.sav")).hexdigest())
+            for label, row in log["passos"].items():
+                self.assertEqual(row["sha256"], sha256(z.read(label+".png")).hexdigest())
+            for label, expected in {
+                "calcada": [37, 8, 14, 12, True],
+                "retomar-casa": [96, 53, 4, 8, True],
+                "continuar": [96, 115, 7, 5, True],
+                "revanche": [96, 115, 7, 5, False],
+                "saida": [37, 8, 19, 12, True],
+                "retorno-loja": [37, 8, 19, 17, True],
+                "chegada-bill": [37, 46, 20, 6, True],
+            }.items():
+                self.assertEqual(log["passos"][label]["estado"], expected)
