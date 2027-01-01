@@ -21,10 +21,10 @@ from test_gen1_4_retornos_376 import verify_pair
 from validate_atlas_approved_routes import capture_atlas
 
 LEGACY = {
-    "rocha": ((96, 7, 5, 11), (96, 7, 14, 9)),
-    "foz": ((96, 7, 62, 9), (96, 7, 14, 9)),
-    "canal": ((96, 8, 3, 30), (96, 8, 3, 23)),
-    "sul": ((92, 69, 3, 0), (92, 69, 3, 1)),
+    "rocha": ((96, 7, 5, 11), (96, 7, 5, 11)),
+    "foz": ((96, 7, 62, 9), (96, 7, 62, 9)),
+    "canal": ((96, 8, 3, 30), (96, 8, 3, 30)),
+    "sul": ((92, 69, 3, 0), (92, 69, 3, 0)),
     "cais": ((91, 60, 2, 1), (91, 60, 2, 2)),
     "enseada": ((93, 93, 30, 26), (93, 93, 30, 26)),
 }
@@ -49,8 +49,8 @@ def migrate(lib, before, rom, seed, tmp, out):
             s.save(list(new), target)
             verify_pair(path.read_bytes(), target.read_bytes(), old, new)
             frame(s).save(out / (name + "-retorno.png"))
-            s.move("L")
-            s.verify([*new[:2], new[2] + 1, new[3]])
+            s.move("O")
+            s.verify([*new[:2], new[2] - 1, new[3]])
         finally:
             s.c.stop()
 
@@ -78,20 +78,40 @@ def chart(s, rom, out, name):
     return markers
 
 
-def trip(lib, rom, seed, tmp, out):
+NORTH = "U" + "L" * 58 + "D" * 3 + "L" * 12 + "U" * 43 + "R" * 160 + "U" * 25
+SOUTH = (
+    "L" * 5
+    + "U"
+    + "L" * 19
+    + "DD"
+    + "L" * 5
+    + "D" * 5
+    + "L" * 24
+    + "D" * 9
+    + "RRD"
+    + "R" * 4
+    + "DR"
+    + "D" * 9
+    + "R"
+    + "D" * 32
+    + "R" * 10
+)
+
+
+def trip(lib, rom, seed, tmp, out, name, route):
     s = Session(lib, rom, seed, tmp, out)
     c = Coast(rom.read_bytes())
-    route = "L" * 11 + "U" * 40 + "R" * 101 + "U" * 26
     path = []
     markers = {}
     pos = 0, 29, 0, 17
     try:
         s.warp(list(pos))
         # Só a preparação da bateria, antes do primeiro movimento.
-        # Os dois nadadores no caminho já foram enfrentados.
-        for flag in (0x500 + 1533, 0x1000 + 1902 - 1760):
-            a = s.read32(0x030052CC) + 0x1E30 + flag // 8
-            s.write8(a, s.read8(a) | 1 << (flag % 8))
+        # Repel para a ida e a volta. Nadador 1533 já enfrentado.
+        s.write16(s.read32(0x030052CC) + 0x2198 + 2 * 0x21, 900)
+        flag = 0x500 + 1533
+        a = s.read32(0x030052CC) + 0x1E30 + flag // 8
+        s.write8(a, s.read8(a) | 1 << (flag % 8))
         path.append(s.verify(list(pos)))
         for i, t in enumerate(
             route + route[::-1].translate(str.maketrans("UDLR", "DURL")), 1
@@ -108,13 +128,13 @@ def trip(lib, rom, seed, tmp, out):
             path.append(s.verify(list(new)))
             if new[:2] != pos[:2]:
                 print(i, new, flush=True)
-                frame(s).save(out / f"passo-{i}.png")
-            if i in (3, 11, 35, 46):
-                markers[i] = chart(s, rom, out, f"passo-{i}")
+                frame(s).save(out / f"{name}-{i}.png")
+            if i in ((3, 62, 67, 68, 95) if name == "norte" else (85, 117)):
+                markers[i] = chart(s, rom, out, f"{name}-{i}")
                 print(markers[i], flush=True)
                 s.verify(list(new))
-            if i in (21, 178, 356):
-                s.save(list(new), out / f"passo-{i}.sav")
+            if i in (68 if name == "norte" else 117, len(route), 2 * len(route)):
+                s.save(list(new), out / f"{name}-{i}.sav")
             pos = new
     except Exception:
         frame(s).save(out / "erro.png")
@@ -133,11 +153,13 @@ def views(lib, rom, seed, tmp, out, suffix):
     ]
     if suffix == "final":
         moves += [
-            ("praia", [0, 19, 0, 53], "O"),
-            ("estreito", [0, 19, 0, 63], "O"),
+            ("praia", [0, 19, 0, 47], "O"),
+            ("estreito", [0, 19, 0, 58], "S"),
+            ("oeste", [96, 7, 0, 11], "O"),
+            ("margem", [95, 67, 6, 31], "S"),
             ("ilha", [94, 16, 20, 6], "S"),
             ("curva", [93, 93, 30, 31], "S"),
-            ("canto", [94, 16, 23, 6], "L"),
+            ("canto", [0, 19, 1, 65], "S"),
         ]
     report = {}
     try:
@@ -194,7 +216,10 @@ def main(lib, base, folder, ed, dest):
     out.mkdir(parents=True)
     with TemporaryDirectory() as temp:
         tmp = Path(temp)
-        proof = trip(lib, rom, seed, tmp, out)
+        proof = {
+            name: trip(lib, rom, seed, tmp, out, name, route)
+            for name, route in (("norte", NORTH), ("sul", SOUTH))
+        }
         proof["rom_sha256"] = sha256(rom.read_bytes()).hexdigest()
         proof["parent_sha256"] = sha256(before.read_bytes()).hexdigest()
         for f, key in ((before, "base"), (rom, "final")):

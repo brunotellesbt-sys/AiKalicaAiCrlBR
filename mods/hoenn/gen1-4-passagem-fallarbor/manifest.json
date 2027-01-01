@@ -1,34 +1,24 @@
 {
   "arquivos": [
     "data/layouts/J1281/map.bin",
-    "data/layouts/J1323/map.bin",
-    "data/layouts/J1386/map.bin",
-    "data/layouts/J1514/map.bin",
-    "data/layouts/J1537/map.bin",
-    "data/layouts/J1549/map.bin",
+    "data/layouts/J1332/map.bin",
     "data/layouts/J1834/map.bin",
-    "data/layouts/J1835/map.bin",
     "data/layouts/J20/map.bin",
-    "data/layouts/layouts.json",
-    "data/maps/JourneyAtlasCoast15/map.json",
     "data/maps/JourneyAtlasSea160/map.json",
-    "data/maps/JourneyAtlasSea202/map.json",
-    "data/maps/JourneyAtlasSea416/map.json",
-    "data/maps/JourneyRoute114Channel/map.json",
+    "data/maps/JourneyAtlasSea211/map.json",
     "data/maps/JourneyRoute114Mouth/map.json",
-    "data/maps/Route104/map.json",
     "journey/origem.json"
   ],
   "Normal": {
-    "rom_sha256": "d7bfbf186c09a76886ad967edaf8c929a123838f4086c585456038c865c234fd",
+    "rom_sha256": "20e7de3793e5d2e1dbc6ebdffa3180d1fe116779d871b8085bc531a8a8d9a6c1",
     "parent_sha256": "5fb94685330fb20a408d6049356c8501f40162b32b094a6bdaa78022da75760b",
-    "Normal_sha256": "24b8ddbf625ecd20ad229dae986b618c5de15cde60c6fc84fe8b7e6396fec720",
-    "Normal-volta_sha256": "e3c19a54157a0732f7fb2c1ec1543d80ac0c1bed25c4c89686ee83397778cae2"
+    "Normal_sha256": "de09b2926e6d34f8f2952a36ea82700f8ed1de0e770a24597c8977c2ae84d49b",
+    "Normal-volta_sha256": "8f102478f8b428392c833bd7c920088f4420b73e8b573e2cd1a20602e1bbece6"
   },
   "Hard": {
-    "rom_sha256": "7ba716a0756cb8f1145ca07b1ca462212b0ab682fd32320f38aafdadbf6e85dc",
+    "rom_sha256": "21f5339bbf753dd7b1bcc1555fe827a08d4f8b0bbfd68fa62aeb6ad5e3172d3f",
     "parent_sha256": "95235909c77c0f1179c974fbd6b90bfde6441bd6e33554547628aacadb111c6a",
-    "Hard_sha256": "1f1297b7104d4171d628b0db3651298283b810597b95b70657fd94693a8a9e34",
-    "Hard-volta_sha256": "6b61b33a59b39808069f35ad1d0f252201438c91acc405af0220e40071edd0e8"
+    "Hard_sha256": "82514c02ccfca3fb048e0b77076b29bebb4c4c0d442389db13e9b3e375e72734",
+    "Hard-volta_sha256": "7aa533a7a5eeb201b8841510905e4331272e80ee3850c1520451d577d078edfb"
   }
 }

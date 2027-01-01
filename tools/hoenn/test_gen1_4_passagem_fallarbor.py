@@ -1,4 +1,4 @@
-"""Oeste da Rota 114, balsa de Cinnabar e passagem única pela Rota 104."""
+"""Oeste da Rota 114, balsa de Cinnabar e contorno da Rota 104."""
 
 import json
 from hashlib import sha256
@@ -18,10 +18,10 @@ PROOF = ROOT / "Aqui/passagem-fallarbor"
 Coast = run_path(str(ROOT / "Aqui/provas-gen1-4/ia3/rota114/costa.py"))["Coast"]
 METADATA = json.loads((MOD / "manifest.json").read_bytes())
 SAVES = {
-    "rocha": ((96, 7, 5, 11), (96, 7, 14, 9)),
-    "foz": ((96, 7, 62, 9), (96, 7, 14, 9)),
-    "canal": ((96, 8, 3, 30), (96, 8, 3, 23)),
-    "sul": ((92, 69, 3, 0), (92, 69, 3, 1)),
+    "rocha": ((96, 7, 5, 11), (96, 7, 5, 11)),
+    "foz": ((96, 7, 62, 9), (96, 7, 62, 9)),
+    "canal": ((96, 8, 3, 30), (96, 8, 3, 30)),
+    "sul": ((92, 69, 3, 0), (92, 69, 3, 0)),
     "cais": ((91, 60, 2, 1), (91, 60, 2, 2)),
     "enseada": ((93, 93, 30, 26), (93, 93, 30, 26)),
 }
@@ -39,7 +39,7 @@ class Passagem(TestCase):
                 self.assertEqual(sha256(rom).hexdigest(), proof["rom_sha256"])
                 self.assertEqual(METADATA[ed]["parent_sha256"], proof["parent_sha256"])
                 c = Coast(rom)
-                self.terrain(c)
+                self.terrain(c, Coast(base))
                 self.journey(c, proof)
                 self.port(files)
                 for name, (old, new) in SAVES.items():
@@ -50,27 +50,76 @@ class Passagem(TestCase):
                         new,
                     )
 
-    def terrain(self, c):
-        self.assertEqual(c.layout(96, 7)[3], [(4, -8, 0, 29), (2, 10, 96, 8)])
-        self.assertEqual(c.layout(96, 8)[3], [(1, -10, 96, 7), (2, -1, 92, 2)])
-        self.assertNotIn((2, 1, 96, 8), c.layout(92, 69)[3])
+    def test_continue_primeira_versao(self):
+        # Inclui as casas que a primeira versão do PR deixou navegáveis.
+        expected = {
+            "foz": [[96, 7, 14, 6], [96, 7, 5, 11]],
+            "curva": [[96, 7, 14, 9], [96, 7, 14, 9]],
+            "canal": [[96, 8, 1, 4], [96, 8, 3, 4]],
+            "norte": [[92, 2, 3, 7], [92, 2, 3, 6]],
+            "pedra": [[93, 93, 31, 26], [93, 93, 30, 26]],
+            "recife": [[94, 16, 14, 1], [94, 16, 11, 1]],
+            "ilha": [[94, 28, 15, 7], [94, 28, 13, 7]],
+        }
+        with ZipFile(PROOF / "primeira.zip") as files:
+            for ed in ("Normal", "Hard"):
+                self.assertEqual(
+                    json.loads(files.read(ed + "/posicoes.json")), expected
+                )
+                for name, (before, after) in expected.items():
+                    prefix = ed + "/" + name
+                    verify_pair(
+                        files.read(prefix + "-antes.sav"),
+                        files.read(prefix + "-depois.sav"),
+                        tuple(before),
+                        tuple(after),
+                    )
+
+    def terrain(self, c, base):
+        # A ligação oeste só acrescenta saídas às duas listas existentes.
+        for key, extra in [((96, 7), (3, -9, 95, 67)), ((95, 67), (4, 9, 96, 7))]:
+            w, h, ptr, links = base.layout(*key)
+            self.assertEqual(c.layout(*key), (w, h, ptr, [*links, extra]))
+        for k in [
+            (0, 29),
+            (96, 8),
+            (92, 69),
+            (0, 30),
+            (92, 2),
+            (93, 93),
+            (94, 16),
+            (94, 28),
+        ]:
+            w, h, ptr, _ = c.layout(*k)
+            self.assertEqual(c.layout(*k), base.layout(*k))
+            stop = ptr + 2 * w * h
+            self.assertTrue(c.data[ptr:stop] == base.data[ptr:stop], k)
+        self.assertEqual(c.layout(96, 7)[:2], (63, 32))
+        self.assertEqual(c.layout(96, 8)[:2], (7, 31))
         for y in range(16, 19):
-            self.assertEqual(c.step((0, 29, 0, y), "L"), (96, 7, 23, y - 8))
-        for x in range(1, 6):
-            self.assertEqual(c.step((96, 8, x, 0), "U"), (92, 2, x + 1, 7))
-        # Três antigos separadores, inclusive as duas filas da foto em (30,26).
+            self.assertEqual(c.step((0, 29, 0, y), "L"), (96, 7, 62, y - 8))
+        for x in range(1, 5):
+            self.assertEqual(c.step((96, 8, x, 30), "D"), (92, 69, x + 1, 0))
+        for y in range(8, 16):
+            self.assertEqual(c.step((96, 7, 0, y), "L"), (95, 67, 7, y + 9))
+            for x in range(5):
+                self.assertEqual(c.word((96, 7, x, y)), 0x1189 if y == 8 else 0x1170)
+        for y in range(32):
+            for x in range(63):
+                pos = (96, 7, x, y)
+                if x >= 5 or not 8 <= y <= 22:
+                    self.assertEqual(c.word(pos), base.word(pos))
+                if base.word(pos) & 0xFC00 == 0x1000:
+                    self.assertEqual(c.word(pos), base.word(pos))
+        # Uma só linha no lado da Sea393/416. Preservar a entrada na praia.
+        for y in range(45, 50):
+            self.assertEqual(c.step((0, 19, 0, y), "L"), (93, 93, 31, y - 27))
         for y in range(50, 66):
-            if y < 59:
-                g, n, end, row, left = 93, 93, 31, y - 27, 15
-            else:
-                g, n, end, row, left = 94, 16, 23, y - 59, 7
-            self.assertEqual(c.step((0, 19, 0, y), "L"), (g, n, end, row))
-            self.assertEqual(c.word((0, 19, 1, y)), 0x1170)
-            for x in range(left, end + 1):
-                self.assertEqual(c.word((g, n, x, row)), 0x1170)
-        for x in (14, 18):
-            for y in range(8):
-                self.assertEqual(c.word((94, 28, x, y)), 0x1170)
+            wall = (93, 93, 31, y - 27) if y < 59 else (94, 16, 23, y - 59)
+            self.assertEqual(c.word(wall), 0x15F9)
+            for x in (0, 1):
+                self.assertEqual(c.word((0, 19, x, y)), 0x1170)
+        self.assertEqual(c.word((0, 19, 0, 66)), 0x15F9)
         for x in range(10):
             self.assertEqual(
                 c.word((91, 60, x, 0)), c.word((37, 8, 14 + x, 19)) | 0x400
@@ -81,42 +130,62 @@ class Passagem(TestCase):
         # Conferir cada botão contra os metatiles da ROM e o destino recíproco.
         self.assertEqual(proof["pier"][1], ["N", 37, 8, 10, 17, True, False])
         self.assertEqual(proof["pier"][-1], ["A", 37, 8, 10, 18, True, True])
-        steps = proof["steps"]
-        route = "L" * 11 + "U" * 40 + "R" * 101 + "U" * 26
-        buttons = route + route[::-1].translate(str.maketrans("UDLR", "DURL"))
-        self.assertEqual(len(steps), len(buttons) + 1)
-        pos = (0, 29, 0, 17)
-        self.assertEqual(steps[0]["position"], list(pos))
-        for index, key in enumerate(buttons, 1):
-            pos = c.step(pos, key)
-            sample = steps[index]
-            self.assertEqual(
-                sample["action"], {"U": "N", "D": "S", "L": "O", "R": "L"}[key]
-            )
-            self.assertEqual(sample["position"], list(pos))
-            self.assertTrue(sample["surf"] and sample["control"] and sample["field"])
-            self.assertFalse(sample["pending"])
-            self.assertGreater(sample["frame"], steps[index - 1]["frame"])
-        self.assertEqual(steps[len(route)]["position"], [37, 8, 7, 19])
-        self.assertEqual(pos, (0, 29, 0, 17))
-        for i, xy in {
-            "3": [23, 66],
-            "11": [21, 65],
-            "35": [20, 65],
-            "46": [20, 65],
-        }.items():
-            for zoom in (0, 1):
-                self.assertEqual(
-                    proof["atlas"][i][f"atlas-{zoom + 1}x"][:3], [*xy, zoom]
+        for name, length, goal, via, excluded, pins in [
+            (
+                "norte",
+                302,
+                (37, 8, 7, 19),
+                [(96, 7, 5, 11), (95, 67, 7, 20)],
+                (96, 8),
+                {3: (23, 65), 62: (13, 65), 67: (13, 65), 68: (13, 70), 95: (13, 67)},
+            ),
+            (
+                "sul",
+                131,
+                (0, 30, 5, 35),
+                [(96, 8, 1, 0), (92, 69, 3, 0)],
+                (95, 67),
+                {85: (13, 66), 117: (16, 77)},
+            ),
+        ]:
+            steps = proof[name]["steps"]
+            self.assertEqual(len(steps), length * 2 + 1)
+            start = pos = (0, 29, 0, 17)
+            self.assertEqual(steps[0]["position"], list(pos))
+            for i, sample in enumerate(steps[1:], 1):
+                key = {"N": "U", "S": "D", "O": "L", "L": "R"}[sample["action"]]
+                pos = c.step(pos, key)
+                self.assertEqual(sample["position"], list(pos))
+                self.assertNotEqual(pos[:2], excluded)
+                self.assertTrue(
+                    sample["surf"] and sample["control"] and sample["field"]
                 )
+                self.assertFalse(sample["pending"])
+                self.assertGreater(sample["frame"], steps[i - 1]["frame"])
+                if i > length:
+                    self.assertEqual(
+                        sample["position"], steps[length * 2 - i]["position"]
+                    )
+            self.assertEqual(steps[length]["position"], list(goal))
+            self.assertEqual(pos, start)
+            for point in via:
+                self.assertIn(list(point), [s["position"] for s in steps[:length]])
+            for i, xy in pins.items():
+                for zoom in (0, 1):
+                    self.assertEqual(
+                        proof[name]["atlas"][str(i)][f"atlas-{zoom + 1}x"][:3],
+                        [*xy, zoom],
+                    )
         for name, key in {
             "porto": "D",
             "lateral": "R",
             "praia": "L",
-            "estreito": "L",
+            "estreito": "D",
+            "oeste": "L",
+            "margem": "D",
             "ilha": "D",
             "curva": "D",
-            "canto": "R",
+            "canto": "D",
         }.items():
             a, b, back = proof["final"][name]
             self.assertEqual(c.step(tuple(a), key), tuple(b))

@@ -23,7 +23,7 @@ static void ferry(u16 *s) {
         if (!slot) continue;
         /* Modelo do ator no campo. O formato serializado troca
          * os bytes do gráfico e guarda os bits da animação. */
-        const u16 *actor = (const u16 *)0x084f1ea8;
+        const u16 *actor = (const u16 *)0x084f1e60;
         for (int j=0; j<18; ++j) slot[j]=actor[j];
         if (k) {
             slot[0]=0x101;
@@ -36,27 +36,42 @@ static void ferry(u16 *s) {
 void refresh(u16 *s) {
     unsigned x = s[0], y = s[1];
     switch (s[2]) {
+    /* O #400 mantém todos os seus acessos. Para quem chegou a usar a
+     * primeira versão do PR, corrigir somente casas que voltaram a ser
+     * terra ou pedra. Conservar a posição de quem já estava na água. */
     case MAP(96,7):
-        if (x >= 24 || y >= 32 ||
-            (((const u16 *)0x089e6fe8)[24*y+x] & 0xc00)) {
-            s[0] = 14;
-            s[1] = 9;
+        if (x < 24 && y <= 10 &&
+            (((const u16 *)0x089e6fe8)[63*y+x] & 0xc00)) {
+            s[0] = 5;
+            s[1] = 11;
         }
         break;
     case MAP(96,8):
-        if (y >= 25) s[1] = 23;
+        if (((const u16 *)0x089e7fa8)[7*y+x] & 0xc00) s[0] = 3;
         break;
-    case MAP(92,69):
-        if (!y && x >= 2 && x <= 5) s[1] = 1;
+    case MAP(92,2):
+        if (y==7 && x>=2 && x<=6) s[1]=6;
+        break;
+    case MAP(0,19):
+        break;
+    case MAP(93,93):
+        /* O miolo entre as paredes foi fechado no #400. */
+        if (y>=23 && x>=20 && x<=24 && !(x==24 && y==23)) s[0]=19;
+        if (y>=23 && x==31) s[0]=30;
+        break;
+    case MAP(94,16):
+        if (x>=12 && x<=16) s[0]=x<=14 ? 11 : 17;
+        if (x==23) s[0]=22;
+        break;
+    case MAP(94,28):
+        if (y<8 && x>=14 && x<=18 && !(x==18 && y==7)) s[0]=13;
         break;
     case MAP(91,60):
         if (y == 1 && x < 10) s[1] = 2;
         ferry(s);
         break;
-    case MAP(0,29): case MAP(92,2): case MAP(92,1): case MAP(92,3):
-    case MAP(92,71): case MAP(92,53): case MAP(0,30):
+    case MAP(0,29): case MAP(95,67): case MAP(95,72):
     case MAP(37,8): case MAP(91,82): case MAP(95,56):
-    case MAP(0,19): case MAP(93,93): case MAP(94,16): case MAP(94,28):
     case MAP(94,29): break;
     default: return;
     }
@@ -76,25 +91,19 @@ void refresh(u16 *s) {
 /* Só para o fundo sem grade. A câmera da cidade não alcança o vizinho
  * diagonal. A câmera da entrada não conhece o lado esquerdo da cidade. */
 int background(unsigned layout, int x, int y) {
+    /* A câmera sul da Sea211 já mostra a foz. Repetir a mesma
+     * margem ao cruzar para a Sea216, antes de ela sair da tela. */
+    if (layout == 0x094ad430 && x >= 8 && y < 9)
+        return ((const u16 *)0x089e6fe8)[(y+23)*63+x-8] & 1023;
+    /* Na curva da 104 o último trecho da linha fica no mapa diagonal.
+     * Continuar a pedra da coluna 23 da Sea416 até a borda da praia. */
+    if (layout == 0x092df210 && x == -1 && (unsigned)(y-59)<7)
+        return 0x1f9;
     if (layout == 0x09380084 && y == 20 && (unsigned)(x-14) < 10)
         return 0x243;
     if (layout == 0x0949f7c0 && y == 0 && (unsigned)(x+6) < 6)
         return 0x243;
     if (layout == 0x0949edfc && (unsigned)(x+7)<17 && y<0 && y>=-6)
         return ((const u16 *)0x0937fcc4)[(y+19)*24+x+14] & 1023;
-    if (layout == 0x092df210 && x == -1 && (unsigned)(y-66)<2)
-        return 0x1f9;
-    /* Continuar o topo da mata acima da foz nas duas câmeras. */
-    if (layout == 0x089e8774) {
-        x += 10;
-        y -= 25;
-    } else if (layout != 0x089e871c) {
-        return 0;
-    }
-    if (y < 0 && y >= -7 && x >= 16 && x <= 23) {
-        if (x == 16) return 0x192;
-        if (x >= 21) return 0x269;
-        return 0x26b + ((x-17)&1) + 8*(y&1);
-    }
     return 0;
 }

@@ -1,7 +1,7 @@
 .syntax unified
 .cpu arm7tdmi
 .thumb
-.global camera, gps, resume
+.global camera, resume
 @ O motor já consultou a grade e as conexões diretas. Coordenadas com borda +7.
 .thumb_func
 camera:
@@ -22,36 +22,6 @@ prior:
     mov lr,r3
     ldr r3,=0x0846e8c9
     bx r3
-.ltorg
-
-.thumb_func
-gps:
-    ldr r3,=0x6007
-    cmp r0,r3
-    beq mouth
-    adds r3,#1
-    cmp r0,r3
-    beq north
-    ldr r3,=0x084ebd01
-    bx r3
-mouth:
-    @ A partir da curva, seguir o braço azul que chega à 114 (23,66).
-    ldr r0,=0x4115
-    cmp r1,#17
-    blo done
-    ldr r0,=0x4216
-    cmp r1,#21
-    blo done
-    adds r0,#1
-done:
-    bx lr
-north:
-    @ A ponta norte coincide com a coluna da Sea202.
-    ldr r0,=0x4114
-    cmp r2,#14
-    blo done
-    adds r0,#1
-    bx lr
 .ltorg
 
 .thumb_func

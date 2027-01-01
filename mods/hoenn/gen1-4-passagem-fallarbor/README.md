@@ -1,11 +1,11 @@
-# Curva norte da Rota 114
+# As duas saídas da foz da Rota 114
 
 Base do #400, commit `b8aef0a6`. Aplique esta camada depois de `gen1-4-mordida`. O [manifesto](manifest.json) registra os hashes da base, da saída e de cada BPS de ida e volta.
 
 | ROM do menu | SHA-256 |
 |---|---|
-| Normal | `d7bfbf186c09a76886ad967edaf8c929a123838f4086c585456038c865c234fd` |
-| Hard | `7ba716a0756cb8f1145ca07b1ca462212b0ab682fd32320f38aafdadbf6e85dc` |
+| Normal | `20e7de3793e5d2e1dbc6ebdffa3180d1fe116779d871b8085bc531a8a8d9a6c1` |
+| Hard | `21f5339bbf753dd7b1bcc1555fe827a08d4f8b0bbfd68fa62aeb6ad5e3172d3f` |
 
 ## Montagem
 
@@ -18,14 +18,12 @@ python3 tools/hoenn/gen1_4_downloads.py
 PYTHONPATH=tools/hoenn:tools/stability python3 -m unittest tools/hoenn/test_gen1_4_passagem_fallarbor.py
 ```
 
-O primeiro comando confere o projeto anterior e edita as grades no Porymap. A montagem grava as conexões, o objeto lateral, a câmera, o GPS e o Continue. Reexporta o projeto a partir do novo par. Os demais comandos conferem a versão instalada no repositório.
+O primeiro comando confere o projeto anterior e edita as grades no Porymap. A montagem grava as conexões, o objeto lateral, a câmera e o Continue. Reexporta o projeto a partir do novo par. Os demais comandos conferem a versão instalada no repositório.
 
 ## Compatibilidade
 
-- A foz 96.7 liga 0.29 a 96.8. O canal 96.8 usa as colunas 2 a 6 de 92.2. O retorno por 92.69 foi fechado na junção antiga. Os IDs de mapa foram mantidos.
-- A enseada liga 0.19 a 93.93 nas linhas 50 a 58 e a 94.16 nas linhas 59 a 65. O acesso à ilha de 94.28 permanece aberto.
-- Em 37.8, 91.82 e 91.60, o casco tem a mesma posição relativa. A cópia lateral aponta para o objeto 6 de 37.8. A linha 19 do porto alimenta a borda de 91.60.
-- O Continue conserva casas ainda válidas. Uma posição agora bloqueada na foz volta a (14,9). O fim antigo do canal volta à linha 23, a saída fechada de 92.69 à linha 1 e a borda de 91.60 à linha 2. As vistas antigas das áreas afetadas são descartadas. A balsa também é restaurada antes do primeiro movimento.
-- Reservas em [addresses.json](../../../tools/stability/addresses.json). Código em `[0x46DC60,0x46DFFC)` e dados em `[0x4F1E00,0x4F1ECC)`. As chamadas anteriores de câmera, Atlas e Continue estão encadeadas.
-
-[Provas e reprodução](../../../Aqui/passagem-fallarbor/README.md)
+- A foz 96.7 mantém 63 × 32 casas e as conexões com a 114 e o canal 96.8. Este continua com 7 × 31 casas e sai em 92.69 a caminho da 115. A única ligação acrescentada é recíproca entre 96.7 e 95.67. As linhas 8 a 15 da foz dão nas linhas 17 a 24 da Sea211. A primeira acompanha a sombra da encosta. O Atlas usa as posições do #400.
+- A Rota 104 conserva a entrada das linhas 45 a 49. Retirar a fileira repetida das linhas 50 a 65 deixa visível a original de 93.93 e 94.16. A câmera acompanha a curva até o encontro com o contorno da praia. As grades de 93.93, 94.16 e 94.28 são idênticas às do #400.
+- A linha 19 de Cinnabar fornece a vista superior de 91.60. A balsa usa o objeto 6 de 37.8. Ao integrar o #402, conferir se as mudanças da cidade também aparecem nessa borda.
+- O Continue limpa a vista antiga e repõe a balsa na lateral. Na foz e no canal, as posições válidas do #400 continuam no lugar. Para saves do primeiro #401, o jogo reposiciona quem ficou sobre terra ou pedras ou dentro de um trecho isolado. [Posições testadas](../../../Aqui/passagem-fallarbor/README.md).
+- [Reservas de ROM](../../../tools/stability/addresses.json) em `[0x46DC60,0x46DFF0)` e `[0x4F1E00,0x4F1E84)`. Os pontos de entrada da câmera e do Continue continuam encadeados.

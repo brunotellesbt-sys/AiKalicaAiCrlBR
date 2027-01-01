@@ -1,4 +1,4 @@
-"""Gen 1–4. Desviar a foz para a ligação existente ao norte de Fallarbor."""
+"""Gen 1–4. Conectar a foz à Sea211 e preservar a passagem inferior."""
 
 import json
 import sys
@@ -101,33 +101,19 @@ def assemble(source, changes, binary):
             raise ValueError(f"Rever capacidade ou layout compartilhado em {k}")
         pack_into("<II", raw, layout, w, h)
         put(addr, old, blocks.ljust(len(old), b"\0"))
-    # Dê uma entrada e uma saída a cada sala. Na Sea202 há espaço para
-    # as ligações originais e uma terceira, sem alterar as dos vizinhos.
-    links = {
-        (96, 7): [(4, -8, 0, 29), (2, 10, 96, 8)],
-        (96, 8): [(1, -10, 96, 7), (2, -1, 92, 2)],
-        (92, 2): [(3, 0, 92, 1), (4, 0, 92, 3), (1, 1, 96, 8)],
-        (92, 69): [(3, 1, 92, 71), (2, -25, 92, 53), (4, -31, 0, 30)],
-    }
-    for k, extra in [((0, 19), (3, 59, 94, 16)), ((94, 16), (4, -59, 0, 19))]:
+    # Acrescentar um par recíproco. Não deslocar nenhuma conexão antiga.
+    for k, extra, dest in [
+        ((96, 7), (3, -9, 95, 67), TABLE),
+        ((95, 67), (4, 9, 96, 7), TABLE + 60),
+    ]:
         conn = pointer(raw, game.headers[k] + 12)
-        dest = pointer(raw, conn + 4)
-        links[k] = [
-            unpack_from("<IiBB", raw, dest + 12 * i)
-            for i in range(unpack_from("<I", raw, conn)[0])
-        ] + [extra]
-    tables = {(92, 2): TABLE, (0, 19): TABLE + 60, (94, 16): TABLE + 120}
-    for key, entries in links.items():
-        conn = pointer(raw, game.headers[key] + 12)
         count = unpack_from("<I", raw, conn)[0]
-        dest = pointer(raw, conn + 4)
-        rows = b"".join(pack("<IiBBxx", *e) for e in entries)
-        if len(entries) > count:
-            dest = tables[key]
-            put(dest, bytes(len(rows)), rows)
-        else:
-            raw[dest : dest + len(rows)] = rows
-        pack_into("<II", raw, conn, len(entries), 0x08000000 + dest)
+        if count != 2:
+            raise ValueError(f"Conexões inesperadas em {k}")
+        start = pointer(raw, conn + 4)
+        rows = raw[start : start + 24] + pack("<IiBBxx", *extra)
+        put(dest, bytes(36), rows)
+        pack_into("<II", raw, conn, 3, 0x08000000 + dest)
     # A balsa é um objeto de Cinnabar. A Sea182 já traz a sua vista
     # local, mas ao entrar na Sea160 faltava o mesmo casco a (-1,-1).
     anchor = pointer(raw, game.headers[91, 82] + 4)
@@ -158,27 +144,13 @@ def assemble(source, changes, binary):
         3,
         0x7F00,
     )
-    put(TABLE + 168, bytes(36), actor)
+    put(TABLE + 96, bytes(36), actor)
     events = pointer(raw, game.headers[91, 60] + 4)
     put(events, bytes(8), pack("<II", 1, 0x08000000 + TABLE + 36))
     if CODE + len(code) > END:
         raise ValueError("Código excede a reserva")
     put(CODE, bytes(len(code)), code)
-    for site, previous, name in [
-        (0x151786, 0x46E8C8, "camera"),
-        (0x46E010, 0x4EBD00, "gps"),
-    ]:
-        # O novo destino do GPS precede a chamada Thumb.
-        delta = symbols[name] - site - 4
-        if not -0x400000 <= delta < 0x400000 or delta % 2:
-            raise ValueError(name)
-        put(
-            site,
-            call(previous, site),
-            pack(
-                "<HH", 0xF000 | ((delta >> 12) & 2047), 0xF800 | ((delta >> 1) & 2047)
-            ),
-        )
+    put(0x151786, call(0x46E8C8, 0x151786), call(symbols["camera"], 0x151786))
     put(0x51EE28, pack("<I", 0x0851AF81), pack("<I", 0x08000001 + symbols["resume"]))
     return bytes(raw)
 

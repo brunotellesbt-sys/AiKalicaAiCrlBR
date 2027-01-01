@@ -1,12 +1,18 @@
-**[Surf de Fallarbor a Cinnabar](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `d7bfbf18` e Hard `7ba716a0`. Após #400, main `b8aef0a6`.
+**[Fallarbor, Cinnabar e Rota 115](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `20e7de37` e Hard `21f5339b`. Após #400, main `b8aef0a6`.
 
 Pedido literal do autor
 
 > Vc não teve cuidado com as transições. Fecharam a passagem entre fallabor e cinnabar, agora tem que dar a volta lá embaixo, o que não faz sentido nenhum, deveria ser uma rota só aquilo ali. Você duplicou mais uma rota de surf sem motivo. Eu havia pedido pra simplificar e não pra dificultar. Além do mais, porque tem duas filas de pedrinhas? Corrija. Agora. Todos os casos específicos que mencionei pra você. Depois vou analisar caso a caso se vocês fizeram mais besteiras.
 
-Concluído nas duas ROMs de `roms/` · A Rota 114 vira ao norte, as passagens paralelas na Rota 104 formam uma enseada e o barco de Cinnabar mantém o contorno no embarque, na saída e no Continue. [Camada e hashes](../mods/hoenn/gen1-4-passagem-fallarbor/manifest.json), [baterias e vistas](../Aqui/passagem-fallarbor/README.md), [Porymap](../Porymap/Journey-Gen1-4.zip). Cada edição completou 356 passos, seis migrações de bateria, o píer e os dois níveis do Atlas. Manter o teste em Game Stability.
+Correção solicitada na revisão do #401
 
-Limite e próximo passo · As provas cobrem os locais indicados, com nadadores do percurso já enfrentados. A validação no aparelho do autor e a integração na main continuam pendentes. Antes de outra camada, consultar #385, conferir o par de partida e reaplicar a montagem sobre a base integrada. A grade da cidade e os interiores de Blaine e do Mart permanecem com o Apoio A.
+> O que você fez com a outra passagem de fallarbor? A que já estava lá por baixo?
+
+> Eu pedi isso? Pois é. Tá fazendo muita besteira. E ainda fez com erro de tile e pedi só pra tirar também a duplicação da faixa das pedrinhas. Tá difícil.
+
+A revisão do #401 restaura a encosta, a foz original de 63 × 32 e o canal de 7 × 31 até a 115. A abertura para oeste dá acesso ao caminho de Cinnabar já existente. Na 104 permanece a fileira junto ao nadador. A correção da balsa segue nas duas ROMs de `roms/`. [Camada e hashes](../mods/hoenn/gen1-4-passagem-fallarbor/manifest.json), [baterias e vistas](../Aqui/passagem-fallarbor/README.md), [Porymap](../Porymap/Journey-Gen1-4.zip). Cada edição completou 866 passos em dois percursos, 13 testes de bateria, o píer e os dois níveis do Atlas. Manter o teste em Game Stability.
+
+Limite e próximo passo · As provas cobrem os locais indicados, com Repel e o nadador 1533 já enfrentado. A validação no aparelho do autor e a integração na main continuam pendentes. Antes de outra camada, consultar #385, conferir o par de partida e reaplicar a montagem sobre a base integrada. O #402 altera a cidade. Quem integrar depois deve remontar os binários e conferir a linha 19 do cais com a Sea160.
 
 **[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`.
 

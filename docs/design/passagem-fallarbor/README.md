@@ -1,14 +1,16 @@
-# Surf de Fallarbor a Cinnabar
+# As duas saídas de Fallarbor
 
-Saia pelo rio a oeste da Rota 114. Na abertura entre as encostas, vire para o norte. Ao encontrar o canal horizontal, siga a leste e suba para o píer de Cinnabar.
+Pelo rio da Rota 114, siga a oeste até sair no mar. Vire ao norte, siga a leste pelo canal e suba até o píer de Cinnabar. Para ir à Rota 115, desça pelo canal original da foz. Dá para fazer os dois caminhos nos dois sentidos.
 
-## Foz e enseada
+## A revisão do #401
 
-As capturas do mGBA comparam a versão do #400 à esquerda com a correção à direita. A primeira linha mostra o mesmo Continue diante da pedra da Rota 114. O novo mapa é menor e a bateria volta na curva. A segunda mostra a mesma posição diante da montanha da Rota 104.
+À direita está a revisão nas três linhas. A primeira compara a encosta com a primeira versão do PR na mesma posição (14,9). A segunda mostra a saída sul da versão #400 e a saída recuperada. A terceira compara as duas fileiras da 104 no #400 com a única que permaneceu junto ao personagem.
 
-![Abertura na Rota 114 e retirada das fileiras paralelas na Rota 104](foz.png)
+![Encosta, passagem para a Rota 115 e contorno da 104](revisao.png)
 
-A saída oeste da Rota 114 terminava num recife e só se conectava ao sul. A foz agora usa o trecho que já leva a Cinnabar pelo norte. A ligação antiga com a Rota 115 foi retirada desse canal. A rota própria da 115 permanece acessível. Na Rota 104, cada mapa marcava a margem do mesmo trecho. Removemos as duas linhas internas e ligamos as águas em todas as 16 linhas da enseada. O acesso à ilhota continua aberto.
+Abaixo, as duas linhas comparam o #400 com a revisão, nas mesmas coordenadas. Na primeira, o personagem agora pode seguir para oeste de onde estava bloqueado. Na segunda, a entrada da praia continua acima da fileira.
+
+![Passagem da 114 em (5,11) e fileira da 104 em (30,26)](foz.png)
 
 ## Porto de Cinnabar
 
@@ -20,6 +22,6 @@ Duas grades se sobrepunham na última linha da cidade. O cais usa a mesma água 
 
 ## Conferência
 
-Em cada edição, percorremos os 178 passos da margem oeste da 114 até entrar em Cinnabar e fizemos a volta pelo mesmo caminho. Abrimos o Atlas em quatro pontos com e sem zoom, desembarcamos no píer, voltamos à água e abrimos seis baterias da versão anterior. Também conferimos as 20 travessias do teste geral de estabilidade.
+Nas duas edições, o mGBA percorreu 604 passos até Cinnabar e de volta e 262 até a 115 e de volta. Conferimos o Atlas em sete pontos nas duas escalas, o desembarque e a volta à água no píer, 13 saves por edição e as 20 travessias do teste geral de estabilidade.
 
 [Mapas inteiros antes e depois](../../../Aqui/passagem-fallarbor/mapas.zip) · [Método, baterias e limites](../../../Aqui/passagem-fallarbor/README.md) · [Montagem e versões](../../../mods/hoenn/gen1-4-passagem-fallarbor/README.md)

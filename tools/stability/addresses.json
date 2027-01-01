@@ -690,18 +690,18 @@
     ],
     "ranges": [
       {
-        "name": "Câmera, posição no Atlas e Continue da foz",
+        "name": "Câmera e Continue da foz",
         "space": "ROM",
         "start": "0x46dc60",
-        "size": 924,
-        "sha256": "95796b991e07490d6e0ecec87e5b8d9fd5e2969e069adc5b8a3d0669de220ad9"
+        "size": 912,
+        "sha256": "72c9cbf19340b34be5b392c2c770cdcbc0ad3f7e7bcb863250dc0016986384e2"
       },
       {
-        "name": "Conexões da foz e enseada, vista da balsa",
+        "name": "Conexões da foz com Sea211 e vista da balsa",
         "space": "ROM",
         "start": "0x4f1e00",
-        "size": 204,
-        "sha256": "765f40b82ca363f22ab85e69c67bfdfa42311909f0acfbe15edcde73d3e89681"
+        "size": 132,
+        "sha256": "26045a6233501d91ca95d8fad54fe654dbe6ce4554b4bd919e177809bbe76e1d"
       },
       {
         "name": "Consulta da câmera das costas",
@@ -711,18 +711,11 @@
         "sha256": "e39d31778975c7eb9f282dbe33eb4353a14b5186a9445bb9d1af5108d46e628f"
       },
       {
-        "name": "Posição da foz no Atlas",
-        "space": "ROM",
-        "start": "0x46e010",
-        "size": 4,
-        "sha256": "63f4cb994fa1b7b46fa2cee7b56f489e7395e9cf25485493e957717c4eab306f"
-      },
-      {
         "name": "Encadeamento do Continue da foz",
         "space": "ROM",
         "start": "0x51ee28",
         "size": 4,
-        "sha256": "2398760b76b9d3d85fbc06550854e36e932d82fd0dca7cd3c880f634659242b3"
+        "sha256": "41c3a9d76695937beba71512302926c40979264138b7bc683227e94616cf906c"
       }
     ]
   }

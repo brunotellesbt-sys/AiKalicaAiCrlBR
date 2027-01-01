@@ -1,6 +1,6 @@
 # Registro de erros
 
-**[Surf de Fallarbor a Cinnabar](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `d7bfbf18` e Hard `7ba716a0`. A foz só levava ao sul, duas grades fechavam a mesma enseada e a câmera do porto perdia pedras e balsa. Reproduzir em 96.7 (5,11) na base #400, 93.93 (30,26) e 37.8 (10,19) com um passo ao sul. Preservar o encaixe ao norte, as duas ligações da Rota 104, as vistas do casco e o Continue lateral. [Provas](../Aqui/passagem-fallarbor/README.md).
+**[Fallarbor, Cinnabar e Rota 115](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `20e7de37` e Hard `21f5339b`. A foz só levava ao sul, duas grades fechavam a mesma enseada e a câmera do porto perdia pedras e balsa. Reproduzir em 96.7 (5,11) na base #400, 93.93 (30,26) e 37.8 (10,19) com um passo ao sul. Preservar a ligação oeste com a Sea211, o canal sul da 115 e uma única fileira na 104, as vistas do casco e o Continue lateral. [Provas](../Aqui/passagem-fallarbor/README.md).
 
 **[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`. Sorteios independentes permitiam três falhas seguidas e o tutor armazenava uma preferência regional. As três varas têm piso de 34% e garantem uma mordida após duas falhas válidas, inclusive ao trocar de vara. Os laboratórios mantêm Dragon Ascent e ignoram a preferência regional de saves antigos. [Reprodução no mGBA e limites](../Aqui/mordida/README.md).
 
