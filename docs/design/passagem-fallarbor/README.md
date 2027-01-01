@@ -1,27 +1,41 @@
-# As duas saídas de Fallarbor
+# Surf entre Fallarbor, Cinnabar e a Rota 115
 
-Pelo rio da Rota 114, siga a oeste até sair no mar. Vire ao norte, siga a leste pelo canal e suba até o píer de Cinnabar. Para ir à Rota 115, desça pelo canal original da foz. Dá para fazer os dois caminhos nos dois sentidos.
+Ao sair pelo rio da 114, siga a oeste e vire ao norte para chegar ao píer de Cinnabar. Para ir à 115, desça pelo canal da foz. Os dois caminhos permitem voltar pelo mesmo trajeto.
 
-## A revisão do #401
+## Bordas das Rotas 104 e 105
 
-À direita está a revisão nas três linhas. A primeira compara a encosta com a primeira versão do PR na mesma posição (14,9). A segunda mostra a saída sul da versão #400 e a saída recuperada. A terceira compara as duas fileiras da 104 no #400 com a única que permaneceu junto ao personagem.
+À esquerda está a base do #404, à direita a versão corrigida. A segunda linha usa a revisão anterior do #401 (`0d30295c`) à esquerda para mostrar a quina em diagonal. Veja a entrada da praia, a curva abaixo dela e o encontro das pedras com os rochedos da 105.
 
-![Encosta, passagem para a Rota 115 e contorno da 104](revisao.png)
+![Acesso e quina na 104, canto inferior na 105](bordas.png)
 
-Abaixo, as duas linhas comparam o #400 com a revisão, nas mesmas coordenadas. Na primeira, o personagem agora pode seguir para oeste de onde estava bloqueado. Na segunda, a entrada da praia continua acima da fileira.
+A primeira linha abaixo mostra o alto da 105. Na segunda, a câmera já cruzou para o mar. A pedra da coluna vizinha continua visível uma única vez. A terceira mostra a curva no sentido da Rota 115.
 
-![Passagem da 114 em (5,11) e fileira da 104 em (30,26)](foz.png)
+![Comparação das câmeras das costas 14 e 15](cameras.png)
+
+## Foz da 114 e saída sul
+
+As quinas da boca do canal se encontram em ângulo reto. A coluna direita acompanha a passagem até o fim. Na 115, uma fileira delimita o mar ao sul da entrada.
+
+![Curvas na foz, coluna do canal e margem da Rota 115](canal.png)
+
+Abaixo, a primeira linha compara a encosta da primeira versão do #401 (`62cf6d28`) na posição (14,9). A segunda mostra o acesso inferior à 115 nas duas versões. A terceira mostra a retirada da fileira duplicada ao lado da 104.
+
+![Encosta, acesso à Rota 115 e fileira da 104](revisao.png)
+
+Na primeira linha, o caminho a oeste está aberto na posição (5,11). Na segunda, a entrada da praia continua livre acima da fileira.
+
+![Passagem da 114 e visão da 104 a partir do mar](foz.png)
 
 ## Porto de Cinnabar
 
-As duas primeiras linhas mostram um único passo para o sul. A terceira mostra a saída leste. Observe as pedras à esquerda do jogador, a extremidade do píer e a balsa.
+As duas primeiras linhas mostram um passo para o sul. A terceira mostra a saída leste. Observe as pedras à esquerda do jogador, a extremidade do píer e a balsa.
 
-![Antes e depois da divisa do píer e da saída lateral](porto.png)
+![Divisa do píer e saída lateral](porto.png)
 
-Duas grades se sobrepunham na última linha da cidade. O cais usa a mesma água nas duas câmeras e cada margem ocupa uma única linha. O barco é um objeto da cidade. A câmera lateral e a bateria restaurada agora usam a mesma balsa. A grade e os eventos da cidade foram preservados.
+A última linha da cidade agora fornece os blocos da margem para o mapa ao lado. A câmera lateral e o Continue usam a mesma balsa. A cidade mantém a residência de Blaine e os eventos do #402.
 
 ## Conferência
 
-Nas duas edições, o mGBA percorreu 604 passos até Cinnabar e de volta e 262 até a 115 e de volta. Conferimos o Atlas em sete pontos nas duas escalas, o desembarque e a volta à água no píer, 13 saves por edição e as 20 travessias do teste geral de estabilidade.
+O mGBA percorreu 604 passos até Cinnabar e de volta e 262 até a 115 e de volta em cada edição. A verificação inclui o Atlas em sete pontos nas duas escalas, a saída e o retorno à água no píer, 13 baterias por edição e as 20 travessias de estabilidade.
 
 [Mapas inteiros antes e depois](../../../Aqui/passagem-fallarbor/mapas.zip) · [Método, baterias e limites](../../../Aqui/passagem-fallarbor/README.md) · [Montagem e versões](../../../mods/hoenn/gen1-4-passagem-fallarbor/README.md)

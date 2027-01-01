@@ -1,14 +1,12 @@
 # Rota 90 e Artisan Cave
 
-[Normal](../../../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Hard](../../../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [Porymap](../../../Porymap/Journey-Gen1-4.zip) · [Atlas completo](../../../mods/hoenn/gen1-4-rota90/atlas.png)
+[Normal](../../../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Hard](../../../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [Porymap](../../../Porymap/Journey-Gen1-4.zip) · [Atlas completo](../../../mods/hoenn/gen1-4-surf-403/atlas.png)
 
-## Um caminho para oeste
+## Duas saídas para oeste
 
-Na junção da Rota 90, a única abertura para a esquerda leva à Rota 91. O caminho vertical continua ao sul e vira à direita para a 93. Para chegar à 90 vindo da 129, volte à 130 e desça logo abaixo de Mirage Island. A 129 mantém o acesso à 128 e o Dive.
+A [revisão do #403](../surf-403/README.md) reabriu o caminho superior para a 129 e a saída sul dessa rota. A abertura inferior leva à 91. Desça até a curva e vire à direita para seguir à 93. A 130 continua dando acesso pelo sul de Mirage Island. A 129 mantém a ligação com a 128 e o Dive.
 
-**Antes e depois da correção do PR** · À esquerda, a versão que mostrava duas linhas paralelas. À direita, a passagem única no mesmo zoom.
-
-![Rota 90 sem a linha paralela](canal-unico.png)
+![Passagens atuais e Big Map antes e depois](../surf-403/rota129.png)
 
 ## Como chegar à Artisan Cave
 
@@ -27,7 +25,9 @@ O quadrado azul à esquerda identifica a **Battle Frontier**. Os dois andares da
 ![Entrada ao sul](entrada.png)
 ![Artisan Cave por dentro](interior.png)
 
-## Antes e depois
+## Histórico do #357
+
+As imagens abaixo registram a edição do #357. Os recifes da 129 mostrados aqui foram abertos na [revisão do #403](../surf-403/README.md).
 
 Capturas da Normal no mGBA. A versão do #356 aparece à esquerda. A nova aparece à direita, na mesma posição e escala.
 

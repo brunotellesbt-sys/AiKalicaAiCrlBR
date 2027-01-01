@@ -1,5 +1,9 @@
 # Journey Gen 1–4 no Porymap
 
+**[IA B · Surf em Vermilion e na Rota 129](../docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`. [Projeto completo](Journey-Gen1-4.zip). J486 reabre o norte e permite contornar a ponta do terminal. J45 liga-se a J1546 e J1583. A curva ocupa quatro linhas antes reservadas ao fundo de J1548. [Mapas completos](../Aqui/estabilidade-b/surf-403/mapas.zip).
+
+**[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `2b77dc73` e Hard `3acb4bf0`. [Projeto](Journey-Gen1-4.zip) com 2.133 mapas e 1.755 layouts. Em J489 o índice 4 continua ligado à loja, o 6 à casa da família e o 7 à residência de Blaine. J768–771 usam uma paleta exclusiva. [Montagem](../mods/hoenn/gen1-4-mansao/README.md). Conferir sempre o fundo dos cantos transparentes contra o piso local. Em J489 o Mart usa 0x2F2 e 0x2F3 sobre areia.
+
 **[Casa de Cinnabar](../docs/design/inicio-cinnabar/README.md)** · A porta (14,4) de J489 ainda leva a 96.53. Apenas na origem 33 o jogo carrega a sala 96.110 e o quarto 96.111, que compartilham J442 e J443 com Viridian. Para editar só Cinnabar, separe o layout antes de alterar o piso. O mar, a fachada e as conexões continuam iguais.
 
 **[IA A · Entradas de Surf](../docs/design/vistas-376/README.md)** · Gen 1–4 Normal `4fcd2d34` e Hard `ce377ee3`. J1593 usa os bancos da ilha. J1171 e J1632 passaram a ter 16 colunas. O [ZIP](Journey-Gen1-4.zip) inclui as conexões recíprocas. A [montagem](../mods/hoenn/gen1-4-vistas-376/README.md) também sincroniza a câmera e as coordenadas do Atlas.

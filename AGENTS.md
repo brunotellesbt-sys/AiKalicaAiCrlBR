@@ -11,7 +11,11 @@
 >
 > Para ROMs e Porymap, reconstrua o par sobre a base comum e confira patches e hashes. Registre no PR e no aviso da tarefa o que mudou em cada área, o que foi testado em cada edição e o que falta.
 
-**[Fallarbor, Cinnabar e Rota 115](docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `20e7de37` e Hard `21f5339b`. Aplicar [passagem-fallarbor](mods/hoenn/gen1-4-passagem-fallarbor/README.md) após #400. Preservar o acesso a Cinnabar e o canal sul de 7 × 31 até a 115, a fileira única na 104, as vistas da balsa e a migração do Continue. A cada mudança jogável, atualizar juntas as duas ROMs de `roms/`, as somas e as provas no mesmo PR.
+**[Surf em Fallarbor e Cinnabar · #401](docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `a8a34ef0` e Hard `b970971a`. Aplicar [passagem-fallarbor](mods/hoenn/gen1-4-passagem-fallarbor/README.md) após o #404. Preservar as duas saídas da 114, a balsa de Cinnabar e uma fileira de pedras nas divisas da 104, 105 e 115. Ao integrar outra camada, remontar ROMs, BPS e Porymap sobre a base comum e repetir as travessias nos dois sentidos.
+
+**[IA B · Surf em Vermilion e na Rota 129](docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`. Após o #402, aplicar [surf-403](mods/hoenn/gen1-4-surf-403/README.md). Preservar as nove faixas da Rota 6, as duas linhas sob o cais e as saídas leste e sul da 129. O [aviso #403](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403) exige pedido específico do autor para interromper qualquer passagem de Surf e prova do percurso contínuo nos dois sentidos.
+
+**[Apoio A · Residência de Blaine](docs/design/mansao/README.md)** · Gen 1–4 Normal `2b77dc73` e Hard `3acb4bf0`. Aplicar [gen1-4-mansao](mods/hoenn/gen1-4-mansao/README.md) após o #400. Manter a família em (14,4), a residência em (19,11) e o Mart em (19,16). Preservar o retorno dos saves, as escadas de 96.112–115 e o corredor do Bill em x22. Ao integrar o #401, remontar o segundo par e conferir a balsa. Conferir sempre o fundo dos cantos transparentes contra o piso local. Em J489 o Mart usa 0x2F2 e 0x2F3 sobre areia.
 
 **[Apoio A · Pesca e evoluções fixas](docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`. Aplicar [gen1-4-mordida](mods/hoenn/gen1-4-mordida/README.md) após o #399. Preservar as duas falhas seguidas entre varas e no save. O terceiro lançamento válido garante mordida. A variável `0x404E` fica reservada à pesca. Não reintroduzir o seletor de evolução em Oak ou Birch.
 

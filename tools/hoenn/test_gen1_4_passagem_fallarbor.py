@@ -42,6 +42,7 @@ class Passagem(TestCase):
                 self.terrain(c, Coast(base))
                 self.journey(c, proof)
                 self.port(files)
+                self.borders(files)
                 for name, (old, new) in SAVES.items():
                     verify_pair(
                         files.read(name + "-antes.sav"),
@@ -82,7 +83,8 @@ class Passagem(TestCase):
             self.assertEqual(c.layout(*key), (w, h, ptr, [*links, extra]))
         for k in [
             (0, 29),
-            (96, 8),
+            (0, 20),
+            (94, 79),
             (92, 69),
             (0, 30),
             (92, 2),
@@ -96,6 +98,12 @@ class Passagem(TestCase):
             self.assertTrue(c.data[ptr:stop] == base.data[ptr:stop], k)
         self.assertEqual(c.layout(96, 7)[:2], (63, 32))
         self.assertEqual(c.layout(96, 8)[:2], (7, 31))
+        self.assertEqual(c.layout(96, 8), base.layout(96, 8))
+        expected = {(5, 30): 0x1170, (6, 30): 0x15F9}
+        for y in range(31):
+            for x in range(7):
+                pos = (96, 8, x, y)
+                self.assertEqual(c.word(pos), expected.get((x, y), base.word(pos)))
         for y in range(16, 19):
             self.assertEqual(c.step((0, 29, 0, y), "L"), (96, 7, 62, y - 8))
         for x in range(1, 5):
@@ -107,7 +115,9 @@ class Passagem(TestCase):
         for y in range(32):
             for x in range(63):
                 pos = (96, 7, x, y)
-                if x >= 5 or not 8 <= y <= 22:
+                if (x, y) in ((4, 25), (15, 27), (23, 27)):
+                    self.assertEqual((base.word(pos), c.word(pos)), (0x1570, 0x15F9))
+                elif x >= 5 or not 8 <= y <= 22:
                     self.assertEqual(c.word(pos), base.word(pos))
                 if base.word(pos) & 0xFC00 == 0x1000:
                     self.assertEqual(c.word(pos), base.word(pos))
@@ -119,7 +129,20 @@ class Passagem(TestCase):
             self.assertEqual(c.word(wall), 0x15F9)
             for x in (0, 1):
                 self.assertEqual(c.word((0, 19, x, y)), 0x1170)
-        self.assertEqual(c.word((0, 19, 0, 66)), 0x15F9)
+        for x in (0, 1):
+            self.assertEqual(c.word((0, 19, x, 66)), 0x1170)
+            self.assertEqual(c.word((0, 19, x, 67)), 0x15F9)
+            self.assertEqual(c.word((0, 19, x, 44)), 0x15F9)
+        # A faixa de Surf aberta em cada entrada permanece transitável.
+        for key, offset, rows, coast in [
+            ((0, 20), 37, range(38, 45), (94, 79)),
+            ((0, 30), 31, range(32, 38), (92, 69)),
+        ]:
+            for y in rows:
+                pos = (*key, 0, y)
+                other = (*coast, 7, y - offset)
+                self.assertEqual(c.step(pos, "L"), other)
+                self.assertEqual(c.step(other, "R"), pos)
         for x in range(10):
             self.assertEqual(
                 c.word((91, 60, x, 0)), c.word((37, 8, 14 + x, 19)) | 0x400
@@ -186,10 +209,51 @@ class Passagem(TestCase):
             "ilha": "D",
             "curva": "D",
             "canto": "D",
+            "divisa105": "D",
+            "entrada105": "L",
+            "canal114": "D",
+            "entrada115": "L",
         }.items():
             a, b, back = proof["final"][name]
             self.assertEqual(c.step(tuple(a), key), tuple(b))
             self.assertEqual(a, back)
+
+    def borders(self, files):
+        # A água animada muda entre quadros. Ler só os pixels opacos da
+        # pedra e usar a fileira física da 104 como referência de cor.
+        def sample(im, x, y):
+            return tuple(
+                im.getpixel((16 * x + dx, 16 * y + dy))
+                for dx, dy in ((8, -2), (6, -1), (4, 1), (7, 2), (10, 2), (8, 3))
+            )
+
+        with Image.open(BytesIO(files.read("quina104-final.png"))) as im:
+            stone = sample(im, 7, 9)
+        for name, column, rows, turns in [
+            ("acesso104", 6, range(1, 6), [(4, 5), (5, 5)]),
+            ("quina104", 5, range(1, 8), [(6, 7), (7, 7), (7, 8)]),
+            ("alto105", 4, range(1, 10), [(5, 1), (6, 1), (7, 1), (5, 9)]),
+            ("baixo105", 4, range(1, 7), [(5, 6), (6, 6)]),
+            ("curva114", 5, range(6, 10), [(4, 6), (11, 6), (12, 6)]),
+            ("canal114", 10, range(1, 7), [(9, 6)]),
+            ("margem115", 6, range(3, 10), [(5, 3)]),
+            ("baixo115", 6, range(1, 10), []),
+            ("canto115", 7, range(6, 10), [(6, 6)]),
+        ]:
+            with Image.open(BytesIO(files.read(name + "-final.png"))) as im:
+                for x, y in [(column, y) for y in rows] + turns:
+                    self.assertEqual(sample(im, x, y), stone, (name, x, y))
+                if name in ("alto105", "baixo115", "quina104"):
+                    for y in range(2, 7):
+                        for x in (column - 1, column + 1):
+                            self.assertNotEqual(sample(im, x, y), stone, (name, x, y))
+
+        # Após cruzar para a Coast14, a coluna 6 já é desenhada pela
+        # Sea473. A coluna 7 deve ter água acima da pedra da esquina.
+        with Image.open(BytesIO(files.read("entrada105-final-passo.png"))) as im:
+            self.assertEqual(sample(im, 6, 1), stone)
+            self.assertNotEqual(sample(im, 7, 1), stone)
+            self.assertEqual(sample(im, 7, 2), stone)
 
     def port(self, files):
         # O miolo do casco é opaco. Comparar os mesmos pixels do barco,

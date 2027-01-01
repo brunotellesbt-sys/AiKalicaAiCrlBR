@@ -1,4 +1,4 @@
-**[Fallarbor, Cinnabar e Rota 115](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `20e7de37` e Hard `21f5339b`. Após #400, main `b8aef0a6`.
+**[Surf em Fallarbor e Cinnabar · #401](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `a8a34ef0` e Hard `b970971a`. Base do #404 em `ec7e7bf5`.
 
 Pedido literal do autor
 
@@ -10,9 +10,51 @@ Correção solicitada na revisão do #401
 
 > Eu pedi isso? Pois é. Tá fazendo muita besteira. E ainda fez com erro de tile e pedi só pra tirar também a duplicação da faixa das pedrinhas. Tá difícil.
 
-A revisão do #401 restaura a encosta, a foz original de 63 × 32 e o canal de 7 × 31 até a 115. A abertura para oeste dá acesso ao caminho de Cinnabar já existente. Na 104 permanece a fileira junto ao nadador. A correção da balsa segue nas duas ROMs de `roms/`. [Camada e hashes](../mods/hoenn/gen1-4-passagem-fallarbor/manifest.json), [baterias e vistas](../Aqui/passagem-fallarbor/README.md), [Porymap](../Porymap/Journey-Gen1-4.zip). Cada edição completou 866 passos em dois percursos, 13 testes de bateria, o píer e os dois níveis do Atlas. Manter o teste em Game Stability.
+Último pedido do autor para o #401
 
-Limite e próximo passo · As provas cobrem os locais indicados, com Repel e o nadador 1533 já enfrentado. A validação no aparelho do autor e a integração na main continuam pendentes. Antes de outra camada, consultar #385, conferir o par de partida e reaplicar a montagem sobre a base integrada. O #402 altera a cidade. Quem integrar depois deve remontar os binários e conferir a linha 19 do cais com a Sea160.
+> Você tá fazendo as bordas todas feias. As linhas não estão verticais. Tem áreas de rota de surf sem linha vertical
+
+> Vertical ou horizontal.
+
+> Conflitos tbm
+
+> Resolve o 401
+
+A foz de 63 × 32 liga o rio da 114 ao caminho de Cinnabar e preserva o canal sul de 7 × 31 para a 115. A correção alinha as quinas e mantém as aberturas da 104, 105 e 115. A vista da balsa usa a cidade do #402. [Camada e hashes](../mods/hoenn/gen1-4-passagem-fallarbor/manifest.json) · [Baterias e vistas](../Aqui/passagem-fallarbor/README.md) · [Porymap](../Porymap/Journey-Gen1-4.zip).
+
+Por edição, a prova percorre 866 passos em dois trajetos, verifica o píer, as duas escalas do Atlas e 13 baterias. Usa Repel e considera o nadador 1533 já enfrentado. A conferência visual cobre os pontos indicados no #401. Faltam a integração na main e a validação no aparelho do autor. Coordenar pelo #385 a próxima montagem com o #405, que trata da 129 em outra branch.
+
+**[IA B · Surf em Vermilion e na Rota 129](../docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`.
+
+Pedidos literais do autor
+
+> Olha o aviso. Comece a trabalhar consertando
+
+> Se quiser pode usar esse mesmo pr pra consertar as coisas.
+
+Após o #402, aplicar [surf-403](../mods/hoenn/gen1-4-surf-403/README.md). Preservar as nove faixas da Rota 6, as duas linhas sob o cais e as saídas leste e sul da 129. O [aviso #403](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403) exige pedido específico do autor para interromper qualquer passagem de Surf e prova do percurso contínuo nos dois sentidos.
+
+Na base `949922a0`, o bloqueio do #282 separava a 6 de Vermilion, o #308 cortava o canal sob o cais e o #357 fechava duas ligações da 129. A revisão substitui as orientações históricas de manter esses cortes. O Continue agora respeita a água livre e renova a câmera inteira de Vermilion ao fim da migração.
+
+[Reserva](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8271608029) · [Provas](../Aqui/estabilidade-b/surf-403/README.md). Nas duas edições, 52 faixas de ida e volta, dois percursos contínuos, dois desembarques, Atlas nas duas escalas e oito retomadas por edição. A bateria do teste a pé não tinha o bilhete do S.S. Anne. O marinheiro conferiu o acesso.
+
+O #399 já entrou na main. O #401 está reservado à IA A. Reconstruir a próxima camada sobre o par que entrar primeiro e manter as duas saídas em 96.7. A integração com Fallarbor e a publicação pelo Pages ficam para a main.
+
+**[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `2b77dc73` e Hard `3acb4bf0`.
+
+Pedido literal do autor
+
+> Cinnabar precisa de mais espaço, a única casa é a minha, e a do gym leader? Faça um prédio de 4 andares. A casa do gym leader é a do 4° andar. Mansão no estilo antiquado, pois blaine é velho. Coloque o pokemart mais pra baixo e abra esse espaço entre o pokemart e o gym
+
+[Coordenação no #385](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8270655404) · [Montagem](../mods/hoenn/gen1-4-mansao/README.md) · [Provas](../Aqui/mansao/README.md)
+
+Sobre o #400, editei J489 e criei J768–771. A casa da família ficou em (14,4), a mansão em (19,11) e o Mart em (19,16). Blaine recebe o jogador no 4º andar após a vitória. A revisão cobriu as duas edições no mGBA, incluindo escadas, save antigo, Continue, loja e embarque do Bill. As condições da vitória e do convite foram preparadas. O Porymap conferiu 11.799 arquivos.
+
+> Voc então fez o acabamento de tiles pra cor do chão do pokemart.
+
+Revisão do #402 · Os dois cantos do Mart agora têm o fundo da areia contígua. O antes e depois no emulador muda exatamente 15 pixels por lado. O Game Stability tinha encontrado o diálogo de um treinador móvel da Lost Cave. O ensaio ao vivo agora usa a linha 7 fora da visão do treinador. Os 108 trajetos passaram em cada edição. A sala da caverna e o treinador não mudaram.
+
+Na integração com o #401 revisado em 0d30295c, conferir a linha 19, a balsa e a cadeia de Continue. Remontar a segunda camada sobre a primeira.
 
 **[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`.
 

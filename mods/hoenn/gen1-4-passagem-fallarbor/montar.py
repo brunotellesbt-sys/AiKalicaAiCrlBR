@@ -12,11 +12,12 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-BASE = HERE.parent / "gen1-4-mordida/manifest.json"
+BASE = HERE.parent / "gen1-4-surf-403/manifest.json"
 transform = run_path(str(HERE.parent / "gen1-4-sem-bases/montar.py"))["transform"]
 call = run_path(str(HERE.parent / "gen1-4-foz/hooks.py"))["call"]
 CODE, END = 0x46DC60, 0x46E000
 TABLE = 0x4F1E00
+VIEW, LIMIT = TABLE + 132, 0x4F2000
 
 
 def install(data, edition):
@@ -51,12 +52,14 @@ def hooks():
             "-e",
             "camera",
             f"-Ttext={CODE + 0x08000000:#x}",
+            f"--section-start=.camera={VIEW + 0x08000000:#x}",
             "entry.o",
             "view.o",
             "-o",
             "view.elf",
         )
         arm("objcopy", "-O", "binary", "-j", ".text", "view.elf", "view.bin")
+        arm("objcopy", "-O", "binary", "-j", ".camera", "view.elf", "camera.bin")
         addr = {
             name: int(p, 16) - 0x08000000
             for p, kind, name in (
@@ -64,7 +67,11 @@ def hooks():
             )
             if kind == "T"
         }
-        return (Path(folder) / "view.bin").read_bytes(), addr
+        return (
+            (Path(folder) / "view.bin").read_bytes(),
+            addr,
+            (Path(folder) / "camera.bin").read_bytes(),
+        )
 
 
 def project(game, folder):
@@ -86,7 +93,7 @@ def assemble(source, changes, binary):
 
     game = Campaign(source)
     raw = bytearray(source)
-    code, symbols = binary
+    code, symbols, camera = binary
 
     def put(pos, before, after):
         if len(before) != len(after) or raw[pos : pos + len(before)] != before:
@@ -147,9 +154,10 @@ def assemble(source, changes, binary):
     put(TABLE + 96, bytes(36), actor)
     events = pointer(raw, game.headers[91, 60] + 4)
     put(events, bytes(8), pack("<II", 1, 0x08000000 + TABLE + 36))
-    if CODE + len(code) > END:
+    if CODE + len(code) > END or VIEW + len(camera) > LIMIT:
         raise ValueError("Código excede a reserva")
     put(CODE, bytes(len(code)), code)
+    put(VIEW, bytes(len(camera)), camera)
     put(0x151786, call(0x46E8C8, 0x151786), call(symbols["camera"], 0x151786))
     put(0x51EE28, pack("<I", 0x0851AF81), pack("<I", 0x08000001 + symbols["resume"]))
     return bytes(raw)
@@ -165,7 +173,7 @@ def build(base, out):
         sha256(data).hexdigest() != expected[ed]["rom_sha256"]
         for ed, data in raw.items()
     ):
-        raise ValueError("Usar o par da pesca após o #400")
+        raise ValueError("Usar o par de Surf do #404")
     game, _ = migrar.common(raw)
     binary = hooks()
     with TemporaryDirectory() as tmp:

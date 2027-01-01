@@ -2,7 +2,7 @@
 
 from struct import iter_unpack
 
-MOUTH, WEST = (96, 7), (95, 67)
+MOUTH, WEST, CHANNEL = (96, 7), (95, 67), (96, 8)
 PORT, EAST = (37, 8), (91, 60)
 BEACH = (0, 19)
 SEA, WALL = 0x1170, 0x15F9
@@ -28,8 +28,20 @@ def maps(game):
         width = 3 if y < 18 else 5
         mouth[y][:width] = [SEA] * width
     mouth[22][:3] = [WALL] * 3
+    # Unir os cantos em ângulo reto, apenas onde a água já era
+    # bloqueada. A largura navegável do canal permanece a mesma.
+    for x, y in ((4, 25), (15, 27), (23, 27)):
+        assert mouth[y][x] == 0x1570
+        mouth[y][x] = WALL
     yield MOUTH, mouth
     yield WEST, west
+
+    # A ponta da coluna direita desviava para a esquerda uma casa antes
+    # da Coast15. A própria linha 0 da costa já faz a curva ali.
+    channel = grid(game, CHANNEL)
+    assert channel[-1][-2:] == [WALL, 0x1570]
+    channel[-1][-2:] = [SEA, WALL]
+    yield CHANNEL, channel
 
     # As duas grades se sobrepõem em uma linha. O fundo da Sea160
     # reproduz a borda da cidade. A pedra fica uma casa depois do barco.
@@ -42,7 +54,8 @@ def maps(game):
     # Remover a cópia da Rota 104 e sua margem invisível. No fim da
     # conexão, contornar a quina até a coluna original da praia.
     beach = grid(game, BEACH)
-    for y in range(50, 66):
+    beach[44][0] = WALL
+    for y in range(50, 67):
         beach[y][:2] = [SEA, SEA]
-    beach[66][:2] = [WALL, SEA]
+    beach[67][0] = WALL
     yield BEACH, beach

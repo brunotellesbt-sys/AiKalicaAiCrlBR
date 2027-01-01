@@ -52,7 +52,8 @@ void refresh(u16 *s) {
     case MAP(92,2):
         if (y==7 && x>=2 && x<=6) s[1]=6;
         break;
-    case MAP(0,19):
+    case MAP(0,19): case MAP(0,20): case MAP(0,30):
+    case MAP(94,79): case MAP(92,69):
         break;
     case MAP(93,93):
         /* O miolo entre as paredes foi fechado no #400. */
@@ -90,14 +91,29 @@ void refresh(u16 *s) {
 
 /* Só para o fundo sem grade. A câmera da cidade não alcança o vizinho
  * diagonal. A câmera da entrada não conhece o lado esquerdo da cidade. */
+__attribute__((section(".camera")))
 int background(unsigned layout, int x, int y) {
     /* A câmera sul da Sea211 já mostra a foz. Repetir a mesma
-     * margem ao cruzar para a Sea216, antes de ela sair da tela. */
+     * margem ao cruzar para a Sea236, antes de ela sair da tela. */
     if (layout == 0x094ad430 && x >= 8 && y < 9)
         return ((const u16 *)0x089e6fe8)[(y+23)*63+x-8] & 1023;
     /* Na curva da 104 o último trecho da linha fica no mapa diagonal.
      * Continuar a pedra da coluna 23 da Sea416 até a borda da praia. */
-    if (layout == 0x092df210 && x == -1 && (unsigned)(y-59)<7)
+    if (layout == 0x092df210 && x == -1 && (unsigned)(y-59)<9)
+        return 0x1f9;
+    /* Na 105 a Sea473 já fornece as pedras na penúltima coluna da
+     * Coast14. O fundo ao lado dela deve ser água nas duas câmeras. */
+    if (layout == 0x092e0b34) {
+        if (x == -2 && (unsigned)(y-29) <= 8) return 0x1f9;
+        if (x == -1 && (y == 29 || (unsigned)(y-45) <= 9)) return 0x1f9;
+        if (x == -1 && (unsigned)(y-30) < 7) return 0x170;
+    }
+    if (layout == 0x094dada4 && x == 7 && y < 0) return 0x170;
+    /* Na 115 o bloco repetido enchia a tela inteira de pedras.
+     * Manter uma coluna, interrompida apenas no acesso à Coast15. */
+    if (layout == 0x092edeec && x < 0 && y >= 29 && y <= 80)
+        return x == -1 ? 0x1f9 : 0x170;
+    if (layout == 0x094b3d84 && x == 7 && (unsigned)y >= 8)
         return 0x1f9;
     if (layout == 0x09380084 && y == 20 && (unsigned)(x-14) < 10)
         return 0x243;
