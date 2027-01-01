@@ -8,6 +8,8 @@
 >
 > Consultem as provas antes de refazer testes. Registrem no #363 o que está confirmado e o que falta verificar.
 
+**[Big Map da 114 e da 36](../docs/design/big-map-114/README.md)** · Gen 1–4 Normal `3c74e122` e Hard `04d7b4e9`. Após o #405, aplicar `gen1-4-big-map-114`. O marcador permanece na curva ao sair da 114 para oeste. As duas saídas de Fallarbor e o projeto do Porymap permanecem iguais.
+
 **[IA A · Canal único e decisões vigentes](../docs/design/canal-unico/README.md)** · Gen 1–4 Normal `35e942b4` e Hard `988971df`. Após [passagem-fallarbor](../mods/hoenn/gen1-4-passagem-fallarbor/README.md) do #401, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e a travessia sob o cais de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map. Antes de integrar o #401, preservar as duas saídas de 96.7 e remontar o segundo par sobre o primeiro.
 
 **[Base do #401 · Fallarbor e Cinnabar](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `a8a34ef0` e Hard `b970971a`. Aplicar [passagem-fallarbor](../mods/hoenn/gen1-4-passagem-fallarbor/README.md) após o #404. Preservar as duas saídas da 114, a balsa de Cinnabar e uma fileira de pedras nas divisas da 104, 105 e 115. Ao integrar outra camada, remontar ROMs, BPS e Porymap sobre a base comum e repetir as travessias nos dois sentidos.

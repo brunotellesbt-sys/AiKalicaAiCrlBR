@@ -126,7 +126,64 @@ def verify(lib, edition, folder, out, historic=False):
             s.c.stop()
 
 
+def verify_114(lib, edition, folder, out):
+    """Cruzar pelos controles, abrindo o Big Map antes e depois em cada faixa."""
+    seed = ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{edition.lower()}-24-insignias.sav"
+    rom = folder / f"Pokemon-Journey-Gen1-4-{edition}.gba"
+    out.mkdir(parents=True, exist_ok=True)
+    report = {"rom": sha256(rom.read_bytes()).hexdigest(), "pontos": {}}
+    with TemporaryDirectory() as tmp:
+        s = Session(lib, rom, seed, Path(tmp), out)
+
+        def check(label, pos, expected):
+            s.verify(pos)
+            frames = {}
+            frame(s).save(out / f"{label}.png")
+
+            def snap(zoom):
+                addr = s.read32(SYM["sJourneyWorldMap"])
+                pin = [s.read8(addr + i) for i in (2060, 2061)]
+                frame(s).save(out / f"{label}-{zoom}.png")
+                if pin != expected:
+                    raise ValueError((edition, pos, zoom, pin, expected))
+                frames[zoom] = pin
+
+            capture_atlas(dict(lib=s.c, s=SYM, press=s.g.press, step=lambda n: s.frames(n, 0), picture=snap))
+            s.g.press(2, wait=200)
+            s.g.press(2, wait=90)
+            s.verify(pos)
+            report["pontos"][label] = dict(pos=pos, gps=frames)
+
+        try:
+            for y in range(8, 16):
+                mouth = [96, 7, 0, y]
+                prepare(s, mouth, True)
+                check(f"foz-{y}", mouth, [13, 65])
+                s.move("O")
+                check(f"oeste-{y}", [95, 67, 7, y + 9], [13, 65])
+                s.move("L")
+                check(f"volta-{y}", mouth, [13, 65])
+
+            # Não transferir o salto para a próxima conexão ou para o braço sul.
+            prepare(s, [95, 67, 1, 0], True)
+            s.move("N")
+            check("norte", [92, 0, 1, 23], [13, 65])
+            prepare(s, [95, 67, 1, 24], True)
+            for y in range(25, 32):
+                s.move("S")
+                check(f"canal-{y}", [95, 67, 1, y], [13, 41 + y])
+            s.move("S")
+            check("sul", [95, 72, 1, 0], [13, 72])
+            if s.allocation_errors:
+                raise ValueError(s.allocation_errors)
+            (out / "gps.json").write_text(json.dumps(report, indent=2) + "\n")
+            print(edition, "114 e 36, oito linhas nos dois sentidos, 1× e 2×")
+        finally:
+            s.c.stop()
+
+
 if __name__ == "__main__":
     lib, out = map(Path, sys.argv[1:3])
     for ed in sys.argv[3:] or ("Normal", "Hard"):
         verify(lib, ed, ROOT / "roms", out / ed / "depois")
+        verify_114(lib, ed, ROOT / "roms", out / ed / "big-map-114")

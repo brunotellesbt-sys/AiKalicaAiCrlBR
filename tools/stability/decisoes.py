@@ -195,7 +195,24 @@ def porto_vermilion(jogo):
     exigir({(16, 38), (34, 38), (47, 22)} <= vistos, "sem caminho pelo porto até a Rota 11")
 
 
+def marcador_114(jogo):
+    jogo.ligar((95, 67), "right", 9, (96, 7))
+    jogo.ligar((96, 7), "down", 16, (96, 8))
+    jogo.atlas(13, 65, 11, 1, 2)
+    jogo.atlas(13, 66, 1, 7, 2)
+    # A imagem do #405 já tinha a curva correta. Conferir também a chamada
+    # e a rotina de projeção, inclusive na validação do player sem emulador.
+    exigir(jogo.rom[0x46E010:0x46E014] == bytes.fromhex("83 f0 d6 ff"),
+           "Big Map sem projeção da 114 para a 36")
+    exigir(
+        sha256(jogo.rom[0x4F1FC0:0x4F1FF4]).hexdigest()
+        == "74444a1e91c6008506ca77a2275376ae9a40e1973c6ac5fa183679b6e5750f82",
+        "projeção da curva de Fallarbor alterada",
+    )
+
+
 TESTES = {
+    "marcador_114": ("big-map-114", marcador_114),
     "sem_atalho_129": ("atalho-129", sem_atalho_129),
     "canal_inferior": ("canal-90-91", canal_inferior),
     "porto_vermilion": ("vermilion", porto_vermilion),
