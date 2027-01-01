@@ -2,6 +2,13 @@
 
 <!-- Descreva o efeito para quem joga, a base usada, os testes e as limitações. -->
 
+## Último pedido do autor por assunto
+
+- [ ] Conferi o [registro](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/blob/main/tools/stability/decisoes.json) e os avisos recentes. Indiquei abaixo o pedido vigente e a fonte de qualquer substituição. Expliquei divergências com orientações antigas.
+- [ ] Após sincronizar a base, rodei `python3 tools/stability/decisoes.py` e conferi a Normal e a Hard finais. Registrei o caso que reprova a regressão, o resultado por edição e as pendências.
+
+<!-- Assunto e revisão, fonte do pedido, comportamento mantido ou revogado, teste negativo e hashes finais. -->
+
 ## ANTES e DEPOIS · [Aviso #319 para todas as IAs](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/319)
 
 <!-- Em cada PR, mostre aqui os pares no formato do #317. Base à esquerda e versão do PR à direita, uma comparação por linha, mesma câmera e escala. PNG 2× ou recorte 6×, sem suavização, com 5 px em #16223B.

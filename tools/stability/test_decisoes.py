@@ -1,12 +1,18 @@
 """Reproduzir o conflito #357 / #404 e falhas isoladas sem editar os downloads."""
+
+from contextlib import redirect_stdout
+from io import StringIO
 import json
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
 import unittest
+from hashlib import sha256
+from zipfile import ZipFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import decisoes as d
+
 sys.path.insert(0, str(d.ROOT / "tools/hoenn"))
 from gen1_4_downloads import rom_at_layer
 
@@ -17,16 +23,25 @@ class Registro(unittest.TestCase):
         self.primeiro = self.base[0]
 
     def test_historico(self):
-        for modificado in ([], self.base[1:], self.base[::-1],
-                           [dict(self.primeiro, pedido="outro"), *self.base[1:]]):
+        for modificado in (
+            [],
+            self.base[1:],
+            self.base[::-1],
+            [dict(self.primeiro, pedido="outro"), *self.base[1:]],
+        ):
             with self.subTest(registro=modificado), self.assertRaises(ValueError):
                 d.vigentes(modificado, self.base)
 
     def test_fontes_e_conflitos(self):
-        for alteracao in (dict(revisao=1), dict(revisao=3), dict(revisao=2, fonte="aviso geral"),
-                          dict(revisao=2, fonte=self.primeiro["fonte"]),
-                          dict(revisao=2, teste="porto_vermilion"),
-                          dict(revisao=2, teste="nao_existe"), dict(revisao=2, pedido="")):
+        for alteracao in (
+            dict(revisao=1),
+            dict(revisao=3),
+            dict(revisao=2, fonte="aviso geral"),
+            dict(revisao=2, fonte=self.primeiro["fonte"]),
+            dict(revisao=2, teste="porto_vermilion"),
+            dict(revisao=2, teste="nao_existe"),
+            dict(revisao=2, pedido=""),
+        ):
             novo = dict(self.primeiro, fonte=self.primeiro["fonte"] + "0")
             novo.update(alteracao)
             with self.subTest(alteracao=alteracao), self.assertRaises(ValueError):
@@ -58,13 +73,42 @@ class Regressao(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "conexão"):
             d.canal_inferior(depois)
 
+    def test_baterias_e_bps_do_canal(self):
+        mod = d.ROOT / "mods/hoenn/gen1-4-canal-unico"
+        from runpy import run_path
+
+        montar = run_path(str(mod / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed), ZipFile(mod / f"{ed}.zip") as z:
+                data = rom_at_layer(d.ROOT, ed, mod.name)
+                anterior = montar["parent"](data, ed)
+                self.assertEqual(montar["install"](anterior, ed), data)
+                self.assertIsNone(z.testzip())
+                for tag, rom in [("antes", anterior), ("depois", data)]:
+                    campo = json.loads(z.read(f"{tag}/campo.json"))
+                    self.assertEqual(campo["rom"], sha256(rom).hexdigest())
+                for escala in ("atlas-1x", "atlas-2x"):
+                    self.assertEqual(campo["gps"][escala], [128, 96])
+                for trecho, passos in [("canal", 135), ("cais", 82), ("rota6", 1)]:
+                    rota = campo["steps"][trecho]
+                    self.assertEqual(len(rota), 2 * passos + 1)
+                    self.assertEqual(rota, rota[::-1])
+                casos = json.loads(z.read("depois/baterias.json"))
+                self.assertEqual(len(casos), 9)
+                for nome, caso in casos.items():
+                    self.assertEqual(caso["camera"], 210)
+                    for tag in ("antes", "depois"):
+                        bateria = z.read(f"{tag}/{nome}.sav")
+                        self.assertEqual(len(bateria), 131072)
+                        self.assertEqual(sha256(bateria).hexdigest(), caso[tag])
+
     def test_uma_escala_errada(self):
         for z in (1, 2):
             rom = bytearray(self.antes)
             a = d.atlas_journey.read(rom, z)
-            for y in range(96*z, 97*z):
-                start = (y*224 + 119)*z
-                a[start:start+9*z] = bytes([2])*9*z
+            for y in range(96 * z, 97 * z):
+                start = (y * 224 + 119) * z
+                a[start : start + 9 * z] = bytes([2]) * 9 * z
             d.atlas_journey.encode(rom, a, z)
             with self.subTest(zoom=z), self.assertRaisesRegex(ValueError, f"Big Map {z}×"):
                 d.sem_atalho_129(d.Jogo(rom))
@@ -81,9 +125,10 @@ class Regressao(unittest.TestCase):
             pasta = Path(tmp)
             for ed in ("Normal", "Hard"):
                 nome = f"Pokemon-Journey-Gen1-4-{ed}.gba"
-                (pasta / nome).write_bytes(self.antes if ed == "Normal" else self.depois)
-            pedidos = d.vigentes(json.loads(d.REGISTRO.read_text()), [])
-            with self.assertRaises(ValueError) as erro:
+                camada = "gen1-4-canal-unico" if ed == "Normal" else "gen1-4-surf-403"
+                (pasta / nome).write_bytes(rom_at_layer(d.ROOT, ed, camada))
+            pedidos = d.vigentes(json.loads(d.REGISTRO.read_text())[:3], [])
+            with redirect_stdout(StringIO()), self.assertRaises(ValueError) as erro:
                 d.validar(pasta, pedidos)
             self.assertIn("Hard diverge de SHA256SUMS", str(erro.exception))
             self.assertIn("Hard · atalho-129", str(erro.exception))

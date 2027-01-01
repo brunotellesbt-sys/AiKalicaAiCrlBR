@@ -1,0 +1,132 @@
+"""Exercitar as decisões de Surf por controles no mGBA, nas ROMs de entrega."""
+
+from hashlib import sha256
+import json
+from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
+
+from run import Session, frame, ROOT
+from habitats_385 import prepare
+from validate_atlas_approved_routes import capture_atlas
+
+SYM = dict(
+    gMain=0x030067D4,
+    sNumStartMenuActions=0x0203AEAE,
+    sCurrentStartMenuActions=0x0203AEA0,
+    sStartMenuItems=0x09091950,
+    StartMenuWorldMapCallback=0x0821E0E8,
+    sStartMenuCursorPos=0x0203AE9C,
+    CB2_JourneyWorldMap=0x0817AAC4,
+    sJourneyWorldMap=0x02009A78,
+)
+INVERSE = str.maketrans("NOLS", "SLON")
+BORDERS = {
+    "sul": ([0, 44, 51, 38], "S"),
+    "leste": ([0, 44, 78, 33], "L"),
+    "oeste": ([94, 25, 1, 9], "O"),
+}
+
+
+def verify(lib, edition, folder, out, historic=False):
+    seed = ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{edition.lower()}-24-insignias.sav"
+    rom = folder / f"Pokemon-Journey-Gen1-4-{edition}.gba"
+    out.mkdir(parents=True, exist_ok=True)
+    report = dict(rom=sha256(rom.read_bytes()).hexdigest(), gps={}, steps={})
+    with TemporaryDirectory() as tmp:
+        s = Session(lib, rom, seed, Path(tmp), out)
+
+        def screen(zoom):
+            addr = s.read32(SYM["sJourneyWorldMap"])
+            gps = [s.read8(addr + i) for i in (2060, 2061)]
+            report["gps"][zoom] = gps
+            frame(s).save(out / f"{zoom}.png")
+            if gps != ([125, 96] if historic else [128, 96]):
+                raise ValueError((edition, zoom, gps))
+
+        def both(name, start, keys, end):
+            prepare(s, start, True)
+            path = [start]
+            for i, key in enumerate(keys + keys[::-1].translate(INVERSE)):
+                s.move(key)
+                for _ in range(20):
+                    if s.g.unlocked():
+                        break
+                    s.g.press(2, 3, 70)
+                pos = s.position()
+                if pos == path[-1]:
+                    raise ValueError((name, i, key, pos))
+                s.verify(pos)
+                if pos[:2] != path[-1][:2]:
+                    frame(s).save(out / f"{name}-{i + 1}.png")
+                path.append(pos)
+            if path[len(keys)] != end or path != path[::-1]:
+                raise ValueError((name, path[len(keys)], path[-1]))
+            report["steps"][name] = path
+            print(edition, name, len(keys), "ida e volta", flush=True)
+
+        try:
+            for name, (pos, key) in BORDERS.items():
+                prepare(s, pos, True)
+                if name == "sul":
+                    capture_atlas(
+                        dict(
+                            lib=s.c,
+                            s=SYM,
+                            press=lambda k: s.g.press(k, 2, 40),
+                            step=lambda n: s.c.frames(n, 0),
+                            picture=screen,
+                        )
+                    )
+                    s.g.press(2, 2, 200)
+                    s.g.press(2, 2, 90)
+                    s.verify(pos)
+                frame(s).save(out / f"{name}.png")
+                s.move(key)
+                if (s.position() != pos) != historic:
+                    raise ValueError((name, pos, s.position()))
+                s.verify(s.position())
+                report["steps"][name] = [pos, s.position()]
+            if not historic:
+                # Só no preparo da saída, simular o nadador de 94.27 já vencido.
+                # SCR_OP_SETTRAINERFLAG usa a tabela de flags do próprio jogo.
+                ctx = 0x030017D0
+                s.action = "setup"
+                s.write32(ctx, 0x100)
+                for i, byte in enumerate(bytes.fromhex("61 fc 05 02")):
+                    s.write8(ctx + 16 + i, byte)
+                s.write32(ctx + 8, ctx + 16)
+                s.write8(ctx - 4, 1)
+                s.write8(ctx - 3, 0)
+                s.frames(60, 0)
+                both("canal", [0, 45, 30, 39], "S" * 4 + "L" * 113 + "S" * 18, [94, 74, 4, 0])
+                both("rota6", [37, 24, 8, 39], "S", [37, 5, 20, 0])
+                both(
+                    "cais",
+                    [96, 9, 51, 61],
+                    "L" * 5
+                    + "S" * 10
+                    + "L" * 12
+                    + "S" * 7
+                    + "L" * 18
+                    + "N" * 5
+                    + "L" * 5
+                    + "N" * 6
+                    + "L"
+                    + "N" * 5
+                    + "L" * 8,
+                    [37, 29, 0, 12],
+                )
+                if not all([37, 5, x, 38] in report["steps"]["cais"] for x in (16, 34)):
+                    raise ValueError("A travessia não passou sob o cais")
+            if s.allocation_errors:
+                raise ValueError(s.allocation_errors)
+            (out / "campo.json").write_text(json.dumps(report, ensure_ascii=False) + "\n")
+        finally:
+            s.c.stop()
+
+
+if __name__ == "__main__":
+    lib, out = map(Path, sys.argv[1:3])
+    for ed in sys.argv[3:] or ("Normal", "Hard"):
+        verify(lib, ed, ROOT / "roms", out / ed / "depois")

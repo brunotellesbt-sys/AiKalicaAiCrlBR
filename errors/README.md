@@ -1,6 +1,8 @@
 # Registro de erros
 
-**[IA B · Surf em Vermilion e na Rota 129](../docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`. Portos com as duas entradas abertas ainda podiam bloquear a travessia sob o terminal. O Continue também aplicava colisões antigas. Compare a janela inteira antes e depois da retomada e refaça o percurso de volta. Em Hoenn, as entradas de 94.62 agora usam colunas distintas. [Testes dos dois sentidos](../Aqui/estabilidade-b/surf-403/README.md).
+**[IA A · Canal único e decisões vigentes](../docs/design/canal-unico/README.md)** · Gen 1–4 Normal `aba4a8d8` e Hard `78e1494d`. O #404 reabriu uma conexão retirada pelo #357 ao aplicar o aviso geral #403. Os dois testes passavam porque cada um reconstruía sua própria versão. O [teste da entrega](../tools/stability/decisoes.py) reprova o #404 pelo atalho e o #402 pela entrada bloqueada de Vermilion. Conferir a ida e a volta, o GPS e os saves na ROM final.
+
+**[Histórico do #404 · IA B · Surf em Vermilion e na Rota 129](../docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`. Portos com as duas entradas abertas ainda podiam bloquear a travessia sob o terminal. O Continue também aplicava colisões antigas. Compare a janela inteira antes e depois da retomada e refaça o percurso de volta. Em Hoenn, as entradas de 94.62 usavam colunas distintas. [Testes dos dois sentidos](../Aqui/estabilidade-b/surf-403/README.md).
 
 **[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `2b77dc73` e Hard `3acb4bf0`. Aplicar [gen1-4-mansao](../mods/hoenn/gen1-4-mansao/README.md) após o #400. Manter a família em (14,4), a residência em (19,11) e o Mart em (19,16). Preservar o retorno dos saves, as escadas de 96.112–115 e o corredor do Bill em x22. Ao integrar o #401, remontar o segundo par e conferir a balsa. Conferir sempre o fundo dos cantos transparentes contra o piso local. Em J489 o Mart usa 0x2F2 e 0x2F3 sobre areia.
 

@@ -1,4 +1,18 @@
-**[IA B · Surf em Vermilion e na Rota 129](../docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`.
+**[IA A · Canal único e decisões vigentes](../docs/design/canal-unico/README.md)** · Gen 1–4 Normal `aba4a8d8` e Hard `78e1494d`.
+
+Pedidos literais do autor
+
+> Então vamos resolver esses 3 itens que você pontuou pra que não aconteça mais? Comece a trabalhar
+
+> O que vale é o que eu solicitei por último agora pra vc
+
+Após o #404, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e a travessia sob o cais de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map.
+
+Concluído na branch `ia-a/decisoes-vigentes` sobre `ec7e7bf5` · [Registro por assunto](../tools/stability/decisoes.json), [precedência](../AGENTS.md), validação na entrega do Game Stability e no pacote do Pages. As provas do #357 e do #404 valem apenas para suas próprias versões. [Testes e evidência](../docs/design/canal-unico/README.md) · 43 células, 35 testes do Porymap, duas escalas, 135 passos pelo canal e 82 sob o cais em cada direção, nove baterias do #404 retomadas e salvas novamente por edição. [SHA-256](../roms/SHA256SUMS).
+
+Próximo passo · Acompanhar a ordem de integração com a IA C no #401. O segundo PR precisa remontar o par e validar os dois acessos em 96.7. O registro inicial cobre três decisões de Surf. Acrescentar as demais conforme os pedidos do autor. A proteção da branch e a publicação em produção dependem do GitHub.
+
+**[Histórico do #404 · IA B · Surf em Vermilion e na Rota 129](../docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`.
 
 Pedidos literais do autor
 
@@ -6,9 +20,9 @@ Pedidos literais do autor
 
 > Se quiser pode usar esse mesmo pr pra consertar as coisas.
 
-Após o #402, aplicar [surf-403](../mods/hoenn/gen1-4-surf-403/README.md). Preservar as nove faixas da Rota 6, as duas linhas sob o cais e as saídas leste e sul da 129. O [aviso #403](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403) exige pedido específico do autor para interromper qualquer passagem de Surf e prova do percurso contínuo nos dois sentidos.
+Após o #402, aplicar [surf-403](../mods/hoenn/gen1-4-surf-403/README.md). As saídas leste e sul da 129 registradas nesta versão foram retiradas por pedido do autor. O [aviso #403](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403) exige pedido específico do autor para interromper qualquer passagem de Surf e prova do percurso contínuo nos dois sentidos.
 
-Na base `949922a0`, o bloqueio do #282 separava a 6 de Vermilion, o #308 cortava o canal sob o cais e o #357 fechava duas ligações da 129. A revisão substitui as orientações históricas de manter esses cortes. O Continue agora respeita a água livre e renova a câmera inteira de Vermilion ao fim da migração.
+Na base `949922a0`, o bloqueio do #282 separava a 6 de Vermilion, o #308 cortava o canal sob o cais e o #357 fechava duas ligações da 129. A reabertura do atalho da 129 foi um erro de interpretação do aviso geral. O Continue agora respeita a água livre e renova a câmera inteira de Vermilion ao fim da migração.
 
 [Reserva](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8271608029) · [Provas](../Aqui/estabilidade-b/surf-403/README.md). Nas duas edições, 52 faixas de ida e volta, dois percursos contínuos, dois desembarques, Atlas nas duas escalas e oito retomadas por edição. A bateria do teste a pé não tinha o bilhete do S.S. Anne. O marinheiro conferiu o acesso.
 

@@ -810,41 +810,6 @@
     ],
     "ranges": [
       {
-        "name": "Passagem sul da 129 em J1583",
-        "space": "ROM",
-        "start": "0x126a000",
-        "size": 656,
-        "sha256": "8f45b5268b91f04464ec7ac060700789462f5014ae1b1f86d718d8eb0aba6f3e"
-      },
-      {
-        "name": "Conexões recíprocas de J1546 e J1583",
-        "space": "ROM",
-        "start": "0x4efe80",
-        "size": 96,
-        "sha256": "25096932f466f1548360e7f53d09fe7279d95c4413a4e867adad4f1ceed620b8"
-      },
-      {
-        "name": "GPS e Continue em Vermilion e na 129",
-        "space": "ROM",
-        "start": "0x4efee0",
-        "size": 188,
-        "sha256": "8556215c6d132747b818050d543b2b0886fcf7a1df6d9fc1ddc029253f0f97bd"
-      },
-      {
-        "name": "Chamada do GPS da 129",
-        "space": "ROM",
-        "start": "0x46e010",
-        "size": 4,
-        "sha256": "9741a9ea43b00d52f37f0a5fcae06b47408def363e88093d85f75972272de9cc"
-      },
-      {
-        "name": "Entrada do Continue da 129",
-        "space": "ROM",
-        "start": "0x4ebf6c",
-        "size": 4,
-        "sha256": "93d05e1a85cb97258bfb882aadfeb0b18b86e3914e370d1f2b67230c0c107644"
-      },
-      {
         "name": "Renovação da câmera de Vermilion",
         "space": "ROM",
         "start": "0x4e6d54",
@@ -864,6 +829,35 @@
         "start": "0x51ed88",
         "size": 4,
         "sha256": "732eddd8a7d66aa90152d73a93350b089b9c298716c1ff333c26a964d8e5cbd4"
+      }
+    ]
+  },
+  "gen1-4-canal-unico": {
+    "owner": "IA A / #403",
+    "requires": [
+      "gen1-4-surf-403"
+    ],
+    "ranges": [
+      {
+        "name": "Continue do canal único e colisão do cais de Vermilion",
+        "space": "ROM",
+        "start": "0x4efee0",
+        "size": 188,
+        "sha256": "8808039b8004121dd56595671344e8afe5e2c582b6a9a5b7143f249bfedb66b3"
+      },
+      {
+        "name": "Chamada do GPS da 129",
+        "space": "ROM",
+        "start": "0x46e010",
+        "size": 4,
+        "sha256": "f94aabfd032ee56229ae49bbab3320c04d71300f51510cb245ec1d0be47f7c52"
+      },
+      {
+        "name": "Entrada do Continue da 129",
+        "space": "ROM",
+        "start": "0x4ebf6c",
+        "size": 4,
+        "sha256": "6a7bdb33353b93c5246c3ec221500f245619ca349f013be8ae5565a9bed23ede"
       }
     ]
   }

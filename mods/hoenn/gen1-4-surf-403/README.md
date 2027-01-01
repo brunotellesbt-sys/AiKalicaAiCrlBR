@@ -1,5 +1,7 @@
 # Gen 1–4 · Passagens do aviso #403
 
+> **Histórico do #404.** As saídas paralelas da 129 foram [retiradas por solicitação do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445). As provas desta página descrevem somente aquela versão. Veja o [trajeto vigente](../../../docs/design/canal-unico/README.md).
+
 [Guia visual](../../../docs/design/surf-403/README.md) · [Provas](../../../Aqui/estabilidade-b/surf-403/README.md) · [Grade](grade.tsv) · [Manifesto](manifest.json) · [Atlas](atlas.png)
 
 Base `949922a0` do #402, após [mansao](../gen1-4-mansao/README.md). As ROMs mantêm 32 MiB. A alteração usa os mapas existentes e não reserva RAM. Os quatro patches BPS são específicos da edição e do sentido. Para voltar ao #402, use o sufixo `-volta`.

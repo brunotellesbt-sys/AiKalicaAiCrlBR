@@ -36,6 +36,7 @@ jobs:
             /mods/hoenn/gen1-4-*/*.py
             /mods/hoenn/gen1-4-*/*.bps
             /mods/hoenn/gen1-4-*/*.json
+            /mods/hoenn/gen1-4-canal-unico/*.zip
             /mods/hoenn/gen1-4-visao-surf/guardas.tsv
             /mods/hoenn/gen1-4-joint/symbols.xz
             /mods/hoenn/porygon-prayer/*.py
@@ -106,6 +107,7 @@ jobs:
         run: |
           mkdir -p logs
           cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/mgba.so
+          timeout 240 python3 -u tools/stability/campo_decisoes.py /tmp/mgba.so logs/decisoes
           failed=0
           for edition in Normal Hard; do
             timeout 360 python3 -u tools/stability/habitats_385.py /tmp/mgba.so "$edition" logs/habitats >"logs/$edition-habitats.log" 2>&1 &
