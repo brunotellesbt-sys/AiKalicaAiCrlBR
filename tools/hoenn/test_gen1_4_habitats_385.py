@@ -66,6 +66,16 @@ class Habitats385(TestCase):
                     data = json.loads(archive.read(f"final/tower-{result['wait']}/phases.json"))
                     self.assertEqual(result["phases"], check_tower(data))
 
+    def test_live_lost_cave_keeps_coverage_and_avoids_trainer(self):
+        raw = rom_at_layer(ROOT, "Normal", "gen1-4-mansao")
+        saved, live = survey(raw), survey(raw, live=True)
+        original = (0x240D, 0, 4, 5, "S")
+        safe = (0x240D, 0, 4, 7, "L")
+        self.assertIn(original, saved["lanes"])
+        self.assertEqual(live["lanes"], [safe if lane == original else lane
+                                         for lane in saved["lanes"]])
+        self.assertEqual(live["targets"][safe], saved["targets"][original])
+
     def test_reject_missing_phase_and_blocked_return(self):
         with ZipFile(HERE / "Normal.zip") as archive:
             record = json.loads(archive.read("habitats.json"))

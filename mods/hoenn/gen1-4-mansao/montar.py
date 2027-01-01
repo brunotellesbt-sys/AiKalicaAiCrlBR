@@ -12,7 +12,7 @@ ROOT = HERE.parents[2]
 sys.path[:0] = [str(HERE), str(ROOT / "tools/hoenn"), str(ROOT / "tools/porymap")]
 from build_gen1_4_good_rod import EventScripts, address, half
 from campanha import Campaign, pointer, terrain
-from planta_blaine import TOWN, FLOORS, LAYOUTS, MART, DOOR, street, floor
+from planta_blaine import TOWN, FLOORS, LAYOUTS, MART, MART_CORNERS, DOOR, street, floor
 from moveis import bancos
 
 common = run_path(str(HERE.parent / "gen1-4-sem-bases/montar.py"))
@@ -118,6 +118,25 @@ class Builder:
         assert self.src[p : p + len(old)] == old and len(new) == len(old), hex(p)
         self.write(p, new)
 
+    def mart_corners(self):
+        # Variantes em dois slots vazios. Só J489 os usa. Não alterar o Mart
+        # de grama, o comportamento das peças nem a camada frontal da sombra.
+        r = self.src
+        layout = self.game.layouts[489]
+        primary = pointer(r, layout + 16)
+        secondary = pointer(r, layout + 20)
+        assert (primary, secondary) == (0x10B81E0, 0x10B8180)
+        blocks = pointer(r, primary + 12)
+        attrs = pointer(r, primary + 16)
+        sand = blocks + 16 * 0xD9
+        for source, dest in MART_CORNERS:
+            front = blocks + 16 * source + 8
+            attr = attrs + 4 * source
+            index = dest - 640
+            self.replace(pointer(r, secondary + 12) + 16 * index, bytes(16),
+                         r[sand:sand+8] + r[front:front+8])
+            self.replace(pointer(r, secondary + 16) + 4 * index, bytes(4), r[attr:attr+4])
+
     def street_events(self):
         # Não deslocar nenhum dos sete índices (incluem porto, casa e loja).
         ev = 0x1541008
@@ -163,6 +182,7 @@ class Builder:
 
     def build(self):
         r = self.src
+        self.mart_corners()
         self.street_events()
         self.family()
         # Completar a seção da família (Circuit e Cinnabar) e a dos quatro pisos.

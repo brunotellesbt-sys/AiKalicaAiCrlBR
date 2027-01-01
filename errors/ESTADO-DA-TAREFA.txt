@@ -1,4 +1,4 @@
-**[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `f6735cb2` e Hard `7da759a8`.
+**[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `2b77dc73` e Hard `3acb4bf0`.
 
 Pedido literal do autor
 
@@ -8,7 +8,11 @@ Pedido literal do autor
 
 Sobre o #400, editei J489 e criei J768–771. A casa da família ficou em (14,4), a mansão em (19,11) e o Mart em (19,16). Blaine recebe o jogador no 4º andar após a vitória. A revisão cobriu as duas edições no mGBA, incluindo escadas, save antigo, Continue, loja e embarque do Bill. As condições da vitória e do convite foram preparadas. O Porymap conferiu 11.799 arquivos.
 
-Na integração, conferir a versão revisada do #401, a balsa e a cadeia de Continue. Remontar a segunda camada sobre a primeira. O head 62cf6d28 ainda estava em revisão quando esta camada foi montada.
+> Voc então fez o acabamento de tiles pra cor do chão do pokemart.
+
+Revisão do #402 · Os dois cantos do Mart agora têm o fundo da areia contígua. O antes e depois no emulador muda exatamente 15 pixels por lado. O Game Stability tinha encontrado o diálogo de um treinador móvel da Lost Cave. O ensaio ao vivo agora usa a linha 7 fora da visão do treinador. Os 108 trajetos passaram em cada edição. A sala da caverna e o treinador não mudaram.
+
+Na integração com o #401 revisado em 0d30295c, conferir a linha 19, a balsa e a cadeia de Continue. Remontar a segunda camada sobre a primeira.
 
 **[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`.
 

@@ -13,6 +13,13 @@ O **Poké Mart desceu cinco casas**. A porta continua alinhada com a da nova res
 
 Suba pela direita e desça pela esquerda. A neta está em casa desde a primeira visita. **Depois da vitória no ginásio**, Blaine recebe o jogador no 4º andar para a revanche. A condição e o diálogo da batalha são os mesmos. Quem começou em outra cidade encontra um morador na casa azul.
 
+## Cantos do Poké Mart
+
+Em cada comparação, a primeira versão do PR #402 fica à esquerda. À direita, a areia da calçada chega até a sombra da loja. A diferença ocupa 15 pixels por canto nas duas ROMs. Ampliação de 6× no mGBA.
+
+![Normal • cantos da loja](Normal-mart.png)
+![Hard • cantos da loja](Hard-mart.png)
+
 ## Antes e depois no mGBA
 
 Cada linha mostra a mesma posição na versão do #400, à esquerda, e na residência nova, à direita. De cima para baixo aparecem a saída do ginásio, a entrada da residência, a rua do porto e a sala da família após a vitória.

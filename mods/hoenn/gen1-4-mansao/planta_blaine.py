@@ -5,6 +5,8 @@ FLOORS = tuple((96, i) for i in range(112, 116))
 LAYOUTS = (768, 769, 770, 771)
 MART = (19, 16)
 DOOR = (19, 11)
+# Canto original e variante local sobre areia (banco secundário de J489).
+MART_CORNERS = ((0x40, 0x2F2), (0x63, 0x2F3))
 WIDTH, HEIGHT = 15, 10
 
 
@@ -38,6 +40,9 @@ def street(old):
     # Conservar as quatro fileiras e o comportamento da porta da loja.
     for y in range(4):
         a[y + 13][17:21] = old[y + 8][17:21]
+    for x, (source, dest) in zip((17, 20), MART_CORNERS, strict=True):
+        assert a[16][x] == 0x400 | source
+        a[16][x] = 0x400 | dest
     return a
 
 

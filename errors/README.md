@@ -1,6 +1,6 @@
 # Registro de erros
 
-**[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `f6735cb2` e Hard `7da759a8`. Aplicar [gen1-4-mansao](../mods/hoenn/gen1-4-mansao/README.md) após o #400. Manter a família em (14,4), a residência em (19,11) e o Mart em (19,16). Preservar o retorno dos saves, as escadas de 96.112–115 e o corredor do Bill em x22. Ao integrar o #401, remontar o segundo par e conferir a balsa.
+**[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `2b77dc73` e Hard `3acb4bf0`. Aplicar [gen1-4-mansao](../mods/hoenn/gen1-4-mansao/README.md) após o #400. Manter a família em (14,4), a residência em (19,11) e o Mart em (19,16). Preservar o retorno dos saves, as escadas de 96.112–115 e o corredor do Bill em x22. Ao integrar o #401, remontar o segundo par e conferir a balsa. Conferir sempre o fundo dos cantos transparentes contra o piso local. Em J489 o Mart usa 0x2F2 e 0x2F3 sobre areia.
 
 **[Apoio A · Pesca e evoluções fixas](../docs/design/mordida/README.md)** · Gen 1–4 Normal `5fb94685` e Hard `95235909`. Sorteios independentes permitiam três falhas seguidas e o tutor armazenava uma preferência regional. As três varas têm piso de 34% e garantem uma mordida após duas falhas válidas, inclusive ao trocar de vara. Os laboratórios mantêm Dragon Ascent e ignoram a preferência regional de saves antigos. [Reprodução no mGBA e limites](../Aqui/mordida/README.md).
 

@@ -19,8 +19,12 @@ BASE contém os dois cartuchos do #400 e SHA256SUMS. SAIDA deve ser uma pasta no
 - Bill e o jogador contornam a fachada pelo corredor x22. A rotina de Continue em 0x51FD14 chama primeiro a de Ever Grande e respeita o destino pendente. A identificação da planta anterior usa o raio do objeto parado de Bill. O save antigo recebe a grade nova e, se necessário, uma posição livre. Na casa antiga, os modelos de Blaine permitem atualizar os atores sem reiniciar a campanha. Não há campo novo no save.
 - Reserva de ROM de 0x1545060 até 0x1545D60 exclusivo. Os demais intervalos estão no [registro](../../../tools/stability/addresses.json). Para conferir a rotina Thumb, monte retomar.s com os comandos do início de montar.py e compare o binário com RESUME. Não editar um arquivo .gba isoladamente.
 
+## Acabamento da loja
+
+O fundo de grama de 0x040 e 0x063 aparecia através das quinas da loja. A grade J489 usa 0x6F2 em (17,16) e 0x6F3 em (20,16). As variantes ocupam dois registros vazios do banco secundário. Combinam os quatro tiles de fundo de 0x0D9 com a frente e os atributos das peças originais. As outras lojas conservam os tiles anteriores. As provas verificam as duas camadas e a colisão separadamente.
+
 ## Integração com outros PRs
 
-O #401 revisa rotas e a vista da balsa em mapas vizinhos. Esta camada parte da main do #400 e não incorpora a versão em revisão do #401. Após integrar a primeira camada, remonte a segunda a partir do par integrado, atualize a dependência e os hashes, verifique a linha sul de J489 e a balsa nas duas câmeras. Preserve os dois desvios de Continue e confira novamente os saves. Evite resolver os binários escolhendo apenas um dos lados.
+O #401 revisa rotas e a vista da balsa em mapas vizinhos. Esta camada parte da main do #400 e mantém separado o #401 revisado em 0d30295c. Após integrar a primeira camada, remonte a segunda a partir do par integrado, atualize a dependência e os hashes, verifique a linha sul de J489 e a balsa nas duas câmeras. Preserve os dois desvios de Continue e confira novamente os saves. Evite resolver os binários escolhendo apenas um dos lados.
 
 [Galeria](../../../docs/design/mansao/README.md) · [Provas](../../../Aqui/mansao/README.md)

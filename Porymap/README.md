@@ -1,6 +1,6 @@
 # Journey Gen 1–4 no Porymap
 
-**[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `f6735cb2` e Hard `7da759a8`. [Projeto](Journey-Gen1-4.zip) com 2.133 mapas e 1.755 layouts. Em J489 o índice 4 continua ligado à loja, o 6 à casa da família e o 7 à residência de Blaine. J768–771 usam uma paleta exclusiva. [Montagem](../mods/hoenn/gen1-4-mansao/README.md).
+**[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `2b77dc73` e Hard `3acb4bf0`. [Projeto](Journey-Gen1-4.zip) com 2.133 mapas e 1.755 layouts. Em J489 o índice 4 continua ligado à loja, o 6 à casa da família e o 7 à residência de Blaine. J768–771 usam uma paleta exclusiva. [Montagem](../mods/hoenn/gen1-4-mansao/README.md). Conferir sempre o fundo dos cantos transparentes contra o piso local. Em J489 o Mart usa 0x2F2 e 0x2F3 sobre areia.
 
 **[Casa de Cinnabar](../docs/design/inicio-cinnabar/README.md)** · A porta (14,4) de J489 ainda leva a 96.53. Apenas na origem 33 o jogo carrega a sala 96.110 e o quarto 96.111, que compartilham J442 e J443 com Viridian. Para editar só Cinnabar, separe o layout antes de alterar o piso. O mar, a fachada e as conexões continuam iguais.
 

@@ -32,8 +32,30 @@ class Mansao(TestCase):
         grid = M["grid"]
         before, after = grid(src, TOWN), grid(game, TOWN)
         self.assertEqual(after, M["street"](before))
-        for y in range(4):
+        for y in range(3):
             self.assertEqual(after[y+13][17:21], before[y+8][17:21])
+        self.assertEqual(after[16][18:20], before[11][18:20])
+        # Fundo do piso do lado de fora, frente e atributos da loja original.
+        # Comparar dados reais da ROM, independentemente do gerador de plantas.
+        ptr = M["pointer"]
+        lid = game.layouts[489]
+        primary, secondary = (ptr(game.data, lid + i) for i in (16, 20))
+        blocks = ptr(game.data, primary + 12)
+        sand = blocks + (after[17][19] & 1023) * 16
+        self.assertEqual(after[17][19], 0x30D9)
+        for x in (17, 20):
+            original = before[11][x] & 1023
+            corner = (after[16][x] & 1023) - 640
+            self.assertGreaterEqual(corner, 0)
+            self.assertEqual(after[16][x] >> 10, before[11][x] >> 10)
+            old = blocks + 16 * original
+            new = ptr(game.data, secondary + 12) + 16 * corner
+            self.assertEqual(game.data[new:new+8], game.data[sand:sand+8])
+            self.assertEqual(game.data[new+8:new+16], src.data[old+8:old+16])
+            self.assertEqual(game.data[old:old+16], src.data[old:old+16])
+            old_attr = ptr(src.data, primary + 16) + 4 * original
+            attr = ptr(game.data, secondary + 16) + 4 * corner
+            self.assertEqual(game.data[attr:attr+4], src.data[old_attr:old_attr+4])
         for y in range(15, 20):
             self.assertEqual(after[y][:15], before[y][:15], "área do barco")
         for x in range(17, 22):

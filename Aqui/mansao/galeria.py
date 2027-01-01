@@ -19,6 +19,11 @@ for ed in ("Normal", "Hard"):
         for label in ("ginasio", "entrada", "porto", "familia"):
             args.extend(["--par", path("antes-"+label), path("depois-"+label)])
         subprocess.run(args, check=True)
+        subprocess.run([
+            sys.executable, ROOT/"tools/antes_depois.py", dest/(ed+"-mart.png"),
+            "--par", HERE/(ed+"-7cb5c6d6.png"), path("loja"),
+            "--recorte", "72", "43", "152", "84",
+        ], check=True)
         for file, names in [
             ("andares", ["hall", "biblioteca", "jantar", "residencia"]),
             ("uso", ["antes-vitoria", "revanche", "loja", "compras", "atras", "embarque"]),

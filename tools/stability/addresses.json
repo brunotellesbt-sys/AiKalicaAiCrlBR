@@ -729,7 +729,21 @@
         "space": "ROM",
         "start": "0x137fcc4",
         "size": 960,
-        "sha256": "52894f7a69301275173a1147487db5ce9a3eff429d4e2b92e9d9d4fd8d90f4e3"
+        "sha256": "6404d5ae97e46474118f145a56049188129f20560e48ada8a03431fb15e4e21d"
+      },
+      {
+        "name": "Cantos do Mart sobre areia em J489",
+        "space": "ROM",
+        "start": "0x10bc2a0",
+        "size": 32,
+        "sha256": "0757386eb20a00d4b72819213fa38a7426d8b5de06e18935106efcb1f8452ddb"
+      },
+      {
+        "name": "Atributos dos dois cantos do Mart",
+        "space": "ROM",
+        "start": "0x10f8b40",
+        "size": 8,
+        "sha256": "39fc79271d9022ccb7097dafe616291fc5073327ee6a177ddb594235a6a49b2a"
       },
       {
         "name": "Eventos de Cinnabar e saída do Mart",
