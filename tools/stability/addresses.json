@@ -802,5 +802,69 @@
         "sha256": "30299e8cab3ccc39893290f55b7e52082e08c41ffb84452ba88e020361b94eaf"
       }
     ]
+  },
+  "gen1-4-surf-403": {
+    "owner": "IA B / #403",
+    "requires": [
+      "gen1-4-mansao"
+    ],
+    "ranges": [
+      {
+        "name": "Passagem sul da 129 em J1583",
+        "space": "ROM",
+        "start": "0x126a000",
+        "size": 656,
+        "sha256": "8f45b5268b91f04464ec7ac060700789462f5014ae1b1f86d718d8eb0aba6f3e"
+      },
+      {
+        "name": "Conexões recíprocas de J1546 e J1583",
+        "space": "ROM",
+        "start": "0x4efe80",
+        "size": 96,
+        "sha256": "25096932f466f1548360e7f53d09fe7279d95c4413a4e867adad4f1ceed620b8"
+      },
+      {
+        "name": "GPS e Continue em Vermilion e na 129",
+        "space": "ROM",
+        "start": "0x4efee0",
+        "size": 188,
+        "sha256": "8556215c6d132747b818050d543b2b0886fcf7a1df6d9fc1ddc029253f0f97bd"
+      },
+      {
+        "name": "Chamada do GPS da 129",
+        "space": "ROM",
+        "start": "0x46e010",
+        "size": 4,
+        "sha256": "9741a9ea43b00d52f37f0a5fcae06b47408def363e88093d85f75972272de9cc"
+      },
+      {
+        "name": "Entrada do Continue da 129",
+        "space": "ROM",
+        "start": "0x4ebf6c",
+        "size": 4,
+        "sha256": "93d05e1a85cb97258bfb882aadfeb0b18b86e3914e370d1f2b67230c0c107644"
+      },
+      {
+        "name": "Renovação da câmera de Vermilion",
+        "space": "ROM",
+        "start": "0x4e6d54",
+        "size": 2,
+        "sha256": "e1b2b7ff88f78f11aba90d211765eab35dcee1b2ff8ac0e97fb026f8142972d2"
+      },
+      {
+        "name": "Abertura para a Rota 6",
+        "space": "ROM",
+        "start": "0x4e6d60",
+        "size": 2,
+        "sha256": "7b854d215977337d4605a44b85f6078495d917ff52fcd84f701076b6164bef63"
+      },
+      {
+        "name": "Consulta de colisão no terminal",
+        "space": "ROM",
+        "start": "0x51ed88",
+        "size": 4,
+        "sha256": "732eddd8a7d66aa90152d73a93350b089b9c298716c1ff333c26a964d8e5cbd4"
+      }
+    ]
   }
 }

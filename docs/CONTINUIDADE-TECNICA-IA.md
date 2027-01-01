@@ -1,3 +1,19 @@
+**[IA B · Surf em Vermilion e na Rota 129](../docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`.
+
+Pedidos literais do autor
+
+> Olha o aviso. Comece a trabalhar consertando
+
+> Se quiser pode usar esse mesmo pr pra consertar as coisas.
+
+Após o #402, aplicar [surf-403](../mods/hoenn/gen1-4-surf-403/README.md). Preservar as nove faixas da Rota 6, as duas linhas sob o cais e as saídas leste e sul da 129. O [aviso #403](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403) exige pedido específico do autor para interromper qualquer passagem de Surf e prova do percurso contínuo nos dois sentidos.
+
+Na base `949922a0`, o bloqueio do #282 separava a 6 de Vermilion, o #308 cortava o canal sob o cais e o #357 fechava duas ligações da 129. A revisão substitui as orientações históricas de manter esses cortes. O Continue agora respeita a água livre e renova a câmera inteira de Vermilion ao fim da migração.
+
+[Reserva](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8271608029) · [Provas](../Aqui/estabilidade-b/surf-403/README.md). Nas duas edições, 52 faixas de ida e volta, dois percursos contínuos, dois desembarques, Atlas nas duas escalas e oito retomadas por edição. A bateria do teste a pé não tinha o bilhete do S.S. Anne. O marinheiro conferiu o acesso.
+
+O #399 já entrou na main. O #401 está reservado à IA A. Reconstruir a próxima camada sobre o par que entrar primeiro e manter as duas saídas em 96.7. A integração com Fallarbor e a publicação pelo Pages ficam para a main.
+
 **[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `2b77dc73` e Hard `3acb4bf0`.
 
 Pedido literal do autor
