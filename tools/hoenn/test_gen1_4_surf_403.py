@@ -1,4 +1,7 @@
-"""Não voltar a separar as entradas de Vermilion nem os dois braços da 129."""
+"""Reproduzir somente a camada histórica #404. A 129 foi retificada pelo autor.
+
+A entrega atual é verificada por tools/stability/decisoes.py.
+"""
 
 from hashlib import sha256
 import json

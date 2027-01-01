@@ -1,0 +1,181 @@
+"""Conferir as decisões vigentes diretamente no par Gen 1–4 entregue ao jogador."""
+
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+from struct import iter_unpack, unpack_from
+import sys
+
+ROOT = Path(__file__).resolve().parents[2]
+REGISTRO = Path(__file__).with_name("decisoes.json")
+sys.path.insert(0, str(ROOT / "tools/porymap"))
+import atlas_journey
+from campanha import Campaign
+
+
+def exigir(ok, motivo):
+    if not ok:
+        raise ValueError(motivo)
+
+
+def vigentes(registro, base):
+    """Histórico imutável. Aplica só a última revisão explícita de cada assunto."""
+    exigir(isinstance(registro, list) and registro, "registro vazio ou inválido")
+    exigir(registro[:len(base)] == base, "histórico alterado ou apagado em relação à base")
+    atuais = {}
+    fontes = set()
+    for item in registro:
+        exigir(set(item) == {"assunto", "revisao", "pedido", "fonte", "teste"},
+               "campos incorretos no registro")
+        chave, fonte = item["assunto"], item["fonte"]
+        anterior = atuais.get(chave, {})
+        exigir(re.fullmatch("[a-z0-9-]+", chave) and item["pedido"].strip(), "pedido incompleto")
+        exigir(type(item["revisao"]) is int and item["revisao"] == anterior.get("revisao", 0) + 1,
+               f"{chave} exige a próxima revisão consecutiva")
+        exigir(re.fullmatch(r"https://github\.com/brunotellesbt-sys/AiKalicaAiCrlBR/"
+                            r"(issues|pull)/[0-9]+#(issuecomment-|discussion_r)[0-9]+", fonte)
+               and (chave, fonte) not in fontes, f"{chave} exige uma fonte específica nova")
+        fontes.add((chave, fonte))
+        atuais[chave] = item
+    for chave, item in atuais.items():
+        exigir(TESTES.get(item["teste"], (None,))[0] == chave,
+               f"{chave} sem teste próprio para o pedido vigente")
+    return atuais
+
+
+class Jogo:
+    def __init__(self, rom):
+        self.rom = rom
+        self.game = Campaign(rom)
+        self.chaves = {nome: k for k, nome in self.game.ids.items()}
+
+    def grade(self, k):
+        desc, raw, *_ = self.game.layout(self.game.lids[k])
+        return list(iter_unpack(f"<{desc['width']}H", raw))
+
+    def saidas(self, k):
+        return [(c["direction"], c["offset"], self.chaves[c["map"]])
+                for c in self.game.map(k)["connections"] or []]
+
+    def ligar(self, a, sentido, offset, b):
+        volta = {"right": "left", "up": "down", "down": "up", "dive": "emerge"}[sentido]
+        for de, d, deslocamento, para in [(a, sentido, offset, b), (b, volta, -offset, a)]:
+            exigir((d, deslocamento, para) in self.saidas(de),
+                   f"conexão ausente ou deslocada {de} {d} {para}")
+
+    def atlas(self, x, y, largura, altura, cor):
+        for zoom in (1, 2):
+            pixels = atlas_journey.read(self.rom, zoom)
+            for linha in range(y * zoom, (y + altura) * zoom):
+                p = (linha * 224 + x) * zoom
+                exigir(pixels[p:p + largura * zoom] == bytes([cor]) * largura * zoom,
+                       f"Big Map {zoom}× incorreto em ({x},{linha // zoom}) largura {largura}")
+
+
+def sem_atalho_129(jogo):
+    rota = (0, 44)
+    exigir(not any(d in ("right", "down") for d, _, _ in jogo.saidas(rota)),
+           "Rota 129 ainda tem saída a leste ou sul pelo atalho superior")
+    for k in [(94, 25), (94, 62)]:
+        exigir(all(dest != rota for _, _, dest in jogo.saidas(k)), f"atalho de volta em {k}")
+    grade = jogo.grade(rota)
+    exigir(all(linha[79] == 0x15F9 for linha in grade) and grade[39][40:80] == (0x15F9,) * 40,
+           "recife leste ou sul da 129 interrompido")
+    exigir(all(linha[0] == 0x15F9 for linha in jogo.grade((94, 25))[:16]),
+           "abertura residual na junção a leste")
+    jogo.ligar(rota, "up", 0, (0, 43))
+    jogo.ligar((0, 45), "right", 0, rota)
+    jogo.ligar(rota, "dive", 0, (0, 54))
+    jogo.atlas(119, 96, 9, 1, 1)
+    exigir(unpack_from("<HHBB", jogo.rom, 0x4E24C8 + 12 * 44) == (44, 44, 128, 96),
+           "cursor da 129 fora da ligação com a 128")
+
+
+def canal_inferior(jogo):
+    jogo.ligar((0, 45), "down", 11, (94, 59))
+    for a, deslocamento, b in [(59, -1, 49), (49, 0, 50), (50, 0, 51),
+                               (51, -10, 27), (27, 10, 52), (52, -15, 25)]:
+        jogo.ligar((94, a), "right", deslocamento, (94, b))
+    jogo.ligar((94, 25), "down", 0, (94, 62))
+    jogo.ligar((94, 62), "down", 0, (94, 74))
+    for n, y, agua in [(49, 1, 0x112B), (50, 1, 0x112B), (51, 1, 0x112B),
+                       (27, 11, 0x1170), (52, 1, 0x1170)]:
+        grade = jogo.grade((94, n))
+        exigir(all(set(grade[i]) == {agua} for i in range(y, y + 6)),
+               f"canal interrompido em 94.{n}")
+    j = jogo.grade((94, 25))
+    exigir(len(j) == 29 and all(j[i][0] == 0x1170 for i in range(16, 22))
+           and all(linha[1:7] == (0x1170,) * 6 for linha in j[16:])
+           and jogo.grade((94, 62))[0][1:7] == (0x1170,) * 6, "curva inferior interrompida")
+    jogo.atlas(116, 98, 13, 1, 2)
+    jogo.atlas(119, 99, 1, 6, 2)
+    jogo.atlas(128, 96, 1, 5, 2)
+
+
+def porto_vermilion(jogo):
+    cidade = (37, 5)
+    jogo.ligar(cidade, "up", 12, (37, 24))
+    jogo.ligar((96, 9), "right", 40, cidade)
+    jogo.ligar(cidade, "right", 10, (37, 29))
+    g = jogo.grade(cidade)
+    exigir(g[0][12:21] == (0x112B,) * 8 + (0x112C,) and
+           jogo.grade((37, 24))[39][:9] == (0x1D9,) * 7 + (0x1D2, 0x112C),
+           "travessia da Rota 6 interrompida")
+    exigir(all(g[y][3:45] == (0x112B,) * 42 for y in (37, 38))
+           and g[36][22:25] == (0x5C8, 0x5C9, 0x5CA), "passagem sob o cais interrompida")
+    exigir(all(row[51] == 0x112B for row in jogo.grade((96, 9))[56:66])
+           and [row[0] for row in jogo.grade((37, 29))[11:14]] == [0x1123, 0x112B, 0x110A],
+           "canal de Celadon ou Rota 11 interrompido")
+    # Os acessos podem estar livres e o miolo bloqueado. Percorrer a água contígua.
+    pilha, vistos = [(0, 21)], set()
+    while pilha:
+        x, y = pilha.pop()
+        if (x, y) in vistos or not (0 <= y < len(g) and 0 <= x < len(g[y])):
+            continue
+        if g[y][x] not in (0x112B, 0x112C, 0x1128, 0x1123, 0x1124, 0x110A):
+            continue
+        vistos.add((x, y))
+        pilha.extend([(x+1, y), (x-1, y), (x, y+1), (x, y-1)])
+    exigir({(16, 38), (34, 38), (47, 22)} <= vistos, "sem caminho pelo porto até a Rota 11")
+
+
+TESTES = {
+    "sem_atalho_129": ("atalho-129", sem_atalho_129),
+    "canal_inferior": ("canal-90-91", canal_inferior),
+    "porto_vermilion": ("vermilion", porto_vermilion),
+}
+
+
+def validar(pasta, atuais):
+    erros = []
+    somas = (ROOT / "roms/SHA256SUMS").read_text().splitlines()
+    for ed in ("Normal", "Hard"):
+        nome = f"Pokemon-Journey-Gen1-4-{ed}.gba"
+        rom = (pasta / nome).read_bytes()
+        digest = sha256(rom).hexdigest()
+        print(ed, digest)
+        if [l for l in somas if l.endswith(nome)] != [f"{digest}  {nome}"]:
+            erros.append(f"{ed} diverge de SHA256SUMS")
+        jogo = Jogo(rom)
+        for chave, item in atuais.items():
+            try:
+                TESTES[item["teste"]][1](jogo)
+                print(f"  OK {chave} r{item['revisao']}")
+            except ValueError as e:
+                erros.append(f"{ed} · {chave} · {e} · {item['fonte']}")
+    if erros:
+        raise ValueError("\n".join(erros))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--base", type=Path, help="registro da base do PR")
+    parser.add_argument("--roms", type=Path, default=ROOT / "roms")
+    args = parser.parse_args()
+    try:
+        base = json.loads(args.base.read_text()) if args.base else []
+        validar(args.roms, vigentes(json.loads(REGISTRO.read_text()), base))
+    except ValueError as e:
+        sys.exit(str(e))
