@@ -1,3 +1,29 @@
+**[Surf em Fallarbor e Cinnabar · #401](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `a8a34ef0` e Hard `b970971a`. Base do #404 em `ec7e7bf5`.
+
+Pedido literal do autor
+
+> Vc não teve cuidado com as transições. Fecharam a passagem entre fallabor e cinnabar, agora tem que dar a volta lá embaixo, o que não faz sentido nenhum, deveria ser uma rota só aquilo ali. Você duplicou mais uma rota de surf sem motivo. Eu havia pedido pra simplificar e não pra dificultar. Além do mais, porque tem duas filas de pedrinhas? Corrija. Agora. Todos os casos específicos que mencionei pra você. Depois vou analisar caso a caso se vocês fizeram mais besteiras.
+
+Correção solicitada na revisão do #401
+
+> O que você fez com a outra passagem de fallarbor? A que já estava lá por baixo?
+
+> Eu pedi isso? Pois é. Tá fazendo muita besteira. E ainda fez com erro de tile e pedi só pra tirar também a duplicação da faixa das pedrinhas. Tá difícil.
+
+Último pedido do autor para o #401
+
+> Você tá fazendo as bordas todas feias. As linhas não estão verticais. Tem áreas de rota de surf sem linha vertical
+
+> Vertical ou horizontal.
+
+> Conflitos tbm
+
+> Resolve o 401
+
+A foz de 63 × 32 liga o rio da 114 ao caminho de Cinnabar e preserva o canal sul de 7 × 31 para a 115. A correção alinha as quinas e mantém as aberturas da 104, 105 e 115. A vista da balsa usa a cidade do #402. [Camada e hashes](../mods/hoenn/gen1-4-passagem-fallarbor/manifest.json) · [Baterias e vistas](../Aqui/passagem-fallarbor/README.md) · [Porymap](../Porymap/Journey-Gen1-4.zip).
+
+Por edição, a prova percorre 866 passos em dois trajetos, verifica o píer, as duas escalas do Atlas e 13 baterias. Usa Repel e considera o nadador 1533 já enfrentado. A conferência visual cobre os pontos indicados no #401. Faltam a integração na main e a validação no aparelho do autor. Coordenar pelo #385 a próxima montagem com o #405, que trata da 129 em outra branch.
+
 **[IA B · Surf em Vermilion e na Rota 129](../docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`.
 
 Pedidos literais do autor

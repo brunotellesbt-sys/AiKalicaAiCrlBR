@@ -53,6 +53,8 @@ jobs:
             /Aqui/mochila/*.zip
             /Aqui/mordida/*.zip
             /Aqui/mansao/*.zip
+            /Aqui/passagem-fallarbor/*.zip
+            /Aqui/provas-gen1-4/ia3/rota114/costa.py
             /Aqui/estabilidade-b/fechamento-385/
             /Aqui/estabilidade-b/inicio-cinnabar/*.zip
             /Aqui/estabilidade-b/surf-403/*.zip
@@ -79,7 +81,8 @@ jobs:
             tools/hoenn/test_gen1_4_estabilidade_c.py tools/hoenn/test_gen1_4_cameras_376.py \
             tools/hoenn/test_gen1_4_mochila.py tools/hoenn/test_gen1_4_stability.py \
             tools/hoenn/test_gen1_4_inicio_cinnabar.py tools/hoenn/test_gen1_4_mordida.py tools/hoenn/test_gen1_4_mansao.py \
-            tools/hoenn/test_gen1_4_vistas_376.py tools/hoenn/test_gen1_4_habitats_385.py tools/hoenn/test_gen1_4_surf_403.py
+            tools/hoenn/test_gen1_4_vistas_376.py tools/hoenn/test_gen1_4_habitats_385.py tools/hoenn/test_gen1_4_surf_403.py \
+            tools/hoenn/test_gen1_4_passagem_fallarbor.py
       - name: Executar regressão e sessão combinada em cada ROM
         run: |
           mkdir logs
