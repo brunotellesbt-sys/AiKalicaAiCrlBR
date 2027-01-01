@@ -102,6 +102,23 @@ class Regressao(unittest.TestCase):
                         self.assertEqual(len(bateria), 131072)
                         self.assertEqual(sha256(bateria).hexdigest(), caso[tag])
 
+    def test_marcador_114(self):
+        from runpy import run_path
+
+        camada = "gen1-4-big-map-114"
+        mod = run_path(str(d.ROOT / "mods/hoenn" / camada / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed):
+                atual = rom_at_layer(d.ROOT, ed, camada)
+                base = mod["parent"](atual, ed)
+                with self.assertRaisesRegex(ValueError, "sem projeção da 114"):
+                    d.marcador_114(d.Jogo(base))
+                self.assertEqual(mod["install"](base, ed), atual)
+                d.marcador_114(d.Jogo(atual))
+                # Não alterar mapas, colisões, outras rotinas ou gráficos.
+                for a, b in [(0, 0x46E010), (0x46E014, 0x4F1FC0), (0x4F1FF4, len(base))]:
+                    self.assertTrue(base[a:b] == atual[a:b])
+
     def test_uma_escala_errada(self):
         for z in (1, 2):
             rom = bytearray(self.antes)

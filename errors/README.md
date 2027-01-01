@@ -1,5 +1,7 @@
 # Registro de erros
 
+**[Big Map da 114 e da 36](../docs/design/big-map-114/README.md)** · Gen 1–4 Normal `3c74e122` e Hard `04d7b4e9`. Após o #405, aplicar `gen1-4-big-map-114`. O marcador permanece na curva ao sair da 114 para oeste. As duas saídas de Fallarbor e o projeto do Porymap permanecem iguais.
+
 **[IA A · Canal único e decisões vigentes](../docs/design/canal-unico/README.md)** · Gen 1–4 Normal `35e942b4` e Hard `988971df`. O #404 reabriu uma conexão retirada pelo #357 ao aplicar o aviso geral #403. Os dois testes passavam porque cada um reconstruía sua própria versão. O [teste da entrega](../tools/stability/decisoes.py) reprova o #404 pelo atalho e o #402 pela entrada bloqueada de Vermilion. Conferir a ida e a volta, o GPS e os saves na ROM final.
 
 **[Base do #401 · Fallarbor e Cinnabar](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `a8a34ef0` e Hard `b970971a`. A câmera duplicava pedras na 105 e repetia um bloco inteiro na 115. As quinas da 104 e da foz tinham falhas. Confira as fileiras nas duas câmeras com [as provas de Surf](../Aqui/passagem-fallarbor/README.md).

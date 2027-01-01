@@ -19,5 +19,12 @@
     "pedido": "Preservar a entrada pela Rota 6 e a travessia de Surf por baixo do cais entre o canal de Celadon e a Rota 11.",
     "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8271608029",
     "teste": "porto_vermilion"
+  },
+  {
+    "assunto": "big-map-114",
+    "revisao": 1,
+    "pedido": "Corrigir o salto no Big Map entre a 114 e a 36, mantendo as duas saídas de Fallarbor.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8279195976",
+    "teste": "marcador_114"
   }
 ]

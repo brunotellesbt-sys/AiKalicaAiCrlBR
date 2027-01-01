@@ -883,18 +883,33 @@
         "sha256": "8808039b8004121dd56595671344e8afe5e2c582b6a9a5b7143f249bfedb66b3"
       },
       {
-        "name": "Chamada do GPS da 129",
-        "space": "ROM",
-        "start": "0x46e010",
-        "size": 4,
-        "sha256": "f94aabfd032ee56229ae49bbab3320c04d71300f51510cb245ec1d0be47f7c52"
-      },
-      {
         "name": "Entrada do Continue da 129",
         "space": "ROM",
         "start": "0x4ebf6c",
         "size": 4,
         "sha256": "6a7bdb33353b93c5246c3ec221500f245619ca349f013be8ae5565a9bed23ede"
+      }
+    ]
+  },
+  "gen1-4-big-map-114": {
+    "owner": "IA A / #385",
+    "requires": [
+      "gen1-4-canal-unico"
+    ],
+    "ranges": [
+      {
+        "name": "Chamada do marcador da 114 e cadeia do GPS",
+        "space": "ROM",
+        "start": "0x46e010",
+        "size": 4,
+        "sha256": "dd28e00f97e729d2d0355705935863e10e98ec9d2ac02199f253892ec079ee7f"
+      },
+      {
+        "name": "Curva do Big Map entre a 114 e a 36",
+        "space": "ROM",
+        "start": "0x4f1fc0",
+        "size": 52,
+        "sha256": "74444a1e91c6008506ca77a2275376ae9a40e1973c6ac5fa183679b6e5750f82"
       }
     ]
   }
