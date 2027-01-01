@@ -1,4 +1,4 @@
-"""Recompor a 129 do #402 e manter Vermilion do #404, inclusive no Continue."""
+"""Recompor a 129 do #402 sobre o #401, preservando Fallarbor e Vermilion."""
 
 from hashlib import sha256
 import json
@@ -11,6 +11,7 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 SURF = run_path(str(HERE.parent / "gen1-4-surf-403/montar.py"))
+FALLARBOR = run_path(str(HERE.parent / "gen1-4-passagem-fallarbor/montar.py"))
 COMMON = SURF["common"]
 Campaign = SURF["Campaign"]
 
@@ -33,8 +34,20 @@ def assemble(folder):
 def prepare(src, edition, code):
     # O BPS inverso autentica a edição e recupera os índices espaciais, GPS,
     # recifes dinâmicos, Atlas, conexões e dimensões exatas de J1548/J1583.
-    old = SURF["parent"](src, edition)
-    buf = bytearray(old)
+    surf = FALLARBOR["parent"](src, edition)
+    old = SURF["parent"](surf, edition)
+    # Reverter apenas os bytes do #404. Inicializar a partir do #402
+    # apagaria toda a camada de Fallarbor e a câmera da balsa.
+    buf = bytearray(src)
+    for start in range(0, len(src), 4096):
+        end = start + 4096
+        if old[start:end] == surf[start:end]:
+            continue
+        for i in range(start, end):
+            if old[i] != surf[i]:
+                if src[i] != surf[i]:
+                    raise ValueError(f"Sobreposição de Surf e Fallarbor em {i:#x}")
+                buf[i] = old[i]
     game = Campaign(src)
     for key in (SURF["CITY"], SURF["R129"], SURF["JUNCTION"]):
         lid = game.lids[key]

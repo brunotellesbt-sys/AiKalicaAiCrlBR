@@ -1,4 +1,4 @@
-**[IA A · Canal único e decisões vigentes](../docs/design/canal-unico/README.md)** · Gen 1–4 Normal `aba4a8d8` e Hard `78e1494d`.
+**[IA A · Canal único e decisões vigentes](../docs/design/canal-unico/README.md)** · Gen 1–4 Normal `35e942b4` e Hard `988971df`.
 
 Pedidos literais do autor
 
@@ -6,11 +6,39 @@ Pedidos literais do autor
 
 > O que vale é o que eu solicitei por último agora pra vc
 
-Após o #404, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e a travessia sob o cais de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map.
+> Tem conflito em um pr. Resolva com a informação mais correta.
 
-Concluído na branch `ia-a/decisoes-vigentes` sobre `ec7e7bf5` · [Registro por assunto](../tools/stability/decisoes.json), [precedência](../AGENTS.md), validação na entrega do Game Stability e no pacote do Pages. As provas do #357 e do #404 valem apenas para suas próprias versões. [Testes e evidência](../docs/design/canal-unico/README.md) · 43 células, 35 testes do Porymap, duas escalas, 135 passos pelo canal e 82 sob o cais em cada direção, nove baterias do #404 retomadas e salvas novamente por edição. [SHA-256](../roms/SHA256SUMS).
+Após [passagem-fallarbor](../mods/hoenn/gen1-4-passagem-fallarbor/README.md) do #401, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e a travessia sob o cais de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map.
 
-Próximo passo · Acompanhar a ordem de integração com a IA C no #401. O segundo PR precisa remontar o par e validar os dois acessos em 96.7. O registro inicial cobre três decisões de Surf. Acrescentar as demais conforme os pedidos do autor. A proteção da branch e a publicação em produção dependem do GitHub.
+A branch `ia-a/decisoes-vigentes` integra a main `4f8ee457`. A montagem recupera os dados da 129 anteriores ao #404 e mantém as correções de Vermilion e todas as mudanças do #401. O [registro por assunto](../tools/stability/decisoes.json) e os testes de entrega conferem as três decisões de Surf. A comparação dos downloads com o par anterior do #405 e com o #401 confirmou a preservação das duas frentes em Normal e Hard.
+
+[Provas](../docs/design/canal-unico/README.md) · 43 células no Porymap, GPS nas duas escalas, 135 passos por sentido pelo canal e 82 sob o cais, nove baterias do #401 por edição. Os percursos da 114 passam pela saída oeste e pelo canal sul até a 115. A CI remota e a publicação em produção são etapas separadas.
+
+**[Base do #401 · Fallarbor e Cinnabar](../docs/design/passagem-fallarbor/README.md)** · Gen 1–4 Normal `a8a34ef0` e Hard `b970971a`. Base do #404 em `ec7e7bf5`.
+
+Pedido literal do autor
+
+> Vc não teve cuidado com as transições. Fecharam a passagem entre fallabor e cinnabar, agora tem que dar a volta lá embaixo, o que não faz sentido nenhum, deveria ser uma rota só aquilo ali. Você duplicou mais uma rota de surf sem motivo. Eu havia pedido pra simplificar e não pra dificultar. Além do mais, porque tem duas filas de pedrinhas? Corrija. Agora. Todos os casos específicos que mencionei pra você. Depois vou analisar caso a caso se vocês fizeram mais besteiras.
+
+Correção solicitada na revisão do #401
+
+> O que você fez com a outra passagem de fallarbor? A que já estava lá por baixo?
+
+> Eu pedi isso? Pois é. Tá fazendo muita besteira. E ainda fez com erro de tile e pedi só pra tirar também a duplicação da faixa das pedrinhas. Tá difícil.
+
+Último pedido do autor para o #401
+
+> Você tá fazendo as bordas todas feias. As linhas não estão verticais. Tem áreas de rota de surf sem linha vertical
+
+> Vertical ou horizontal.
+
+> Conflitos tbm
+
+> Resolve o 401
+
+A foz de 63 × 32 liga o rio da 114 ao caminho de Cinnabar e preserva o canal sul de 7 × 31 para a 115. A correção alinha as quinas e mantém as aberturas da 104, 105 e 115. A vista da balsa usa a cidade do #402. [Camada e hashes](../mods/hoenn/gen1-4-passagem-fallarbor/manifest.json) · [Baterias e vistas](../Aqui/passagem-fallarbor/README.md) · [Porymap](../Porymap/Journey-Gen1-4.zip).
+
+Por edição, a prova percorre 866 passos em dois trajetos, verifica o píer, as duas escalas do Atlas e 13 baterias. Usa Repel e considera o nadador 1533 já enfrentado. A conferência visual cobre os pontos indicados no #401. O #401 entrou na main em `4f8ee457`. O #405 usa esse par como base. A validação no aparelho do autor continua fora das provas locais.
 
 **[Histórico do #404 · IA B · Surf em Vermilion e na Rota 129](../docs/design/surf-403/README.md)** · Gen 1–4 Normal `c8fa3911` e Hard `345a6f70`.
 

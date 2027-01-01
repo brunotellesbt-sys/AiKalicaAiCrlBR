@@ -1,4 +1,4 @@
-"""Gravar no #404 e retomar na entrega, inclusive após salvar de novo."""
+"""Gravar no #401 e retomar na entrega, inclusive após salvar de novo."""
 
 import json
 from pathlib import Path

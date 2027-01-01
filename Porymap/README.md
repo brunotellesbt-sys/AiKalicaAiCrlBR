@@ -1,6 +1,6 @@
 # Journey Gen 1–4 no Porymap
 
-**[IA A · Canal único e decisões vigentes](../docs/design/canal-unico/README.md)** · Gen 1–4 Normal `aba4a8d8` e Hard `78e1494d`. [Projeto completo](Journey-Gen1-4.zip) · J45 e J1546 recuperam 43 células de recife. J1583 volta a 8 × 8 e J1548 a 28 × 28. J486 mantém as correções de Vermilion. [Grade](../mods/hoenn/gen1-4-canal-unico/grade.tsv).
+**[IA A · Canal único e decisões vigentes](../docs/design/canal-unico/README.md)** · Gen 1–4 Normal `35e942b4` e Hard `988971df`. [Projeto completo](Journey-Gen1-4.zip) · J45 e J1546 recuperam 43 células de recife. J1583 volta a 8 × 8 e J1548 a 28 × 28. J486 mantém as correções de Vermilion. As saídas da foz da 114 em J1834 e o canal J1835 vêm do #401. [Grade](../mods/hoenn/gen1-4-canal-unico/grade.tsv).
 
 **[Apoio A · Residência de Blaine](../docs/design/mansao/README.md)** · Gen 1–4 Normal `2b77dc73` e Hard `3acb4bf0`. [Projeto](Journey-Gen1-4.zip) com 2.133 mapas e 1.755 layouts. Em J489 o índice 4 continua ligado à loja, o 6 à casa da família e o 7 à residência de Blaine. J768–771 usam uma paleta exclusiva. [Montagem](../mods/hoenn/gen1-4-mansao/README.md). Conferir sempre o fundo dos cantos transparentes contra o piso local. Em J489 o Mart usa 0x2F2 e 0x2F3 sobre areia.
 

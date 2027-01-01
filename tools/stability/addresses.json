@@ -832,10 +832,47 @@
       }
     ]
   },
+  "gen1-4-passagem-fallarbor": {
+    "owner": "IA A / Surf",
+    "requires": [
+      "gen1-4-surf-403"
+    ],
+    "ranges": [
+      {
+        "name": "Entrada da câmera e Continue da foz",
+        "space": "ROM",
+        "start": "0x46dc60",
+        "size": 780,
+        "sha256": "4bec91ed1bc1ea3eafd657d995e7469e79b79a51eca01c9b8a116b235bb0ca06"
+      },
+      {
+        "name": "Conexões, balsa e contorno das rotas de Surf",
+        "space": "ROM",
+        "start": "0x4f1e00",
+        "size": 444,
+        "sha256": "e07d466ae57c66c942214a1d54b29eca3269c6218adf786b1897128cb70e49d9"
+      },
+      {
+        "name": "Consulta da câmera das costas",
+        "space": "ROM",
+        "start": "0x151786",
+        "size": 4,
+        "sha256": "e39d31778975c7eb9f282dbe33eb4353a14b5186a9445bb9d1af5108d46e628f"
+      },
+      {
+        "name": "Encadeamento do Continue da foz",
+        "space": "ROM",
+        "start": "0x51ee28",
+        "size": 4,
+        "sha256": "41c3a9d76695937beba71512302926c40979264138b7bc683227e94616cf906c"
+      }
+    ]
+  },
   "gen1-4-canal-unico": {
     "owner": "IA A / #403",
     "requires": [
-      "gen1-4-surf-403"
+      "gen1-4-surf-403",
+      "gen1-4-passagem-fallarbor"
     ],
     "ranges": [
       {
