@@ -1,5 +1,7 @@
 # Aviso de revisão no Porymap · Acabamentos e bordas de pedra do Surf
 
+Após o #401, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e a travessia sob o cais de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map. Verifique as [decisões vigentes](../tools/stability/README.md#decisões-vigentes) antes de qualquer mudança de Surf.
+
 **[IA A e apoio da B · #363](design/apoio-surf-b/README.md)** · As 26 linhas da lista inicial do #364 têm registro de verificação. As duas últimas, **Margens** e **Mar aberto**, dependiam das [quatro vistas do #374](design/apoio-surf-b/README.md#pendências). Os PRs #378 e #381 corrigiram as quatro. [Retomada com saves antigos](design/apoio-a-retornos-376/README.md). A auditoria de estabilidade das demais divisas continua no #376. [12 casos do #234](design/revisao-surf-a/README.md#casos-do-alerta-234) · [Divisas por mapa](../Aqui/revisao-surf-a/divisas.tsv) · [Índice de campo](../Aqui/apoio-surf-b/divisas.tsv)
 
 **[Six Island e Water Path](design/water-path-original/README.md)** · Gen 1–4 Normal `41fb9713` e Hard `2c00bbce`. A ligação de Surf com a Rota 72 já aparece no Big Map em 1× e 2×. O cais, a trilha e as encostas voltaram à forma anterior ao #317. Preservar J638 em 24 × 30 e J654 com a trilha em terra. Não reabrir o canal nem a ponte do #317.

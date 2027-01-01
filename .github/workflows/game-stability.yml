@@ -36,6 +36,7 @@ jobs:
             /mods/hoenn/gen1-4-*/*.py
             /mods/hoenn/gen1-4-*/*.bps
             /mods/hoenn/gen1-4-*/*.json
+            /mods/hoenn/gen1-4-canal-unico/*.zip
             /mods/hoenn/gen1-4-visao-surf/guardas.tsv
             /mods/hoenn/gen1-4-joint/symbols.xz
             /mods/hoenn/porygon-prayer/*.py
@@ -70,6 +71,28 @@ jobs:
             /Aqui/ia5-camaras-e-treino/habitats-234/
             /Aqui/provas-ia2-gen1-4/Route106-Luffy1-*-atalho.sav
             /Aqui/provas-gen1-4/ia3/fechamento/registro.tsv
+      - name: Ler o registro de decisões da base
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+          path: .base-decisoes
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/stability/decisoes.json
+      - name: Conferir pedidos vigentes nas ROMs finais
+        run: |
+          mkdir -p logs
+          python3 -m unittest -v tools/stability/test_decisoes.py
+          base=.base-decisoes/tools/stability/decisoes.json
+          set --
+          if test -f "$base"; then set -- --base "$base"; fi
+          python3 tools/stability/decisoes.py "$@" > logs/decisoes.log 2>&1 || {
+            cat logs/decisoes.log
+            exit 1
+          }
+          cat logs/decisoes.log
       - name: Validar reservas, provas de campo e eventos
         run: |
           python3 -m unittest -v \
@@ -85,8 +108,9 @@ jobs:
             tools/hoenn/test_gen1_4_passagem_fallarbor.py
       - name: Executar regressão e sessão combinada em cada ROM
         run: |
-          mkdir logs
+          mkdir -p logs
           cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/mgba.so
+          timeout 240 python3 -u tools/stability/campo_decisoes.py /tmp/mgba.so logs/decisoes
           failed=0
           for edition in Normal Hard; do
             timeout 360 python3 -u tools/stability/habitats_385.py /tmp/mgba.so "$edition" logs/habitats >"logs/$edition-habitats.log" 2>&1 &

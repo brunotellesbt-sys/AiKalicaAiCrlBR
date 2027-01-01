@@ -1,5 +1,7 @@
 # Surf em Vermilion e na Rota 129
 
+> **Histórico do #404.** As saídas paralelas da 129 foram [retiradas por solicitação do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445). As provas desta página descrevem somente aquela versão. Veja o [trajeto vigente](../../../docs/design/canal-unico/README.md).
+
 [Normal](../../../roms/Pokemon-Journey-Gen1-4-Normal.gba?raw=1) · [Hard](../../../roms/Pokemon-Journey-Gen1-4-Hard.gba?raw=1) · [Big Map](../../../mods/hoenn/gen1-4-surf-403/atlas.png) · [Porymap](../../../Porymap/Journey-Gen1-4.zip) · [Provas](../../../Aqui/estabilidade-b/surf-403/README.md)
 
 ## Como passar por Vermilion

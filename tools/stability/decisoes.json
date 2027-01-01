@@ -1,0 +1,23 @@
+[
+  {
+    "assunto": "atalho-129",
+    "revisao": 1,
+    "pedido": "Retirar o atalho superior da Rota 129 no jogo e no Big Map. Preservar a 129, a 128, a 130 e o Dive.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445",
+    "teste": "sem_atalho_129"
+  },
+  {
+    "assunto": "canal-90-91",
+    "revisao": 1,
+    "pedido": "Manter a passagem inferior pelas Rotas 90 e 91 nos dois sentidos com acesso pela 130.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445",
+    "teste": "canal_inferior"
+  },
+  {
+    "assunto": "vermilion",
+    "revisao": 1,
+    "pedido": "Preservar a entrada pela Rota 6 e a travessia de Surf por baixo do cais entre o canal de Celadon e a Rota 11.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8271608029",
+    "teste": "porto_vermilion"
+  }
+]

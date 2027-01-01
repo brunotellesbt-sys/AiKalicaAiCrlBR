@@ -1,8 +1,26 @@
 # Game Stability
 
-A [rotina do GitHub Actions](../../.github/workflows/game-stability.yml) usa as ROMs finais do PR. A primeira etapa confere o porto de Celadon e os habitats. Depois combina as reservas e os testes dos treinadores, da passagem entre bancos, do cais de Lavender, do inventário e das provas da Galactic. A segunda executa o mGBA nas duas edições. Arquivo ausente, asserções desativadas, divergência ou tempo esgotado interrompem a validação. A proteção da branch é configurada separadamente no GitHub.
+A [rotina do GitHub Actions](../../.github/workflows/game-stability.yml) usa as ROMs finais do PR. Após as decisões vigentes, a rotina confere o porto de Celadon e os habitats. Depois combina as reservas e os testes dos treinadores, da passagem entre bancos, do cais de Lavender, do inventário e das provas da Galactic. A segunda executa o mGBA nas duas edições. Arquivo ausente, asserções desativadas, divergência ou tempo esgotado interrompem a validação. A proteção da branch é configurada separadamente no GitHub.
 
 O [ensaio de câmeras](../../mods/hoenn/gen1-4-vistas-376/README.md) usa a entrada (8,0) em Coast23 e Coast01. Preserve (0,0) nos controles históricos. Os [arquivos das duas edições](../../Aqui/vistas-376/) incluem o relatório de estabilidade e as imagens do mesmo passo antes e depois da correção.
+
+## Decisões vigentes
+
+> “O que vale é o que eu solicitei por último agora pra vc” — [autor, registro no #368](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368#issuecomment-8272321514)
+
+1. Antes de começar, consulte o [registro](decisoes.json), o último pedido do autor e os avisos da área. Anuncie o escopo no #368 ou no aviso da tarefa. Compare o estado do jogo, o mapa e os PRs abertos. Em caso de divergência, aplique a instrução mais recente do autor que trate daquele ponto. A data do merge ou de uma mensagem de outra IA não decide a questão.
+2. Uma mudança de decisão exige novo pedido explícito do autor. Anexe uma entrada com o mesmo `assunto`, próxima `revisao`, resumo fiel em `pedido`, link permanente em `fonte` para o comentário que documenta a solicitação e nome do `teste`. Um assunto novo começa em 1. Preserve as entradas anteriores. Registre no aviso somente a parte do pedido necessária para rastrear a decisão. A IA deve conferir o conteúdo da fonte. A CI verifica seu formato e a sequência, sem interpretar a conversa.
+3. Vincule o comportamento a uma função de [TESTES](decisoes.py) com o mesmo assunto. Inclua um caso que falha no defeito anterior e passa na correção. Ajuste também [os controles no mGBA](campo_decisoes.py) se o trajeto mudar. Um aviso geral de preservação de Surf não autoriza reabrir uma rota retirada pelo autor. Na dúvida sobre outro trecho, mantenha-o intacto e registre a pendência.
+4. Ao atualizar o PR, compare o registro com a base. Rode novamente após integrar outra IA. Anote revisões, hashes finais das duas edições, provas e pendências no PR e no aviso. A [galeria da 129](../../docs/design/canal-unico/README.md) mostra o primeiro caso.
+
+```sh
+python3 -m unittest -v tools/stability/test_decisoes.py
+python3 tools/stability/decisoes.py
+cc -O2 -shared -fPIC tools/rom_hacks/mgba_bridge.c -lmgba -o /tmp/mgba.so
+python3 tools/stability/campo_decisoes.py /tmp/mgba.so /tmp/prova-surf
+```
+
+Em PRs, Game Stability lê também o registro da base quando já existe e rejeita histórico apagado ou reescrito, revisões concorrentes e assunto sem teste. A última revisão de cada assunto governa a entrega. Os testes das camadas #357 e #404 reproduzem suas versões com `rom_at_layer`. A validação vigente lê diretamente os dois arquivos em `roms/`. O Pages repete a conferência dos mapas e dos hashes em `games/` antes de enviar o pacote. Para testar a pasta montada, use `python3 tools/stability/decisoes.py --roms /tmp/player-site/games`.
 
 ## Reprodução
 

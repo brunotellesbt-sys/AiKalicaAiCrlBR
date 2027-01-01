@@ -1,4 +1,7 @@
-"""Conferir o traçado desenhado, as passagens físicas e as provas nas duas ROMs."""
+"""Reproduzir somente a camada histórica #357 e suas provas de campo.
+
+A entrega atual é verificada por tools/stability/decisoes.py.
+"""
 
 from hashlib import sha256
 import json

@@ -1,5 +1,7 @@
 # IA B · Provas de Surf no mGBA
 
+> **Histórico do #404.** As saídas paralelas da 129 foram [retiradas por solicitação do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445). As provas desta página descrevem somente aquela versão. Veja o [trajeto vigente](../../../docs/design/canal-unico/README.md).
+
 [Normal](Normal.zip) · [Hard](Hard.zip) · [11 mapas completos antes e depois](mapas.zip) · [Guia visual](../../../docs/design/surf-403/README.md) · [Reprodução](../../../mods/hoenn/gen1-4-surf-403/README.md)
 
 Base `949922a0` (#402). Cada ZIP de edição contém `antes/campo.json`, `depois/campo.json` e as capturas originais. Os relatórios identificam as ROMs por SHA-256. As grades dos onze mapas foram comparadas entre edições. O ZIP de mapas usa a arte dos respectivos bancos da Normal, sem sprites de eventos.
