@@ -612,11 +612,11 @@
         "sha256": "f71cef9ed27b3a967ac7ed99994c2b2aaa5a4c137d84b39ae075f6345d39132a"
       },
       {
-        "name": "Eventos da casa de Cinnabar",
+        "name": "Eventos da casa de Cinnabar com quatro atores após mansão",
         "space": "ROM",
         "start": "0x1331730",
         "size": 372,
-        "sha256": "8270bd1225ec9c1b5299f8f046d509b84487caaf81d4c4534137e3a11cbedb85"
+        "sha256": "dbee9ae40d9e65a931e37620dc8aa7d8a635e58e0f45e0544f7c3ce7be3823ca"
       },
       {
         "name": "Origens de família e grade de Kanto",
@@ -680,6 +680,126 @@
         "space": "var",
         "start": "0x404e",
         "size": 1
+      }
+    ]
+  },
+  "gen1-4-mansao": {
+    "owner": "Apoio A / Cinnabar #385",
+    "requires": [
+      "gen1-4-mordida"
+    ],
+    "ranges": [
+      {
+        "name": "Residência, mobiliário, eventos e retomada",
+        "space": "ROM",
+        "start": "0x1545060",
+        "size": 3328,
+        "sha256": "8caa4f55f58c80ad333a973f634a78c867c2a7fb105ce97dacbcbb7bac88fcfb"
+      },
+      {
+        "name": "Quatro cabeçalhos no grupo 96",
+        "space": "ROM",
+        "start": "0x153f1c0",
+        "size": 16,
+        "sha256": "d0ed8afda47ce7411d5988821a1bbe23937055cf029f2518d59dcacedaeb8679"
+      },
+      {
+        "name": "Layouts privativos J768–771",
+        "space": "ROM",
+        "start": "0x9e96fc",
+        "size": 16,
+        "sha256": "0becef54efd649ccd3be2703dbeaa94a39369d3a8270dfa3bb328b653be70932"
+      },
+      {
+        "name": "Seções dos interiores do grupo 96",
+        "space": "ROM",
+        "start": "0x89f928",
+        "size": 8,
+        "sha256": "5c1c98b209c76438f71262505e27430b71de986a596350b486641223782abcd6"
+      },
+      {
+        "name": "Retomada depois de Ever Grande",
+        "space": "ROM",
+        "start": "0x51fd14",
+        "size": 4,
+        "sha256": "397fa0f37a380eea0c2efee4b351875a739a0e5941951a1fc48ae3dbf0166d0d"
+      },
+      {
+        "name": "Planta externa de Cinnabar",
+        "space": "ROM",
+        "start": "0x137fcc4",
+        "size": 960,
+        "sha256": "6404d5ae97e46474118f145a56049188129f20560e48ada8a03431fb15e4e21d"
+      },
+      {
+        "name": "Cantos do Mart sobre areia em J489",
+        "space": "ROM",
+        "start": "0x10bc2a0",
+        "size": 32,
+        "sha256": "0757386eb20a00d4b72819213fa38a7426d8b5de06e18935106efcb1f8452ddb"
+      },
+      {
+        "name": "Atributos dos dois cantos do Mart",
+        "space": "ROM",
+        "start": "0x10f8b40",
+        "size": 8,
+        "sha256": "39fc79271d9022ccb7097dafe616291fc5073327ee6a177ddb594235a6a49b2a"
+      },
+      {
+        "name": "Eventos de Cinnabar e saída do Mart",
+        "space": "ROM",
+        "start": "0x1541008",
+        "size": 20,
+        "sha256": "016d0b65f17d4f419feecf3f503248396096fbf2b47cb12744f487d0a4f93aa4"
+      },
+      {
+        "name": "Entrada da casa física",
+        "space": "ROM",
+        "start": "0x1540f90",
+        "size": 4,
+        "sha256": "67f4b0fc1e8cbdd37192cc7931877030d93533f8a4a95d1cc291148b2bca09b0"
+      },
+      {
+        "name": "Morador para outras origens",
+        "space": "ROM",
+        "start": "0x15441dc",
+        "size": 20,
+        "sha256": "b8ebc06e3710941a10e81e62e8a8c799209a5b261f8953e6f1edb0a0bbd3d4ce"
+      },
+      {
+        "name": "Raio de Bill e versão dos atores",
+        "space": "ROM",
+        "start": "0x12bc6de",
+        "size": 1,
+        "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      {
+        "name": "Volta de Bill",
+        "space": "ROM",
+        "start": "0x3423b9",
+        "size": 1,
+        "sha256": "7cb7c4547cf2653590d7a9ace60cc623d25148adfbc88a89aeb0ef88da7839ba"
+      },
+      {
+        "name": "Saída de Bill",
+        "space": "ROM",
+        "start": "0x34250b",
+        "size": 8,
+        "sha256": "45d043f65dbabdbcd29e0c12ea205b6f636fe7441b654aa6fe16110003b1ef44"
+      },
+      {
+        "name": "Embarque de Bill",
+        "space": "ROM",
+        "start": "0x3425fd",
+        "size": 7,
+        "sha256": "6fbadbf9b29fea950655e2a2be8036f45986fc658d75e99987f0e806e62133f2"
+      },
+      {
+        "name": "Embarque do jogador",
+        "space": "ROM",
+        "start": "0x34261a",
+        "size": 10,
+        "sha256": "30299e8cab3ccc39893290f55b7e52082e08c41ffb84452ba88e020361b94eaf"
       }
     ]
   }

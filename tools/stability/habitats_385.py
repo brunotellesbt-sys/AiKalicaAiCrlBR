@@ -60,7 +60,13 @@ def headers(raw):
     raise ValueError("Sentinela de gWildMonHeaders ausente")
 
 
-def survey(raw):
+def survey(raw, *, live=False):
+    # Os arquivos históricos mediram (4,5)→(4,6). No emulador o treinador
+    # da Lost Cave pode andar até (4,5) e ver o jogador a um passo.
+    # A linha 7 tem os mesmos encontros e fica fora do alcance em toda a ronda.
+    controls = (*ALERTS, *EXTRA, CAVE)
+    if live:
+        controls += ((0x240D, 0, 4, 7, "L"),)
     campaign = Campaign(raw)
     catalog = json.loads((ROOT / "tools/hoenn/catalog_metadata.json").read_bytes())["species"]
     aquatic = aquatic_ids(catalog)
@@ -103,7 +109,7 @@ def survey(raw):
         tiles = terrain(mid)
         trigger = {-1: 0, 0: 1, 1: 3}[method]
         points = {pt for pt, tile in tiles.items() if tile[2] == trigger}
-        for lane in (*ALERTS, *EXTRA, CAVE):
+        for lane in controls:
             if lane[:2] == (mid, method):
                 if not all(tuple(p[2:]) in points for p in path(lane)):
                     raise ValueError(f"Trajeto alterado {lane}")
@@ -381,7 +387,7 @@ def run(lib, ed, dest):
     rom = ROOT / f"roms/Pokemon-Journey-Gen1-4-{ed}.gba"
     seed = ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{ed.lower()}-24-insignias.sav"
     raw = rom.read_bytes()
-    plan = survey(raw)
+    plan = survey(raw, live=True)
     out = dest / ed
     report = dict(rom=sha256(raw).hexdigest(), routes=[])
     with TemporaryDirectory() as tmp:
