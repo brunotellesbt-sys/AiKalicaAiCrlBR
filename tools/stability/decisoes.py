@@ -356,7 +356,66 @@ def mar_85_94(jogo):
            and ptr(0x4E530C + 8) == ptr(0x4E530C + 20), "GPS ou nome da 94 divergente")
 
 
+def mata_fallarbor(jogo):
+    cidade, leste, oeste = (0, 13), (0, 28), (0, 29)
+    jogo.ligar(oeste, "right", 0, cidade)
+    jogo.ligar(cidade, "right", 0, leste)
+    vila, rota = jogo.grade(cidade), jogo.grade(leste)
+    exigir(vila[26][:2] == (0x3279, 0x3279)
+           and vila[27][:4] == (0x606, 0x607, 0x60E, 0x674),
+           "Fallarbor com copa sobre o jogador ou árvore cortada no canto do museu")
+    exigir([linha[2] for linha in rota[15:20]] == [0x60E, 0x3606, 0x60E, 0x3606, 0x673]
+           and rota[19][:2] == (0x60E, 0x674),
+           "árvores cortadas na 113 junto ao ginásio")
+    from campanha import pointer
+
+    def beiral(k):
+        layout = jogo.game.layouts[jogo.game.lids[k]]
+        banco = pointer(jogo.rom, layout + 20)
+        p = pointer(jogo.rom, banco + 12) + 16 * (0x39C - 512)
+        return jogo.rom[p:p+16]
+
+    exigir(vila[18][12:16] == (0x339C,) * 4 and any(beiral(cidade))
+           and beiral(cidade) == beiral(leste), "telhado de Fallarbor diferente na 113")
+
+    # O fundo além das grades é desenhado pelo leitor de faixas da câmera.
+    # Conferir a primeira faixa aplicável, inclusive na direção de retorno.
+    def conferir(k, pontos):
+        inicio = 0x46E960
+        layout = 0x08000000 + jogo.game.layouts[jogo.game.lids[k]]
+        for pos in range(inicio, inicio + 0x800, 8):
+            p, off, tam = unpack_from("<IHH", jogo.rom, pos)
+            if not p:
+                break
+            if p == layout:
+                blocos = jogo.rom[inicio + off:inicio + off + tam]
+                exigir(tam % 6 == 0 and len(blocos) == tam, "faixa de mata inválida")
+                for (x, y), arvore in pontos.items():
+                    ref = next((t for a, b, c, d, t in iter_unpack("<4BH", blocos)
+                                if a <= x + 7 <= b and c <= y + 7 <= d), None)
+                    if ref is not None and ref < 0x8000:
+                        idx = (x+7)%2 + 2*((y+7)%2)
+                        ref = 0x8000 | unpack_from("<H", jogo.rom, inicio + ref + 2*idx)[0]
+                    exigir(ref == (0x8000 | arvore), f"fundo de Fallarbor cortado em {k} ({x},{y})")
+                return
+        raise ValueError(f"fundo de Fallarbor ausente em {k}")
+
+    curva = {
+        (x, y): t for y, linha in enumerate([
+            (0x20E, 0x20F, 0x206), (0x279, 0x279, 0x20E), (0x221, 0x222, 0x206),
+            (0x23D, 0x22A, 0x20E), (0x245, 0x22A, 0x206), (0x245, 0x22A, 0x20E)
+        ], 28) for x, t in enumerate(linha)
+    }
+    mata = {(20, y): 0x20E if y % 2 else 0x206 for y in range(20, 27)}
+    conferir(cidade, curva | mata)
+    conferir(oeste, {(x + 40, y): t for (x, y), t in curva.items()})
+    solo = {(x, y): (0x273 if y % 2 else 0x26B) + x % 2
+            for y in range(20, 27) for x in range(1, 8)}
+    conferir(leste, solo | {(0, y): t for (_, y), t in mata.items()})
+
+
 TESTES = {
+    "mata_fallarbor": ("mata-fallarbor", mata_fallarbor),
     "mar_85_94": ("mar-85-94", mar_85_94),
     "fuchsia_seafoam": ("fuchsia-seafoam", fuchsia_seafoam),
     "foz_norte": ("big-map-114", foz_norte),

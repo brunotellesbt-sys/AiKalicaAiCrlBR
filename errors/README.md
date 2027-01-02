@@ -1,6 +1,8 @@
 # Registro de erros
 
-**[Surf entre as Rotas 85 e 94](../docs/design/mar-85-94/README.md)** · Gen 1–4 Normal `4eee2fbf` e Hard `e6b0cb85`. A passagem a leste de Ever Grande tem seis casas de largura e aparece nos dois zooms do Big Map. Aplicar `gen1-4-mar-85-94` após a ponte de Vermilion do #409, incluindo Fuchsia e Seafoam do #408. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306691449).
+**[Fallarbor · Divisas do museu e do ginásio](../docs/design/mata-fallarbor/README.md)** · Gen 1–4 Normal `54a9fd36` e Hard `e328f4ff`. A mata aparecia cortada em (1,26) e (19,22) porque o miolo repetido ficava exposto ao chão e à rocha. Ao atravessar para a 113, o beiral usava um bloco vazio e o solo mudava de cor. O Continue ainda restaurava a grade antiga. A montagem completa os contornos, alinha os fundos, corrige a definição do telhado e converte os blocos antigos da janela salva. Regressão em `mata_fallarbor` e em `campo_decisoes.py`.
+
+Histórico do #410 · **[Surf entre as Rotas 85 e 94](../docs/design/mar-85-94/README.md)** · Gen 1–4 Normal `4eee2fbf` e Hard `e6b0cb85`. A passagem a leste de Ever Grande tem seis casas de largura e aparece nos dois zooms do Big Map. Aplicar `gen1-4-mar-85-94` após a ponte de Vermilion do #409, incluindo Fuchsia e Seafoam do #408. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306691449).
 
 Histórico do #409 · **[Vermilion · ponte e limite de Surf](../docs/design/ponte-vermilion/README.md)** · Gen 1–4 Normal `a370905f` e Hard `2301972d`. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918) · O Surf termina ao lado dos faróis. A ponte segue até a borda sul, com acesso a pé ao navio. Preservar a Rota 6 e os acessos de Celadon e da Rota 11. Aplicar `gen1-4-ponte-vermilion` após `gen1-4-fuchsia-seafoam`. A prova antiga de 82 passos sob o cais vale apenas para o histórico.
 

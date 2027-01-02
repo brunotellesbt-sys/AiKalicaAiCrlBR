@@ -1,4 +1,4 @@
-"""Exercitar as decisões de Surf por controles no mGBA, nas ROMs de entrega."""
+"""Exercitar as decisões de Surf e as divisas de Fallarbor por controles no mGBA, nas ROMs de entrega."""
 
 from hashlib import sha256
 import json
@@ -26,6 +26,37 @@ BORDERS = {
     "leste": ([0, 44, 78, 33], "L"),
     "oeste": ([94, 25, 1, 9], "O"),
 }
+
+
+def mata_fallarbor(s, out):
+    """Ver o mesmo trecho antes e depois de atravessar cada divisa."""
+    steps = {}
+    for label, start, key, dest, offset in (
+        ("museu", [0, 13, 0, 25], "O", [0, 29, 39, 25], 16),
+        ("ginasio", [0, 13, 19, 18], "L", [0, 28, 0, 18], -16),
+    ):
+        prepare(s, start, False)
+        path = [start]
+        # A faixa abaixo dos pés exclui o sprite e a placa de nome da rota.
+        x = 112 if key == "O" else 128
+        expected = frame(s).crop((x, 104, x + 64, 160)).tobytes()
+        for button, pos, dx in [(key, dest, offset), (key.translate(INVERSE), start, 0)]:
+            s.move(button)
+            s.frames(36, 0)
+            s.verify(pos, surf=False)
+            path.append(pos)
+            pic = frame(s)
+            pic.save(out / f"fallarbor-{label}-{pos[1]}.png")
+            if pic.crop((x+dx, 104, x+dx+64, 160)).tobytes() != expected:
+                raise ValueError(f"Mata de Fallarbor muda na travessia de {label} em {pos}")
+        steps[f"fallarbor-{label}"] = path
+    for x, y, button in ((1, 26, "S"), (19, 22, "L")):
+        pos = [0, 13, x, y]
+        prepare(s, pos, False)
+        s.move(button)
+        s.verify(pos, surf=False)
+        frame(s).save(out / f"fallarbor-{x}-{y}.png")
+    return steps
 
 
 def ponte(s, out):
@@ -143,6 +174,7 @@ def verify(lib, edition, folder, out, historic=False):
                 both("sul94", [94, 4, 4, 6], "SS", [94, 12, 5, 0])
                 both("norte85", [93, 71, 14, 0], "N", [93, 44, 4, 7])
                 report["steps"].update(ponte(s, out))
+                report["steps"].update(mata_fallarbor(s, out))
             if s.allocation_errors:
                 raise ValueError(s.allocation_errors)
             (out / "campo.json").write_text(json.dumps(report, ensure_ascii=False) + "\n")

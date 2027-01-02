@@ -102,6 +102,29 @@ class Regressao(unittest.TestCase):
                         self.assertEqual(len(bateria), 131072)
                         self.assertEqual(sha256(bateria).hexdigest(), caso[tag])
 
+    def test_mata_fallarbor(self):
+        from runpy import run_path
+        camada = "gen1-4-mata-fallarbor"
+        mod = run_path(str(d.ROOT / "mods/hoenn" / camada / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed):
+                atual = rom_at_layer(d.ROOT, ed, camada)
+                base = mod["parent"](atual, ed)
+                self.assertEqual(atual, mod["install"](base, ed))
+                d.mata_fallarbor(d.Jogo(atual))
+                with self.assertRaisesRegex(ValueError, "museu"):
+                    d.mata_fallarbor(d.Jogo(base))
+                for inicio, tamanho, erro in [
+                    (0x12E9D04 + 2 * (15 * 100 + 2), 2, "árvores"),
+                    (0x11467E8 + 0x19C * 16, 16, "telhado"),
+                    (0x46EB20, 4, "fundo"),
+                    (0x479300, 6, "fundo"),
+                ]:
+                    copia = bytearray(atual)
+                    copia[inicio:inicio+tamanho] = base[inicio:inicio+tamanho]
+                    with self.assertRaisesRegex(ValueError, erro):
+                        d.mata_fallarbor(d.Jogo(bytes(copia)))
+
     def test_mar_85_94(self):
         from runpy import run_path
 
