@@ -10,12 +10,10 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "tools/porymap"))
-import migrar
 from campanha import Campaign, pointer
 
 BASE = HERE.parent / "gen1-4-mar-85-94/manifest.json"
 camera = run_path(str(HERE.parent / "gen1-4-curvas-surf/montar.py"))
-edit = run_path(str(HERE.parent / "gen1-4-atlas-oeste/terreno.py"))["edit"]
 CITY, EAST, WEST = (0, 13), (0, 28), (0, 29)
 DIR = camera["DIR"]
 # Espaço restante das reservas de gen1-4-vistas-376 e gen1-4-cameras-376.
@@ -49,6 +47,7 @@ def roof(game, buf):
 
 
 def paint(project, game):
+    edit = run_path(str(HERE.parent / "gen1-4-atlas-oeste/terreno.py"))["edit"]
     grids = {}
     for key in (CITY, EAST):
         desc, raw, *_ = game.layout(game.lids[key])
@@ -188,6 +187,10 @@ def resume(game, buf, fields):
 
 
 def build(base, out):
+    # A regressão de habitats recupera a ROM anterior com python -BS, sem PIL.
+    # Só a montagem precisa do exportador gráfico do Porymap.
+    import migrar
+
     originals = migrar.pair(base)
     meta = json.loads(BASE.read_bytes())
     prepared = {}
