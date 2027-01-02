@@ -1,5 +1,11 @@
 # Porto de Fuchsia / Rota 19
 
+## Acesso de Surf pela Rota 34
+
+Nas edições Gen 1–4, siga ao norte pela abertura de seis casas da Rota 19 e desembarque na ponta do tablado. O marcador do porto fica na coluna de Fuchsia nas duas escalas. A saída leste segue disponível. A oeste, o mesmo canal também permite subir até a praia de Seafoam. Veja as [capturas e a conferência de ida e volta](design/fuchsia-seafoam/README.md).
+
+## Construção original do terminal
+
 O terminal de Slateport substitui a casa antiga, agora sobre a água a oeste
 da praia, na área da pedra que estava cortada. O telhado vermelho e a fachada
 são os mesmos usados no terminal de Pallet. A borda da montanha foi completada,

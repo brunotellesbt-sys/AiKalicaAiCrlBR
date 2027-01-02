@@ -287,7 +287,45 @@ def tapetes_blaine(jogo):
            "fundo da cabeceira ou dos vasos divergente")
 
 
+def fuchsia_seafoam(jogo):
+    r19, r20 = (37, 37), (37, 38)
+    for coast, sea, dx, x in ((r19, (91, 12), 8, 1), (r20, (91, 53), 41, 17)):
+        jogo.ligar(coast, "down", dx, sea)
+        for key, ys, first in ((coast, (-1, -2, -3), x + dx), (sea, (0, 1), x)):
+            grade = jogo.grade(key)
+            for y in ys:
+                exigir(grade[y][first:first + 6] == (0x112B,) * 6,
+                       f"passagem de Surf bloqueada em {key}, linha {y}")
+    jogo.ligar(r19, "right", 39, (91, 41))
+    jogo.ligar((91, 35), "right", -19, r19)
+    jogo.ligar(r20, "right", -40, r19)
+    jogo.ligar((37, 8), "right", 0, r20)
+    for key, i, x, y, dest, j in (
+        (r19, 0, 4, 15, (76, 46), 0),
+        (r20, 0, 60, 8, (35, 83), 3),
+        (r20, 1, 72, 14, (35, 83), 4),
+    ):
+        door = jogo.game.map(key)["warp_events"][i]
+        back = jogo.game.map(dest)["warp_events"][j]
+        exigir((door["x"], door["y"], jogo.chaves[door["dest_map"]], int(door["dest_warp_id"]))
+               == (x, y, dest, j) and jogo.chaves[back["dest_map"]] == key
+               and int(back["dest_warp_id"]) == i, f"porta sem retorno em {key}")
+    jogo.atlas(68, 58, 1, 4, 2)
+    jogo.atlas(69, 60, 26, 1, 2)
+    jogo.atlas(52, 61, 16, 1, 2)
+    # Em 2× a praia de Seafoam ocupa a metade superior da linha.
+    for zoom in (1, 2):
+        p = (62 * zoom - 1) * 224 * zoom + 50 * zoom
+        exigir(atlas_journey.read(jogo.rom, zoom)[p:p + 2 * zoom] == bytes([2]) * (2 * zoom),
+               "canal de Seafoam ausente na base da ilha")
+    exigir(unpack_from("<I", jogo.rom, 0x4EBD68)[0] == 0x0926A0A9
+           and sha256(jogo.rom[0x126A0A8:0x126A290]).hexdigest()
+           == "93113aef237922de4a8939448dae9b6a5a9739bf06b9326bb228f1f8a8fc2817",
+           "GPS de Fuchsia e Seafoam divergente")
+
+
 TESTES = {
+    "fuchsia_seafoam": ("fuchsia-seafoam", fuchsia_seafoam),
     "foz_norte": ("big-map-114", foz_norte),
     "cais_cinnabar": ("cais-cinnabar", cais_cinnabar),
     "tapetes_blaine": ("tapetes-blaine", tapetes_blaine),

@@ -49,6 +49,13 @@
     "teste": "tapetes_blaine"
   },
   {
+    "assunto": "fuchsia-seafoam",
+    "revisao": 1,
+    "pedido": "Alinhar a posição do porto de Fuchsia e manter a rota lateral. Ligar o canal bloqueado à Rota 19 e permitir chegar a Seafoam pelo ponto indicado no Big Map.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306261170",
+    "teste": "fuchsia_seafoam"
+  },
+  {
     "assunto": "vermilion",
     "revisao": 2,
     "pedido": "Restaurar a continuação da ponte de Vermilion. O Surf termina na linha das pedrinhas ao lado dos faróis. Manter a Rota 6 e as duas entradas laterais.",

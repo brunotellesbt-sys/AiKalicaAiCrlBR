@@ -2,7 +2,7 @@
 
 [Galeria e provas de campo](../../../docs/design/ponte-vermilion/README.md) · [Grade](grade.tsv) · [Hashes](manifest.json)
 
-Partir do par de `gen1-4-costa-36` (#407) e do ZIP do Porymap dessa mesma revisão. A pasta BASE deve conter os dois arquivos GBA, SHA256SUMS e Journey-Gen1-4.zip. Usar uma pasta de saída nova. O editor do projeto é o Porymap 6.3.1.
+Partir do par de `gen1-4-fuchsia-seafoam` (#408) e do ZIP do Porymap dessa mesma revisão. A pasta BASE deve conter os dois arquivos GBA, SHA256SUMS e Journey-Gen1-4.zip. Usar uma pasta de saída nova. O editor do projeto é o Porymap 6.3.1.
 
 ```sh
 python3 mods/hoenn/gen1-4-ponte-vermilion/montar.py BASE SAIDA

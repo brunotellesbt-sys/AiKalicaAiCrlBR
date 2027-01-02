@@ -942,6 +942,35 @@
       }
     ]
   },
+  "gen1-4-fuchsia-seafoam": {
+    "owner": "IA B / #403",
+    "requires": [
+      "gen1-4-costa-36"
+    ],
+    "ranges": [
+      {
+        "name": "Conexões das Rotas 19 e 20 com a 34",
+        "space": "ROM",
+        "start": "0x126a000",
+        "size": 168,
+        "sha256": "a5e9734e8ba3743544b6ac2b8a4d0b8134b20b8526e780e788f750ff7eae26f9"
+      },
+      {
+        "name": "Projeção de Fuchsia e Seafoam",
+        "space": "ROM",
+        "start": "0x126a0a8",
+        "size": 488,
+        "sha256": "93113aef237922de4a8939448dae9b6a5a9739bf06b9326bb228f1f8a8fc2817"
+      },
+      {
+        "name": "Continuação do GPS após a 129",
+        "space": "ROM",
+        "start": "0x4ebd68",
+        "size": 4,
+        "sha256": "053d99a92e7b6d39f9ad672613d466ee8fb82f50baafa2be91e6b4527ae29e54"
+      }
+    ]
+  },
   "gen1-4-ponte-vermilion": {
     "owner": "Apoio A",
     "requires": [

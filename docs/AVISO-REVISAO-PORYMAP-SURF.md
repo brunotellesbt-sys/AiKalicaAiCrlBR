@@ -1,13 +1,15 @@
 # Aviso de revisão no Porymap · Acabamentos e bordas de pedra do Surf
 
-**[Vermilion · ponte e limite de Surf](design/ponte-vermilion/README.md)** · Gen 1–4 Normal `06b77ff4` e Hard `ff993032`. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918) · O Surf termina ao lado dos faróis. A ponte segue até a borda sul, com acesso a pé ao navio. Preservar a Rota 6 e os acessos de Celadon e da Rota 11.
+**[Vermilion · ponte e limite de Surf](design/ponte-vermilion/README.md)** · Gen 1–4 Normal `a370905f` e Hard `2301972d`. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918) · O Surf termina ao lado dos faróis. A ponte segue até a borda sul, com acesso a pé ao navio. Preservar a Rota 6 e os acessos de Celadon e da Rota 11.
 
 > [!CAUTION]
 > [Ordem permanente para todas as IAs · #403](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403) · Só fechar ou reabrir uma passagem de Surf com autorização específica do autor. Um desvio ou uma prova de uma versão antiga não substitui o último pedido sobre aquele trecho. Manter a rota no jogo e no Big Map. Se uma edição interromper a passagem, restaurar o percurso e demonstrar ida e volta nas duas edições antes de entregar.
 >
 > Pedrinhas só no contorno necessário. Uma fileira, curvas acompanhando a costa e água comum visível além. Reprovar fileiras duplas nas divisas, tapetes, peças cortadas, pontas isoladas, paredes artificiais e saídas falsas. Em Vermilion, conferir a linha 33 e a ponte até a linha 39. A travessia sob o cais do #404 foi revogada.
 
-Histórico do #407 · **[Fallarbor e Cinnabar](design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. A ligação para a 114 fica na abertura de cinco casas da Sea202, no trecho horizontal da 36. Conferir o recife fechado na Sea211, inclusive visto da Sea236, e a saída para a 115. Em Cinnabar, testar o desembarque nas tábuas e o embarque pela ponta. Vermilion mantém a passagem inferior.
+Histórico do #408 · **[Fuchsia e Seafoam](design/fuchsia-seafoam/README.md)** · Gen 1–4 Normal `35d9b1ef` e Hard `909c1832`. Após a costa da 36 do #407, aplicar `gen1-4-fuchsia-seafoam`. Manter as ligações da 34 com a 19 e a 20, as rotas laterais e o cais na coluna 68 do Big Map.
+
+**[Fallarbor e Cinnabar](design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. A ligação para a 114 fica na abertura de cinco casas da Sea202, no trecho horizontal da 36. Conferir o recife fechado na Sea211, inclusive visto da Sea236, e a saída para a 115. Em Cinnabar, testar o desembarque nas tábuas e o embarque pela ponta. Vermilion mantém a passagem inferior.
 
 Histórico do #406 · [Rota 114 e Rota 36](design/big-map-114/README.md) · A projeção do marcador foi corrigida após o #405. Preservar as curvas, a saída para Cinnabar e a passagem sul até a 115. Conferir em ambos os zooms pelo teste de campo da 114.
 

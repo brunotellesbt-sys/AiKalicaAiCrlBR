@@ -6,7 +6,7 @@ O Surf termina junto aos faróis. O jogador continua a pé pelo centro da ponte 
 
 ## Antes e depois no mGBA
 
-À esquerda, a base do #407 ainda mostrava o terminal cortado. À direita, a ponte restaurada na mesma posição. Nas duas linhas de baixo, o jogador tenta avançar para o sul pelo lado oeste e pelo lado leste. Na versão corrigida, ele para na frente das pedras.
+À esquerda, a base do #408 ainda mostrava o terminal cortado. À direita, a ponte restaurada na mesma posição. Nas duas linhas de baixo, o jogador tenta avançar para o sul pelo lado oeste e pelo lado leste. Na versão corrigida, ele para na frente das pedras.
 
 ![Ponte, limite oeste e limite leste](comparacao.png)
 

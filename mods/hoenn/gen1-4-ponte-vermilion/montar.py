@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-BASE = HERE.parent / "gen1-4-costa-36/manifest.json"
+BASE = HERE.parent / "gen1-4-fuchsia-seafoam/manifest.json"
 common = run_path(str(HERE.parent / "gen1-4-sem-bases/montar.py"))
 CITY = (37, 5)
 RESUME = 0x51ED88

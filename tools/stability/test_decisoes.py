@@ -102,6 +102,30 @@ class Regressao(unittest.TestCase):
                         self.assertEqual(len(bateria), 131072)
                         self.assertEqual(sha256(bateria).hexdigest(), caso[tag])
 
+    def test_fuchsia_seafoam(self):
+        from runpy import run_path
+
+        camada = "gen1-4-fuchsia-seafoam"
+        mod = run_path(str(d.ROOT / "mods/hoenn" / camada / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed):
+                atual = rom_at_layer(d.ROOT, ed, camada)
+                base = mod["parent"](atual, ed)
+                self.assertEqual(mod["install"](base, ed), atual)
+                with self.assertRaisesRegex(ValueError, "conexão"):
+                    d.fuchsia_seafoam(d.Jogo(base))
+                jogo = d.Jogo(atual)
+                d.fuchsia_seafoam(jogo)
+                for key, x in (((91, 12), 3), ((91, 53), 19)):
+                    off = jogo.game.layouts[jogo.game.lids[key]] + 12
+                    tile = d.unpack_from("<I", atual, off)[0] - 0x08000000 + x * 2
+                    bloqueio = atual[:tile] + bytes.fromhex("4316") + atual[tile + 2:]
+                    with self.assertRaisesRegex(ValueError, "passagem de Surf"):
+                        d.fuchsia_seafoam(d.Jogo(bloqueio))
+                gps = atual[:0x4EBD68] + base[0x4EBD68:0x4EBD6C] + atual[0x4EBD6C:]
+                with self.assertRaisesRegex(ValueError, "GPS"):
+                    d.fuchsia_seafoam(d.Jogo(gps))
+
     def test_ponte_vermilion(self):
         from runpy import run_path
 
