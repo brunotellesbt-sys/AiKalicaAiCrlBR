@@ -102,6 +102,30 @@ class Regressao(unittest.TestCase):
                         self.assertEqual(len(bateria), 131072)
                         self.assertEqual(sha256(bateria).hexdigest(), caso[tag])
 
+    def test_ponte_vermilion(self):
+        from runpy import run_path
+
+        camada = "gen1-4-ponte-vermilion"
+        pack = run_path(str(d.ROOT / "mods/hoenn" / camada / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed):
+                nova = rom_at_layer(d.ROOT, ed, camada)
+                anterior = pack["parent"](nova, ed)
+                self.assertEqual(pack["install"](anterior, ed), nova)
+                with self.assertRaisesRegex(ValueError, "linha dos faróis"):
+                    d.ponte_vermilion(d.Jogo(anterior))
+                d.ponte_vermilion(d.Jogo(nova))
+                jogo = d.Jogo(nova)
+                grade = jogo.grade
+                def truncada(k):
+                    rows = grade(k)
+                    if k == (37, 5):
+                        rows[39] = rows[39][:21] + (0x152B,) * 5 + rows[39][26:]
+                    return rows
+                jogo.grade = truncada
+                with self.assertRaisesRegex(ValueError, "ponte de Vermilion"):
+                    d.ponte_vermilion(jogo)
+
     def test_costa_36(self):
         from runpy import run_path
 

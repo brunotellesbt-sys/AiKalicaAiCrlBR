@@ -1,0 +1,17 @@
+{
+  "arquivos": [
+    "data/layouts/J486/map.bin"
+  ],
+  "Normal": {
+    "rom_sha256": "06b77ff487be146bc3c910bee16755431546cb138cca308ab765cb350c496051",
+    "parent_sha256": "992af719d8f0332b1ec96807d57d33c69fb2d41c5672758f732bbf76c0da394b",
+    "Normal_sha256": "ddd47686397c9ed2d3a0ac87a848e7c1e92e699e6c41ebb742418d2ca55c4bd0",
+    "Normal-volta_sha256": "fcf6eb2d3257aa4a4f66100f7e6360021c9638819929b55b11a8446d3bc34034"
+  },
+  "Hard": {
+    "rom_sha256": "ff9930322bb1bc96dd57bc749bd715e14b699591cb257c2587f1182365f95901",
+    "parent_sha256": "8ede61c4435e03cd11f4043b628217ebc69ec6bac9441ae3cbb2173b0edcf79e",
+    "Hard_sha256": "163a2203fe3e3a4b0eac970b8a94e6eb1142b8fbe7645ffe0b72b163cf660ebf",
+    "Hard-volta_sha256": "0fbfb7e74bb54d8fad566e6aec94c7d52e7db3f92ca57611b87bbcd44eb83aa8"
+  }
+}
