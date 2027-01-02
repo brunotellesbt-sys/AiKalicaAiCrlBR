@@ -26,5 +26,26 @@
     "pedido": "Corrigir o salto no Big Map entre a 114 e a 36, mantendo as duas saídas de Fallarbor.",
     "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8279195976",
     "teste": "marcador_114"
+  },
+  {
+    "assunto": "big-map-114",
+    "revisao": 2,
+    "pedido": "Ligar a foz da 114 ao trecho horizontal da 36 marcado pelo autor. Retirar a abertura lateral e a montanha cortada, mantendo a saída da 115.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8306027739",
+    "teste": "foz_norte"
+  },
+  {
+    "assunto": "cais-cinnabar",
+    "revisao": 1,
+    "pedido": "Desembarcar ao alcançar a passarela da casa de barcos de Cinnabar. Impedir o Surf sob as tábuas.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8306027739",
+    "teste": "cais_cinnabar"
+  },
+  {
+    "assunto": "tapetes-blaine",
+    "revisao": 1,
+    "pedido": "Continuar a borda dos tapetes da mansão sob as plantas e a cabeceira da cama.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8306027739",
+    "teste": "tapetes_blaine"
   }
 ]

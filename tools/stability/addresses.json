@@ -694,7 +694,7 @@
         "space": "ROM",
         "start": "0x1545060",
         "size": 3328,
-        "sha256": "8caa4f55f58c80ad333a973f634a78c867c2a7fb105ce97dacbcbb7bac88fcfb"
+        "sha256": "e1863d9c950f823646311f3c7c4f03be2a25681da65052242242584adba4c20e"
       },
       {
         "name": "Quatro cabeçalhos no grupo 96",
@@ -729,7 +729,7 @@
         "space": "ROM",
         "start": "0x137fcc4",
         "size": 960,
-        "sha256": "6404d5ae97e46474118f145a56049188129f20560e48ada8a03431fb15e4e21d"
+        "sha256": "ad7a876faf0e182242c61914705cac2adc0df629fc67088c2d5728019653c5ab"
       },
       {
         "name": "Cantos do Mart sobre areia em J489",
@@ -850,7 +850,7 @@
         "space": "ROM",
         "start": "0x4f1e00",
         "size": 444,
-        "sha256": "e07d466ae57c66c942214a1d54b29eca3269c6218adf786b1897128cb70e49d9"
+        "sha256": "6ab5058429e62cdb2ad2ea92a2f9aee996237484abbc73123467024fff5aad24"
       },
       {
         "name": "Consulta da câmera das costas",
@@ -864,7 +864,7 @@
         "space": "ROM",
         "start": "0x51ee28",
         "size": 4,
-        "sha256": "41c3a9d76695937beba71512302926c40979264138b7bc683227e94616cf906c"
+        "sha256": "58d6bca13d143dd3d0b43a8b5bb05c7c954b182addd39e56db392a9f1586a8d2"
       }
     ]
   },
@@ -909,7 +909,43 @@
         "space": "ROM",
         "start": "0x4f1fc0",
         "size": 52,
-        "sha256": "74444a1e91c6008506ca77a2275376ae9a40e1973c6ac5fa183679b6e5750f82"
+        "sha256": "1e9d3011b7fcfa29d55730ada642832dd41228925ed9ff66c84894c58537f3f6"
+      }
+    ]
+  },
+  "gen1-4-costa-36": {
+    "owner": "IA C / #385",
+    "requires": [
+      "gen1-4-big-map-114"
+    ],
+    "ranges": [
+      {
+        "name": "Blocos e atributos dos tapetes",
+        "space": "ROM",
+        "start": "0x1545d60",
+        "size": 180,
+        "sha256": "bf2ffc4f811c9440f15831cf87189f7bd86ac62a7bc7df33271f2654bca319fe"
+      },
+      {
+        "name": "Continue da 36 e do cais de Cinnabar",
+        "space": "ROM",
+        "start": "0x1545e20",
+        "size": 316,
+        "sha256": "25523761ab24f0278d21fd9b1f24d743ba17523585778686df08c607692b2483"
+      },
+      {
+        "name": "Conexões da Sea211",
+        "space": "ROM",
+        "start": "0x151db2c",
+        "size": 8,
+        "sha256": "220623a190cdfbbf4377b2c528eebc67a7a6d27dcd4932fab8c041bd5165de59"
+      },
+      {
+        "name": "Conexões da Sea202",
+        "space": "ROM",
+        "start": "0x151a6cc",
+        "size": 8,
+        "sha256": "0716accfaf33b8762ef3b12807c998debf86a0e1869276b7b930695bb13804f1"
       }
     ]
   }

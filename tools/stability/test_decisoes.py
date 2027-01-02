@@ -102,6 +102,22 @@ class Regressao(unittest.TestCase):
                         self.assertEqual(len(bateria), 131072)
                         self.assertEqual(sha256(bateria).hexdigest(), caso[tag])
 
+    def test_costa_36(self):
+        from runpy import run_path
+
+        camada = "gen1-4-costa-36"
+        mod = run_path(str(d.ROOT / "mods/hoenn" / camada / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            atual = rom_at_layer(d.ROOT, ed, camada)
+            base = mod["parent"](atual, ed)
+            self.assertEqual(mod["install"](base, ed), atual)
+            antes, depois = d.Jogo(base), d.Jogo(atual)
+            for teste in (d.foz_norte, d.cais_cinnabar, d.tapetes_blaine):
+                with self.subTest(ed=ed, teste=teste.__name__):
+                    with self.assertRaises(ValueError):
+                        teste(antes)
+                    teste(depois)
+
     def test_marcador_114(self):
         from runpy import run_path
 

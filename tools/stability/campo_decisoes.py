@@ -155,29 +155,39 @@ def verify_114(lib, edition, folder, out):
             report["pontos"][label] = dict(pos=pos, gps=frames)
 
         try:
-            for y in range(8, 16):
-                mouth = [96, 7, 0, y]
-                prepare(s, mouth, True)
-                check(f"foz-{y}", mouth, [13, 65])
-                s.move("O")
-                check(f"oeste-{y}", [95, 67, 7, y + 9], [13, 65])
-                s.move("L")
-                check(f"volta-{y}", mouth, [13, 65])
+            for x in range(20, 25):
+                shore = [92, 2, x, 7]
+                pin = [23 if x == 24 else 22, 65]
+                prepare(s, shore, True)
+                check(f"mar-{x}", shore, pin)
+                s.move("S")
+                check(f"foz-{x}", [96, 7, x + 31, 0], pin)
+                s.move("N")
+                check(f"volta-{x}", shore, pin)
 
-            # Não transferir o salto para a próxima conexão ou para o braço sul.
+            # A saída antiga agora é uma margem contínua. O GPS acompanha
+            # a posição na vertical em vez de fixar o jogador na curva.
+            for y in range(17, 25):
+                prepare(s, [95, 67, 6, y], True)
+                s.move("L")
+                check(f"oeste-{y}", [95, 67, 6, y], [13, 70 if y < 24 else 71])
             prepare(s, [95, 67, 1, 0], True)
             s.move("N")
-            check("norte", [92, 0, 1, 23], [13, 65])
+            check("norte", [92, 0, 1, 23], [13, 67])
             prepare(s, [95, 67, 1, 24], True)
             for y in range(25, 32):
                 s.move("S")
-                check(f"canal-{y}", [95, 67, 1, y], [13, 41 + y])
+                check(f"canal-{y}", [95, 67, 1, y], [13, 71])
             s.move("S")
             check("sul", [95, 72, 1, 0], [13, 72])
+            prepare(s, [96, 7, 62, 8], True)
+            check("rio", [96, 7, 62, 8], [23, 66])
+            s.move("L")
+            check("114", [0, 29, 0, 16], [23, 66])
             if s.allocation_errors:
                 raise ValueError(s.allocation_errors)
             (out / "gps.json").write_text(json.dumps(report, indent=2) + "\n")
-            print(edition, "114 e 36, oito linhas nos dois sentidos, 1× e 2×")
+            print(edition, "114 e 36, cinco colunas nos dois sentidos, 1× e 2×")
         finally:
             s.c.stop()
 
