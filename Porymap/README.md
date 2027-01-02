@@ -1,6 +1,8 @@
 # Journey Gen 1–4 no Porymap
 
-**[Fuchsia e Seafoam](../docs/design/fuchsia-seafoam/README.md)** · Gen 1–4 Normal `35d9b1ef` e Hard `909c1832`. O ZIP inclui as ligações 91.12 ↔ 37.37 e 91.53 ↔ 37.38. Manter as seis colunas livres em cada junção, as saídas laterais e as duas portas da ilha.
+**[Vermilion · ponte e limite de Surf](../docs/design/ponte-vermilion/README.md)** · Gen 1–4 Normal `a370905f` e Hard `2301972d`. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918) · O Surf termina ao lado dos faróis. A ponte segue até a borda sul, com acesso a pé ao navio. Preservar a Rota 6 e os acessos de Celadon e da Rota 11. Aplicar `gen1-4-ponte-vermilion` após `gen1-4-fuchsia-seafoam`. A prova antiga de 82 passos sob o cais vale apenas para o histórico.
+
+Histórico do #408 · **[Fuchsia e Seafoam](../docs/design/fuchsia-seafoam/README.md)** · Gen 1–4 Normal `35d9b1ef` e Hard `909c1832`. O ZIP inclui as ligações 91.12 ↔ 37.37 e 91.53 ↔ 37.38. Manter as seis colunas livres em cada junção, as saídas laterais e as duas portas da ilha.
 
 **[Fallarbor e Cinnabar](../docs/design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. O projeto traz J1323, J1332 e J1834 com uma única entrada norte para Fallarbor. Manter o cais de J489 no nível 3 e os blocos locais dos tapetes de J770 e J771. Exportação conferida nos 11.799 arquivos.
 

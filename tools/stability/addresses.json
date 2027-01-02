@@ -822,13 +822,6 @@
         "start": "0x4e6d60",
         "size": 2,
         "sha256": "7b854d215977337d4605a44b85f6078495d917ff52fcd84f701076b6164bef63"
-      },
-      {
-        "name": "Consulta de colisão no terminal",
-        "space": "ROM",
-        "start": "0x51ed88",
-        "size": 4,
-        "sha256": "732eddd8a7d66aa90152d73a93350b089b9c298716c1ff333c26a964d8e5cbd4"
       }
     ]
   },
@@ -975,6 +968,21 @@
         "start": "0x4ebd68",
         "size": 4,
         "sha256": "053d99a92e7b6d39f9ad672613d466ee8fb82f50baafa2be91e6b4527ae29e54"
+      }
+    ]
+  },
+  "gen1-4-ponte-vermilion": {
+    "owner": "Apoio A",
+    "requires": [
+      "gen1-4-surf-403"
+    ],
+    "ranges": [
+      {
+        "name": "Continue de Surf ao sul dos faróis de Vermilion",
+        "space": "ROM",
+        "start": "0x51ed88",
+        "size": 4,
+        "sha256": "8edbb8e7c52eee6d4cc7c89d63f0dc79090f2dcada9fdb85f0cd3c69cb067e2d"
       }
     ]
   }

@@ -161,7 +161,7 @@ def canal_inferior(jogo):
     jogo.atlas(128, 96, 1, 5, 2)
 
 
-def porto_vermilion(jogo):
+def acessos_vermilion(jogo):
     cidade = (37, 5)
     jogo.ligar(cidade, "up", 12, (37, 24))
     jogo.ligar((96, 9), "right", 40, cidade)
@@ -173,17 +173,15 @@ def porto_vermilion(jogo):
         "travessia da Rota 6 interrompida",
     )
     exigir(
-        all(g[y][3:45] == (0x112B,) * 42 for y in (37, 38))
-        and g[36][22:25] == (0x5C8, 0x5C9, 0x5CA),
-        "passagem sob o cais interrompida",
-    )
-    exigir(
         all(row[51] == 0x112B for row in jogo.grade((96, 9))[56:66])
         and [row[0] for row in jogo.grade((37, 29))[11:14]] == [0x1123, 0x112B, 0x110A],
         "canal de Celadon ou Rota 11 interrompido",
     )
-    # Os acessos podem estar livres e o miolo bloqueado. Percorrer a água contígua.
-    pilha, vistos = [(0, 21)], set()
+    return g
+
+
+def mar_vermilion(g, inicio):
+    pilha, vistos = [inicio], set()
     while pilha:
         x, y = pilha.pop()
         if (x, y) in vistos or not (0 <= y < len(g) and 0 <= x < len(g[y])):
@@ -192,6 +190,47 @@ def porto_vermilion(jogo):
             continue
         vistos.add((x, y))
         pilha.extend([(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)])
+    return vistos
+
+
+def ponte_vermilion(jogo):
+    g = acessos_vermilion(jogo)
+    exigir(
+        g[33][:20] == (0x1643,) * 20 and g[33][27:] == (0x1643,) * 21,
+        "limite de Surf fora da linha dos faróis",
+    )
+    exigir(
+        all(r[:20] + r[27:] == (0x152B,) * 41 for r in g[34:40])
+        and all(r[20] == r[26] == 0x152B for r in g[36:40]),
+        "água livre ou pedrinhas abaixo dos faróis",
+    )
+    piso = (0x152C, 0x0702, 0x05C1, 0x0703, 0x152A)
+    exigir(
+        g[33][22:25] == (0x3308, 0x3309, 0x330A)
+        and g[34][22:25] == (0x32EB, 0x32EC, 0x32ED)
+        and g[35][22:25] == (0x06D4, 0x06D5, 0x06D6)
+        and g[36][21:26] == (0x152C, 0x06DC, 0x06DD, 0x06DE, 0x152A)
+        and g[37][21:26] == (0x152C, 0x0302, 0x05C1, 0x0303, 0x152A)
+        and g[38][21:26] == g[39][21:26] == piso,
+        "ponte de Vermilion incompleta",
+    )
+    for inicio, chegada in [((0, 21), (16, 32)), ((47, 22), (37, 32))]:
+        mar = mar_vermilion(g, inicio)
+        exigir(chegada in mar and all(y < 33 for x, y in mar),
+               f"acesso lateral ou barreira incorreta em {inicio}")
+    exigir(jogo.rom[0x51ED88:0x51ED8C] == bytes.fromhex("6288212a"),
+           "Continue de Surf abaixo do cais sem recuperação")
+
+
+def porto_vermilion(jogo):
+    """Apenas para reproduzir a revisão 1 do #404."""
+    g = acessos_vermilion(jogo)
+    exigir(
+        all(g[y][3:45] == (0x112B,) * 42 for y in (37, 38))
+        and g[36][22:25] == (0x5C8, 0x5C9, 0x5CA),
+        "passagem sob o cais interrompida",
+    )
+    vistos = mar_vermilion(g, (0, 21))
     exigir({(16, 38), (34, 38), (47, 22)} <= vistos, "sem caminho pelo porto até a Rota 11")
 
 
@@ -293,6 +332,7 @@ TESTES = {
     "marcador_114": ("big-map-114", marcador_114),
     "sem_atalho_129": ("atalho-129", sem_atalho_129),
     "canal_inferior": ("canal-90-91", canal_inferior),
+    "ponte_vermilion": ("vermilion", ponte_vermilion),
     "porto_vermilion": ("vermilion", porto_vermilion),
 }
 
