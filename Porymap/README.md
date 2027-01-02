@@ -1,5 +1,11 @@
 # Journey Gen 1–4 no Porymap
 
+**[Surf entre as Rotas 85 e 94](../docs/design/mar-85-94/README.md)** · Gen 1–4 Normal `4eee2fbf` e Hard `e6b0cb85`. A passagem a leste de Ever Grande tem seis casas de largura e aparece nos dois zooms do Big Map. Aplicar `gen1-4-mar-85-94` após a ponte de Vermilion do #409, incluindo Fuchsia e Seafoam do #408. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306691449).
+
+Histórico do #409 · **[Vermilion · ponte e limite de Surf](../docs/design/ponte-vermilion/README.md)** · Gen 1–4 Normal `a370905f` e Hard `2301972d`. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918) · O Surf termina ao lado dos faróis. A ponte segue até a borda sul, com acesso a pé ao navio. Preservar a Rota 6 e os acessos de Celadon e da Rota 11. Aplicar `gen1-4-ponte-vermilion` após `gen1-4-fuchsia-seafoam`. A prova antiga de 82 passos sob o cais vale apenas para o histórico.
+
+Histórico do #408 · **[Fuchsia e Seafoam](../docs/design/fuchsia-seafoam/README.md)** · Gen 1–4 Normal `35d9b1ef` e Hard `909c1832`. O ZIP inclui as ligações 91.12 ↔ 37.37 e 91.53 ↔ 37.38. Manter as seis colunas livres em cada junção, as saídas laterais e as duas portas da ilha.
+
 **[Fallarbor e Cinnabar](../docs/design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. O projeto traz J1323, J1332 e J1834 com uma única entrada norte para Fallarbor. Manter o cais de J489 no nível 3 e os blocos locais dos tapetes de J770 e J771. Exportação conferida nos 11.799 arquivos.
 
 Histórico do #406 · **[Big Map da 114 e da 36](../docs/design/big-map-114/README.md)** · Gen 1–4 Normal `3c74e122` e Hard `04d7b4e9`. Após o #405, aplicar `gen1-4-big-map-114`. O marcador permanece na curva ao sair da 114 para oeste. As duas saídas de Fallarbor e o projeto do Porymap permanecem iguais.

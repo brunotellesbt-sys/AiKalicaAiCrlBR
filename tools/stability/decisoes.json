@@ -47,5 +47,26 @@
     "pedido": "Continuar a borda dos tapetes da mansão sob as plantas e a cabeceira da cama.",
     "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/385#issuecomment-8306027739",
     "teste": "tapetes_blaine"
+  },
+  {
+    "assunto": "fuchsia-seafoam",
+    "revisao": 1,
+    "pedido": "Alinhar a posição do porto de Fuchsia e manter a rota lateral. Ligar o canal bloqueado à Rota 19 e permitir chegar a Seafoam pelo ponto indicado no Big Map.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306261170",
+    "teste": "fuchsia_seafoam"
+  },
+  {
+    "assunto": "vermilion",
+    "revisao": 2,
+    "pedido": "Restaurar a continuação da ponte de Vermilion. O Surf termina na linha das pedrinhas ao lado dos faróis. Manter a Rota 6 e as duas entradas laterais.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918",
+    "teste": "ponte_vermilion"
+  },
+  {
+    "assunto": "mar-85-94",
+    "revisao": 1,
+    "pedido": "Ligar a Rota 85 à Rota 94 por Surf junto a Ever Grande. Mostrar a ligação no Big Map e manter a margem visível dos dois lados.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306691449",
+    "teste": "mar_85_94"
   }
 ]

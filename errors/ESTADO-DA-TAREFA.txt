@@ -1,3 +1,15 @@
+**[Surf entre as Rotas 85 e 94](../docs/design/mar-85-94/README.md)** · Gen 1–4 Normal `4eee2fbf` e Hard `e6b0cb85`. A passagem a leste de Ever Grande tem seis casas de largura e aparece nos dois zooms do Big Map. Aplicar `gen1-4-mar-85-94` após a ponte de Vermilion do #409, incluindo Fuchsia e Seafoam do #408. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306691449).
+
+Histórico do #409 · **[Vermilion · ponte e limite de Surf](../docs/design/ponte-vermilion/README.md)** · Gen 1–4 Normal `a370905f` e Hard `2301972d`. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918) · O Surf termina ao lado dos faróis. A ponte segue até a borda sul, com acesso a pé ao navio. Preservar a Rota 6 e os acessos de Celadon e da Rota 11. Aplicar `gen1-4-ponte-vermilion` após `gen1-4-fuchsia-seafoam`. A prova antiga de 82 passos sob o cais vale apenas para o histórico.
+
+Histórico do #408 · **[Fuchsia e Seafoam](../docs/design/fuchsia-seafoam/README.md)** · Gen 1–4 Normal `35d9b1ef` e Hard `909c1832`. A fileira de pedras em 91.12 e a borda sem vizinho em 91.53 impediam subir pelo canal. A projeção antiga colocava o jogador em (71,58) perto do barco. O GPS agora indica (68,58) e as duas junções têm retorno confirmado no mGBA.
+
+Pedido do autor no [#403](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306261170)
+
+> No mapa o acesso ao porto de fuschia está aqui. Aquela rota de surf ao lado deveria continuar ali, mas a proporção de onde estou, deveria cair ali. Inclusive ali tem uma rota sem necessidade. E essa cave seafoam que não está ali? Não tem acesso?
+
+A fileira de seis pedras deu lugar à entrada. A Rota 34 passou a servir os dois destinos. No mGBA, o jogador percorreu o canal nos dois sentidos, entrou no terminal e usou as duas portas da caverna. O atalho superior da 129 continua removido. A revisão de Vermilion está com Apoio A no #403.
+
 **[Fallarbor e Cinnabar](../docs/design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. Aplicar `gen1-4-costa-36` após o #406. A 114 chega à linha horizontal da 36 por 96.7 ↔ 92.2. Manter o recife em 95.67 e a saída sul para a 115. Em Cinnabar, a passarela é de pedestres e as bordas dos tapetes continuam sob os vasos e a cabeceira.
 
 Histórico do #406 · **[Big Map da 114 e da 36](../docs/design/big-map-114/README.md)** · Gen 1–4 Normal `3c74e122` e Hard `04d7b4e9`. Após o #405, aplicar `gen1-4-big-map-114`. O marcador permanece na curva ao sair da 114 para oeste. As duas saídas de Fallarbor e o projeto do Porymap permanecem iguais.
@@ -12,7 +24,7 @@ Pedidos literais do autor
 
 > Tem conflito em um pr. Resolva com a informação mais correta.
 
-Após [passagem-fallarbor](../mods/hoenn/gen1-4-passagem-fallarbor/README.md) do #401, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e a travessia sob o cais de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map.
+Após [passagem-fallarbor](../mods/hoenn/gen1-4-passagem-fallarbor/README.md) do #401, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e o limite de Surf nos faróis de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map.
 
 A branch `ia-a/decisoes-vigentes` integra a main `4f8ee457`. A montagem recupera os dados da 129 anteriores ao #404 e mantém as correções de Vermilion e todas as mudanças do #401. O [registro por assunto](../tools/stability/decisoes.json) e os testes de entrega conferem as três decisões de Surf. A comparação dos downloads com o par anterior do #405 e com o #401 confirmou a preservação das duas frentes em Normal e Hard.
 

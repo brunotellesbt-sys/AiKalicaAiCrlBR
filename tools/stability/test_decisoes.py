@@ -102,6 +102,87 @@ class Regressao(unittest.TestCase):
                         self.assertEqual(len(bateria), 131072)
                         self.assertEqual(sha256(bateria).hexdigest(), caso[tag])
 
+    def test_mar_85_94(self):
+        from runpy import run_path
+
+        camada = "gen1-4-mar-85-94"
+        mod = run_path(str(d.ROOT / "mods/hoenn" / camada / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed):
+                atual = rom_at_layer(d.ROOT, ed, camada)
+                base = mod["parent"](atual, ed)
+                self.assertEqual(mod["install"](base, ed), atual)
+                with self.assertRaisesRegex(ValueError, "conexão"):
+                    d.mar_85_94(d.Jogo(base))
+                d.mar_85_94(d.Jogo(atual))
+                for p, erro in [
+                    (mod["GRID"] + 2 * (28 * 31 + 14), "canal de Surf"),
+                    (0x14CE9CC + 8, "canal de Surf"),
+                    (0x4DF478 + 8 * 369 + 7, "Atlas físico"),
+                ]:
+                    copia = bytearray(atual)
+                    if erro == "Atlas físico":
+                        copia[p] = base[p]
+                    else:
+                        copia[p:p+2] = bytes.fromhex("f915")
+                    with self.assertRaisesRegex(ValueError, erro):
+                        d.mar_85_94(d.Jogo(bytes(copia)))
+                for z in (1, 2):
+                    copia = bytearray(atual)
+                    pixels = d.atlas_journey.read(copia, z)
+                    pixels[(224 * 92 * z + 141) * z] = 1
+                    d.atlas_journey.encode(copia, pixels, z)
+                    with self.assertRaisesRegex(ValueError, "Big Map"):
+                        d.mar_85_94(d.Jogo(bytes(copia)))
+
+    def test_fuchsia_seafoam(self):
+        from runpy import run_path
+
+        camada = "gen1-4-fuchsia-seafoam"
+        mod = run_path(str(d.ROOT / "mods/hoenn" / camada / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed):
+                atual = rom_at_layer(d.ROOT, ed, camada)
+                base = mod["parent"](atual, ed)
+                self.assertEqual(mod["install"](base, ed), atual)
+                with self.assertRaisesRegex(ValueError, "conexão"):
+                    d.fuchsia_seafoam(d.Jogo(base))
+                jogo = d.Jogo(atual)
+                d.fuchsia_seafoam(jogo)
+                for key, x in (((91, 12), 3), ((91, 53), 19)):
+                    off = jogo.game.layouts[jogo.game.lids[key]] + 12
+                    tile = d.unpack_from("<I", atual, off)[0] - 0x08000000 + x * 2
+                    bloqueio = atual[:tile] + bytes.fromhex("4316") + atual[tile + 2:]
+                    with self.assertRaisesRegex(ValueError, "passagem de Surf"):
+                        d.fuchsia_seafoam(d.Jogo(bloqueio))
+                gps = atual[:0x4EBD68] + base[0x4EBD68:0x4EBD6C] + atual[0x4EBD6C:]
+                with self.assertRaisesRegex(ValueError, "GPS"):
+                    d.fuchsia_seafoam(d.Jogo(gps))
+
+    def test_ponte_vermilion(self):
+        from runpy import run_path
+
+        camada = "gen1-4-ponte-vermilion"
+        pack = run_path(str(d.ROOT / "mods/hoenn" / camada / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed):
+                nova = rom_at_layer(d.ROOT, ed, camada)
+                anterior = pack["parent"](nova, ed)
+                self.assertEqual(pack["install"](anterior, ed), nova)
+                with self.assertRaisesRegex(ValueError, "linha dos faróis"):
+                    d.ponte_vermilion(d.Jogo(anterior))
+                d.ponte_vermilion(d.Jogo(nova))
+                jogo = d.Jogo(nova)
+                grade = jogo.grade
+                def truncada(k):
+                    rows = grade(k)
+                    if k == (37, 5):
+                        rows[39] = rows[39][:21] + (0x152B,) * 5 + rows[39][26:]
+                    return rows
+                jogo.grade = truncada
+                with self.assertRaisesRegex(ValueError, "ponte de Vermilion"):
+                    d.ponte_vermilion(jogo)
+
     def test_costa_36(self):
         from runpy import run_path
 

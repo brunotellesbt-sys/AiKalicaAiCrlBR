@@ -28,6 +28,32 @@ BORDERS = {
 }
 
 
+def ponte(s, out):
+    """Aproximação pelos dois lados, limite do Surf e ligação a pé com o navio."""
+    steps = {}
+    for lado, x in (("oeste", 16), ("leste", 37)):
+        pos = [37, 5, x, 32]
+        prepare(s, pos, True)
+        s.move("S")
+        s.verify(pos)
+        steps[lado] = [pos, s.position()]
+        frame(s).save(out / f"{lado}.png")
+
+    inicio = [37, 5, 23, 33]
+    cais = [37, 5, 23, 34]
+    navio = [35, 4, 32, 5]
+    prepare(s, inicio, False)
+    frame(s).save(out / "ponte.png")
+    steps["ponte"] = [inicio]
+    for nome, tecla, destino in (("cais", "S", cais), ("navio", "S", navio), ("volta", "N", cais)):
+        s.move(tecla)
+        s.frames(70, 0)
+        s.verify(destino, surf=False)
+        steps["ponte"].append(s.position())
+        frame(s).save(out / f"{nome}.png")
+    return steps
+
+
 def verify(lib, edition, folder, out, historic=False):
     seed = ROOT / f"Aqui/provas-ia2-gen1-4/24-insignias/{edition.lower()}-24-insignias.sav"
     rom = folder / f"Pokemon-Journey-Gen1-4-{edition}.gba"
@@ -100,25 +126,23 @@ def verify(lib, edition, folder, out, historic=False):
                 s.write8(ctx - 3, 0)
                 s.frames(60, 0)
                 both("canal", [0, 45, 30, 39], "S" * 4 + "L" * 113 + "S" * 18, [94, 74, 4, 0])
+                both("fuchsia", [91, 12, 3, 1], "NNNN", [37, 37, 11, 57])
+                both("seafoam", [91, 53, 19, 1], "NNNN", [37, 38, 60, 17])
+                both("lateral19", [37, 37, 22, 42], "L" * 6, [91, 41, 4, 3])
                 both("rota6", [37, 24, 8, 39], "S", [37, 5, 20, 0])
-                both(
-                    "cais",
-                    [96, 9, 51, 61],
-                    "L" * 5
-                    + "S" * 10
-                    + "L" * 12
-                    + "S" * 7
-                    + "L" * 18
-                    + "N" * 5
-                    + "L" * 5
-                    + "N" * 6
-                    + "L"
-                    + "N" * 5
-                    + "L" * 8,
-                    [37, 29, 0, 12],
-                )
-                if not all([37, 5, x, 38] in report["steps"]["cais"] for x in (16, 34)):
-                    raise ValueError("A travessia não passou sob o cais")
+                both("celadon", [96, 9, 51, 61], "L" * 5 + "S" * 10 + "L" * 12 + "S", [37, 5, 16, 32])
+                both("rota11", [37, 29, 0, 12], "O" * 8 + "S" * 5 + "O" + "S" * 5 + "O" * 2, [37, 5, 37, 32])
+                for i in range(6):
+                    # Nos extremos, virar para leste antes ou depois do passo
+                    # para sul. Repetir a mesma sequência invertida na volta.
+                    curva = "LS" if i == 0 else "SL"
+                    both(f"85-94-{i}", [93, 71, 11+i, 30],
+                         "SSS" + curva * 9 + "S" * 15, [94, 4, 1+i, 1])
+                both("encosta", [0, 8, 39, 62], "LLNN", [93, 71, 20, 55])
+                both("leste94", [94, 4, 6, 1], "LL", [94, 5, 0, 1])
+                both("sul94", [94, 4, 4, 6], "SS", [94, 12, 5, 0])
+                both("norte85", [93, 71, 14, 0], "N", [93, 44, 4, 7])
+                report["steps"].update(ponte(s, out))
             if s.allocation_errors:
                 raise ValueError(s.allocation_errors)
             (out / "campo.json").write_text(json.dumps(report, ensure_ascii=False) + "\n")

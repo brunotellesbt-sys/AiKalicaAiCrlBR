@@ -1,10 +1,21 @@
 # Aviso de revisão no Porymap · Acabamentos e bordas de pedra do Surf
 
+**[Surf entre as Rotas 85 e 94](design/mar-85-94/README.md)** · Gen 1–4 Normal `4eee2fbf` e Hard `e6b0cb85`. A passagem a leste de Ever Grande tem seis casas de largura e aparece nos dois zooms do Big Map. Aplicar `gen1-4-mar-85-94` após a ponte de Vermilion do #409, incluindo Fuchsia e Seafoam do #408. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306691449).
+
+Histórico do #409 · **[Vermilion · ponte e limite de Surf](design/ponte-vermilion/README.md)** · Gen 1–4 Normal `a370905f` e Hard `2301972d`. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918) · O Surf termina ao lado dos faróis. A ponte segue até a borda sul, com acesso a pé ao navio. Preservar a Rota 6 e os acessos de Celadon e da Rota 11.
+
+> [!CAUTION]
+> [Ordem permanente para todas as IAs · #403](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403) · Só fechar ou reabrir uma passagem de Surf com autorização específica do autor. Um desvio ou uma prova de uma versão antiga não substitui o último pedido sobre aquele trecho. Manter a rota no jogo e no Big Map. Se uma edição interromper a passagem, restaurar o percurso e demonstrar ida e volta nas duas edições antes de entregar.
+>
+> Pedrinhas só no contorno necessário. Uma fileira, curvas acompanhando a costa e água comum visível além. Reprovar fileiras duplas nas divisas, tapetes, peças cortadas, pontas isoladas, paredes artificiais e saídas falsas. Em Vermilion, conferir a linha 33 e a ponte até a linha 39. A travessia sob o cais do #404 foi revogada.
+
+Histórico do #408 · **[Fuchsia e Seafoam](design/fuchsia-seafoam/README.md)** · Gen 1–4 Normal `35d9b1ef` e Hard `909c1832`. Após a costa da 36 do #407, aplicar `gen1-4-fuchsia-seafoam`. Manter as ligações da 34 com a 19 e a 20, as rotas laterais e o cais na coluna 68 do Big Map.
+
 **[Fallarbor e Cinnabar](design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. A ligação para a 114 fica na abertura de cinco casas da Sea202, no trecho horizontal da 36. Conferir o recife fechado na Sea211, inclusive visto da Sea236, e a saída para a 115. Em Cinnabar, testar o desembarque nas tábuas e o embarque pela ponta. Vermilion mantém a passagem inferior.
 
 Histórico do #406 · [Rota 114 e Rota 36](design/big-map-114/README.md) · A projeção do marcador foi corrigida após o #405. Preservar as curvas, a saída para Cinnabar e a passagem sul até a 115. Conferir em ambos os zooms pelo teste de campo da 114.
 
-Após o #401, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e a travessia sob o cais de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map. Verifique as [decisões vigentes](../tools/stability/README.md#decisões-vigentes) antes de qualquer mudança de Surf.
+Após o #401, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e o limite de Surf nos faróis de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map. Verifique as [decisões vigentes](../tools/stability/README.md#decisões-vigentes) antes de qualquer mudança de Surf.
 
 **[IA A e apoio da B · #363](design/apoio-surf-b/README.md)** · As 26 linhas da lista inicial do #364 têm registro de verificação. As duas últimas, **Margens** e **Mar aberto**, dependiam das [quatro vistas do #374](design/apoio-surf-b/README.md#pendências). Os PRs #378 e #381 corrigiram as quatro. [Retomada com saves antigos](design/apoio-a-retornos-376/README.md). A auditoria de estabilidade das demais divisas continua no #376. [12 casos do #234](design/revisao-surf-a/README.md#casos-do-alerta-234) · [Divisas por mapa](../Aqui/revisao-surf-a/divisas.tsv) · [Índice de campo](../Aqui/apoio-surf-b/divisas.tsv)
 

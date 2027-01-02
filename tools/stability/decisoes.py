@@ -161,7 +161,7 @@ def canal_inferior(jogo):
     jogo.atlas(128, 96, 1, 5, 2)
 
 
-def porto_vermilion(jogo):
+def acessos_vermilion(jogo):
     cidade = (37, 5)
     jogo.ligar(cidade, "up", 12, (37, 24))
     jogo.ligar((96, 9), "right", 40, cidade)
@@ -173,17 +173,15 @@ def porto_vermilion(jogo):
         "travessia da Rota 6 interrompida",
     )
     exigir(
-        all(g[y][3:45] == (0x112B,) * 42 for y in (37, 38))
-        and g[36][22:25] == (0x5C8, 0x5C9, 0x5CA),
-        "passagem sob o cais interrompida",
-    )
-    exigir(
         all(row[51] == 0x112B for row in jogo.grade((96, 9))[56:66])
         and [row[0] for row in jogo.grade((37, 29))[11:14]] == [0x1123, 0x112B, 0x110A],
         "canal de Celadon ou Rota 11 interrompido",
     )
-    # Os acessos podem estar livres e o miolo bloqueado. Percorrer a água contígua.
-    pilha, vistos = [(0, 21)], set()
+    return g
+
+
+def mar_vermilion(g, inicio):
+    pilha, vistos = [inicio], set()
     while pilha:
         x, y = pilha.pop()
         if (x, y) in vistos or not (0 <= y < len(g) and 0 <= x < len(g[y])):
@@ -192,6 +190,47 @@ def porto_vermilion(jogo):
             continue
         vistos.add((x, y))
         pilha.extend([(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)])
+    return vistos
+
+
+def ponte_vermilion(jogo):
+    g = acessos_vermilion(jogo)
+    exigir(
+        g[33][:20] == (0x1643,) * 20 and g[33][27:] == (0x1643,) * 21,
+        "limite de Surf fora da linha dos faróis",
+    )
+    exigir(
+        all(r[:20] + r[27:] == (0x152B,) * 41 for r in g[34:40])
+        and all(r[20] == r[26] == 0x152B for r in g[36:40]),
+        "água livre ou pedrinhas abaixo dos faróis",
+    )
+    piso = (0x152C, 0x0702, 0x05C1, 0x0703, 0x152A)
+    exigir(
+        g[33][22:25] == (0x3308, 0x3309, 0x330A)
+        and g[34][22:25] == (0x32EB, 0x32EC, 0x32ED)
+        and g[35][22:25] == (0x06D4, 0x06D5, 0x06D6)
+        and g[36][21:26] == (0x152C, 0x06DC, 0x06DD, 0x06DE, 0x152A)
+        and g[37][21:26] == (0x152C, 0x0302, 0x05C1, 0x0303, 0x152A)
+        and g[38][21:26] == g[39][21:26] == piso,
+        "ponte de Vermilion incompleta",
+    )
+    for inicio, chegada in [((0, 21), (16, 32)), ((47, 22), (37, 32))]:
+        mar = mar_vermilion(g, inicio)
+        exigir(chegada in mar and all(y < 33 for x, y in mar),
+               f"acesso lateral ou barreira incorreta em {inicio}")
+    exigir(jogo.rom[0x51ED88:0x51ED8C] == bytes.fromhex("6288212a"),
+           "Continue de Surf abaixo do cais sem recuperação")
+
+
+def porto_vermilion(jogo):
+    """Apenas para reproduzir a revisão 1 do #404."""
+    g = acessos_vermilion(jogo)
+    exigir(
+        all(g[y][3:45] == (0x112B,) * 42 for y in (37, 38))
+        and g[36][22:25] == (0x5C8, 0x5C9, 0x5CA),
+        "passagem sob o cais interrompida",
+    )
+    vistos = mar_vermilion(g, (0, 21))
     exigir({(16, 38), (34, 38), (47, 22)} <= vistos, "sem caminho pelo porto até a Rota 11")
 
 
@@ -248,13 +287,85 @@ def tapetes_blaine(jogo):
            "fundo da cabeceira ou dos vasos divergente")
 
 
+def fuchsia_seafoam(jogo):
+    r19, r20 = (37, 37), (37, 38)
+    for coast, sea, dx, x in ((r19, (91, 12), 8, 1), (r20, (91, 53), 41, 17)):
+        jogo.ligar(coast, "down", dx, sea)
+        for key, ys, first in ((coast, (-1, -2, -3), x + dx), (sea, (0, 1), x)):
+            grade = jogo.grade(key)
+            for y in ys:
+                exigir(grade[y][first:first + 6] == (0x112B,) * 6,
+                       f"passagem de Surf bloqueada em {key}, linha {y}")
+    jogo.ligar(r19, "right", 39, (91, 41))
+    jogo.ligar((91, 35), "right", -19, r19)
+    jogo.ligar(r20, "right", -40, r19)
+    jogo.ligar((37, 8), "right", 0, r20)
+    for key, i, x, y, dest, j in (
+        (r19, 0, 4, 15, (76, 46), 0),
+        (r20, 0, 60, 8, (35, 83), 3),
+        (r20, 1, 72, 14, (35, 83), 4),
+    ):
+        door = jogo.game.map(key)["warp_events"][i]
+        back = jogo.game.map(dest)["warp_events"][j]
+        exigir((door["x"], door["y"], jogo.chaves[door["dest_map"]], int(door["dest_warp_id"]))
+               == (x, y, dest, j) and jogo.chaves[back["dest_map"]] == key
+               and int(back["dest_warp_id"]) == i, f"porta sem retorno em {key}")
+    jogo.atlas(68, 58, 1, 4, 2)
+    jogo.atlas(69, 60, 26, 1, 2)
+    jogo.atlas(52, 61, 16, 1, 2)
+    # Em 2× a praia de Seafoam ocupa a metade superior da linha.
+    for zoom in (1, 2):
+        p = (62 * zoom - 1) * 224 * zoom + 50 * zoom
+        exigir(atlas_journey.read(jogo.rom, zoom)[p:p + 2 * zoom] == bytes([2]) * (2 * zoom),
+               "canal de Seafoam ausente na base da ilha")
+    gps = unpack_from("<I", jogo.rom, 0x4EBD68)[0]
+    if gps == 0x0926A2E5:  # A continuação da 85 devolve os demais mapas ao #408.
+        gps = unpack_from("<I", jogo.rom, 0x126A304)[0]
+    exigir(gps == 0x0926A0A9
+           and sha256(jogo.rom[0x126A0A8:0x126A290]).hexdigest()
+           == "93113aef237922de4a8939448dae9b6a5a9739bf06b9326bb228f1f8a8fc2817",
+           "GPS de Fuchsia e Seafoam divergente")
+
+
+def mar_85_94(jogo):
+    norte, sul = (93, 71), (94, 4)
+    jogo.ligar(norte, "down", 19, sul)
+    jogo.ligar(sul, "right", 0, (94, 5))
+    jogo.ligar(sul, "down", -1, (94, 12))
+    jogo.ligar((0, 8), "right", 61, sul)
+    a, b = jogo.grade(norte), jogo.grade(sul)
+    exigir(len(a) == 56 and len(a[0]) == 28 and len(b) == 8, "trecho incompleto da 85")
+    for y, row in enumerate(a[27:] + [b[0]], 27):
+        left = max(10, min(19, y - 23)) if y < 56 else 0
+        exigir(row[left:left + 8] == (0x15F9,) + (0x1170,) * 6 + (0x15F9,),
+               f"canal de Surf ou margem interrompida na linha {y}")
+    exigir(all(row == (0x1170,) * 8 for row in b[1:7]), "saída da costa bloqueada")
+    exigir(jogo.game.banks[1490, 1] == jogo.game.banks[9, 1] == jogo.game.banks[1525, 1],
+           "bancos das flores divergentes")
+    def ptr(p):
+        return unpack_from("<I", jogo.rom, p)[0] - 0x08000000
+    # Uma ligação cadastrada sem a nova faixa física é barrada pelo motor.
+    chunks, rows, ids = map(ptr, (0x150060, 0x150140, 0x150148))
+    i, n, _ = unpack_from("<HHH", jogo.rom, rows + 16 * 8)
+    faixa = unpack_from(f"<{n}H", jogo.rom, ids + i * 2)
+    exigir(369 in faixa and unpack_from("<HhhBB", jogo.rom, chunks + 369 * 8)
+           == (0x5D47, 1110, 696, 28, 56), "Atlas físico da 85 interrompido")
+    for x, y, w, h in [(140, 87, 1, 3), (141, 89, 1, 6), (142, 94, 2, 1)]:
+        jogo.atlas(x, y, w, h, 2)
+    exigir(ptr(0x4EBD68) == 0x126A2E5 and jogo.rom[0x523484] == 94
+           and ptr(0x4E530C + 8) == ptr(0x4E530C + 20), "GPS ou nome da 94 divergente")
+
+
 TESTES = {
+    "mar_85_94": ("mar-85-94", mar_85_94),
+    "fuchsia_seafoam": ("fuchsia-seafoam", fuchsia_seafoam),
     "foz_norte": ("big-map-114", foz_norte),
     "cais_cinnabar": ("cais-cinnabar", cais_cinnabar),
     "tapetes_blaine": ("tapetes-blaine", tapetes_blaine),
     "marcador_114": ("big-map-114", marcador_114),
     "sem_atalho_129": ("atalho-129", sem_atalho_129),
     "canal_inferior": ("canal-90-91", canal_inferior),
+    "ponte_vermilion": ("vermilion", ponte_vermilion),
     "porto_vermilion": ("vermilion", porto_vermilion),
 }
 

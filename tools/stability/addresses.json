@@ -822,13 +822,6 @@
         "start": "0x4e6d60",
         "size": 2,
         "sha256": "7b854d215977337d4605a44b85f6078495d917ff52fcd84f701076b6164bef63"
-      },
-      {
-        "name": "Consulta de colisão no terminal",
-        "space": "ROM",
-        "start": "0x51ed88",
-        "size": 4,
-        "sha256": "732eddd8a7d66aa90152d73a93350b089b9c298716c1ff333c26a964d8e5cbd4"
       }
     ]
   },
@@ -851,20 +844,6 @@
         "start": "0x4f1e00",
         "size": 444,
         "sha256": "6ab5058429e62cdb2ad2ea92a2f9aee996237484abbc73123467024fff5aad24"
-      },
-      {
-        "name": "Consulta da câmera das costas",
-        "space": "ROM",
-        "start": "0x151786",
-        "size": 4,
-        "sha256": "e39d31778975c7eb9f282dbe33eb4353a14b5186a9445bb9d1af5108d46e628f"
-      },
-      {
-        "name": "Encadeamento do Continue da foz",
-        "space": "ROM",
-        "start": "0x51ee28",
-        "size": 4,
-        "sha256": "58d6bca13d143dd3d0b43a8b5bb05c7c954b182addd39e56db392a9f1586a8d2"
       }
     ]
   },
@@ -946,6 +925,115 @@
         "start": "0x151a6cc",
         "size": 8,
         "sha256": "0716accfaf33b8762ef3b12807c998debf86a0e1869276b7b930695bb13804f1"
+      }
+    ]
+  },
+  "gen1-4-fuchsia-seafoam": {
+    "owner": "IA B / #403",
+    "requires": [
+      "gen1-4-costa-36"
+    ],
+    "ranges": [
+      {
+        "name": "Conexões das Rotas 19 e 20 com a 34",
+        "space": "ROM",
+        "start": "0x126a000",
+        "size": 168,
+        "sha256": "a5e9734e8ba3743544b6ac2b8a4d0b8134b20b8526e780e788f750ff7eae26f9"
+      },
+      {
+        "name": "Projeção de Fuchsia e Seafoam",
+        "space": "ROM",
+        "start": "0x126a0a8",
+        "size": 488,
+        "sha256": "93113aef237922de4a8939448dae9b6a5a9739bf06b9326bb228f1f8a8fc2817"
+      }
+    ]
+  },
+  "gen1-4-ponte-vermilion": {
+    "owner": "Apoio A",
+    "requires": [
+      "gen1-4-surf-403"
+    ],
+    "ranges": [
+      {
+        "name": "Continue de Surf ao sul dos faróis de Vermilion",
+        "space": "ROM",
+        "start": "0x51ed88",
+        "size": 4,
+        "sha256": "8edbb8e7c52eee6d4cc7c89d63f0dc79090f2dcada9fdb85f0cd3c69cb067e2d"
+      }
+    ]
+  },
+  "gen1-4-mar-85-94": {
+    "owner": "IA A / #403",
+    "requires": [
+      "gen1-4-fuchsia-seafoam",
+      "gen1-4-ponte-vermilion"
+    ],
+    "ranges": [
+      {
+        "name": "Consulta da câmera ao sul da 85",
+        "space": "ROM",
+        "start": "0x151786",
+        "size": 4,
+        "sha256": "b4f202ec999c567a5e50e812c50e0de2be7f18cfd622e8f6f99d4b776a440f85"
+      },
+      {
+        "name": "Encosta entre a 85 e a 94",
+        "space": "ROM",
+        "start": "0x46df70",
+        "size": 144,
+        "sha256": "8040d40834ff8cd12aac7c73371bb2769f95ba1c7ad87f47918ce62af8acf50c"
+      },
+      {
+        "name": "Continue da costa de Ever Grande",
+        "space": "ROM",
+        "start": "0x51ee28",
+        "size": 4,
+        "sha256": "5c40c690cf720ae1b4f5f9f06e22ac808de374e6afcde8ae57cabd036d1966b8"
+      },
+      {
+        "name": "GPS da 85 antes da projeção de Fuchsia",
+        "space": "ROM",
+        "start": "0x4ebd68",
+        "size": 4,
+        "sha256": "1939ee7ff548541c835a7a97962fe731153e9c8d3e9f24f441971212f9f81b8f"
+      },
+      {
+        "name": "Conexões de Scene065 e Coast04",
+        "space": "ROM",
+        "start": "0x126a290",
+        "size": 84,
+        "sha256": "9acf84ef54f95760d810dee1e9e2541f588162132013c14cf0768a02e54143b2"
+      },
+      {
+        "name": "Marcador e Continue da 85 e da 94",
+        "space": "ROM",
+        "start": "0x126a2e4",
+        "size": 284,
+        "sha256": "7c20569338797b29c00137cf6bdfd11f75db902ee4238b04dff134bb9e09cb42"
+      },
+      {
+        "name": "Grade da 85 até a 94",
+        "space": "ROM",
+        "start": "0x126a400",
+        "size": 3136,
+        "sha256": "a75ce24a7d5130ff4969699a4860f116c5b624fd20ced028618c6f54c2e8f188"
+      },
+      {
+        "name": "Retângulo da 85 no Atlas físico",
+        "space": "ROM",
+        "start": "0x4e0000",
+        "size": 8,
+        "sha256": "9f0eddc02026bb6e2e748531ea08c733c2a739135b34796d380f4a68c93978fd"
+      },
+      {
+        "name": "Índice das faixas do Atlas físico",
+        "space": "ROM",
+        "start": "0x4e09e0",
+        "size": 1472,
+        "sha256": "75d467dc834ecc4ea60246123244f936d5646d5f945837368d689ff2b404d4fa"
       }
     ]
   }
