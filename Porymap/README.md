@@ -1,5 +1,7 @@
 # Journey Gen 1–4 no Porymap
 
+**[Fuchsia e Seafoam](../docs/design/fuchsia-seafoam/README.md)** · Gen 1–4 Normal `35d9b1ef` e Hard `909c1832`. O ZIP inclui as ligações 91.12 ↔ 37.37 e 91.53 ↔ 37.38. Manter as seis colunas livres em cada junção, as saídas laterais e as duas portas da ilha.
+
 **[Fallarbor e Cinnabar](../docs/design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. O projeto traz J1323, J1332 e J1834 com uma única entrada norte para Fallarbor. Manter o cais de J489 no nível 3 e os blocos locais dos tapetes de J770 e J771. Exportação conferida nos 11.799 arquivos.
 
 Histórico do #406 · **[Big Map da 114 e da 36](../docs/design/big-map-114/README.md)** · Gen 1–4 Normal `3c74e122` e Hard `04d7b4e9`. Após o #405, aplicar `gen1-4-big-map-114`. O marcador permanece na curva ao sair da 114 para oeste. As duas saídas de Fallarbor e o projeto do Porymap permanecem iguais.
