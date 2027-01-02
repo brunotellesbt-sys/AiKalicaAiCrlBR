@@ -100,6 +100,9 @@ def verify(lib, edition, folder, out, historic=False):
                 s.write8(ctx - 3, 0)
                 s.frames(60, 0)
                 both("canal", [0, 45, 30, 39], "S" * 4 + "L" * 113 + "S" * 18, [94, 74, 4, 0])
+                both("fuchsia", [91, 12, 3, 1], "NNNN", [37, 37, 11, 57])
+                both("seafoam", [91, 53, 19, 1], "NNNN", [37, 38, 60, 17])
+                both("lateral19", [37, 37, 22, 42], "L" * 6, [91, 41, 4, 3])
                 both("rota6", [37, 24, 8, 39], "S", [37, 5, 20, 0])
                 both(
                     "cais",
