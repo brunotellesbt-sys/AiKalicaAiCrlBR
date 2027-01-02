@@ -132,6 +132,16 @@ def verify(lib, edition, folder, out, historic=False):
                 both("rota6", [37, 24, 8, 39], "S", [37, 5, 20, 0])
                 both("celadon", [96, 9, 51, 61], "L" * 5 + "S" * 10 + "L" * 12 + "S", [37, 5, 16, 32])
                 both("rota11", [37, 29, 0, 12], "O" * 8 + "S" * 5 + "O" + "S" * 5 + "O" * 2, [37, 5, 37, 32])
+                for i in range(6):
+                    # Nos extremos, virar para leste antes ou depois do passo
+                    # para sul. Repetir a mesma sequência invertida na volta.
+                    curva = "LS" if i == 0 else "SL"
+                    both(f"85-94-{i}", [93, 71, 11+i, 30],
+                         "SSS" + curva * 9 + "S" * 15, [94, 4, 1+i, 1])
+                both("encosta", [0, 8, 39, 62], "LLNN", [93, 71, 20, 55])
+                both("leste94", [94, 4, 6, 1], "LL", [94, 5, 0, 1])
+                both("sul94", [94, 4, 4, 6], "SS", [94, 12, 5, 0])
+                both("norte85", [93, 71, 14, 0], "N", [93, 44, 4, 7])
                 report["steps"].update(ponte(s, out))
             if s.allocation_errors:
                 raise ValueError(s.allocation_errors)

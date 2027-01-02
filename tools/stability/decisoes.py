@@ -318,13 +318,46 @@ def fuchsia_seafoam(jogo):
         p = (62 * zoom - 1) * 224 * zoom + 50 * zoom
         exigir(atlas_journey.read(jogo.rom, zoom)[p:p + 2 * zoom] == bytes([2]) * (2 * zoom),
                "canal de Seafoam ausente na base da ilha")
-    exigir(unpack_from("<I", jogo.rom, 0x4EBD68)[0] == 0x0926A0A9
+    gps = unpack_from("<I", jogo.rom, 0x4EBD68)[0]
+    if gps == 0x0926A2E5:  # A continuação da 85 devolve os demais mapas ao #408.
+        gps = unpack_from("<I", jogo.rom, 0x126A304)[0]
+    exigir(gps == 0x0926A0A9
            and sha256(jogo.rom[0x126A0A8:0x126A290]).hexdigest()
            == "93113aef237922de4a8939448dae9b6a5a9739bf06b9326bb228f1f8a8fc2817",
            "GPS de Fuchsia e Seafoam divergente")
 
 
+def mar_85_94(jogo):
+    norte, sul = (93, 71), (94, 4)
+    jogo.ligar(norte, "down", 19, sul)
+    jogo.ligar(sul, "right", 0, (94, 5))
+    jogo.ligar(sul, "down", -1, (94, 12))
+    jogo.ligar((0, 8), "right", 61, sul)
+    a, b = jogo.grade(norte), jogo.grade(sul)
+    exigir(len(a) == 56 and len(a[0]) == 28 and len(b) == 8, "trecho incompleto da 85")
+    for y, row in enumerate(a[27:] + [b[0]], 27):
+        left = max(10, min(19, y - 23)) if y < 56 else 0
+        exigir(row[left:left + 8] == (0x15F9,) + (0x1170,) * 6 + (0x15F9,),
+               f"canal de Surf ou margem interrompida na linha {y}")
+    exigir(all(row == (0x1170,) * 8 for row in b[1:7]), "saída da costa bloqueada")
+    exigir(jogo.game.banks[1490, 1] == jogo.game.banks[9, 1] == jogo.game.banks[1525, 1],
+           "bancos das flores divergentes")
+    def ptr(p):
+        return unpack_from("<I", jogo.rom, p)[0] - 0x08000000
+    # Uma ligação cadastrada sem a nova faixa física é barrada pelo motor.
+    chunks, rows, ids = map(ptr, (0x150060, 0x150140, 0x150148))
+    i, n, _ = unpack_from("<HHH", jogo.rom, rows + 16 * 8)
+    faixa = unpack_from(f"<{n}H", jogo.rom, ids + i * 2)
+    exigir(369 in faixa and unpack_from("<HhhBB", jogo.rom, chunks + 369 * 8)
+           == (0x5D47, 1110, 696, 28, 56), "Atlas físico da 85 interrompido")
+    for x, y, w, h in [(140, 87, 1, 3), (141, 89, 1, 6), (142, 94, 2, 1)]:
+        jogo.atlas(x, y, w, h, 2)
+    exigir(ptr(0x4EBD68) == 0x126A2E5 and jogo.rom[0x523484] == 94
+           and ptr(0x4E530C + 8) == ptr(0x4E530C + 20), "GPS ou nome da 94 divergente")
+
+
 TESTES = {
+    "mar_85_94": ("mar-85-94", mar_85_94),
     "fuchsia_seafoam": ("fuchsia-seafoam", fuchsia_seafoam),
     "foz_norte": ("big-map-114", foz_norte),
     "cais_cinnabar": ("cais-cinnabar", cais_cinnabar),

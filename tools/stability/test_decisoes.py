@@ -102,6 +102,39 @@ class Regressao(unittest.TestCase):
                         self.assertEqual(len(bateria), 131072)
                         self.assertEqual(sha256(bateria).hexdigest(), caso[tag])
 
+    def test_mar_85_94(self):
+        from runpy import run_path
+
+        camada = "gen1-4-mar-85-94"
+        mod = run_path(str(d.ROOT / "mods/hoenn" / camada / "montar.py"))
+        for ed in ("Normal", "Hard"):
+            with self.subTest(ed=ed):
+                atual = rom_at_layer(d.ROOT, ed, camada)
+                base = mod["parent"](atual, ed)
+                self.assertEqual(mod["install"](base, ed), atual)
+                with self.assertRaisesRegex(ValueError, "conexão"):
+                    d.mar_85_94(d.Jogo(base))
+                d.mar_85_94(d.Jogo(atual))
+                for p, erro in [
+                    (mod["GRID"] + 2 * (28 * 31 + 14), "canal de Surf"),
+                    (0x14CE9CC + 8, "canal de Surf"),
+                    (0x4DF478 + 8 * 369 + 7, "Atlas físico"),
+                ]:
+                    copia = bytearray(atual)
+                    if erro == "Atlas físico":
+                        copia[p] = base[p]
+                    else:
+                        copia[p:p+2] = bytes.fromhex("f915")
+                    with self.assertRaisesRegex(ValueError, erro):
+                        d.mar_85_94(d.Jogo(bytes(copia)))
+                for z in (1, 2):
+                    copia = bytearray(atual)
+                    pixels = d.atlas_journey.read(copia, z)
+                    pixels[(224 * 92 * z + 141) * z] = 1
+                    d.atlas_journey.encode(copia, pixels, z)
+                    with self.assertRaisesRegex(ValueError, "Big Map"):
+                        d.mar_85_94(d.Jogo(bytes(copia)))
+
     def test_fuchsia_seafoam(self):
         from runpy import run_path
 

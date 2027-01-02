@@ -1,6 +1,8 @@
 # Aviso de revisão no Porymap · Acabamentos e bordas de pedra do Surf
 
-**[Vermilion · ponte e limite de Surf](design/ponte-vermilion/README.md)** · Gen 1–4 Normal `a370905f` e Hard `2301972d`. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918) · O Surf termina ao lado dos faróis. A ponte segue até a borda sul, com acesso a pé ao navio. Preservar a Rota 6 e os acessos de Celadon e da Rota 11.
+**[Surf entre as Rotas 85 e 94](design/mar-85-94/README.md)** · Gen 1–4 Normal `4eee2fbf` e Hard `e6b0cb85`. A passagem a leste de Ever Grande tem seis casas de largura e aparece nos dois zooms do Big Map. Aplicar `gen1-4-mar-85-94` após a ponte de Vermilion do #409, incluindo Fuchsia e Seafoam do #408. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306691449).
+
+Histórico do #409 · **[Vermilion · ponte e limite de Surf](design/ponte-vermilion/README.md)** · Gen 1–4 Normal `a370905f` e Hard `2301972d`. [Pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918) · O Surf termina ao lado dos faróis. A ponte segue até a borda sul, com acesso a pé ao navio. Preservar a Rota 6 e os acessos de Celadon e da Rota 11.
 
 > [!CAUTION]
 > [Ordem permanente para todas as IAs · #403](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403) · Só fechar ou reabrir uma passagem de Surf com autorização específica do autor. Um desvio ou uma prova de uma versão antiga não substitui o último pedido sobre aquele trecho. Manter a rota no jogo e no Big Map. Se uma edição interromper a passagem, restaurar o percurso e demonstrar ida e volta nas duas edições antes de entregar.

@@ -61,5 +61,12 @@
     "pedido": "Restaurar a continuação da ponte de Vermilion. O Surf termina na linha das pedrinhas ao lado dos faróis. Manter a Rota 6 e as duas entradas laterais.",
     "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306393918",
     "teste": "ponte_vermilion"
+  },
+  {
+    "assunto": "mar-85-94",
+    "revisao": 1,
+    "pedido": "Ligar a Rota 85 à Rota 94 por Surf junto a Ever Grande. Mostrar a ligação no Big Map e manter a margem visível dos dois lados.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306691449",
+    "teste": "mar_85_94"
   }
 ]
