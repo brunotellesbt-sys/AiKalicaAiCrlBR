@@ -1,6 +1,8 @@
 # Aviso de revisão no Porymap · Acabamentos e bordas de pedra do Surf
 
-[Rota 114 e Rota 36](design/big-map-114/README.md) · A projeção do marcador foi corrigida após o #405. Preservar as curvas, a saída para Cinnabar e a passagem sul até a 115. Conferir em ambos os zooms pelo teste de campo da 114.
+**[Fallarbor e Cinnabar](design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. A ligação para a 114 fica na abertura de cinco casas da Sea202, no trecho horizontal da 36. Conferir o recife fechado na Sea211, inclusive visto da Sea236, e a saída para a 115. Em Cinnabar, testar o desembarque nas tábuas e o embarque pela ponta. Vermilion mantém a passagem inferior.
+
+Histórico do #406 · [Rota 114 e Rota 36](design/big-map-114/README.md) · A projeção do marcador foi corrigida após o #405. Preservar as curvas, a saída para Cinnabar e a passagem sul até a 115. Conferir em ambos os zooms pelo teste de campo da 114.
 
 Após o #401, aplicar [canal-unico](../mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e a travessia sob o cais de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map. Verifique as [decisões vigentes](../tools/stability/README.md#decisões-vigentes) antes de qualquer mudança de Surf.
 

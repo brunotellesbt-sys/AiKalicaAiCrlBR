@@ -15,7 +15,9 @@
 >
 > **Entrega** · Siga o [procedimento](tools/stability/README.md#decisões-vigentes) e rode `python3 tools/stability/decisoes.py` no par final após qualquer integração. Confira o teste que rejeita a regressão. O #403 exige autorização para fechar passagens. Reabrir uma passagem que o autor pediu para retirar também exige nova instrução dele.
 
-**[Big Map da 114 e da 36](docs/design/big-map-114/README.md)** · Gen 1–4 Normal `3c74e122` e Hard `04d7b4e9`. Após o #405, aplicar `gen1-4-big-map-114`. O marcador permanece na curva ao sair da 114 para oeste. As duas saídas de Fallarbor e o projeto do Porymap permanecem iguais.
+**[Fallarbor e Cinnabar](docs/design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. Aplicar `gen1-4-costa-36` após o #406. A 114 chega à linha horizontal da 36 por 96.7 ↔ 92.2. Manter o recife em 95.67 e a saída sul para a 115. Em Cinnabar, a passarela é de pedestres e as bordas dos tapetes continuam sob os vasos e a cabeceira.
+
+Histórico do #406 · **[Big Map da 114 e da 36](docs/design/big-map-114/README.md)** · Gen 1–4 Normal `3c74e122` e Hard `04d7b4e9`. Após o #405, aplicar `gen1-4-big-map-114`. O marcador permanece na curva ao sair da 114 para oeste. As duas saídas de Fallarbor e o projeto do Porymap permanecem iguais.
 
 **[IA A · Canal único e decisões vigentes](docs/design/canal-unico/README.md)** · Gen 1–4 Normal `35e942b4` e Hard `988971df`. Após [passagem-fallarbor](mods/hoenn/gen1-4-passagem-fallarbor/README.md) do #401, aplicar [canal-unico](mods/hoenn/gen1-4-canal-unico/README.md). Preservar o trajeto inferior pela 130 e 90–91, a ligação da 129 com a 128 e a 130, Dive, a entrada da Rota 6 e a travessia sob o cais de Vermilion. O [pedido do autor](https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8272109445) mantém o atalho superior da 129 fechado no jogo e fora das duas escalas do Big Map.
 
@@ -205,7 +207,7 @@
 
 **18/12 · IA 1 · [Atlas do oeste](mods/hoenn/gen1-4-atlas-oeste/README.md).** Normal `63fd8093` e Hard `295f0788` usam os dois fundos e a posição do jogador após a integração do porto de Celadon (#282). Na montagem, preservar o trecho `0x46E000…0x46E8BF` e as chamadas da foz e do porto de Celadon. Usar as [provas arquivadas](Aqui/alerta-visual-234/ia1/atlas-oeste/README.md) dos percursos, portos e Sete Ilhas.
 
-17/12/2026 · IA 3 · [Cinnabar, caso 06](Aqui/provas-gen1-4/ia3/cinnabar-268/README.md). Para a ponta recuada em 37.8, use as quatro baterias antigas e as dez novas já registradas. A mesma tábua (5,15) aceita alturas 1 e 3. Só o pedestre antigo de (4,15) deve mudar de posição.
+17/12/2026 · IA 3 · [Cinnabar, caso 06](Aqui/provas-gen1-4/ia3/cinnabar-268/README.md). Para a ponta recuada em 37.8, use as quatro baterias antigas e as dez novas já registradas. Na base anterior a `costa-36`, a tábua (5,15) aceitava alturas 1 e 3. Só o pedestre antigo de (4,15) deve mudar de posição.
 
 17/12/2026 · IA 3 · [Câmera da Rota 114](Aqui/provas-gen1-4/ia3/rota114/divisas/README.md) · Aplicar a [leitura do canto](mods/hoenn/gen1-4-camera-114/README.md) sobre a foz do #264 em Normal e Hard. Reservar `0x151786…0x151789` e `0x4F3B50…0x4F3B8F`. A água abaixo do recife no lado esquerdo deve permanecer visível antes, durante e depois da travessia e no Continue. Conferir as provas do caso 10 com `test_foz_114_cameras.py`.
 

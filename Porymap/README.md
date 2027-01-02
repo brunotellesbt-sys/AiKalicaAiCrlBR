@@ -1,6 +1,8 @@
 # Journey Gen 1–4 no Porymap
 
-**[Big Map da 114 e da 36](../docs/design/big-map-114/README.md)** · Gen 1–4 Normal `3c74e122` e Hard `04d7b4e9`. Após o #405, aplicar `gen1-4-big-map-114`. O marcador permanece na curva ao sair da 114 para oeste. As duas saídas de Fallarbor e o projeto do Porymap permanecem iguais.
+**[Fallarbor e Cinnabar](../docs/design/costa-36/README.md)** · Gen 1–4 Normal `992af719` e Hard `8ede61c4`. O projeto traz J1323, J1332 e J1834 com uma única entrada norte para Fallarbor. Manter o cais de J489 no nível 3 e os blocos locais dos tapetes de J770 e J771. Exportação conferida nos 11.799 arquivos.
+
+Histórico do #406 · **[Big Map da 114 e da 36](../docs/design/big-map-114/README.md)** · Gen 1–4 Normal `3c74e122` e Hard `04d7b4e9`. Após o #405, aplicar `gen1-4-big-map-114`. O marcador permanece na curva ao sair da 114 para oeste. As duas saídas de Fallarbor e o projeto do Porymap permanecem iguais.
 
 **[IA A · Canal único e decisões vigentes](../docs/design/canal-unico/README.md)** · Gen 1–4 Normal `35e942b4` e Hard `988971df`. [Projeto completo](Journey-Gen1-4.zip) · J45 e J1546 recuperam 43 células de recife. J1583 volta a 8 × 8 e J1548 a 28 × 28. J486 mantém as correções de Vermilion. As saídas da foz da 114 em J1834 e o canal J1835 vêm do #401. [Grade](../mods/hoenn/gen1-4-canal-unico/grade.tsv).
 

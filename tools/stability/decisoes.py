@@ -211,7 +211,47 @@ def marcador_114(jogo):
     )
 
 
+def foz_norte(jogo):
+    norte, oeste, foz = (92, 2), (95, 67), (96, 7)
+    jogo.ligar(norte, "down", -31, foz)
+    jogo.ligar(foz, "right", -8, (0, 29))
+    jogo.ligar(foz, "down", 16, (96, 8))
+    for origem, destino in ((oeste, foz), (foz, oeste)):
+        exigir(all(k != destino for _, _, k in jogo.saidas(origem)), "abertura lateral na 36")
+    exigir(all(row[7] == 0x15F9 for row in jogo.grade(oeste)[17:25]), "recife da 36 aberto")
+    exigir(jogo.grade(norte)[7] == (0x1643,) * 20 + (0x112B,) * 5 + (0x1643,) * 7,
+           "entrada fora da faixa indicada no Big Map")
+    for row in jogo.grade(foz)[:8]:
+        exigir(row[50:57] == (0x15F9,) + (0x1170,) * 5 + (0x15F9,), "canal norte interrompido")
+    jogo.atlas(13, 65, 11, 1, 2)
+    jogo.atlas(13, 66, 1, 7, 2)
+    exigir(jogo.rom[0x46E010:0x46E014] == bytes.fromhex("83 f0 d6 ff")
+           and sha256(jogo.rom[0x4F1FC0:0x4F1FF4]).hexdigest()
+           == "1e9d3011b7fcfa29d55730ada642832dd41228925ed9ff66c84894c58537f3f6",
+           "marcador da 36 fora da entrada norte")
+
+
+def cais_cinnabar(jogo):
+    cais = jogo.grade((37, 8))
+    exigir(cais[15][5:12] == (0x32D3,) + (0x32D4,) * 5 + (0x32D5,),
+           "passarela de Cinnabar voltou a permitir Surf sob a madeira")
+    exigir(all(row[9:11] == (0x32D3, 0x32D5) for row in cais[16:18])
+           and cais[18][10] >> 10 == 4, "embarque na ponta do cais indisponível")
+
+
+def tapetes_blaine(jogo):
+    sala, quarto = jogo.grade((96, 114)), jogo.grade((96, 115))
+    exigir((sala[8][6], sala[8][8], quarto[6][10], quarto[6][14])
+           == (0x3286, 0x3286, 0x3287, 0x3288), "piso de madeira no tapete sob uma planta")
+    exigir(sha256(jogo.rom[0x1545D60:0x1545E14]).hexdigest()
+           == "bf2ffc4f811c9440f15831cf87189f7bd86ac62a7bc7df33271f2654bca319fe",
+           "fundo da cabeceira ou dos vasos divergente")
+
+
 TESTES = {
+    "foz_norte": ("big-map-114", foz_norte),
+    "cais_cinnabar": ("cais-cinnabar", cais_cinnabar),
+    "tapetes_blaine": ("tapetes-blaine", tapetes_blaine),
     "marcador_114": ("big-map-114", marcador_114),
     "sem_atalho_129": ("atalho-129", sem_atalho_129),
     "canal_inferior": ("canal-90-91", canal_inferior),
