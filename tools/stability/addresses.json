@@ -395,8 +395,8 @@
         "name": "Faixas da câmera",
         "space": "ROM",
         "start": "0x479260",
-        "size": 416,
-        "sha256": "0600164bdc6c0f7a08b8ba5962eb8ff9c7e874fc3ffc70c3b3ac69031e2aec47"
+        "size": 160,
+        "sha256": "6c7ed3eaec47cf836ebb68a7091b1f7328c72835303bbeb9e20501fd6125e128"
       },
       {
         "name": "Banco gráfico s10b9050x1fdc200",
@@ -455,8 +455,8 @@
         "name": "Padrão realocado para Seven Island",
         "space": "ROM",
         "start": "0x46f778",
-        "size": 136,
-        "sha256": "479ec7e1afbeea27a8991c259d95b6dcc34d40b125fac3150ba68ac229ed5c79"
+        "size": 8,
+        "sha256": "960dba2f49c4dbad70a298ce7823ac318ee66ef07c2abe2b9d9edf3762cfdfc7"
       },
       {
         "name": "Câmera norte de Seven Island",
@@ -1034,6 +1034,58 @@
         "start": "0x4e09e0",
         "size": 1472,
         "sha256": "75d467dc834ecc4ea60246123244f936d5646d5f945837368d689ff2b404d4fa"
+      }
+    ]
+  },
+  "gen1-4-mata-fallarbor": {
+    "owner": "IA A / Fallarbor",
+    "requires": [
+      "gen1-4-mar-85-94",
+      "gen1-4-vistas-376",
+      "gen1-4-cameras-376"
+    ],
+    "ranges": [
+      {
+        "name": "Fallarbor e câmeras da 113 e 114",
+        "space": "ROM",
+        "start": "0x46eb20",
+        "size": 24,
+        "sha256": "5322063a42675b1f02619137708d534ecb87b8bf20b26c6c43a57156f40ccfb0"
+      },
+      {
+        "name": "Padrões preservados do fundo",
+        "space": "ROM",
+        "start": "0x46f780",
+        "size": 40,
+        "sha256": "bc5fbd5486fde2782ad3cf3f9443b7361ae769585dbb6d209780b5cd289a6135"
+      },
+      {
+        "name": "Mata e encosta nas três câmeras",
+        "space": "ROM",
+        "start": "0x479300",
+        "size": 222,
+        "sha256": "a5080a054648719a144845bf7a89d0d884085392edb6632679003a577c62d572"
+      },
+      {
+        "name": "Continue nas divisas de Fallarbor",
+        "space": "ROM",
+        "start": "0x4f2fb0",
+        "size": 192,
+        "sha256": "1f0780bd01caa43c1555890cf316b8f5755f6d3cb0bc6092f7a4afea26a297e1"
+      },
+      {
+        "name": "Grade de Fallarbor",
+        "space": "ROM",
+        "start": "0x126b040",
+        "size": 1120,
+        "sha256": "7653181dd335c79d7f1958299a8274ff13bcd54c4320f14f91c6fff8c1d303d6"
+      },
+      {
+        "name": "Beiral do ginásio na 113",
+        "space": "ROM",
+        "start": "0x11481a8",
+        "size": 16,
+        "sha256": "86401110c77fae86f6515648568a0bc374e1fa7fcbcb21141d18b3a19f37fb16"
       }
     ]
   }

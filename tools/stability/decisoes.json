@@ -68,5 +68,12 @@
     "pedido": "Ligar a Rota 85 à Rota 94 por Surf junto a Ever Grande. Mostrar a ligação no Big Map e manter a margem visível dos dois lados.",
     "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/403#issuecomment-8306691449",
     "teste": "mar_85_94"
+  },
+  {
+    "assunto": "mata-fallarbor",
+    "revisao": 1,
+    "pedido": "Corrigir as árvores cortadas junto à encosta ao sul do museu e na lateral do ginásio de Fallarbor, mantendo a passagem e os troncos sólidos.",
+    "fonte": "https://github.com/brunotellesbt-sys/AiKalicaAiCrlBR/issues/368#issuecomment-8307411796",
+    "teste": "mata_fallarbor"
   }
 ]
